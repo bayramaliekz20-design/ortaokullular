@@ -1,0 +1,67 @@
+{
+  "no": 7,
+  "ad": "Atatürk'ün Ölümü ve Sonrası",
+  "saat": 8,
+  "ciktilar": ["İTA.8.7.1", "İTA.8.7.2", "İTA.8.7.3", "İTA.8.7.4", "İTA.8.7.5"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Atatürk'ün ölümü ve bıraktığı eserler",
+      "ciktilar": ["İTA.8.7.1 Atatürk'ün ölümüne ilişkin yansımalardan fikir ve eserlerinin evrensel değerine çıkarım yapar", "İTA.8.7.2 Atatürk'ün Türk milletine bıraktığı eserlerden örnekler verir"],
+      "anlatim": [
+        {"b": "10 Kasım 1938", "h": "<p>Atatürk, <b>10 Kasım 1938</b>'de saat 09.05'te İstanbul'da <b>Dolmabahçe Sarayı</b>'nda hayatını kaybetti. Naaşı önce Etnografya Müzesi'ne, 1953'te <b>Anıtkabir</b>'e taşındı.</p><p>Ölümü yurt içinde büyük bir yasla karşılandı. Yabancı basında \"Modern Türkiye'nin kurucusu\", \"büyük devlet adamı\" olarak anıldı; pek çok ülkede bayraklar yarıya indirildi. <b>UNESCO</b>, doğumunun 100. yılı olan <b>1981</b>'i \"Atatürk Yılı\" ilan etti.</p><p>Atatürk'ün ölümünün ardından <b>11 Kasım 1938</b>'de <b>İsmet İnönü</b> cumhurbaşkanı seçildi; \"Millî Şef\" olarak anıldı.</p>"},
+        {"b": "Bıraktığı eserler", "h": "<p>\"<b>En büyük eserim Türkiye Cumhuriyeti'dir.</b>\"</p><ul><li><b>Yazılı eserleri:</b> Nutuk, Geometri (matematik terimlerini Türkçeleştirdi), Medeni Bilgiler (Afet İnan'a yazdırdı), Zabit ve Kumandan ile Hasbihal, Takımın Muharebe Eğitimi.</li><li><b>Kurumlar:</b> TBMM, Türk Tarih Kurumu, Türk Dil Kurumu, Halkevleri, Atatürk Orman Çiftliği.</li><li>Vasiyetinde mal varlığının bir kısmını Türk Tarih Kurumu ve Türk Dil Kurumu'na bıraktı.</li></ul>"}
+      ],
+      "ornekler": [
+        {"s": "UNESCO'nun 1981'i \"Atatürk Yılı\" ilan etmesi neyi gösterir?", "adim": ["UNESCO uluslararası bir eğitim, bilim ve kültür kuruluşudur", "Atatürk'ün fikirleri yalnız Türkiye'yi değil dünyayı etkiledi"], "cevap": "Atatürk'ün fikir ve eserlerinin evrensel değer taşıdığını gösterir."}
+      ],
+      "test": [
+        {"s": "Atatürk nerede hayatını kaybetmiştir?", "o": ["Çankaya Köşkü", "Dolmabahçe Sarayı", "Anıtkabir", "Yıldız Sarayı"], "d": 1, "c": "10 Kasım 1938."},
+        {"s": "Atatürk'ten sonra cumhurbaşkanı seçilen kimdir?", "o": ["Celal Bayar", "İsmet İnönü", "Fevzi Çakmak", "Refik Saydam"], "d": 1, "c": "11 Kasım 1938."},
+        {"s": "UNESCO, 1981 yılını \"Atatürk Yılı\" ilan etmiştir.", "dy": true, "c": "Doğumunun 100. yılı."},
+        {"s": "Atatürk'ün matematik terimlerini Türkçeleştirdiği eseri hangisidir?", "o": ["Nutuk", "Geometri", "Medeni Bilgiler", "Söylev"], "d": 1, "c": "Açı, üçgen, kenar…"},
+        {"s": "Atatürk'ün naaşı 1953'te Anıtkabir'e taşınmıştır.", "dy": true, "c": "Önce Etnografya Müzesi."},
+        {"s": "\"En büyük eserim Türkiye Cumhuriyeti'dir.\" sözü Atatürk'e aittir.", "dy": true, "c": "Cumhuriyet en büyük mirası."},
+        {"s": "Atatürk vasiyetinde mal varlığının bir kısmını hangi kurumlara bırakmıştır?", "o": ["Türk Tarih Kurumu ve Türk Dil Kurumu", "Merkez Bankası ve İş Bankası", "TBMM ve Halkevleri", "Ordu ve donanma"], "d": 0, "c": "Bilim ve kültür."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "İkinci Dünya Savaşı ve çok partili hayata geçiş",
+      "ciktilar": ["İTA.8.7.3 Atatürk'ün İkinci Dünya Savaşı öncesi tespitlerini Türkiye'nin denge siyasetiyle ilişkilendirir", "İTA.8.7.4 İkinci Dünya Savaşı'ndaki gelişmelerin Türkiye'ye etkilerini analiz eder", "İTA.8.7.5 Çok partili siyasi hayata geçişi hızlandıran gelişmeleri analiz eder"],
+      "anlatim": [
+        {"b": "İkinci Dünya Savaşı ve Türkiye", "h": "<p>Atatürk ölümünden önce yeni bir dünya savaşının çıkacağını öngörmüş, Türkiye'nin bu savaştan uzak durması gerektiğini vurgulamıştı. Savaş <b>1939</b>'da Almanya'nın Polonya'ya saldırısıyla başladı, 1945'te bitti.</p><p>Türkiye, İnönü önderliğinde <b>denge siyaseti</b> izleyerek savaşa fiilen girmedi; 1945 Şubat'ında, Birleşmiş Milletler'e kurucu üye olabilmek için sembolik olarak Almanya ve Japonya'ya savaş ilan etti.</p><p><b>Etkileri:</b> Ordu sürekli hazır tutuldu, savunma harcamaları arttı; karne ile ekmek dağıtıldı, karaborsa ve yokluk yaşandı; <b>Millî Korunma Kanunu</b> ve Varlık Vergisi çıkarıldı. Savaş sonrası Sovyetler Birliği'nin Boğazlar ve Doğu Anadolu üzerindeki talepleri Türkiye'yi Batı'ya yakınlaştırdı.</p>"},
+        {"b": "Çok partili hayata geçiş", "h": "<p>Savaşı demokrasilerin kazanması, BM'ye üyelik ve ekonomik sıkıntıların yarattığı hoşnutsuzluk çok partili hayata geçişi hızlandırdı.</p><ul><li><b>1945:</b> Millî Kalkınma Partisi kuruldu.</li><li><b>1946:</b> Celal Bayar, Adnan Menderes, Fuat Köprülü ve Refik Koraltan <b>Demokrat Parti</b>'yi kurdu. Aynı yıl yapılan ilk çok partili seçimler <b>açık oy, gizli sayım</b> ile yapıldı.</li><li><b>1950:</b> <b>Gizli oy, açık sayım</b> ilkesiyle yapılan seçimleri Demokrat Parti kazandı; Celal Bayar cumhurbaşkanı, Adnan Menderes başbakan oldu. İktidar seçimle el değiştirdi.</li></ul><div class='box key'><b>Demokrasinin gerekleri</b>Serbest ve adil seçim, gizli oy-açık sayım, çok partili hayat, düşünce ve basın özgürlüğü, hukukun üstünlüğü.</div>"}
+      ],
+      "ornekler": [
+        {"s": "1946 seçimleri ile 1950 seçimleri arasındaki temel fark nedir ve neden önemlidir?", "adim": ["1946: açık oy, gizli sayım: seçmen baskı altında kalabilir, sayım denetlenemez", "1950: gizli oy, açık sayım: seçmen özgürce oy verir, sayım herkesin önünde yapılır"], "cevap": "1950'de gizli oy-açık sayım uygulandı; seçimler daha demokratik oldu ve iktidar barışçı yolla değişti."}
+      ],
+      "test": [
+        {"s": "Türkiye İkinci Dünya Savaşı'nda nasıl bir politika izlemiştir?", "o": ["Denge siyaseti", "Almanya'nın yanında savaşma", "Savaşın başından itibaren müttefiklerin yanında savaşma", "Yayılmacı politika"], "d": 0, "c": "Savaşa fiilen girmedi."},
+        {"s": "Demokrat Parti hangi yıl kurulmuştur?", "o": ["1930", "1945", "1946", "1950"], "d": 2, "c": "7 Ocak 1946."},
+        {"s": "1946 seçimleri açık oy, gizli sayım ile yapılmıştır.", "dy": true, "c": "Demokratik eksiklik."},
+        {"s": "İkinci Dünya Savaşı yıllarında ekmeğin karne ile dağıtılmasının nedeni hangisidir?", "o": ["Savaş nedeniyle yaşanan ekonomik sıkıntı ve yokluk", "Tarımın gelişmesi", "Nüfusun azalması", "Ekmeğin ihraç edilmesi"], "d": 0, "c": "Kıtlık."},
+        {"s": "1950 seçimlerini hangi parti kazanmıştır?", "o": ["Cumhuriyet Halk Partisi", "Demokrat Parti", "Millî Kalkınma Partisi", "Serbest Fırka"], "d": 1, "c": "İktidar değişti."},
+        {"s": "Türkiye, Birleşmiş Milletler'in kurucu üyesi olabilmek için 1945'te Almanya ve Japonya'ya savaş ilan etmiştir.", "dy": true, "c": "Sembolik."},
+        {"s": "Hangisi demokrasinin gereklerinden değildir?", "o": ["Gizli oy, açık sayım", "Çok partili hayat", "Basın özgürlüğü", "Tek parti yönetimi"], "d": 3, "c": "Çoğulculuk gerekir."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Atatürk'ün yeni bir dünya savaşını öngörmesi ve Türkiye'nin bu savaşa girmemesi arasında nasıl bir ilişki vardır?", "adim": ["Atatürk savaşın yaklaştığını görüp Balkan Antantı, Sadabat Paktı, Montrö ile güvenliği artırdı", "İnönü bu öngörü doğrultusunda denge siyaseti izledi"], "cevap": "Atatürk'ün tespitleri ve hazırlıkları, Türkiye'nin savaş dışında kalmasına zemin hazırladı."},
+    {"s": "İkinci Dünya Savaşı'ndan sonra Türkiye'nin Batı'ya yakınlaşmasının nedeni nedir?", "adim": ["Sovyetler Birliği Boğazlarda üs ve Kars-Ardahan'ı istedi", "Türkiye bu tehdide karşı Batılı ülkelerin desteğini aradı"], "cevap": "Sovyet tehdidi."},
+    {"s": "Çok partili hayata geçişi hızlandıran iç ve dış etkenlere birer örnek veriniz.", "adim": ["Dış: Savaşı demokrasilerin kazanması, BM üyeliği", "İç: Savaş yıllarındaki ekonomik sıkıntılar ve halkın hoşnutsuzluğu"], "cevap": "Dış: demokrasilerin zaferi; iç: ekonomik sıkıntılar."}
+  ],
+  "test": [
+    {"s": "Atatürk'ün ölüm tarihi hangisidir?", "o": ["10 Kasım 1938", "29 Ekim 1938", "19 Mayıs 1938", "11 Kasım 1938"], "d": 0, "c": "Saat 09.05."},
+    {"s": "İsmet İnönü'ye verilen unvan hangisidir?", "o": ["Millî Şef", "Gazi", "Başöğretmen", "Mareşal"], "d": 0, "c": "Cumhurbaşkanlığı döneminde."},
+    {"s": "İkinci Dünya Savaşı 1939'da başlamıştır.", "dy": true, "c": "Polonya'nın işgali."},
+    {"s": "Demokrat Parti'nin kurucularından biri kimdir?", "o": ["Adnan Menderes", "Fethi Okyar", "Kazım Karabekir", "Rauf Orbay"], "d": 0, "c": "Bayar, Menderes, Köprülü, Koraltan."},
+    {"s": "Savaş yıllarında fiyatları denetlemek ve karaborsayı önlemek için çıkarılan kanun hangisidir?", "o": ["Millî Korunma Kanunu", "Soyadı Kanunu", "Takrir-i Sükûn", "Medeni Kanun"], "d": 0, "c": "1940."},
+    {"s": "Anıtkabir, Atatürk'ün vefatından hemen sonra tamamlanmıştır.", "dy": false, "c": "1953'te."},
+    {"s": "1950 seçimlerinin Türk demokrasisi açısından önemi hangisidir?", "o": ["İktidarın ilk kez seçimle değişmesi", "Tek parti döneminin başlaması", "Kadınların oy hakkı alması", "Saltanatın kaldırılması"], "d": 0, "c": "Barışçı iktidar değişimi."},
+    {"s": "Atatürk'ün Medeni Bilgiler adlı eseri vatandaşlık bilgileriyle ilgilidir.", "dy": true, "c": "Afet İnan'a yazdırdı."},
+    {"s": "İkinci Dünya Savaşı sonrasında Türkiye'den Boğazlarda üs isteyen devlet hangisidir?", "o": ["Sovyetler Birliği", "ABD", "İngiltere", "Fransa"], "d": 0, "c": "Batı'ya yakınlaşma."},
+    {"s": "Türkiye'nin ilk çok partili seçimi hangi yıl yapılmıştır?", "o": ["1923", "1930", "1946", "1950"], "d": 2, "c": "Açık oy, gizli sayım."}
+  ]
+}

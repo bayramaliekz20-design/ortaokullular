@@ -1,0 +1,11 @@
+{
+  "name": "Ortaokullular",
+  "short_name": "Ortaokullular",
+  "description": "5-8. sınıflar için konu anlatımı, çözümlü örnekler ve soru bankası",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1d3b35",
+  "theme_color": "#1d3b35",
+  "icons": [{"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

@@ -1,0 +1,301 @@
+{
+ "no": 6,
+ "ad": "Elektriğin İletimi ve Direnç",
+ "saat": 18,
+ "ciktilar": [
+  "FB.6.6.1",
+  "FB.6.6.2",
+  "FB.6.6.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "İletken ve yalıtkan maddeler",
+   "ciktilar": [
+    "FB.6.6.1 Maddelerin elektriği iletme durumlarını gösteren deney yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "İletken ve yalıtkan",
+     "h": "<table class='t'><tr><th>Grup</th><th>Özellik</th><th>Örnek</th></tr><tr><td>İletken</td><td>Elektriği iyi iletir</td><td>Bakır, alüminyum, demir, altın, grafit (kurşun kalem ucu), tuzlu su</td></tr><tr><td>Yalıtkan</td><td>Elektriği iletmez</td><td>Plastik, lastik, tahta, cam, kâğıt, saf su, hava</td></tr></table><p>Deney: Devrenin iki ucu arasına madde konur; ampul yanarsa madde <b>iletkendir</b>.</p>"
+    },
+    {
+     "b": "Günlük hayatta",
+     "h": "<ul><li>Elektrik kablolarının içi <b>bakır</b> (iletken), dışı <b>plastik</b> (yalıtkan) kaplıdır.</li><li>Elektrik ustaları lastik eldiven ve lastik tabanlı ayakkabı giyer.</li><li>Fiş ve prizlerin dış kısmı yalıtkandır.</li><li>Musluk suyu içindeki tuzlar nedeniyle elektriği iletir; ıslak elle elektrikli araç kullanılmaz.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir öğrenci devrenin uçları arasına sırayla tahta çubuk, alüminyum folyo ve silgi koyuyor. Hangisinde ampul yanar?",
+     "adim": [
+      "Metaller iletkendir",
+      "Tahta ve silgi yalıtkandır"
+     ],
+     "cevap": "Alüminyum folyoda"
+    },
+    {
+     "s": "Elektrik kablosunun dışı neden plastikle kaplanır?",
+     "adim": [
+      "Plastik yalıtkandır",
+      "Kabloya dokunan kişi çarpılmaz, kısa devre önlenir"
+     ],
+     "cevap": "Güvenlik için; plastik elektriği iletmez."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi iletkendir?",
+     "o": [
+      "Plastik cetvel",
+      "Bakır tel",
+      "Tahta kaşık",
+      "Cam bardak"
+     ],
+     "d": 1,
+     "c": "Metal."
+    },
+    {
+     "s": "Hangisi yalıtkandır?",
+     "o": [
+      "Demir çivi",
+      "Alüminyum folyo",
+      "Lastik eldiven",
+      "Tuzlu su"
+     ],
+     "d": 2,
+     "c": "Lastik."
+    },
+    {
+     "s": "Kurşun kalem ucu (grafit) elektriği iletir.",
+     "dy": true,
+     "c": "Grafit iletkendir."
+    },
+    {
+     "s": "Saf su ve musluk suyu elektriği aynı şekilde iletir.",
+     "dy": false,
+     "c": "Saf su iletmez; musluk suyu içindeki tuzlar nedeniyle iletir."
+    },
+    {
+     "s": "Elektrik kablolarının iç kısmında genellikle hangi madde kullanılır?",
+     "o": [
+      "Plastik",
+      "Bakır",
+      "Cam",
+      "Tahta"
+     ],
+     "d": 1,
+     "c": "Bakır iyi iletkendir."
+    },
+    {
+     "s": "Elektriği iletmeyen maddelere ne ad verilir?",
+     "d": [
+      "yalıtkan",
+      "yalitkan"
+     ],
+     "c": "Yalıtkan."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ampul parlaklığı ve direnç",
+   "ciktilar": [
+    "FB.6.6.2 Ampulün parlaklığının bağlı olduğu değişkenler",
+    "FB.6.6.3 Ayarlanabilir direncin ampulün parlaklığına etkileri"
+   ],
+   "anlatim": [
+    {
+     "b": "Direnç",
+     "h": "<p>İletkenlerin elektrik akımına karşı gösterdiği zorluğa <b>direnç</b> denir. Direnç arttıkça akım azalır, ampul <b>daha sönük</b> yanar.</p><table class='t'><tr><th>Telin özelliği</th><th>Direnç</th></tr><tr><td>Uzunluk artarsa</td><td>Artar</td></tr><tr><td>Kesit alanı (kalınlık) artarsa</td><td>Azalır</td></tr><tr><td>Madde cinsi</td><td>Değişir (bakır az, nikel-krom çok)</td></tr></table>"
+    },
+    {
+     "b": "Ayarlanabilir direnç (reosta)",
+     "h": "<p>Direnci istenildiği gibi değiştirilebilen devre elemanıdır. Akımın geçtiği tel uzadıkça direnç artar, ampul sönükleşir.</p><p>Kullanım alanları: ses açma-kısma düğmesi, ışık ayarlı lambalar (dimmer), vantilatör hız ayarı, elektrikli fırınların ısı ayarı.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Aynı maddeden, aynı kalınlıkta 20 cm ve 40 cm uzunluğunda iki tel ayrı devrelere bağlanıyor. Hangi devredeki ampul daha parlak yanar?",
+     "adim": [
+      "Uzun telin direnci fazladır",
+      "Direnç arttıkça parlaklık azalır"
+     ],
+     "cevap": "20 cm'lik tel bağlanan devredeki ampul"
+    },
+    {
+     "s": "Bir oda lambasının ışığını kısmak için hangi devre elemanı kullanılır?",
+     "adim": [
+      "Direnci değiştirerek akımı ayarlar",
+      "Ayarlanabilir direnç (dimmer)"
+     ],
+     "cevap": "Ayarlanabilir direnç"
+    }
+   ],
+   "test": [
+    {
+     "s": "Telin uzunluğu artarsa direnci nasıl değişir?",
+     "o": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Sıfır olur"
+     ],
+     "d": 1,
+     "c": "Doğru orantılı."
+    },
+    {
+     "s": "Telin kesit alanı (kalınlığı) artarsa direnci nasıl değişir?",
+     "o": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "İki katına çıkar"
+     ],
+     "d": 1,
+     "c": "Kalın tel daha kolay iletir."
+    },
+    {
+     "s": "Hangisinde ayarlanabilir direnç kullanılır?",
+     "o": [
+      "Radyonun ses düğmesi",
+      "Kalem",
+      "Cetvel",
+      "Pil"
+     ],
+     "d": 0,
+     "c": "Ses ayarı."
+    },
+    {
+     "s": "Direnç arttıkça ampulün parlaklığı artar.",
+     "dy": false,
+     "c": "Azalır."
+    },
+    {
+     "s": "Telin direnci yapıldığı maddenin cinsine bağlıdır.",
+     "dy": true,
+     "c": "Bakır, nikel-krom farklıdır."
+    },
+    {
+     "s": "İletkenlerin elektrik akımına karşı gösterdiği zorluğa ne denir?",
+     "d": [
+      "direnç",
+      "direnc"
+     ],
+     "c": "Direnç."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir devrede ayarlanabilir direncin sürgüsü, akımın geçtiği tel uzunluğu artacak şekilde kaydırılıyor. Ampul parlaklığı nasıl değişir?",
+   "adim": [
+    "Tel uzunluğu artar → direnç artar",
+    "Akım azalır → parlaklık azalır"
+   ],
+   "cevap": "Ampul sönükleşir."
+  },
+  {
+   "s": "Uzun mesafeye elektrik taşıyan teller neden kalın yapılır?",
+   "adim": [
+    "Uzun tel direnci artırır",
+    "Kalın tel direnci azaltır",
+    "Enerji kaybı azalır"
+   ],
+   "cevap": "Direnci azaltıp enerji kaybını önlemek için."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi bir iletken-yalıtkan eşleşmesi olarak doğrudur?",
+   "o": [
+    "Demir-iletken, cam-yalıtkan",
+    "Plastik-iletken, bakır-yalıtkan",
+    "Tahta-iletken, altın-yalıtkan",
+    "Lastik-iletken, kâğıt-iletken"
+   ],
+   "d": 0,
+   "c": "Demir iletken, cam yalıtkan."
+  },
+  {
+   "s": "Hangisi ampulün daha parlak yanmasını sağlar?",
+   "o": [
+    "Daha uzun tel kullanmak",
+    "Daha ince tel kullanmak",
+    "Daha kısa ve kalın tel kullanmak",
+    "Direnç eklemek"
+   ],
+   "d": 2,
+   "c": "Direnç azalır."
+  },
+  {
+   "s": "Elektrik ustasının lastik eldiven giymesinin nedeni nedir?",
+   "o": [
+    "Lastik iletkendir",
+    "Lastik yalıtkandır",
+    "Lastik ucuzdur",
+    "Lastik ağırdır"
+   ],
+   "d": 1,
+   "c": "Çarpılmayı önler."
+  },
+  {
+   "s": "Ayarlanabilir direncin bir başka adı hangisidir?",
+   "o": [
+    "Reosta",
+    "Pil",
+    "Sigorta",
+    "Duy"
+   ],
+   "d": 0,
+   "c": "Reosta."
+  },
+  {
+   "s": "Tuzlu su elektriği iletir.",
+   "dy": true,
+   "c": "Çözünmüş tuzlar sayesinde."
+  },
+  {
+   "s": "Direnç, telin uzunluğundan etkilenmez.",
+   "dy": false,
+   "c": "Uzunluk arttıkça direnç artar."
+  },
+  {
+   "s": "Hangisi yalıtkanların kullanıldığı bir yerdir?",
+   "o": [
+    "Kablonun iç kısmı",
+    "Prizin dış kapağı",
+    "Ampulün teli",
+    "Pilin ucu"
+   ],
+   "d": 1,
+   "c": "Dokunduğumuz kısım yalıtkandır."
+  },
+  {
+   "s": "Vantilatörün hız düğmesi hangi ilkeyle çalışır?",
+   "o": [
+    "Direnci değiştirme",
+    "Işığı yansıtma",
+    "Genleşme",
+    "Yoğunluk"
+   ],
+   "d": 0,
+   "c": "Ayarlanabilir direnç."
+  },
+  {
+   "s": "Elektriği iyi ileten maddelere ne ad verilir?",
+   "d": [
+    "iletken"
+   ],
+   "c": "İletken."
+  },
+  {
+   "s": "Kablonun içindeki iletken metal genellikle hangisidir?",
+   "d": [
+    "bakır",
+    "bakir"
+   ],
+   "c": "Bakır."
+  }
+ ]
+}

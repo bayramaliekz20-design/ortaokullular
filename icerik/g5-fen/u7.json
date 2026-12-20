@@ -1,0 +1,305 @@
+{
+ "no": 7,
+ "ad": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+ "saat": 12,
+ "ciktilar": [
+  "FB.5.7.1",
+  "FB.5.7.2",
+  "FB.5.7.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Atıklar ve geri dönüşüm",
+   "ciktilar": [
+    "FB.5.7.1 Evsel atıkları geri dönüştürülebilen ve dönüştürülemeyen olarak sınıflandırabilme",
+    "FB.5.7.2 Kaynakların etkili kullanımında geri dönüşümün önemine yönelik çıkarımda bulunabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Atık türleri",
+     "h": "<table class='t'><tr><th>Geri dönüştürülebilen</th><th>Örnek</th></tr><tr><td>Kâğıt-karton</td><td>Gazete, kutu, defter</td></tr><tr><td>Plastik</td><td>Şişe, ambalaj</td></tr><tr><td>Cam</td><td>Kavanoz, şişe</td></tr><tr><td>Metal</td><td>Konserve kutusu, içecek kutusu</td></tr><tr><td>Organik atık</td><td>Meyve-sebze kabukları (kompost)</td></tr></table><p>Geri dönüştürülemeyen ya da özel toplama gerektiren atıklar: kirli peçete, ıslak mendil, kırık seramik, bazı karışık ambalajlar. <b>Atık pil</b>, ilaç ve elektronik atıklar <b>özel kutularda</b> toplanır; çünkü toprağa ve suya zarar verir.</p>"
+    },
+    {
+     "b": "Geri dönüşümün önemi",
+     "h": "<ul><li><b>Doğal kaynaklar</b> korunur (1 ton kâğıt ≈ yaklaşık 17 ağaç).</li><li><b>Enerji</b> tasarrufu sağlanır (alüminyum kutuyu yeniden üretmek çok daha az enerji harcar).</li><li>Çöp miktarı ve <b>çevre kirliliği</b> azalır.</li><li>Ekonomiye katkı sağlanır.</li></ul><p><b>Sıfır Atık</b> anlayışı: önce <b>azalt</b>, sonra <b>yeniden kullan</b>, en son <b>geri dönüştür</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Boş bir cam kavanozu çöpe atmak yerine ne yapabiliriz?",
+     "adim": [
+      "Önce yeniden kullanım: kalem kutusu, saklama kabı",
+      "Kullanılamazsa cam geri dönüşüm kutusuna"
+     ],
+     "cevap": "Yeniden kullanmak ya da cam geri dönüşüm kutusuna atmak."
+    },
+    {
+     "s": "Atık pillerin neden çöpe atılmaması gerekir?",
+     "adim": [
+      "Piller ağır metaller içerir",
+      "Toprağa ve suya karışarak canlılara zarar verir"
+     ],
+     "cevap": "Zararlı maddeler içerdiği için; özel atık pil kutusuna atılmalıdır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi geri dönüştürülebilir atıktır?",
+     "o": [
+      "Kullanılmış ıslak mendil",
+      "Gazete",
+      "Kirli peçete",
+      "Kırık porselen tabak"
+     ],
+     "d": 1,
+     "c": "Kâğıt geri dönüşür."
+    },
+    {
+     "s": "Atık piller nereye atılmalıdır?",
+     "o": [
+      "Evsel çöpe",
+      "Atık pil toplama kutusuna",
+      "Toprağa",
+      "Lavaboya"
+     ],
+     "d": 1,
+     "c": "Özel toplama."
+    },
+    {
+     "s": "Geri dönüşüm doğal kaynakların korunmasına katkı sağlar.",
+     "dy": true,
+     "c": "Ham madde ihtiyacı azalır."
+    },
+    {
+     "s": "Sıfır Atık anlayışında ilk adım hangisidir?",
+     "o": [
+      "Geri dönüştürmek",
+      "Azaltmak",
+      "Yakmak",
+      "Gömmek"
+     ],
+     "d": 1,
+     "c": "Önce tüketimi azaltmak."
+    },
+    {
+     "s": "Meyve kabukları geri dönüşüm kutusundaki plastik bölmesine atılmalıdır.",
+     "dy": false,
+     "c": "Organik atıktır; kompost yapılabilir."
+    },
+    {
+     "s": "Organik atıkların çürütülerek gübreye dönüştürülmesine ne denir?",
+     "d": [
+      "kompost",
+      "kompost yapma"
+     ],
+     "c": "Kompost."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Atık yönetimi ve sürdürülebilir yaşam",
+   "ciktilar": [
+    "FB.5.7.3 Yakın çevresinde atık yönetiminin uygulanabilirliğine ilişkin deneyimlerini yansıtabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Atık yönetimi",
+     "h": "<p>Atıkların <b>kaynağında ayrı toplanması</b>, taşınması, geri kazanılması ve uygun şekilde bertaraf edilmesine <b>atık yönetimi</b> denir.</p><table class='t'><tr><th>Kutu rengi (yaygın)</th><th>Atık</th></tr><tr><td>Mavi</td><td>Kâğıt-karton</td></tr><tr><td>Sarı</td><td>Plastik</td></tr><tr><td>Yeşil</td><td>Cam</td></tr><tr><td>Gri</td><td>Metal</td></tr><tr><td>Kahverengi</td><td>Organik atık</td></tr></table>"
+    },
+    {
+     "b": "Okulda ve evde yapılabilecekler",
+     "h": "<ul><li>Sınıfta ayrı atık kutuları kullanmak</li><li>Defterlerin boş sayfalarını değerlendirmek, kâğıdın iki yüzünü kullanmak</li><li>Bez çanta ve matara kullanmak</li><li>Suyu ve elektriği tasarruflu kullanmak</li><li>Eşyaları onarıp yeniden kullanmak, ihtiyaç fazlasını bağışlamak</li></ul><p><b>Sürdürülebilir yaşam</b>: Bugünün ihtiyaçlarını, gelecek nesillerin ihtiyaçlarını tehlikeye atmadan karşılamaktır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir okulda haftada 50 kg kâğıt atık çıkıyor ve hepsi çöpe gidiyor. Bir atık yönetimi planı öneriniz.",
+     "adim": [
+      "Sınıflara mavi kâğıt kutusu koymak",
+      "Kâğıdın iki yüzünü kullanmak",
+      "Toplanan kâğıdı belediyeye teslim etmek",
+      "Öğrencileri bilgilendirmek"
+     ],
+     "cevap": "Ayrı toplama kutuları, iki yüz kullanım, belediyeye teslim ve bilgilendirme."
+    },
+    {
+     "s": "Plastik poşet yerine bez çanta kullanmak hangi Sıfır Atık adımına örnektir?",
+     "adim": [
+      "Plastik atık hiç oluşmuyor",
+      "Tüketim azaltılıyor ve çanta yeniden kullanılıyor"
+     ],
+     "cevap": "Azaltma ve yeniden kullanma"
+    }
+   ],
+   "test": [
+    {
+     "s": "Kâğıt atıklar genellikle hangi renkli kutuya atılır?",
+     "o": [
+      "Mavi",
+      "Yeşil",
+      "Sarı",
+      "Kahverengi"
+     ],
+     "d": 0,
+     "c": "Mavi kutu."
+    },
+    {
+     "s": "Cam atıklar genellikle hangi renkli kutuya atılır?",
+     "o": [
+      "Mavi",
+      "Yeşil",
+      "Sarı",
+      "Gri"
+     ],
+     "d": 1,
+     "c": "Yeşil kutu."
+    },
+    {
+     "s": "Atıkların kaynağında ayrı toplanması geri dönüşümü kolaylaştırır.",
+     "dy": true,
+     "c": "Karışık atık ayrıştırmayı zorlaştırır."
+    },
+    {
+     "s": "Hangisi sürdürülebilir yaşama uygun bir davranıştır?",
+     "o": [
+      "Tek kullanımlık plastik bardak kullanmak",
+      "Matara kullanmak",
+      "Musluğu açık bırakmak",
+      "Yarım sayfa kullanılmış defteri atmak"
+     ],
+     "d": 1,
+     "c": "Yeniden kullanılabilir."
+    },
+    {
+     "s": "Sürdürülebilir yaşam yalnızca bugünün ihtiyaçlarını düşünmektir.",
+     "dy": false,
+     "c": "Gelecek nesilleri de düşünür."
+    },
+    {
+     "s": "Atıkların ayrı toplanıp geri kazanılması ve uygun şekilde yok edilmesi sürecine ne denir?",
+     "d": [
+      "atık yönetimi",
+      "atik yonetimi"
+     ],
+     "c": "Atık yönetimi."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir ailenin haftalık çöpü: 3 kg organik, 2 kg plastik, 1 kg kâğıt, 1 kg cam. Atıkların yüzde kaçı geri dönüştürülebilir ya da kompost yapılabilir?",
+   "adim": [
+    "Toplam 7 kg",
+    "Hepsi değerlendirilebilir türde",
+    "7 ÷ 7"
+   ],
+   "cevap": "%100 (hepsi değerlendirilebilir)"
+  },
+  {
+   "s": "Alüminyum içecek kutusunun geri dönüştürülmesinin iki faydasını yazınız.",
+   "adim": [
+    "Maden çıkarma ihtiyacı azalır → kaynak korunur",
+    "Yeniden üretim çok daha az enerji harcar"
+   ],
+   "cevap": "Doğal kaynak ve enerji tasarrufu"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi geri dönüştürülemez ya da özel toplanması gereken atıktır?",
+   "o": [
+    "Konserve kutusu",
+    "Pet şişe",
+    "Atık pil",
+    "Karton kutu"
+   ],
+   "d": 2,
+   "c": "Özel toplanmalıdır."
+  },
+  {
+   "s": "Geri dönüşümün faydalarından biri olmayan hangisidir?",
+   "o": [
+    "Enerji tasarrufu",
+    "Doğal kaynakların korunması",
+    "Çöp miktarının artması",
+    "Çevre kirliliğinin azalması"
+   ],
+   "d": 2,
+   "c": "Çöp azalır."
+  },
+  {
+   "s": "Sıfır Atık adımlarının doğru sırası hangisidir?",
+   "o": [
+    "Geri dönüştür → azalt → yeniden kullan",
+    "Azalt → yeniden kullan → geri dönüştür",
+    "Yeniden kullan → geri dönüştür → azalt",
+    "Azalt → geri dönüştür → yeniden kullan"
+   ],
+   "d": 1,
+   "c": "Önce azalt."
+  },
+  {
+   "s": "Plastik atıklar genellikle hangi renkli kutuya atılır?",
+   "o": [
+    "Mavi",
+    "Yeşil",
+    "Sarı",
+    "Kahverengi"
+   ],
+   "d": 2,
+   "c": "Sarı kutu."
+  },
+  {
+   "s": "Organik atıklar kompost yapılarak gübreye dönüştürülebilir.",
+   "dy": true,
+   "c": "Bahçede kullanılabilir."
+  },
+  {
+   "s": "İlaç atıkları lavaboya dökülebilir.",
+   "dy": false,
+   "c": "Suyu kirletir; eczanelerdeki toplama kutularına verilmelidir."
+  },
+  {
+   "s": "Hangisi yeniden kullanmaya örnektir?",
+   "o": [
+    "Kavanozu kalemlik yapmak",
+    "Şişeyi çöpe atmak",
+    "Kâğıdı yakmak",
+    "Poşet satın almak"
+   ],
+   "d": 0,
+   "c": "Eşya yeni bir amaçla kullanılır."
+  },
+  {
+   "s": "Kâğıt geri dönüşümü öncelikle hangi doğal kaynağı korur?",
+   "o": [
+    "Ağaçlar",
+    "Petrol",
+    "Kum",
+    "Demir"
+   ],
+   "d": 0,
+   "c": "Kâğıt ağaçtan üretilir."
+  },
+  {
+   "s": "Bugünün ihtiyaçlarını gelecek nesillerin ihtiyaçlarını tehlikeye atmadan karşılayan yaşam anlayışına ne denir?",
+   "d": [
+    "sürdürülebilir yaşam",
+    "surdurulebilir yasam",
+    "sürdürülebilirlik"
+   ],
+   "c": "Sürdürülebilir yaşam."
+  },
+  {
+   "s": "Meyve ve sebze kabukları gibi atıklara ne ad verilir?",
+   "d": [
+    "organik atık",
+    "organik"
+   ],
+   "c": "Organik atık."
+  }
+ ]
+}

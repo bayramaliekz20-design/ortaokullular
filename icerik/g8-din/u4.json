@@ -1,0 +1,324 @@
+{
+ "no": 4,
+ "ad": "Hz. Muhammed'in Örnekliği",
+ "saat": 7,
+ "ciktilar": [
+  "DKAB.8.4.1",
+  "DKAB.8.4.2",
+  "DKAB.8.4.3",
+  "DKAB.8.4.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Hz. Muhammed (s.a.v.): Allah'ın kulu ve elçisi; güvenilirliği ve merhameti",
+   "ciktilar": [
+    "DKAB.8.4.1 Hz. Muhammed'in örnek kişiliğini fark eder",
+    "DKAB.8.4.2 Hz. Muhammed'in güvenilirliğine ve merhametine örnekler verir"
+   ],
+   "anlatim": [
+    {
+     "b": "En güzel örnek",
+     "h": "<p>Kur'an'da şöyle buyrulur: \"Andolsun, Allah'ın Resulünde sizin için <b>güzel bir örnek</b> vardır.\" (Ahzâb, 21). Hz. Muhammed (s.a.v.) hem Allah'ın <b>kulu</b> hem de <b>elçisidir</b>. O da diğer insanlar gibi yer, içer, uyur, hastalanırdı; ancak kendisine vahiy gelmesi yönüyle diğer insanlardan ayrılırdı.</p>"
+    },
+    {
+     "b": "Güvenilirliği",
+     "h": "<ul><li>Peygamberlikten önce bile <b>Muhammedü'l-Emin</b> (güvenilir Muhammed) olarak anılırdı.</li><li>Kâbe onarılırken <b>Hacerü'l-Esved</b>'i yerine koyma konusunda çıkan anlaşmazlığı herkesi memnun edecek şekilde çözdü: taşı bir örtünün üzerine koydu, her kabileden birine örtünün ucundan tutturdu.</li><li>Hicret ederken, kendisine düşman olan müşriklerin bile emanetlerini sahiplerine vermesi için Hz. Ali'yi görevlendirdi.</li></ul>"
+    },
+    {
+     "b": "Merhameti",
+     "h": "<ul><li>Kendisini taşlayan <b>Taif</b> halkına beddua etmedi, onlar için hidayet diledi.</li><li>Çocukları sever, onlara selam verirdi.</li><li>Hayvanlara bile merhametli davranılmasını isterdi.</li><li>\"<i>Merhamet etmeyene merhamet olunmaz.</i>\" (Hadis)</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hz. Muhammed'e peygamberlikten önce verilen lakap nedir ve neyi gösterir?",
+     "adim": [
+      "Lakap: Muhammedü'l-Emin",
+      "Emin = güvenilir"
+     ],
+     "cevap": "Muhammedü'l-Emin; güvenilir bir kişi olduğunu gösterir."
+    },
+    {
+     "s": "Hacerü'l-Esved olayı Hz. Muhammed'in hangi özelliğini öne çıkarır?",
+     "adim": [
+      "Kabileler arası kavga çıkabilecekti",
+      "Herkesi memnun eden adil bir çözüm buldu"
+     ],
+     "cevap": "Adaletini, güvenilirliğini ve barışçılığını."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Allah'ın Resulünde sizin için güzel bir örnek vardır.\" ayeti hangi suredendir?",
+     "o": [
+      "Ahzâb",
+      "Asr",
+      "Mâûn",
+      "Fatiha"
+     ],
+     "d": 0,
+     "c": "Ahzâb suresi 21. ayet."
+    },
+    {
+     "s": "Hz. Muhammed'in, kendisini taşlayan halka beddua etmediği şehir hangisidir?",
+     "o": [
+      "Taif",
+      "Medine",
+      "Kudüs",
+      "Şam"
+     ],
+     "d": 0,
+     "c": "Taif halkı."
+    },
+    {
+     "s": "Hicret sırasında emanetleri sahiplerine vermekle görevlendirilen kimdir?",
+     "o": [
+      "Hz. Ali",
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Hz. Osman"
+     ],
+     "d": 0,
+     "c": "Hz. Ali görevlendirildi."
+    },
+    {
+     "s": "Hz. Muhammed peygamber olduğu için yemek yemez, uyumazdı.",
+     "dy": false,
+     "c": "O da bir insandı; yer, içer, uyurdu."
+    },
+    {
+     "s": "\"Merhamet etmeyene merhamet olunmaz.\" sözü hangi değeri öne çıkarır?",
+     "o": [
+      "Merhamet",
+      "Cesaret",
+      "Cömertlik",
+      "Temizlik"
+     ],
+     "d": 0,
+     "c": "Merhamet."
+    },
+    {
+     "s": "\"Muhammedü'l-Emin\" lakabındaki \"Emin\" kelimesinin anlamı nedir?",
+     "d": [
+      "güvenilir",
+      "guvenilir"
+     ],
+     "c": "Emin = güvenilir."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Adaleti, istişareye önemi ve Kâfirûn suresi",
+   "ciktilar": [
+    "DKAB.8.4.3 Hz. Muhammed'in adaletine ve istişareye verdiği öneme örnekler verir",
+    "DKAB.8.4.4 Kâfirûn suresini okur, anlamını yorumlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Adalet ve hakkaniyet",
+     "h": "<ul><li>Peygamberlikten önce haksızlığa uğrayanları korumak için kurulan <b>Hilfü'l-Fudûl</b> (Erdemliler Topluluğu) cemiyetinde yer aldı.</li><li>Zengin-yoksul, güçlü-zayıf ayrımı yapmadan herkese eşit davrandı.</li><li>\"Kızım Fatıma bile hırsızlık yapsa cezasını verirdim\" diyerek adaletin herkese eşit uygulanması gerektiğini vurguladı.</li></ul>"
+    },
+    {
+     "b": "İstişare (danışma)",
+     "h": "<p>Hz. Muhammed önemli kararları arkadaşlarına danışarak alırdı.</p><ul><li><b>Uhud</b> Savaşı öncesinde savaşın şehir dışında mı içinde mi yapılacağını danıştı; çoğunluğun görüşüne uydu.</li><li><b>Hendek</b> Savaşı'nda <b>Selman-ı Farisi</b>'nin önerisiyle Medine'nin çevresine hendek kazıldı.</li></ul><p>Kur'an: \"…İş hakkında onlarla <b>istişare</b> et…\" (Âl-i İmrân, 159)</p>"
+    },
+    {
+     "b": "Kâfirûn suresi (109. sure, 6 ayet)",
+     "h": "<p>Anlamı: \"De ki: Ey kâfirler! Ben sizin tapmakta olduklarınıza tapmam. Siz de benim ibadet ettiğime ibadet edecek değilsiniz… <b>Sizin dininiz size, benim dinim bana.</b>\"</p><p>Ana fikir: İnançta taviz verilmez; aynı zamanda din ve vicdan özgürlüğüne saygı gösterilir, kimse inancından dolayı zorlanmaz.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hendek Savaşı'nda hendek kazma fikri kime aittir ve bu olay hangi ilkeyi gösterir?",
+     "adim": [
+      "Öneriyi yapan: Selman-ı Farisi",
+      "Peygamberimiz öneriyi dinleyip uyguladı"
+     ],
+     "cevap": "Selman-ı Farisi; istişare ilkesini gösterir."
+    },
+    {
+     "s": "\"Sizin dininiz size, benim dinim bana.\" ayeti hangi surededir ve ne anlatır?",
+     "adim": [
+      "Kâfirûn suresinin son ayeti",
+      "İnançta zorlama olmadığını anlatır"
+     ],
+     "cevap": "Kâfirûn suresi; din ve vicdan özgürlüğünü anlatır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Haksızlığa uğrayanları korumak için kurulan ve Hz. Muhammed'in de katıldığı topluluk hangisidir?",
+     "o": [
+      "Hilfü'l-Fudûl",
+      "Ensar",
+      "Muhacir",
+      "Ehl-i Suffe"
+     ],
+     "d": 0,
+     "c": "Erdemliler Topluluğu."
+    },
+    {
+     "s": "Hendek kazılması önerisi kime aittir?",
+     "o": [
+      "Selman-ı Farisi",
+      "Hz. Hamza",
+      "Hz. Bilal",
+      "Hz. Ömer"
+     ],
+     "d": 0,
+     "c": "Selman-ı Farisi."
+    },
+    {
+     "s": "Kâfirûn suresinin ana fikri hangisidir?",
+     "o": [
+      "Din ve vicdan özgürlüğü",
+      "Zekâtın önemi",
+      "Ahiret günü",
+      "Peygamber kıssaları"
+     ],
+     "d": 0,
+     "c": "\"Sizin dininiz size, benim dinim bana.\""
+    },
+    {
+     "s": "Hz. Muhammed Uhud Savaşı öncesinde arkadaşlarıyla istişare etmiştir.",
+     "dy": true,
+     "c": "Çoğunluğun görüşüne uydu."
+    },
+    {
+     "s": "İstişare ne demektir?",
+     "o": [
+      "Danışarak karar vermek",
+      "Tek başına karar vermek",
+      "Yardım etmek",
+      "Oruç tutmak"
+     ],
+     "d": 0,
+     "c": "İstişare = danışma."
+    },
+    {
+     "s": "Kâfirûn suresi kaç ayettir? (rakamla)",
+     "d": [
+      "6"
+     ],
+     "c": "6 ayet."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Sınıf başkanı Elif, sınıf gezisinin yerine kendisi karar vermek yerine arkadaşlarının fikrini alıyor. Bu davranış Peygamberimizin hangi örnekliğine uygundur?",
+   "adim": [
+    "Fikir almak = danışmak",
+    "Peygamberimiz Uhud ve Hendek'te danıştı"
+   ],
+   "cevap": "İstişare (danışma) örnekliğine."
+  },
+  {
+   "s": "Hz. Muhammed'in güvenilirliğini gösteren iki olay yazınız.",
+   "adim": [
+    "Peygamberlikten önce \"Muhammedü'l-Emin\" denmesi",
+    "Hicrette düşmanlarının emanetlerini iade ettirmesi"
+   ],
+   "cevap": "Muhammedü'l-Emin lakabı; hicrette emanetleri iade ettirmesi."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hz. Muhammed'in Hacerü'l-Esved olayında gösterdiği tutum hangisidir?",
+   "o": [
+    "Anlaşmazlığı adil ve barışçı bir yolla çözmek",
+    "Taşı tek başına yerleştirmek",
+    "Kabileleri cezalandırmak",
+    "Olayı ertelemek"
+   ],
+   "d": 0,
+   "c": "Herkesi memnun eden bir çözüm buldu."
+  },
+  {
+   "s": "Hangisi Peygamberimizin <b>merhametine</b> örnektir?",
+   "o": [
+    "Taif halkına beddua etmemesi",
+    "Hendek kazdırması",
+    "Hilfü'l-Fudûl'e katılması",
+    "Ticaret yapması"
+   ],
+   "d": 0,
+   "c": "Kendisini taşlayanlara bile beddua etmedi."
+  },
+  {
+   "s": "\"İş hakkında onlarla istişare et.\" ayeti hangi surededir?",
+   "o": [
+    "Âl-i İmrân",
+    "Bakara",
+    "Tevbe",
+    "Asr"
+   ],
+   "d": 0,
+   "c": "Âl-i İmrân 159."
+  },
+  {
+   "s": "Hz. Muhammed adaleti uygularken yakınlarına ayrıcalık tanımıştır.",
+   "dy": false,
+   "c": "\"Kızım Fatıma bile hırsızlık yapsa…\" sözü bunun tersini gösterir."
+  },
+  {
+   "s": "Kâfirûn suresi Kur'an'ın kaçıncı suresidir?",
+   "o": [
+    "103",
+    "107",
+    "109",
+    "112"
+   ],
+   "d": 2,
+   "c": "Kâfirûn 109. suredir."
+  },
+  {
+   "s": "\"Hz. Muhammed hem Allah'ın kulu hem de elçisidir.\" Bu ifade neyi vurgular?",
+   "o": [
+    "Onun bir insan olduğunu ve vahiy aldığını",
+    "Onun melek olduğunu",
+    "Onun ölümsüz olduğunu",
+    "Onun hiç hata yapmadığını"
+   ],
+   "d": 0,
+   "c": "İnsan ve peygamber yönü."
+  },
+  {
+   "s": "Hangisi istişarenin faydalarından biri <b>değildir</b>?",
+   "o": [
+    "Doğru karara ulaşmayı kolaylaştırır",
+    "Sorumluluğu paylaştırır",
+    "Bencilliği artırır",
+    "Birlik duygusunu güçlendirir"
+   ],
+   "d": 2,
+   "c": "İstişare bencilliği azaltır."
+  },
+  {
+   "s": "Peygamberimizin çocuklara selam vermesi hangi özelliğini gösterir?",
+   "o": [
+    "Sevgi ve merhameti",
+    "Ticaretteki başarısını",
+    "Savaş stratejisini",
+    "Hitabetini"
+   ],
+   "d": 0,
+   "c": "Çocuklara sevgi ve merhamet."
+  },
+  {
+   "s": "Peygamberimizin \"güzel örnek\" olduğunu bildiren ayet Ahzâb suresinin kaçıncı ayetidir? (rakamla)",
+   "d": [
+    "21"
+   ],
+   "c": "Ahzâb 21."
+  },
+  {
+   "s": "Kâfirûn suresinde inanç konusunda zorlama yapılmaması gerektiği vurgulanır.",
+   "dy": true,
+   "c": "Din ve vicdan özgürlüğü."
+  }
+ ]
+}

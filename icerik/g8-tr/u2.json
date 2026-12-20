@@ -1,0 +1,362 @@
+{
+ "no": 2,
+ "ad": "Millî Mücadele ve Atatürk",
+ "saat": 20,
+ "ciktilar": [
+  "T.8.3.5",
+  "T.8.3.7",
+  "T.8.3.14"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Sözcükte anlam ve söz sanatları",
+   "ciktilar": [
+    "T.8.3.5 Bağlamdan yararlanarak bilmediği kelime ve kelime gruplarının anlamını tahmin eder",
+    "T.8.3.7 Metindeki söz sanatlarını tespit eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Gerçek, mecaz, terim anlam",
+     "h": "<ul><li><b>Gerçek anlam:</b> Kelimenin akla gelen ilk anlamı. <i>Keskin bıçak</i></li><li><b>Yan anlam:</b> Gerçek anlamla ilgisi koparılmadan kazanılan anlam. <i>Masanın ayağı</i></li><li><b>Mecaz anlam:</b> Gerçek anlamdan tamamen uzaklaşma. <i>Keskin zekâ</i>, <i>soğuk insan</i></li><li><b>Terim anlam:</b> Bir bilim, sanat ya da meslek dalına özgü anlam. <i>Açı</i> (matematik), <i>perde</i> (tiyatro)</li></ul><p>Bilinmeyen kelimenin anlamı cümledeki ipuçlarından (<b>bağlam</b>) tahmin edilir.</p>"
+    },
+    {
+     "b": "Söz sanatları",
+     "h": "<table class='t'><tr><th>Sanat</th><th>Tanım</th><th>Örnek</th></tr><tr><td><b>Benzetme (teşbih)</b></td><td>Bir varlığı, bir yönden daha güçlü olan başka bir varlığa benzetme</td><td>Aslan gibi asker</td></tr><tr><td><b>Kişileştirme (teşhis)</b></td><td>İnsan dışındaki varlıklara insan özelliği verme</td><td>Rüzgâr ağaçlarla fısıldaşıyordu.</td></tr><tr><td><b>Konuşturma (intak)</b></td><td>İnsan dışındaki varlıkları konuşturma</td><td>Dağ dedi ki: \"Ben buradayım.\"</td></tr><tr><td><b>Karşıtlık (tezat)</b></td><td>Zıt kavramları bir arada kullanma</td><td>Ağlarım hatıra geldikçe güldüğüm günler</td></tr></table><div class='box warn'><b>Dikkat</b>Konuşturma varsa kişileştirme de vardır; ama kişileştirmenin olduğu her yerde konuşturma olmaz.</div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Bu haberden sonra yüzü kireç gibi oldu.\" cümlesinde hangi söz sanatı vardır?",
+     "adim": [
+      "Yüz, rengi bakımından kirece benzetiliyor",
+      "\"gibi\" benzetme edatı"
+     ],
+     "cevap": "Benzetme (teşbih)"
+    },
+    {
+     "s": "\"Ağır sözler onu çok kırdı.\" cümlesindeki \"ağır\" ve \"kırmak\" kelimeleri hangi anlamdadır?",
+     "adim": [
+      "Söz tartılamaz: ağır → mecaz",
+      "Kalp/gönül kırılması fiziksel değil → mecaz"
+     ],
+     "cevap": "İkisi de mecaz anlamda"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede altı çizili kelime mecaz anlamdadır? (\"tatlı\")",
+     "o": [
+      "Tatlı bir dil kullandı.",
+      "Tatlı yemeyi severim.",
+      "Bu üzüm çok tatlı.",
+      "Tatlıyı fırına koydu."
+     ],
+     "d": 0,
+     "c": "Dil tatlı olmaz, mecaz."
+    },
+    {
+     "s": "\"Güneş, yorgun gözlerini dağların ardına kapattı.\" cümlesinde hangi söz sanatı vardır?",
+     "o": [
+      "Benzetme",
+      "Kişileştirme",
+      "Konuşturma",
+      "Karşıtlık"
+     ],
+     "d": 1,
+     "c": "Güneşe göz ve yorgunluk verilmiş."
+    },
+    {
+     "s": "\"Üçgenin iç açıları toplamı 180°'dir.\" cümlesinde \"açı\" terim anlamlıdır.",
+     "dy": true,
+     "c": "Matematik terimi."
+    },
+    {
+     "s": "\"Gülerek ağladı, ağlayarak güldü.\" ifadesinde hangi söz sanatı ağır basar?",
+     "o": [
+      "Karşıtlık",
+      "Konuşturma",
+      "Benzetme",
+      "Kişileştirme"
+     ],
+     "d": 0,
+     "c": "Zıt kavramlar."
+    },
+    {
+     "s": "\"Masanın ayağı kırılmış.\" cümlesindeki \"ayak\" hangi anlamdadır?",
+     "o": [
+      "Gerçek",
+      "Yan anlam",
+      "Terim",
+      "Mecaz"
+     ],
+     "d": 1,
+     "c": "Ayak işlevinden kazanılmış."
+    },
+    {
+     "s": "Konuşturma sanatının olduğu her cümlede kişileştirme de vardır.",
+     "dy": true,
+     "c": "Konuşmak insana özgü."
+    },
+    {
+     "s": "\"Ordumuz sel gibi aktı.\" cümlesinde hangi söz sanatı vardır?",
+     "o": [
+      "Benzetme",
+      "Konuşturma",
+      "Karşıtlık",
+      "Terim"
+     ],
+     "d": 0,
+     "c": "Ordu sele benzetilmiş."
+    },
+    {
+     "s": "\"Ağaç, kesilmeden önce oduncuya 'Beni neden kesiyorsun?' diye sordu.\" cümlesinde hangi sanat vardır?",
+     "o": [
+      "Konuşturma",
+      "Benzetme",
+      "Karşıtlık",
+      "Hiçbiri"
+     ],
+     "d": 0,
+     "c": "Ağaç konuşuyor."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Cümlenin ögeleri",
+   "ciktilar": [
+    "T.8.3.14 Metinle ilgili soruları cevaplar (dil bilgisi: cümlenin ögeleri)"
+   ],
+   "anlatim": [
+    {
+     "b": "Temel ögeler",
+     "h": "<p>Cümle ögeleri bulunurken <b>önce yüklem</b> bulunur, diğer ögeler yükleme soru sorularak belirlenir.</p><ul><li><b>Yüklem:</b> İş, oluş, hareket ya da yargı bildiren temel öge. Genellikle sondadır.</li><li><b>Özne:</b> İşi yapan ya da yargının ilgili olduğu varlık. \"Kim? / Ne?\" Yükleme \"-an, -en\" eki getirilerek sorulur: <i>Gelen kim?</i></li></ul><p><b>Gizli özne:</b> Yüklemin kişi ekinden anlaşılır. <i>Okula erken geldim.</i> → (Ben)</p>"
+    },
+    {
+     "b": "Yardımcı ögeler",
+     "h": "<table class='t'><tr><th>Öge</th><th>Soru</th><th>Örnek</th></tr><tr><td>Belirtili nesne</td><td>Neyi? Kimi?</td><td><b>Kitabı</b> okudum.</td></tr><tr><td>Belirtisiz nesne</td><td>Ne?</td><td><b>Kitap</b> okudum.</td></tr><tr><td>Dolaylı tümleç (yer tamlayıcısı)</td><td>Nereye? Nerede? Nereden? Kime? Kimde? Kimden?</td><td><b>Okula</b> gitti.</td></tr><tr><td>Zarf tümleci</td><td>Ne zaman? Nasıl? Niçin? Ne kadar?</td><td><b>Dün akşam</b> geldi.</td></tr></table><div class='box key'><b>İpucu</b>Edat tümleci (ile, için, gibi…) 8. sınıfta zarf tümleci olarak kabul edilir. Ara söz ve cümle dışı unsurlar öge sayılmaz.</div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Atatürk, 19 Mayıs 1919'da Samsun'a ayak bastı.\" cümlesini ögelerine ayırınız.",
+     "adim": [
+      "Yüklem: ayak bastı",
+      "Kim ayak bastı? Atatürk → özne",
+      "Ne zaman? 19 Mayıs 1919'da → zarf tümleci",
+      "Nereye? Samsun'a → dolaylı tümleç"
+     ],
+     "cevap": "Özne + zarf tümleci + dolaylı tümleç + yüklem"
+    },
+    {
+     "s": "\"Kardeşime yeni bir kitap aldım.\" cümlesinde nesne belirtili mi, belirtisiz mi?",
+     "adim": [
+      "Yüklem: aldım",
+      "Ne aldım? yeni bir kitap → \"-ı\" eki yok",
+      "Kime? Kardeşime → dolaylı tümleç"
+     ],
+     "cevap": "Belirtisiz nesne"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Askerler cephede günlerce savaştı.\" cümlesinin ögeleri hangisidir?",
+     "o": [
+      "Özne, dolaylı tümleç, zarf tümleci, yüklem",
+      "Özne, nesne, zarf tümleci, yüklem",
+      "Nesne, dolaylı tümleç, zarf tümleci, yüklem",
+      "Özne, zarf tümleci, zarf tümleci, yüklem"
+     ],
+     "d": 0,
+     "c": "Kim? Nerede? Ne kadar?"
+    },
+    {
+     "s": "\"Bu sabah çok erken uyandım.\" cümlesinde özne nasıldır?",
+     "o": [
+      "Gizli özne (ben)",
+      "Sabah",
+      "Çok erken",
+      "Özne yoktur"
+     ],
+     "d": 0,
+     "c": "Kişi ekinden."
+    },
+    {
+     "s": "\"Mektubu dikkatlice okudu.\" cümlesinde belirtili nesne vardır.",
+     "dy": true,
+     "c": "Neyi? Mektubu."
+    },
+    {
+     "s": "\"Arkadaşımdan bir kalem istedim.\" cümlesinde \"arkadaşımdan\" hangi ögedir?",
+     "o": [
+      "Özne",
+      "Belirtili nesne",
+      "Dolaylı tümleç",
+      "Zarf tümleci"
+     ],
+     "d": 2,
+     "c": "Kimden?"
+    },
+    {
+     "s": "\"Yarın sabah toplantıya katılacağız.\" cümlesinde zarf tümleci hangisidir?",
+     "o": [
+      "Yarın sabah",
+      "toplantıya",
+      "katılacağız",
+      "Yoktur"
+     ],
+     "d": 0,
+     "c": "Ne zaman?"
+    },
+    {
+     "s": "Cümle ögeleri bulunurken önce özne bulunur.",
+     "dy": false,
+     "c": "Önce yüklem."
+    },
+    {
+     "s": "\"Çocuklar bahçede neşeyle oynuyor.\" cümlesinde kaç öge vardır?",
+     "d": [
+      "4"
+     ],
+     "num": true,
+     "c": "Özne, dolaylı tümleç, zarf tümleci, yüklem."
+    },
+    {
+     "s": "\"Sınavdan önce kitap okudum.\" cümlesinde \"kitap\" hangi ögedir?",
+     "o": [
+      "Belirtisiz nesne",
+      "Özne",
+      "Dolaylı tümleç",
+      "Zarf tümleci"
+     ],
+     "d": 0,
+     "c": "Ne okudum? Kitap (eksiz)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Mehmetçik, düşmanın üzerine bir yıldırım gibi atıldı.\" cümlesinde hangi söz sanatı vardır ve cümlenin ögeleri nelerdir?",
+   "adim": [
+    "Mehmetçik hız ve güç bakımından yıldırıma benzetilmiş → benzetme",
+    "Yüklem: atıldı; Kim? Mehmetçik → özne",
+    "Nereye? düşmanın üzerine → dolaylı tümleç; Nasıl? bir yıldırım gibi → zarf tümleci"
+   ],
+   "cevap": "Benzetme; özne + dolaylı tümleç + zarf tümleci + yüklem"
+  },
+  {
+   "s": "\"Soğuk bir bakışla karşıladı bizi.\" cümlesinde yüklem sonda mıdır? Ögeleri bulunuz.",
+   "adim": [
+    "Devrik cümle: yüklem \"karşıladı\"",
+    "Kimi? bizi → belirtili nesne",
+    "Nasıl? soğuk bir bakışla → zarf tümleci",
+    "Özne gizli: (o)"
+   ],
+   "cevap": "Yüklem sonda değil (devrik); zarf tümleci + yüklem + belirtili nesne, özne gizli"
+  },
+  {
+   "s": "\"Toprak, üzerine düşen tohuma 'Sana yuva olacağım.' dedi.\" cümlesindeki söz sanatlarını belirleyiniz.",
+   "adim": [
+    "Toprak konuşuyor → konuşturma",
+    "Konuşturmanın olduğu yerde kişileştirme de vardır"
+   ],
+   "cevap": "Konuşturma ve kişileştirme"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Soğuk\" kelimesi hangi cümlede mecaz anlamdadır?",
+   "o": [
+    "Soğuk su içti.",
+    "Hava çok soğuk.",
+    "Bize karşı çok soğuk davrandı.",
+    "Soğuk bir rüzgâr esti."
+   ],
+   "d": 2,
+   "c": "Davranış soğuk olmaz."
+  },
+  {
+   "s": "\"Rüzgâr pencereyi tıklatıp beni uyandırdı.\" cümlesinde hangi söz sanatı vardır?",
+   "o": [
+    "Kişileştirme",
+    "Benzetme",
+    "Karşıtlık",
+    "Konuşturma"
+   ],
+   "d": 0,
+   "c": "Rüzgâra insan davranışı."
+  },
+  {
+   "s": "\"Öğretmenimiz bize Kurtuluş Savaşı'nı anlattı.\" cümlesinde \"bize\" dolaylı tümleçtir.",
+   "dy": true,
+   "c": "Kime?"
+  },
+  {
+   "s": "\"Hızlı bir şekilde merdivenlerden indi.\" cümlesinde özne hangisidir?",
+   "o": [
+    "Gizli özne (o)",
+    "merdivenlerden",
+    "Hızlı",
+    "indi"
+   ],
+   "d": 0,
+   "c": "Kişi eki 3. tekil."
+  },
+  {
+   "s": "\"Bu kitabı herkes okumalı.\" cümlesinin ögeleri sırasıyla hangisidir?",
+   "o": [
+    "Belirtili nesne, özne, yüklem",
+    "Özne, nesne, yüklem",
+    "Dolaylı tümleç, özne, yüklem",
+    "Belirtisiz nesne, özne, yüklem"
+   ],
+   "d": 0,
+   "c": "Neyi? Kim?"
+  },
+  {
+   "s": "\"Sıcak bir yuvası vardı.\" cümlesinde \"sıcak\" mecaz anlamda kullanılmıştır.",
+   "dy": true,
+   "c": "Huzurlu, sevgi dolu."
+  },
+  {
+   "s": "Hangisinde terim anlamlı bir kelime vardır?",
+   "o": [
+    "Oyunun ikinci perdesi başladı.",
+    "Pencereye perde taktık.",
+    "Gözüne perde indi.",
+    "Perdeyi yıkadık."
+   ],
+   "d": 0,
+   "c": "Tiyatro terimi."
+  },
+  {
+   "s": "\"Güzel günler göreceğiz çocuklar.\" cümlesinde \"çocuklar\" hangi ögedir?",
+   "o": [
+    "Özne",
+    "Nesne",
+    "Hitap, öge değil",
+    "Dolaylı tümleç"
+   ],
+   "d": 2,
+   "c": "Seslenme, cümle dışı unsur."
+  },
+  {
+   "s": "\"Kalbim taş gibi sertleşmişti.\" cümlesinde benzetme vardır.",
+   "dy": true,
+   "c": "Kalp taşa benzetilmiş."
+  },
+  {
+   "s": "\"Akşamları parkta yürüyüş yaparım.\" cümlesinde dolaylı tümleç hangisidir?",
+   "o": [
+    "Akşamları",
+    "parkta",
+    "yürüyüş",
+    "yaparım"
+   ],
+   "d": 1,
+   "c": "Nerede?"
+  }
+ ]
+}

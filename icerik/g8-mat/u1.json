@@ -1,0 +1,78 @@
+{
+  "no": 1,
+  "ad": "Çarpanlar ve Katlar",
+  "saat": 12,
+  "ciktilar": ["M.8.1.1.1", "M.8.1.1.2", "M.8.1.1.3"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Çarpanlar ve asal çarpanlara ayırma",
+      "ciktilar": ["M.8.1.1.1 Pozitif tam sayıların çarpanlarını bulur, çarpanları üslü ifadelerin çarpımı şeklinde yazar"],
+      "anlatim": [
+        {"b": "Çarpan ve kat", "h": "<p>a ve b pozitif tam sayılar olmak üzere a × b = c ise <b>a ve b, c'nin çarpanlarıdır</b>; c de a'nın ve b'nin <b>katıdır</b>.</p><p>24'ün çarpanlarını bulmak için çarpımı 24 olan sayı çiftlerini yazarız:</p><div class='scroll'><table class='t'><tr><td>1 × 24</td><td>2 × 12</td><td>3 × 8</td><td>4 × 6</td></tr></table></div><p>24'ün çarpanları: <b>1, 2, 3, 4, 6, 8, 12, 24</b> (8 tane). Çiftleri, sayının kareköküne yaklaşınca aramayı bırakırız.</p><div class='box key'><b>Bilgi</b>1 her sayının çarpanıdır. Her sayı kendisinin çarpanıdır. Bir sayının katları sonsuz tanedir, çarpanları ise sınırlıdır.</div>"},
+        {"b": "Asal sayılar ve asal çarpanlar", "h": "<p>1'den ve kendisinden başka çarpanı olmayan, 1'den büyük doğal sayılara <b>asal sayı</b> denir: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, …</p><ul><li>2 tek çift asal sayıdır.</li><li>1 asal sayı değildir.</li></ul><p>Bir sayının asal olan çarpanlarına <b>asal çarpanları</b> denir. Bölen listesi ya da çarpan ağacıyla bulunur:</p><div class='fig'><svg viewBox='0 0 260 190' width='260'><g font-family='Lexend' font-size='16' fill='currentColor' text-anchor='middle'><text x='130' y='22'>72</text><text x='80' y='72' fill='var(--c)'>2</text><text x='180' y='72'>36</text><text x='140' y='122' fill='var(--c)'>2</text><text x='220' y='122'>18</text><text x='180' y='172' fill='var(--c)'>2</text><text x='250' y='172' fill='var(--c)'>9 = 3·3</text></g><g stroke='currentColor' stroke-width='1.5'><path d='M124 28 L86 56 M136 28 L174 56 M174 78 L146 106 M186 78 L214 106 M214 128 L186 156 M226 128 L240 156'/></g></svg></div><p>72 = 2 × 2 × 2 × 3 × 3 = <b>2³ × 3²</b>. Asal çarpanları: 2 ve 3.</p>"},
+        {"b": "Çarpan sayısını bulmanın kısa yolu", "h": "<p>Sayı asal çarpanlarına üslü biçimde ayrılır, her üsse 1 eklenip çarpılır:</p><p>72 = 2³ × 3² → (3 + 1) × (2 + 1) = <b>12 çarpan</b>.</p><div class='box warn'><b>Dikkat</b>Soruda \"asal çarpan\" mı yoksa \"çarpan (bölen)\" mı sorulduğuna bak. 72'nin 2 asal çarpanı, 12 çarpanı vardır.</div>"}
+      ],
+      "ornekler": [
+        {"s": "180 sayısını asal çarpanlarının üslü ifadelerinin çarpımı şeklinde yazınız.", "adim": ["180 = 2 × 90 = 2 × 2 × 45", "45 = 3 × 3 × 5", "180 = 2 × 2 × 3 × 3 × 5"], "cevap": "2² × 3² × 5"},
+        {"s": "Alanı 36 m² olan, kenar uzunlukları metre cinsinden doğal sayı olan kaç farklı dikdörtgen çizilebilir?", "adim": ["Kenarların çarpımı 36 olmalı.", "Çiftler: 1×36, 2×18, 3×12, 4×9, 6×6", "Kenarların yer değiştirmesi aynı dikdörtgeni verir."], "cevap": "5"},
+        {"s": "2³ × 5 × 7 sayısının kaç farklı pozitif çarpanı vardır?", "adim": ["Üsler: 3, 1, 1", "(3 + 1) × (1 + 1) × (1 + 1) = 4 × 2 × 2"], "cevap": "16"}
+      ],
+      "test": [
+        {"s": "Aşağıdakilerden hangisi 48'in çarpanı değildir?", "o": ["6", "8", "12", "18"], "d": 3, "c": "48 ÷ 18 tam bölünmez."},
+        {"s": "60 sayısının asal çarpanlarına ayrılmış hâli hangisidir?", "o": ["2 × 3 × 10", "2² × 3 × 5", "4 × 15", "2 × 3² × 5"], "d": 1, "c": "60 = 4 × 15 = 2² × 3 × 5."},
+        {"s": "1 ile 30 arasında (1 ve 30 hariç) kaç asal sayı vardır?", "d": ["10"], "num": true, "c": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29: 10 tane."},
+        {"s": "2⁴ × 3 sayısının kaç pozitif çarpanı vardır?", "d": ["10"], "num": true, "c": "(4 + 1) × (1 + 1) = 10."},
+        {"s": "Hangisi asal sayıdır?", "o": ["51", "57", "61", "91"], "d": 2, "c": "51 = 3·17, 57 = 3·19, 91 = 7·13; 61 asaldır."},
+        {"s": "126 sayısının asal çarpanlarının toplamı kaçtır?", "d": ["12"], "num": true, "c": "126 = 2 × 3² × 7; asal çarpanlar 2, 3, 7 → 12."},
+        {"s": "Bir sayının asal çarpanlarına ayrılmış hâli 2 × 3² × 5'tir. Bu sayı kaçtır?", "d": ["90"], "num": true, "c": "2 × 9 × 5 = 90."},
+        {"s": "Her çift sayı asal değildir; ancak bir çift sayı asaldır.", "dy": true, "c": "Tek çift asal sayı 2'dir."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "EBOB, EKOK ve aralarında asal sayılar",
+      "ciktilar": ["M.8.1.1.2 EBOB ve EKOK'u hesaplar, ilgili problemleri çözer", "M.8.1.1.3 İki doğal sayının aralarında asal olup olmadığını belirler"],
+      "anlatim": [
+        {"b": "EBOB ve EKOK nedir?", "h": "<ul><li><b>EBOB (en büyük ortak bölen):</b> İki sayıyı da tam bölen en büyük sayı.</li><li><b>EKOK (en küçük ortak kat):</b> İki sayının da katı olan en küçük pozitif sayı.</li></ul><p><b>Bölme yöntemi</b> (12 ve 18):</p><div class='scroll'><table class='t'><tr><th>12</th><th>18</th><th>bölen</th></tr><tr><td>6</td><td>9</td><td>2 ✓</td></tr><tr><td>3</td><td>9</td><td>2</td></tr><tr><td>1</td><td>3</td><td>3 ✓</td></tr><tr><td>1</td><td>1</td><td>3</td></tr></table></div><p>İki sayıyı birlikte bölen (✓) bölenlerin çarpımı EBOB = 2 × 3 = <b>6</b>. Bütün bölenlerin çarpımı EKOK = 2 × 2 × 3 × 3 = <b>36</b>.</p><div class='box key'><b>Kural</b>İki sayının çarpımı = EBOB × EKOK. 12 × 18 = 216 = 6 × 36.</div>"},
+        {"b": "Problemde EBOB mu, EKOK mu?", "h": "<ul><li><b>EBOB:</b> Bir bütünü en büyük eş parçalara bölmek, en az sayıda eş parça/kutu/fidan, \"en büyük kare fayans\". Sonuç verilen sayılardan küçük ya da eşittir.</li><li><b>EKOK:</b> Tekrar eden olayların ilk kez birlikte gerçekleşmesi (zil, otobüs, nöbet), \"en küçük kare\" oluşturmak için yan yana dizme. Sonuç verilen sayılardan büyük ya da eşittir.</li></ul>"},
+        {"b": "Aralarında asal sayılar", "h": "<p>1'den başka ortak böleni olmayan, yani EBOB'u 1 olan iki sayıya <b>aralarında asal</b> denir. 8 ve 15 aralarında asaldır (ikisi de asal olmadığı hâlde).</p><ul><li>Ardışık iki doğal sayı her zaman aralarında asaldır.</li><li>Aralarında asal iki sayının EKOK'u çarpımlarına eşittir: EKOK(8, 15) = 120.</li></ul>"}
+      ],
+      "ornekler": [
+        {"s": "Boyutları 84 cm ve 60 cm olan dikdörtgen bir pano, hiç boşluk kalmadan birbirine eş en büyük kare kartlarla kaplanacaktır. Kaç kart gerekir?", "adim": ["En büyük kare kenarı: EBOB(84, 60)", "84 = 2² × 3 × 7, 60 = 2² × 3 × 5 → EBOB = 12", "Kart sayısı: (84 ÷ 12) × (60 ÷ 12) = 7 × 5"], "cevap": "35 kart"},
+        {"s": "Bir durağa A otobüsü 15 dakikada, B otobüsü 20 dakikada bir geliyor. İkisi saat 08.00'de birlikte durakta bulunduysa bir sonraki karşılaşmaları saat kaçta olur?", "adim": ["Birlikte tekrar: EKOK(15, 20)", "15 = 3 × 5, 20 = 2² × 5 → EKOK = 2² × 3 × 5 = 60", "08.00 + 60 dakika"], "cevap": "09.00"},
+        {"s": "EBOB'u 6, EKOK'u 72 olan iki sayıdan biri 18'dir. Diğer sayı kaçtır?", "adim": ["Çarpım = EBOB × EKOK = 6 × 72 = 432", "Diğer sayı = 432 ÷ 18"], "cevap": "24"}
+      ],
+      "test": [
+        {"s": "EBOB(24, 36) kaçtır?", "d": ["12"], "num": true, "c": "24 = 2³·3, 36 = 2²·3² → 2²·3 = 12."},
+        {"s": "EKOK(8, 12) kaçtır?", "d": ["24"], "num": true, "c": "2³·3 = 24."},
+        {"s": "Hangi sayı ikilisi aralarında asaldır?", "o": ["12 ve 18", "9 ve 21", "14 ve 25", "10 ve 35"], "d": 2, "c": "14 = 2·7, 25 = 5²; ortak bölen yalnızca 1."},
+        {"s": "45 ve 75 litrelik iki farklı zeytinyağı karıştırılmadan eş hacimli en büyük şişelere dolduruluyor. Kaç şişe gerekir?", "d": ["8"], "num": true, "c": "EBOB(45, 75) = 15; 45/15 + 75/15 = 3 + 5 = 8."},
+        {"s": "Bir öğrenci 6'şar, 8'er ve 10'ar saydığında her seferinde bilyeleri tam olarak sayabiliyor. Bilyeler 200'den azsa en çok kaç bilye vardır?", "o": ["120", "180", "160", "240"], "d": 0, "c": "EKOK(6, 8, 10) = 120; 240 > 200 olduğu için en çok 120."},
+        {"s": "İki sayının çarpımı 180, EBOB'u 6 ise EKOK'u kaçtır?", "d": ["30"], "num": true, "c": "180 ÷ 6 = 30."},
+        {"s": "Ardışık iki doğal sayı her zaman aralarında asaldır.", "dy": true, "c": "Ardışık sayıların ortak böleni yalnızca 1'dir."},
+        {"s": "Kenarları 12 cm ve 16 cm olan dikdörtgen kartlar aynı yönde yan yana ve alt alta dizilerek en küçük kare oluşturuluyor. Kaç kart kullanılır?", "d": ["12"], "num": true, "c": "Karenin kenarı EKOK(12, 16) = 48; (48/12) × (48/16) = 4 × 3 = 12 kart."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Bir bahçenin 90 m ve 126 m'lik iki kenarına, köşelere de birer fidan gelecek şekilde eşit aralıklarla en az sayıda fidan dikilecektir. Bir kenar boyunca dikilen fidan sayısı ile aralık uzunluğu nedir? (Yalnızca 126 m'lik kenarı düşünün.)", "adim": ["Aralık her iki kenara da tam sığmalı: EBOB(90, 126)", "90 = 2·3²·5, 126 = 2·3²·7 → EBOB = 18 m", "126 m'lik kenarda aralık sayısı 126 ÷ 18 = 7", "Uçlara da fidan geldiği için fidan sayısı 7 + 1 = 8"], "cevap": "Aralık 18 m, 126 m'lik kenarda 8 fidan"},
+    {"s": "a = 2³ × 3² × 5 ve b = 2² × 3⁴ × 7 ise EBOB(a, b) kaçtır?", "adim": ["Ortak asal çarpanların en küçük üslüleri alınır.", "2'nin küçük üssü 2², 3'ün küçük üssü 3²", "5 ve 7 ortak değil.", "2² × 3² = 36"], "cevap": "36"},
+    {"s": "Üç nöbetçi öğretmen sırasıyla 4, 6 ve 9 günde bir nöbet tutuyor. Üçü 1 Mart'ta birlikte nöbet tuttuysa tekrar birlikte nöbet tutacakları ilk tarih nedir? (Mart 31 gündür.)", "adim": ["EKOK(4, 6, 9) = 2² × 3² = 36 gün", "1 Mart + 36 gün: Mart'ta 30 gün daha var (31 Mart), kalan 6 gün", "6 Nisan"], "cevap": "6 Nisan"},
+    {"s": "Bir sayının asal çarpanları 2 ve 5'tir ve bu sayının 6 farklı pozitif çarpanı vardır. Bu koşula uyan en küçük sayı kaçtır?", "adim": ["Sayı 2ᵃ × 5ᵇ biçiminde, (a+1)(b+1) = 6", "Olasılıklar: a = 2, b = 1 → 4 × 5 = 20; a = 1, b = 2 → 2 × 25 = 50", "En küçüğü 20"], "cevap": "20"}
+  ],
+  "test": [
+    {"s": "Aşağıdakilerden hangisi 2³ × 3 × 5 sayısının çarpanı değildir?", "o": ["24", "40", "45", "60"], "d": 2, "c": "45 = 3² × 5; sayıda yalnızca bir tane 3 var."},
+    {"s": "100'ün kaç pozitif çarpanı vardır?", "d": ["9"], "num": true, "c": "100 = 2² × 5² → 3 × 3 = 9."},
+    {"s": "EBOB(48, 72) + EKOK(48, 72) kaçtır?", "d": ["168"], "num": true, "c": "EBOB 24, EKOK 144 → 168."},
+    {"s": "Bir toptancı elindeki 96 kalem ve 120 silgiyi hiç artmayacak şekilde, her pakette aynı sayıda kalem ve aynı sayıda silgi olacak biçimde paketliyor. En çok kaç paket yapabilir?", "d": ["24"], "num": true, "c": "EBOB(96, 120) = 24."},
+    {"s": "İki lamba sırasıyla 12 ve 18 saniyede bir yanıyor. Birlikte yandıktan sonraki 5 dakika içinde kaç kez daha birlikte yanarlar?", "o": ["6", "8", "10", "12"], "d": 1, "c": "EKOK = 36 s; 300 ÷ 36 = 8, kalan 12 → 8 kez."},
+    {"s": "Hangisi aralarında asal iki sayı değildir?", "o": ["15 ve 16", "21 ve 22", "27 ve 36", "8 ve 9"], "d": 2, "c": "27 ve 36'nın ortak böleni 9."},
+    {"s": "1'den büyük her doğal sayının en az iki pozitif çarpanı vardır.", "dy": true, "c": "1 ve kendisi."},
+    {"s": "EKOK'u 90 ve EBOB'u 15 olan iki sayıdan biri 45 ise diğeri kaçtır?", "d": ["30"], "num": true, "c": "15 × 90 ÷ 45 = 30."},
+    {"s": "Bir sınıftaki öğrenciler 3'erli, 4'erli ve 5'erli gruplara ayrıldığında her seferinde 2 öğrenci artıyor. Sınıf mevcudu en az kaçtır?", "d": ["62"], "num": true, "c": "EKOK(3, 4, 5) = 60; 60 + 2 = 62."},
+    {"s": "72 sayısının asal olmayan kaç pozitif çarpanı vardır?", "d": ["10"], "num": true, "c": "72'nin 12 çarpanı var, bunlardan 2 ve 3 asal: 12 − 2 = 10."},
+    {"s": "Boyutları 18 m × 24 m olan bir bahçe eş karelere ayrılıp her karenin köşelerine birer lamba konulacaktır. Kareler olabildiğince büyükse kaç kare oluşur?", "o": ["8", "12", "24", "48"], "d": 1, "c": "EBOB(18, 24) = 6; (18/6) × (24/6) = 3 × 4 = 12."},
+    {"s": "a ve b aralarında asal iki doğal sayı, a × b = 84 ve a < b ise a + b'nin alabileceği en küçük değer kaçtır?", "d": ["19"], "num": true, "c": "84 = 2²·3·7. Aralarında asal çiftler: (1,84), (3,28), (4,21), (7,12). En küçük toplam 7 + 12 = 19."}
+  ]
+}

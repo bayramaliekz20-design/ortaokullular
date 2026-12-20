@@ -1,0 +1,208 @@
+{
+ "no": 5,
+ "ad": "Geometrik Şekiller",
+ "saat": 6,
+ "ciktilar": [
+  "MAT.7.5.1",
+  "MAT.7.5.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Üçgende kenarortay, açıortay ve yükseklik",
+   "ciktilar": [
+    "MAT.7.5.1 Üçgende kenarortayı, açıortayı ve yüksekliği çözümleyebilme",
+    "MAT.7.5.2 Orta dikme inşasına yönelik deneyimlerini kenarortay inşasına yansıtabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Tanımlar",
+     "h": "<table class='t'><tr><th>Yardımcı eleman</th><th>Tanım</th><th>Sayısı</th></tr><tr><td>Kenarortay</td><td>Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçası</td><td>3</td></tr><tr><td>Açıortay</td><td>Bir iç açıyı iki eş parçaya bölen, karşı kenara kadar uzanan doğru parçası</td><td>3</td></tr><tr><td>Yükseklik</td><td>Bir köşeden karşı kenara (veya uzantısına) çizilen dik doğru parçası</td><td>3</td></tr></table><p>Üç kenarortay tek noktada kesişir (<b>ağırlık merkezi</b>). Dik üçgende iki dik kenar aynı zamanda yüksekliktir; geniş açılı üçgende iki yükseklik üçgenin dışında kalır.</p>"
+    },
+    {
+     "b": "Kenarortay inşası",
+     "h": "<p>Önce kenarın <b>orta dikmesi</b> inşa edilerek orta noktası bulunur; sonra bu nokta karşı köşeyle birleştirilir.</p><p>Eşkenar üçgende aynı köşeden çizilen kenarortay, açıortay ve yükseklik <b>çakışır</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "ABC üçgeninde BC = 14 cm ve AD kenarortaydır. BD kaç cm'dir?",
+     "adim": [
+      "Kenarortay karşı kenarı ortalar",
+      "BD = DC = 14 ÷ 2"
+     ],
+     "cevap": "7 cm"
+    },
+    {
+     "s": "ABC üçgeninde A açısı 72° ve AE açıortaydır. BAE açısı kaç derecedir?",
+     "adim": [
+      "Açıortay açıyı iki eşit parçaya böler",
+      "72 ÷ 2"
+     ],
+     "cevap": "36°"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir köşeden karşı kenara çizilen dik doğru parçasına ne denir?",
+     "o": [
+      "Kenarortay",
+      "Açıortay",
+      "Yükseklik",
+      "Orta dikme"
+     ],
+     "d": 2,
+     "c": "Yükseklik tanımı."
+    },
+    {
+     "s": "Kenarortayların kesiştiği noktaya ne denir?",
+     "o": [
+      "Ağırlık merkezi",
+      "Köşe",
+      "Orta nokta",
+      "Merkez açı"
+     ],
+     "d": 0,
+     "c": "Ağırlık merkezi."
+    },
+    {
+     "s": "Eşkenar üçgende bir köşeden çizilen kenarortay, açıortay ve yükseklik çakışır.",
+     "dy": true,
+     "c": "Simetri nedeniyle."
+    },
+    {
+     "s": "Geniş açılı bir üçgenin tüm yükseklikleri üçgenin içindedir.",
+     "dy": false,
+     "c": "İki yükseklik dışarıda kalır."
+    },
+    {
+     "s": "Bir üçgende kaç tane kenarortay çizilebilir?",
+     "d": [
+      "3"
+     ],
+     "c": "Her köşeden bir tane.",
+     "num": true
+    },
+    {
+     "s": "ABC üçgeninde AK açıortay, BAK açısı 28° ise BAC açısı kaç derecedir?",
+     "d": [
+      "56"
+     ],
+     "c": "2 · 28.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "ABC dik üçgeninde A açısı 90°, AB = 6 cm, AC = 8 cm'dir. C köşesinden AB'ye çizilen yükseklik kaç cm'dir?",
+   "adim": [
+    "AB ve AC birbirine dik",
+    "C'den AB'ye inen dik: CA",
+    "CA = 8 cm"
+   ],
+   "cevap": "8 cm"
+  },
+  {
+   "s": "Bir üçgenin bir kenarına ait kenarortay inşa edilecektir. Adımları sıralayınız.",
+   "adim": [
+    "Kenarın orta dikmesini çiz (uç noktalar merkezli eş yaylar)",
+    "Orta dikmenin kenarı kestiği nokta orta noktadır",
+    "Orta noktayı karşı köşeyle birleştir"
+   ],
+   "cevap": "Orta dikme → orta nokta → köşe ile birleştirme"
+  }
+ ],
+ "test": [
+  {
+   "s": "ABC üçgeninde AD kenarortay ve BD = 9 cm ise BC kaç cm'dir?",
+   "o": [
+    "4,5",
+    "9",
+    "18",
+    "27"
+   ],
+   "d": 2,
+   "c": "2 · 9."
+  },
+  {
+   "s": "Hangi üçgende bir köşeden çizilen yükseklik ile kenarortay her zaman çakışır?",
+   "o": [
+    "Çeşitkenar üçgen",
+    "İkizkenar üçgende tepe köşesinden çizilenler",
+    "Dik üçgende dik köşeden çizilenler",
+    "Geniş açılı üçgen"
+   ],
+   "d": 1,
+   "c": "İkizkenar üçgende tepe köşesinden."
+  },
+  {
+   "s": "Bir üçgenin açıortayları kaç noktada kesişir?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "Kesişmez"
+   ],
+   "d": 0,
+   "c": "Tek noktada kesişirler."
+  },
+  {
+   "s": "Dik üçgende dik kenarlar aynı zamanda yüksekliktir.",
+   "dy": true,
+   "c": "Birbirlerine diktirler."
+  },
+  {
+   "s": "Açıortay her zaman karşı kenarı ortalar.",
+   "dy": false,
+   "c": "Bu kenarortayın özelliğidir."
+  },
+  {
+   "s": "Kenarortay inşasında önce hangisi inşa edilir?",
+   "o": [
+    "Açıortay",
+    "Orta dikme",
+    "Paralel doğru",
+    "Çember"
+   ],
+   "d": 1,
+   "c": "Orta noktayı bulmak için."
+  },
+  {
+   "s": "ABC üçgeninde C açısı 110°'dir. CD açıortayı ACD açısını kaç derece yapar?",
+   "o": [
+    "35°",
+    "55°",
+    "70°",
+    "110°"
+   ],
+   "d": 1,
+   "c": "110 ÷ 2."
+  },
+  {
+   "s": "Eşkenar üçgenin bir köşesinden çizilen açıortay ile kenar arasındaki açı kaç derecedir?",
+   "d": [
+    "30"
+   ],
+   "c": "60 ÷ 2.",
+   "num": true
+  },
+  {
+   "s": "Bir üçgende toplam kaç yükseklik çizilebilir?",
+   "d": [
+    "3"
+   ],
+   "c": "Her köşeden bir.",
+   "num": true
+  },
+  {
+   "s": "ABC üçgeninde AE kenarortay, EC = 6,5 cm ise BC kaç cm'dir?",
+   "d": [
+    "13"
+   ],
+   "c": "2 · 6,5.",
+   "num": true
+  }
+ ]
+}

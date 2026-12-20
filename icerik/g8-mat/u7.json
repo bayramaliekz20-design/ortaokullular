@@ -1,0 +1,95 @@
+{
+  "no": 7,
+  "ad": "Doğrusal Denklemler",
+  "saat": 18,
+  "ciktilar": ["M.8.2.2.1", "M.8.2.2.2", "M.8.2.2.3", "M.8.2.2.4", "M.8.2.2.5", "M.8.2.2.6"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Birinci dereceden bir bilinmeyenli denklemler",
+      "ciktilar": ["M.8.2.2.1 Birinci dereceden bir bilinmeyenli denklemleri çözer"],
+      "anlatim": [
+        {"b": "Denklem çözmenin kuralı", "h": "<p>Eşitliğin iki tarafına <b>aynı işlem</b> yapılırsa eşitlik bozulmaz. Amaç bilinmeyeni yalnız bırakmaktır.</p><p>3x − 7 = 11 → 3x = 18 → <b>x = 6</b></p><p>Parantezli: 2(x + 4) = x − 1 → 2x + 8 = x − 1 → <b>x = −9</b></p><div class='box key'><b>Kesirli denklem</b>Paydaların EKOK'u ile her terimi çarp: {{x/2}} + {{x/3}} = 10 → 3x + 2x = 60 → x = 12.</div>"},
+        {"b": "Problemleri denkleme çevirme", "h": "<ol><li>Bilinmeyene harf ver.</li><li>Cümleyi eşitliğe çevir.</li><li>Çöz ve sonucu kontrol et.</li></ol><p>\"Bir sayının 3 katının 5 fazlası 26'dır\" → 3x + 5 = 26 → x = 7.</p>"}
+      ],
+      "ornekler": [
+        {"s": "5(x − 2) − 3 = 2x + 8 denklemini çözünüz.", "adim": ["5x − 10 − 3 = 2x + 8", "5x − 13 = 2x + 8", "3x = 21"], "cevap": "x = 7"},
+        {"s": "Ali'nin yaşı kardeşinin yaşının 3 katıdır. Yaşları toplamı 32 ise Ali kaç yaşındadır?", "adim": ["Kardeş x, Ali 3x", "4x = 32 → x = 8", "Ali 3 · 8"], "cevap": "24"}
+      ],
+      "test": [
+        {"s": "4x + 9 = 33 denkleminin çözümü kaçtır?", "d": ["6"], "num": true, "c": "4x = 24."},
+        {"s": "3(x − 1) = x + 7 denkleminde x kaçtır?", "o": ["3", "4", "5", "6"], "d": 2, "c": "3x − 3 = x + 7 → 2x = 10."},
+        {"s": "{{x/4}} − 2 = 3 ise x kaçtır?", "d": ["20"], "num": true, "c": "{{x/4}} = 5."},
+        {"s": "Ardışık üç doğal sayının toplamı 48 ise en büyüğü kaçtır?", "d": ["17"], "num": true, "c": "x + x+1 + x+2 = 48 → x = 15."},
+        {"s": "2x − 5 = 2x + 1 denkleminin çözümü yoktur.", "dy": true, "c": "−5 = 1 olamaz."},
+        {"s": "Bir sayının yarısının 6 eksiği 10 ise sayı kaçtır?", "o": ["8", "16", "26", "32"], "d": 3, "c": "{{x/2}} − 6 = 10 → x = 32."},
+        {"s": "7 − 2x = x − 8 denkleminin çözümü kaçtır?", "d": ["5"], "num": true, "c": "15 = 3x."},
+        {"s": "Bir kalemin fiyatı x TL, defterin fiyatı kalemden 12 TL fazladır. 2 kalem ve 1 defter 60 TL ise kalem kaç TL'dir?", "o": ["12", "14", "16", "18"], "d": 2, "c": "2x + x + 12 = 60 → x = 16."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Koordinat sistemi ve doğrusal ilişkiler",
+      "ciktilar": ["M.8.2.2.2 Koordinat sistemini özellikleriyle tanır ve sıralı ikilileri gösterir", "M.8.2.2.3 Aralarında doğrusal ilişki bulunan iki değişkenden birinin diğerine bağlı olarak nasıl değiştiğini tablo ve denklem ile ifade eder", "M.8.2.2.4 Doğrusal denklemlerin grafiğini çizer"],
+      "anlatim": [
+        {"b": "Koordinat sistemi", "h": "<p>Yatay eksen <b>x ekseni</b>, düşey eksen <b>y ekseni</b>, kesiştikleri nokta <b>orijin (0, 0)</b>'dır. Her nokta (x, y) sıralı ikilisiyle gösterilir. Eksenler düzlemi dört bölgeye ayırır:</p><div class='fig'><svg viewBox='0 0 200 200' width='200'><line x1='100' y1='10' x2='100' y2='190' stroke='#333'/><line x1='10' y1='100' x2='190' y2='100' stroke='#333'/><text x='140' y='55'>I (+,+)</text><text x='25' y='55'>II (−,+)</text><text x='25' y='150'>III (−,−)</text><text x='135' y='150'>IV (+,−)</text><text x='182' y='116'>x</text><text x='105' y='18'>y</text><circle cx='140' cy='80' r='4' fill='#d33'/><text x='146' y='84'>A(2,1)</text></svg></div><div class='box warn'><b>Dikkat</b>Önce x (yatay), sonra y (düşey) yazılır. (3, 0) x ekseni üzerinde, (0, 3) y ekseni üzerindedir.</div>"},
+        {"b": "Doğrusal ilişki ve grafik", "h": "<p>Bir değişken diğerine bağlı olarak <b>sabit miktarda</b> artıyor ya da azalıyorsa ilişki doğrusaldır ve y = ax + b biçiminde yazılır; grafiği bir <b>doğrudur</b>.</p><p>Taksi: açılış 20 TL, km başına 15 TL → y = 15x + 20.</p><table class='t'><tr><th>x (km)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>y (TL)</th><td>20</td><td>35</td><td>50</td><td>65</td></tr></table><p><b>Grafik çizmek:</b> İki nokta yeter. Eksenleri kestiği noktalar en kolayıdır: x = 0 koy y'yi bul; y = 0 koy x'i bul.</p><p>y = 2x − 4: x = 0 → y = −4; y = 0 → x = 2. (0, −4) ve (2, 0)'dan geçen doğru.</p><p>y = 3 yatay, x = −2 düşey doğrudur. y = ax doğruları orijinden geçer.</p>"}
+      ],
+      "ornekler": [
+        {"s": "A(a − 3, 5) noktası y ekseni üzerinde ise a kaçtır?", "adim": ["y ekseni üzerindeki noktaların apsisi 0'dır", "a − 3 = 0"], "cevap": "a = 3"},
+        {"s": "3x + 2y = 12 doğrusunun eksenleri kestiği noktaları bulunuz.", "adim": ["x = 0 → 2y = 12 → y = 6: (0, 6)", "y = 0 → 3x = 12 → x = 4: (4, 0)"], "cevap": "(0, 6) ve (4, 0)"}
+      ],
+      "test": [
+        {"s": "(−3, 4) noktası hangi bölgededir?", "o": ["I", "II", "III", "IV"], "d": 1, "c": "x negatif, y pozitif."},
+        {"s": "(5, 0) noktası x ekseni üzerindedir.", "dy": true, "c": "Ordinatı 0."},
+        {"s": "y = 3x − 6 doğrusu x eksenini hangi noktada keser?", "o": ["(0, −6)", "(2, 0)", "(−2, 0)", "(6, 0)"], "d": 1, "c": "0 = 3x − 6 → x = 2."},
+        {"s": "Hangi nokta y = 2x + 1 doğrusu üzerindedir?", "o": ["(1, 2)", "(2, 5)", "(3, 6)", "(0, 2)"], "d": 1, "c": "2 · 2 + 1 = 5."},
+        {"s": "Bir mum her saat 3 cm kısalmaktadır. İlk boyu 24 cm olan mumun x saat sonraki boyu (y) hangisidir?", "o": ["y = 24 + 3x", "y = 24 − 3x", "y = 3x − 24", "y = 24x − 3"], "d": 1, "c": "Sabit azalma."},
+        {"s": "y = 4x doğrusu orijinden geçer.", "dy": true, "c": "x = 0 → y = 0."},
+        {"s": "P(2a + 4, a − 1) noktası x ekseni üzerinde ise apsisi kaçtır?", "d": ["6"], "num": true, "c": "a − 1 = 0 → a = 1, apsis 2 + 4."},
+        {"s": "y = −2 doğrusu için hangisi doğrudur?", "o": ["x eksenine paraleldir", "y eksenine paraleldir", "Orijinden geçer", "(−2, 0)'dan geçer"], "d": 0, "c": "Yatay doğru."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Doğrunun eğimi",
+      "ciktilar": ["M.8.2.2.5 Gerçek yaşam durumlarına uygun doğrusal denklemler yazar", "M.8.2.2.6 Doğrunun eğimini modellerle açıklar, doğrusal denklemleri ve grafiklerini eğimle ilişkilendirir"],
+      "anlatim": [
+        {"b": "Eğim nedir?", "h": "<p>Eğim, bir doğrunun dikliğidir: <b>m = {{dikey değişim/yatay değişim}}</b>. Bir rampa 4 m ilerlerken 1 m yükseliyorsa eğimi {{1/4}}'tür.</p><p>İki noktası bilinen doğruda: (x₁, y₁) ve (x₂, y₂) için m = {{y₂ − y₁/x₂ − x₁}}.</p><p>y = mx + n denkleminde <b>x'in katsayısı eğimdir</b>. y = 3x − 2 doğrusunun eğimi 3'tür.</p>"},
+        {"b": "Eğimin işareti", "h": "<div class='fig'><svg viewBox='0 0 300 100' width='300'><line x1='10' y1='90' x2='80' y2='20' stroke='#0a7' stroke-width='3'/><text x='15' y='15'>pozitif</text><line x1='110' y1='20' x2='180' y2='90' stroke='#d33' stroke-width='3'/><text x='115' y='15'>negatif</text><line x1='210' y1='55' x2='290' y2='55' stroke='#36c' stroke-width='3'/><text x='230' y='45'>sıfır</text></svg></div><ul><li>Soldan sağa yükselen doğru: <b>pozitif</b> eğim.</li><li>Soldan sağa alçalan doğru: <b>negatif</b> eğim.</li><li>Yatay doğru (y = 3): eğim <b>0</b>.</li><li>Düşey doğru (x = 2): eğim <b>tanımsız</b>.</li></ul>"}
+      ],
+      "ornekler": [
+        {"s": "A(1, 2) ve B(4, 11) noktalarından geçen doğrunun eğimi kaçtır?", "adim": ["Dikey değişim 11 − 2 = 9", "Yatay değişim 4 − 1 = 3", "m = {{9/3}}"], "cevap": "3"},
+        {"s": "2y − 6x = 8 doğrusunun eğimini bulunuz.", "adim": ["2y = 6x + 8", "y = 3x + 4", "x'in katsayısı"], "cevap": "3"}
+      ],
+      "test": [
+        {"s": "y = −5x + 2 doğrusunun eğimi kaçtır?", "d": ["-5"], "num": true, "c": "x'in katsayısı."},
+        {"s": "(0, 0) ve (2, 6) noktalarından geçen doğrunun eğimi kaçtır?", "d": ["3"], "num": true, "c": "{{6/2}}."},
+        {"s": "Yüksekliği 2 m, yatay uzunluğu 10 m olan rampanın eğimi kaçtır?", "o": ["{{1/5}}", "{{1/2}}", "5", "2"], "d": 0, "c": "{{2/10}}."},
+        {"s": "Soldan sağa alçalan bir doğrunun eğimi negatiftir.", "dy": true, "c": "y azalır."},
+        {"s": "Hangi doğrunun eğimi 0'dır?", "o": ["y = x", "x = 4", "y = 4", "y = 4x"], "d": 2, "c": "Yatay doğru."},
+        {"s": "(−1, 5) ve (3, −3) noktalarından geçen doğrunun eğimi kaçtır?", "o": ["2", "−2", "{{1/2}}", "−{{1/2}}"], "d": 1, "c": "{{−8/4}} = −2."},
+        {"s": "3x + y = 7 doğrusunun eğimi kaçtır?", "d": ["-3"], "num": true, "c": "y = −3x + 7."},
+        {"s": "Hangi iki doğru paraleldir?", "o": ["y = 2x + 1 ve y = 2x − 5", "y = 2x ve y = −2x", "y = x + 2 ve y = 2x + 2", "y = 3 ve x = 3"], "d": 0, "c": "Eğimleri eşit."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Bir su deposunda 500 L su vardır. Musluk açılınca dakikada 20 L su boşalıyor. Depoda kalan su (y) ile geçen süre (x) arasındaki denklemi yazıp deponun kaç dakikada boşalacağını bulunuz.", "adim": ["y = 500 − 20x", "y = 0 → 20x = 500", "x = 25"], "cevap": "y = 500 − 20x; 25 dakika"},
+    {"s": "y = ax + 3 doğrusu (2, 11) noktasından geçiyorsa eğimi kaçtır?", "adim": ["11 = 2a + 3", "2a = 8 → a = 4", "Eğim x'in katsayısı"], "cevap": "4"},
+    {"s": "Bir abonelikte aylık sabit ücret 40 TL ve her GB için 5 TL alınıyor. Faturası 95 TL gelen kişi kaç GB kullanmıştır?", "adim": ["y = 5x + 40", "95 = 5x + 40 → 5x = 55"], "cevap": "11 GB"}
+  ],
+  "test": [
+    {"s": "2(x + 3) − 4 = 3x − 5 denkleminin çözümü kaçtır?", "d": ["7"], "num": true, "c": "2x + 2 = 3x − 5."},
+    {"s": "y = 2x − 8 doğrusunun y eksenini kestiği nokta hangisidir?", "o": ["(0, −8)", "(4, 0)", "(0, 4)", "(−8, 0)"], "d": 0, "c": "x = 0."},
+    {"s": "A(3, b) noktası y = 4x − 5 doğrusu üzerinde ise b kaçtır?", "d": ["7"], "num": true, "c": "12 − 5."},
+    {"s": "Bir bitkinin boyu her hafta 2 cm uzuyor. Başlangıçta 5 cm olan bitkinin boyu kaçıncı haftanın sonunda 21 cm olur?", "o": ["6", "8", "10", "13"], "d": 1, "c": "5 + 2x = 21 → x = 8."},
+    {"s": "Eğimi 2 olan ve (0, −1)'den geçen doğrunun denklemi hangisidir?", "o": ["y = 2x − 1", "y = −x + 2", "y = 2x + 1", "y = −2x − 1"], "d": 0, "c": "y = mx + n."},
+    {"s": "(2, 1) ve (6, 3) noktalarından geçen doğrunun eğimi {{1/2}}'dir.", "dy": true, "c": "{{2/4}}."},
+    {"s": "x = 5 doğrusu hangi eksene paraleldir?", "o": ["x ekseni", "y ekseni", "Hiçbiri", "İkisine de"], "d": 1, "c": "Düşey doğru."},
+    {"s": "Bir sınıftaki kız sayısı erkek sayısından 4 fazladır. Sınıf 30 kişi ise kaç erkek vardır?", "d": ["13"], "num": true, "c": "x + x + 4 = 30."},
+    {"s": "y = mx + 4 doğrusu (−2, 0) noktasından geçiyorsa m kaçtır?", "d": ["2"], "num": true, "c": "0 = −2m + 4."},
+    {"s": "Hangi grafik doğrusal bir ilişkiyi göstermez?", "o": ["y = 3x", "y = x + 7", "y = x²", "y = −2x + 1"], "d": 2, "c": "x² doğru değil, eğridir."},
+    {"s": "Koordinat düzleminde (−2, −5) noktası III. bölgededir.", "dy": true, "c": "İki koordinat da negatif."}
+  ]
+}

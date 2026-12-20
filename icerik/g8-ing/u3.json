@@ -1,0 +1,304 @@
+{
+ "no": 3,
+ "ad": "In the Kitchen",
+ "saat": 12,
+ "ciktilar": [
+  "E8.3.L1",
+  "E8.3.SI1",
+  "E8.3.SP1",
+  "E8.3.R1",
+  "E8.3.R2",
+  "E8.3.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Mutfak fiilleri ve malzemeler",
+   "ciktilar": [
+    "E8.3.R2 Bilinmeyen kelimelerin anlamını bağlamdan tahmin eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Mutfak fiilleri",
+     "h": "<table class='t'><tr><th>Fiil</th><th>Anlamı</th></tr><tr><td>chop / slice</td><td>doğramak / dilimlemek</td></tr><tr><td>peel</td><td>kabuğunu soymak</td></tr><tr><td>grate</td><td>rendelemek</td></tr><tr><td>mix / stir</td><td>karıştırmak</td></tr><tr><td>boil</td><td>kaynatmak, haşlamak</td></tr><tr><td>fry</td><td>kızartmak</td></tr><tr><td>bake</td><td>fırında pişirmek</td></tr><tr><td>pour</td><td>dökmek</td></tr><tr><td>add</td><td>eklemek</td></tr><tr><td>serve</td><td>servis etmek</td></tr></table>"
+    },
+    {
+     "b": "Ölçü ve malzemeler",
+     "h": "<p>Sayılamayan malzemeler ölçü kelimeleriyle anlatılır:</p><table class='t'><tr><th>Ölçü</th><th>Örnek</th></tr><tr><td>a cup of</td><td>a cup of flour (bir su bardağı un)</td></tr><tr><td>a glass of</td><td>a glass of milk</td></tr><tr><td>a tablespoon of</td><td>a tablespoon of oil (bir yemek kaşığı yağ)</td></tr><tr><td>a teaspoon of</td><td>a teaspoon of salt (bir çay kaşığı tuz)</td></tr><tr><td>a pinch of</td><td>a pinch of pepper (bir tutam biber)</td></tr><tr><td>a slice of</td><td>a slice of bread</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Peel the potatoes and then ____ them into small pieces.\" Boşluğa uygun fiil hangisidir: pour / chop / boil?",
+     "adim": [
+      "\"into small pieces\" = küçük parçalara",
+      "Parçalara ayırmak doğramaktır",
+      "chop"
+     ],
+     "cevap": "chop"
+    },
+    {
+     "s": "\"a ____ of salt\" ifadesinde boşluğa çok küçük bir miktar anlamında hangi kelime gelir?",
+     "adim": [
+      "Tuz genelde az miktarda konur",
+      "\"a pinch of\" = bir tutam"
+     ],
+     "cevap": "pinch"
+    }
+   ],
+   "test": [
+    {
+     "s": "We ____ eggs in hot water.",
+     "o": [
+      "bake",
+      "boil",
+      "grate",
+      "peel"
+     ],
+     "d": 1,
+     "c": "Yumurta suda haşlanır: boil."
+    },
+    {
+     "s": "We ____ cheese to put it on pizza.",
+     "o": [
+      "grate",
+      "pour",
+      "boil",
+      "stir"
+     ],
+     "d": 0,
+     "c": "Peynir rendelenir: grate."
+    },
+    {
+     "s": "\"a ____ of tea\"",
+     "o": [
+      "slice",
+      "cup",
+      "pinch",
+      "loaf"
+     ],
+     "d": 1,
+     "c": "Çay bardak/fincanla içilir: a cup of tea."
+    },
+    {
+     "s": "\"bake\" fiili fırında pişirmek anlamına gelir.",
+     "dy": true,
+     "c": "Kek, ekmek fırında pişirilir: bake."
+    },
+    {
+     "s": "Which one is something we <b>pour</b>?",
+     "o": [
+      "bread",
+      "milk",
+      "an apple",
+      "a carrot"
+     ],
+     "d": 1,
+     "c": "Sıvılar dökülür: milk."
+    },
+    {
+     "s": "\"Kabuğunu soymak\" anlamına gelen İngilizce fiili yazınız.",
+     "d": [
+      "peel"
+     ],
+     "c": "peel = kabuğunu soymak."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Süreç anlatma: sıralama ve edilgen yapı",
+   "ciktilar": [
+    "E8.3.SP1 Bir süreci basitçe anlatır",
+    "E8.3.W1 Bağlaçlar kullanarak bir süreci yazar"
+   ],
+   "anlatim": [
+    {
+     "b": "Sıralama ifadeleri (Sequencing)",
+     "h": "<table class='t'><tr><th>Sıra</th><th>İfadeler</th></tr><tr><td>Başlangıç</td><td>First / Firstly / First of all</td></tr><tr><td>Devam</td><td>Second / Then / Next / After that</td></tr><tr><td>Bitiş</td><td>Finally / Lastly / In the end</td></tr></table><p>Tarif örneği: <i><b>First</b>, chop the onions. <b>Then</b>, fry them in oil. <b>After that</b>, add the tomatoes. <b>Finally</b>, serve it hot.</i></p>"
+    },
+    {
+     "b": "Edilgen yapı (Passive voice — simple present)",
+     "h": "<p>Bir işi <b>kimin yaptığı önemli değilse</b> edilgen yapı kullanılır: <b>am/is/are + V3</b>.</p><table class='t'><tr><th>Etken</th><th>Edilgen</th></tr><tr><td>We chop the onions.</td><td>The onions <b>are chopped</b>.</td></tr><tr><td>We add the salt.</td><td>The salt <b>is added</b>.</td></tr><tr><td>They bake the cake for 30 minutes.</td><td>The cake <b>is baked</b> for 30 minutes.</td></tr></table><p class='not'>Tekil özne → <b>is</b>, çoğul özne → <b>are</b>. Sık kullanılan V3'ler: chopped, boiled, fried, baked, mixed, poured, added, served, cut, put.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"We mix the flour and the eggs.\" cümlesini edilgen yapıya çeviriniz.",
+     "adim": [
+      "Nesne özne olur: The flour and the eggs (çoğul)",
+      "Çoğul → are",
+      "mix → mixed (V3)"
+     ],
+     "cevap": "The flour and the eggs are mixed."
+    },
+    {
+     "s": "Tarif adımlarını sıralayınız: (a) Finally, serve it with lemon. (b) First, wash the fish. (c) Then, fry it in hot oil.",
+     "adim": [
+      "First ile başlar: (b)",
+      "Then ile devam eder: (c)",
+      "Finally ile biter: (a)"
+     ],
+     "cevap": "b - c - a"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"____, put the cake in the oven. ____, wait for 40 minutes.\"",
+     "o": [
+      "Finally / First",
+      "First / Then",
+      "Then / First",
+      "Lastly / Next"
+     ],
+     "d": 1,
+     "c": "Sıralama: First … Then …"
+    },
+    {
+     "s": "\"The potatoes ____ for 20 minutes.\"",
+     "o": [
+      "boils",
+      "is boiled",
+      "are boiled",
+      "are boil"
+     ],
+     "d": 2,
+     "c": "Çoğul özne + are + V3: are boiled."
+    },
+    {
+     "s": "\"Sugar ____ to the milk.\"",
+     "o": [
+      "is added",
+      "are added",
+      "adds",
+      "is add"
+     ],
+     "d": 0,
+     "c": "Tekil özne + is + V3."
+    },
+    {
+     "s": "\"The tomatoes are sliced.\" cümlesi edilgen (passive) bir cümledir.",
+     "dy": true,
+     "c": "are + V3 (sliced) → edilgen."
+    },
+    {
+     "s": "Which word is used for the <b>last</b> step?",
+     "o": [
+      "First",
+      "Next",
+      "Then",
+      "Finally"
+     ],
+     "d": 3,
+     "c": "Son adım: Finally."
+    },
+    {
+     "s": "\"fry\" fiilinin üçüncü halini (V3) yazınız.",
+     "d": [
+      "fried"
+     ],
+     "c": "fry → fried (y → i + ed)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Menemen tarifi: \"____ the tomatoes. ____ the peppers in oil. ____ the eggs and stir.\" Boşluklara sırasıyla First/Then/Next ve uygun fiilleri yerleştiriniz (chop, fry, add).",
+   "adim": [
+    "Önce domatesler doğranır: First, chop",
+    "Sonra biberler yağda kızartılır: Then, fry",
+    "Daha sonra yumurtalar eklenir: Next, add"
+   ],
+   "cevap": "First, chop the tomatoes. Then, fry the peppers in oil. Next, add the eggs and stir."
+  },
+  {
+   "s": "\"Ayran is made with yoghurt, water and salt.\" cümlesinde edilgen yapıyı bulunuz.",
+   "adim": [
+    "is + V3 aranır",
+    "made, make fiilinin V3 halidir"
+   ],
+   "cevap": "is made"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"First, ____ the carrots. Then, grate them.\"",
+   "o": [
+    "pour",
+    "peel",
+    "bake",
+    "drink"
+   ],
+   "d": 1,
+   "c": "Havuç önce soyulur, sonra rendelenir."
+  },
+  {
+   "s": "\"The pasta ____ in boiling water for ten minutes.\"",
+   "o": [
+    "cooks",
+    "is cooked",
+    "are cooked",
+    "cooking"
+   ],
+   "d": 1,
+   "c": "Tekil özne + is + V3."
+  },
+  {
+   "s": "Which one is <b>not</b> a kitchen verb?",
+   "o": [
+    "stir",
+    "slice",
+    "grate",
+    "climb"
+   ],
+   "d": 3,
+   "c": "\"climb\" tırmanmak demektir."
+  },
+  {
+   "s": "\"two ____ of bread\"",
+   "o": [
+    "cups",
+    "slices",
+    "glasses",
+    "pinches"
+   ],
+   "d": 1,
+   "c": "Ekmek dilimle ölçülür: slices."
+  },
+  {
+   "s": "Edilgen yapıda işi yapan kişi önemli değildir.",
+   "dy": true,
+   "c": "Edilgen yapıda vurgu yapılan iştedir."
+  },
+  {
+   "s": "\"After that, the mixture ____ into a pan.\"",
+   "o": [
+    "is poured",
+    "are poured",
+    "pours",
+    "pouring"
+   ],
+   "d": 0,
+   "c": "\"the mixture\" tekildir: is poured."
+  },
+  {
+   "s": "\"In the end, the dish ____ hot.\"",
+   "o": [
+    "is served",
+    "serves",
+    "are served",
+    "serve"
+   ],
+   "d": 0,
+   "c": "Tekil özne: is served."
+  },
+  {
+   "s": "\"We bake the bread.\" → \"The bread is ____.\" Boşluğa tek kelime yazınız.",
+   "d": [
+    "baked"
+   ],
+   "c": "bake → baked (V3)."
+  }
+ ]
+}

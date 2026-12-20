@@ -1,0 +1,316 @@
+{
+ "no": 3,
+ "ad": "Din ve Hayat",
+ "saat": 7,
+ "ciktilar": [
+  "DKAB.8.3.1",
+  "DKAB.8.3.2",
+  "DKAB.8.3.3",
+  "DKAB.8.3.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Din, birey ve toplum; dinin korunmasını istediği temel değerler",
+   "ciktilar": [
+    "DKAB.8.3.1 Dinin bireysel ve toplumsal etkilerini fark eder",
+    "DKAB.8.3.2 Dinin korunmasını emrettiği temel değerleri açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Dinin bireye ve topluma etkisi",
+     "h": "<ul><li><b>Bireye</b>: Hayatı anlamlandırır, iç huzur ve güven verir, ahlaklı olmaya yönlendirir, zorluklara karşı sabır ve umut kazandırır.</li><li><b>Topluma</b>: Yardımlaşma ve dayanışmayı artırır, toplumsal barışı güçlendirir; bayramlar, düğünler, cenazeler gibi ortak değerler oluşturur.</li></ul>"
+    },
+    {
+     "b": "Beş temel değer",
+     "h": "<p>İslam dini, insanın ve toplumun mutluluğu için beş temel değerin korunmasını ister:</p><table class='t'><tr><th>Değer</th><th>Korunması için örnek davranış</th><th>Zarar veren davranış</th></tr><tr><td>Can</td><td>Sağlığa dikkat etmek, trafik kurallarına uymak</td><td>Cana kıymak, şiddet</td></tr><tr><td>Akıl</td><td>Okumak, öğrenmek</td><td>Alkol, uyuşturucu, kumar</td></tr><tr><td>Nesil (aile)</td><td>Aileyi korumak, evliliğe önem vermek</td><td>Aileyi dağıtan davranışlar</td></tr><tr><td>Mal</td><td>Helal kazanç, israf etmemek</td><td>Hırsızlık, gasp, rüşvet</td></tr><tr><td>Din</td><td>İnanç ve ibadet özgürlüğüne saygı</td><td>İnancından dolayı birini dışlamak</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Emniyet kemeri takmak\" hangi temel değerin korunmasıyla ilgilidir?",
+     "adim": [
+      "Kazalarda hayatı korur",
+      "Can"
+     ],
+     "cevap": "Can (hayat)"
+    },
+    {
+     "s": "Uyuşturucunun yasaklanması öncelikle hangi değeri korumaya yöneliktir?",
+     "adim": [
+      "Uyuşturucu zihni ve bilinci bozar",
+      "Akıl"
+     ],
+     "cevap": "Akıl"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi dinin korunmasını emrettiği beş temel değerden <b>biri değildir</b>?",
+     "o": [
+      "Can",
+      "Akıl",
+      "Mal",
+      "Şöhret"
+     ],
+     "d": 3,
+     "c": "Şöhret bu değerler arasında yer almaz."
+    },
+    {
+     "s": "Hırsızlığın yasaklanması hangi değeri korur?",
+     "o": [
+      "Mal",
+      "Nesil",
+      "Akıl",
+      "Din"
+     ],
+     "d": 0,
+     "c": "Başkasının malını korur."
+    },
+    {
+     "s": "Hangisi dinin <b>topluma</b> etkilerinden biridir?",
+     "o": [
+      "Yardımlaşmayı artırması",
+      "İnsanı yalnızlaştırması",
+      "Paylaşmayı azaltması",
+      "Kavgaları artırması"
+     ],
+     "d": 0,
+     "c": "Din dayanışmayı güçlendirir."
+    },
+    {
+     "s": "Din, insanın hayatı anlamlandırmasına yardımcı olur.",
+     "dy": true,
+     "c": "Bireysel etkilerinden biridir."
+    },
+    {
+     "s": "Kitap okumak ve öğrenmek hangi değeri geliştirir?",
+     "o": [
+      "Akıl",
+      "Mal",
+      "Nesil",
+      "Can"
+     ],
+     "d": 0,
+     "c": "Akıl beslenir ve gelişir."
+    },
+    {
+     "s": "Dinin korunmasını istediği temel değer sayısı kaçtır? (rakamla)",
+     "d": [
+      "5"
+     ],
+     "c": "Din, can, akıl, nesil, mal."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Hz. Yusuf (a.s.) ve Asr suresi",
+   "ciktilar": [
+    "DKAB.8.3.3 Hz. Yusuf'un hayatını ana hatlarıyla tanır",
+    "DKAB.8.3.4 Asr suresini okur, anlamını yorumlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Hz. Yusuf (a.s.)",
+     "h": "<ul><li>Babası <b>Hz. Yakup</b>'tur. Kardeşleri onu kıskanıp <b>kuyuya</b> attı.</li><li>Bir kervan onu buldu ve <b>Mısır</b>'a götürdü.</li><li>Haksız yere suçlanarak <b>zindana</b> atıldı; orada da dürüstlüğünü ve sabrını korudu.</li><li><b>Rüya yorumlama</b> yeteneği sayesinde hükümdarın rüyasını yorumladı (7 bolluk, 7 kıtlık yılı).</li><li>Mısır'ın hazinesinden sorumlu yönetici oldu; kıtlık yıllarında halkı açlıktan kurtardı.</li><li>Kardeşlerini <b>affetti</b> ve ailesine kavuştu.</li></ul><p>Kur'an bu kıssayı \"kıssaların en güzeli\" (<b>ahsenü'l-kasas</b>) olarak anar.</p>"
+    },
+    {
+     "b": "Asr suresi (103. sure, 3 ayet)",
+     "h": "<p>Anlamı: \"Asra (zamana) yemin olsun ki insan gerçekten ziyandadır. Ancak iman edenler, salih amel işleyenler, birbirlerine <b>hakkı</b> tavsiye edenler ve birbirlerine <b>sabrı</b> tavsiye edenler başka.\"</p><table class='t'><tr><th>Ziyandan kurtulmanın yolları</th></tr><tr><td>İman etmek</td></tr><tr><td>Salih amel (iyi işler) yapmak</td></tr><tr><td>Hakkı tavsiye etmek</td></tr><tr><td>Sabrı tavsiye etmek</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hz. Yusuf'un kardeşlerine karşı tutumundan hangi değeri öğreniriz?",
+     "adim": [
+      "Kardeşleri ona kötülük etmişti",
+      "O ise onları affetti"
+     ],
+     "cevap": "Affedici olmak (bağışlama)"
+    },
+    {
+     "s": "Asr suresine göre insanı ziyandan kurtaran dört özellik nedir?",
+     "adim": [
+      "Suredeki \"ancak\" ifadesinden sonra sayılanlar"
+     ],
+     "cevap": "İman, salih amel, hakkı tavsiye, sabrı tavsiye"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hz. Yusuf'un babası kimdir?",
+     "o": [
+      "Hz. Yakup",
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. Şuayb"
+     ],
+     "d": 0,
+     "c": "Babası Hz. Yakup'tur."
+    },
+    {
+     "s": "Hz. Yusuf'un sahip olduğu özel yetenek hangisidir?",
+     "o": [
+      "Rüya yorumlamak",
+      "Demiri yumuşatmak",
+      "Gemi yapmak",
+      "Hayvanlarla konuşmak"
+     ],
+     "d": 0,
+     "c": "Rüya yorumladı."
+    },
+    {
+     "s": "Asr suresinde kendisine yemin edilen şey nedir?",
+     "o": [
+      "Zaman",
+      "Güneş",
+      "Ay",
+      "İncir"
+     ],
+     "d": 0,
+     "c": "Asr = zaman, çağ."
+    },
+    {
+     "s": "Kur'an, Hz. Yusuf kıssasını \"kıssaların en güzeli\" olarak anar.",
+     "dy": true,
+     "c": "Ahsenü'l-kasas."
+    },
+    {
+     "s": "Hz. Yusuf hükümdarın rüyasını nasıl yorumladı?",
+     "o": [
+      "7 yıl bolluk, ardından 7 yıl kıtlık olacak",
+      "Savaş çıkacak",
+      "Deniz yarılacak",
+      "Tufan olacak"
+     ],
+     "d": 0,
+     "c": "Bolluk ve kıtlık yılları."
+    },
+    {
+     "s": "Asr suresi kaç ayettir? (rakamla)",
+     "d": [
+      "3"
+     ],
+     "c": "Asr suresi 3 ayettir."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Okul bahçesindeki ağaçlara zarar vermemek\" davranışını dinin temel değerleri ve toplumsal sorumlulukla ilişkilendiriniz.",
+   "adim": [
+    "Ağaçlar herkesin ortak malıdır",
+    "Ortak mala zarar vermek kul hakkıdır",
+    "Mal değerinin korunmasıyla ilgilidir"
+   ],
+   "cevap": "Ortak malı korumak \"mal\" değerinin korunmasıdır ve kul hakkına saygıdır."
+  },
+  {
+   "s": "Hz. Yusuf'un hayatında sabrın önemini gösteren iki olay yazınız.",
+   "adim": [
+    "Kuyuya atılması",
+    "Haksız yere zindana atılması"
+   ],
+   "cevap": "Kuyuya atıldığında ve haksız yere zindana atıldığında sabretmesi."
+  }
+ ],
+ "test": [
+  {
+   "s": "Kumarın yasaklanması öncelikle hangi değeri korumaya yöneliktir?",
+   "o": [
+    "Mal",
+    "Din",
+    "Nesil",
+    "Can"
+   ],
+   "d": 0,
+   "c": "Kumar malın haksız yere kaybına yol açar."
+  },
+  {
+   "s": "Hz. Yusuf'u kuyuya atanlar kimlerdi?",
+   "o": [
+    "Kardeşleri",
+    "Firavun'un askerleri",
+    "Medyen halkı",
+    "Kervancılar"
+   ],
+   "d": 0,
+   "c": "Onu kıskanan kardeşleri."
+  },
+  {
+   "s": "Asr suresine göre hangisi ziyandan kurtulmanın yollarından <b>değildir</b>?",
+   "o": [
+    "İman etmek",
+    "Salih amel işlemek",
+    "Sabrı tavsiye etmek",
+    "Çok mal biriktirmek"
+   ],
+   "d": 3,
+   "c": "Mal biriktirmek suredeki dört özellik arasında yoktur."
+  },
+  {
+   "s": "Dinin bireye etkileri için hangisi söylenemez?",
+   "o": [
+    "Hayata anlam katar",
+    "Umut verir",
+    "Kişiyi ahlaklı olmaya yönlendirir",
+    "Kişiyi sorumluluktan uzaklaştırır"
+   ],
+   "d": 3,
+   "c": "Din sorumluluk bilincini artırır."
+  },
+  {
+   "s": "Asr suresi 103. suredir.",
+   "dy": true,
+   "c": "Asr 103. suredir."
+  },
+  {
+   "s": "Hz. Yusuf Mısır'da hangi görevi üstlendi?",
+   "o": [
+    "Hazinenin ve ambarların yönetimi",
+    "Ordu komutanlığı",
+    "Gemi kaptanlığı",
+    "Çobanlık"
+   ],
+   "d": 0,
+   "c": "Ülkenin hazinesinden sorumlu oldu."
+  },
+  {
+   "s": "\"Evlilik ve ailenin korunması\" hangi temel değerle ilgilidir?",
+   "o": [
+    "Nesil",
+    "Akıl",
+    "Mal",
+    "Din"
+   ],
+   "d": 0,
+   "c": "Neslin korunması."
+  },
+  {
+   "s": "Asr suresinde geçen \"salih amel\" ne demektir?",
+   "o": [
+    "İyi ve yararlı işler",
+    "Zaman",
+    "Kötü davranış",
+    "Yolculuk"
+   ],
+   "d": 0,
+   "c": "Salih amel: iyi iş."
+  },
+  {
+   "s": "Başkasının inancına saygı göstermek \"din\" değerinin korunmasıyla ilgilidir.",
+   "dy": true,
+   "c": "İnanç özgürlüğüne saygı."
+  },
+  {
+   "s": "Hz. Yusuf'u bulup Mısır'a götüren yolcu topluluğuna ne denir?",
+   "d": [
+    "kervan",
+    "kafile"
+   ],
+   "c": "Kervan."
+  }
+ ]
+}

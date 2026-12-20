@@ -1,0 +1,303 @@
+{
+ "no": 2,
+ "ad": "Kuvvet ve Enerjiyi Keşfedelim",
+ "saat": 20,
+ "ciktilar": [
+  "FB.7.2.1",
+  "FB.7.2.2",
+  "FB.7.2.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "İş",
+   "ciktilar": [
+    "FB.7.2.1 Fiziksel anlamda yapılan işin bağlı olduğu faktörlere ilişkin bilimsel çıkarım"
+   ],
+   "anlatim": [
+    {
+     "b": "Fiziksel anlamda iş",
+     "h": "<p>Bir cisme uygulanan kuvvet, cismi <b>kuvvet doğrultusunda</b> hareket ettirirse fiziksel anlamda <b>iş</b> yapılmış olur.</p><p style='text-align:center'><b>İş = kuvvet × kuvvet doğrultusunda alınan yol</b> (W = F × x)</p><p>Birimi <b>joule (J)</b>: 1 J = 1 N × 1 m.</p>"
+    },
+    {
+     "b": "İş yapılmayan durumlar",
+     "h": "<ul><li>Kuvvet uygulandığı hâlde cisim hareket etmiyorsa (duvarı itmek): iş = 0</li><li>Kuvvet ile hareket doğrultusu birbirine dikse (çantayı elde tutup yatay yürümek): iş = 0</li><li>Kuvvet uygulanmadan hareket (sürtünmesiz ortamda kendiliğinden kayma): iş = 0</li></ul><p class='not'>Günlük hayattaki \"iş\" ile fiziksel iş aynı değildir: ders çalışmak yorucudur ama fiziksel anlamda iş değildir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir kutu 40 N'luk yatay kuvvetle 5 m itiliyor. Yapılan iş kaç J'dür?",
+     "adim": [
+      "W = F × x",
+      "40 × 5"
+     ],
+     "cevap": "200 J"
+    },
+    {
+     "s": "Elinde 20 N'luk çantayı tutan öğrenci yatay yolda 50 m yürüyor. Çantaya karşı yapılan iş nedir?",
+     "adim": [
+      "Kuvvet yukarı yönlü (çantayı tutmak)",
+      "Hareket yatay → kuvvete dik",
+      "Kuvvet doğrultusunda yol yok"
+     ],
+     "cevap": "0 J (fiziksel anlamda iş yapılmaz)"
+    }
+   ],
+   "test": [
+    {
+     "s": "İşin birimi hangisidir?",
+     "o": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Metre"
+     ],
+     "d": 1,
+     "c": "Joule."
+    },
+    {
+     "s": "Hangisinde fiziksel anlamda iş yapılır?",
+     "o": [
+      "Duvarı itmek",
+      "Masadaki kitaba bakmak",
+      "Yerdeki kutuyu masaya kaldırmak",
+      "Elde çanta tutup beklemek"
+     ],
+     "d": 2,
+     "c": "Kuvvet doğrultusunda yol alınır."
+    },
+    {
+     "s": "25 N'luk kuvvetle cisim kuvvet doğrultusunda 4 m hareket ettirilirse kaç J iş yapılır?",
+     "o": [
+      "29",
+      "100",
+      "21",
+      "6,25"
+     ],
+     "d": 1,
+     "c": "25 × 4."
+    },
+    {
+     "s": "Kuvvet ile hareket doğrultusu dik ise iş yapılmaz.",
+     "dy": true,
+     "c": "Kuvvet doğrultusunda yol sıfırdır."
+    },
+    {
+     "s": "Sınava çalışmak fiziksel anlamda iş yapmaktır.",
+     "dy": false,
+     "c": "Kuvvet ve yol yoktur."
+    },
+    {
+     "s": "150 J iş yapmak için 30 N'luk kuvvetle cisim kaç m hareket ettirilmelidir?",
+     "d": [
+      "5"
+     ],
+     "c": "150 ÷ 30.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kinetik ve potansiyel enerji; enerji dönüşümü",
+   "ciktilar": [
+    "FB.7.2.2 Kinetik ve potansiyel enerjiyi karşılaştırabilme",
+    "FB.7.2.3 Enerji dönüşümünden hareketle enerjinin korunduğuna yönelik akıl yürütebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Enerji türleri",
+     "h": "<p><b>Enerji</b>, iş yapabilme yeteneğidir; birimi joule'dür.</p><table class='t'><tr><th>Enerji</th><th>Tanım</th><th>Bağlı olduğu</th><th>Örnek</th></tr><tr><td>Kinetik</td><td>Hareket enerjisi</td><td>Kütle ve sürat</td><td>Koşan çocuk, akan su</td></tr><tr><td>Çekim potansiyel</td><td>Yükseklikten dolayı depolanan</td><td>Kütle ve yükseklik</td><td>Daldaki elma, barajdaki su</td></tr><tr><td>Esneklik potansiyel</td><td>Şekil değiştiren cisimde depolanan</td><td>Esneme/sıkışma miktarı</td><td>Gerilmiş yay, sapan, ok</td></tr></table>"
+    },
+    {
+     "b": "Enerji dönüşümü ve korunumu",
+     "h": "<p>Enerji yoktan var edilemez, var olan enerji yok edilemez; yalnızca bir türden başka türe <b>dönüşür</b>.</p><ul><li>Yukarıdan düşen top: potansiyel → kinetik</li><li>Yukarı atılan top: kinetik → potansiyel</li><li>Salıncak: potansiyel ↔ kinetik</li></ul><p>Sürtünme varsa enerjinin bir kısmı <b>ısıya</b> dönüşür; bu yüzden salıncak zamanla durur. Toplam enerji yine korunur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Aynı süratle giden kamyon ve otomobilden hangisinin kinetik enerjisi büyüktür?",
+     "adim": [
+      "Kinetik enerji kütle ve sürate bağlıdır",
+      "Süratler eşit, kamyonun kütlesi büyük"
+     ],
+     "cevap": "Kamyonun"
+    },
+    {
+     "s": "Yere bırakılan topun her zıplamada daha az yükselmesinin nedeni nedir? Enerji yok mu oluyor?",
+     "adim": [
+      "Sürtünme ve çarpmada enerjinin bir kısmı ısı ve sese dönüşür",
+      "Potansiyel enerji azalır, yükseklik azalır",
+      "Toplam enerji korunur"
+     ],
+     "cevap": "Enerjinin bir kısmı ısı ve sese dönüşür; enerji yok olmaz."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisinde çekim potansiyel enerjisi vardır?",
+     "o": [
+      "Yerde duran top",
+      "Raftaki kitap",
+      "Masada yatan kalem (yere göre yükseklik ihmal)",
+      "Yolda giden araba"
+     ],
+     "d": 1,
+     "c": "Yüksekliği vardır."
+    },
+    {
+     "s": "Gerilmiş bir sapanda hangi enerji depolanır?",
+     "o": [
+      "Kinetik",
+      "Çekim potansiyel",
+      "Esneklik potansiyel",
+      "Isı"
+     ],
+     "d": 2,
+     "c": "Şekil değişimi."
+    },
+    {
+     "s": "Aşağı düşen bir elmanın enerjisi nasıl dönüşür?",
+     "o": [
+      "Kinetik → potansiyel",
+      "Potansiyel → kinetik",
+      "Isı → kinetik",
+      "Değişmez"
+     ],
+     "d": 1,
+     "c": "Yükseklik azalır, sürat artar."
+    },
+    {
+     "s": "Enerji yoktan var edilemez, var olan enerji yok edilemez.",
+     "dy": true,
+     "c": "Enerjinin korunumu."
+    },
+    {
+     "s": "Kinetik enerji cismin yüksekliğine bağlıdır.",
+     "dy": false,
+     "c": "Kütle ve sürate bağlıdır."
+    },
+    {
+     "s": "Hareket eden cisimlerin sahip olduğu enerjiye ne ad verilir?",
+     "d": [
+      "kinetik enerji",
+      "kinetik"
+     ],
+     "c": "Kinetik enerji."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir lunapark trenindeki yolcunun en yüksek ve en alçak noktalardaki enerji durumunu açıklayınız.",
+   "adim": [
+    "En yüksek nokta: potansiyel enerji en fazla, sürat en az",
+    "En alçak nokta: kinetik enerji en fazla, sürat en yüksek",
+    "Sürtünme nedeniyle bir kısmı ısıya dönüşür"
+   ],
+   "cevap": "Tepede potansiyel, dipte kinetik enerji en fazladır."
+  },
+  {
+   "s": "Bir öğrenci 50 N'luk kutuyu 2 m yüksekliğe kaldırıyor. Yapılan iş ve kutunun kazandığı potansiyel enerji ne kadardır?",
+   "adim": [
+    "İş: 50 × 2 = 100 J",
+    "Yapılan iş kutuda potansiyel enerji olarak depolanır"
+   ],
+   "cevap": "100 J iş; yaklaşık 100 J potansiyel enerji"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi fiziksel anlamda iş değildir?",
+   "o": [
+    "Merdiven çıkmak",
+    "Kutuyu itip yürütmek",
+    "Ağır taşı itip hareket ettirememek",
+    "Kova ile kuyudan su çekmek"
+   ],
+   "d": 2,
+   "c": "Yol yok."
+  },
+  {
+   "s": "Barajda biriken suyun enerjisi hangisidir?",
+   "o": [
+    "Kinetik",
+    "Çekim potansiyel",
+    "Esneklik potansiyel",
+    "Kimyasal"
+   ],
+   "d": 1,
+   "c": "Yükseklik."
+  },
+  {
+   "s": "Kinetik enerjisi en büyük olan hangisidir?",
+   "o": [
+    "Duran kamyon",
+    "Yavaş yürüyen çocuk",
+    "Hızlı giden kamyon",
+    "Duran bisiklet"
+   ],
+   "d": 2,
+   "c": "Büyük kütle ve sürat."
+  },
+  {
+   "s": "Kuvvet 2 katına, yol 3 katına çıkarsa iş kaç katına çıkar?",
+   "o": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "d": 3,
+   "c": "2 × 3."
+  },
+  {
+   "s": "Salıncağın zamanla durmasının nedeni enerjinin bir kısmının sürtünme ile ısıya dönüşmesidir.",
+   "dy": true,
+   "c": "Toplam enerji korunur."
+  },
+  {
+   "s": "Yukarı atılan topun kinetik enerjisi yükseldikçe artar.",
+   "dy": false,
+   "c": "Azalır, potansiyel enerji artar."
+  },
+  {
+   "s": "Hangisi esneklik potansiyel enerjisine örnektir?",
+   "o": [
+    "Sıkıştırılmış yay",
+    "Akan nehir",
+    "Uçan kuş",
+    "Yanan odun"
+   ],
+   "d": 0,
+   "c": "Şekil değişimi."
+  },
+  {
+   "s": "Bir koşucu süratini artırırsa hangi enerjisi artar?",
+   "o": [
+    "Çekim potansiyel",
+    "Kinetik",
+    "Esneklik potansiyel",
+    "Hiçbiri"
+   ],
+   "d": 1,
+   "c": "Sürat artar."
+  },
+  {
+   "s": "Bir cisme 60 N'luk kuvvet uygulanarak kuvvet doğrultusunda 3 m yol aldırılıyor. İş kaç J'dür?",
+   "d": [
+    "180"
+   ],
+   "c": "60 × 3.",
+   "num": true
+  },
+  {
+   "s": "İş yapabilme yeteneğine ne ad verilir?",
+   "d": [
+    "enerji"
+   ],
+   "c": "Enerji."
+  }
+ ]
+}

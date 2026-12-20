@@ -1,0 +1,295 @@
+{
+ "no": 8,
+ "ad": "Sağlık ve Spor",
+ "saat": 20,
+ "ciktilar": [
+  "T.8.3.1",
+  "T.8.3.15",
+  "T.8.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Noktalama işaretleri",
+   "ciktilar": [
+    "T.8.3.1 Noktalama işaretlerine dikkat ederek okur",
+    "T.8.4 Yazma: noktalama işaretlerini doğru kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Temel işaretler",
+     "h": "<table class='t'><tr><th>İşaret</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>Nokta (.)</td><td>Tamamlanmış cümle sonu, kısaltma, sıra sayısı</td><td>8. sınıf, Dr.</td></tr><tr><td>Virgül (,)</td><td>Eş görevli kelimeler, sıralı cümleler, hitaplar, ara sözler</td><td>Elma, armut, kiraz aldım.</td></tr><tr><td>Noktalı virgül (;)</td><td>Ögeleri virgülle ayrılmış sıralı cümleleri ayırmak; virgülle ayrılmış grupları ayırmak</td><td>Kızlar, koşuda; erkekler, yüzmede yarıştı.</td></tr><tr><td>İki nokta (:)</td><td>Açıklama ve örnek öncesi, alıntıdan önce</td><td>Üç spor sevdim: yüzme, koşu, voleybol.</td></tr><tr><td>Üç nokta (…)</td><td>Tamamlanmamış cümle, sayılabilecek örneklerin devamı</td><td>Meyve, sebze, tahıl…</td></tr><tr><td>Soru işareti (?)</td><td>Soru cümlesi; bilinmeyen bilgi (parantez içinde)</td><td>Yunus Emre (1240?-1320)</td></tr><tr><td>Ünlem (!)</td><td>Sevinç, korku, şaşkınlık, seslenme</td><td>Eyvah!</td></tr><tr><td>Tırnak (\" \")</td><td>Başkasının sözü, eser adı vurgusu</td><td>\"Spor sağlıktır.\" dedi.</td></tr><tr><td>Kısa çizgi (-)</td><td>Satır sonunda bölme, arasında, ile anlamı</td><td>Ankara-İstanbul maçı</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Doktor şunları önerdi düzenli uyku dengeli beslenme ve her gün yürüyüş\" cümlesini noktalayınız.",
+     "adim": [
+      "\"şunları\"dan sonra açıklama geliyor → iki nokta",
+      "Eş görevli öğeler virgülle ayrılır",
+      "Cümle sonuna nokta"
+     ],
+     "cevap": "Doktor şunları önerdi: düzenli uyku, dengeli beslenme ve her gün yürüyüş."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Spor yapmak için üç neden var( ) sağlık, mutluluk ve özgüven.\" boşluğa hangi işaret gelmelidir?",
+     "o": [
+      "İki nokta",
+      "Noktalı virgül",
+      "Virgül",
+      "Üç nokta"
+     ],
+     "d": 0,
+     "c": "Açıklama öncesi."
+    },
+    {
+     "s": "Sıra sayılarında rakamdan sonra nokta konur: 3. kat",
+     "dy": true,
+     "c": "Sıra bildirir."
+    },
+    {
+     "s": "\"Ahmet( ) yarın antrenmana gelecek misin( )\" boşluklara sırasıyla hangisi gelir?",
+     "o": [
+      "virgül, soru işareti",
+      "nokta, ünlem",
+      "iki nokta, nokta",
+      "noktalı virgül, soru işareti"
+     ],
+     "d": 0,
+     "c": "Hitap ve soru."
+    },
+    {
+     "s": "Ögeleri arasında virgül bulunan sıralı cümleleri ayırmak için hangi işaret kullanılır?",
+     "o": [
+      "Noktalı virgül",
+      "Üç nokta",
+      "Kısa çizgi",
+      "Ünlem"
+     ],
+     "d": 0,
+     "c": "Noktalı virgül."
+    },
+    {
+     "s": "Başkasından aynen aktarılan sözler tırnak içinde yazılır.",
+     "dy": true,
+     "c": "Alıntı."
+    },
+    {
+     "s": "\"İstanbul ( ) Ankara treni\" ifadesinde boşluğa hangi işaret gelir?",
+     "o": [
+      "Kısa çizgi",
+      "Virgül",
+      "Nokta",
+      "İki nokta"
+     ],
+     "d": 0,
+     "c": "Arasında anlamı."
+    },
+    {
+     "s": "\"Eyvah, top cama çarptı( )\" boşluğa hangi işaret gelir?",
+     "o": [
+      "Ünlem",
+      "Soru işareti",
+      "Noktalı virgül",
+      "İki nokta"
+     ],
+     "d": 0,
+     "c": "Korku-şaşkınlık."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Sözel mantık ve akıl yürütme",
+   "ciktilar": [
+    "T.8.3.15 Metinle ilgili sorular sorar; verilen bilgilerden çıkarım yapar (LGS sözel mantık)"
+   ],
+   "anlatim": [
+    {
+     "b": "Nasıl çözülür?",
+     "h": "<ol><li>Bilgileri tek tek, kısaltmalarla <b>tabloya ya da sıraya</b> aktar.</li><li>Önce <b>kesin</b> bilgileri (\"en başta\", \"3. sırada\") yerleştir.</li><li>Sonra koşullu bilgileri (\"hemen sağında\", \"ondan önce\") dene; çelişki çıkan olasılığı ele.</li><li>Soruda \"kesinlikle\" mi, \"olabilir\" mi sorulduğuna dikkat et.</li></ol><div class='box key'><b>Örnek</b>A, B, C, D dört koşucu. C birinci; A, B'den hemen sonra geldi; D sonuncu değil. → C 1, D 2, B 3, A 4.</div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ece, Can, Deniz ve Mert farklı sporlar yapıyor: yüzme, futbol, voleybol, tenis. Ece raketli bir spor yapıyor. Can topla oynanmayan bir spor yapıyor. Mert voleybol oynamıyor. Herkes hangi sporu yapıyor?",
+     "adim": [
+      "Raketli spor tenis → Ece: tenis",
+      "Topla oynanmayan spor yüzme → Can: yüzme",
+      "Geriye futbol ve voleybol kaldı; Mert voleybol oynamıyor → Mert: futbol",
+      "Deniz: voleybol"
+     ],
+     "cevap": "Ece tenis, Can yüzme, Mert futbol, Deniz voleybol"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir yarışta 4 koşucu var: K, L, M, N. M birinci oldu. N, L'den hemen sonra geldi. K son değil. Buna göre sonuncu kimdir?",
+     "o": [
+      "K",
+      "L",
+      "M",
+      "N"
+     ],
+     "d": 3,
+     "c": "M 1, K 2, L 3, N 4."
+    },
+    {
+     "s": "Yukarıdaki yarışta ikinci olan kimdir?",
+     "o": [
+      "K",
+      "L",
+      "N",
+      "M"
+     ],
+     "d": 0,
+     "c": "K son değil ve L-N ardışık."
+    },
+    {
+     "s": "Sözel mantık sorularında önce kesin bilgiler yerleştirilir.",
+     "dy": true,
+     "c": "Strateji."
+    },
+    {
+     "s": "Ali, Burak ve Cem'den biri basketbolcu, biri güreşçi, biri okçudur. Ali okçu değil, Cem güreşçidir. Ali hangi sporu yapar?",
+     "o": [
+      "Basketbol",
+      "Güreş",
+      "Okçuluk",
+      "Belirlenemez"
+     ],
+     "d": 0,
+     "c": "Cem güreş; Ali okçu değil → basketbol."
+    },
+    {
+     "s": "Beş katlı bir binada her katta bir aile oturuyor. Yılmazlar en üst katta, Aksoylar en alt katta, Demirler Yılmazların hemen altında oturuyor. Demirler kaçıncı katta oturur?",
+     "d": [
+      "4"
+     ],
+     "num": true,
+     "c": "Yılmazlar 5. kat."
+    },
+    {
+     "s": "Soruda \"kesinlikle doğrudur\" ifadesi varsa, yalnızca bazı durumlarda doğru olan seçenek doğru cevap olabilir.",
+     "dy": false,
+     "c": "Her durumda doğru olmalı."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Kahvaltı günün en önemli öğünüdür çünkü beyin sabah enerjiye ihtiyaç duyar yumurta peynir zeytin ve tam tahıllı ekmek iyi bir başlangıçtır\" metnini noktalayınız.",
+   "adim": [
+    "İki ayrı yargı var: birincisi \"… ihtiyaç duyar\" ile biter, sonuna nokta konur",
+    "Sıralanan yiyecekler eş görevlidir, virgülle ayrılır",
+    "\"çünkü\" bağlacından önce virgül konmaz"
+   ],
+   "cevap": "Kahvaltı günün en önemli öğünüdür çünkü beyin sabah enerjiye ihtiyaç duyar. Yumurta, peynir, zeytin ve tam tahıllı ekmek iyi bir başlangıçtır."
+  },
+  {
+   "s": "Bir haftalık spor programında yüzme, koşu ve bisiklet farklı günlerde yapılacaktır (Pazartesi, Çarşamba, Cuma). Koşu yüzmeden önce, bisiklet koşudan önce yapılacaktır. Program nasıl olur?",
+   "adim": [
+    "Bisiklet < koşu < yüzme sıralaması",
+    "Pazartesi bisiklet, Çarşamba koşu, Cuma yüzme"
+   ],
+   "cevap": "Pzt bisiklet, Çrş koşu, Cuma yüzme"
+  },
+  {
+   "s": "\"Atatürk, 'Ben sporcunun zeki, çevik ve aynı zamanda ahlaklısını severim.' demiştir.\" cümlesinde hangi noktalama işaretleri kullanılmıştır, neden?",
+   "adim": [
+    "Tırnak (tek tırnak): alıntı içinde alıntı",
+    "Virgül: eş görevli sıfatlar (zeki, çevik)",
+    "Nokta: cümle sonları"
+   ],
+   "cevap": "Tırnak, virgül ve nokta"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangi cümlede virgül yanlış kullanılmıştır?",
+   "o": [
+    "Elma, armut ve muz aldım.",
+    "Bugün, okula, erken gittim.",
+    "Ah, ne güzel bir gün!",
+    "Ayşe, buraya gel."
+   ],
+   "d": 1,
+   "c": "Ögeler arasına gereksiz virgül konmuş."
+  },
+  {
+   "s": "\"Yaşar Kemal (1923-2015)\" ifadesinde kısa çizgi \"ile … arası\" anlamı katmıştır.",
+   "dy": true,
+   "c": "Yıllar arası."
+  },
+  {
+   "s": "Dört arkadaş sıraya giriyor: Elif en önde, Ömer en arkada. Zeynep, Can'ın önünde. Can kaçıncı sıradadır?",
+   "d": [
+    "3"
+   ],
+   "num": true,
+   "c": "Elif 1, Zeynep 2, Can 3, Ömer 4."
+  },
+  {
+   "s": "Hangi cümlede üç nokta doğru kullanılmıştır?",
+   "o": [
+    "Ben de geliyorum…",
+    "Sepette elma, armut, ayva…",
+    "Saat 3… 30'da",
+    "Dr… Ahmet"
+   ],
+   "d": 1,
+   "c": "Devam eden sıralama."
+  },
+  {
+   "s": "Cümle içindeki ara sözler virgülle ya da kısa çizgiyle ayrılabilir.",
+   "dy": true,
+   "c": "Ara söz."
+  },
+  {
+   "s": "Üç takım (A, B, C) bir turnuvada ilk üç sırayı paylaştı. A birinci değil. B, C'den sonra geldi. Hangisi kesinlikle doğrudur?",
+   "o": [
+    "C birincidir.",
+    "A üçüncüdür.",
+    "B ikincidir.",
+    "A birincidir."
+   ],
+   "d": 0,
+   "c": "B, C'den sonra geldiği için C sonuncu olamaz; A birinci değil, B de C'den önce olamaz. Bu yüzden birinci C'dir. A ile B'nin ikinci ve üçüncü sıraları ise kesin değildir."
+  },
+  {
+   "s": "\"Hangi sporu seviyorsun( )\" boşluğa soru işareti gelir.",
+   "dy": true,
+   "c": "Soru cümlesi."
+  },
+  {
+   "s": "\"Ders çalışmak, kitap okumak, spor yapmak( ) hepsi önemli.\" boşluğa hangisi gelmeli?",
+   "o": [
+    "İki nokta",
+    "Soru işareti",
+    "Ünlem",
+    "Tırnak"
+   ],
+   "d": 0,
+   "c": "Toplayıcı açıklama."
+  },
+  {
+   "s": "Beş öğrenciden en uzunu Ali, en kısası Can'dır. Ece, Deniz'den uzun; Deniz, Can'dan uzundur. Hangisi kesinlikle doğrudur?",
+   "o": [
+    "Ece, Can'dan uzundur.",
+    "Deniz ikinci uzundur.",
+    "Ece ikinci uzundur.",
+    "Can, Deniz'den uzundur."
+   ],
+   "d": 0,
+   "c": "Ece > Deniz > Can; beşinci kişi bilinmediği için sıralamanın geri kalanı kesin değil."
+  },
+  {
+   "s": "Kısaltmalardan sonra her zaman nokta konur.",
+   "dy": false,
+   "c": "Bazılarında konmaz: TDK, cm."
+  }
+ ]
+}

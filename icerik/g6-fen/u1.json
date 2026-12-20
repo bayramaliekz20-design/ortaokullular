@@ -1,0 +1,305 @@
+{
+ "no": 1,
+ "ad": "Güneş Sistemi ve Tutulmalar",
+ "saat": 12,
+ "ciktilar": [
+  "FB.6.1.1",
+  "FB.6.1.2",
+  "FB.6.1.3",
+  "FB.6.1.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Güneş sistemi",
+   "ciktilar": [
+    "FB.6.1.1 Güneş sistemindeki gök cisimlerini tanıyabilme",
+    "FB.6.1.2 Güneş sistemi ile ilgili bilimsel model oluşturabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Gezegenler",
+     "h": "<p>Güneş sistemi; merkezde Güneş, onun etrafında dolanan <b>8 gezegen</b>, uydular, cüce gezegenler, asteroitler, kuyruklu yıldızlar ve göktaşlarından oluşur.</p><p>Güneş'e yakından uzağa: <b>Merkür, Venüs, Dünya, Mars</b> | asteroit kuşağı | <b>Jüpiter, Satürn, Uranüs, Neptün</b></p><table class='t'><tr><th>Grup</th><th>Gezegenler</th><th>Özellik</th></tr><tr><td>İç (karasal) gezegenler</td><td>Merkür, Venüs, Dünya, Mars</td><td>Küçük, katı ve kayalık yüzeyli</td></tr><tr><td>Dış (gaz) gezegenler</td><td>Jüpiter, Satürn, Uranüs, Neptün</td><td>Büyük, gazlardan oluşan, halkalı</td></tr></table>"
+    },
+    {
+     "b": "İlginç bilgiler",
+     "h": "<ul><li><b>En büyük</b>: Jüpiter. <b>En küçük</b>: Merkür.</li><li><b>En sıcak</b>: Venüs (kalın atmosferi ısıyı tutar).</li><li><b>Kızıl gezegen</b>: Mars (yüzeyindeki demir oksit).</li><li>Belirgin halkalarıyla ünlü: Satürn.</li><li>Gezegenler ışık kaynağı değildir; Güneş'ten aldıkları ışığı yansıtır.</li><li>Güneş'e uzaklık arttıkça dolanma süresi (yıl) uzar.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Güneş'e en yakın gezegen Merkür olduğu hâlde neden en sıcak gezegen Venüs'tür?",
+     "adim": [
+      "Venüs'ün çok kalın bir atmosferi vardır",
+      "Atmosfer ısıyı hapseder (sera etkisi)",
+      "Merkür'ün atmosferi yok denecek kadar azdır"
+     ],
+     "cevap": "Venüs'ün kalın atmosferi ısıyı tuttuğu için."
+    },
+    {
+     "s": "Asteroit kuşağı hangi iki gezegen arasındadır?",
+     "adim": [
+      "İç gezegenlerin sonuncusu Mars",
+      "Dış gezegenlerin ilki Jüpiter"
+     ],
+     "cevap": "Mars ile Jüpiter arasında"
+    }
+   ],
+   "test": [
+    {
+     "s": "Güneş sisteminin en büyük gezegeni hangisidir?",
+     "o": [
+      "Satürn",
+      "Jüpiter",
+      "Neptün",
+      "Dünya"
+     ],
+     "d": 1,
+     "c": "Jüpiter."
+    },
+    {
+     "s": "Hangisi iç gezegenlerden biri değildir?",
+     "o": [
+      "Merkür",
+      "Venüs",
+      "Mars",
+      "Uranüs"
+     ],
+     "d": 3,
+     "c": "Uranüs dış gezegendir."
+    },
+    {
+     "s": "Kızıl gezegen olarak bilinen hangisidir?",
+     "o": [
+      "Mars",
+      "Venüs",
+      "Jüpiter",
+      "Merkür"
+     ],
+     "d": 0,
+     "c": "Yüzeyindeki demir oksit nedeniyle."
+    },
+    {
+     "s": "Güneş sisteminde 8 gezegen vardır.",
+     "dy": true,
+     "c": "Merkür'den Neptün'e."
+    },
+    {
+     "s": "Gezegenler kendi ışıklarını üretir.",
+     "dy": false,
+     "c": "Güneş ışığını yansıtırlar."
+    },
+    {
+     "s": "Güneş'e en uzak gezegen hangisidir?",
+     "d": [
+      "neptün",
+      "neptun"
+     ],
+     "c": "Neptün."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Güneş ve Ay tutulmaları",
+   "ciktilar": [
+    "FB.6.1.3 Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme",
+    "FB.6.1.4 Güneş ve Ay tutulması ile ilgili bilimsel model oluşturabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Güneş tutulması",
+     "h": "<p>Ay, Güneş ile Dünya'nın <b>arasına</b> girdiğinde Ay'ın gölgesi Dünya'ya düşer ve Güneş Dünya'nın bazı yerlerinden görülemez.</p><p>Sıralama: <b>Güneş – Ay – Dünya</b>. Yalnız <b>Yeni Ay</b> evresinde ve <b>gündüz</b> gerçekleşir. Dünya'nın yalnızca küçük bir bölgesinden tam olarak görülür; birkaç dakika sürer.</p>"
+    },
+    {
+     "b": "Ay tutulması",
+     "h": "<p>Dünya, Güneş ile Ay'ın <b>arasına</b> girdiğinde Dünya'nın gölgesi Ay'ın üzerine düşer.</p><p>Sıralama: <b>Güneş – Dünya – Ay</b>. Yalnız <b>Dolunay</b> evresinde ve <b>gece</b> gerçekleşir. Gece yaşanan her yerden görülebilir; saatlerce sürebilir.</p><table class='t'><tr><th>Özellik</th><th>Güneş tutulması</th><th>Ay tutulması</th></tr><tr><td>Sıralama</td><td>Güneş-Ay-Dünya</td><td>Güneş-Dünya-Ay</td></tr><tr><td>Ay'ın evresi</td><td>Yeni Ay</td><td>Dolunay</td></tr><tr><td>Zaman</td><td>Gündüz</td><td>Gece</td></tr><tr><td>Gölgesi düşen</td><td>Ay'ın gölgesi Dünya'ya</td><td>Dünya'nın gölgesi Ay'a</td></tr></table><p>Ay'ın yörüngesi Dünya'nınkine göre biraz <b>eğik</b> olduğundan her ay tutulma olmaz.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir tutulma sırasında Ay kızıl renkte görünüyor ve tüm gece boyunca birçok ülkeden izleniyor. Bu hangi tutulmadır?",
+     "adim": [
+      "Gece gerçekleşiyor",
+      "Geniş bir bölgeden görülüyor",
+      "Ay'a Dünya'nın gölgesi düşüyor"
+     ],
+     "cevap": "Ay tutulması"
+    },
+    {
+     "s": "Her Yeni Ay evresinde neden Güneş tutulması olmaz?",
+     "adim": [
+      "Ay'ın yörünge düzlemi Dünya'nınkine göre eğiktir",
+      "Üç gök cismi çoğu zaman tam aynı doğru üzerinde olmaz"
+     ],
+     "cevap": "Ay'ın yörüngesi eğik olduğu için üçü her zaman aynı doğrultuya gelmez."
+    }
+   ],
+   "test": [
+    {
+     "s": "Güneş tutulması sırasında sıralama hangisidir?",
+     "o": [
+      "Güneş-Dünya-Ay",
+      "Güneş-Ay-Dünya",
+      "Ay-Güneş-Dünya",
+      "Dünya-Güneş-Ay"
+     ],
+     "d": 1,
+     "c": "Ay ortadadır."
+    },
+    {
+     "s": "Ay tutulması hangi evrede gerçekleşir?",
+     "o": [
+      "Yeni Ay",
+      "İlk Dördün",
+      "Dolunay",
+      "Son Dördün"
+     ],
+     "d": 2,
+     "c": "Dolunay."
+    },
+    {
+     "s": "Güneş tutulması gece gerçekleşir.",
+     "dy": false,
+     "c": "Gündüz gerçekleşir."
+    },
+    {
+     "s": "Ay tutulmasında Dünya'nın gölgesi Ay'ın üzerine düşer.",
+     "dy": true,
+     "c": "Dünya ortadadır."
+    },
+    {
+     "s": "Güneş tutulmasını izlerken ne yapılmalıdır?",
+     "o": [
+      "Çıplak gözle bakmak",
+      "Güneş gözlüğüyle bakmak",
+      "Özel tutulma gözlüğü kullanmak",
+      "Dürbünle bakmak"
+     ],
+     "d": 2,
+     "c": "Göz sağlığı için."
+    },
+    {
+     "s": "Güneş tutulmasında Güneş ile Dünya arasına giren gök cismi hangisidir?",
+     "d": [
+      "ay"
+     ],
+     "c": "Ay."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir model için lamba, büyük top ve küçük top veriliyor. Ay tutulmasını nasıl gösterirsiniz?",
+   "adim": [
+    "Lamba Güneş'i, büyük top Dünya'yı, küçük top Ay'ı temsil eder",
+    "Büyük top lamba ile küçük topun arasına konur",
+    "Büyük topun gölgesi küçük topa düşer"
+   ],
+   "cevap": "Lamba – büyük top – küçük top sıralaması"
+  },
+  {
+   "s": "Gezegenleri Güneş'e yakından uzağa sıralayan bir hafıza cümlesi örneği veriniz.",
+   "adim": [
+    "Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün",
+    "Baş harfler: M, V, D, M, J, S, U, N"
+   ],
+   "cevap": "Örn. \"Mehmet Veli Dün Mavi Jip Satın Uzak Nereye?\""
+  }
+ ],
+ "test": [
+  {
+   "s": "Satürn için hangisi doğrudur?",
+   "o": [
+    "İç gezegendir",
+    "Belirgin halkaları olan bir gaz gezegenidir",
+    "En küçük gezegendir",
+    "Dünya'ya en yakındır"
+   ],
+   "d": 1,
+   "c": "Satürn'ün belirgin halkaları vardır."
+  },
+  {
+   "s": "Hangisi Ay tutulmasının özelliği değildir?",
+   "o": [
+    "Gece gerçekleşir",
+    "Dolunayda olur",
+    "Ay'ın gölgesi Dünya'ya düşer",
+    "Geniş bir alandan görülebilir"
+   ],
+   "d": 2,
+   "c": "Ay tutulmasında Dünya'nın gölgesi Ay'a düşer."
+  },
+  {
+   "s": "Güneş'e uzaklık arttıkça gezegenlerin hangi özelliği artar?",
+   "o": [
+    "Sıcaklığı",
+    "Dolanma süresi",
+    "Işık miktarı",
+    "Kayalık yüzeyi"
+   ],
+   "d": 1,
+   "c": "Yörünge uzar."
+  },
+  {
+   "s": "Hangisi karasal gezegendir?",
+   "o": [
+    "Jüpiter",
+    "Neptün",
+    "Venüs",
+    "Uranüs"
+   ],
+   "d": 2,
+   "c": "Venüs iç gezegendir."
+  },
+  {
+   "s": "Güneş tutulması Dünya'nın her yerinden aynı anda görülür.",
+   "dy": false,
+   "c": "Dar bir bölgeden görülür."
+  },
+  {
+   "s": "En sıcak gezegen Venüs'tür.",
+   "dy": true,
+   "c": "Kalın atmosfer."
+  },
+  {
+   "s": "Asteroit kuşağından sonra gelen ilk gezegen hangisidir?",
+   "o": [
+    "Mars",
+    "Jüpiter",
+    "Satürn",
+    "Dünya"
+   ],
+   "d": 1,
+   "c": "Jüpiter."
+  },
+  {
+   "s": "Ay tutulması sırasında sıralama hangisidir?",
+   "o": [
+    "Güneş-Ay-Dünya",
+    "Güneş-Dünya-Ay",
+    "Ay-Güneş-Dünya",
+    "Dünya-Ay-Güneş"
+   ],
+   "d": 1,
+   "c": "Dünya ortada."
+  },
+  {
+   "s": "Güneş sisteminin en küçük gezegeni hangisidir?",
+   "d": [
+    "merkür",
+    "merkur"
+   ],
+   "c": "Merkür."
+  },
+  {
+   "s": "Güneş sisteminde kaç tane dış gezegen vardır?",
+   "d": [
+    "4"
+   ],
+   "c": "Jüpiter, Satürn, Uranüs, Neptün.",
+   "num": true
+  }
+ ]
+}

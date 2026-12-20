@@ -1,0 +1,389 @@
+{
+ "no": 1,
+ "ad": "Gökyüzündeki Komşularımız ve Biz",
+ "saat": 20,
+ "ciktilar": [
+  "FB.5.1.1",
+  "FB.5.1.2",
+  "FB.5.1.3",
+  "FB.5.1.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Güneş'in yapısı ve hareketi",
+   "ciktilar": [
+    "FB.5.1.1 Güneş'in yapısı ve dönme hareketi ile ilgili bilgileri toplayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Güneş",
+     "h": "<ul><li>Güneş bir <b>yıldızdır</b>; kendi ışığını ve ısısını üretir.</li><li>Büyük kısmı <b>hidrojen ve helyum</b> gazlarından oluşur; katı bir yüzeyi yoktur.</li><li>Dünya'ya en yakın yıldızdır; Güneş ışığı Dünya'ya yaklaşık <b>8 dakikada</b> ulaşır.</li><li>Dünya'dan yaklaşık <b>1,3 milyon kat</b> büyüktür (hacimce).</li><li>Güneş <b>kendi ekseni etrafında döner</b> (dönme hareketi); bir turunu yaklaşık 25-27 günde tamamlar.</li></ul>"
+    },
+    {
+     "b": "Güneş'in önemi",
+     "h": "<p>Canlılar için ısı ve ışık kaynağıdır; bitkiler fotosentezde Güneş ışığını kullanır. Rüzgâr, yağmur gibi olaylar Güneş enerjisinin etkisiyle oluşur.</p><p class='not'>Güneş'e asla çıplak gözle ya da dürbünle bakılmaz; göz kalıcı olarak zarar görebilir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Güneş neden bir yıldızdır?",
+     "adim": [
+      "Yıldızlar kendi ışığını ve ısısını üretir",
+      "Güneş de kendi ışığını üretir"
+     ],
+     "cevap": "Kendi ışığını ve ısısını ürettiği için."
+    },
+    {
+     "s": "Güneş'in yüzeyinde yürünebilir mi?",
+     "adim": [
+      "Güneş gazlardan oluşur",
+      "Katı bir yüzeyi yoktur ve çok sıcaktır"
+     ],
+     "cevap": "Hayır; katı bir yüzeyi yoktur."
+    }
+   ],
+   "test": [
+    {
+     "s": "Güneş'in yapısında en çok bulunan gazlar hangileridir?",
+     "o": [
+      "Oksijen ve azot",
+      "Hidrojen ve helyum",
+      "Karbon dioksit ve su buharı",
+      "Neon ve argon"
+     ],
+     "d": 1,
+     "c": "Güneş büyük ölçüde hidrojen ve helyumdan oluşur."
+    },
+    {
+     "s": "Güneş ışığı Dünya'ya yaklaşık ne kadar sürede ulaşır?",
+     "o": [
+      "8 saniye",
+      "8 dakika",
+      "8 saat",
+      "8 gün"
+     ],
+     "d": 1,
+     "c": "Yaklaşık 8 dakika."
+    },
+    {
+     "s": "Güneş kendi ekseni etrafında döner.",
+     "dy": true,
+     "c": "Güneş'in dönme hareketi vardır."
+    },
+    {
+     "s": "Güneş, Dünya'dan daha küçüktür.",
+     "dy": false,
+     "c": "Dünya'dan yaklaşık 1,3 milyon kat büyüktür."
+    },
+    {
+     "s": "Hangisi Güneş'e bakarken yapılmaması gereken bir davranıştır?",
+     "o": [
+      "Özel gözlük kullanmak",
+      "Dürbünle bakmak",
+      "Gölgesini incelemek",
+      "Projeksiyonla görüntüsünü duvara düşürmek"
+     ],
+     "d": 1,
+     "c": "Dürbün ışığı toplar ve gözü yakar."
+    },
+    {
+     "s": "Kendi ışığını ve ısısını üreten gök cisimlerine ne denir?",
+     "d": [
+      "yıldız"
+     ],
+     "c": "Güneş bir yıldızdır."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ay'ın özellikleri ve hareketleri",
+   "ciktilar": [
+    "FB.5.1.2 Ay'ın özellikleri, dönme ve dolanma hareketleri ile ilgili bilimsel çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Ay",
+     "h": "<ul><li>Ay, Dünya'nın <b>tek doğal uydusudur</b>.</li><li>Kendi ışığı yoktur; Güneş'ten aldığı ışığı <b>yansıtır</b>.</li><li>Atmosferi yoktur; bu yüzden gökyüzü siyah görünür, ses iletilmez, sıcaklık farkı çok büyüktür.</li><li>Yüzeyinde <b>kraterler</b> (çukurlar) vardır.</li><li>Dünya'dan yaklaşık <b>50 kat</b> küçüktür.</li></ul>"
+    },
+    {
+     "b": "Hareketleri",
+     "h": "<table class='t'><tr><th>Hareket</th><th>Açıklama</th><th>Süre</th></tr><tr><td>Dönme</td><td>Ay'ın kendi ekseni etrafında dönmesi</td><td>Yaklaşık 27,3 gün</td></tr><tr><td>Dolanma</td><td>Ay'ın Dünya etrafında dolanması</td><td>Yaklaşık 27,3 gün</td></tr></table><p>Dönme ve dolanma süreleri eşit olduğu için Ay'ın Dünya'dan hep <b>aynı yüzü</b> görülür.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ay'da neden hep aynı yüzü görürüz?",
+     "adim": [
+      "Ay'ın dönme süresi yaklaşık 27,3 gün",
+      "Dolanma süresi de yaklaşık 27,3 gün",
+      "Süreler eşit olduğu için aynı yüz Dünya'ya dönük kalır"
+     ],
+     "cevap": "Dönme ve dolanma süreleri eşit olduğu için."
+    },
+    {
+     "s": "Ay'da iki astronot neden telsizle konuşur?",
+     "adim": [
+      "Ses iletmek için hava gerekir",
+      "Ay'ın atmosferi yoktur"
+     ],
+     "cevap": "Ay'da atmosfer olmadığı için ses yayılmaz."
+    }
+   ],
+   "test": [
+    {
+     "s": "Ay'ın ışık kaynağı nedir?",
+     "o": [
+      "Kendi ışığı",
+      "Güneş'ten aldığı ışığı yansıtması",
+      "Dünya'nın ışığı",
+      "Yıldızlar"
+     ],
+     "d": 1,
+     "c": "Ay ışık yansıtır."
+    },
+    {
+     "s": "Ay yüzeyindeki çukurlara ne ad verilir?",
+     "o": [
+      "Vadi",
+      "Krater",
+      "Okyanus",
+      "Yanardağ"
+     ],
+     "d": 1,
+     "c": "Göktaşı çarpmalarıyla oluşan krater."
+    },
+    {
+     "s": "Ay'ın atmosferi vardır.",
+     "dy": false,
+     "c": "Ay'da atmosfer yoktur."
+    },
+    {
+     "s": "Ay, Dünya'nın doğal uydusudur.",
+     "dy": true,
+     "c": "Dünya'nın tek doğal uydusu."
+    },
+    {
+     "s": "Ay'ın Dünya etrafında dolanma süresi yaklaşık kaç gündür?",
+     "o": [
+      "1",
+      "7",
+      "27,3",
+      "365"
+     ],
+     "d": 2,
+     "c": "Yaklaşık 27,3 gün."
+    },
+    {
+     "s": "Bir gök cisminin başka bir gök cismi etrafında dolanmasına ne ad verilir? (hareketin adı)",
+     "d": [
+      "dolanma",
+      "dolanma hareketi"
+     ],
+     "c": "Dolanma hareketi."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Ay'ın evreleri ve Güneş-Dünya-Ay modeli",
+   "ciktilar": [
+    "FB.5.1.3 Ay'ın evrelerini temsil eden model oluşturabilme",
+    "FB.5.1.4 Güneş, Dünya ve Ay'ın hareketlerini ve büyüklüklerini temsil eden model oluşturabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Ay'ın evreleri",
+     "h": "<p>Ay, Dünya etrafında dolanırken Güneş'ten aydınlanan yüzünün Dünya'dan görünen kısmı değişir. Bu farklı görünümlere <b>Ay'ın evreleri</b> denir.</p><table class='t'><tr><th>Evre</th><th>Görünüm</th></tr><tr><td>Yeni Ay</td><td>Görünmez (aydınlık yüz Dünya'ya dönük değil)</td></tr><tr><td>İlk Dördün</td><td>Sağ yarısı aydınlık (Kuzey Yarım Küre)</td></tr><tr><td>Dolunay</td><td>Tamamı aydınlık</td></tr><tr><td>Son Dördün</td><td>Sol yarısı aydınlık</td></tr></table><p>Ana evreler arasında yaklaşık <b>1 hafta</b> vardır; bir tam döngü yaklaşık <b>29,5 gün</b> sürer. Ara evreler: hilal, şişkin ay.</p>"
+    },
+    {
+     "b": "Büyüklük ve hareket modeli",
+     "h": "<p>Büyükten küçüğe: <b>Güneş &gt; Dünya &gt; Ay</b>. Örneğin Güneş bir basketbol topu boyutunda olsa, Dünya bir toplu iğne başı, Ay bir kum tanesi kadar olur.</p><ul><li>Dünya hem kendi etrafında döner hem Güneş etrafında dolanır.</li><li>Ay hem kendi etrafında döner hem Dünya etrafında dolanır; Dünya ile birlikte Güneş etrafında da dolanır.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Dolunaydan kaç gün sonra son dördün evresi görülür?",
+     "adim": [
+      "Ana evreler arası yaklaşık 1 hafta",
+      "Dolunay → son dördün"
+     ],
+     "cevap": "Yaklaşık 7 gün sonra."
+    },
+    {
+     "s": "Güneş, Dünya ve Ay'ı büyükten küçüğe sıralayınız.",
+     "adim": [
+      "Güneş bir yıldızdır, en büyüktür",
+      "Ay Dünya'dan yaklaşık 50 kat küçüktür"
+     ],
+     "cevap": "Güneş > Dünya > Ay"
+    }
+   ],
+   "test": [
+    {
+     "s": "Ay'ın hiç görünmediği evre hangisidir?",
+     "o": [
+      "Dolunay",
+      "Yeni Ay",
+      "İlk Dördün",
+      "Son Dördün"
+     ],
+     "d": 1,
+     "c": "Aydınlık yüz Dünya'ya dönük değil."
+    },
+    {
+     "s": "Ay'ın tamamının aydınlık göründüğü evre hangisidir?",
+     "o": [
+      "Yeni Ay",
+      "İlk Dördün",
+      "Dolunay",
+      "Hilal"
+     ],
+     "d": 2,
+     "c": "Dolunay."
+    },
+    {
+     "s": "Ay'ın evreleri Ay'ın şeklinin gerçekten değişmesinden kaynaklanır.",
+     "dy": false,
+     "c": "Ay'ın şekli değişmez, görünen aydınlık kısmı değişir."
+    },
+    {
+     "s": "Ay'ın evrelerinin bir döngüsü yaklaşık kaç gün sürer?",
+     "o": [
+      "7",
+      "15",
+      "29,5",
+      "365"
+     ],
+     "d": 2,
+     "c": "Yaklaşık 29,5 gün."
+    },
+    {
+     "s": "Ay, Dünya ile birlikte Güneş etrafında da dolanır.",
+     "dy": true,
+     "c": "Dünya'nın uydusu olduğu için onunla birlikte hareket eder."
+    },
+    {
+     "s": "İlk dördün ile dolunay arasında Ay'ın şişkin göründüğü ara evreye ne denir?",
+     "d": [
+      "şişkin ay",
+      "sişkin ay"
+     ],
+     "c": "Şişkin Ay."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci 3 Ekim'de dolunay gözlemledi. Bir sonraki dolunayı yaklaşık hangi tarihte görür?",
+   "adim": [
+    "Evre döngüsü yaklaşık 29,5 gün",
+    "3 Ekim + 29-30 gün"
+   ],
+   "cevap": "Yaklaşık 1-2 Kasım"
+  },
+  {
+   "s": "Bir model yapmak için basketbol topu, toplu iğne ve kum tanesi verilmiştir. Hangisi hangi gök cismini temsil eder?",
+   "adim": [
+    "En büyük: Güneş → basketbol topu",
+    "Orta: Dünya → toplu iğne başı",
+    "En küçük: Ay → kum tanesi"
+   ],
+   "cevap": "Basketbol topu: Güneş, toplu iğne: Dünya, kum tanesi: Ay"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi Güneş'in özelliklerinden biri değildir?",
+   "o": [
+    "Yıldızdır",
+    "Gazlardan oluşur",
+    "Kendi ekseninde döner",
+    "Işığı Ay'dan alır"
+   ],
+   "d": 3,
+   "c": "Güneş kendi ışığını üretir."
+  },
+  {
+   "s": "Ay'da gündüz ile gece arasındaki sıcaklık farkının çok büyük olmasının nedeni nedir?",
+   "o": [
+    "Atmosferinin olmaması",
+    "Çok büyük olması",
+    "Güneş'e çok yakın olması",
+    "Suyunun çok olması"
+   ],
+   "d": 0,
+   "c": "Atmosfer ısıyı tutamaz."
+  },
+  {
+   "s": "İlk dördünden yaklaşık 2 hafta sonra hangi evre görülür?",
+   "o": [
+    "Yeni Ay",
+    "Dolunay",
+    "Son Dördün",
+    "İlk Dördün"
+   ],
+   "d": 2,
+   "c": "İlk dördün → dolunay → son dördün."
+  },
+  {
+   "s": "Ay'ın dönme ve dolanma sürelerinin eşit olmasının sonucu nedir?",
+   "o": [
+    "Ay tutulması",
+    "Ay'ın hep aynı yüzünün görülmesi",
+    "Mevsimler",
+    "Gece ve gündüz"
+   ],
+   "d": 1,
+   "c": "Aynı yüz Dünya'ya dönük kalır."
+  },
+  {
+   "s": "Güneş, Dünya'ya en yakın yıldızdır.",
+   "dy": true,
+   "c": "Diğer yıldızlar çok daha uzaktadır."
+  },
+  {
+   "s": "Ay'ın evreleri yaklaşık bir haftada tamamlanır.",
+   "dy": false,
+   "c": "Ana evreler arası 1 hafta; tüm döngü yaklaşık 29,5 gün."
+  },
+  {
+   "s": "Hangisi Ay'ın yüzeyinde bulunur?",
+   "o": [
+    "Okyanuslar",
+    "Bulutlar",
+    "Kraterler",
+    "Ormanlar"
+   ],
+   "d": 2,
+   "c": "Kraterler."
+  },
+  {
+   "s": "Ay, Dünya'dan yaklaşık kaç kat küçüktür (hacimce)?",
+   "o": [
+    "2",
+    "10",
+    "50",
+    "1000"
+   ],
+   "d": 2,
+   "c": "Yaklaşık 50 kat."
+  },
+  {
+   "s": "Dünya'nın tek doğal uydusu hangisidir?",
+   "d": [
+    "ay"
+   ],
+   "c": "Ay."
+  },
+  {
+   "s": "Ay'ın tamamen aydınlık göründüğü evreye ne ad verilir?",
+   "d": [
+    "dolunay"
+   ],
+   "c": "Dolunay."
+  }
+ ]
+}

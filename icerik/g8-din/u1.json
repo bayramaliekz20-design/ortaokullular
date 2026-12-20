@@ -1,0 +1,403 @@
+{
+ "no": 1,
+ "ad": "Kader İnancı",
+ "saat": 7,
+ "ciktilar": [
+  "DKAB.8.1.1",
+  "DKAB.8.1.2",
+  "DKAB.8.1.3",
+  "DKAB.8.1.4",
+  "DKAB.8.1.5",
+  "DKAB.8.1.6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Kader, kaza ve evrendeki yasalar",
+   "ciktilar": [
+    "DKAB.8.1.1 Kader ve kaza kavramlarını açıklar",
+    "DKAB.8.1.2 Evrendeki yasalar ile kader arasında ilişki kurar"
+   ],
+   "anlatim": [
+    {
+     "b": "Kader ve kaza",
+     "h": "<table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Kader</td><td>Allah'ın, olacak her şeyin zamanını, yerini ve özelliklerini ezelden bilmesi ve belirlemesi</td></tr><tr><td>Kaza</td><td>Kaderde belirlenen şeylerin zamanı gelince gerçekleşmesi</td></tr></table><p>Kader inancı, İslam'ın <b>iman esaslarından</b> biridir. Kaza kelimesi günlük dildeki \"trafik kazası\" anlamında değil, <b>gerçekleşme</b> anlamındadır.</p>"
+    },
+    {
+     "b": "Evrendeki yasalar",
+     "h": "<p>Allah evreni belli bir ölçü ve düzen içinde yaratmıştır. Bu düzeni sağlayan yasalara <b>sünnetullah</b> (Allah'ın yasaları) denir.</p><table class='t'><tr><th>Yasa türü</th><th>Örnek</th></tr><tr><td>Fiziki yasalar</td><td>Yer çekimi, suyun 100 °C'de kaynaması, gece ile gündüzün oluşması</td></tr><tr><td>Biyolojik yasalar</td><td>Canlıların doğması, büyümesi, yaşlanması; bitkilerin fotosentez yapması</td></tr><tr><td>Toplumsal yasalar</td><td>Adaletin toplumları ayakta tutması, haksızlığın toplumları çökertmesi</td></tr><tr><td>Psikolojik yasalar</td><td>İnsanın sevinmesi, üzülmesi, korkması, öfkelenmesi</td></tr></table><p>Bu yasalar değişmez; bilim insanları evreni bu düzen sayesinde inceleyebilir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Su deniz seviyesinde 100 °C'de kaynar.\" Bu örnek hangi tür yasaya girer?",
+     "adim": [
+      "Maddenin fiziksel davranışıyla ilgili",
+      "Değişmeyen doğa olayı"
+     ],
+     "cevap": "Fiziki yasa"
+    },
+    {
+     "s": "Kader ile kaza arasındaki ilişkiyi bir cümleyle açıklayınız.",
+     "adim": [
+      "Kader: Allah'ın ezelde bilmesi ve belirlemesi",
+      "Kaza: zamanı gelince gerçekleşmesi"
+     ],
+     "cevap": "Kaderde belirlenen şeyin zamanı gelince gerçekleşmesine kaza denir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Allah'ın olacak her şeyi ezelden bilip belirlemesine ne denir?",
+     "o": [
+      "Kaza",
+      "Kader",
+      "Tevekkül",
+      "Ecel"
+     ],
+     "d": 1,
+     "c": "Tanım kadere aittir."
+    },
+    {
+     "s": "Hangisi <b>biyolojik</b> bir yasaya örnektir?",
+     "o": [
+      "Yer çekimi",
+      "Bitkilerin fotosentez yapması",
+      "Adaletin toplumu ayakta tutması",
+      "Mevsimlerin oluşması"
+     ],
+     "d": 1,
+     "c": "Canlılarla ilgili yasa biyolojiktir."
+    },
+    {
+     "s": "\"Haksızlığın yaygınlaştığı toplumlar zamanla çöker.\" Bu cümle hangi yasayla ilgilidir?",
+     "o": [
+      "Fiziki",
+      "Biyolojik",
+      "Toplumsal",
+      "Kimyasal"
+     ],
+     "d": 2,
+     "c": "Toplum hayatıyla ilgili yasadır."
+    },
+    {
+     "s": "Kader inancı İslam'ın iman esaslarından biridir.",
+     "dy": true,
+     "c": "Âmentü'de \"kadere, hayır ve şerrin Allah'tan olduğuna iman\" yer alır."
+    },
+    {
+     "s": "Kaza kavramı din kültüründe \"trafik kazası\" anlamında kullanılır.",
+     "dy": false,
+     "c": "Kaza, kaderin gerçekleşmesi anlamındadır."
+    },
+    {
+     "s": "Evrendeki değişmeyen yasalara verilen ad nedir? (Allah'ın yasaları)",
+     "d": [
+      "sünnetullah",
+      "sunnetullah"
+     ],
+     "c": "Sünnetullah = Allah'ın evrendeki yasaları."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İnsan iradesi ve kaderle ilgili kavramlar",
+   "ciktilar": [
+    "DKAB.8.1.3 İnsanın ihtiyari davranışları ile kader arasında ilişki kurar",
+    "DKAB.8.1.4 Kaderle ilgili kavramları açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "İnsanın iradesi",
+     "h": "<p>Allah insana akıl ve <b>irade</b> (seçme özgürlüğü) vermiştir. İnsan, kendi isteğiyle yaptığı davranışlardan sorumludur.</p><table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Külli irade</td><td>Allah'ın her şeyi kapsayan sınırsız iradesi</td></tr><tr><td>Cüz'i irade</td><td>İnsana verilmiş sınırlı seçme gücü</td></tr><tr><td>İhtiyari davranış</td><td>İnsanın kendi isteğiyle yaptığı davranış (ders çalışmak, yalan söylememek)</td></tr><tr><td>Iztırari davranış</td><td>İnsanın elinde olmayan durum (boy, göz rengi, doğduğu yer, kalp atışı)</td></tr></table><p>İnsan yalnızca <b>ihtiyari</b> davranışlarından sorumludur. \"Kaderimde varmış\" diyerek kötü davranışlarını kadere yüklemek doğru değildir.</p>"
+    },
+    {
+     "b": "Kaderle ilgili kavramlar",
+     "h": "<table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Ecel</td><td>Canlının hayatının sona ermesi, ölüm vakti</td></tr><tr><td>Ömür</td><td>Doğumla ölüm arasındaki süre</td></tr><tr><td>Rızık</td><td>Allah'ın canlılara verdiği her türlü nimet (yiyecek, bilgi, sağlık…)</td></tr><tr><td>Tevekkül</td><td>Gereken bütün çabayı gösterdikten sonra sonucu Allah'a bırakmak</td></tr><tr><td>Hayır / Şer</td><td>İyilik / kötülük</td></tr><tr><td>Afet</td><td>Deprem, sel gibi büyük zararlara yol açan olaylar</td></tr></table><p class='not'>Tevekkül, çalışmadan beklemek değildir. Önce <b>çaba</b>, sonra <b>dua ve tevekkül</b> gelir. \"Deveni bağla, sonra tevekkül et.\" (Hadis)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hangisi ihtiyari davranıştır: göz rengimiz mi, kitap okumamız mı?",
+     "adim": [
+      "Göz rengi elimizde değil → ıztırari",
+      "Kitap okumak isteğimize bağlı → ihtiyari"
+     ],
+     "cevap": "Kitap okumak ihtiyari davranıştır."
+    },
+    {
+     "s": "Sınava hiç çalışmayan Emre \"Allah'a tevekkül ettim\" diyor. Bu davranış doğru mu?",
+     "adim": [
+      "Tevekkül, çabadan sonra gelir",
+      "Emre gereken çabayı göstermemiş"
+     ],
+     "cevap": "Doğru değil; tevekkül çalıştıktan sonra sonucu Allah'a bırakmaktır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi <b>ıztırari</b> (insanın elinde olmayan) bir durumdur?",
+     "o": [
+      "Ders çalışmak",
+      "Yardım etmek",
+      "Kalbin atması",
+      "Doğru söylemek"
+     ],
+     "d": 2,
+     "c": "Kalp atışı insanın iradesine bağlı değildir."
+    },
+    {
+     "s": "\"Gereken bütün çabayı gösterip sonucu Allah'a bırakmak\" hangi kavramdır?",
+     "o": [
+      "Rızık",
+      "Tevekkül",
+      "Ecel",
+      "Afet"
+     ],
+     "d": 1,
+     "c": "Tevekkülün tanımıdır."
+    },
+    {
+     "s": "İnsanın sınırlı seçme gücüne ne ad verilir?",
+     "o": [
+      "Külli irade",
+      "Cüz'i irade",
+      "Kaza",
+      "Ömür"
+     ],
+     "d": 1,
+     "c": "Cüz'i irade: sınırlı irade."
+    },
+    {
+     "s": "İnsan, iradesi dışında gerçekleşen olaylardan sorumlu tutulmaz.",
+     "dy": true,
+     "c": "Sorumluluk yalnızca ihtiyari davranışlar içindir."
+    },
+    {
+     "s": "Rızık yalnızca yiyecek ve içecekten ibarettir.",
+     "dy": false,
+     "c": "Bilgi, sağlık, aile gibi tüm nimetler rızıktır."
+    },
+    {
+     "s": "Canlının hayatının sona erdiği vakte ne denir?",
+     "d": [
+      "ecel"
+     ],
+     "c": "Ecel = ölüm vakti."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Hz. Musa (a.s.) ve Ayetel Kürsi",
+   "ciktilar": [
+    "DKAB.8.1.5 Hz. Musa'nın hayatını ana hatlarıyla tanır",
+    "DKAB.8.1.6 Ayetel Kürsi'yi okur, anlamını yorumlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Hz. Musa (a.s.)",
+     "h": "<ul><li>Mısır'da doğdu. Firavun'un İsrailoğullarına zulmettiği bir dönemde yaşadı.</li><li>Allah ona <b>Tur Dağı</b>'nda peygamberlik verdi; kardeşi <b>Hz. Harun</b> da ona yardımcı oldu.</li><li>Kendisine <b>Tevrat</b> indirildi.</li><li>Firavun'u tek Allah'a imana çağırdı; asasının yılana dönüşmesi gibi mucizeler gösterdi.</li><li>İsrailoğullarını Mısır'dan çıkardı; deniz yarıldı, Firavun ve ordusu boğuldu.</li></ul><p>Kıssadan çıkan dersler: zulme karşı sabır, Allah'a güven (tevekkül), hakkı korkmadan söylemek.</p>"
+    },
+    {
+     "b": "Ayetel Kürsi (Bakara suresi, 255. ayet)",
+     "h": "<p>Ayetel Kürsi, Allah'ın sıfatlarını anlatan önemli bir ayettir. Anlamından bazı bölümler:</p><ul><li>Allah, O'ndan başka ilah yoktur. Diridir (<b>Hay</b>), her şeyi ayakta tutandır (<b>Kayyum</b>).</li><li>O'nu ne uyuklama ne de uyku tutar.</li><li>Göklerde ve yerde ne varsa O'nundur.</li><li>O, kullarının önündekileri ve arkalarındakileri bilir.</li><li>O'nun kürsüsü gökleri ve yeri kaplar; onları korumak O'na ağır gelmez.</li></ul><p>Ana fikir: Allah'ın bilgisi, gücü ve hükümranlığı sınırsızdır; bu durum kader inancıyla ilişkilidir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ayetel Kürsi hangi surede ve kaçıncı ayettir?",
+     "adim": [
+      "Kur'an'ın en uzun suresi Bakara'dadır",
+      "255. ayet"
+     ],
+     "cevap": "Bakara suresi, 255. ayet"
+    },
+    {
+     "s": "Hz. Musa'nın kıssasından çıkarılabilecek bir değer yazınız.",
+     "adim": [
+      "Firavun'un zulmüne karşı hakkı savundu",
+      "Allah'a güvendi ve sabretti"
+     ],
+     "cevap": "Zulme karşı sabretmek ve Allah'a güvenmek (tevekkül)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hz. Musa'ya indirilen kutsal kitap hangisidir?",
+     "o": [
+      "Zebur",
+      "İncil",
+      "Tevrat",
+      "Kur'an-ı Kerim"
+     ],
+     "d": 2,
+     "c": "Hz. Musa'ya Tevrat indirilmiştir."
+    },
+    {
+     "s": "Hz. Musa'nın peygamberlik görevinde ona yardımcı olan kardeşi kimdir?",
+     "o": [
+      "Hz. Harun",
+      "Hz. Yusuf",
+      "Hz. Şuayb",
+      "Hz. Yakup"
+     ],
+     "d": 0,
+     "c": "Kardeşi Hz. Harun'dur."
+    },
+    {
+     "s": "Ayetel Kürsi'de Allah'ın \"her şeyi ayakta tutan\" anlamındaki ismi hangisidir?",
+     "o": [
+      "Hay",
+      "Kayyum",
+      "Rahman",
+      "Kerim"
+     ],
+     "d": 1,
+     "c": "Kayyum: her şeyi ayakta tutan, yöneten."
+    },
+    {
+     "s": "Ayetel Kürsi'de Allah'ı uyuklama ve uykunun tutmadığı bildirilir.",
+     "dy": true,
+     "c": "Ayetin anlamında geçer."
+    },
+    {
+     "s": "Hz. Musa'nın mücadele ettiği zalim hükümdar kimdir?",
+     "o": [
+      "Nemrut",
+      "Firavun",
+      "Ebu Cehil",
+      "Karun"
+     ],
+     "d": 1,
+     "c": "Hz. Musa Firavun'a karşı mücadele etti."
+    },
+    {
+     "s": "Ayetel Kürsi Bakara suresinin kaçıncı ayetidir? (rakamla)",
+     "d": [
+      "255"
+     ],
+     "c": "Bakara 255."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Okula geç kalan Ali, 'Kaderimde geç kalmak varmış' diyor.\" Bu düşünceyi değerlendiriniz.",
+   "adim": [
+    "Geç kalmak, Ali'nin iradesine bağlı (ihtiyari) bir durumdur",
+    "İnsan ihtiyari davranışlarından sorumludur",
+    "Kendi hatasını kadere yüklemek yanlıştır"
+   ],
+   "cevap": "Yanlıştır; Ali kendi iradesiyle yaptığı davranıştan sorumludur."
+  },
+  {
+   "s": "Evrendeki düzen ile bilimsel çalışmalar arasında nasıl bir ilişki vardır?",
+   "adim": [
+    "Evrendeki yasalar değişmez",
+    "Bilim insanları bu yasaları gözlemleyip keşfeder",
+    "Düzen olmasaydı bilim yapılamazdı"
+   ],
+   "cevap": "Evrendeki değişmeyen yasalar sayesinde bilim insanları doğayı inceleyip keşifler yapabilir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi kaza kavramını doğru açıklar?",
+   "o": [
+    "Allah'ın her şeyi ezelden bilmesi",
+    "Kaderde belirlenenlerin zamanı gelince gerçekleşmesi",
+    "İnsanın seçme gücü",
+    "Ölüm vakti"
+   ],
+   "d": 1,
+   "c": "Kaza: gerçekleşme."
+  },
+  {
+   "s": "Hangisi insanın <b>sorumlu tutulduğu</b> bir davranıştır?",
+   "o": [
+    "Boyunun uzun olması",
+    "Doğduğu şehir",
+    "Arkadaşına yalan söylemesi",
+    "Göz renginin kahverengi olması"
+   ],
+   "d": 2,
+   "c": "Yalan söylemek ihtiyari bir davranıştır."
+  },
+  {
+   "s": "\"Deveni bağla, sonra tevekkül et.\" hadisi hangi tutumu öğütler?",
+   "o": [
+    "Hiç çalışmadan beklemeyi",
+    "Önce tedbir alıp sonra Allah'a güvenmeyi",
+    "Her şeyi şansa bırakmayı",
+    "Sorumluluktan kaçmayı"
+   ],
+   "d": 1,
+   "c": "Önce çaba, sonra tevekkül."
+  },
+  {
+   "s": "\"Mevsimlerin düzenli olarak birbirini izlemesi\" hangi yasaya örnektir?",
+   "o": [
+    "Fiziki",
+    "Toplumsal",
+    "Psikolojik",
+    "Ahlaki"
+   ],
+   "d": 0,
+   "c": "Dünyanın hareketleriyle ilgili fiziki bir yasadır."
+  },
+  {
+   "s": "Deprem gibi afetlerden korunmak için tedbir almak kader inancına aykırıdır.",
+   "dy": false,
+   "c": "Tedbir almak İslam'ın öğüdüdür; sağlam bina yapmak bir sorumluluktur."
+  },
+  {
+   "s": "Hz. Musa'ya peygamberlik hangi dağda verilmiştir?",
+   "o": [
+    "Hira",
+    "Sevr",
+    "Tur",
+    "Uhud"
+   ],
+   "d": 2,
+   "c": "Tur Dağı."
+  },
+  {
+   "s": "Hangisi rızık kapsamına <b>girmez</b>?",
+   "o": [
+    "Sağlık",
+    "Bilgi",
+    "Yiyecek",
+    "Başkasının hakkı"
+   ],
+   "d": 3,
+   "c": "Haksız yere alınan başkasının hakkı helal rızık değildir."
+  },
+  {
+   "s": "Ayetel Kürsi'nin ana konusu nedir?",
+   "o": [
+    "Allah'ın sıfatları ve hükümranlığı",
+    "Namazın kılınışı",
+    "Peygamber kıssaları",
+    "Zekâtın verileceği yerler"
+   ],
+   "d": 0,
+   "c": "Ayet, Allah'ın sıfatlarını anlatır."
+  },
+  {
+   "s": "Allah'ın sınırsız iradesine ne ad verilir? (iki kelime)",
+   "d": [
+    "külli irade",
+    "kulli irade"
+   ],
+   "c": "Külli irade."
+  },
+  {
+   "s": "İnsanın iyi veya kötü davranışı seçme özgürlüğü vardır.",
+   "dy": true,
+   "c": "Allah insana cüz'i irade vermiştir."
+  }
+ ]
+}

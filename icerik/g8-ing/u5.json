@@ -1,0 +1,304 @@
+{
+ "no": 5,
+ "ad": "The Internet",
+ "saat": 12,
+ "ciktilar": [
+  "E8.5.L1",
+  "E8.5.L2",
+  "E8.5.SI1",
+  "E8.5.SI2",
+  "E8.5.SP1",
+  "E8.5.R1",
+  "E8.5.R2",
+  "E8.5.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "İnternet alışkanlıkları ve güvenlik",
+   "ciktilar": [
+    "E8.5.SI1 İnternet alışkanlıkları hakkında konuşur",
+    "E8.5.R1 Metinlerde ana fikri belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "İnternet kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>download / upload</td><td>indirmek / yüklemek</td></tr><tr><td>log in / log out</td><td>giriş yapmak / çıkış yapmak</td></tr><tr><td>sign up / register</td><td>kaydolmak</td></tr><tr><td>password</td><td>şifre</td></tr><tr><td>browse / surf the net</td><td>internette gezinmek</td></tr><tr><td>search engine</td><td>arama motoru</td></tr><tr><td>social media / post / share</td><td>sosyal medya / gönderi / paylaşmak</td></tr><tr><td>attachment</td><td>e-posta eki</td></tr><tr><td>cyberbullying</td><td>siber zorbalık</td></tr><tr><td>online / offline</td><td>çevrim içi / çevrim dışı</td></tr></table>"
+    },
+    {
+     "b": "Güvenli internet kuralları",
+     "h": "<p>Tavsiye ve kurallar için <b>should / shouldn't</b> ve <b>must / mustn't</b> kullanılır:</p><ul><li>You <b>should</b> use a strong password.</li><li>You <b>shouldn't</b> share your password with anyone.</li><li>You <b>mustn't</b> meet strangers you met online.</li><li>You <b>should</b> log out after using a shared computer.</li><li>You <b>shouldn't</b> open attachments from unknown people.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Ali uses '123456' as his password.\" Ali'ye ne tavsiye edersiniz?",
+     "adim": [
+      "Bu şifre kolay tahmin edilir, güvenli değil",
+      "Tavsiye: should",
+      "Güçlü şifre: harf, rakam ve sembollerden oluşur"
+     ],
+     "cevap": "You should use a strong password."
+    },
+    {
+     "s": "\"Bir dosyayı internetten bilgisayara almak\" anlamındaki fiil nedir?",
+     "adim": [
+      "İnternetten bilgisayara: aşağı → down",
+      "download"
+     ],
+     "cevap": "download"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"You should ____ after you use a computer at the library.\"",
+     "o": [
+      "log out",
+      "log in",
+      "sign up",
+      "download"
+     ],
+     "d": 0,
+     "c": "Ortak bilgisayarda işi bitince çıkış yapılır: log out."
+    },
+    {
+     "s": "Which one is <b>safe</b> online behaviour?",
+     "o": [
+      "sharing your home address",
+      "using a strong password",
+      "meeting online strangers",
+      "opening every attachment"
+     ],
+     "d": 1,
+     "c": "Güçlü şifre kullanmak güvenlidir."
+    },
+    {
+     "s": "\"I use a ____ engine to find information.\"",
+     "o": [
+      "search",
+      "social",
+      "download",
+      "post"
+     ],
+     "d": 0,
+     "c": "search engine = arama motoru."
+    },
+    {
+     "s": "\"cyberbullying\" internet üzerinden yapılan zorbalık demektir.",
+     "dy": true,
+     "c": "cyber (sanal) + bullying (zorbalık)."
+    },
+    {
+     "s": "\"You ____ share your password with your friends.\"",
+     "o": [
+      "should",
+      "shouldn't",
+      "must",
+      "have to"
+     ],
+     "d": 1,
+     "c": "Şifre paylaşılmamalı: shouldn't."
+    },
+    {
+     "s": "\"I want to ____ up for this website.\" (kaydolmak) Boşluğa tek kelime yazınız.",
+     "d": [
+      "sign"
+     ],
+     "c": "sign up = kaydolmak."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Teklifler, mazeretler, kabul ve ret",
+   "ciktilar": [
+    "E8.5.SP1 Mazeret bildirir, teklifleri kabul eder veya reddeder"
+   ],
+   "anlatim": [
+    {
+     "b": "Teklif etme ve cevap verme",
+     "h": "<table class='t'><tr><th>Teklif</th><th>Kabul</th><th>Ret + mazeret</th></tr><tr><td>Let's video chat tonight.</td><td>Great idea!</td><td>Sorry, I can't. My internet connection is down.</td></tr><tr><td>Why don't we play an online game?</td><td>OK, let's do it.</td><td>I'd like to, but I have to finish my project.</td></tr><tr><td>Shall we watch the tutorial together?</td><td>Sure.</td><td>No, thanks. I'm too tired.</td></tr></table>"
+    },
+    {
+     "b": "Mazeret kalıpları",
+     "h": "<ul><li>I <b>have to</b> + V1: I have to clean my room.</li><li>I <b>need to</b> + V1: I need to study.</li><li>My computer <b>is broken</b> / doesn't work.</li><li>I'm not allowed to + V1: I'm not allowed to play games on weekdays.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Shall we play an online game?\" — \"Sorry, ____ (have to / help my mother).\"",
+     "adim": [
+      "Ret: Sorry",
+      "Mazeret: have to + V1",
+      "help my mother"
+     ],
+     "cevap": "Sorry, I have to help my mother."
+    },
+    {
+     "s": "\"I'd like to, but my laptop is broken.\" Bu cevap kabul mü, ret mi?",
+     "adim": [
+      "\"but\" sonrası mazeret",
+      "Bilgisayarı bozuk → katılamıyor"
+     ],
+     "cevap": "Ret (mazeret: bilgisayarı bozuk)."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Why don't we search for it online?\" — \"____\"",
+     "o": [
+      "Great idea! Let's do it.",
+      "No, I am.",
+      "Yes, it isn't.",
+      "Thank you, bye."
+     ],
+     "d": 0,
+     "c": "Öneriye uygun kabul cevabı."
+    },
+    {
+     "s": "\"Let's join the online class.\" — \"Sorry, I can't. ____\"",
+     "o": [
+      "My connection is too slow.",
+      "That sounds fun.",
+      "Sure!",
+      "Why not?"
+     ],
+     "d": 0,
+     "c": "Ret sonrası mazeret gelir."
+    },
+    {
+     "s": "\"I'm not ____ to use the computer after 9 p.m.\"",
+     "o": [
+      "allowed",
+      "allow",
+      "allowing",
+      "allows"
+     ],
+     "d": 0,
+     "c": "\"be allowed to\" = izin verilmek."
+    },
+    {
+     "s": "\"Shall we …?\" kalıbı öneri yapmak için kullanılır.",
+     "dy": true,
+     "c": "Shall we watch a film? → öneri."
+    },
+    {
+     "s": "\"I ____ finish my homework first.\"",
+     "o": [
+      "have to",
+      "has to",
+      "having to",
+      "had to be"
+     ],
+     "d": 0,
+     "c": "I ile \"have to\" kullanılır."
+    },
+    {
+     "s": "\"I'd like to, ____ I have to study.\" Boşluğa bağlaç yazınız.",
+     "d": [
+      "but"
+     ],
+     "c": "Zıtlık/mazeret: but."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Read: \"Survey: 60% of the students use the Internet to do homework, 25% to play games and 15% to chat.\" Öğrenciler interneti en çok ne için kullanıyor?",
+   "adim": [
+    "Yüzdeler karşılaştırılır: 60 > 25 > 15",
+    "En yüksek: ödev"
+   ],
+   "cevap": "To do homework (60%)."
+  },
+  {
+   "s": "Write two online safety rules using \"should\" and \"shouldn't\".",
+   "adim": [
+    "Olumlu tavsiye: should",
+    "Olumsuz tavsiye: shouldn't"
+   ],
+   "cevap": "You should use strong passwords. You shouldn't talk to strangers online."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"I ____ a photo on social media yesterday.\" (paylaştım)",
+   "o": [
+    "shared",
+    "downloaded",
+    "logged out",
+    "searched"
+   ],
+   "d": 0,
+   "c": "share → shared."
+  },
+  {
+   "s": "Which one is a <b>password</b> tip?",
+   "o": [
+    "Use your birthday.",
+    "Use letters, numbers and symbols.",
+    "Write it on your desk.",
+    "Tell it to your friends."
+   ],
+   "d": 1,
+   "c": "Güçlü şifre harf, rakam ve sembol içerir."
+  },
+  {
+   "s": "\"You can ____ the file to the website.\" (yüklemek)",
+   "o": [
+    "upload",
+    "download",
+    "log out",
+    "hang up"
+   ],
+   "d": 0,
+   "c": "upload = yüklemek."
+  },
+  {
+   "s": "\"Shall we video chat?\" — \"No, thanks. ____\"",
+   "o": [
+    "I'm too busy.",
+    "Great!",
+    "Sure, why not?",
+    "I'd love to."
+   ],
+   "d": 0,
+   "c": "\"No, thanks\" sonrası mazeret: I'm too busy."
+  },
+  {
+   "s": "\"offline\" çevrim içi olmak demektir.",
+   "dy": false,
+   "c": "offline = çevrim dışı; online = çevrim içi."
+  },
+  {
+   "s": "\"You ____ give your personal information to strangers online.\"",
+   "o": [
+    "mustn't",
+    "must",
+    "should",
+    "have to"
+   ],
+   "d": 0,
+   "c": "Yasak: mustn't."
+  },
+  {
+   "s": "\"I can't send the e-mail. The ____ is too big.\"",
+   "o": [
+    "attachment",
+    "password",
+    "search engine",
+    "user"
+   ],
+   "d": 0,
+   "c": "E-posta eki çok büyük: attachment."
+  },
+  {
+   "s": "\"I spend two hours ____ every day.\" (çevrim içi) Boşluğa tek kelime yazınız.",
+   "d": [
+    "online"
+   ],
+   "c": "online = çevrim içi."
+  }
+ ]
+}

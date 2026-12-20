@@ -1,0 +1,331 @@
+{
+ "no": 3,
+ "ad": "Erdemler",
+ "saat": 20,
+ "ciktilar": [
+  "T.8.3.6",
+  "T.8.3.14",
+  "T.8.3.16"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Deyimler, atasözleri ve özdeyişler",
+   "ciktilar": [
+    "T.8.3.6 Deyim, atasözü ve özdeyişlerin metne katkısını belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Farkları",
+     "h": "<table class='t'><tr><th></th><th>Deyim</th><th>Atasözü</th><th>Özdeyiş (vecize)</th></tr><tr><td>Söyleyeni</td><td>Belli değil</td><td>Belli değil, halkın ortak malı</td><td><b>Belli</b> bir kişi</td></tr><tr><td>Yapısı</td><td>Genellikle mastar ya da kalıp söz; çoğu mecaz</td><td>Tam bir yargı bildiren cümle</td><td>Yargı bildiren cümle</td></tr><tr><td>Amacı</td><td>Anlatımı güçlendirmek</td><td>Öğüt vermek, ders çıkarmak</td><td>Düşünce aktarmak</td></tr><tr><td>Örnek</td><td>Etekleri zil çalmak</td><td>Damlaya damlaya göl olur.</td><td>\"Hayatta en hakiki mürşit ilimdir.\" (Atatürk)</td></tr></table>"
+    },
+    {
+     "b": "Metne katkısı",
+     "h": "<p>Deyim ve atasözleri anlatımı <b>kısaltır, güçlendirir ve etkileyici kılar</b>; yazarın düşüncesini destekleyen bir kanıt işlevi görür. Bir paragrafın ana düşüncesi çoğu zaman bir atasözüyle özetlenebilir.</p><p>Erdemlerle ilgili bazı atasözleri: <i>Doğru söyleyeni dokuz köyden kovarlar.</i> · <i>İyilik eden iyilik bulur.</i> · <i>Komşu komşunun külüne muhtaçtır.</i> · <i>Tatlı dil yılanı deliğinden çıkarır.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Az az biriktirerek sonunda hayalindeki bisikleti aldı.\" cümlesinin anlamına uygun atasözünü yazınız.",
+     "adim": [
+      "Küçük birikimlerin büyük sonuç vermesi"
+     ],
+     "cevap": "Damlaya damlaya göl olur."
+    },
+    {
+     "s": "\"Haberi duyunca etekleri zil çaldı.\" cümlesindeki deyimin anlamı nedir?",
+     "adim": [
+      "Bağlam: sevindirici bir haber",
+      "Etek ve zil gerçek anlamda kullanılmamış"
+     ],
+     "cevap": "Çok sevinmek"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir atasözüdür?",
+     "o": [
+      "Göz yummak",
+      "Ağzı kulaklarına varmak",
+      "Sakla samanı gelir zamanı.",
+      "Kulak vermek"
+     ],
+     "d": 2,
+     "c": "Yargı ve öğüt."
+    },
+    {
+     "s": "Söyleyeni belli olan, düşündürücü sözlere ne ad verilir?",
+     "o": [
+      "Deyim",
+      "Atasözü",
+      "Özdeyiş",
+      "Tekerleme"
+     ],
+     "d": 2,
+     "c": "Vecize."
+    },
+    {
+     "s": "\"Ağzı kulaklarına varmak\" deyimi çok sevinmek anlamındadır.",
+     "dy": true,
+     "c": "Mutluluk."
+    },
+    {
+     "s": "\"Ödevini son güne bırakınca yetiştiremedi.\" durumuna uygun söz hangisidir?",
+     "o": [
+      "Bugünün işini yarına bırakma.",
+      "Damlaya damlaya göl olur.",
+      "Bir elin nesi var, iki elin sesi var.",
+      "Tatlı dil yılanı deliğinden çıkarır."
+     ],
+     "d": 0,
+     "c": "Erteleme."
+    },
+    {
+     "s": "\"Burnundan kıl aldırmamak\" deyiminin anlamı hangisidir?",
+     "o": [
+      "Çok kibirli olmak",
+      "Hasta olmak",
+      "Çok yorulmak",
+      "Sevinmek"
+     ],
+     "d": 0,
+     "c": "Kimseyi beğenmemek."
+    },
+    {
+     "s": "Atasözleri genellikle öğüt verir.",
+     "dy": true,
+     "c": "Ders çıkarılır."
+    },
+    {
+     "s": "\"Bir elin nesi var, iki elin sesi var.\" atasözü hangi erdemi vurgular?",
+     "o": [
+      "Yardımlaşma ve iş birliği",
+      "Sabır",
+      "Cesaret",
+      "Dürüstlük"
+     ],
+     "d": 0,
+     "c": "Birlik."
+    },
+    {
+     "s": "Hangisi deyim değildir?",
+     "o": [
+      "Kulak asmamak",
+      "Gözden düşmek",
+      "İşten el çekmek",
+      "Ayağını yorganına göre uzat."
+     ],
+     "d": 3,
+     "c": "Atasözü."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Cümlede anlam",
+   "ciktilar": [
+    "T.8.3.14 Metinle ilgili soruları cevaplar",
+    "T.8.3.16 Metnin konusunu belirler (cümlede anlam ilişkileri)"
+   ],
+   "anlatim": [
+    {
+     "b": "Anlam ilişkileri",
+     "h": "<table class='t'><tr><th>İlişki</th><th>İpucu</th><th>Örnek</th></tr><tr><td><b>Neden-sonuç</b></td><td>-den, için, çünkü, diye, -ınca</td><td>Yağmur yağdığı <b>için</b> maç ertelendi.</td></tr><tr><td><b>Amaç-sonuç</b></td><td>için, diye, -mak üzere (henüz gerçekleşmemiş amaç)</td><td>Sınavı kazanmak <b>için</b> çalışıyor.</td></tr><tr><td><b>Koşul-sonuç</b></td><td>-sa, -se, -dıkça, -madıkça</td><td>Erken yatarsan dinç uyanırsın.</td></tr><tr><td><b>Karşılaştırma</b></td><td>daha, en, -den, gibi, kadar</td><td>Bu kitap ötekinden daha sürükleyici.</td></tr></table><div class='box key'><b>Ayırt etme</b>Neden-sonuçta eylem <b>gerçekleşmiştir</b>, amaç-sonuçta ise <b>hedeflenir</b>. \"Niçin?\" sorusunun cevabı sebepse neden-sonuç, hedefse amaç-sonuçtur.</div>"
+    },
+    {
+     "b": "Öznel ve nesnel yargı",
+     "h": "<p><b>Nesnel</b> yargı kanıtlanabilir, kişiden kişiye değişmez: <i>Türkiye'nin başkenti Ankara'dır.</i></p><p><b>Öznel</b> yargı kişisel görüş içerir, tartışılabilir: <i>Ankara en güzel şehirdir.</i></p><p>Cümlede ayrıca <b>örtülü anlam</b> (söylenmeden anlaşılan) olabilir: <i>Bu yıl da kitap fuarına gittik.</i> → Daha önce de gidilmiş.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"İhtiyaç sahiplerine ulaşmak için kampanya başlattılar.\" cümlesinde hangi anlam ilişkisi vardır?",
+     "adim": [
+      "Kampanyanın amacı ihtiyaç sahiplerine ulaşmak",
+      "Henüz hedeflenen bir durum"
+     ],
+     "cevap": "Amaç-sonuç"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Yalan söylediği için kimse ona güvenmiyor.\" cümlesinde hangi anlam ilişkisi vardır?",
+     "o": [
+      "Amaç-sonuç",
+      "Neden-sonuç",
+      "Koşul-sonuç",
+      "Karşılaştırma"
+     ],
+     "d": 1,
+     "c": "Yalan söylemiş: gerçekleşmiş sebep."
+    },
+    {
+     "s": "Hangisi nesnel bir yargıdır?",
+     "o": [
+      "Bu film çok sıkıcıydı.",
+      "Su 100 °C'de kaynar.",
+      "En güzel mevsim bahardır.",
+      "Bu şarkı harika."
+     ],
+     "d": 1,
+     "c": "Kanıtlanabilir."
+    },
+    {
+     "s": "\"Yardım edersen işimiz çabuk biter.\" cümlesi koşul-sonuç ilişkisi içerir.",
+     "dy": true,
+     "c": "-sa/-se."
+    },
+    {
+     "s": "\"Kardeşini sevindirmek için ona hediye aldı.\" cümlesindeki ilişki hangisidir?",
+     "o": [
+      "Neden-sonuç",
+      "Amaç-sonuç",
+      "Koşul-sonuç",
+      "Karşılaştırma"
+     ],
+     "d": 1,
+     "c": "Hedef."
+    },
+    {
+     "s": "\"Bu sefer de geç kaldı.\" cümlesinden hangi örtülü anlam çıkarılır?",
+     "o": [
+      "Daha önce de geç kalmıştır.",
+      "Hiç geç kalmaz.",
+      "Erken gelmiştir.",
+      "Hasta olmuştur."
+     ],
+     "d": 0,
+     "c": "\"de\" bağlacı."
+    },
+    {
+     "s": "\"Bence bu kitap yılın en iyisi.\" cümlesi nesnel bir yargıdır.",
+     "dy": false,
+     "c": "Kişisel görüş: öznel."
+    },
+    {
+     "s": "\"Ali, Ahmet'ten daha uzun boyludur.\" cümlesinde hangi anlam ilişkisi vardır?",
+     "o": [
+      "Karşılaştırma",
+      "Amaç-sonuç",
+      "Koşul",
+      "Neden-sonuç"
+     ],
+     "d": 0,
+     "c": "daha, -den."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Dürüst insanlar başlangıçta kaybediyor gibi görünse de sonunda hep kazanır. Çünkü güven, zamanla büyüyen bir sermayedir.\" Bu metnin ana düşüncesine en uygun atasözü hangisidir?",
+   "adim": [
+    "Ana düşünce: dürüstlük sonunda kazandırır"
+   ],
+   "cevap": "Doğruluk her kapıyı açar."
+  },
+  {
+   "s": "\"Hasta olduğu için okula gelmedi.\" ve \"İyileşmek için dinleniyor.\" cümlelerini anlam ilişkisi bakımından karşılaştırınız.",
+   "adim": [
+    "Birinci: hastalık gerçekleşmiş sebep → neden-sonuç",
+    "İkinci: iyileşmek hedef → amaç-sonuç"
+   ],
+   "cevap": "1. neden-sonuç, 2. amaç-sonuç"
+  },
+  {
+   "s": "\"Elini sıcak sudan soğuk suya sokmamak\" deyimini anlamıyla birlikte bir cümlede kullanınız.",
+   "adim": [
+    "Anlamı: hiçbir işe yardım etmemek, zahmete girmemek"
+   ],
+   "cevap": "Ör.: Evde elini sıcak sudan soğuk suya sokmadığı için annesi çok yoruluyor."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"İyilik yap denize at, balık bilmezse Halik bilir.\" atasözü hangi erdemi öğütler?",
+   "o": [
+    "Karşılık beklemeden iyilik yapmak",
+    "Tutumlu olmak",
+    "Çalışkan olmak",
+    "Cesur olmak"
+   ],
+   "d": 0,
+   "c": "Karşılıksız iyilik."
+  },
+  {
+   "s": "Hangisinde amaç-sonuç ilişkisi vardır?",
+   "o": [
+    "Çok çalıştığı için kazandı.",
+    "Kazanmak için çok çalışıyor.",
+    "Çalışırsa kazanır.",
+    "Ondan daha çok çalışıyor."
+   ],
+   "d": 1,
+   "c": "Hedef."
+  },
+  {
+   "s": "Deyimlerin söyleyeni bellidir.",
+   "dy": false,
+   "c": "Özdeyişlerin söyleyeni bellidir."
+  },
+  {
+   "s": "\"Kulak misafiri olmak\" deyiminin anlamı hangisidir?",
+   "o": [
+    "Başkalarının konuşmasını istemeden duymak",
+    "Misafir ağırlamak",
+    "Kulağı ağrımak",
+    "Dinlememek"
+   ],
+   "d": 0,
+   "c": "Konuşmaya tanık olmak."
+  },
+  {
+   "s": "\"Türkiye'nin en uzun nehri Kızılırmak'tır.\" cümlesi öznel bir yargıdır.",
+   "dy": false,
+   "c": "Kanıtlanabilir: nesnel."
+  },
+  {
+   "s": "\"Komşu komşunun külüne muhtaçtır.\" atasözü hangi değeri vurgular?",
+   "o": [
+    "Komşuluk ve dayanışma",
+    "Temizlik",
+    "Sabır",
+    "Tasarruf"
+   ],
+   "d": 0,
+   "c": "Dayanışma."
+  },
+  {
+   "s": "\"Sen gelmezsen ben de gitmem.\" cümlesinde hangi anlam ilişkisi vardır?",
+   "o": [
+    "Koşul-sonuç",
+    "Neden-sonuç",
+    "Amaç-sonuç",
+    "Karşılaştırma"
+   ],
+   "d": 0,
+   "c": "-mezsen."
+  },
+  {
+   "s": "\"Gözden düşmek\" deyimi, eski değerini ve sevgisini kaybetmek anlamındadır.",
+   "dy": true,
+   "c": "Mecaz anlamlı deyim."
+  },
+  {
+   "s": "Hangisi özdeyiştir?",
+   "o": [
+    "Sabrın sonu selamettir.",
+    "\"Yurtta sulh, cihanda sulh.\" (Atatürk)",
+    "Göze girmek",
+    "Dost acı söyler."
+   ],
+   "d": 1,
+   "c": "Söyleyeni belli."
+  },
+  {
+   "s": "\"Hava soğuk olduğu için kalın giyindi.\" cümlesindeki ilişki neden-sonuçtur.",
+   "dy": true,
+   "c": "Gerçekleşmiş sebep."
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+  "no": 1,
+  "ad": "Geometrik Şekiller",
+  "saat": 38,
+  "ciktilar": ["MAT.5.3.1", "MAT.5.3.2", "MAT.5.3.3", "MAT.5.3.4", "MAT.5.3.5", "MAT.5.3.6", "MAT.5.3.7"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Temel geometrik kavramlar ve çizimler",
+      "ciktilar": ["MAT.5.3.1 Temel geometrik çizimler için araç ve teknolojiden yararlanma", "MAT.5.3.2 Temel çizimlere dayalı deneyimleri yansıtma"],
+      "anlatim": [
+        {"b": "Nokta, doğru, doğru parçası ve ışın", "h": "<p>Geometrinin en temel yapı taşı <b>nokta</b>dır. Noktanın boyutu yoktur; yalnızca bir yeri gösterir ve büyük harfle adlandırılır: A noktası.</p><div class='fig'><svg viewBox='0 0 520 170' width='520'><g stroke='currentColor' stroke-width='2.5' fill='none' stroke-linecap='round'><path d='M20 40 H200'/><path d='M14 40 l10 -6 M14 40 l10 6 M206 40 l-10 -6 M206 40 l-10 6'/><path d='M280 40 H460'/><path d='M40 120 H200'/><path d='M206 120 l-10 -6 M206 120 l-10 6'/></g><g fill='currentColor'><circle cx='70' cy='40' r='5'/><circle cx='150' cy='40' r='5'/><circle cx='280' cy='40' r='5'/><circle cx='460' cy='40' r='5'/><circle cx='40' cy='120' r='5'/><circle cx='120' cy='120' r='5'/><circle cx='370' cy='120' r='6'/></g><g fill='currentColor' font-size='16' font-family='Lexend,sans-serif'><text x='62' y='68'>A</text><text x='143' y='68'>B</text><text x='272' y='68'>C</text><text x='452' y='68'>D</text><text x='34' y='148'>K</text><text x='113' y='148'>L</text><text x='378' y='115'>M</text><text x='60' y='22'>AB doğrusu</text><text x='310' y='22'>CD doğru parçası [CD]</text><text x='60' y='100'>KL ışını [KL</text><text x='340' y='150'>M noktası</text></g></svg></div><ul><li><b>Doğru:</b> İki yönde sonsuza kadar uzar, başı ve sonu yoktur. Üzerindeki iki noktayla adlandırılır: AB doğrusu. Bir doğru ölçülemez.</li><li><b>Doğru parçası:</b> Bir doğrunun iki noktası arasında kalan sınırlı parçasıdır: [CD]. Uzunluğu cetvelle ölçülebilir.</li><li><b>Işın:</b> Bir noktadan başlayıp tek yönde sonsuza uzar: [KL. Başlangıç noktası köşeli parantezle gösterilir.</li></ul><div class='box key'><b>Unutma</b>İki noktadan yalnızca bir doğru geçer. Bir noktadan ise sonsuz sayıda doğru geçer.</div>"},
+        {"b": "Düzlem ve dikme", "h": "<p><b>Düzlem</b>, her yönde sonsuza uzanan düz bir yüzey gibi düşünülür. Defter sayfası, masa yüzeyi ve sınıf tahtası düzlemin bir parçasını modeller.</p><p>Bir doğruya <b>dik</b> olarak çizilen doğruya <b>dikme</b> denir. Dikme ile doğru arasında 90°'lik açı oluşur ve köşeye küçük bir kare çizilerek gösterilir.</p><div class='fig'><svg viewBox='0 0 300 160' width='300'><g stroke='currentColor' stroke-width='2.5' stroke-linecap='round'><path d='M20 130 H280'/><path d='M150 130 V20'/></g><path d='M150 130 h16 v-16 h-16' fill='none' stroke='var(--c)' stroke-width='2.5'/><text x='160' y='30' font-size='15' fill='currentColor' font-family='Lexend'>dikme</text><text x='230' y='150' font-size='15' fill='currentColor' font-family='Lexend'>d doğrusu</text></svg></div>"},
+        {"b": "Çizim araçları", "h": "<table class='t'><tr><th>Araç</th><th>Ne için kullanılır?</th></tr><tr><td>Cetvel</td><td>Doğru, doğru parçası ve ışın çizmek; uzunluk ölçmek</td></tr><tr><td>Gönye</td><td>Dik açı ve dikme çizmek</td></tr><tr><td>İletki</td><td>Açı ölçmek ve istenen ölçüde açı çizmek</td></tr><tr><td>Pergel</td><td>Çember çizmek, uzunluk taşımak</td></tr><tr><td>Dinamik geometri yazılımı</td><td>Şekilleri bilgisayarda çizip sürükleyerek incelemek</td></tr></table><div class='box'><b>Deneyim</b>Kâğıdı ikiye katlayıp katlama çizgisini tekrar kendi üzerine katlarsan iki katlama çizgisi birbirine dik olur. Böylece araç kullanmadan da dikme elde edebilirsin.</div>"}
+      ],
+      "ornekler": [
+        {"s": "Aşağıdakilerden hangisi bir ışını modeller?", "o": ["Masanın bir kenarı", "El fenerinden çıkan ışık", "İki şehir arasındaki düz yol", "Cetvelin uzunluğu"], "adim": ["Işın bir noktadan başlar ve tek yönde sonsuza gider.", "Masanın kenarı, şehirler arası yol ve cetvel iki uçta biter: bunlar doğru parçasıdır.", "El fenerinin ışığı fenerden başlar ve tek yönde ilerler."], "cevap": "B"},
+        {"s": "Bir düzlemde A, B ve C noktaları aynı doğru üzerinde değildir. Bu noktaların herhangi ikisinden geçen kaç farklı doğru çizilebilir?", "adim": ["İki noktadan yalnızca bir doğru geçer.", "Nokta çiftleri: A-B, A-C, B-C. Toplam 3 çift vardır.", "Noktalar aynı doğru üzerinde olmadığı için her çift farklı bir doğru verir."], "cevap": "3 doğru"},
+        {"s": "[KL ışını ile [LK ışını aynı mıdır? Açıklayınız.", "adim": ["[KL ışını K noktasından başlar ve L yönünde sonsuza gider.", "[LK ışını L noktasından başlar ve K yönünde sonsuza gider.", "Başlangıç noktaları ve yönleri farklıdır."], "cevap": "Hayır, aynı değildir."}
+      ],
+      "test": [
+        {"s": "Başlangıç noktası olup tek yönde sonsuza uzanan çizgiye ne ad verilir?", "o": ["Doğru", "Işın", "Doğru parçası", "Nokta"], "d": 1, "c": "Işın bir noktadan başlar, tek yönde sınırsız uzar."},
+        {"s": "Uzunluğu ölçülebilen hangisidir?", "o": ["AB doğrusu", "[AB ışını", "[AB] doğru parçası", "Düzlem"], "d": 2, "c": "Doğru ve ışın sonsuza uzadığı için ölçülemez. Doğru parçasının iki ucu vardır ve uzunluğu ölçülür."},
+        {"s": "Bir noktadan kaç doğru geçer?", "o": ["1", "2", "10", "Sonsuz sayıda"], "d": 3, "c": "Bir noktadan her yöne doğru çizilebilir: sonsuz sayıda doğru geçer."},
+        {"s": "Bir doğruya dik çizmek için en uygun araç hangisidir?", "o": ["Pergel", "Gönye", "İletki", "Hesap makinesi"], "d": 1, "c": "Gönyenin bir köşesi 90° olduğu için dikme çizmede kullanılır."},
+        {"s": "Dikme ile doğru arasında oluşan açı kaç derecedir? (Yalnızca sayıyı yaz)", "d": ["90"], "num": true, "c": "Dik açı 90°'dir."},
+        {"s": "\"İki farklı noktadan yalnızca bir doğru geçer.\" Bu ifade doğru mu?", "dy": true, "c": "Evet. İki noktadan geçen doğru tektir."},
+        {"s": "Defter sayfası aşağıdakilerden hangisine model olur?", "o": ["Nokta", "Işın", "Düzlemin bir parçası", "Doğru"], "d": 2, "c": "Düz ve geniş bir yüzey olan sayfa, düzlemin bir parçasını modeller."},
+        {"s": "Aynı doğru üzerinde olmayan 4 noktadan, ikişer ikişer kaç farklı doğru çizilebilir?", "d": ["6"], "num": true, "c": "Nokta çiftleri: AB, AC, AD, BC, BD, CD. Toplam 6 doğru çizilir."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Açılar ve açı ölçme",
+      "ciktilar": ["MAT.5.3.3 Açıları ölçmek için araç ve teknolojiden yararlanma"],
+      "anlatim": [
+        {"b": "Açı nedir?", "h": "<p>Başlangıç noktaları aynı olan iki ışının oluşturduğu şekle <b>açı</b> denir. Işınlar açının <b>kolları</b>, ortak başlangıç noktası açının <b>köşesi</b>dir.</p><div class='fig'><svg viewBox='0 0 300 170' width='300'><g stroke='currentColor' stroke-width='2.5' stroke-linecap='round'><path d='M40 140 H270'/><path d='M40 140 L210 30'/></g><path d='M90 140 A50 50 0 0 0 82 113' fill='none' stroke='var(--c)' stroke-width='3'/><circle cx='40' cy='140' r='5' fill='currentColor'/><g font-family='Lexend' font-size='16' fill='currentColor'><text x='28' y='162'>B</text><text x='212' y='26'>A</text><text x='262' y='162'>C</text><text x='100' y='132' fill='var(--c)'>35°</text></g></svg></div><p>Bu açı <b>ABC açısı</b> diye okunur ve ∡ABC biçiminde yazılır. Köşe harfi her zaman ortada yazılır. Açının ölçüsü <b>derece</b> ile ifade edilir: m(∡ABC) = 35°.</p>"},
+        {"b": "İletki ile açı ölçme", "h": "<ol><li>İletkinin merkezini açının köşesine yerleştir.</li><li>İletkinin 0 çizgisini kollardan biriyle çakıştır.</li><li>Öbür kolun iletkide hangi sayıya geldiğini oku. Saymaya başladığın 0'ın bulunduğu sıradaki (iç ya da dış) sayıları kullan.</li></ol><div class='box warn'><b>Sık yapılan hata</b>Dar bir açıyı ölçerken yanlış sıradan okuyup 35° yerine 145° yazmak. Açıya bak: dik açıdan küçük görünüyorsa ölçüsü 90°'den küçük olmalıdır.</div>"},
+        {"b": "Açı türleri", "h": "<div class='scroll'><table class='t'><tr><th>Açı</th><th>Ölçüsü</th></tr><tr><td>Dar açı</td><td>0° ile 90° arası</td></tr><tr><td>Dik açı</td><td>Tam 90°</td></tr><tr><td>Geniş açı</td><td>90° ile 180° arası</td></tr><tr><td>Doğru açı</td><td>Tam 180°</td></tr><tr><td>Tam açı</td><td>Tam 360°</td></tr></table></div><div class='box key'><b>Saatle düşün</b>Saat 3'te akrep ile yelkovan arasında dik açı (90°), saat 6'da doğru açı (180°) oluşur. Saat 1'de dar açı, saat 5'te geniş açı vardır.</div>"}
+      ],
+      "ornekler": [
+        {"s": "Saat 4:00'te akrep ile yelkovan arasındaki küçük açının ölçüsü kaç derecedir?", "adim": ["Saat kadranı 12 eşit parçaya bölünmüştür ve tam tur 360°'dir.", "İki ardışık sayı arası 360 ÷ 12 = 30°'dir.", "Saat 4'te yelkovan 12'de, akrep 4'tedir: arada 4 aralık vardır.", "4 × 30 = 120°"], "cevap": "120° (geniş açı)"},
+        {"s": "Bir öğrenci iletkiyle ölçtüğü dar açıyı 140° olarak yazmıştır. Hatası nedir, doğru ölçü kaçtır?", "adim": ["Dar açı 90°'den küçüktür; 140° olamaz.", "Öğrenci iletkinin öbür sırasındaki sayıyı okumuştur.", "İki sıra arasındaki ilişki: iki okuma toplamı 180°'dir.", "180 − 140 = 40°"], "cevap": "40°"},
+        {"s": "Aşağıdaki açılardan hangisi geniş açıdır?", "o": ["45°", "90°", "125°", "180°"], "adim": ["Geniş açı 90°'den büyük, 180°'den küçüktür.", "45° dar, 90° dik, 180° doğru açıdır.", "125° bu aralıktadır."], "cevap": "C) 125°"}
+      ],
+      "test": [
+        {"s": "Ölçüsü 90° olan açıya ne denir?", "o": ["Dar açı", "Dik açı", "Geniş açı", "Doğru açı"], "d": 1, "c": "90° dik açıdır."},
+        {"s": "Hangisi dar açıdır?", "o": ["89°", "90°", "91°", "180°"], "d": 0, "c": "Dar açı 90°'den küçüktür: 89°."},
+        {"s": "∡KLM açısının köşesi hangi noktadır?", "o": ["K", "L", "M", "Köşesi yoktur"], "d": 1, "c": "Açı adlandırılırken köşe harfi ortada yazılır."},
+        {"s": "Saat 3:00'te akrep ile yelkovan arasındaki açı kaç derecedir?", "d": ["90"], "num": true, "c": "3 aralık × 30° = 90°."},
+        {"s": "Saat 2:00'te akrep ile yelkovan arasındaki küçük açının türü nedir?", "o": ["Dar açı", "Dik açı", "Geniş açı", "Doğru açı"], "d": 0, "c": "2 × 30° = 60°, 90°'den küçük: dar açı."},
+        {"s": "Doğru açının ölçüsü kaç derecedir?", "d": ["180"], "num": true, "c": "Doğru açı bir doğru gibi düz görünür: 180°."},
+        {"s": "İletkiyle açı ölçerken ilk yapılması gereken nedir?", "o": ["Açının kollarını uzatmak", "İletkinin merkezini açının köşesine yerleştirmek", "Pergeli açmak", "Açıyı ikiye bölmek"], "d": 1, "c": "Önce iletkinin merkezi köşeye konur, sonra 0 çizgisi bir kola çakıştırılır."},
+        {"s": "Ölçüsü 179° olan bir açı geniş açıdır.", "dy": true, "c": "179°, 90° ile 180° arasındadır: geniş açı."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Doğruların oluşturduğu açılar",
+      "ciktilar": ["MAT.5.3.4 İki veya üç doğrunun birbirine göre durumuna bağlı açılara dair çıkarım yapma"],
+      "anlatim": [
+        {"b": "İki doğrunun durumu", "h": "<p>Düzlemdeki iki doğru üç biçimde olabilir:</p><ul><li><b>Kesişen doğrular:</b> Bir noktada kesişir. Kesiştiklerinde dört açı oluşur.</li><li><b>Paralel doğrular:</b> Hiç kesişmez, aralarındaki uzaklık her yerde aynıdır. d ∥ k biçiminde gösterilir. Tren rayları paralel doğruları modeller.</li><li><b>Çakışık doğrular:</b> Üst üste gelir, bütün noktaları ortaktır.</li></ul><p>Kesişen doğrular 90° açıyla kesişiyorsa <b>dik kesişen doğrular</b>dır: d ⊥ k.</p>"},
+        {"b": "Komşu, tümler ve bütünler açılar", "h": "<ul><li><b>Komşu açılar:</b> Köşeleri ve birer kolları ortak olan, iç bölgeleri ayrı iki açı.</li><li><b>Tümler açılar:</b> Ölçüleri toplamı 90° olan iki açı. 30° ile 60° tümlerdir.</li><li><b>Bütünler açılar:</b> Ölçüleri toplamı 180° olan iki açı. 110° ile 70° bütünlerdir.</li></ul><div class='fig'><svg viewBox='0 0 320 150' width='320'><g stroke='currentColor' stroke-width='2.5' stroke-linecap='round'><path d='M20 120 H300'/><path d='M160 120 L250 30'/></g><path d='M195 120 A35 35 0 0 0 185 95' fill='none' stroke='var(--c)' stroke-width='3'/><path d='M120 120 A40 40 0 0 1 188 92' fill='none' stroke='#0e8f7e' stroke-width='3'/><g font-family='Lexend' font-size='15' fill='currentColor'><text x='200' y='112' fill='var(--c)'>45°</text><text x='112' y='96' fill='#0e8f7e'>135°</text></g></svg></div><p>Bir doğru üzerinde yan yana duran iki komşu açı bütünlerdir: 45° + 135° = 180°.</p>"},
+        {"b": "Ters açılar", "h": "<p>İki doğru kesiştiğinde karşılıklı (sırt sırta) duran açılara <b>ters açılar</b> denir. <b>Ters açıların ölçüleri eşittir.</b></p><div class='fig'><svg viewBox='0 0 300 180' width='300'><g stroke='currentColor' stroke-width='2.5' stroke-linecap='round'><path d='M30 150 L270 30'/><path d='M30 40 L270 140'/></g><g font-family='Lexend' font-size='16'><text x='130' y='72' fill='var(--c)'>a</text><text x='160' y='126' fill='var(--c)'>a</text><text x='90' y='100' fill='#0e8f7e'>b</text><text x='196' y='96' fill='#0e8f7e'>b</text></g></svg></div><div class='box key'><b>Kural</b>Kesişen iki doğrunun oluşturduğu dört açının toplamı 360°'dir. Komşu iki açı bütünler, karşılıklı iki açı eştir.</div>"},
+        {"b": "Üç doğru: paralel iki doğru ve bir kesen", "h": "<p>Paralel iki doğruyu üçüncü bir doğru (kesen) kestiğinde 8 açı oluşur. Bu açılardan aynı konumda olanlar (yöndeş açılar) eşittir. Bu yüzden 8 açının hepsi yalnızca iki farklı ölçüden oluşur ve bu iki ölçü bütünlerdir.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Kesişen iki doğrunun oluşturduğu açılardan biri 65°'tir. Diğer üç açının ölçüleri nedir?", "adim": ["Bu açının tersi de 65°'tir (ters açılar eşittir).", "Komşu açı 180 − 65 = 115°'tir (bütünler).", "115°'lik açının tersi de 115°'tir.", "Kontrol: 65 + 115 + 65 + 115 = 360°"], "cevap": "65°, 115°, 115°"},
+        {"s": "Tümler iki açıdan biri diğerinin 2 katıdır. Büyük açı kaç derecedir?", "adim": ["Küçük açıya 1 parça dersek büyük açı 2 parçadır: toplam 3 parça.", "Tümler açıların toplamı 90°'dir: 3 parça = 90°.", "1 parça = 30°, büyük açı = 2 × 30 = 60°."], "cevap": "60°"},
+        {"s": "Bir açının bütünleri 130°'dir. Bu açının tümleri kaç derecedir?", "adim": ["Açı = 180 − 130 = 50°.", "Tümleri = 90 − 50 = 40°."], "cevap": "40°"}
+      ],
+      "test": [
+        {"s": "Hiç kesişmeyen iki doğruya ne denir?", "o": ["Dik doğrular", "Paralel doğrular", "Kesişen doğrular", "Çakışık doğrular"], "d": 1, "c": "Paralel doğrular hiçbir noktada kesişmez."},
+        {"s": "35°'lik açının tümleri kaç derecedir?", "d": ["55"], "num": true, "c": "90 − 35 = 55°."},
+        {"s": "35°'lik açının bütünleri kaç derecedir?", "d": ["145"], "num": true, "c": "180 − 35 = 145°."},
+        {"s": "Kesişen iki doğrunun oluşturduğu açılardan biri 100°'dir. Bu açının ters açısı kaç derecedir?", "o": ["80°", "100°", "180°", "260°"], "d": 1, "c": "Ters açılar eşittir: 100°."},
+        {"s": "Kesişen iki doğrunun oluşturduğu dört açının ölçüleri toplamı kaçtır?", "o": ["90°", "180°", "270°", "360°"], "d": 3, "c": "Dört açı bir tam tur oluşturur: 360°."},
+        {"s": "Aşağıdaki açı çiftlerinden hangisi bütünlerdir?", "o": ["40° ve 50°", "70° ve 110°", "90° ve 100°", "60° ve 60°"], "d": 1, "c": "70 + 110 = 180°."},
+        {"s": "Dik kesişen iki doğrunun oluşturduğu açıların hepsi 90°'dir.", "dy": true, "c": "Bir açı 90° ise komşusu 180 − 90 = 90°, ters açıları da 90° olur."},
+        {"s": "Bütünler iki açıdan biri diğerinden 40° büyüktür. Küçük açı kaç derecedir?", "d": ["70"], "num": true, "c": "Küçük açı x ise x + x + 40 = 180, 2x = 140, x = 70°. Büyük açı 110°."}
+      ]
+    },
+    {
+      "no": 4,
+      "ad": "Çokgenler",
+      "ciktilar": ["MAT.5.3.5 Çokgenleri ardışık kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlama", "MAT.5.3.6 Çokgenlerin özelliklerine dair deneyimleri yansıtma"],
+      "anlatim": [
+        {"b": "Çokgen nasıl oluşur?", "h": "<p>Düzlemde en az üç doğru, son doğru ilkiyle kesişecek biçimde ardışık olarak kesiştiğinde kapalı bir bölge oluşur. Doğru parçalarından oluşan bu kapalı şekle <b>çokgen</b> denir.</p><ul><li>Çokgeni oluşturan doğru parçaları <b>kenar</b>, kenarların birleştiği noktalar <b>köşe</b>dir.</li><li>Kenarların iç bölgede oluşturduğu açılar <b>iç açı</b>dır.</li><li>Bir çokgende kenar, köşe ve iç açı sayıları eşittir.</li></ul><div class='box warn'><b>Çokgen değildir</b>Çember (eğri çizgiden oluşur), açık şekiller ve kenarları birbirini kesen şekiller çokgen değildir.</div>"},
+        {"b": "Çokgenlerin adlandırılması", "h": "<div class='scroll'><table class='t'><tr><th>Kenar sayısı</th><th>Adı</th><th>İç açılar toplamı</th></tr><tr><td>3</td><td>Üçgen</td><td>180°</td></tr><tr><td>4</td><td>Dörtgen</td><td>360°</td></tr><tr><td>5</td><td>Beşgen</td><td>540°</td></tr><tr><td>6</td><td>Altıgen</td><td>720°</td></tr><tr><td>8</td><td>Sekizgen</td><td>1080°</td></tr></table></div><p>Bütün kenarları ve bütün iç açıları eşit olan çokgene <b>düzgün çokgen</b> denir. Kare düzgün dörtgen, eşkenar üçgen düzgün üçgendir. Arı peteğinin gözleri düzgün altıgene benzer.</p>"},
+        {"b": "Üçgende iç açılar", "h": "<p>Kâğıttan bir üçgen kes, üç köşesini yırtıp köşeleri yan yana getir: üç açı birlikte bir <b>doğru açı</b> oluşturur.</p><div class='box key'><b>Genelleme</b>Üçgenin iç açılarının ölçüleri toplamı 180°'dir. Dörtgen bir köşegenle iki üçgene ayrıldığı için iç açıları toplamı 2 × 180° = 360°'dir.</div>"}
+      ],
+      "ornekler": [
+        {"s": "Bir üçgenin iki iç açısı 50° ve 75°'tir. Üçüncü açı kaç derecedir?", "adim": ["Üçgenin iç açıları toplamı 180°'dir.", "50 + 75 = 125", "180 − 125 = 55°"], "cevap": "55°"},
+        {"s": "Düzgün bir beşgenin çevresi 40 cm'dir. Bir kenarı kaç cm'dir?", "adim": ["Düzgün beşgenin 5 kenarı eşittir.", "40 ÷ 5 = 8"], "cevap": "8 cm"},
+        {"s": "Bir dörtgenin üç iç açısı 90°, 90° ve 110°'dir. Dördüncü açı kaç derecedir?", "adim": ["Dörtgenin iç açıları toplamı 360°'dir.", "90 + 90 + 110 = 290", "360 − 290 = 70°"], "cevap": "70°"}
+      ],
+      "test": [
+        {"s": "Altıgenin kaç köşesi vardır?", "d": ["6"], "num": true, "c": "Çokgende köşe sayısı kenar sayısına eşittir."},
+        {"s": "Hangisi çokgen değildir?", "o": ["Kare", "Üçgen", "Çember", "Beşgen"], "d": 2, "c": "Çember eğri bir çizgidir, doğru parçalarından oluşmaz."},
+        {"s": "Üçgenin iç açılarının ölçüleri toplamı kaç derecedir?", "d": ["180"], "num": true, "c": "Üç açı birleşince doğru açı oluşur: 180°."},
+        {"s": "Bir üçgenin iki açısı 40° ve 60°'tir. Üçüncü açı kaç derecedir?", "o": ["60°", "80°", "100°", "120°"], "d": 1, "c": "180 − (40 + 60) = 80°."},
+        {"s": "Bütün kenarları ve açıları eşit olan dörtgen hangisidir?", "o": ["Dikdörtgen", "Kare", "Yamuk", "Paralelkenar"], "d": 1, "c": "Kare düzgün dörtgendir."},
+        {"s": "Düzgün altıgenin bir kenarı 7 cm ise çevresi kaç cm'dir?", "d": ["42"], "num": true, "c": "6 × 7 = 42 cm."},
+        {"s": "Dörtgenin iç açıları toplamı 360°'dir.", "dy": true, "c": "Dörtgen iki üçgene ayrılır: 2 × 180 = 360°."},
+        {"s": "Eşkenar üçgenin bir iç açısı kaç derecedir?", "d": ["60"], "num": true, "c": "Üç açı eşit: 180 ÷ 3 = 60°."}
+      ]
+    },
+    {
+      "no": 5,
+      "ad": "Çember ve üçgen inşası",
+      "ciktilar": ["MAT.5.3.7 Kesişen iki çemberle inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapma"],
+      "anlatim": [
+        {"b": "Çember ve daire", "h": "<p>Bir düzlemde sabit bir noktaya eşit uzaklıktaki noktaların oluşturduğu kapalı eğriye <b>çember</b> denir. Sabit nokta <b>merkez</b>dir.</p><ul><li><b>Yarıçap (r):</b> Merkezi çember üzerindeki bir noktaya birleştiren doğru parçası.</li><li><b>Çap:</b> Merkezden geçen ve uçları çember üzerinde olan doğru parçası. Çap = 2 × yarıçap.</li><li><b>Daire:</b> Çember ile çemberin iç bölgesinin birleşimi. Çember bir halka gibi, daire ise bozuk para gibidir.</li></ul><div class='fig'><svg viewBox='0 0 220 200' width='220'><circle cx='110' cy='100' r='80' fill='none' stroke='currentColor' stroke-width='2.5'/><path d='M30 100 H190' stroke='var(--c)' stroke-width='2.5'/><path d='M110 100 L160 38' stroke='#0e8f7e' stroke-width='2.5'/><circle cx='110' cy='100' r='4' fill='currentColor'/><g font-family='Lexend' font-size='14' fill='currentColor'><text x='100' y='122'>M</text><text x='60' y='92' fill='var(--c)'>çap</text><text x='140' y='80' fill='#0e8f7e'>r</text></g></svg></div>"},
+        {"b": "Pergelle üçgen inşa etme", "h": "<p>[AB] doğru parçasını çiz. Pergeli A merkezli bir çember, sonra B merkezli bir çember çizecek biçimde aç. İki çember iki noktada kesişir. Kesişim noktalarından birine C dersen ABC üçgenini elde edersin.</p><ul><li>AC uzunluğu, A merkezli çemberin yarıçapıdır.</li><li>BC uzunluğu, B merkezli çemberin yarıçapıdır.</li></ul><div class='box key'><b>Çıkarım</b>İki çemberin yarıçapı da AB'ye eşitse üç kenar eşit olur: <b>eşkenar üçgen</b>. Yarıçaplar birbirine eşit ama AB'den farklıysa iki kenar eşit olur: <b>ikizkenar üçgen</b>. Yarıçaplar farklı ve AB'den de farklıysa <b>çeşitkenar üçgen</b> oluşur.</div><p>Not: İki çemberin kesişebilmesi için yarıçapların toplamı AB'den büyük olmalıdır. Bu da bir üçgende iki kenar uzunluğunun toplamının üçüncüden büyük olduğunu gösterir.</p>"},
+        {"b": "Açılarına göre üçgenler", "h": "<ul><li><b>Dar açılı üçgen:</b> Üç açısı da dar.</li><li><b>Dik üçgen:</b> Bir açısı 90°.</li><li><b>Geniş açılı üçgen:</b> Bir açısı geniş.</li></ul><p>Bir üçgende en fazla bir dik ya da bir geniş açı olabilir, çünkü iç açılar toplamı 180°'dir.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Yarıçapı 6 cm olan bir çemberin çapı kaç cm'dir?", "adim": ["Çap = 2 × yarıçap", "2 × 6 = 12"], "cevap": "12 cm"},
+        {"s": "|AB| = 5 cm çiziliyor. A merkezli ve B merkezli, yarıçapları 5 cm olan iki çember çiziliyor ve kesişim noktalarından biri C olarak alınıyor. ABC üçgeninin türü ve çevresi nedir?", "adim": ["AC, A merkezli çemberin yarıçapı: 5 cm.", "BC, B merkezli çemberin yarıçapı: 5 cm.", "AB = 5 cm. Üç kenar eşit: eşkenar üçgen.", "Çevre = 5 + 5 + 5 = 15 cm."], "cevap": "Eşkenar üçgen, 15 cm"},
+        {"s": "|AB| = 6 cm. A merkezli 4 cm, B merkezli 4 cm yarıçaplı çemberlerle bir üçgen inşa ediliyor. Üçgenin türü nedir?", "adim": ["AC = 4 cm, BC = 4 cm, AB = 6 cm.", "İki kenar eşit, üçüncü farklı.", "4 + 4 = 8 > 6 olduğu için çemberler kesişir, üçgen çizilebilir."], "cevap": "İkizkenar üçgen"}
+      ],
+      "test": [
+        {"s": "Çapı 18 cm olan çemberin yarıçapı kaç cm'dir?", "d": ["9"], "num": true, "c": "Yarıçap = çap ÷ 2 = 9 cm."},
+        {"s": "Çemberi çizmek için hangi araç kullanılır?", "o": ["Gönye", "İletki", "Pergel", "Açıölçer"], "d": 2, "c": "Pergel sabit bir merkez etrafında eşit uzaklıkta çizim yapar."},
+        {"s": "Üç kenarı da farklı uzunlukta olan üçgen hangisidir?", "o": ["Eşkenar", "İkizkenar", "Çeşitkenar", "Dik"], "d": 2, "c": "Kenarları farklı olan üçgen çeşitkenardır."},
+        {"s": "Bir üçgenin bir açısı 90° ise bu üçgen hangisidir?", "o": ["Dar açılı", "Dik", "Geniş açılı", "Eşkenar"], "d": 1, "c": "Bir açısı dik olan üçgen dik üçgendir."},
+        {"s": "|AB| = 8 cm. A ve B merkezli, yarıçapları 3 cm olan iki çember kesişmez.", "dy": true, "c": "3 + 3 = 6 < 8 olduğu için çemberler kesişmez, üçgen oluşmaz."},
+        {"s": "|AB| = 7 cm. A merkezli 7 cm ve B merkezli 7 cm yarıçaplı çemberlerin kesişim noktasıyla oluşan üçgenin çevresi kaç cm'dir?", "d": ["21"], "num": true, "c": "Üç kenar da 7 cm: 3 × 7 = 21 cm (eşkenar üçgen)."},
+        {"s": "Bir üçgende iki geniş açı olabilir mi?", "o": ["Evet", "Hayır, çünkü iki geniş açının toplamı 180°'yi geçer", "Yalnızca eşkenar üçgende", "Yalnızca dik üçgende"], "d": 1, "c": "Geniş açı 90°'den büyük; iki tanesi 180°'yi aşar, üçgende mümkün değildir."},
+        {"s": "Çember ile çemberin iç bölgesinin birleşimine ne denir?", "o": ["Yay", "Daire", "Çap", "Merkez"], "d": 1, "c": "Bu birleşime daire denir."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Bir ikizkenar üçgenin eşit açılarından biri 70°'dir. Tepe açısı kaç derecedir?", "adim": ["İkizkenar üçgende taban açıları eşittir: 70° ve 70°.", "70 + 70 = 140", "180 − 140 = 40°"], "cevap": "40°"},
+    {"s": "Kesişen iki doğrudan oluşan açılardan biri, komşusunun 3 katıdır. Büyük açı kaç derecedir?", "adim": ["Komşu iki açı bütünlerdir: toplamları 180°.", "Küçük 1 parça, büyük 3 parça: 4 parça = 180°.", "1 parça = 45°, büyük açı = 135°."], "cevap": "135°"},
+    {"s": "Saat 10:00'da akrep ile yelkovan arasındaki küçük açı ile saat 8:00'deki küçük açı karşılaştırıldığında hangisi büyüktür?", "adim": ["Saat 10'da yelkovan 12'de, akrep 10'da: küçük yönden 2 aralık, 2 × 30 = 60°.", "Saat 8'de akrep 8'de: küçük yönden 4 aralık, 4 × 30 = 120°.", "120° > 60°"], "cevap": "Saat 8:00'deki açı daha büyüktür (120°)."},
+    {"s": "Bir halı deseninde düzgün altıgenler kullanılıyor. Bir altıgenin bir iç açısı kaç derecedir?", "adim": ["Altıgen 4 üçgene ayrılır: iç açıları toplamı 4 × 180 = 720°.", "Düzgün altıgenin 6 açısı eşittir.", "720 ÷ 6 = 120°"], "cevap": "120°"}
+  ],
+  "test": [
+    {"s": "Aşağıdakilerden hangisi bir doğru parçasını modeller?", "o": ["Güneş ışını", "Kalemin uzunluğu", "Uçsuz bucaksız bir yol", "Bir nokta"], "d": 1, "c": "Kalemin iki ucu vardır, uzunluğu ölçülebilir."},
+    {"s": "Bir açının ölçüsü 90° ile 180° arasındaysa bu açı hangisidir?", "o": ["Dar", "Dik", "Geniş", "Tam"], "d": 2, "c": "90° ile 180° arası geniş açıdır."},
+    {"s": "62°'lik açının tümleri kaç derecedir?", "d": ["28"], "num": true, "c": "90 − 62 = 28°."},
+    {"s": "Kesişen iki doğrunun oluşturduğu açılardan biri 48° ise bu açının komşu açısı kaç derecedir?", "d": ["132"], "num": true, "c": "Komşu açılar bütünlerdir: 180 − 48 = 132°."},
+    {"s": "Bir üçgenin açıları 30°, 60° ve 90°'dir. Bu üçgen açılarına göre hangisidir?", "o": ["Dar açılı", "Dik", "Geniş açılı", "Eşkenar"], "d": 1, "c": "90°'lik açısı olduğu için dik üçgendir."},
+    {"s": "Beşgenin kaç kenarı vardır?", "d": ["5"], "num": true, "c": "Beşgen 5 kenarlı çokgendir."},
+    {"s": "Bir dörtgenin açıları 80°, 100°, 95° ve x'tir. x kaç derecedir?", "o": ["75°", "85°", "95°", "105°"], "d": 1, "c": "80 + 100 + 95 = 275, 360 − 275 = 85°."},
+    {"s": "Yarıçapı 4 cm olan çemberin çapı ile yarıçapının toplamı kaç cm'dir?", "d": ["12"], "num": true, "c": "Çap 8 cm, toplam 8 + 4 = 12 cm."},
+    {"s": "Paralel iki doğru bir noktada kesişir.", "dy": false, "c": "Paralel doğrular hiç kesişmez."},
+    {"s": "|AB| = 10 cm. A merkezli 6 cm, B merkezli 6 cm yarıçaplı çemberlerle oluşan üçgen hangisidir?", "o": ["Eşkenar", "İkizkenar", "Çeşitkenar", "Üçgen oluşmaz"], "d": 1, "c": "Kenarlar 6, 6, 10: iki kenar eşit, ikizkenar. 6 + 6 = 12 > 10 olduğu için çemberler kesişir."},
+    {"s": "Saat 5:00'te akrep ile yelkovan arasındaki küçük açı kaç derecedir?", "d": ["150"], "num": true, "c": "5 × 30 = 150°."},
+    {"s": "Düzgün sekizgenin bir kenarı 5 cm'dir. Çevresi kaç cm'dir?", "d": ["40"], "num": true, "c": "8 × 5 = 40 cm."}
+  ]
+}

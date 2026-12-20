@@ -1,0 +1,490 @@
+{
+ "no": 2,
+ "ad": "Geometrik Nicelikler (1)",
+ "saat": 23,
+ "ciktilar": [
+  "MAT.7.4.1",
+  "MAT.7.4.2",
+  "MAT.7.4.3",
+  "MAT.7.4.4",
+  "MAT.7.4.5",
+  "MAT.7.4.6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Eş küplerle yapılar ve görünümleri",
+   "ciktilar": [
+    "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Görünümler",
+     "h": "<p>Eş küplerden oluşan bir yapı <b>önden, sağdan, soldan, arkadan ve üstten</b> bakılarak iki boyutlu olarak çizilir.</p><ul><li>Önden görünüm: her sütundaki en yüksek küp sayısı görünür.</li><li>Üstten görünüm: yapının taban izi.</li><li>Arkadan görünüm, önden görünümün aynadaki görüntüsüdür.</li></ul>"
+    },
+    {
+     "b": "Küp sayısını bulma",
+     "h": "<p>Üstten görünümde her kareye o noktadaki küp sayısı yazılırsa toplam küp sayısı bulunur.</p><table class='t'><tr><th></th><th>Sol</th><th>Orta</th><th>Sağ</th></tr><tr><td>Arka sıra</td><td>2</td><td>1</td><td>0</td></tr><tr><td>Ön sıra</td><td>3</td><td>1</td><td>2</td></tr></table><p>Toplam: 2 + 1 + 3 + 1 + 2 = <b>9 küp</b>. Önden bakınca sütun yükseklikleri: 3, 1, 2.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Yukarıdaki tabloya göre yapının sağdan görünümünde kaç sütun vardır ve yükseklikleri nedir?",
+     "adim": [
+      "Sağdan bakınca ön ve arka sıralar görünür",
+      "Ön sıranın en yüksek küpü 3, arka sıranın 2"
+     ],
+     "cevap": "2 sütun; yükseklikler 3 (ön) ve 2 (arka)"
+    },
+    {
+     "s": "Üstten görünümü 2 × 2 kare olan ve her noktada 3 küp bulunan yapıda kaç küp vardır?",
+     "adim": [
+      "4 nokta",
+      "Her noktada 3 küp",
+      "4 × 3"
+     ],
+     "cevap": "12 küp"
+    }
+   ],
+   "test": [
+    {
+     "s": "Yukarıdaki tablodaki yapının önden görünümünde en yüksek sütun kaç küptür?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "d": 2,
+     "c": "Sol sütunda en fazla 3 küp."
+    },
+    {
+     "s": "Bir yapının arkadan görünümü önden görünümünün sağ-sol yer değiştirmiş hâlidir.",
+     "dy": true,
+     "c": "Aynadaki görüntüsü gibi."
+    },
+    {
+     "s": "Üstten görünümde hangi bilgi doğrudan görülür?",
+     "o": [
+      "Yapının yüksekliği",
+      "Taban izi",
+      "Toplam küp sayısı",
+      "Arka yüz"
+     ],
+     "d": 1,
+     "c": "Yalnız taban izi görülür."
+    },
+    {
+     "s": "Önden görünüm yapıdaki küp sayısını her zaman kesin olarak verir.",
+     "dy": false,
+     "c": "Arkadaki küpler gizli kalabilir."
+    },
+    {
+     "s": "3 sıra, her sırada 4 sütun ve her sütunda 2 küp bulunan yapıda kaç küp vardır?",
+     "d": [
+      "24"
+     ],
+     "c": "3 × 4 × 2.",
+     "num": true
+    },
+    {
+     "s": "Üstten görünüm kareleri 1, 2, 2, 3 küp gösteriyorsa toplam küp sayısı kaçtır?",
+     "d": [
+      "8"
+     ],
+     "c": "1 + 2 + 2 + 3.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Dikdörtgenler prizmasının yüzey alanı",
+   "ciktilar": [
+    "MAT.7.4.2 Dikdörtgenler prizmasının yüzey alanını yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Yüzey alanı",
+     "h": "<p>Dikdörtgenler prizmasının <b>6 yüzü</b> vardır; karşılıklı yüzler eştir. Ayrıtları a, b, c ise:</p><p style='text-align:center'><b>Yüzey alanı = 2 · (a·b + a·c + b·c)</b></p><p>Küpte (a = b = c): yüzey alanı = 6 · a².</p>"
+    },
+    {
+     "b": "Açınım",
+     "h": "<p>Prizma kesilip düzleme açıldığında oluşan şekle <b>açınım</b> denir. Yüzey alanı açınımın alanına eşittir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ayrıtları 5 cm, 4 cm ve 3 cm olan dikdörtgenler prizmasının yüzey alanı kaç cm²'dir?",
+     "adim": [
+      "a·b = 20, a·c = 15, b·c = 12",
+      "Toplam: 47",
+      "2 · 47"
+     ],
+     "cevap": "94 cm²"
+    },
+    {
+     "s": "Bir ayrıtı 6 cm olan küpün yüzey alanı kaç cm²'dir?",
+     "adim": [
+      "Bir yüz: 6 · 6 = 36 cm²",
+      "6 yüz"
+     ],
+     "cevap": "216 cm²"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir küpün kaç yüzü vardır?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "d": 1,
+     "c": "Küp 6 karesel yüzlüdür."
+    },
+    {
+     "s": "Ayrıtları 2, 3, 4 cm olan prizmanın yüzey alanı kaç cm²'dir?",
+     "o": [
+      "24",
+      "26",
+      "52",
+      "48"
+     ],
+     "d": 2,
+     "c": "2 · (6 + 8 + 12) = 52."
+    },
+    {
+     "s": "Dikdörtgenler prizmasının karşılıklı yüzleri eştir.",
+     "dy": true,
+     "c": "Üç çift eş yüz vardır."
+    },
+    {
+     "s": "Yüzey alanı 150 cm² olan küpün bir ayrıtı kaç cm'dir?",
+     "o": [
+      "5",
+      "6",
+      "10",
+      "25"
+     ],
+     "d": 0,
+     "c": "6a² = 150 → a² = 25."
+    },
+    {
+     "s": "Ayrıtları 10, 5 ve 2 cm olan kutunun yüzey alanı kaç cm²'dir?",
+     "d": [
+      "160"
+     ],
+     "c": "2 · (50 + 20 + 10).",
+     "num": true
+    },
+    {
+     "s": "Bir ayrıtı 3 cm olan küpün yüzey alanı kaç cm²'dir?",
+     "d": [
+      "54"
+     ],
+     "c": "6 · 9.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Dikdörtgenler prizmasının hacmi ve hacim birimleri",
+   "ciktilar": [
+    "MAT.7.4.3 Hacmi eş nesneler aracılığıyla yorumlayabilme",
+    "MAT.7.4.4 Hacim bağıntısını değerlendirebilme",
+    "MAT.7.4.5 Hacim ölçme birimleri arasındaki ilişkileri değerlendirebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Hacim",
+     "h": "<p>Bir cismin uzayda kapladığı yer miktarına <b>hacim</b> denir. Birim küplerle doldurularak ölçülür.</p><p style='text-align:center'><b>Hacim = a · b · c = taban alanı × yükseklik</b></p><p>Küpte: hacim = a³.</p>"
+    },
+    {
+     "b": "Hacim birimleri",
+     "h": "<p>1 m³ = 10 × 10 × 10 = <b>1000 dm³</b>. Hacim birimleri <b>1000'er 1000'er</b> değişir.</p><table class='t'><tr><th>Birim</th><th>Eşdeğer</th></tr><tr><td>1 m³</td><td>1000 dm³</td></tr><tr><td>1 dm³</td><td>1000 cm³ = 1 litre (L)</td></tr><tr><td>1 cm³</td><td>1 mililitre (mL)</td></tr><tr><td>1 m³</td><td>1000 L</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Boyutları 40 cm, 30 cm ve 25 cm olan akvaryum kaç litre su alır?",
+     "adim": [
+      "Hacim: 40 · 30 · 25 = 30 000 cm³",
+      "1 L = 1000 cm³",
+      "30 000 ÷ 1000"
+     ],
+     "cevap": "30 L"
+    },
+    {
+     "s": "Hacmi 240 cm³, taban alanı 48 cm² olan prizmanın yüksekliği kaç cm'dir?",
+     "adim": [
+      "Hacim = taban alanı × yükseklik",
+      "240 ÷ 48"
+     ],
+     "cevap": "5 cm"
+    }
+   ],
+   "test": [
+    {
+     "s": "Ayrıtları 6, 5, 4 cm olan prizmanın hacmi kaç cm³'tür?",
+     "o": [
+      "15",
+      "74",
+      "120",
+      "148"
+     ],
+     "d": 2,
+     "c": "6 · 5 · 4."
+    },
+    {
+     "s": "2,5 m³ kaç dm³'tür?",
+     "o": [
+      "25",
+      "250",
+      "2500",
+      "25 000"
+     ],
+     "d": 2,
+     "c": "× 1000."
+    },
+    {
+     "s": "3 L kaç cm³'tür?",
+     "o": [
+      "30",
+      "300",
+      "3000",
+      "30 000"
+     ],
+     "d": 2,
+     "c": "1 L = 1000 cm³."
+    },
+    {
+     "s": "Ayrıtı 2 katına çıkan bir küpün hacmi 2 katına çıkar.",
+     "dy": false,
+     "c": "2 · 2 · 2 = 8 katına çıkar."
+    },
+    {
+     "s": "Bir ayrıtı 4 cm olan küpün hacmi kaç cm³'tür?",
+     "d": [
+      "64"
+     ],
+     "c": "4³.",
+     "num": true
+    },
+    {
+     "s": "500 mL kaç L'dir?",
+     "d": [
+      "0,5"
+     ],
+     "c": "500 ÷ 1000.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Yüzey alanı ve hacim problemleri",
+   "ciktilar": [
+    "MAT.7.4.6 Prizmalarla modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Problem çözme stratejisi",
+     "h": "<ol><li>Cismi dikdörtgenler prizması olarak modelle.</li><li>Soru <b>kaplama/boyama/ambalaj</b> ise → yüzey alanı; <b>doldurma/sığdırma</b> ise → hacim.</li><li>Birimleri eşitle.</li><li>Açık kutu (üstü yok) ise yüzey alanından bir yüz çıkarılır.</li></ol>"
+    },
+    {
+     "b": "Sığdırma",
+     "h": "<p>Büyük kutuya küçük kutular sığdırılırken her boyuttaki sayı ayrı hesaplanır: 60 × 40 × 30 kutuya 10 × 10 × 10 küpler: 6 · 4 · 3 = 72 küp.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Boyutları 4 m, 3 m, 2,5 m olan bir odanın tavanı ve 4 duvarı boyanacaktır (taban hariç). Boyanacak alan kaç m²'dir?",
+     "adim": [
+      "Toplam yüzey: 2·(12 + 10 + 7,5) = 59 m²",
+      "Taban: 4 · 3 = 12 m²",
+      "59 − 12"
+     ],
+     "cevap": "47 m²"
+    },
+    {
+     "s": "Boyutları 50 cm, 30 cm, 20 cm olan bir kutuya ayrıtı 10 cm olan küp şeklindeki kaç kutu sığar?",
+     "adim": [
+      "50 ÷ 10 = 5",
+      "30 ÷ 10 = 3",
+      "20 ÷ 10 = 2",
+      "5 · 3 · 2"
+     ],
+     "cevap": "30 kutu"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir havuzu suyla doldurmak için hangisini hesaplarız?",
+     "o": [
+      "Yüzey alanı",
+      "Hacim",
+      "Çevre",
+      "Taban çevresi"
+     ],
+     "d": 1,
+     "c": "Doldurma → hacim."
+    },
+    {
+     "s": "Bir hediye kutusunu kaplamak için hangisini hesaplarız?",
+     "o": [
+      "Hacim",
+      "Yüzey alanı",
+      "Yükseklik",
+      "Ayrıt sayısı"
+     ],
+     "d": 1,
+     "c": "Kaplama → yüzey alanı."
+    },
+    {
+     "s": "Boyutları 2 m, 1 m, 1,5 m olan bir depo kaç litre su alır?",
+     "o": [
+      "300",
+      "3000",
+      "4,5",
+      "450"
+     ],
+     "d": 1,
+     "c": "3 m³ = 3000 L."
+    },
+    {
+     "s": "Üstü açık bir kutunun yüzey alanı 5 yüzün alanları toplamıdır.",
+     "dy": true,
+     "c": "Bir yüz eksiktir."
+    },
+    {
+     "s": "Boyutları 20 cm, 10 cm, 10 cm olan kutuya ayrıtı 5 cm olan kaç küp sığar?",
+     "d": [
+      "16"
+     ],
+     "c": "4 · 2 · 2.",
+     "num": true
+    },
+    {
+     "s": "Taban alanı 12 m², yüksekliği 2 m olan su deposu kaç m³ su alır?",
+     "d": [
+      "24"
+     ],
+     "c": "12 · 2.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Boyutları 8 cm, 5 cm ve 10 cm olan süt kutusu %90 doluysa içinde kaç mL süt vardır?",
+   "adim": [
+    "Hacim: 8 · 5 · 10 = 400 cm³ = 400 mL",
+    "%90: 400 · 0,9"
+   ],
+   "cevap": "360 mL"
+  },
+  {
+   "s": "Bir küpün yüzey alanı 96 cm² ise hacmi kaç cm³'tür?",
+   "adim": [
+    "6a² = 96 → a² = 16 → a = 4",
+    "Hacim = 4³"
+   ],
+   "cevap": "64 cm³"
+  }
+ ],
+ "test": [
+  {
+   "s": "Ayrıtları 3, 4, 5 cm olan prizmanın yüzey alanı ve hacmi hangisidir?",
+   "o": [
+    "94 cm², 60 cm³",
+    "47 cm², 60 cm³",
+    "94 cm², 12 cm³",
+    "60 cm², 94 cm³"
+   ],
+   "d": 0,
+   "c": "2·(12+15+20) = 94; 3·4·5 = 60."
+  },
+  {
+   "s": "1 m³ kaç litredir?",
+   "o": [
+    "10",
+    "100",
+    "1000",
+    "10 000"
+   ],
+   "d": 2,
+   "c": "1 m³ = 1000 dm³ = 1000 L."
+  },
+  {
+   "s": "Hacmi 343 cm³ olan küpün bir ayrıtı kaç cm'dir?",
+   "o": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "d": 1,
+   "c": "7³ = 343."
+  },
+  {
+   "s": "Taban alanı 30 cm² olan prizmanın hacmi 180 cm³ ise yüksekliği kaç cm'dir?",
+   "o": [
+    "5",
+    "6",
+    "150",
+    "210"
+   ],
+   "d": 1,
+   "c": "180 ÷ 30."
+  },
+  {
+   "s": "1 cm³ = 1 mL'dir.",
+   "dy": true,
+   "c": "Hacim ve sıvı ölçüsü birimleri arasındaki ilişki."
+  },
+  {
+   "s": "Hacimleri eşit olan prizmaların yüzey alanları da eşittir.",
+   "dy": false,
+   "c": "1×1×8 ile 2×2×2 aynı hacimde, farklı yüzey alanındadır."
+  },
+  {
+   "s": "Ayrıtları 10 cm, 6 cm ve 5 cm olan üstü açık bir kutunun (taban 10 × 6) yüzey alanı kaç cm²'dir?",
+   "o": [
+    "220",
+    "280",
+    "300",
+    "160"
+   ],
+   "d": 0,
+   "c": "280 − 60 = 220."
+  },
+  {
+   "s": "4500 cm³ kaç L'dir?",
+   "d": [
+    "4,5"
+   ],
+   "c": "4500 ÷ 1000.",
+   "num": true
+  },
+  {
+   "s": "Ayrıtı 5 cm olan küplerden 3 tanesi yan yana konarak oluşturulan prizmanın hacmi kaç cm³'tür?",
+   "d": [
+    "375"
+   ],
+   "c": "3 · 125.",
+   "num": true
+  },
+  {
+   "s": "Bir yapıda 4 sıra, her sırada 5 sütun ve her sütunda 3 eş küp varsa toplam kaç küp vardır?",
+   "d": [
+    "60"
+   ],
+   "c": "4 · 5 · 3.",
+   "num": true
+  }
+ ]
+}

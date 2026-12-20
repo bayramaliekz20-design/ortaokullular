@@ -1,0 +1,311 @@
+{
+ "no": 5,
+ "ad": "Maddenin Ayırt Edici Özellikleri",
+ "saat": 33,
+ "ciktilar": [
+  "FB.6.5.1",
+  "FB.6.5.2",
+  "FB.6.5.3",
+  "FB.6.5.4",
+  "FB.6.5.5",
+  "FB.6.5.6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Genleşme ve büzülme; erime, donma ve kaynama noktası",
+   "ciktilar": [
+    "FB.6.5.1 Isı etkisiyle maddelerin genleşip büzüleceğine yönelik tahmin",
+    "FB.6.5.2 Erime, donma ve kaynama noktasını gösteren deney"
+   ],
+   "anlatim": [
+    {
+     "b": "Genleşme ve büzülme",
+     "h": "<p>Isı alan maddelerin taneciklerinin hareketi artar, tanecikler arası uzaklık büyür ve hacim artar: <b>genleşme</b>. Isı veren maddelerde hacim azalır: <b>büzülme</b>.</p><p>Genleşme miktarı genellikle <b>gaz &gt; sıvı &gt; katı</b> sıralamasındadır.</p><ul><li>Demiryolu raylarının arasına boşluk bırakılması</li><li>Elektrik tellerinin yazın sarkık, kışın gergin görünmesi</li><li>Sıkışan metal kapağın sıcak suya tutulunca kolay açılması</li><li>Termometredeki sıvının ısınınca yükselmesi</li></ul>"
+    },
+    {
+     "b": "Ayırt edici özellik: erime, donma, kaynama noktası",
+     "h": "<p>Saf maddelerin belirli basınçta <b>erime, donma ve kaynama noktaları</b> sabittir ve maddeyi tanımaya yarar (<b>ayırt edici özellik</b>).</p><table class='t'><tr><th>Madde</th><th>Erime/donma noktası</th><th>Kaynama noktası</th></tr><tr><td>Su</td><td>0 °C</td><td>100 °C (deniz seviyesinde)</td></tr><tr><td>Etil alkol</td><td>−114 °C</td><td>78 °C</td></tr></table><p>Saf bir maddenin <b>erime noktası = donma noktasıdır</b>. Hâl değişimi süresince sıcaklık <b>sabit kalır</b>.</p><p>Kütle, hacim, sıcaklık ayırt edici değildir; her maddede bulunabilir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kışın su borularının patlamasının nedeni nedir?",
+     "adim": [
+      "Su donarken hacmi artar (su için özel durum)",
+      "Genişleyen buz boruyu zorlar"
+     ],
+     "cevap": "Donan suyun hacminin artması."
+    },
+    {
+     "s": "Saf bir sıvı ısıtılıyor; 78 °C'de sıcaklık bir süre sabit kalıyor ve madde kaynıyor. Bu madde su olabilir mi?",
+     "adim": [
+      "Suyun kaynama noktası 100 °C",
+      "78 °C etil alkolün kaynama noktası"
+     ],
+     "cevap": "Hayır; etil alkol olabilir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Demiryolu raylarının arasına boşluk bırakılmasının nedeni nedir?",
+     "o": [
+      "Büzülme",
+      "Genleşme",
+      "Erime",
+      "Buharlaşma"
+     ],
+     "d": 1,
+     "c": "Yazın raylar genleşir."
+    },
+    {
+     "s": "Hangisi ayırt edici bir özelliktir?",
+     "o": [
+      "Kütle",
+      "Hacim",
+      "Kaynama noktası",
+      "Sıcaklık"
+     ],
+     "d": 2,
+     "c": "Maddeye özgüdür."
+    },
+    {
+     "s": "Saf bir maddenin erime noktası donma noktasına eşittir.",
+     "dy": true,
+     "c": "Su için ikisi de 0 °C."
+    },
+    {
+     "s": "Saf bir madde kaynarken sıcaklığı artmaya devam eder.",
+     "dy": false,
+     "c": "Hâl değişimi süresince sabit kalır."
+    },
+    {
+     "s": "Genleşme miktarının en fazla olduğu hâl hangisidir?",
+     "o": [
+      "Katı",
+      "Sıvı",
+      "Gaz",
+      "Hepsi eşit"
+     ],
+     "d": 2,
+     "c": "Gaz."
+    },
+    {
+     "s": "Deniz seviyesinde suyun kaynama noktası kaç °C'dir?",
+     "d": [
+      "100"
+     ],
+     "c": "Normal basınçta.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yoğunluk",
+   "ciktilar": [
+    "FB.6.5.3 Yoğunluğa ilişkin hesaplamalar",
+    "FB.6.5.4 Çeşitli maddelerin yoğunlukları",
+    "FB.6.5.5 Suyun katı ve sıvı hâllerinin yoğunlukları",
+    "FB.6.5.6 Yoğunluk ile ilgili model"
+   ],
+   "anlatim": [
+    {
+     "b": "Yoğunluk nedir?",
+     "h": "<p>Birim hacimdeki madde miktarına <b>yoğunluk</b> denir:</p><p style='text-align:center'><b>Yoğunluk = kütle ÷ hacim</b> (d = m ÷ V)</p><p>Birimi: <b>g/cm³</b> veya g/mL. Yoğunluk saf maddeler için <b>ayırt edici</b> bir özelliktir.</p><table class='t'><tr><th>Madde</th><th>Yoğunluk (g/cm³)</th></tr><tr><td>Su</td><td>1</td></tr><tr><td>Buz</td><td>0,92</td></tr><tr><td>Zeytinyağı</td><td>0,92</td></tr><tr><td>Demir</td><td>7,9</td></tr><tr><td>Altın</td><td>19,3</td></tr><tr><td>Mantar</td><td>0,24</td></tr></table>"
+    },
+    {
+     "b": "Batma ve yüzme",
+     "h": "<p>Yoğunluğu sıvınınkinden <b>küçük</b> olan cisimler yüzer, <b>büyük</b> olanlar batar. Birbirine karışmayan sıvılar yoğunluğu büyük olan en altta olacak şekilde katmanlar oluşturur (bal, su, zeytinyağı).</p><p>Bir maddenin miktarı değişse de yoğunluğu değişmez: Bir demir çivi ile demir blok aynı yoğunluktadır.</p>"
+    },
+    {
+     "b": "Suyun özel durumu",
+     "h": "<p>Maddelerin çoğunda katı hâlin yoğunluğu sıvıdan büyüktür; ancak <b>buzun yoğunluğu sudan küçüktür</b>. Bu nedenle buz suyun üstünde yüzer.</p><p>Kışın göl ve denizlerin <b>yüzeyi</b> donar, buz tabakası alttaki suyu yalıtır; balıklar ve diğer canlılar buzun altındaki suda yaşamını sürdürür.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kütlesi 54 g, hacmi 20 cm³ olan bir maddenin yoğunluğu kaçtır?",
+     "adim": [
+      "d = m ÷ V",
+      "54 ÷ 20"
+     ],
+     "cevap": "2,7 g/cm³ (alüminyum olabilir)"
+    },
+    {
+     "s": "Yoğunluğu 0,8 g/cm³ olan bir tahta parçası suya bırakılırsa ne olur?",
+     "adim": [
+      "Suyun yoğunluğu 1 g/cm³",
+      "0,8 < 1"
+     ],
+     "cevap": "Yüzer."
+    }
+   ],
+   "test": [
+    {
+     "s": "Yoğunluk formülü hangisidir?",
+     "o": [
+      "Kütle × hacim",
+      "Kütle ÷ hacim",
+      "Hacim ÷ kütle",
+      "Kütle + hacim"
+     ],
+     "d": 1,
+     "c": "d = m ÷ V."
+    },
+    {
+     "s": "Kütlesi 120 g, hacmi 40 cm³ olan maddenin yoğunluğu kaç g/cm³'tür?",
+     "o": [
+      "3",
+      "4",
+      "80",
+      "160"
+     ],
+     "d": 0,
+     "c": "120 ÷ 40."
+    },
+    {
+     "s": "Hangisi suda batar?",
+     "o": [
+      "Mantar (0,24)",
+      "Buz (0,92)",
+      "Demir (7,9)",
+      "Zeytinyağı (0,92)"
+     ],
+     "d": 2,
+     "c": "Yoğunluğu sudan büyük."
+    },
+    {
+     "s": "Buzun yoğunluğu suyun yoğunluğundan küçüktür.",
+     "dy": true,
+     "c": "Buz suda yüzer."
+    },
+    {
+     "s": "Bir demir çivinin yoğunluğu büyük bir demir bloğunkinden küçüktür.",
+     "dy": false,
+     "c": "Aynı maddenin yoğunluğu aynıdır."
+    },
+    {
+     "s": "Yoğunluğu 2 g/cm³ olan maddeden 30 cm³ alınırsa kütlesi kaç g olur?",
+     "d": [
+      "60"
+     ],
+     "c": "m = d × V.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir kapta bal (1,4 g/cm³), su (1 g/cm³) ve zeytinyağı (0,92 g/cm³) var. Kaptaki sıralamayı yazınız.",
+   "adim": [
+    "Yoğunluğu en büyük olan en altta",
+    "Bal > su > zeytinyağı"
+   ],
+   "cevap": "Altta bal, ortada su, üstte zeytinyağı"
+  },
+  {
+   "s": "Göllerin kışın tamamen donmamasının canlılar için önemi nedir?",
+   "adim": [
+    "Buz sudan az yoğun olduğu için yüzeyde kalır",
+    "Buz tabakası alttaki suyu yalıtır",
+    "Alttaki su sıvı kalır"
+   ],
+   "cevap": "Sudaki canlılar buzun altındaki sıvı suda yaşamaya devam eder."
+  }
+ ],
+ "test": [
+  {
+   "s": "Kışın elektrik tellerinin gergin olmasının nedeni nedir?",
+   "o": [
+    "Genleşme",
+    "Büzülme",
+    "Erime",
+    "Yoğuşma"
+   ],
+   "d": 1,
+   "c": "Soğukta metal büzülür."
+  },
+  {
+   "s": "Hangisi ayırt edici özellik değildir?",
+   "o": [
+    "Yoğunluk",
+    "Erime noktası",
+    "Kütle",
+    "Kaynama noktası"
+   ],
+   "d": 2,
+   "c": "Kütle her maddede bulunabilir."
+  },
+  {
+   "s": "Hacmi 50 mL, kütlesi 50 g olan sıvı hangisi olabilir?",
+   "o": [
+    "Su",
+    "Zeytinyağı",
+    "Bal",
+    "Alkol"
+   ],
+   "d": 0,
+   "c": "Yoğunluk 1 g/mL."
+  },
+  {
+   "s": "Sıkışan metal kavanoz kapağını açmak için ne yapılabilir?",
+   "o": [
+    "Kapağı soğuk suya tutmak",
+    "Kapağı sıcak suya tutmak",
+    "Kavanozu buzdolabına koymak",
+    "Kapağı boyamak"
+   ],
+   "d": 1,
+   "c": "Kapak genleşir."
+  },
+  {
+   "s": "Yoğunluğu sıvınınkinden küçük olan cisimler o sıvıda yüzer.",
+   "dy": true,
+   "c": "Kural."
+  },
+  {
+   "s": "Saf suyun donma noktası 10 °C'dir.",
+   "dy": false,
+   "c": "0 °C'dir."
+  },
+  {
+   "s": "Kütlesi 200 g, yoğunluğu 8 g/cm³ olan metalin hacmi kaç cm³'tür?",
+   "o": [
+    "8",
+    "25",
+    "200",
+    "1600"
+   ],
+   "d": 1,
+   "c": "V = m ÷ d."
+  },
+  {
+   "s": "Hâl değişimi sırasında saf maddenin sıcaklığı için hangisi doğrudur?",
+   "o": [
+    "Sürekli artar",
+    "Sabit kalır",
+    "Sürekli azalır",
+    "Önce artar sonra azalır"
+   ],
+   "d": 1,
+   "c": "Sabit kalır."
+  },
+  {
+   "s": "Kütlesi 90 g, hacmi 100 cm³ olan cismin yoğunluğu kaç g/cm³'tür?",
+   "d": [
+    "0,9"
+   ],
+   "c": "90 ÷ 100.",
+   "num": true
+  },
+  {
+   "s": "Isı alan maddelerin hacminin artmasına ne ad verilir?",
+   "d": [
+    "genleşme"
+   ],
+   "c": "Genleşme."
+  }
+ ]
+}

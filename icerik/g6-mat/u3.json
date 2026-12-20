@@ -1,0 +1,492 @@
+{
+ "no": 3,
+ "ad": "Sayılar ve Nicelikler (2)",
+ "saat": 27,
+ "ciktilar": [
+  "MAT.6.1.5",
+  "MAT.6.1.6",
+  "MAT.6.1.7",
+  "MAT.6.1.8"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Ondalık gösterimler ve basamak değerleri",
+   "ciktilar": [
+    "MAT.6.1.5 Ondalık gösterimlerin basamak değerlerini kesirlerden yararlanarak yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Basamaklar",
+     "h": "<p>Ondalık gösterimde virgülün solu tam kısım, sağı ondalık kısımdır.</p><table class='t'><tr><th>Yüzler</th><th>Onlar</th><th>Birler</th><th>,</th><th>Onda birler</th><th>Yüzde birler</th><th>Binde birler</th></tr><tr><td>3</td><td>5</td><td>2</td><td>,</td><td>4</td><td>0</td><td>7</td></tr></table><p>352,407 sayısında 4'ün basamak değeri {{4/10}} = 0,4; 7'nin basamak değeri {{7/1000}} = 0,007'dir.</p>"
+    },
+    {
+     "b": "Çözümleme ve okuma",
+     "h": "<p>352,407 = 300 + 50 + 2 + {{4/10}} + {{0/100}} + {{7/1000}}</p><p>Okunuşu: <i>üç yüz elli iki tam binde dört yüz yedi</i>.</p><p>Paydası 10, 100, 1000 olan kesirler ondalık gösterimle yazılır: {{23/100}} = 0,23; {{5/1000}} = 0,005.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "46,385 sayısında 8 rakamının basamak değerini kesir ve ondalık gösterimle yazınız.",
+     "adim": [
+      "8, virgülden sonraki ikinci basamakta: yüzde birler",
+      "Basamak değeri 8 × {{1/100}}"
+     ],
+     "cevap": "{{8/100}} = 0,08"
+    },
+    {
+     "s": "\"On iki tam yüzde beş\" sayısını ondalık gösterimle yazınız.",
+     "adim": [
+      "Tam kısım: 12",
+      "Yüzde beş: {{5/100}} = 0,05"
+     ],
+     "cevap": "12,05"
+    }
+   ],
+   "test": [
+    {
+     "s": "7,429 sayısında 2'nin basamak değeri kaçtır?",
+     "o": [
+      "2",
+      "0,2",
+      "0,02",
+      "0,002"
+     ],
+     "d": 2,
+     "c": "Yüzde birler basamağı."
+    },
+    {
+     "s": "{{37/1000}} kesrinin ondalık gösterimi hangisidir?",
+     "o": [
+      "0,37",
+      "0,037",
+      "3,7",
+      "0,0037"
+     ],
+     "d": 1,
+     "c": "Binde otuz yedi."
+    },
+    {
+     "s": "0,5 ile 0,50 aynı sayıyı gösterir.",
+     "dy": true,
+     "c": "Ondalık kısmın sonuna eklenen sıfır değeri değiştirmez."
+    },
+    {
+     "s": "Hangisi 5 + {{3/10}} + {{6/1000}} çözümlemesinin sonucudur?",
+     "o": [
+      "5,36",
+      "5,306",
+      "5,036",
+      "5,3006"
+     ],
+     "d": 1,
+     "c": "Yüzde birler basamağı 0."
+    },
+    {
+     "s": "\"Sekiz tam binde on dört\" sayısını ondalık gösterimle yazınız.",
+     "d": [
+      "8,014"
+     ],
+     "c": "Binde 14 = 0,014.",
+     "num": true
+    },
+    {
+     "s": "24,6 sayısında onda birler basamağındaki rakam kaçtır?",
+     "d": [
+      "6"
+     ],
+     "c": "Virgülden sonraki ilk rakam.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kesir ve bölme ilişkisi",
+   "ciktilar": [
+    "MAT.6.1.6 Kesir ve bölme işlemi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kesir bir bölmedir",
+     "h": "<p>{{a/b}} kesri <b>a ÷ b</b> bölme işlemini gösterir. 3 pizza 4 kişiye eşit paylaştırılırsa kişi başına {{3/4}} pizza düşer.</p><p>Bileşik kesir tam sayılı kesre bölme ile çevrilir: {{17/5}} → 17 ÷ 5 = 3, kalan 2 → 3{{2/5}}.</p>"
+    },
+    {
+     "b": "Kesri ondalık gösterime çevirme",
+     "h": "<p>Pay paydaya bölünür ya da payda 10, 100, 1000 yapılır:</p><ul><li>{{3/4}} = {{75/100}} = 0,75</li><li>{{2/5}} = {{4/10}} = 0,4</li><li>{{7/8}} = 7 ÷ 8 = 0,875</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "5 kg peynir 8 kişiye eşit paylaştırılırsa kişi başına kaç kg düşer?",
+     "adim": [
+      "5 ÷ 8 = {{5/8}}",
+      "{{5/8}} = {{625/1000}}",
+      "= 0,625"
+     ],
+     "cevap": "{{5/8}} kg = 0,625 kg"
+    },
+    {
+     "s": "{{23/4}} kesrini tam sayılı kesre ve ondalık gösterime çeviriniz.",
+     "adim": [
+      "23 ÷ 4 = 5, kalan 3",
+      "5{{3/4}}",
+      "{{3/4}} = 0,75"
+     ],
+     "cevap": "5{{3/4}} = 5,75"
+    }
+   ],
+   "test": [
+    {
+     "s": "7 ÷ 10 işlemi hangi kesirle gösterilir?",
+     "o": [
+      "{{10/7}}",
+      "{{7/10}}",
+      "{{1/7}}",
+      "{{17/10}}"
+     ],
+     "d": 1,
+     "c": "Bölünen pay, bölen paydadır."
+    },
+    {
+     "s": "{{1/4}} kesrinin ondalık gösterimi hangisidir?",
+     "o": [
+      "0,14",
+      "0,25",
+      "0,4",
+      "1,4"
+     ],
+     "d": 1,
+     "c": "1 ÷ 4 = 0,25."
+    },
+    {
+     "s": "{{19/6}} kesrinin tam sayılı gösterimi hangisidir?",
+     "o": [
+      "3{{1/6}}",
+      "2{{7/6}}",
+      "3{{1/3}}",
+      "1{{9/6}}"
+     ],
+     "d": 0,
+     "c": "19 ÷ 6 = 3, kalan 1."
+    },
+    {
+     "s": "4 çikolata 5 çocuğa eşit paylaştırılırsa her çocuğa {{5/4}} çikolata düşer.",
+     "dy": false,
+     "c": "Her çocuğa {{4/5}} düşer."
+    },
+    {
+     "s": "{{3/5}} kesrinin ondalık gösterimi kaçtır?",
+     "d": [
+      "0,6"
+     ],
+     "c": "3 ÷ 5 = 0,6.",
+     "num": true
+    },
+    {
+     "s": "{{9/20}} kesrinin ondalık gösterimi kaçtır?",
+     "d": [
+      "0,45"
+     ],
+     "c": "{{9/20}} = {{45/100}}.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Kesir, ondalık ve yüzde problemleri",
+   "ciktilar": [
+    "MAT.6.1.7 Kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem gerektiren problemleri çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kesirlerle işlemler",
+     "h": "<ul><li><b>Toplama/çıkarma</b>: paydalar eşitlenir. {{1/2}} + {{1/3}} = {{3/6}} + {{2/6}} = {{5/6}}</li><li><b>Çarpma</b>: pay ile pay, payda ile payda. {{2/3}} × {{3/4}} = {{6/12}} = {{1/2}}</li><li><b>Bölme</b>: ikinci kesir ters çevrilip çarpılır. {{3/4}} ÷ {{1/2}} = {{3/4}} × {{2/1}} = {{3/2}}</li><li>Bir çokluğun kesri: 24'ün {{3/8}}'i = 24 ÷ 8 × 3 = 9</li></ul>"
+    },
+    {
+     "b": "Ondalık gösterim ve yüzdeler",
+     "h": "<ul><li>Ondalıklarda toplama/çıkarma: virgüller alt alta. 3,25 + 1,7 = 4,95</li><li>Çarpma: virgül yokmuş gibi çarp, virgülden sonraki toplam basamak kadar ayır. 1,2 × 0,3 = 0,36</li><li>Yüzde: %25 = {{25/100}} = {{1/4}} = 0,25. 80'in %25'i = 20</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir kitabın {{2/5}}'i ilk gün, {{1/3}}'ü ikinci gün okunuyor. Kitabın ne kadarı okunmadan kalır?",
+     "adim": [
+      "Okunan: {{2/5}} + {{1/3}} = {{6/15}} + {{5/15}} = {{11/15}}",
+      "Kalan: 1 − {{11/15}} = {{4/15}}"
+     ],
+     "cevap": "{{4/15}}"
+    },
+    {
+     "s": "Fiyatı 240 TL olan bir ayakkabıya %15 indirim yapılıyor. İndirimli fiyat kaç TL'dir?",
+     "adim": [
+      "İndirim: 240 × {{15/100}} = 36 TL",
+      "240 − 36"
+     ],
+     "cevap": "204 TL"
+    }
+   ],
+   "test": [
+    {
+     "s": "{{3/4}} − {{1/6}} işleminin sonucu kaçtır?",
+     "o": [
+      "{{2/2}}",
+      "{{7/12}}",
+      "{{1/2}}",
+      "{{5/12}}"
+     ],
+     "d": 1,
+     "c": "{{9/12}} − {{2/12}} = {{7/12}}."
+    },
+    {
+     "s": "2,4 × 1,5 işleminin sonucu kaçtır?",
+     "o": [
+      "3,6",
+      "36",
+      "0,36",
+      "3,9"
+     ],
+     "d": 0,
+     "c": "24 × 15 = 360; 2 basamak → 3,60."
+    },
+    {
+     "s": "150'nin %40'ı kaçtır?",
+     "o": [
+      "40",
+      "45",
+      "60",
+      "110"
+     ],
+     "d": 2,
+     "c": "150 × 0,4 = 60."
+    },
+    {
+     "s": "{{2/3}} ÷ {{4/9}} işleminin sonucu kaçtır?",
+     "o": [
+      "{{8/27}}",
+      "{{3/2}}",
+      "{{2/3}}",
+      "{{4/3}}"
+     ],
+     "d": 1,
+     "c": "{{2/3}} × {{9/4}} = {{18/12}} = {{3/2}}."
+    },
+    {
+     "s": "0,5 ile %50 ve {{1/2}} aynı değeri gösterir.",
+     "dy": true,
+     "c": "Hepsi yarım demektir."
+    },
+    {
+     "s": "36 kişilik bir sınıfın {{5/9}}'u kızdır. Sınıfta kaç erkek öğrenci vardır?",
+     "d": [
+      "16"
+     ],
+     "c": "Kız: 36 ÷ 9 × 5 = 20; erkek: 16.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Uzunluk ölçme birimleri",
+   "ciktilar": [
+    "MAT.6.1.8 Standart uzunluk ölçme birimlerini değerlendirebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Birimler",
+     "h": "<p>Uzunluğun temel birimi <b>metre (m)</b>dir. Birimler 10'ar 10'ar büyür:</p><table class='t'><tr><th>km</th><th>hm</th><th>dam</th><th>m</th><th>dm</th><th>cm</th><th>mm</th></tr><tr><td>1000 m</td><td>100 m</td><td>10 m</td><td>1 m</td><td>0,1 m</td><td>0,01 m</td><td>0,001 m</td></tr></table><p>Büyük birimden küçüğe geçerken <b>çarparız</b>, küçükten büyüğe geçerken <b>böleriz</b>. Her basamakta 10.</p>"
+    },
+    {
+     "b": "Dönüşüm örnekleri",
+     "h": "<ul><li>3,2 km = 3200 m</li><li>450 cm = 4,5 m</li><li>75 mm = 7,5 cm</li><li>1 m = 100 cm = 1000 mm</li></ul><p>Uygun birim seçimi: kalem boyu → cm, şehirler arası uzaklık → km, karınca boyu → mm.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "2,35 m kaç cm'dir?",
+     "adim": [
+      "m → cm: 2 basamak aşağı",
+      "× 100"
+     ],
+     "cevap": "235 cm"
+    },
+    {
+     "s": "Bir koşucu 800 m'lik pistte 6 tur atıyor. Toplam kaç km koşmuştur?",
+     "adim": [
+      "800 × 6 = 4800 m",
+      "4800 ÷ 1000"
+     ],
+     "cevap": "4,8 km"
+    }
+   ],
+   "test": [
+    {
+     "s": "5 km kaç metredir?",
+     "o": [
+      "50",
+      "500",
+      "5000",
+      "50 000"
+     ],
+     "d": 2,
+     "c": "5 × 1000."
+    },
+    {
+     "s": "68 mm kaç cm'dir?",
+     "o": [
+      "0,68",
+      "6,8",
+      "680",
+      "68"
+     ],
+     "d": 1,
+     "c": "68 ÷ 10."
+    },
+    {
+     "s": "Bir okulun koridor uzunluğunu ölçmek için en uygun birim hangisidir?",
+     "o": [
+      "mm",
+      "cm",
+      "m",
+      "km"
+     ],
+     "d": 2,
+     "c": "Koridor uzunluğu metreyle ölçülür."
+    },
+    {
+     "s": "1 dm = 10 cm'dir.",
+     "dy": true,
+     "c": "Desimetre metrenin onda biridir."
+    },
+    {
+     "s": "3 m 45 cm kaç cm'dir?",
+     "d": [
+      "345"
+     ],
+     "c": "300 + 45.",
+     "num": true
+    },
+    {
+     "s": "1250 m kaç km'dir?",
+     "d": [
+      "1,25"
+     ],
+     "c": "1250 ÷ 1000.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir kumaşın {{3/8}}'i ile 15 m perde dikiliyor. Kumaşın tamamı kaç m'dir?",
+   "adim": [
+    "{{3/8}} → 15 m",
+    "{{1/8}} → 15 ÷ 3 = 5 m",
+    "{{8/8}} → 5 × 8 = 40 m"
+   ],
+   "cevap": "40 m"
+  },
+  {
+   "s": "Bir bisikletçi saatte 12,5 km yol alıyor. 3 saat 30 dakikada kaç km yol alır?",
+   "adim": [
+    "3 saat 30 dakika = 3,5 saat",
+    "12,5 × 3,5 = 43,75"
+   ],
+   "cevap": "43,75 km"
+  }
+ ],
+ "test": [
+  {
+   "s": "0,07 sayısının kesir gösterimi hangisidir?",
+   "o": [
+    "{{7/10}}",
+    "{{7/100}}",
+    "{{7/1000}}",
+    "{{70/100}}"
+   ],
+   "d": 1,
+   "c": "Yüzde yedi."
+  },
+  {
+   "s": "{{5/4}} kesrinin ondalık gösterimi hangisidir?",
+   "o": [
+    "0,54",
+    "1,25",
+    "1,4",
+    "5,4"
+   ],
+   "d": 1,
+   "c": "5 ÷ 4 = 1,25."
+  },
+  {
+   "s": "Ahmet parasının %30'unu harcadı, 210 TL'si kaldı. Başlangıçta kaç TL'si vardı?",
+   "o": [
+    "240",
+    "273",
+    "300",
+    "630"
+   ],
+   "d": 2,
+   "c": "%70 → 210; %10 → 30; %100 → 300."
+  },
+  {
+   "s": "4,05 + 2,7 işleminin sonucu kaçtır?",
+   "o": [
+    "4,32",
+    "6,12",
+    "6,75",
+    "6,57"
+   ],
+   "d": 2,
+   "c": "Virgüller alt alta: 4,05 + 2,70."
+  },
+  {
+   "s": "Hangisi en büyüktür?",
+   "o": [
+    "0,6",
+    "{{5/8}}",
+    "%58",
+    "{{3/5}}"
+   ],
+   "d": 1,
+   "c": "0,625 en büyüktür."
+  },
+  {
+   "s": "{{3/7}} kesri 3 ÷ 7 bölmesinin sonucudur.",
+   "dy": true,
+   "c": "Kesir bölmedir."
+  },
+  {
+   "s": "2,5 km = 250 m'dir.",
+   "dy": false,
+   "c": "2,5 km = 2500 m."
+  },
+  {
+   "s": "Bir şişe 1,5 L su alıyor. 8 şişe toplam kaç L su alır?",
+   "d": [
+    "12"
+   ],
+   "c": "1,5 × 8.",
+   "num": true
+  },
+  {
+   "s": "48'in {{5/6}}'sı kaçtır?",
+   "d": [
+    "40"
+   ],
+   "c": "48 ÷ 6 × 5.",
+   "num": true
+  },
+  {
+   "s": "3,6 m'lik ip 0,4 m'lik parçalara ayrılırsa kaç parça elde edilir?",
+   "d": [
+    "9"
+   ],
+   "c": "3,6 ÷ 0,4 = 9.",
+   "num": true
+  }
+ ]
+}

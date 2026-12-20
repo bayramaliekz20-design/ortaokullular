@@ -1,0 +1,2038 @@
+{
+ "matematik": {
+  "5": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "GEOMETRİK ŞEKİLLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.3.1. Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme",
+     "MAT.5.3.2. Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+     "MAT.5.3.3. Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
+     "MAT.5.3.4. Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
+     "MAT.5.3.5. Çokgenleri düzlemde ardışık olarak kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlayabilme",
+     "MAT.5.3.6. Çokgenlerin özellikleri ile ilgili edindiği deneyimleri yansıtabilme",
+     "MAT.5.3.7. Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Milli Birlik Günü",
+     "29 Ekim Cumhuriyet Bayramı"
+    ]
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (1)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.1.1. Altı basamaklı sayıları okuma ve yazmayı çok basamaklı sayılara genelleyebilme",
+     "MAT.5.1.2. Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme"
+    ],
+    "hafta": [
+     "Atatürk Haftası (10-16 Kasım)",
+     "24 Kasım Öğretmenler Günü",
+     "3 Aralık Dünya Engelliler Günü",
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (1) GEOMETRİK NİCELİKLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.1.2. Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+     "MAT.5.4.1. Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "GEOMETRİK NİCELİKLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.4.1. Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme",
+     "MAT.5.4.2. Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+     "MAT.5.4.3. Kenar uzunlukları doğal sayı olan bir dikdörtgenin alanının ölçüsü verildiğinde çevre uzunluğunu, çevre uzunluğu verildiğinde alanını yorumlayabilme",
+     "MAT.5.4.4. Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (2)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.1.3. Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil edebilme",
+     "MAT.5.1.4. Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart) Türk Dünyası ve Toplulukları Haftası"
+    ]
+   },
+   {
+    "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.5.1. Kategorik veri ile çalışabilme ve veriye dayalı karar verebilme",
+     "MAT.5.5.2. Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumları tartışabilme"
+    ],
+    "hafta": [
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü"
+    ]
+   },
+   {
+    "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ iŞLEMLERLE CEBİRSEL DÜŞÜNME",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.5.2. Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+     "MAT.5.2.1. Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "iŞLEMLERLE CEBİRSEL DÜŞÜNME",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.2.1. Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapabilme",
+     "MAT.5.2.2. Karşılaştığı günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlayabilme",
+     "MAT.5.2.3. Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapabilme",
+     "MAT.5.2.4. Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme"
+    ],
+    "hafta": [
+     "19 Msyıs Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+     "İstanbul'un Fethi(29 Mayıs)"
+    ]
+   },
+   {
+    "ad": "İŞLEMLERLE CEBİRSEL DÜŞÜNME VERİDEN OLASILIĞA",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.2.4. Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme",
+     "MAT.5.6.1. Herhangi bir olayın olasılığının 0 (imkânsız) ile 1 (kesin) arasında (0 ve 1 dâhil) olduğunu (olasılık spektrumu) yorumlayabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "VERİDEN OLASILIĞA",
+    "konular": [],
+    "ciktilar": [
+     "MAT.5.6.2. Olayları az ya da çok olasılıklı şeklinde yapılandırabilme"
+    ],
+    "hafta": []
+   }
+  ],
+  "6": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (1)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.1.1. Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
+     "MAT.6.1.2. Bir doğal sayının 2, 3, 4, 5, 6, 9 ve 10 ile tam bölünebilme kriterlerine ilişkin çıkarım yapabilme",
+     "MAT.6.1.3. Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
+     "MAT.6.1.4. Günlük hayat problemleri ya da matematiksel durumlar üzerinden ortak kat ve ortak böleni yorumlayabilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Millî Birlik Günü"
+    ]
+   },
+   {
+    "ad": "VERİDEN OLASILIĞA",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.6.1. Bir olayın olasılığını gözleme dayalı tahmin edebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "VERİDEN OLASILIĞA SAYILAR VE NİCELİKLER(2)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.6.1. Bir olayın olasılığını gözleme dayalı tahmin edebilme",
+     "MAT.6.1.5. Gerçek yaşam durumlarında ondalık gösterimlerin basamak değerlerini kesirlerden yararlanarak yorumlayabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (2)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.1.5. Gerçek yaşam durumlarında ondalık gösterimlerin basamak değerlerini kesirlerden yararlanarak yorumlayabilme",
+     "MAT.6.1.6. Kesir ve bölme işlemi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+     "MAT.6.1.7. Gerçek yaşam durumlarında karşılaşılan kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem gerektiren problemleri çözebilme",
+     "MAT.6.1.8. Karşılaştığı günlük hayat ya da matematiksel durumlarda standart uzunluk ölçme birimlerini değerlendirebilme"
+    ],
+    "hafta": [
+     "29 Ekim Cumhuriyet Bayramı",
+     "Atatürk Haftası (10-16 Kasım)",
+     "24 Kasım Öğretmenler Günü",
+     "3 Aralık Dünya Engelliler Günü"
+    ]
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (2) İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.1.8. Karşılaştığı günlük hayat ya da matematiksel durumlarda standart uzunluk ölçme birimlerini değerlendirebilme",
+     "MAT.6.5.1. Kategorik veya nicel (kesikli) veri ile çalışabilme ve veriye dayalı karar verebilme"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.5.1. Kategorik veya nicel (kesikli) veri ile çalışabilme ve veriye dayalı karar verebilme",
+     "MAT.6.5.2. Başkaları tarafından oluşturulan kategorik veya nicel (kesikli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "GEOMETRİK ŞEKİLLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.3.1. Düzlemde iki paralel doğru ve bir kesen ile oluşan açıları sınıflandırabilme",
+     "MAT.6.3.2. Matematiksel araç ve teknolojiden yararlanarak iki paralel doğrunun iki kesenle oluşturduğu şekillerin özelliklerine dair çıkarım yapabilme",
+     "MAT.6.3.3. Matematiksel araç ve teknolojiden yararlanarak birbirlerini ortalayan doğru parçalarını köşegen kabul eden dörtgenlere yönelik çıkarım yapabilme",
+     "MAT.6.3.4. Üçgen, yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen ve karenin açıları ile ilgili problemleri çözebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "İŞLEMLERLE CEBİRSEL DÜŞÜNME VE DEĞİŞİMLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.2.1. Gerçek yaşam durumlarında bilinen niceliklerden bilinmeyen niceliklere ilişkin muhakeme yapabilme",
+     "MAT.6.2.2. Sayı ve şekil örüntülerini yorumlayabilme",
+     "MAT.6.2.3. Cebirsel ifadeler içeren durumlardaki algoritmaları yorumlayabilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart) Türk Dünyası ve Toplulukları Haftası",
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü"
+    ]
+   },
+   {
+    "ad": "GEOMETRİK NİCELİKLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.6.4.1. Uzunluk ve alan ölçme birimleri arasındaki ilişkilerle ilgili analojik akıl yürütebilme",
+     "MAT.6.4.2. Dikdörtgenin alan bağıntısına yönelik deneyimlerini paralelkenar ve üçgenin alan bağıntılarına yansıtabilme",
+     "MAT.6.4.3. Geometrik şekillerin alanları ile modellenen gerçek yaşam durumlarına yönelik problem çözebilme",
+     "MAT.6.4.4. Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik çıkarım yapabilme",
+     "MAT.6.4.5. Çap veya yarıçap uzunluğu verilen bir çemberin uzunluğu ile ilgili problemleri çözebilme",
+     "MAT.6.4.6. Çemberde merkez açının ölçüsü ile gördüğü yayın uzunluğu arasındaki ilişkiye dair tümevarımsal akıl yürütebilme"
+    ],
+    "hafta": [
+     "19 Msyıs Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+     "İstanbul'un Fethi(29 Mayıs)"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (1)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.1.1. Gerçek yaşam ya da matematiksel durumlarda doğal sayı, tam sayı ve rasyonel sayıları yorumlayabilme",
+     "MAT.7.1.2. Gerçek yaşam durumlarında rasyonel sayıların ondalık gösterimlerini yansıtabilme",
+     "MAT.7.1.3. Rasyonel sayıların karşılaştırma ve sıralama ilişkilerini yorumlayabilme",
+     "MAT.7.1.4. Rasyonel sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Milli Birlik Günü",
+     "29 Ekim Cumhuriyet Bayramı"
+    ]
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (1) GEOMETRİK NİCELİKLER (1)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.1.4. Rasyonel sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+     "MAT.7.4.1. Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "GEOMETRİK NİCELİKLER (1)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.4.2. Dikdörtgenler prizmasının yüzey alanını yorumlayabilme",
+     "MAT.7.4.3. Dikdörtgenler prizmasının hacmini eş nesneler aracılığıyla yorumlayabilme",
+     "MAT.7.4.4. Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
+     "MAT.7.4.5. Hacim ölçme birimleri arasındaki ilişkileri değerlendirebilme",
+     "MAT.7.4.6. Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme"
+    ],
+    "hafta": [
+     "Atatürk Haftası (10-16 Kasım)",
+     "24 Kasım Öğretmenler Günü",
+     "3 Aralık Dünya Engelliler Günü"
+    ]
+   },
+   {
+    "ad": "GEOMETRİK NİCELİKLER (1) İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.4.6. Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme",
+     "MAT.7.6.1. Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.6.1. Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme",
+     "MAT.7.6.2. Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ DÖNÜŞÜM",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.6.2. Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+     "MAT.7.3.1. Şekillerin yansıma dönüşümü altındaki görüntülerinin oluşturulmasına dair çıkarım yapabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "DÖNÜŞÜM",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.3.1. Şekillerin yansıma dönüşümü altındaki görüntülerinin oluşturulmasına dair çıkarım yapabilme",
+     "MAT.7.3.2. Yansıma dönüşümündeki deneyimlerini orta dikme ve açıortay inşasına yansıtabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "GEOMETRİK ŞEKİLLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.5.1. Matematiksel araç ve teknolojiden yararlanarak üçgende kenarortayı, açıortayı ve yüksekliği çözümleyebilme",
+     "MAT.7.5.2. Orta dikme inşasına yönelik deneyimlerini üçgende kenarortay inşasına yansıtabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "GEOMETRİK ŞEKİLLER SAYILAR VE NİCELİKLER (2)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.5.2. Orta dikme inşasına yönelik deneyimlerini üçgende kenarortay inşasına yansıtabilme",
+     "MAT.7.1.5. Gerçek yaşam durumları üzerinden oran ilişkileri hakkında muhakeme yapabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (2)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.1.5. Gerçek yaşam durumları üzerinden oran ilişkileri hakkında muhakeme yapabilme",
+     "MAT.7.1.6. Gerçek yaşam durumları üzerinden orantılı durumları yorumlayabilme",
+     "MAT.7.1.7. Gerçek yaşam durumları üzerinden doğru orantılı durumlara ilişkin problemleri çözebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "SAYILAR VE NİCELİKLER (2) VERİDEN OLASILIĞA",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.1.7. Gerçek yaşam durumları üzerinden doğru orantılı durumlara ilişkin problemleri çözebilme",
+     "MAT.7.7.1. Bir olayın ve tümleyeninin olasılığına ilişkin tümevarımsal akıl yürütebilme",
+     "MAT.7.7.2. Aynı deneye ait olayların eşit olasılıklı olma durumlarını değerlendirebilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart) Türk Dünyası ve Toplulukları Haftası"
+    ]
+   },
+   {
+    "ad": "VERİDEN OLASILIĞA",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.7.2. Aynı deneye ait olayların eşit olasılıklı olma durumlarını değerlendirebilme",
+     "MAT.7.7.3. Olayları ayrık olma ve ayrık olmama durumlarına göre sınıflandırabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "İŞLEMLERLE CEBİRSEL DÜŞÜNME VE DEĞİŞİMLER",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.2.1. Gerçek yaşam durumları ya da matematiksel durumlar üzerinden cebirsel ifadelerle toplama, çıkarma ve bir rasyonel sayıyla çarpma işlemlerini yorumlayabilme",
+     "MAT.7.2.2. Birinci dereceden bir bilinmeyenli denklem ve birinci dereceden bir bilinmeyenli eşitsizlik içeren gerçek yaşam problemlerini çözebilme",
+     "MAT.7.2.3. Sayılar ve özelliklerini içeren ispatlara ilişkin matematiksel muhakeme yapabilme",
+     "MAT.7.2.4. Temel aritmetik ve cebirsel ifadelerle işlem içeren durumlardaki süreci algoritma ifade yöntemlerini kullanarak yapılandırabilme"
+    ],
+    "hafta": [
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü",
+     "19 Msyıs Atatürk'ü Anma, Gençlik ve Spor Bayramı"
+    ]
+   },
+   {
+    "ad": "GEOMETRİK NİCELİKLER (2)",
+    "konular": [],
+    "ciktilar": [
+     "MAT.7.4.7. Dikdörtgenin, paralelkenarın alanına ve çemberin uzunluğuna ilişkin deneyimlerini dairenin alan bağıntısına yansıtabilme",
+     "MAT.7.4.8. Çemberde merkez açı ve gördüğü yay uzunluğu arasındaki ilişkiden yola çıkarak daire ve daire diliminin alanları arasındaki ilişkiye yönelik analojik akıl yürütebilme",
+     "MAT.7.4.9. Eşkenar dörtgen ve yamuğun alan bağıntılarına dair çıkarım yapabilme",
+     "MAT.7.4.10. Günlük hayat durumlarında daire, daire dilimi, eşkenar dörtgen ve yamuğun alanına ilişkin problem çözebilme"
+    ],
+    "hafta": [
+     "İstanbul'un Fethi(29 Mayıs)"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "ad": "M.8.1. SAYILAR VE İŞLEMLER",
+    "konular": [
+     "M.8.1.1. Çarpanlar ve Katlar",
+     "M.8.1.2. Üslü İfadeler",
+     "M.8.1.3. Kareköklü İfadeler"
+    ],
+    "ciktilar": [
+     "M.8.1.1.1. Verilen pozitif tam sayıların pozitif tam sayı çarpanlarını bulur, pozitif tam sayıların pozitif tam sayı çarpanlarını üslü ifadelerin çarpımı şeklinde yazar.",
+     "M.8.1.1.2. İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
+     "M.8.1.1.3. Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+     "M.8.1.2.1. Tam sayıların, tam sayı kuvvetlerini hesaplar.",
+     "M.8.1.2.2. Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+     "M.8.1.2.3. Sayıların ondalık gösterimlerini 10’un tam sayı kuvvetlerini kullanarak çözümler.",
+     "M.8.1.2.4. Verilen bir sayıyı 10’un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
+     "M.8.1.2.5. Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+     "M.8.1.3.1. Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
+     "M.8.1.3.2. Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
+     "M.8.1.3.3. Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
+     "M.8.1.3.4. Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+     "M.8.1.3.5. Kareköklü ifadelerde toplama ve çıkarma işlemlerini yapar.",
+     "M.8.1.3.6. Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
+     "M.8.1.3.7. Ondalık ifadelerin kareköklerini belirler.",
+     "M.8.1.3.8. Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir."
+    ],
+    "hafta": [
+     "1. Hafta",
+     "2. Hafta",
+     "3. Hafta",
+     "4. Hafta",
+     "5. Hafta",
+     "6. Hafta",
+     "7. Hafta",
+     "8. Hafta",
+     "9. Hafta",
+     "10. Hafta"
+    ]
+   },
+   {
+    "ad": "M.8.4. VERİ İŞLEME",
+    "konular": [
+     "M.8.4.1. Veri Analizi"
+    ],
+    "ciktilar": [
+     "M.8.4.1.1. En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+     "M.8.4.1.2. Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar."
+    ],
+    "hafta": [
+     "11. Hafta",
+     "12. Hafta"
+    ]
+   },
+   {
+    "ad": "M.8.4. VERİ İŞLEME M.8.5. OLASILIK",
+    "konular": [
+     "M.8.4.1. Veri Analizi M.8.5.1. Basit Olayların Olma Olasılığı"
+    ],
+    "ciktilar": [
+     "M.8.4.1.2. Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+     "M.8.5.1.1. Bir olaya ait olası durumları belirler.",
+     "M.8.5.1.2. “Daha fazla”, “eşit”, “daha az” olasılıklı olayları ayırt eder, örnek verir."
+    ],
+    "hafta": [
+     "13. Hafta"
+    ]
+   },
+   {
+    "ad": "M.8.5. OLASILIK",
+    "konular": [
+     "M.8.5.1. Basit Olayların Olma Olasılığı"
+    ],
+    "ciktilar": [
+     "M.8.5.1.3. Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar."
+    ],
+    "hafta": [
+     "14. Hafta"
+    ]
+   },
+   {
+    "ad": "M.8.5. OLASILIK M.8.2. CEBİR",
+    "konular": [
+     "M.8.5.1. Basit Olayların Olma Olasılığı M.8.2.1. Cebirsel İfadeler ve Özdeşlikler"
+    ],
+    "ciktilar": [
+     "M.8.5.1.4. Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+     "M.8.5.1.5. Basit bir olayın olma olasılığını hesaplar.",
+     "M.8.2.1.1. Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar."
+    ],
+    "hafta": [
+     "15. Hafta"
+    ]
+   },
+   {
+    "ad": "M.8.2. CEBİR",
+    "konular": [
+     "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler",
+     "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler M.8.2.2. Doğrusal Denklemler",
+     "M.8.2.2. Doğrusal Denklemler",
+     "M.8.2.2. Doğrusal Denklemler M.8.2.3. Eşitsizlikler",
+     "M.8.2.3. Eşitsizlikler"
+    ],
+    "ciktilar": [
+     "M.8.2.1.1. Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
+     "M.8.2.1.2. Cebirsel ifadelerin çarpımını yapar.",
+     "M.8.2.1.3. Özdeşlikleri modellerle açıklar.",
+     "M.8.2.1.4. Cebirsel ifadeleri çarpanlara ayırır.",
+     "M.8.2.2.1. Birinci dereceden bir bilinmeyenli denklemleri çözer.",
+     "M.8.2.2.2. Koordinat sistemini özellikleriyle tanır ve sıralı ikilileri gösterir.",
+     "M.8.2.2.3. Aralarında doğrusal ilişki bulunan iki değişkenden birinin diğerine bağlı olarak nasıl değiştiğini tablo ve denklem ile ifade eder.",
+     "M.8.2.2.4. Doğrusal denklemlerin grafiğini çizer.",
+     "M.8.2.2.5. Doğrusal ilişki içeren gerçek hayat durumlarına ait denklem, tablo ve grafiği oluşturur ve yorumlar.",
+     "M.8.2.2.6. Doğrunun eğimini modellerle açıklar, doğrusal denklemleri ve grafiklerini eğimle ilişkilendirir.",
+     "M.8.2.3.1. Birinci dereceden bir bilinmeyenli eşitsizlik içeren günlük hayat durumlarına uygun matematik cümleleri yazar.",
+     "M.8.2.3.2. Birinci dereceden bir bilinmeyenli eşitsizlikleri sayı doğrusunda gösterir."
+    ],
+    "hafta": [
+     "16. Hafta",
+     "17. Hafta",
+     "18. Hafta",
+     "19. Hafta",
+     "20. Hafta",
+     "21. Hafta",
+     "22. Hafta",
+     "23. Hafta",
+     "24. Hafta",
+     "25. Hafta"
+    ]
+   },
+   {
+    "ad": "M.8.2. CEBİR M.8.3. GEOMETRİ VE ÖLÇME",
+    "konular": [
+     "M.8.2.3. Eşitsizlikler M.8.3.1.Üçgenler"
+    ],
+    "ciktilar": [
+     "M.8.2.3.3. Birinci dereceden bir bilinmeyenli eşitsizlikleri çözer.",
+     "M.8.3.1.1. Üçgende kenarortay, açıortay ve yüksekliği inşa eder."
+    ],
+    "hafta": [
+     "26. Hafta"
+    ]
+   },
+   {
+    "ad": "M.8.3. GEOMETRİ VE ÖLÇME",
+    "konular": [
+     "M.8.3.1.Üçgenler",
+     "M.8.3.1. Üçgenler",
+     "M.8.3.1. Üçgenler M.8.3.3.Eşlik ve Benzerlik",
+     "M.8.3.3.Eşlik ve Benzerlik",
+     "M.8.3.2.Dönüşüm Geometrisi",
+     "M.8.3.2. Dönüşüm Geometrisi",
+     "M.8.3.4. Geometrik Cisimler"
+    ],
+    "ciktilar": [
+     "M.8.3.1.1. Üçgende kenarortay, açıortay ve yüksekliği inşa eder.",
+     "M.8.3.1.2. Üçgenin iki kenar uzunluğunun toplamı veya farkı ile üçüncü kenarının uzunluğunu ilişkilendirir.",
+     "M.8.3.1.3. Üçgenin kenar uzunlukları ile bu kenarların karşısındaki açıların ölçülerini ilişkilendirir.",
+     "M.8.3.1.4. Yeterli sayıda elemanının ölçüleri verilen bir üçgeni çizer.",
+     "M.8.3.1.5. Pisagor bağıntısını oluşturur, ilgili problemleri çözer.",
+     "M.8.3.3.1. Eşlik ve benzerliği ilişkilendirir, eş ve benzer şekillerin kenar ve açı ilişkilerini belirler.",
+     "M.8.3.3.2. Benzer çokgenlerin benzerlik oranını belirler, bir çokgene eş ve benzer çokgenler oluşturur",
+     "M.8.3.2.1. Nokta, doğru parçası ve diğer şekillerin öteleme sonucundaki görüntülerini çizer.",
+     "M.8.3.2.2. Nokta, doğru parçası ve diğer şekillerin yansıma sonucu oluşan görüntüsünü oluşturur.",
+     "M.8.3.2.3. Çokgenlerin öteleme ve yansımalar sonucunda ortaya çıkan görüntüsünü oluşturur.",
+     "M.8.3.4.1. Dik prizmaları tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+     "M.8.3.4.2. Dik dairesel silindirin temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+     "M.8.3.4.3. Dik dairesel silindirin yüzey alanı bağıntısını oluşturur, ilgili problemleri çözer.",
+     "M.8.3.4.4. Dik dairesel silindirin hacim bağıntısını oluşturur; ilgili problemleri çözer.",
+     "M.8.3.4.5. Dik piramidi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer.",
+     "M.8.3.4.6. Dik koniyi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer."
+    ],
+    "hafta": [
+     "27. Hafta",
+     "28. Hafta",
+     "29. Hafta",
+     "30. Hafta",
+     "31. Hafta",
+     "32. Hafta",
+     "33. Hafta",
+     "34. Hafta",
+     "35. Hafta",
+     "36. Hafta 14-18 Haziran"
+    ]
+   }
+  ]
+ },
+ "fen": {
+  "5": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "LABORATUVAR GÜVENLİĞİ*",
+    "konular": [],
+    "ciktilar": [],
+    "hafta": []
+   },
+   {
+    "ad": "1. ÜNİTE: GÖKYÜZÜNDEKİ KOMŞULARIMIZ VE BİZ",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.1.1. Güneş’in yapısı ve dönme hareketi ile ilgili bilgileri toplayabilme",
+     "FB.5.1.2. Ay’ın özellikleri, dönme ve dolanma hareketleri ile ilgili bilimsel çıkarım yapabilme",
+     "FB.5.1.3. Ay’ın evrelerini temsil eden bilimsel model oluşturabilme",
+     "FB.5.1.4. Güneş, Dünya ve Ay’ın birbirlerine göre hareketlerini ve hacimsel büyüklüklerini temsil eden bilimsel model oluşturabilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Millî Birlik Günü"
+    ]
+   },
+   {
+    "ad": "2. ÜNİTE: KUVVETİ TANIYALIM",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.2.1. Kuvveti büyüklüğü ile operasyonel tanımlayabilme",
+     "FB.5.2.2. Basit araç gereçle bilimsel bir dinamometre modeli oluşturabilme",
+     "FB.5.2.3. Kütle ve ağırlık kavramlarını karşılaştırabilme",
+     "FB.5.2.4.Sürtünme kuvvetinin çeşitli ortamlardaki etkilerine yönelik tümevarımsal akıl yürütebilme"
+    ],
+    "hafta": [
+     "29 Ekim Cumuriyet Bayramı",
+     "Atatürk Haftası",
+     "24 Kasım Öğretmenler Günü",
+     "3 Aralık Dünya Engelliler Günü"
+    ]
+   },
+   {
+    "ad": "3. ÜNİTE: CANLILARIN YAPISINA YOLCULUK",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.3.1. Bitki ve hayvan hücrelerini temel kısımları ve özellikleri açısından karşılaştırabilme",
+     "FB.5.3.2. Hücre-doku-organ-sistem-organizma kavramlarını yapılandırabilme",
+     "FB.5.3.3. Destek ve hareket sistemine ait yapıları sınıflandırabilme",
+     "FB.5.3.4. Destek ve hareket sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "4. ÜNİTE: IŞIĞIN DÜNYASI",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.4.1. Bir kaynaktan çıkan ışığın her yönde doğrusal bir yol izlediğini bilimsel olarak gözlemleyebilme",
+     "FB.5.4.2. Maddeleri ışığı geçirme durumlarına göre sınıflandırabilme",
+     "FB.5.4.3. Tam gölgeyi bilimsel olarak gözlemleyebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "4. ÜNİTE: IŞIĞIN DÜNYASI 5. ÜNİTE: MADDENİN DOĞASI",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.4.3. Tam gölgeyi bilimsel olarak gözlemleyebilme",
+     "FB.5.5.1. Maddeleri tanecikli, boşluklu ve hareketli yapısına göre sınıflandırabilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart) Türk Dünyası ve Toplulukları Haftası"
+    ]
+   },
+   {
+    "ad": "5. ÜNİTE: MADDENİN DOĞASI",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.5.1. Maddeleri tanecikli, boşluklu ve hareketli yapısına göre sınıflandırabilme",
+     "FB.5.5.2. Isı ve sıcaklık kavramlarını karşılaştırabilme",
+     "FB.5.5.3. Sıcaklığı farklı olan sıvıların karıştırılması sonucu ısı alışverişi olduğuna yönelik bilimsel çıkarım yapabilme",
+     "FB.5.5.4. Maddenin ısı etkisiyle hâl değiştirebileceğini bilimsel gözleme dayalı tahmin edebilme",
+     "FB.5.5.5. Maddeleri ısı iletimi bakımından sınıflandırabilme",
+     "FB.5.5.6. Isı yalıtımını gösteren model oluşturabilme"
+    ],
+    "hafta": [
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü"
+    ]
+   },
+   {
+    "ad": "6. ÜNİTE: YAŞAMIMIZDAKİ ELEKTRİK",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.6.1. Bir elektrik devresindeki elemanları sembollerinin olup olmamasına göre sınıflandırabilme",
+     "FB.5.6.2. Şemasını çizdiği elektrik devresine uygun deney yapabilme",
+     "FB.5.6.3. Bir elektrik devresindeki ampul parlaklığını etkileyen değişkenlerin neler olduğuna ilişkin hipotez oluşturabilm",
+     "FB.5.6.3. Bir elektrik devresindeki ampul parlaklığını etkileyen değişkenlerin neler olduğuna ilişkin hipotez oluşturabilme"
+    ],
+    "hafta": [
+     "19 Mayıs Atatürk'ü Anma ve Gençlik ve Spor Bayramı",
+     "İstanbul'un Fethi (29 Mayıs)"
+    ]
+   },
+   {
+    "ad": "7. ÜNİTE: SÜRDÜRÜLEBİLİR YAŞAM VE GERİ DÖNÜŞÜM",
+    "konular": [],
+    "ciktilar": [
+     "FB.5.7.1. Evsel atıklarda geri dönüştürülebilen ve dönüştürülemeyen maddeleri sınıflandırabilme",
+     "FB.5.7.2. Kaynakların etkili kullanımı konusunda geri dönüşümün önemli olduğuna yönelik bilimsel çıkarımda bulunabilme",
+     "FB.5.7.3. Yakın çevresinde atık yönetiminin uygulanabilirliğine ilişkin deneyimlerini yansıtabilme"
+    ],
+    "hafta": []
+   }
+  ],
+  "6": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "1. ÜNİTE: GÜNEŞ SİSTEMİ VE TUTULMALAR",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.1.1. Güneş sistemindeki gezegenleri niteliklerine göre sınıflandırabilme",
+     "FB.6.1.2. Güneş sistemi ile ilgili bilimsel model oluşturabilme",
+     "FB.6.1.3. Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme",
+     "FB.6.1.4. Güneş ve Ay tutulması ile ilgili bilimsel model oluşturabilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Millî Birlik Günü"
+    ]
+   },
+   {
+    "ad": "2. ÜNİTE: KUVVETİN ETKİSİNDE HAREKET",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.2.1. Bir cisme etki eden aynı doğrultudaki kuvvetler arasındaki ilişkileri açıklayarak bileşke kuvveti yapılandırabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "GÜNEŞ SİSTEMİ VE TUTULMALAR",
+    "konular": [],
+    "ciktilar": [],
+    "hafta": []
+   },
+   {
+    "ad": "2. ÜNİTE: KUVVETİN ETKİSİNDE HAREKET",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.2.2. Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme",
+     "FB.6.2.3. Sürat ve hız kavramlarını karşılaştırabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "2. ÜNİTE: KUVVETİN ETKİSİNDE HAREKET 3. ÜNİTE: CANLILARDA SİSTEMLER",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.2.3. Sürat ve hız kavramlarını karşılaştırabilme",
+     "FB.6.3.1. Eşeyli ve eşeysiz üremeyi karşılaştırabilme"
+    ],
+    "hafta": [
+     "29 Ekim Cumhuriyet Bayramı"
+    ]
+   },
+   {
+    "ad": "3. ÜNİTE: CANLILARDA SİSTEMLER",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.3.2. Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+     "FB.6.3.3. Tohumun çimlenmesine etki eden faktörlere ilişkin hipotez oluşturabilme",
+     "FB.6.3.4. Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+     "FB.6.3.5. İnsanda üremeyi sağlayan yapı ve organlar arasındaki ilişkileri çözümleyebilme",
+     "FB.6.3.6. Sinir sisteminin görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+     "FB.6.3.7. İç salgı bezlerinin vücut için önemini yapılandırabilme",
+     "FB.6.3.8. Çocukluktan ergenliğe geçişte oluşan bedensel ve ruhsal değişimleri genelleyebilme"
+    ],
+    "hafta": [
+     "Atatürk Haftası",
+     "24 Kasım Öğretmenler Günü",
+     "3 Aralık Dünya Engelliler Günü"
+    ]
+   },
+   {
+    "ad": "3. ÜNİTE: CANLILARDA SİSTEMLER 4. ÜNİTE: IŞIĞIN YANSIMASI VE RENKLER",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.3.9. Denetleyici ve düzenleyici sistemlerin sağlığı için yapılması gerekenlerle ilgili bilgi toplayabilme",
+     "FB.6.4.1. Işığın farklı yüzeylerdeki yansıma olaylarına ilişkin bilimsel çıkarım yapabilme"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "4. ÜNİTE: IŞIĞIN YANSIMASI VE RENKLER",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.4.2. Işığın yansımasında gelen ışın, yansıyan ışın ve yüzeyin normali arasındaki ilişki ile ilgili kanıt kullanabilme",
+     "FB.6.4.3. Günlük hayattaki ayna çeşitlerine ilişkin bilimsel çıkarım yapabilme",
+     "FB.6.4.4. Işığın madde ile etkileşimi sonucunda soğurulabileceğini bilimsel olarak gözlemleyebilme",
+     "FB.6.4.5. Beyaz ışığın tüm ışık renklerinin bileşiminden oluştuğuna ilişkin bilimsel çıkarım yapabilme",
+     "FB.6.4.6. Cisimlerin siyah, beyaz ve renkli görünmesini bilimsel olarak gözlemleyebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "4. ÜNİTE: IŞIĞIN YANSIMASI VE RENKLERİ 5. ÜNİTE: MADDENİN AYIRT EDİCİ ÖZELLİKLERi",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.4.7. Güneş enerjisinin günlük hayat ve teknolojideki yenilikçi uygulamalarına ilişkin eleştirel düşünebilme",
+     "FB.6.5.1. Isı etkisiyle maddelerin genleşip büzüleceğine yönelik bilimsel gözleme dayalı tahmin edebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "5. ÜNİTE: MADDENİN AYIRT EDİCİ ÖZELLİKLERİ",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.5.1. Isı etkisiyle maddelerin genleşip büzüleceğine yönelik bilimsel gözleme dayalı tahmin edebilme",
+     "FB.6.5.2 Maddelerin erime, donma ve kaynama noktasını gösteren deney yapabilme",
+     "FB.6.5.2. Maddelerin erime, donma ve kaynama noktasını gösteren deney yapabilme",
+     "FB.6.5.3.Yoğunluğa ilişkin hesaplamalar yaparak bilimsel veriye dayalı tahmin edebilme",
+     "FB.6.5.3. Yoğunluğa ilişkin hesaplamalar yaparak bilimsel veriye dayalı tahmin edebilme",
+     "FB.6.5.4. Deneyler sonucunda çeşitli maddelerin yoğunluklarına ilişkin tümdengelimsel akıl yürütebilme",
+     "FB.6.5.5. Suyun katı ve sıvı hâllerine ait yoğunlukları karşılaştırarak bu durumun canlılar için önemi hakkında bilimsel çıkarımlar yapabilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart) Türk Dünyası ve Toplulukları Haftası"
+    ]
+   },
+   {
+    "ad": "5. ÜNİTE: MADDENİN AYIRT EDİCİ ÖZELLİKLERİ 6. ÜNİTE: ELEKTRİĞİN İLETİMİ VE DİRENÇ",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.5.6. Yoğunluk ile ilgili bilimsel model oluşturabilme",
+     "FB.6.6.1. Maddelerin elektriği iletme durumlarını gösteren deney yapabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "6. ÜNİTE: ELEKTRİĞİN İLETİMİ VE DİRENÇ",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.6.1. Maddelerin elektriği iletme durumlarını gösteren deney yapabilme",
+     "FB.6.6.2. Elektrik devresindeki ampulün parlaklığının bağlı olduğu değişkenleri belirlemeye yönelik deney yapabilme",
+     "FB.6.6.2. Elektrik devresindeki ampulün parlaklığının bağlı olduğu değişkenleribelirlemeye yönelik deney yapabilme",
+     "FB.6.6.3. Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme"
+    ],
+    "hafta": [
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü"
+    ]
+   },
+   {
+    "ad": "6. ÜNİTE: ELEKTRİĞİN İLETİMİ VE DİRENÇ 7. ÜNİTE: SÜRDÜRÜLEBİLİR YAŞAM VE ETKİLEŞİM",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.6.3. Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme",
+     "FB.6.7.1. Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme"
+    ],
+    "hafta": [
+     "19 Mayıs Atatürk'ü Anma ve Gençlik ve Spor Bayramı"
+    ]
+   },
+   {
+    "ad": "7. ÜNİTE: SÜRDÜRÜLEBİLİR YAŞAM VE ETKİLEŞİM",
+    "konular": [],
+    "ciktilar": [
+     "FB.6.7.1. Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme",
+     "FB.6.7.2. Biyoçeşitliliği tehdit eden faktörleri araştırma verilerine dayalı tahmin edebilme",
+     "FB.6.7.3. Isınma amaçlı yakıt kullanımının insan ve çevre üzerine etkilerini tartışabilme",
+     "FB.6.7.4. Yakın çevresindeki veya ülkemizdeki bir çevre problemini çözebilme"
+    ],
+    "hafta": [
+     "İstanbul'un Fethi(29 Mayıs)"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "1. ÜNİTE: UZAY ÇAĞI",
+    "konular": [],
+    "ciktilar": [
+     "FB.7.1.1. Uzay araştırmaları için geliştirilen teknolojileri karşılaştırabilme",
+     "FB.7.1.2. Uzay gözlem araçları ile ilgili bilimsel model oluşturabilme",
+     "FB.7.1.3. Uzay araştırmalarının yol açabileceği problemleri çözebilme",
+     "FB.7.1.4. Yıldızların yaşamını açıklayarak yapılandırabilme",
+     "FB.7.1.5. Yıldız, galaksi ve evren kavramlarını açıklayarak yapılandırabilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Millî Birlik Günü"
+    ]
+   },
+   {
+    "ad": "2. ÜNİTE: KUVVET VE ENERJİYİ KEŞFEDELİM",
+    "konular": [],
+    "ciktilar": [
+     "FB.7.2.1. Fiziksel anlamda yapılan işin bağlı olduğu faktörlere ilişkin bilimsel çıkarım yapabilme",
+     "FB.7.2.2. Enerji çeşitlerinden kinetik ve potansiyel enerjiyi karşılaştırabilme",
+     "FB.7.2.3. Enerji dönüşümünden hareketle enerjinin korunduğuna yönelik tümevarımsal akıl yürütebilme"
+    ],
+    "hafta": [
+     "29 Ekim Cumuriyet Bayramı",
+     "Atatürk Haftası"
+    ]
+   },
+   {
+    "ad": "3. ÜNİTE: VÜCUDUMUZDAKİ SİSTEMLER",
+    "konular": [],
+    "ciktilar": [
+     "FB.7.3.1. Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+     "FB.7.3.2. Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+     "FB.7.3.3. Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+     "FB.7.3.4. Kan bağışının toplumsal dayanışma açısından önemini tartışabilme",
+     "FB.7.3.5. Dolaşım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+     "FB.7.3.6. Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+     "FB.7.3.7. Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+     "FB.7.3.8. Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme",
+     "FB.7.3.9. Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+    ],
+    "hafta": [
+     "24 Kasım Öğretmenler Günü",
+     "3 Aralık Dünya Engelliler Günü",
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "4. ÜNİTE: IŞIĞIN KIRILMASI VE MERCEKLER",
+    "konular": [],
+    "ciktilar": [
+     "FB.7.4.1. Ortam değiştiren ışığın izlediği yolu gözlemleyerek kırılma olayına yönelik bilimsel çıkarım yapabilme",
+     "FB.7.4.2. Mercek çeşitlerine yönelik bilimsel çıkarım yapabilme",
+     "FB.7.4.3. Merceklerin günlük hayatta kullanım alanlarını örneklerle sınıflandırabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "5. ÜNİTE: MADDENİN DOĞASINA YOLCULUK",
+    "konular": [],
+    "ciktilar": [
+     "FB.7.5.1. Atomun yapısını ve yapısındaki temel parçacıkları çözümleyebilme",
+     "FB.7.5.2. Geçmişten günümüze atom kavramı ile ilgili bilimsel bilgilerin değişebileceğini sorgulayabilme",
+     "FB.7.5.3. Farklı moleküllere ait bilimsel model oluşturabilme",
+     "FB.7.5.4. Saf maddeleri element ve bileşik olarak sınıflandırabilme",
+     "FB.7.5.5. Periyodik tablodaki ilk 18 elementin isimlerini sembolleriyle yapılandırabilme",
+     "FB.7.5.6. Periyodik tabloda grup ve periyotları karşılaştırabilme",
+     "FB.7.5.7. Bileşiklerin isimlerini formülleriyle yapılandırabilme",
+     "FB.7.5.8. Karışımları homojen ve heterojen olarak sınıﬂandırabilme",
+     "FB.7.5.9. Çözünme hızına etki eden faktörler ile ilgili hipotez oluşturabilme",
+     "FB.7.5.10. Karışımları ayırmak için deney yapabilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart)",
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü"
+    ]
+   },
+   {
+    "ad": "6. ÜNİTE: ELEKTRİKLENME",
+    "konular": [],
+    "ciktilar": [
+     "FB.7.6.1. Elektriklenme ile ilgili bilgi toplayabilme",
+     "FB.7.6.2. Elektriklenme çeşitlerini belirlemeye yönelik deney yapabilme",
+     "FB.7.6.3. Cisimlerin elektrik yüklerini sınıflandırabilme"
+    ],
+    "hafta": [
+     "19 Mayıs Atatürk'ü Anma ve Gençlik ve Spor Bayramı"
+    ]
+   },
+   {
+    "ad": "7. ÜNİTE: SÜRDÜRÜLEBİLİR YAŞAM VE ENERJİ",
+    "konular": [],
+    "ciktilar": [
+     "FB.7.7.1. Besin zincirindeki canlılar arasındaki ilişkileri yapılandırabilme",
+     "FB.7.7.2. Kaynakların tasarruflu kullanımının önemini sorgulayabilme"
+    ],
+    "hafta": []
+   }
+  ],
+  "8": [
+   {
+    "ad": "1.ÜNİTE: MEVSİMLER VE İKLİM",
+    "konular": [
+     "8.1.1. Mevsimlerin Oluşumu",
+     "8.1.2. İklim ve Hava Hareketleri"
+    ],
+    "ciktilar": [
+     "F.8.1.1.1. Mevsimlerin oluşumuna yönelik tahminlerde bulunur.",
+     "F.8.1.2.1. İklim ve hava olayları arasındaki farkı açıklar."
+    ],
+    "hafta": [
+     "1. Hafta",
+     "2. Hafta",
+     "3. Hafta"
+    ]
+   },
+   {
+    "ad": "1.ÜNİTE: MEVSİMLER VE İKLİM 2.ÜNİTE: DNA VE GENETİK KOD",
+    "konular": [
+     "8.1.2. İklim ve Hava Hareketleri 8.2.1. DNA ve Genetik Kod"
+    ],
+    "ciktilar": [
+     "F.8.1.2.2. İklim biliminin (klimatoloji) bir bilim dalı olduğunu ve bu alanda çalışan uzmanlara iklim bilimci (klimatolog) adı verildiğini söyler.",
+     "F.8.2.1.1. Nükleotid, gen, DNA ve kromozom kavramlarını açıklayarak bu kavramlar arasında ilişki kurar."
+    ],
+    "hafta": [
+     "4. Hafta"
+    ]
+   },
+   {
+    "ad": "2.ÜNİTE: DNA VE GENETİK KOD",
+    "konular": [
+     "8.2.1. DNA ve Genetik Kod 8.2.2. Kalıtım",
+     "8.2.2. Kalıtım",
+     "8.2.3. Mutasyon ve Modifikasyon 8.2.4. Adaptasyon (Çevreye Uyum)",
+     "8.2.5. Biyoteknoloji"
+    ],
+    "ciktilar": [
+     "F.8.2.1.2. DNA’nın yapısını model üzerinde gösterir.",
+     "F.8.2.1.3. DNA’nın kendini nasıl eşlediğini ifade eder.",
+     "F.8.2.2.1. Kalıtım ile ilgili kavramları tanımlar.",
+     "F.8.2.2.2. Tek karakter çaprazlamaları ile ilgili problemler çözerek sonuçlar hakkında yorum yapar.",
+     "F.8.2.2.3. Akraba evliliklerinin genetik sonuçlarını tartışır.",
+     "F.8.2.3.1. Örneklerden yola çıkarak mutasyonu açıklar.",
+     "F.8.2.3.2. Örneklerden yola çıkarak modifikasyonu açıklar.",
+     "F.8.2.3.3. Mutasyonla modifikasyon arasındaki farklar ile ilgili çıkarımda bulunur.",
+     "F.8.2.4.1. Canlıların yaşadıkları çevreye uyumlarını gözlem yaparak açıklar.",
+     "F.8.2.5.1. Genetik mühendisliğini ve biyoteknolojiyi ilişkilendirir.",
+     "F.8.2.5.2. Biyoteknolojik uygulamalar kapsamında oluşturulan ikilemlerle bu uygulamaların insanlık için yararlı ve zararlı yönlerini tartışır.",
+     "F.8.2.5.3. Gelecekteki genetik mühendisliği ve biyoteknoloji uygulamalarının neler olabileceği hakkında tahminde bulunur."
+    ],
+    "hafta": [
+     "5. Hafta",
+     "6. Hafta",
+     "7. Hafta",
+     "8. Hafta",
+     "9. Hafta"
+    ]
+   },
+   {
+    "ad": "3.ÜNİTE: BASINÇ",
+    "konular": [
+     "8.3.1. Basınç"
+    ],
+    "ciktilar": [
+     "F.8.3.1.1. Katı basıncını etkileyen değişkenleri deneyerek keşfeder.",
+     "F.8.3.1.2. Sıvı basıncını etkileyen değişkenleri tahmin eder ve tahminlerini test eder."
+    ],
+    "hafta": [
+     "10. Hafta",
+     "11. Hafta"
+    ]
+   },
+   {
+    "ad": "3.ÜNİTE: BASINÇ 4.ÜNİTE: MADDE VE ENDÜSTRİ",
+    "konular": [
+     "8.3.1. Basınç 8.4.1. Periyodik Sistem"
+    ],
+    "ciktilar": [
+     "F.8.3.1.3. Katı, sıvı ve gazların basınç özelliklerinin günlük yaşam ve teknolojideki uygulamalarına örnekler verir.",
+     "F.8.4.1.1. Periyodik sistemde, grup ve periyotların nasıl oluşturulduğunu açıklar."
+    ],
+    "hafta": [
+     "12. Hafta"
+    ]
+   },
+   {
+    "ad": "4.ÜNİTE: MADDE VE ENDÜSTRİ",
+    "konular": [
+     "8.4.1. Periyodik Sistem 8.4.2. Fiziksel ve Kimyasal Değişimler",
+     "8.4.2. Fiziksel ve Kimyasal Değişimler 8.4.3. Kimyasal Tepkimeler",
+     "8.4.3. Kimyasal Tepkimeler 8.4.4. Asitler ve Bazlar",
+     "8.4.4. Asitler ve Bazlar",
+     "8.4.4. Asitler ve Bazlar 8.4.5. Maddenin Isı ile Etkileşimi",
+     "8.4.5. Maddenin Isı ile Etkileşimi 8.4.6.Türkiye’de Kimya Endüstrisi"
+    ],
+    "ciktilar": [
+     "F.8.4.1.2. Elementleri periyodik tablo üzerinde metal, yarımetal ve ametal olarak sınıflandırır.",
+     "F.8.4.2.1. Fiziksel ve kimyasal değişim arasındaki farkları, çeşitli olayları gözlemleyerek açıklar.",
+     "F.8.4.3.1. Bileşiklerin kimyasal tepkime sonucunda oluştuğunu bilir.",
+     "F.8.4.4.1. Asit ve bazların genel özelliklerini ifade eder.",
+     "F.8.4.4.2. Asit ve bazlara günlük yaşamdan örnekler verir.",
+     "F.8.4.4.3. Günlük hayatta ulaşılabilecek malzemeleri asit-baz ayracı olarak kullanır.",
+     "F.8.4.4.4. Maddelerin asitlik ve bazlık durumlarına ilişkin pH değerlerini kullanarak çıkarımda bulunur.",
+     "F.8.4.4.5. Asit ve bazların çeşitli maddeler üzerindeki etkilerini gözlemler.",
+     "F.8.4.4.6. Asit ve bazların temizlik malzemesi olarak kullanılması esnasında oluşabilecek tehlikelerle ilgili gerekli tedbirleri alır.",
+     "F.8.4.4.7. Asit yağmurlarının önlenmesine yönelik çözüm önerileri sunar.",
+     "F.8.4.5.1. Isınmanın maddenin cinsine, kütlesine ve/veya sıcaklık değişimine bağlı olduğunu deney yaparak keşfeder.",
+     "F.8.4.5.2. Hâl değiştirmek için gerekli ısının maddenin cinsi ve kütlesiyle ilişkili olduğunu deney yaparak keşfeder.",
+     "F.8.4.5.3. Maddelerin hâl değişimi ve ısınma grafiğini çizerek yorumlar.",
+     "F.8.4.5.4. Günlük yaşamda meydana gelen hâl değişimleri ile ısı alışverişini ilişkilendirir.",
+     "F.8.4.6.1. Geçmişten günümüze Türkiye’deki kimya endüstrisinin gelişimini araştırır."
+    ],
+    "hafta": [
+     "13. Hafta",
+     "14. Hafta",
+     "15. Hafta",
+     "16. Hafta",
+     "17. Hafta",
+     "18. Hafta"
+    ]
+   },
+   {
+    "ad": "4.ÜNİTE: MADDE VE ENDÜSTRİ 5.ÜNİTE: BASİT MAKİNELER",
+    "konular": [
+     "8.4.6.Türkiye’de Kimya Endüstrisi 8.5.1. Basit Makineler"
+    ],
+    "ciktilar": [
+     "F.8.4.6.2. Kimya endüstrisinde meslek dallarını araştırır ve gelecekteki yeni meslek alanları hakkında öneriler sunar.",
+     "F.8.5.1.1. Basit makinelerin sağladığı avantajları örnekler üzerinden açıklar."
+    ],
+    "hafta": [
+     "19. Hafta"
+    ]
+   },
+   {
+    "ad": "5.ÜNİTE: BASİT MAKİNELER",
+    "konular": [
+     "8.5.1. Basit Makineler"
+    ],
+    "ciktilar": [
+     "F.8.5.1.1. Basit makinelerin sağladığı avantajları örnekler üzerinden açıklar.",
+     "F.8.5.1.2. Basit makinelerden yararlanarak günlük yaşamda iş kolaylığı sağlayacak bir düzenek tasarlar."
+    ],
+    "hafta": [
+     "20. Hafta",
+     "21. Hafta"
+    ]
+   },
+   {
+    "ad": "6.ÜNİTE: ENERJİ DÖNÜŞÜMLERİ VE ÇEVRE BİLİMİ",
+    "konular": [
+     "8.6.1. Besin Zinciri ve Enerji Akışı 8.6.2. Enerji Dönüşümleri",
+     "8.6.2. Enerji Dönüşümleri",
+     "8.6.2. Enerji Dönüşümleri 8.6.3. Madde Döngüleri ve Çevre Sorunları",
+     "8.6.3. Madde Döngüleri ve Çevre Sorunları",
+     "8.6.3. Madde Döngüleri ve Çevre Sorunları 8.6.4. Sürdürülebilir Kalkınma",
+     "8.6.4. Sürdürülebilir Kalkınma"
+    ],
+    "ciktilar": [
+     "F.8.6.1.1. Besin zincirindeki üretici, tüketici, ayrıştırıcılara örnekler verir.",
+     "F.8.6.2.1. Bitkilerde besin üretiminde fotosentezin önemini fark eder.",
+     "F.8.6.2.2. Fotosentez hızını etkileyen faktörler ile ilgili çıkarımlarda bulunur.",
+     "F.8.6.2.3. Canlılarda solunumun önemini belirtir.",
+     "F.8.6.3.1. Madde döngülerini şema üzerinde göstererek açıklar.",
+     "F.8.6.3.2. Madde döngülerinin yaşam açısından önemini sorgular.",
+     "F.8.6.3.3. Küresel iklim değişikliklerinin nedenlerini ve olası sonuçlarını tartışır.",
+     "F.8.6.4.1. Kaynakların kullanımında tasarruflu davranmaya özen gösterir.",
+     "F.8.6.4.2. Kaynakların tasarruflu kullanımına yönelik proje tasarlar.",
+     "F.8.6.4.3. Geri dönüşüm için katı atıkların ayrıştırılmasının önemini açıklar.",
+     "F.8.6.4.4. Geri dönüşümün ülke ekonomisine katkısına ilişkin araştırma verilerini kullanarak çözüm önerileri sunar.",
+     "F.8.6.4.5. Kaynakların tasarruflu kullanılmaması durumunda gelecekte karşılaşılabilecek problemleri belirterek çözüm önerileri sunar."
+    ],
+    "hafta": [
+     "22.Hafta",
+     "23. Hafta",
+     "24. Hafta",
+     "25. Hafta",
+     "26. Hafta",
+     "27. Hafta"
+    ]
+   },
+   {
+    "ad": "7.ÜNİTE: ELEKTRİK YÜKLERİ VE ELEKTRİK ENERJİSİ",
+    "konular": [
+     "8.7.1. Elektrik Yükleri ve Elektriklenme",
+     "8.7.1. Elektrik Yükleri ve Elektriklenme 8.7.2. Elektrik Yüklü Cisimler",
+     "8.7.2. Elektrik Yüklü Cisimler",
+     "8.7.2. Elektrik Yüklü Cisimler 8.7.3. Elektrik Enerjisinin Dönüşümü",
+     "8.7.3. Elektrik Enerjisinin Dönüşümü"
+    ],
+    "ciktilar": [
+     "F.8.7.1.1. Elektriklenmeyi, bazı doğa olayları ve teknolojideki uygulama örnekleri ile açıklar.",
+     "F.8.7.1.2. Elektrik yüklerini sınıflandırarak aynı ve farklı cins elektrik yüklerinin birbirlerine etkisini açıklar.",
+     "F.8.7.1.3. Deneyler yaparak elektriklenme çeşitlerini fark eder.",
+     "F.8.7.2.1. Cisimleri, sahip oldukları elektrik yükleri bakımından sınıflandırır.",
+     "F.8.7.2.2. Topraklamayı açıklar.",
+     "F.8.7.3.1. Elektrik enerjisinin ısı, ışık ve hareket enerjisine dönüştüğü uygulamalara örnekler verir.",
+     "F.8.7.3.2. Elektirik enerjisinin ısı, ışık veya hareket enerjisine dönüşümü temel alan bir model tasarlar.",
+     "F.8.7.3.3. Güç santrallerinde elektrik enerjisinin nasıl üretildiğini açıklar.",
+     "F.8.7.3.4. Güç santrallerinin avantaj ve dezavantajları konusunda fikirler üretir.",
+     "F.8.7.3.5. Elektrik enerjisinin bilinçli ve tasarruflu kullanılmasının aile ve ülke ekonomisi bakımından önemini tartışır.",
+     "F.8.7.3.6. Evlerde elektriği tasarruflu kullanmaya özen gösterir."
+    ],
+    "hafta": [
+     "28. Hafta",
+     "29. Hafta",
+     "30. Hafta",
+     "31. Hafta",
+     "32. Hafta",
+     "33. Hafta"
+    ]
+   },
+   {
+    "ad": "FEN MÜHENDİSLİK VE GİRİŞİMCİLİK UYGULAMALARI",
+    "konular": [
+     "Yıl Sonu Bilim Şenliği (Öğrencilerin yıl içerisinde ortaya çıkardıkları ürünü etkili bir şekilde sunmaları beklenir.)"
+    ],
+    "ciktilar": [],
+    "hafta": [
+     "34. Hafta",
+     "35. Hafta",
+     "36. Hafta"
+    ]
+   }
+  ]
+ },
+ "inkilap": {
+  "8": [
+   {
+    "ad": "1. ÜNİTE: BİR KAHRAMAN DOĞUYOR",
+    "konular": [],
+    "ciktilar": [
+     "İTA.8.1.1. Avrupa’daki gelişmelerin yansımaları bağlamında Osmanlı Devleti’nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
+     "İTA.8.1.2. Mustafa Kemal’in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
+     "İTA.8.1.3. Gençlik döneminde Mustafa Kemal’in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
+     "İTA.8.1.4. Mustafa Kemal’in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir."
+    ],
+    "hafta": [
+     "1. Hafta",
+     "2. Hafta",
+     "3. Hafta",
+     "4. Hafta"
+    ]
+   },
+   {
+    "ad": "2. ÜNİTE: MİLLÎ UYANIŞ: BAĞIMSIZLIK YOLUNDA ATILAN ADIMLAR",
+    "konular": [],
+    "ciktilar": [
+     "İTA.8.2.1. Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar.",
+     "İTA.8.2.2. Birinci Dünya Savaşı’nda Osmanlı Devleti’nin durumu hakkında çıkarımlarda bulunur.",
+     "İTA.8.2.3. Mondros Ateşkes Antlaşması’nın imzalanması ve uygulanması karşısında Osmanlı yönetiminin, Mustafa Kemal’in ve halkın tutumunu analiz eder.",
+     "İTA.8.2.4. Kuvâ-yı Millîye’nin oluşum sürecini ve sonrasında meydana gelen gelişmeleri kavrar.",
+     "İTA.8.2.5. Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder.",
+     "İTA.8.2.6. Misakımilli’nin kabulünü ve Büyük Millet Meclisinin açılışını vatanın bütünlüğü esası ile “ulusal egemenlik” ve “tam bağımsızlık” ilkeleri ile ilişkilendirir.",
+     "İTA.8.2.7. Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder.",
+     "İTA.8.2.8. Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir."
+    ],
+    "hafta": [
+     "5. Hafta",
+     "6. Hafta",
+     "7. Hafta",
+     "8. Hafta",
+     "9. Hafta",
+     "10. Hafta",
+     "11. Hafta",
+     "12. Hafta",
+     "13. Hafta"
+    ]
+   },
+   {
+    "ad": "3. ÜNİTE: MİLLÎ BİR DESTAN: YA İSTİKLAL YA ÖLÜM!",
+    "konular": [],
+    "ciktilar": [
+     "İTA.8.3.1. Millî Mücadele Dönemi’nde Doğu Cephesi ve Güney Cephesi’nde meydana gelen gelişmeleri kavrar.",
+     "İTA.8.3.2. Millî Mücadele Dönemi’nde Batı Cephesi’nde meydana gelen gelişmeleri kavrar.",
+     "İTA.8.3.3. Millî Mücadele’nin zor bir döneminde Maarif Kongresi yapan Atatürk’ün, millî ve çağdaş eğitime verdiği önemi kavrar.",
+     "İTA.8.3.4. Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder.",
+     "İTA.8.3.5. Sakarya Meydan Savaşı’nın kazanılmasında ve Büyük Taarruz’un başarılı olmasında Mustafa Kemal’in rolüne ilişkin çıkarımlarda bulunur.",
+     "İTA.8.3.6. Lozan Antlaşması’nın sağladığı kazanımları analiz eder.",
+     "İTA.8.3.7. Millî Mücadele Dönemi’nin siyasi, sosyal ve kültürel olaylarının sanat ve edebiyat ürünlerine yansımalarına kanıtlar gösterir."
+    ],
+    "hafta": [
+     "14. Hafta",
+     "15. Hafta",
+     "16. Hafta",
+     "17. Hafta",
+     "18. Hafta",
+     "19. Hafta",
+     "20. Hafta"
+    ]
+   },
+   {
+    "ad": "4.ÜNİTE: ATATÜRKÇÜLÜK VE ÇAĞDAŞLAŞAN TÜRKİYE",
+    "konular": [],
+    "ciktilar": [
+     "İTA.8.4.1. Çağdaşlaşan Türkiye’nin temeli olan Atatürk ilkelerini açıklar.",
+     "İTA.8.4.2. Siyasi alanda meydana gelen gelişmeleri kavrar. iTA.8.4.3. Hukuk alanında meydana gelen gelişmelerin toplumsal hayata yansımalarını kavrar.",
+     "İTA.8.4.4. Eğitim ve kültür alanında yapılan inkılapları ve gelişmeleri kavrar.",
+     "İTA.8.4.5. Toplumsal alanda yapılan inkılapları ve meydana gelen gelişmeleri kavrar.",
+     "İTA.8.4.6. Ekonomi alanında meydana gelen gelişmeleri kavrar.",
+     "İTA.8.4.7. Atatürk Dönemi’nde sağlık alanında yapılan çalışmaları devletin temel görevleri ile ilişkilendirir.",
+     "İTA.8.4.8. Cumhuriyet’in sağladığı kazanımları ve Atatürk’ün Türk milleti için gösterdiği hedeﬂeri analiz eder.",
+     "İTA.8.4.9. Atatürk ilke ve inkılaplarını oluşturan temel esasları kavrar."
+    ],
+    "hafta": [
+     "21. Hafta",
+     "22.Hafta 1-5 Mart",
+     "23. Hafta",
+     "24. Hafta",
+     "25. Hafta",
+     "26. Hafta"
+    ]
+   },
+   {
+    "ad": "5. ÜNİTE: DEMOKRATİKLEŞME ÇABALARI",
+    "konular": [],
+    "ciktilar": [
+     "İTA.8.5.1. Atatürk Dönemi’ndeki demokratikleşme yolunda atılan adımları açıklar.",
+     "İTA.8.5.2. Mustafa Kemal’e suikast girişimini analiz eder.",
+     "İTA.8.5.3. Cumhuriyetin ilk yıllarında Türkiye Cumhuriyetine yönelik tehditleri analiz eder."
+    ],
+    "hafta": [
+     "27. Hafta",
+     "28. Hafta",
+     "29. Hafta"
+    ]
+   },
+   {
+    "ad": "6. ÜNİTE: ATATÜRK DÖNEMİ TÜRK DIŞ POLİTİKASI",
+    "konular": [],
+    "ciktilar": [
+     "İTA.8.6.1. Atatürk Dönemi Türk dış politikasının temel ilkelerini ve amaçlarını açıklar.",
+     "İTA.8.6.2. Atatürk Dönemi Türk dış politikasında yaşanan gelişmeleri analiz eder.",
+     "İTA.8.6.3. Atatürk’ün Hatay’ı ülkemize katmak konusunda yaptıklarına ve bu uğurda gösterdiği özveriye kanıtlar gösterir."
+    ],
+    "hafta": [
+     "30. Hafta",
+     "31. Hafta",
+     "32. Hafta"
+    ]
+   },
+   {
+    "ad": "7. ÜNİTE: ATATÜRK’ÜN ÖLÜMÜ VE SONRASI",
+    "konular": [],
+    "ciktilar": [
+     "İTA.8.7.1. Atatürk’ün ölümüne ilişkin yansıma ve değerlendirmelerden hareketle onun fikir ve eserlerinin evrensel değerine ilişkin çıkarımlarda bulunur.",
+     "İTA.8.7.2. Atatürk’ün Türk Milleti’ne bıraktığı eserlerinden örnekler verir.",
+     "İTA.8.7.3. Atatürk’ün İkinci Dünya Savaşı öncesi tespitleri ve girişimleri Türkiye’nin savaşta izlediği denge siyaseti ile ilişkilendirilir.",
+     "İTA.8.7.4. İkinci Dünya Savaşı’ndaki gelişmelerin ve bu savaşın sonuçlarının Türkiye’ye etkilerini analiz eder.",
+     "İTA.8.7.5. Türkiye’de çok partili siyasi hayata geçişi hızlandıran gelişmeleri, demokrasinin gerekleri açısından analiz eder."
+    ],
+    "hafta": [
+     "33. Hafta",
+     "34. Hafta",
+     "35. Hafta",
+     "36. Hafta"
+    ]
+   }
+  ]
+ },
+ "sosyal": {
+  "5": [
+   {
+    "ad": "ÖĞRENME ALANI",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "BİRLİKTE YAŞAMAK",
+    "konular": [],
+    "ciktilar": [
+     "SB.5.1.1. Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme",
+     "SB.5.1.2. Kültürel özelliklere saygı duymanın birlikte yaşamaya etkisini yorumlayabilme",
+     "B.5.1.2. Kültürel özelliklere saygı duymanın birlikte yaşamaya etkisini yorumlayabilme",
+     "SB.5.1.3. Toplumsal birliği sürdürmeye yönelik yardımlaşma ve dayanışma faaliyetlerine katkı sağlayabilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Milli Birlik Günü"
+    ]
+   },
+   {
+    "ad": "EVİMİZ DÜNYA",
+    "konular": [],
+    "ciktilar": [
+     "SB.5.2.1. Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
+     "SB.5.2.2. Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
+     "SB.5.2.3.Yaşadığı ilde meydana gelebilecek afetlerin etkilerini azaltmaya yönelik farkın dalık etkinliği fikrini eyleme dönüştürebilme",
+     "SB.5.2.4. Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme"
+    ],
+    "hafta": [
+     "29 Ekim Cumhuriyet Bayramı",
+     "Atatürk Haftası (10-16Kasım)",
+     "24 Kasım Öğretmenler Günü",
+     "3 Aralık Dünya Engelliler Günü",
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "ORTAK MİRASIMIZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.5.3.1. Yaşadığı ildeki ortak miras ögelerine ilişkin oluşturduğu ürünü paylaşabilme",
+     "SB.5.3.2. Anadolu’da ilk yerleşimleri kuran toplumların sosyal hayatlarına yönelik bakış açısı geliştirebilme",
+     "SB.5.3.3. Mezopotamya ve Anadolu medeniyetlerinin ortak mirasa katkılarını karşılaştırabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "YAŞAYAN DEMOKRASİMİZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.5.4.1. Demokrasi ve cumhuriyet kavramları arasındaki ilişkiyi çözümleyebilme",
+     "SB.5.4.2. Toplum düzenine etkisi bakımından etkin vatandaş olmanın önemine yönelik çıkarımda bulunabilme",
+     "SB.5.4.3. Temel insan hak ve sorumluluklarının önemini sorgulayabilme",
+     "SB.5.4.4. Bir ihtiyaç hâlinde veya sorun karşısında başvuru yapılabilecek kurumlar hakkında bilgi toplayabilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart)",
+     "Türk Dünyası ve Toplulukları Haftası (21 Mart Nevruz Günü'nü içine alan hafta)"
+    ]
+   },
+   {
+    "ad": "HAYATIMIZDAKİ EKONOMİ",
+    "konular": [],
+    "ciktilar": [
+     "SB.5.5.1. Kaynakları verimli kullanmanın doğa ve insanlar üzerindeki etkisini yorumlayabilme",
+     "SB.5.5.2. İhtiyaç ve isteklerini karşılamak için gerekli bütçe kaynaklarını yönetebilme",
+     "SB.5.5.3. Yaşadığı ildeki ekonomik faaliyetleri özetleyebilme"
+    ],
+    "hafta": [
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü",
+     "19 Mayıs Atatürk'ü Anma ve Gençlik ve Spor Bayramı"
+    ]
+   },
+   {
+    "ad": "TEKNOLOJİ VE SOSYAL BİLİMLER",
+    "konular": [],
+    "ciktilar": [
+     "SB.5.6.1.Teknolojik gelişmelerin toplum hayatına etkilerini tartışabilme",
+     "SB.5.6.2.Teknolojik ürünlerin bilinçli kullanımının önemine ilişkin oluşturduğu ürünü paylaşabilme"
+    ],
+    "hafta": []
+   }
+  ],
+  "6": [
+   {
+    "ad": "ÖĞRENME ALANI",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "BİRLİKTE YAŞAMAK",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.1.1. Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebile ceğine ilişkin çıkarım yapabilme",
+     "SB.6.1.2. Kültürel bağlarımızın ve millî değerlerimizin toplumsal birliğe etkisini yorumlayabilme",
+     "SB.6.1.3. Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Millî Birlik Günü"
+    ]
+   },
+   {
+    "ad": "EVİMİZ DÜNYA",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.2.1. Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
+     "SB.6.2.2. Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
+     "SB.6.2.3. Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme"
+    ],
+    "hafta": [
+     "29 Ekim Cumhuriyet Bayramı",
+     "Atatürk Haftası (10-16Kasım)",
+     "Öğretmenler Günü (24 Kasım)",
+     "3 Aralık Dünya Engelliler Günü"
+    ]
+   },
+   {
+    "ad": "ORTAK MİRASIMIZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.3.1. Türkistan’da kurulan ilk Türk devletlerinin medeniyetimize katkılarını sorgulayabilme",
+     "SB.6.3.2. VII-XIII. yüzyıllar arasında İslam medeniyetinin eğitim, bilim, hukuk, kültür, sa nat ve mimari alanlarında insanlığın ortak mirasına katkılarına dair akıl yürütebilme",
+     "SB.6.3.3. İslamiyet’in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilmee"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "ORTAK MİRASIMIZ YAŞAYAN DEMOKRASİMİZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.3.4. XI-XIII. yüzyıllar arasında meydana gelen siyasi faaliyetler ve askerî mücadele lerin Anadolu’nun Türkleşmesi ve İslamlaşmasına etkisini özetleyebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "ORTAK MİRASIMIZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.3.4. XI-XIII. yüzyıllar arasında meydana gelen siyasi faaliyetler ve askerî mücadele lerin Anadolu’nun Türkleşmesi ve İslamlaşmasına etkisini özetleyebilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "YAŞAYAN DEMOKRASİMİZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.4.1. Yönetimin karar alma sürecini etkileyen unsurları çözümleyebilme",
+     "SB.6.4.2. Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme",
+     "SB.6.4.3. Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart)",
+     "Türk Dünyası ve Toplulukları Haftası (21 Mart Nevruz Günü'nü içine alan hafta)"
+    ]
+   },
+   {
+    "ad": "YAŞAYAN DEMOKRASİMİZ İ",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.4.3. Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "HAYATIMIZDAKİ EKONOMİ",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.5.1. Ülkemizin kaynakları ile ekonomik faaliyetler arasındaki ilişkiyi çözümleyebilme",
+     "SB.6.5.2.Ekonomik faaliyetler ve meslekler arasındaki ilişki hakkında kanıta dayalı öngörüde bulunabilme",
+     "SB.6.5.3. Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme"
+    ],
+    "hafta": [
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü",
+     "19 Mayıs Atatürk'ü Anma ve Gençlik ve Spor Bayramı"
+    ]
+   },
+   {
+    "ad": "TEKNOLOJİ VE SOSYAL BİLİMLER",
+    "konular": [],
+    "ciktilar": [
+     "SB.6.5.3. Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme",
+     "SB.6.6.1. Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme",
+     "SB.6.6.2. Bir ürün veya fikrin patent ve telif haklarıyla ilgili bilgi toplayabilme"
+    ],
+    "hafta": [
+     "İstanbul'un Fethi(29 Mayıs)"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "ad": "ÖĞRENME ALANI",
+    "konular": [],
+    "ciktilar": [
+     "ÖĞRENME ÇIKTILARI"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "BİRLİKTE YAŞAMAK",
+    "konular": [],
+    "ciktilar": [
+     "SB 7.1.1. Dâhil olduğu gruplarda ve sosyal hayatta etkili iletişimin önemini sorgulayabilme",
+     "SB.7.1.2. Özel gereksinimli bireyler için fırsat eşitliğini sürdürmeye yönelik fikir üretebilme",
+     "SB.7.1.3. Türk toplumunun millî meseleler karşısında gösterdiği tutum ve davranışlara ilişkin çıkarım yapabilme"
+    ],
+    "hafta": [
+     "15 Temmuz Demokrasi ve Millî Birlik Günü"
+    ]
+   },
+   {
+    "ad": "EVİMİZ DÜNYA",
+    "konular": [],
+    "ciktilar": [
+     "SB.7.2.1. Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme",
+     "SB.7.2.2. Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme"
+    ],
+    "hafta": [
+     "29 EKİM CUMHURİYET BAYRAMI",
+     "Atatürk Haftası(10-16 Kasım)"
+    ]
+   },
+   {
+    "ad": "ORTAK MİRASIMIZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.7.3.1. Osmanlı Devleti’nin cihan devleti hâline gelmesini sağlayan politikaları sorgulayabilme",
+     "SB.7.3.2. Değişen dünya dengeleri karşısında Osmanlı Devleti’nin uyguladığı yenilikleri neden ve sonuçlarıyla yorumlayabilme",
+     "SB.7.3.3. Osmanlı kültür ve medeniyet unsurlarına ilişkin oluşturduğu ürünü paylaşabilme"
+    ],
+    "hafta": [
+     "Öğretmenler Günü (24 Kasım)",
+     "3 Aralık Dünya Engelliler Günü",
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "YAŞAYAN DEMOKRASİMİZ",
+    "konular": [],
+    "ciktilar": [
+     "SB.7.4.1. Türkiye Cumhuriyeti’nin temel niteliklerini özetleyebilme",
+     "SB.7.4.2. Türkiye Cumhuriyeti Devleti’nin yönetim yapısını çözümleyebilme",
+     "SB.7.4.3. Ülkemizdeki demokrasinin gelişimini, demokrasinin temel ilkeleri açısından yorumlayabilme",
+     "SB.7.4.4. Demokrasinin uygulama sürecinde karşılaşılan sorunları özetleyebilme"
+    ],
+    "hafta": [
+     "İstiklâl Marşı'nın Kabulü ve Mehmet Akif Ersoy'u Anma Günü (12 Mart) Şehitler Günü (18 Mart)",
+     "Türk Dünyası ve Toplulukları Haftası (21 Mart Nevruz Günü'nü içine alan hafta)"
+    ]
+   },
+   {
+    "ad": "HAYATIMIZDAKİ EKONOMİ",
+    "konular": [],
+    "ciktilar": [
+     "SB.7.5.1. Millî kalkınma hamlelerini neden ve sonuçlarıyla yorumlayabilme",
+     "SB.7.5.2. Ekonomik gelişmişlik ile üretim, dağıtım ve tüketim döngüsü arasındaki ilişkiyi çözümleyebilme"
+    ],
+    "hafta": [
+     "23 Nisan Ulusal Egemenlik Çocuk Bayramı",
+     "29 Nisan Kût'ül Amâre Zaferi 1 Mayıs Emek ve Dayanışma Günü"
+    ]
+   },
+   {
+    "ad": "TEKNOLOJİ ve SOSYAL BİLİMLER",
+    "konular": [],
+    "ciktilar": [
+     "SB.7.6.1. Bilimsel ve teknolojik gelişmelerin gelecekteki toplum hayatına etkilerine ilişkin öngörüde bulunabilme",
+     "SB.7.6.2. Örnek metinler üzerinden sosyal bilimlerin çalışma alanlarına dair genelleme yapabilme",
+     "SB.7.6.3. Toplumsal hayatta karşılaşabileceği bir probleme yönelik bilimsel sorgulama yapabilme"
+    ],
+    "hafta": [
+     "19 Mayıs Atatürk'ü Anma ve Gençlik ve Spor Bayramı"
+    ]
+   }
+  ]
+ },
+ "ingilizce": {
+  "5": [],
+  "6": [],
+  "7": [],
+  "8": []
+ },
+ "turkce": {
+  "5": [
+   {
+    "ad": "ÜNİTE/TEMA",
+    "konular": [],
+    "ciktilar": [
+     "DİNLEME/İZLEME"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "OYUN DÜNYASI",
+    "konular": [],
+    "ciktilar": [
+     "T.D.5.3. Dinleyeceğinin/izleyeceğinin içeriğine yönelik tahminde bulunabilme a) Dinleyeceğinin/izleyeceğinin başlık, görsel ve/veya belirli bir bölümünden hareketle içerikle ilgili ipuçlarını belirleyip ön bilgileriyle i"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "ATATÜRK'Ü TANIMAK",
+    "konular": [],
+    "ciktilar": [
+     "T.D.5.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, faaliyetin süresi ve bilgiye erişim olanaklarını analiz ederek görüş oluşturu",
+     "T.D.5.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, faaliyetin süresi ve bilgiye erişim olanaklarını analiz ederek görüş oluşturu"
+    ],
+    "hafta": [
+     "24 Kasım Öğretmenler Günü"
+    ]
+   },
+   {
+    "ad": "DUYGULARIMI TANIYORUM",
+    "konular": [],
+    "ciktilar": [
+     "T.D.5.2. Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları; materyalin özellikleri ve faaliyetin süresini analiz ede"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "GELENEKLERİMİZ",
+    "konular": [],
+    "ciktilar": [
+     "T.D.5.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, faaliyetin süresi ve bilgiye erişim olanaklarını analiz ederek görüş oluşturu",
+     "T.D.5.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, faaliyetin süresi ve bilgiye erişim olanaklarını analiz ederek görüş oluşturu"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "İLETİŞİM VE SOSYAL İLİŞKİLER",
+    "konular": [],
+    "ciktilar": [
+     "T.D.5.2. Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları; materyalin özellikleri ve faaliyetin süresini analiz ede"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "SAĞLIKLI YAŞIYORUM",
+    "konular": [],
+    "ciktilar": [
+     "T.D.5.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, faaliyetin süresi ve bilgiye erişim olanaklarını analiz ederek görüş oluşturu",
+     "T.D.5.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, faaliyetin süresi ve bilgiye erişim olanaklarını analiz ederek görüş oluşturu"
+    ],
+    "hafta": []
+   }
+  ],
+  "6": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "DİNLEME/İZLEME"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "DİLİMİZİN ZENGİNLİĞİ",
+    "konular": [],
+    "ciktilar": [
+     "T.D.6.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme mat"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "BAĞIMSIZLIK YOLU",
+    "konular": [],
+    "ciktilar": [
+     "T.D.6.2. Dinlemede/izlemede strateji ve yöntem seçimlerini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları; materyalin özellikleri ve etkinliğin süresi doğrultusunda kullan",
+     "T.D.6.2. Dinlemede/izlemede strateji ve yöntem seçimlerini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları; materyalin özellikleri ve etkinliğin süresi doğrultusunda kullan"
+    ],
+    "hafta": [
+     "24 Kasım Öğretmenler Günü"
+    ]
+   },
+   {
+    "ad": "FARKLI DÜNYALAR",
+    "konular": [],
+    "ciktilar": [
+     "T.D.6.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme mat",
+     "T.D.6.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme mat"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "İLETİŞİM VE SOSYAL İLİŞKİLER",
+    "konular": [],
+    "ciktilar": [
+     "T.D.6.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme mat",
+     "T.D.6.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme mat"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "BİLİM VE TEKNOLOJİ",
+    "konular": [],
+    "ciktilar": [
+     "T.D.6.2. Dinlemede/izlemede strateji ve yöntem seçimlerini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları; materyalin özellikleri ve etkinliğin süresi doğrultusunda kullan"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "LİDER RUHLAR",
+    "konular": [],
+    "ciktilar": [
+     "T.D.6.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme mat",
+     "T.D.6.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme mat"
+    ],
+    "hafta": []
+   }
+  ],
+  "7": [
+   {
+    "ad": "ÜNİTE / TEMA",
+    "konular": [],
+    "ciktilar": [
+     "DİNLEME/İZLEME"
+    ],
+    "hafta": [
+     "BELİRLİ GÜN VE HAFTALAR"
+    ]
+   },
+   {
+    "ad": "HAYAT BOYU GELİŞİM",
+    "konular": [],
+    "ciktilar": [
+     "T.D.7.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme ma"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "BİR HİLAL UĞRUNA",
+    "konular": [],
+    "ciktilar": [
+     "T.D.7.2. Dinlemede/izlemede strateji ve yöntem seçimlerini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları; materyalin özellikleri ve etkinliğin süresi doğrultusunda kulla",
+     "T.D.7.2. Dinlemede/izlemede strateji ve yöntem seçimlerini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları; materyalin özellikleri ve etkinliğin süresi doğrultusunda kulla"
+    ],
+    "hafta": [
+     "24 Kasım Öğretmenler Günü"
+    ]
+   },
+   {
+    "ad": "İLETİŞİM VE SOSYAL İLİŞKİLER",
+    "konular": [],
+    "ciktilar": [
+     "T.D.7.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme ma"
+    ],
+    "hafta": [
+     "Tutum, Yatırım ve Türk Malları Haftası (12-18 Aralık)"
+    ]
+   },
+   {
+    "ad": "TÜRK SANATI",
+    "konular": [],
+    "ciktilar": [
+     "T.D.7.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme ma",
+     "T.D.7.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme ma"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "OKUMA KÜLTÜRÜ",
+    "konular": [],
+    "ciktilar": [
+     "T.D.7.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme ma"
+    ],
+    "hafta": []
+   },
+   {
+    "ad": "HAK VE SORUMLULUKLAR",
+    "konular": [],
+    "ciktilar": [
+     "T.D.7.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme ma",
+     "T.D.7.1. Dinlemede/izlemede materyal seçimini yönetebilme a) Dinleme/izleme şekli (etkileşimli veya etkileşimsiz), amacı, ilgi ve ihtiyaçları, bilgiye erişim olanakları; etkinliğin süresi doğrultusunda dinleme/izleme ma"
+    ],
+    "hafta": []
+   }
+  ],
+  "8": [
+   {
+    "ad": "OKUMA KÜLTÜRÜ",
+    "konular": [
+     "KAĞIDIN SERÜVENİ",
+     "ÇAMUR TABLETTEN ELEKTRONİK TABLETE: KİTAP",
+     "UMUTLA UMUTSUZLUK",
+     "ATATÜRK BİZİMLE (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır.",
+     "T.8.1.3. Dinlediklerini/izlediklerini özetler.",
+     "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
+     "T.8.1.7. Dinlediklerine/izlediklerine yönelik farklı başlıklar önerir.",
+     "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir."
+    ],
+    "hafta": [
+     "1. Hafta 14-18 Eylül",
+     "2. Hafta 21-25 Eylül",
+     "3. Hafta 28 Eylül-02 Ekim",
+     "4. Hafta 5-9 Ekim"
+    ]
+   },
+   {
+    "ad": "MİLLÎ MÜCADELE VE ATATÜRK",
+    "konular": [
+     "BU VATAN KİMİN?",
+     "215 OKKALIK MERMİ NASIL KALDIRILDI?",
+     "MEMLEKETİN HAYATI SÖZ KONUSU",
+     "ATATÜRK VE EĞİTİM, ÖĞRETİM, ÖĞRETMEN (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.11. Dinledikleri/izledikleri medya metinlerini değerlendirir. Medya metinlerinin amacını ve kaynağını sorgulamaları sağlanır.",
+     "T.8.1.13. Konuşmacının sözlü olmayan mesajlarını kavrar.",
+     "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır."
+    ],
+    "hafta": [
+     "5. Hafta 12-16 Ekim",
+     "6. Hafta 19-23 Ekim",
+     "7. Hafta 26-30 Ekim",
+     "8. Hafta 2-6 Kasım 9.Hafta 9-13 Kasım"
+    ]
+   },
+   {
+    "ad": "ERDEMLER",
+    "konular": [
+     "BİR SOMUN EKMEKTEN ALINAN DERS",
+     "GARDAŞIM",
+     "YANLIŞLARIMIZ…",
+     "MEŞE İLE SAZ (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
+     "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
+     "T.8.1.5. Dinlediklerinin/izlediklerinin konusunu tespit eder.",
+     "T.8.1.6. Dinlediklerinin/izlediklerinin ana fikrini/ana duygusunu tespit eder.",
+     "T.8.1.9. Dinlediklerinde/izlediklerinde tutarlılığı sorgular.",
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır."
+    ],
+    "hafta": [
+     "10. Hafta 23-27 Kasım",
+     "11. Hafta 30 Kasım-4 Aralık",
+     "12. Hafta 7-11 Aralık",
+     "13. Hafta 14-18 Aralık"
+    ]
+   },
+   {
+    "ad": "MİLLÎ KÜLTÜRÜMÜZ",
+    "konular": [
+     "ERGENEKON DESTANI",
+     "TÜRKİYE",
+     "BİR HİKÂYE YAZ İÇİNDE İNSAN OLSUN",
+     "TÜRK HALK EDEBİYATI: ÂŞIK VEYSEL (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
+     "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
+     "T.8.1.12. Dinlediklerinde/izlediklerinde başvurulan düşünceyi geliştirme yollarını tespit eder. Düşünceyi geliştirme yollarından örneklendirme, tanık gösterme ve sayısal verilerden yararlanma belirlenir.",
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır."
+    ],
+    "hafta": [
+     "14. Hafta 21-25 Aralık",
+     "15. Hafta 28-31 Aralık",
+     "17. Hafta 11-15 Ocak",
+     "18. Hafta 18-22 Ocak"
+    ]
+   },
+   {
+    "ad": "BİLİM VE TEKNOLOJİ",
+    "konular": [
+     "HEZARFEN AHMET ÇELEBİ",
+     "YANKI ODASI NEDİR?",
+     "HAVA NASIL ORALARDA?",
+     "UZAYIN DERİNLİKLERİNE YOLCULUK: ROBOTLAR GEZEGENİ (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.1. Dinlediklerinde/izlediklerinde geçen olayların gelişimi ve sonucu hakkında tahminde bulunur.",
+     "T.8.1.2. Dinlediklerinde/izlediklerinde geçen bilmediği kelimelerin anlamını tahmin eder. Öğrencilerin kelime anlamlarına yönelik tahminleri ile sözlük anlamlarını karşılaştırmaları sağlanır.",
+     "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
+     "T.8.1.8. Dinlediği/izlediği hikâye edici metinleri canlandırır.",
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır."
+    ],
+    "hafta": [
+     "19. Hafta 8-12 Şubat",
+     "20. Hafta 15-19 Şubat",
+     "21. Hafta 22-26 Şubat",
+     "22. Hafta 1-5 Mart"
+    ]
+   },
+   {
+    "ad": "DUYGULAR",
+    "konular": [
+     "TEPEDEKİ YALNIZ AĞAÇ",
+     "BU ÇAĞRI SANADIR",
+     "UMUT…",
+     "DOSTLUK DEDİĞİN (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.2. Dinlediklerinde/izlediklerinde geçen bilmediği kelimelerin anlamını tahmin eder. Öğrencilerin kelime anlamlarına yönelik tahminleri ile sözlük anlamlarını karşılaştırmaları sağlanır.",
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır."
+    ],
+    "hafta": [
+     "23. Hafta 15-19 Mart",
+     "24. Hafta 22-26 Mart",
+     "25. Hafta",
+     "26. Hafta 5-9 Nisan 27. Hafta 12-16 Nisan"
+    ]
+   },
+   {
+    "ad": "DOĞA VE EVREN",
+    "konular": [
+     "ARDAHAN’DAN GELEN MEKTUP",
+     "BİTKİLER NASIL HAREKET EDER?",
+     "GAZLI GÖL",
+     "“GÖKYÜZÜNDEN MEKTUPLAR “ KAR KRİSTALLERİ (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır."
+    ],
+    "hafta": [
+     "28. Hafta 19-23 Nisan",
+     "29. Hafta 26-30 Nisan",
+     "30. Hafta 3-7 Mayıs",
+     "31. Hafta 10-14 Mayıs"
+    ]
+   },
+   {
+    "ad": "SAĞLIK VE SPOR",
+    "konular": [
+     "KAHVALTININ ÖNEMİ",
+     "SPOR YAP, BEYNİN FORMDA KALSIN!",
+     "OBEZİTE NEDİR?",
+     "ATATÜRK VE SPOR (DİNLEME/İZLEME METNİ)"
+    ],
+    "ciktilar": [
+     "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
+     "T.8.1.14. Dinleme stratejilerini uygular. Seçici, yaratıcı, eleştirel, empati kurarak, not alarak dinleme gibi yöntem ve teknikleri uygulamaları sağlanır."
+    ],
+    "hafta": [
+     "32. Hafta 20-21 Mayıs",
+     "33. Hafta 24-28 Mayıs",
+     "34. Hafta 31 Mayıs-4 Haziran 35. Hafta",
+     "36. Hafta 14-18 Haziran"
+    ]
+   }
+  ]
+ }
+}

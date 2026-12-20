@@ -1,0 +1,305 @@
+{
+ "no": 9,
+ "ad": "Science",
+ "saat": 12,
+ "ciktilar": [
+  "E8.9.L1",
+  "E8.9.SI1",
+  "E8.9.SI2",
+  "E8.9.SP1",
+  "E8.9.SP2",
+  "E8.9.R1",
+  "E8.9.R2",
+  "E8.9.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Bilim, buluşlar ve bilim insanları",
+   "ciktilar": [
+    "E8.9.SP2 Bilimsel başarılar hakkında basitçe bilgi verir",
+    "E8.9.R2 Bilimle ilgili metinlerde ana fikir ve ayrıntıları belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Bilim kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>invent / invention / inventor</td><td>icat etmek / icat / mucit</td></tr><tr><td>discover / discovery</td><td>keşfetmek / keşif</td></tr><tr><td>experiment</td><td>deney</td></tr><tr><td>laboratory</td><td>laboratuvar</td></tr><tr><td>scientist</td><td>bilim insanı</td></tr><tr><td>research</td><td>araştırma</td></tr><tr><td>observe</td><td>gözlemlemek</td></tr><tr><td>achievement</td><td>başarı</td></tr></table>"
+    },
+    {
+     "b": "Ünlü bilim insanları ve buluşlar",
+     "h": "<table class='t'><tr><th>Kişi</th><th>Buluş / katkı</th></tr><tr><td>Alexander Graham Bell</td><td>invented the telephone</td></tr><tr><td>Thomas Edison</td><td>developed the light bulb</td></tr><tr><td>Marie Curie</td><td>discovered radium and polonium</td></tr><tr><td>Aziz Sancar</td><td>won the Nobel Prize for DNA repair research (2015)</td></tr><tr><td>Cahit Arf</td><td>Turkish mathematician, \"Arf invariant\"</td></tr><tr><td>Al-Jazari (El-Cezeri)</td><td>designed robots and automatic machines in the 12th century</td></tr></table><p>Geçmişteki buluşlar <b>past simple</b> ile anlatılır; edilgen yapıda <b>was/were + V3</b>: <i>The telephone <b>was invented</b> by Bell.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Bell invented the telephone.\" cümlesini edilgen yapıya çeviriniz.",
+     "adim": [
+      "Nesne başa gelir: The telephone",
+      "Geçmiş + tekil → was",
+      "invent → invented, yapan \"by\" ile"
+     ],
+     "cevap": "The telephone was invented by Bell."
+    },
+    {
+     "s": "\"icat\" (invention) ile \"keşif\" (discovery) arasındaki fark nedir?",
+     "adim": [
+      "İcat: önceden var olmayan bir şeyi yapmak (telefon)",
+      "Keşif: var olan ama bilinmeyen bir şeyi bulmak (radyum)"
+     ],
+     "cevap": "İcat yeni bir şey yapmaktır; keşif var olanı bulmaktır."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Marie Curie ____ radium.\"",
+     "o": [
+      "invented",
+      "discovered",
+      "built",
+      "designed"
+     ],
+     "d": 1,
+     "c": "Radyum doğada vardır → keşfedilmiştir."
+    },
+    {
+     "s": "\"Scientists do ____ in laboratories.\"",
+     "o": [
+      "experiments",
+      "inventors",
+      "discoveries",
+      "scientists"
+     ],
+     "d": 0,
+     "c": "Laboratuvarda deney yapılır."
+    },
+    {
+     "s": "\"The light bulb ____ by Edison's team.\"",
+     "o": [
+      "was developed",
+      "were developed",
+      "develops",
+      "is develop"
+     ],
+     "d": 0,
+     "c": "Tekil, geçmiş edilgen: was developed."
+    },
+    {
+     "s": "Aziz Sancar Nobel Kimya Ödülü almış Türk bilim insanıdır.",
+     "dy": true,
+     "c": "2015 Nobel Kimya Ödülü, DNA onarımı çalışmaları."
+    },
+    {
+     "s": "\"A person who invents things is an ____.\"",
+     "o": [
+      "inventor",
+      "invention",
+      "invent",
+      "inventing"
+     ],
+     "d": 0,
+     "c": "Mucit: inventor."
+    },
+    {
+     "s": "\"discover\" fiilinin isim halini yazınız.",
+     "d": [
+      "discovery"
+     ],
+     "c": "discover → discovery."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Şimdiki zaman ve geçmiş zaman karşılaştırması",
+   "ciktilar": [
+    "E8.9.SP1 Şu anda gerçekleşen eylemleri anlatır",
+    "E8.9.SI1 Şimdi ve geçmişte olan eylemler hakkında konuşur"
+   ],
+   "anlatim": [
+    {
+     "b": "Present Continuous (am/is/are + V-ing)",
+     "h": "<p>Şu anda olan eylemler: <i>The scientists <b>are doing</b> an experiment now. She <b>is observing</b> the cells.</i></p><p>İşaret kelimeleri: <b>now, at the moment, right now, Look!, Listen!</b></p>"
+    },
+    {
+     "b": "Past Simple (V2 / was-were)",
+     "h": "<p>Geçmişte bitmiş eylemler: <i>He <b>did</b> an experiment yesterday. They <b>discovered</b> a new planet in 2020.</i></p><p>İşaret kelimeleri: <b>yesterday, last week, in 1876, ago</b></p><table class='t'><tr><th>Şimdi</th><th>Geçmiş</th></tr><tr><td>She is working in the lab now.</td><td>She worked in the lab yesterday.</td></tr><tr><td>They are testing a robot.</td><td>They tested a robot last month.</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Look! The chemist ____ (mix) two liquids.\" boşluğunu doldurunuz.",
+     "adim": [
+      "\"Look!\" şu anı gösterir",
+      "is + V-ing"
+     ],
+     "cevap": "is mixing"
+    },
+    {
+     "s": "\"Neil Armstrong ____ (walk) on the Moon in 1969.\"",
+     "adim": [
+      "\"in 1969\" geçmiş",
+      "walk → walked"
+     ],
+     "cevap": "walked"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Be quiet! The students ____ an experiment.\"",
+     "o": [
+      "do",
+      "are doing",
+      "did",
+      "does"
+     ],
+     "d": 1,
+     "c": "\"Be quiet!\" şu an → are doing."
+    },
+    {
+     "s": "\"Bell ____ the first phone call in 1876.\"",
+     "o": [
+      "makes",
+      "is making",
+      "made",
+      "make"
+     ],
+     "d": 2,
+     "c": "\"in 1876\" geçmiş → made."
+    },
+    {
+     "s": "\"What ____ you doing now?\" — \"I'm reading about space.\"",
+     "o": [
+      "are",
+      "is",
+      "did",
+      "do"
+     ],
+     "d": 0,
+     "c": "you → are + V-ing."
+    },
+    {
+     "s": "\"yesterday\" şimdiki zamanın işaret kelimesidir.",
+     "dy": false,
+     "c": "yesterday geçmiş zaman işaretidir."
+    },
+    {
+     "s": "\"Scientists ____ a new medicine last year.\"",
+     "o": [
+      "develop",
+      "developed",
+      "are developing",
+      "develops"
+     ],
+     "d": 1,
+     "c": "\"last year\" → V2."
+    },
+    {
+     "s": "\"Listen! The teacher ____ explaining the experiment.\" Boşluğa tek kelime yazınız.",
+     "d": [
+      "is"
+     ],
+     "c": "The teacher → is + V-ing."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Read: \"Al-Jazari was a scientist from Cizre. In 1206 he wrote a book about machines. Today engineers are still studying his designs.\" Metinde geçmiş ve şimdiki zaman örneklerini bulunuz.",
+   "adim": [
+    "Geçmiş: was, wrote (1206)",
+    "Şimdiki: are studying (today, still)"
+   ],
+   "cevap": "Geçmiş: was, wrote / Şimdiki: are studying"
+  },
+  {
+   "s": "\"Penicillin / discover / Alexander Fleming / 1928\" ile edilgen cümle kurunuz.",
+   "adim": [
+    "Özne: Penicillin (tekil)",
+    "Geçmiş edilgen: was discovered",
+    "by Alexander Fleming in 1928"
+   ],
+   "cevap": "Penicillin was discovered by Alexander Fleming in 1928."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"The telephone ____ by Bell.\"",
+   "o": [
+    "invented",
+    "was invented",
+    "is inventing",
+    "were invented"
+   ],
+   "d": 1,
+   "c": "Geçmiş edilgen, tekil: was invented."
+  },
+  {
+   "s": "\"At the moment, the robot ____ the floor.\"",
+   "o": [
+    "cleans",
+    "cleaned",
+    "is cleaning",
+    "clean"
+   ],
+   "d": 2,
+   "c": "\"At the moment\" → is cleaning."
+  },
+  {
+   "s": "Which one is a <b>discovery</b>, not an invention?",
+   "o": [
+    "the telephone",
+    "the light bulb",
+    "gravity",
+    "the computer"
+   ],
+   "d": 2,
+   "c": "Yerçekimi zaten vardı, keşfedildi."
+  },
+  {
+   "s": "\"We ____ a volcano model in the science lab last week.\"",
+   "o": [
+    "made",
+    "are making",
+    "make",
+    "makes"
+   ],
+   "d": 0,
+   "c": "\"last week\" → made."
+  },
+  {
+   "s": "\"The scientists are observing the stars now.\" şimdiki zamanda bir cümledir.",
+   "dy": true,
+   "c": "are + V-ing + now."
+  },
+  {
+   "s": "\"Who ____ the light bulb?\"",
+   "o": [
+    "invented",
+    "invents",
+    "inventing",
+    "was invent"
+   ],
+   "d": 0,
+   "c": "Geçmiş: invented."
+  },
+  {
+   "s": "\"A ____ is a place where scientists work.\"",
+   "o": [
+    "laboratory",
+    "library",
+    "kitchen",
+    "stadium"
+   ],
+   "d": 0,
+   "c": "Laboratuvar."
+  },
+  {
+   "s": "\"Cahit Arf ____ a famous Turkish mathematician.\" (geçmiş, be) Boşluğa tek kelime yazınız.",
+   "d": [
+    "was"
+   ],
+   "c": "Tekil özne + geçmiş: was."
+  }
+ ]
+}

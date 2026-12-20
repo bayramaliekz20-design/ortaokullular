@@ -1,0 +1,310 @@
+{
+ "no": 1,
+ "ad": "Friendship",
+ "saat": 12,
+ "ciktilar": [
+  "E8.1.L1",
+  "E8.1.SI1",
+  "E8.1.SP1",
+  "E8.1.R1",
+  "E8.1.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Davet etme, kabul ve reddetme",
+   "ciktilar": [
+    "E8.1.L1 Kısa konuşmalarda davet kabul ve reddetme ifadelerini anlar",
+    "E8.1.SI1 Davet eder, daveti kabul eder veya reddeder"
+   ],
+   "anlatim": [
+    {
+     "b": "Davet etme (Inviting)",
+     "h": "<p>Bir arkadaşımızı bir etkinliğe çağırırken kibar kalıplar kullanırız:</p><table class='t'><tr><th>Kalıp</th><th>Örnek</th></tr><tr><td>Would you like to …?</td><td>Would you like to come to my birthday party?</td></tr><tr><td>Do you want to …?</td><td>Do you want to go to the cinema?</td></tr><tr><td>Let's …</td><td>Let's play football after school.</td></tr><tr><td>How about / What about + V-ing?</td><td>How about going to the park?</td></tr><tr><td>Are you free on …?</td><td>Are you free on Saturday?</td></tr></table>"
+    },
+    {
+     "b": "Kabul etme (Accepting)",
+     "h": "<table class='t'><tr><th>İfade</th><th>Anlamı</th></tr><tr><td>Sure! / Of course!</td><td>Tabii ki!</td></tr><tr><td>That sounds great / fun!</td><td>Kulağa harika geliyor!</td></tr><tr><td>I'd love to.</td><td>Çok isterim.</td></tr><tr><td>Why not?</td><td>Neden olmasın?</td></tr><tr><td>Yes, I'm in!</td><td>Ben de varım!</td></tr></table>"
+    },
+    {
+     "b": "Reddetme ve özür (Refusing)",
+     "h": "<p>Reddederken genellikle önce özür dileriz, sonra bir <b>sebep (excuse)</b> söyleriz:</p><table class='t'><tr><th>İfade</th><th>Sebep örneği</th></tr><tr><td>Sorry, I can't. I have to study for my exam.</td><td>Sınava çalışmam gerekiyor</td></tr><tr><td>I'd love to, but I'm busy.</td><td>Meşgulüm</td></tr><tr><td>Unfortunately, I have other plans.</td><td>Başka planım var</td></tr><tr><td>Maybe another time.</td><td>Belki başka zaman</td></tr></table><p class='not'>İpucu: <b>I'd love to, but …</b> yapısında <i>but</i>'tan sonra mutlaka bir bahane gelir; bu cümle reddetmedir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ali: \"Would you like to come to my party on Friday?\" Ayşe: \"I'd love to, but I have a piano lesson.\" Ayşe daveti kabul etmiş midir?",
+     "adim": [
+      "\"I'd love to\" tek başına kabul anlamı taşır",
+      "Ancak ardından \"but\" ve bir sebep geliyor: piyano dersi",
+      "Bu yapı kibar bir reddetmedir"
+     ],
+     "cevap": "Hayır, kibarca reddetmiştir."
+    },
+    {
+     "s": "Boşluğa uygun ifadeyi yazınız: \"____ going to the museum on Sunday?\" \"That sounds fun!\"",
+     "adim": [
+      "Boşluktan sonra V-ing (going) var",
+      "V-ing alan öneri kalıpları: How about / What about",
+      "Cevap kabul anlamında, yani öneri yapılmış"
+     ],
+     "cevap": "How about (What about)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Which one is an <b>invitation</b>?",
+     "o": [
+      "I have to do my homework.",
+      "Would you like to join us for dinner?",
+      "Sorry, I am busy.",
+      "That sounds great!"
+     ],
+     "d": 1,
+     "c": "\"Would you like to …?\" davet kalıbıdır."
+    },
+    {
+     "s": "\"Do you want to play basketball tomorrow?\" — Which answer <b>accepts</b> the invitation?",
+     "o": [
+      "Sorry, I can't.",
+      "I'd love to, but I'm ill.",
+      "Sure, why not?",
+      "Maybe another time."
+     ],
+     "d": 2,
+     "c": "\"Sure, why not?\" kabul ifadesidir; diğerleri reddetmedir."
+    },
+    {
+     "s": "\"Let's go skating this weekend.\" — \"____ I have to visit my grandparents.\"",
+     "o": [
+      "That sounds fun!",
+      "Sorry, I can't.",
+      "Of course!",
+      "Yes, I'm in!"
+     ],
+     "d": 1,
+     "c": "Arkasından gelen bahane reddi gösterir: \"Sorry, I can't.\""
+    },
+    {
+     "s": "\"I'd love to, but I have a dentist appointment.\" cümlesi daveti kabul etmektedir.",
+     "dy": false,
+     "c": "\"but\" sonrası bahane geldiği için reddetmedir."
+    },
+    {
+     "s": "\"____ about watching a film tonight?\"",
+     "o": [
+      "How",
+      "Would",
+      "Let's",
+      "Do"
+     ],
+     "d": 0,
+     "c": "\"How about + V-ing\" öneri kalıbıdır."
+    },
+    {
+     "s": "Boşluğu tek kelimeyle tamamlayınız: \"Would you like ____ come to my house?\"",
+     "d": [
+      "to"
+     ],
+     "c": "\"Would you like\" fiilden önce \"to\" alır: would like to + V1."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Arkadaşlık: Kişilik ve özellikleri",
+   "ciktilar": [
+    "E8.1.R1 Arkadaşlıkla ilgili kısa metinleri anlar",
+    "E8.1.W1 Arkadaşını tanıtan kısa bir metin yazar"
+   ],
+   "anlatim": [
+    {
+     "b": "İyi bir arkadaşın özellikleri",
+     "h": "<table class='t'><tr><th>Sıfat</th><th>Anlamı</th><th>Örnek</th></tr><tr><td>honest</td><td>dürüst</td><td>She never tells lies. She is honest.</td></tr><tr><td>reliable / trustworthy</td><td>güvenilir</td><td>I can tell him my secrets. He is trustworthy.</td></tr><tr><td>supportive</td><td>destekleyici</td><td>She always helps me with my problems.</td></tr><tr><td>generous</td><td>cömert</td><td>He shares everything with his friends.</td></tr><tr><td>funny</td><td>komik</td><td>He tells jokes all the time.</td></tr><tr><td>caring</td><td>ilgili, şefkatli</td><td>She always asks how I feel.</td></tr><tr><td>selfish</td><td>bencil (olumsuz)</td><td>He only thinks about himself.</td></tr><tr><td>rude</td><td>kaba (olumsuz)</td><td>She never says \"please\".</td></tr></table>"
+    },
+    {
+     "b": "Arkadaşı tanıtma ve sebep bildirme",
+     "h": "<p>Birini anlatırken <b>because</b> (çünkü) ile sebep veririz:</p><ul><li><b>My best friend is Zeynep.</b> I like her <b>because</b> she is supportive.</li><li>We have a lot in common. We <b>both</b> like reading.</li><li>We have known each other <b>since</b> primary school.</li></ul><p>Faydalı ifadeler: <i>have a lot in common</i> (çok ortak yönü olmak), <i>get on well with</i> (iyi geçinmek), <i>keep a secret</i> (sır tutmak), <i>make friends</i> (arkadaş edinmek).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Mert always shares his lunch with his classmates.\" Mert'i en iyi anlatan sıfat hangisidir?",
+     "adim": [
+      "\"shares his lunch\" = yiyeceğini paylaşır",
+      "Paylaşmayı seven kişi cömerttir",
+      "cömert = generous"
+     ],
+     "cevap": "generous"
+    },
+    {
+     "s": "\"I like Elif ____ she always keeps my secrets.\" Boşluğa uygun bağlacı yazınız.",
+     "adim": [
+      "İkinci kısım ilk kısmın sebebini veriyor",
+      "Sebep bağlacı: because"
+     ],
+     "cevap": "because"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"She never tells lies.\" — She is ____.",
+     "o": [
+      "rude",
+      "honest",
+      "selfish",
+      "lazy"
+     ],
+     "d": 1,
+     "c": "Yalan söylemeyen kişi dürüsttür: honest."
+    },
+    {
+     "s": "Which one is a <b>negative</b> characteristic?",
+     "o": [
+      "caring",
+      "supportive",
+      "selfish",
+      "reliable"
+     ],
+     "d": 2,
+     "c": "\"selfish\" (bencil) olumsuz bir özelliktir."
+    },
+    {
+     "s": "\"We both like football and music. We have a lot in ____.\"",
+     "o": [
+      "common",
+      "friend",
+      "same",
+      "like"
+     ],
+     "d": 0,
+     "c": "\"have a lot in common\" kalıbı: çok ortak yönümüz var."
+    },
+    {
+     "s": "\"trustworthy\" kelimesi \"güvenilir\" anlamına gelir.",
+     "dy": true,
+     "c": "trust (güven) + worthy (değer) → güvenilir."
+    },
+    {
+     "s": "\"Can always makes me laugh.\" — Can is ____.",
+     "o": [
+      "funny",
+      "generous",
+      "honest",
+      "rude"
+     ],
+     "d": 0,
+     "c": "Güldüren kişi komiktir: funny."
+    },
+    {
+     "s": "\"I ____ on well with my classmates.\" (iyi geçinmek) Boşluğa tek kelime yazınız.",
+     "d": [
+      "get"
+     ],
+     "c": "\"get on well with\" = iyi geçinmek."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Aşağıdaki diyaloğu sıraya koyunuz: (a) Great! See you at 3. (b) Are you free on Saturday afternoon? (c) Yes, I am. Why? (d) Would you like to go to the cinema with me?",
+   "adim": [
+    "Konuşma, karşı tarafın müsait olup olmadığını sorarak başlar: (b)",
+    "Cevap ve \"neden?\" sorusu: (c)",
+    "Davet yapılır: (d)",
+    "Kabulden sonra buluşma saati verilir: (a)"
+   ],
+   "cevap": "b - c - d - a"
+  },
+  {
+   "s": "Zeynep wants to refuse her friend's invitation politely. Write a suitable answer.",
+   "adim": [
+    "Önce teşekkür veya kibar başlangıç: \"Thanks for inviting me\"",
+    "Sonra reddetme: \"but I can't\"",
+    "Bir sebep ekle: \"I have to study for my exam.\""
+   ],
+   "cevap": "Thanks for inviting me, but I can't. I have to study for my exam."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Would you like to come to my pyjama party?\" — \"____ I'm going to visit my uncle.\"",
+   "o": [
+    "Sure, I'd love to.",
+    "Sorry, I can't.",
+    "That sounds great!",
+    "Why not?"
+   ],
+   "d": 1,
+   "c": "Arkasından gelen sebep reddi gösterir."
+  },
+  {
+   "s": "Which one is <b>NOT</b> an invitation?",
+   "o": [
+    "Do you want to come over?",
+    "How about going to the beach?",
+    "I'm sorry, I have other plans.",
+    "Let's have a picnic."
+   ],
+   "d": 2,
+   "c": "Bu cümle reddetme cümlesidir."
+  },
+  {
+   "s": "\"My friend helps me when I have problems.\" — My friend is ____.",
+   "o": [
+    "supportive",
+    "selfish",
+    "rude",
+    "boring"
+   ],
+   "d": 0,
+   "c": "Sorunlarda yardım eden kişi destekleyicidir: supportive."
+  },
+  {
+   "s": "Ayşe: \"Do you want to study together?\" Burak: \"____ That's a good idea.\"",
+   "o": [
+    "Why not?",
+    "Unfortunately, no.",
+    "I can't.",
+    "Maybe another time."
+   ],
+   "d": 0,
+   "c": "\"That's a good idea.\" kabul anlamında; \"Why not?\" uygundur."
+  },
+  {
+   "s": "\"Maybe another time.\" ifadesi daveti kabul etmek için kullanılır.",
+   "dy": false,
+   "c": "Kibarca reddetme ifadesidir: belki başka zaman."
+  },
+  {
+   "s": "\"A friend in need is a friend ____.\" (Dost kara günde belli olur.)",
+   "o": [
+    "indeed",
+    "forever",
+    "always",
+    "together"
+   ],
+   "d": 0,
+   "c": "İngilizce atasözü: \"A friend in need is a friend indeed.\""
+  },
+  {
+   "s": "Read: \"Hi Tom, I'm having a party on Sunday at 4 p.m. Can you come? — Jack\" What is the purpose of the note?",
+   "o": [
+    "to refuse an invitation",
+    "to make an invitation",
+    "to apologize",
+    "to describe a friend"
+   ],
+   "d": 1,
+   "c": "Jack, Tom'u partiye davet ediyor."
+  },
+  {
+   "s": "\"I'd love ____, but I'm busy.\" Boşluğa tek kelime yazınız.",
+   "d": [
+    "to"
+   ],
+   "c": "\"I'd love to\" kalıbı."
+  }
+ ]
+}

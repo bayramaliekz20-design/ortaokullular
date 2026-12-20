@@ -1,0 +1,291 @@
+{
+ "no": 4,
+ "ad": "Dönüşüm",
+ "saat": 8,
+ "ciktilar": [
+  "MAT.7.3.1",
+  "MAT.7.3.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Yansıma dönüşümü",
+   "ciktilar": [
+    "MAT.7.3.1 Şekillerin yansıma dönüşümü altındaki görüntülerinin oluşturulmasına dair çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Yansıma",
+     "h": "<p>Bir şeklin bir doğruya (<b>yansıma doğrusu, simetri ekseni</b>) göre aynadaki görüntüsünü oluşturmaya <b>yansıma</b> denir.</p><ul><li>Her nokta ile görüntüsü yansıma doğrusuna <b>eşit uzaklıktadır</b>.</li><li>Nokta ile görüntüsünü birleştiren doğru parçası yansıma doğrusuna <b>diktir</b>.</li><li>Şekil ile görüntüsü <b>eştir</b>; yalnız yönü ters döner.</li></ul>"
+    },
+    {
+     "b": "Koordinat düzleminde",
+     "h": "<p>x eksenine göre yansıma: (a, b) → (a, −b)<br>y eksenine göre yansıma: (a, b) → (−a, b)</p><p>Örnek: A(3, 2) → x eksenine göre A'(3, −2); y eksenine göre A''(−3, 2).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "K(−4, 5) noktasının y eksenine göre yansıması nedir?",
+     "adim": [
+      "y eksenine göre: x'in işareti değişir",
+      "(−4, 5) → (4, 5)"
+     ],
+     "cevap": "K'(4, 5)"
+    },
+    {
+     "s": "Bir nokta yansıma doğrusundan 3 birim uzaklıktadır. Nokta ile görüntüsü arasındaki uzaklık kaç birimdir?",
+     "adim": [
+      "Görüntü de doğrudan 3 birim uzakta, diğer tarafta",
+      "3 + 3"
+     ],
+     "cevap": "6 birim"
+    }
+   ],
+   "test": [
+    {
+     "s": "A(2, −6) noktasının x eksenine göre yansıması hangisidir?",
+     "o": [
+      "(−2, −6)",
+      "(2, 6)",
+      "(−2, 6)",
+      "(6, 2)"
+     ],
+     "d": 1,
+     "c": "y'nin işareti değişir."
+    },
+    {
+     "s": "Yansıma dönüşümünde hangisi değişir?",
+     "o": [
+      "Uzunluklar",
+      "Açılar",
+      "Şeklin yönü",
+      "Alan"
+     ],
+     "d": 2,
+     "c": "Şekil ters döner; ölçüler korunur."
+    },
+    {
+     "s": "Bir şekil ile yansıma görüntüsü eştir.",
+     "dy": true,
+     "c": "Uzunluk ve açılar korunur."
+    },
+    {
+     "s": "(5, 3) noktasının y eksenine göre yansıması (5, −3)'tür.",
+     "dy": false,
+     "c": "Doğrusu (−5, 3)."
+    },
+    {
+     "s": "B(−1, −7) noktasının x eksenine göre yansımasını (x, y) biçiminde yazınız.",
+     "d": [
+      "(-1,7)",
+      "(−1,7)",
+      "(-1, 7)"
+     ],
+     "c": "y'nin işareti değişir."
+    },
+    {
+     "s": "Yansıma doğrusu üzerindeki bir noktanın görüntüsü ile kendisi arasındaki uzaklık kaçtır?",
+     "d": [
+      "0"
+     ],
+     "c": "Nokta kendisine yansır.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Orta dikme ve açıortay inşası",
+   "ciktilar": [
+    "MAT.7.3.2 Yansıma dönüşümündeki deneyimlerini orta dikme ve açıortay inşasına yansıtabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Orta dikme",
+     "h": "<p>Bir doğru parçasını <b>ortalayan ve ona dik olan</b> doğruya <b>orta dikme</b> denir. Bir nokta ile yansıma görüntüsünü birleştiren doğru parçasının orta dikmesi yansıma doğrusudur.</p><p><b>İnşa</b>: Pergel AB'nin yarısından fazla açılır; A ve B merkezli iki yay çizilir; yayların kesiştiği iki nokta birleştirilir.</p><p>Orta dikme üzerindeki her nokta A ve B'ye <b>eşit uzaklıktadır</b>.</p>"
+    },
+    {
+     "b": "Açıortay",
+     "h": "<p>Bir açıyı <b>iki eş açıya</b> bölen ışına <b>açıortay</b> denir. Açının kolları açıortaya göre birbirinin yansımasıdır.</p><p><b>İnşa</b>: Köşe merkezli yay kollarda iki nokta belirler; bu noktalar merkezli eş yaylar kesiştirilir; köşe ile kesişim noktası birleştirilir.</p><p>Açıortay üzerindeki her nokta açının kollarına eşit uzaklıktadır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "80°'lik bir açının açıortayı açıyı kaç derecelik iki açıya ayırır?",
+     "adim": [
+      "Açıortay açıyı iki eşit parçaya böler",
+      "80 ÷ 2"
+     ],
+     "cevap": "40° ve 40°"
+    },
+    {
+     "s": "AB = 10 cm'dir. AB'nin orta dikmesi üzerindeki P noktası A'ya 13 cm uzaklıktaysa B'ye kaç cm uzaklıktadır?",
+     "adim": [
+      "Orta dikme üzerindeki noktalar uç noktalara eşit uzaklıktadır"
+     ],
+     "cevap": "13 cm"
+    }
+   ],
+   "test": [
+    {
+     "s": "Orta dikme ile ilgili hangisi doğrudur?",
+     "o": [
+      "Doğru parçasını ortalamaz",
+      "Doğru parçasına diktir ve onu ortalar",
+      "Açıyı ikiye böler",
+      "Doğru parçasına paraleldir"
+     ],
+     "d": 1,
+     "c": "Tanımı."
+    },
+    {
+     "s": "Açıortay inşasında hangi araçlar kullanılır?",
+     "o": [
+      "Cetvel ve iletki zorunlu",
+      "Pergel ve cetvel",
+      "Yalnız gönye",
+      "Hesap makinesi"
+     ],
+     "d": 1,
+     "c": "Pergel ve cetvelle inşa edilir."
+    },
+    {
+     "s": "Açıortay üzerindeki her nokta açının kollarına eşit uzaklıktadır.",
+     "dy": true,
+     "c": "Açıortayın temel özelliği."
+    },
+    {
+     "s": "Bir doğru parçasının orta dikmesi onu 1:2 oranında böler.",
+     "dy": false,
+     "c": "Tam ortasından böler."
+    },
+    {
+     "s": "126°'lik bir açının açıortayı ile kollarından biri arasındaki açı kaç derecedir?",
+     "d": [
+      "63"
+     ],
+     "c": "126 ÷ 2.",
+     "num": true
+    },
+    {
+     "s": "18 cm'lik doğru parçasının orta dikmesi onu kaç cm'lik iki parçaya ayırır? (bir parçanın uzunluğu)",
+     "d": [
+      "9"
+     ],
+     "c": "18 ÷ 2.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "A(1, 4) noktası önce x eksenine, sonra y eksenine göre yansıtılıyor. Son görüntü nedir?",
+   "adim": [
+    "x eksenine göre: (1, −4)",
+    "y eksenine göre: (−1, −4)"
+   ],
+   "cevap": "(−1, −4)"
+  },
+  {
+   "s": "Bir köyün iki çeşmesine eşit uzaklıkta bir depo yapılacaktır. Depo nereye yapılmalıdır?",
+   "adim": [
+    "İki noktaya eşit uzaklıktaki noktalar",
+    "Çeşmeleri birleştiren doğru parçasının orta dikmesi"
+   ],
+   "cevap": "Çeşmeleri birleştiren doğru parçasının orta dikmesi üzerine"
+  }
+ ],
+ "test": [
+  {
+   "s": "(−3, −2) noktasının y eksenine göre yansıması hangisidir?",
+   "o": [
+    "(3, −2)",
+    "(−3, 2)",
+    "(3, 2)",
+    "(−2, −3)"
+   ],
+   "d": 0,
+   "c": "x'in işareti değişir."
+  },
+  {
+   "s": "Hangisi bir açının açıortayına göre birbirinin yansımasıdır?",
+   "o": [
+    "Açının iki kolu",
+    "Köşe ve kol",
+    "Açının ölçüsü",
+    "Hiçbiri"
+   ],
+   "d": 0,
+   "c": "Kollar açıortaya göre simetriktir."
+  },
+  {
+   "s": "Bir noktanın yansıma doğrusuna uzaklığı 4,5 cm ise görüntüsünün yansıma doğrusuna uzaklığı kaç cm'dir?",
+   "o": [
+    "2,25",
+    "4,5",
+    "9",
+    "0"
+   ],
+   "d": 1,
+   "c": "Eşit uzaklıktadır."
+  },
+  {
+   "s": "Yansıma dönüşümünde şeklin alanı değişmez.",
+   "dy": true,
+   "c": "Şekil ile görüntüsü eştir."
+  },
+  {
+   "s": "Bir noktayı x eksenine göre iki kez yansıtırsak nokta kendisine döner.",
+   "dy": true,
+   "c": "(a, b) → (a, −b) → (a, b)."
+  },
+  {
+   "s": "Dik açının açıortayı kaç derecelik açılar oluşturur?",
+   "o": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "d": 1,
+   "c": "90 ÷ 2."
+  },
+  {
+   "s": "Hangisi orta dikme inşasının adımlarından biridir?",
+   "o": [
+    "Açının köşesine iletki koymak",
+    "Uç noktalar merkezli eş yaylar çizmek",
+    "Paralel doğru çizmek",
+    "Çember çizip yarıçapı ölçmek"
+   ],
+   "d": 1,
+   "c": "A ve B merkezli eş yaylar."
+  },
+  {
+   "s": "P(0, 6) noktasının x eksenine göre yansımasını (x, y) biçiminde yazınız.",
+   "d": [
+    "(0,-6)",
+    "(0,−6)",
+    "(0, -6)"
+   ],
+   "c": "y'nin işareti değişir."
+  },
+  {
+   "s": "Açıortayı 35°'lik iki açı oluşturan açı kaç derecedir?",
+   "d": [
+    "70"
+   ],
+   "c": "2 · 35.",
+   "num": true
+  },
+  {
+   "s": "AB'nin orta dikmesi üzerindeki C noktası için CA = 7 cm ise CA + CB kaç cm'dir?",
+   "d": [
+    "14"
+   ],
+   "c": "CB = CA = 7.",
+   "num": true
+  }
+ ]
+}

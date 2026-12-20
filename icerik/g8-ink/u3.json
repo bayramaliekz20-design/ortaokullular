@@ -1,0 +1,452 @@
+{
+ "no": 3,
+ "ad": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+ "saat": 14,
+ "ciktilar": [
+  "İTA.8.3.1",
+  "İTA.8.3.2",
+  "İTA.8.3.3",
+  "İTA.8.3.4",
+  "İTA.8.3.5",
+  "İTA.8.3.6",
+  "İTA.8.3.7"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Doğu ve Güney cepheleri",
+   "ciktilar": [
+    "İTA.8.3.1 Millî Mücadele Dönemi'nde Doğu ve Güney cephelerindeki gelişmeleri kavrar"
+   ],
+   "anlatim": [
+    {
+     "b": "Doğu Cephesi",
+     "h": "<p>Ermeniler Doğu Anadolu'da bir devlet kurmak amacıyla saldırılara giriştiler. TBMM'nin ilk düzenli ordusu olan <b>Kazım Karabekir</b> komutasındaki kuvvetler Ermenileri yendi. <b>Gümrü Antlaşması</b> (3 Aralık 1920) imzalandı.</p><ul><li>TBMM'nin <b>uluslararası alanda imzaladığı ilk antlaşma</b>dır; bir devlet tarafından ilk kez tanındı.</li><li>TBMM'nin <b>askerî alanda kazandığı ilk başarı</b>dır.</li><li>Doğu sınırı büyük ölçüde güvenceye alındı; buradaki kuvvetler Batı'ya kaydırıldı.</li></ul>"
+    },
+    {
+     "b": "Güney Cephesi",
+     "h": "<p>Fransızlar Adana, Maraş, Antep ve Urfa'yı işgal etti. Bu cephede düzenli ordu yoktu; mücadeleyi <b>Kuvâ-yı Millîye</b> ve halk yürüttü. Kahramanlıkları nedeniyle TBMM, Maraş'a <b>\"Kahraman\"</b>, Urfa'ya <b>\"Şanlı\"</b>, Antep'e <b>\"Gazi\"</b> unvanlarını verdi. Sütçü İmam, Şahin Bey ve Ali Saip Bey bu cephenin kahramanlarıdır. Cephe, Sakarya'dan sonra imzalanan <b>Ankara Antlaşması</b> (1921) ile kapandı.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Gümrü Antlaşması'nın TBMM için iki önemli yönünü yazınız.",
+     "adim": [
+      "TBMM'nin imzaladığı ilk uluslararası antlaşma",
+      "TBMM'nin ilk askerî başarısı"
+     ],
+     "cevap": "İlk uluslararası antlaşma ve ilk askerî başarı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Doğu Cephesi'nde TBMM kuvvetlerine kim komuta etmiştir?",
+     "o": [
+      "İsmet Paşa",
+      "Kazım Karabekir",
+      "Fevzi Çakmak",
+      "Ali Fuat Paşa"
+     ],
+     "d": 1,
+     "c": "İlk düzenli ordu."
+    },
+    {
+     "s": "TBMM'nin uluslararası alanda imzaladığı ilk antlaşma hangisidir?",
+     "o": [
+      "Gümrü",
+      "Moskova",
+      "Ankara",
+      "Mudanya"
+     ],
+     "d": 0,
+     "c": "Ermenistan ile."
+    },
+    {
+     "s": "Güney Cephesi'nde mücadeleyi düzenli ordu değil, Kuvâ-yı Millîye yürütmüştür.",
+     "dy": true,
+     "c": "Halkın direnişi."
+    },
+    {
+     "s": "Maraş'a hangi unvan verilmiştir?",
+     "o": [
+      "Gazi",
+      "Şanlı",
+      "Kahraman",
+      "Kutlu"
+     ],
+     "d": 2,
+     "c": "Kahramanmaraş."
+    },
+    {
+     "s": "Antep savunmasının kahramanlarından biri kimdir?",
+     "o": [
+      "Şahin Bey",
+      "Hasan Tahsin",
+      "Sütçü İmam",
+      "Nene Hatun"
+     ],
+     "d": 0,
+     "c": "Sütçü İmam Maraş'tadır."
+    },
+    {
+     "s": "Güney Cephesi'ni kapatan antlaşma hangisidir?",
+     "o": [
+      "Gümrü",
+      "Ankara",
+      "Lozan",
+      "Kars"
+     ],
+     "d": 1,
+     "c": "Fransa ile 1921."
+    },
+    {
+     "s": "Güney Cephesi'nde Türk milletine karşı savaşan devlet hangisidir?",
+     "o": [
+      "İngiltere",
+      "İtalya",
+      "Fransa",
+      "Yunanistan"
+     ],
+     "d": 2,
+     "c": "Fransızlar ve onlarla iş birliği yapan Ermeni birlikleri."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Batı Cephesi ve Büyük Zafer",
+   "ciktilar": [
+    "İTA.8.3.2 Batı Cephesi'ndeki gelişmeleri kavrar",
+    "İTA.8.3.3 Maarif Kongresi'nin önemini kavrar",
+    "İTA.8.3.4 Tekâlif-i Millîye'yi millî birlik ve dayanışma örneği olarak değerlendirir",
+    "İTA.8.3.5 Sakarya ve Büyük Taarruz'da Mustafa Kemal'in rolüne ilişkin çıkarım yapar"
+   ],
+   "anlatim": [
+    {
+     "b": "İnönü muharebeleri",
+     "h": "<table class='t'><tr><th>Muharebe</th><th>Sonuç ve önemi</th></tr><tr><td>I. İnönü (Ocak 1921)</td><td>Düzenli ordunun Yunanlara karşı ilk zaferi. <b>Teşkilat-ı Esasiye</b> (ilk anayasa) kabul edildi. İtilaf Devletleri Londra Konferansı'nı topladı. <b>İstiklal Marşı</b> 12 Mart 1921'de kabul edildi.</td></tr><tr><td>II. İnönü (Mart-Nisan 1921)</td><td>Zafer. Mustafa Kemal: \"Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.\" Fransa ve İtalya Anadolu'dan çekilmeye başladı.</td></tr></table>"
+    },
+    {
+     "b": "Kütahya-Eskişehir ve Sakarya",
+     "h": "<p><b>Kütahya-Eskişehir</b> (Temmuz 1921) yenilgisinden sonra ordu Sakarya'nın doğusuna çekildi. Mustafa Kemal <b>Başkomutan</b> oldu (Başkomutanlık Kanunu) ve ordunun ihtiyaçları için <b>Tekâlif-i Millîye Emirleri</b>ni yayımladı: halk elindeki gıda, giyim, hayvan ve silahın bir kısmını orduya verdi. Bu millî dayanışmanın en güzel örneğidir.</p><p>Aynı dönemde savaşın en zor günlerinde <b>Maarif Kongresi</b> (Temmuz 1921) toplandı: Atatürk millî ve çağdaş eğitime verdiği önemi gösterdi.</p><p><b>Sakarya Meydan Muharebesi</b> (Ağustos-Eylül 1921, 22 gün 22 gece): \"Hattı müdafaa yoktur, sathı müdafaa vardır. O satıh bütün vatandır.\" Zafer kazanıldı, Türk ordusunun geri çekilmesi sona erdi. Mustafa Kemal'e <b>mareşallik</b> rütbesi ve <b>gazi</b> unvanı verildi. Kars Antlaşması ve Ankara Antlaşması imzalandı.</p>"
+    },
+    {
+     "b": "Büyük Taarruz ve Mudanya",
+     "h": "<p><b>Büyük Taarruz</b> 26 Ağustos 1922'de başladı; <b>30 Ağustos</b>'ta Dumlupınar'da Başkomutanlık Meydan Muharebesi kazanıldı (Zafer Bayramı). \"Ordular! İlk hedefiniz Akdeniz'dir. İleri!\" emriyle 9 Eylül 1922'de İzmir kurtarıldı.</p><p><b>Mudanya Ateşkes Antlaşması</b> (11 Ekim 1922): Kurtuluş Savaşı'nın askerî safhası bitti; İstanbul, Boğazlar ve Doğu Trakya savaş yapılmadan kurtarıldı.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Tekâlif-i Millîye Emirleri neden çıkarılmış ve hangi değeri yansıtmaktadır?",
+     "adim": [
+      "Kütahya-Eskişehir yenilgisi sonrası ordunun ihtiyaçları karşılanamıyordu",
+      "Halk elindekini paylaşarak orduya destek verdi"
+     ],
+     "cevap": "Ordunun ihtiyaçlarını karşılamak için; millî birlik ve dayanışmayı yansıtır."
+    },
+    {
+     "s": "Maarif Kongresi'nin Sakarya Savaşı'ndan hemen önce yapılması Atatürk hakkında ne gösterir?",
+     "adim": [
+      "Ülke varlık-yokluk savaşındaydı",
+      "Buna rağmen eğitim planlaması yapıldı"
+     ],
+     "cevap": "Eğitime ve geleceğe verdiği büyük önemi gösterir."
+    }
+   ],
+   "test": [
+    {
+     "s": "İstiklal Marşı hangi muharebeden sonra kabul edilmiştir?",
+     "o": [
+      "I. İnönü",
+      "Sakarya",
+      "Büyük Taarruz",
+      "II. İnönü"
+     ],
+     "d": 0,
+     "c": "12 Mart 1921."
+    },
+    {
+     "s": "Mustafa Kemal'e mareşallik rütbesi ve gazi unvanı hangi zaferden sonra verilmiştir?",
+     "o": [
+      "I. İnönü",
+      "Sakarya",
+      "Kütahya-Eskişehir",
+      "Gümrü"
+     ],
+     "d": 1,
+     "c": "1921."
+    },
+    {
+     "s": "Tekâlif-i Millîye Emirleri halkın orduya yardımını düzenlemiştir.",
+     "dy": true,
+     "c": "Millî dayanışma."
+    },
+    {
+     "s": "\"Hattı müdafaa yoktur, sathı müdafaa vardır.\" sözü hangi muharebede söylenmiştir?",
+     "o": [
+      "Sakarya",
+      "Çanakkale",
+      "Dumlupınar",
+      "II. İnönü"
+     ],
+     "d": 0,
+     "c": "Bütün vatan savunma alanıdır."
+    },
+    {
+     "s": "Büyük Taarruz hangi tarihte başlamıştır?",
+     "o": [
+      "26 Ağustos 1922",
+      "30 Ağustos 1922",
+      "9 Eylül 1922",
+      "11 Ekim 1922"
+     ],
+     "d": 0,
+     "c": "Kocatepe'den."
+    },
+    {
+     "s": "Kurtuluş Savaşı'nın askerî safhasını bitiren antlaşma hangisidir?",
+     "o": [
+      "Mudanya Ateşkesi",
+      "Lozan",
+      "Sevr",
+      "Ankara"
+     ],
+     "d": 0,
+     "c": "11 Ekim 1922."
+    },
+    {
+     "s": "Maarif Kongresi barış döneminde, savaş bittikten sonra toplanmıştır.",
+     "dy": false,
+     "c": "Temmuz 1921, savaşın ortasında."
+    },
+    {
+     "s": "\"Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.\" sözü hangi zafer üzerine söylenmiştir?",
+     "o": [
+      "I. İnönü",
+      "II. İnönü",
+      "Sakarya",
+      "Büyük Taarruz"
+     ],
+     "d": 1,
+     "c": "İsmet Paşa'ya telgraf."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Lozan ve Millî Mücadele'nin sanata yansıması",
+   "ciktilar": [
+    "İTA.8.3.6 Lozan Antlaşması'nın sağladığı kazanımları analiz eder",
+    "İTA.8.3.7 Millî Mücadele Dönemi olaylarının sanat ve edebiyat ürünlerine yansımalarına kanıt gösterir"
+   ],
+   "anlatim": [
+    {
+     "b": "Lozan Barış Antlaşması (24 Temmuz 1923)",
+     "h": "<p>Türk heyetine <b>İsmet Paşa</b> başkanlık etti. Antlaşmayla:</p><ul><li>Yeni Türk devletinin bağımsızlığı uluslararası alanda tanındı.</li><li><b>Kapitülasyonlar kaldırıldı.</b></li><li>Osmanlı borçları paylaştırıldı; taksitle ödenmesine karar verildi.</li><li>Boğazlar uluslararası bir komisyona bırakıldı (eksik kalan konu; 1936 Montrö ile çözüldü).</li><li><b>Musul</b> sorunu ve Irak sınırı İngiltere ile sonraya bırakıldı. Hatay sınır dışında kaldı.</li><li>Türk ve Rum nüfusun <b>mübadelesi</b> kararlaştırıldı.</li></ul><p>Lozan, Sevr'i geçersiz kılmış ve Misak-ı Millî büyük ölçüde gerçekleşmiştir.</p>"
+    },
+    {
+     "b": "Sanat ve edebiyata yansıması",
+     "h": "<ul><li><b>İstiklal Marşı</b> (Mehmet Âkif Ersoy, 1921)</li><li>Romanlar: <b>Ateşten Gömlek</b> ve <b>Vurun Kahpeye</b> (Halide Edip Adıvar), <b>Yaban</b> (Yakup Kadri Karaosmanoğlu)</li><li>Şiir: <b>Kuvâyi Milliye / Kurtuluş Savaşı Destanı</b> (Nâzım Hikmet)</li><li>Anıtlar ve müzeler: Ankara'daki <b>Zafer Anıtı</b>, Afyonkarahisar'daki <b>Zafer Anıtı</b>, Kocatepe, Dumlupınar Şehitliği</li><li>Halk türküleri: \"Ankara'nın taşına bak\", Birinci Dünya Savaşı'ndan \"Yemen Türküsü\" ve \"Çanakkale İçinde\"</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Lozan Antlaşması'nda kapitülasyonların kaldırılmasının önemi nedir?",
+     "adim": [
+      "Kapitülasyonlar yabancılara ekonomik ve hukuki ayrıcalık veriyordu",
+      "Kaldırılması ekonomik ve hukuki bağımsızlık demektir"
+     ],
+     "cevap": "Tam bağımsızlık için gerekli olan ekonomik ve hukuki egemenlik sağlandı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Lozan'da Türk heyetine kim başkanlık etmiştir?",
+     "o": [
+      "Rauf Bey",
+      "İsmet Paşa",
+      "Kazım Karabekir",
+      "Fevzi Paşa"
+     ],
+     "d": 1,
+     "c": "İsmet İnönü."
+    },
+    {
+     "s": "Lozan'da çözülemeyip sonraya bırakılan konu hangisidir?",
+     "o": [
+      "Kapitülasyonlar",
+      "Musul",
+      "Batı Trakya",
+      "Borçlar"
+     ],
+     "d": 1,
+     "c": "İngiltere ile görüşülecekti."
+    },
+    {
+     "s": "Lozan Antlaşması ile kapitülasyonlar kaldırılmıştır.",
+     "dy": true,
+     "c": "Önemli kazanım."
+    },
+    {
+     "s": "İstiklal Marşı'nın şairi kimdir?",
+     "o": [
+      "Mehmet Âkif Ersoy",
+      "Namık Kemal",
+      "Ziya Gökalp",
+      "Yahya Kemal"
+     ],
+     "d": 0,
+     "c": "1921."
+    },
+    {
+     "s": "Halide Edip Adıvar'ın Millî Mücadele'yi anlatan romanı hangisidir?",
+     "o": [
+      "Yaban",
+      "Ateşten Gömlek",
+      "Çalıkuşu",
+      "Sinekli Bakkal"
+     ],
+     "d": 1,
+     "c": "1922."
+    },
+    {
+     "s": "Lozan'da Boğazlar Türkiye'nin tam denetimine bırakılmıştır.",
+     "dy": false,
+     "c": "Uluslararası komisyona bırakıldı; 1936 Montrö ile denetim Türkiye'ye geçti."
+    },
+    {
+     "s": "Lozan Antlaşması hangi tarihte imzalanmıştır?",
+     "o": [
+      "24 Temmuz 1923",
+      "29 Ekim 1923",
+      "11 Ekim 1922",
+      "3 Mart 1924"
+     ],
+     "d": 0,
+     "c": "İsviçre."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Sakarya Meydan Muharebesi'nin Türk tarihindeki yerini değerlendiriniz.",
+   "adim": [
+    "1683 Viyana Kuşatması'ndan beri süren geri çekilme sona erdi",
+    "Türk ordusu savunmadan saldırıya geçme gücü kazandı",
+    "Kars ve Ankara antlaşmaları imzalandı"
+   ],
+   "cevap": "Geri çekilmenin bittiği, Türk ordusunun yeniden saldırı gücü kazandığı dönüm noktasıdır."
+  },
+  {
+   "s": "Sevr ile Lozan antlaşmalarını kapitülasyonlar açısından karşılaştırınız.",
+   "adim": [
+    "Sevr: Kapitülasyonlar genişletiliyordu",
+    "Lozan: Kapitülasyonlar tamamen kaldırıldı"
+   ],
+   "cevap": "Sevr bağımlılığı artırırken Lozan tam bağımsızlığı sağladı."
+  },
+  {
+   "s": "Doğu, Güney ve Batı cephelerinin hangisinde düzenli ordu bulunmadığını ve sonucunu açıklayınız.",
+   "adim": [
+    "Güney Cephesi'nde Kuvâ-yı Millîye savaştı",
+    "Halkın direnişi Fransızları yıprattı, Ankara Antlaşması ile cephe kapandı"
+   ],
+   "cevap": "Güney Cephesi; halkın kahramanca direnişi zaferle sonuçlandı."
+  }
+ ],
+ "test": [
+  {
+   "s": "Kurtuluş Savaşı'nda Zafer Bayramı olarak kutlanan gün hangisidir?",
+   "o": [
+    "30 Ağustos",
+    "9 Eylül",
+    "29 Ekim",
+    "19 Mayıs"
+   ],
+   "d": 0,
+   "c": "Başkomutanlık Meydan Muharebesi."
+  },
+  {
+   "s": "İzmir hangi tarihte düşman işgalinden kurtarılmıştır?",
+   "o": [
+    "30 Ağustos 1922",
+    "9 Eylül 1922",
+    "11 Ekim 1922",
+    "24 Temmuz 1923"
+   ],
+   "d": 1,
+   "c": "Ordular! İlk hedefiniz Akdeniz'dir."
+  },
+  {
+   "s": "Mudanya Ateşkes Antlaşması ile İstanbul ve Doğu Trakya savaşmadan kurtarılmıştır.",
+   "dy": true,
+   "c": "1922."
+  },
+  {
+   "s": "Hangisi Sakarya Meydan Muharebesi'nden sonra imzalanmıştır?",
+   "o": [
+    "Gümrü Antlaşması",
+    "Kars Antlaşması",
+    "Sevr Antlaşması",
+    "Mondros Ateşkesi"
+   ],
+   "d": 1,
+   "c": "Ekim 1921."
+  },
+  {
+   "s": "Teşkilat-ı Esasiye Kanunu hangi muharebeden sonra kabul edilmiştir?",
+   "o": [
+    "I. İnönü",
+    "Sakarya",
+    "Kütahya-Eskişehir",
+    "Büyük Taarruz"
+   ],
+   "d": 0,
+   "c": "Ocak 1921."
+  },
+  {
+   "s": "Lozan'da Türk-Rum nüfus mübadelesine karar verilmiştir.",
+   "dy": true,
+   "c": "Türkiye'deki Rumlar ile Yunanistan'daki Türkler."
+  },
+  {
+   "s": "Hangisi Kuvâ-yı Millîye'nin kahramanlarından biri olan Maraşlı halk önderidir?",
+   "o": [
+    "Sütçü İmam",
+    "Şahin Bey",
+    "Kara Fatma",
+    "Hasan Tahsin"
+   ],
+   "d": 0,
+   "c": "Maraş."
+  },
+  {
+   "s": "Mustafa Kemal'e Başkomutanlık yetkisi hangi yenilgiden sonra verilmiştir?",
+   "o": [
+    "Kütahya-Eskişehir",
+    "I. İnönü",
+    "Sakarya",
+    "Büyük Taarruz"
+   ],
+   "d": 0,
+   "c": "Temmuz 1921."
+  },
+  {
+   "s": "Lozan'da Musul sorununun çözülemediği devlet hangisidir?",
+   "o": [
+    "Fransa",
+    "İtalya",
+    "İngiltere",
+    "Yunanistan"
+   ],
+   "d": 2,
+   "c": "Irak İngiliz mandasıydı."
+  },
+  {
+   "s": "Kurtuluş Savaşı Destanı'nın şairi Nâzım Hikmet'tir.",
+   "dy": true,
+   "c": "Kuvâyi Milliye destanı."
+  }
+ ]
+}

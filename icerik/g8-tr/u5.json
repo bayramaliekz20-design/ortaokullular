@@ -1,0 +1,66 @@
+{
+  "no": 5,
+  "ad": "Bilim ve Teknoloji",
+  "saat": 20,
+  "ciktilar": ["T.8.3.21", "T.8.3.32", "T.8.3.6"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Grafik, tablo ve görsel okuma",
+      "ciktilar": ["T.8.3.32 Grafik, tablo ve çizelgeyle sunulan bilgileri yorumlar", "T.8.3.21 Metnin içeriğini yorumlar"],
+      "anlatim": [
+        {"b": "Nasıl okunur?", "h": "<ol><li>Başlığı ve eksen/sütun adlarını oku: neyi, hangi birimle gösteriyor?</li><li>En büyük, en küçük değeri ve değişimi (artış-azalış) bul.</li><li>Seçenekleri <b>tek tek</b> grafikle karşılaştır; grafikte olmayan bilgiyi \"doğru\" sayma.</li></ol><div class='fig'><svg viewBox='0 0 300 170' width='300'><line x1='40' y1='140' x2='290' y2='140' stroke='#333'/><line x1='40' y1='10' x2='40' y2='140' stroke='#333'/><rect x='60' y='100' width='35' height='40' fill='#6aa9e9'/><rect x='115' y='70' width='35' height='70' fill='#6aa9e9'/><rect x='170' y='40' width='35' height='100' fill='#6aa9e9'/><rect x='225' y='60' width='35' height='80' fill='#6aa9e9'/><text x='62' y='156' font-size='10'>Pzt</text><text x='117' y='156' font-size='10'>Salı</text><text x='170' y='156' font-size='10'>Çrş</text><text x='225' y='156' font-size='10'>Prş</text><text x='70' y='95' font-size='11'>20</text><text x='125' y='65' font-size='11'>35</text><text x='180' y='35' font-size='11'>50</text><text x='235' y='55' font-size='11'>40</text><text x='50' y='12' font-size='11'>Kütüphane ziyaretçi sayısı</text></svg></div><p>Örnek grafikte en çok ziyaretçi Çarşamba (50); Pazartesi'den Çarşamba'ya ziyaretçi sürekli artmış, Perşembe'de 40'a düşmüştür.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Yukarıdaki grafiğe göre dört günde kütüphaneyi toplam kaç kişi ziyaret etmiştir? Ortalama günlük ziyaretçi sayısı kaçtır?", "adim": ["20 + 35 + 50 + 40 = 145", "145 ÷ 4 = 36,25"], "cevap": "145 kişi; ortalama 36,25"}
+      ],
+      "test": [
+        {"s": "Örnek grafiğe göre hangi gün ziyaretçi sayısı bir önceki güne göre azalmıştır?", "o": ["Salı", "Çarşamba", "Perşembe", "Pazartesi"], "d": 2, "c": "50 → 40."},
+        {"s": "Örnek grafiğe göre Salı günü kaç kişi gelmiştir?", "d": ["35"], "num": true, "c": "Sütun 35."},
+        {"s": "Grafikte yer almayan bir bilgi, grafikten çıkarılabilecek bir yargı sayılmaz.", "dy": true, "c": "Yalnız gösterilene dayan."},
+        {"s": "Örnek grafiğe göre en çok ve en az ziyaretçi arasındaki fark kaçtır?", "d": ["30"], "num": true, "c": "50 − 20."},
+        {"s": "Örnek grafikten hangi yargıya ulaşılamaz?", "o": ["Çarşamba en yoğun gündür.", "Pazartesi en az ziyaretçi gelmiştir.", "Cuma günü 60 kişi gelecektir.", "Perşembe, Salı'dan yoğundur."], "d": 2, "c": "Cuma gösterilmemiş."},
+        {"s": "Bir tabloyu yorumlamadan önce başlık ve birimlere bakılmalıdır.", "dy": true, "c": "Neyi gösterdiğini anlamak için."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Cümle türleri",
+      "ciktilar": ["Dil bilgisi: cümlenin yapısına, yüklemin türüne ve yerine, anlamına göre cümleler (LGS)"],
+      "anlatim": [
+        {"b": "Yüklemin türüne ve yerine göre", "h": "<ul><li><b>Fiil cümlesi:</b> Yüklemi çekimli fiil. <i>Robot kolu kaldırdı.</i></li><li><b>İsim cümlesi:</b> Yüklemi isim soylu kelime (ek-fiil alabilir). <i>Bu buluş çok önemli<b>ydi</b>.</i></li><li><b>Kurallı (düz) cümle:</b> Yüklem sonda. <b>Devrik cümle:</b> Yüklem sonda değil. <i>Geldi sonunda beklenen gün.</i></li></ul>"},
+        {"b": "Anlamına göre", "h": "<p>Olumlu / olumsuz, soru, ünlem, emir-istek cümleleri. Dikkat: <i>\"Gelmez olur mu?\"</i> biçimce olumsuz, anlamca olumludur.</p>"},
+        {"b": "Yapısına göre", "h": "<table class='t'><tr><th>Tür</th><th>Özelliği</th><th>Örnek</th></tr><tr><td><b>Basit</b></td><td>Tek yüklem, fiilimsi yok</td><td>Bilim insanları yeni bir gezegen keşfetti.</td></tr><tr><td><b>Birleşik</b></td><td>Fiilimsi (yan cümlecik), şartlı yapı, iç içe cümle ya da \"ki\" ile kurulur</td><td>Teleskopla bakan öğrenci heyecanlandı.</td></tr><tr><td><b>Sıralı</b></td><td>Virgül ya da noktalı virgülle ayrılmış, birden çok yüklemli</td><td>Deney bitti, sonuçlar yazıldı.</td></tr><tr><td><b>Bağlı</b></td><td>Bağlaçla (ve, ama, fakat, çünkü…) bağlanmış cümleler</td><td>Çok çalıştı ama projeyi bitiremedi.</td></tr></table>"}
+      ],
+      "ornekler": [
+        {"s": "\"Uzay aracı Mars'a indi, ilk fotoğrafları Dünya'ya gönderdi.\" cümlesinin yapısını ve yükleminin türünü belirleyiniz.", "adim": ["İki yüklem: indi, gönderdi; virgülle ayrılmış → sıralı", "Yüklemler çekimli fiil → fiil cümlesi"], "cevap": "Sıralı, fiil cümlesi"}
+      ],
+      "test": [
+        {"s": "\"Akıllı telefonlar hayatımızı kolaylaştırdı.\" cümlesi yapısına göre hangisidir?", "o": ["Basit", "Birleşik", "Sıralı", "Bağlı"], "d": 0, "c": "Tek yüklem, fiilimsi yok."},
+        {"s": "\"Bu robot gerçekten çok akıllı.\" cümlesi hangi türdendir?", "o": ["İsim cümlesi", "Fiil cümlesi", "Devrik", "Soru"], "d": 0, "c": "Yüklem \"akıllı\"."},
+        {"s": "\"Çok merak ediyorum, nasıl çalışıyor bu cihaz?\" cümlesinde devrik bir cümle vardır.", "dy": true, "c": "Yüklem \"çalışıyor\" sonda değil."},
+        {"s": "\"Deneyi tekrar etti ama aynı sonucu alamadı.\" cümlesi yapısına göre hangisidir?", "o": ["Bağlı", "Basit", "Sıralı", "Birleşik"], "d": 0, "c": "\"ama\" bağlacı."},
+        {"s": "\"Soruyu çözen öğrenciler sevindi.\" cümlesi birleşik cümledir.", "dy": true, "c": "Fiilimsi: çözen."},
+        {"s": "\"Hiç sevmez mi çikolatayı?\" cümlesi anlamca hangisidir?", "o": ["Olumlu", "Olumsuz", "Emir", "Ünlem"], "d": 0, "c": "Sever anlamında."},
+        {"s": "\"Ekranlar küçüldü, işlemciler hızlandı.\" cümlesinin türü hangisidir?", "o": ["Sıralı", "Bağlı", "Basit", "İsim cümlesi"], "d": 0, "c": "Virgülle ayrılmış iki yüklem."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "\"Hezarfen Ahmet Çelebi'nin Galata Kulesi'nden Üsküdar'a uçtuğu anlatılır.\" cümlesinin yapısını belirleyiniz.", "adim": ["Yüklem: anlatılır", "\"uçtuğu\" fiilimsisiyle kurulmuş yan cümlecik var"], "cevap": "Birleşik cümle (yüklemi fiil, kurallı)"},
+    {"s": "\"Yapay zekâ hızla gelişiyor; birçok meslek bundan etkilenecek.\" cümlesinin yapısını belirtiniz.", "adim": ["İki yüklem: gelişiyor, etkilenecek", "Noktalı virgülle ayrılmış → sıralı"], "cevap": "Sıralı cümle"},
+    {"s": "Bir ankette öğrencilerin %45'i bilgisayarı ödev için, %35'i oyun için, %20'si sosyal medya için kullandığını söylemiştir. Bu verilerden hangi yargı çıkarılabilir?", "adim": ["En büyük oran ödev: %45", "Oyun ve sosyal medya toplamı %55: ödevden fazla"], "cevap": "Ör.: Öğrencilerin çoğu bilgisayarı ödev dışındaki amaçlarla (%55) kullanmaktadır."}
+  ],
+  "test": [
+    {"s": "Hangisi birleşik cümledir?", "o": ["Teleskop çok pahalı.", "Gökyüzünü izlemeyi seviyorum.", "Hava açtı, yıldızlar göründü.", "Bilgisayar açıldı."], "d": 1, "c": "İsim-fiil: izlemeyi."},
+    {"s": "\"Bilim, merakla başlar.\" cümlesi yükleminin türüne göre fiil cümlesidir.", "dy": true, "c": "başlar."},
+    {"s": "\"Uçak kalktı ve bulutların üstüne çıktı.\" cümlesi yapısına göre hangisidir?", "o": ["Bağlı", "Sıralı", "Basit", "Birleşik"], "d": 0, "c": "ve."},
+    {"s": "Bir tabloda 2020'de 120, 2022'de 180, 2024'te 150 olan bir değer için hangisi doğrudur?", "o": ["Sürekli artmıştır.", "Sürekli azalmıştır.", "Önce artmış, sonra azalmıştır.", "Değişmemiştir."], "d": 2, "c": "120 → 180 → 150."},
+    {"s": "\"Ne güzel bir buluş!\" cümlesi anlamına göre hangisidir?", "o": ["Ünlem", "Soru", "Emir", "Olumsuz"], "d": 0, "c": "Ünlem."},
+    {"s": "Devrik cümlede yüklem cümlenin sonunda değildir.", "dy": true, "c": "Tanım."},
+    {"s": "\"Bu ilaç bulunursa hastalık yenilecek.\" cümlesi yapısına göre hangisidir?", "o": ["Şartlı birleşik", "Sıralı", "Bağlı", "Basit"], "d": 0, "c": "-sa ile kurulmuş."},
+    {"s": "\"Laboratuvar tertemizdi.\" cümlesi hangisidir?", "o": ["İsim cümlesi", "Fiil cümlesi", "Devrik", "Sıralı"], "d": 0, "c": "Yüklem tertemiz-di."},
+    {"s": "Bir sütun grafiğinde sütunun boyu verinin büyüklüğünü gösterir.", "dy": true, "c": "Temel okuma."},
+    {"s": "\"Ödevini bitirdin mi?\" cümlesi anlamca hangisidir?", "o": ["Soru", "Ünlem", "Emir", "Olumsuz"], "d": 0, "c": "Soru eki."}
+  ]
+}

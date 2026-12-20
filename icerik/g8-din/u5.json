@@ -1,0 +1,321 @@
+{
+ "no": 5,
+ "ad": "Kur'an-ı Kerim ve Özellikleri",
+ "saat": 7,
+ "ciktilar": [
+  "DKAB.8.5.1",
+  "DKAB.8.5.2",
+  "DKAB.8.5.3",
+  "DKAB.8.5.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Kur'an-ı Kerim'in inişi, korunması ve temel özellikleri",
+   "ciktilar": [
+    "DKAB.8.5.1 Kur'an-ı Kerim'in temel özelliklerini açıklar",
+    "DKAB.8.5.2 Kur'an-ı Kerim'in korunmuşluğunu fark eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Temel bilgiler",
+     "h": "<table class='t'><tr><th>Bilgi</th><th>Açıklama</th></tr><tr><td>İlk inen ayetler</td><td>Alak suresinin ilk 5 ayeti (\"Oku…\")</td></tr><tr><td>İlk indiği yer ve zaman</td><td>Hira mağarası, 610 yılı, Ramazan ayı, Kadir gecesi</td></tr><tr><td>İniş süresi</td><td>Yaklaşık 23 yıl</td></tr><tr><td>Sure sayısı</td><td>114</td></tr><tr><td>Cüz sayısı</td><td>30</td></tr><tr><td>İlk sure / son sure (sıralamada)</td><td>Fâtiha / Nâs</td></tr><tr><td>Vahiy meleği</td><td>Cebrail (a.s.)</td></tr></table>"
+    },
+    {
+     "b": "Kur'an'ın korunması",
+     "h": "<ul><li>Peygamberimiz döneminde ayetler hem <b>ezberlendi</b> hem de <b>vahiy kâtipleri</b> tarafından yazıldı.</li><li><b>Hz. Ebubekir</b> döneminde Kur'an tek bir kitap (mushaf) hâlinde <b>toplandı</b>.</li><li><b>Hz. Osman</b> döneminde <b>çoğaltılarak</b> İslam şehirlerine gönderildi.</li><li>Allah, Kur'an'ı koruyacağını bildirmiştir (Hicr, 9).</li></ul>"
+    },
+    {
+     "b": "Temel özellikleri",
+     "h": "<ul><li>Son ilahi kitaptır; bütün insanlığa gönderilmiştir (<b>evrensel</b>).</li><li>Aslı korunmuştur, değiştirilmemiştir.</li><li>Ana konuları: <b>inanç</b> (iman esasları), <b>ibadet</b>, <b>ahlak</b> ve <b>kıssalar</b> (geçmiş toplumların hikâyeleri).</li><li>İnsanı düşünmeye, akletmeye ve evreni incelemeye çağırır.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kur'an-ı Kerim'in kitap hâlinde toplanması ve çoğaltılması hangi halifeler döneminde gerçekleşmiştir?",
+     "adim": [
+      "Toplama (cem): Hz. Ebubekir",
+      "Çoğaltma (istinsah): Hz. Osman"
+     ],
+     "cevap": "Toplanma Hz. Ebubekir, çoğaltılma Hz. Osman döneminde."
+    },
+    {
+     "s": "Kur'an'ın ana konularından dördünü yazınız.",
+     "adim": [
+      "İnanç esasları",
+      "İbadetler",
+      "Ahlak",
+      "Kıssalar"
+     ],
+     "cevap": "İnanç, ibadet, ahlak, kıssalar"
+    }
+   ],
+   "test": [
+    {
+     "s": "Kur'an-ı Kerim'in ilk inen ayetleri hangi surededir?",
+     "o": [
+      "Fâtiha",
+      "Alak",
+      "Bakara",
+      "Nâs"
+     ],
+     "d": 1,
+     "c": "Alak suresinin ilk 5 ayeti."
+    },
+    {
+     "s": "Kur'an-ı Kerim kaç sureden oluşur?",
+     "o": [
+      "30",
+      "99",
+      "114",
+      "120"
+     ],
+     "d": 2,
+     "c": "114 sure."
+    },
+    {
+     "s": "Kur'an-ı Kerim hangi halife döneminde çoğaltılmıştır?",
+     "o": [
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Hz. Ali"
+     ],
+     "d": 2,
+     "c": "İstinsah Hz. Osman döneminde."
+    },
+    {
+     "s": "Kur'an-ı Kerim yaklaşık 23 yılda indirilmiştir.",
+     "dy": true,
+     "c": "610-632 yılları arasında."
+    },
+    {
+     "s": "Kur'an'ın ilk inmeye başladığı gece hangisidir?",
+     "o": [
+      "Kadir gecesi",
+      "Miraç gecesi",
+      "Berat gecesi",
+      "Regaip gecesi"
+     ],
+     "d": 0,
+     "c": "Kadir gecesi."
+    },
+    {
+     "s": "Kur'an-ı Kerim kaç cüzdür? (rakamla)",
+     "d": [
+      "30"
+     ],
+     "c": "30 cüz."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yasin suresi 78-83. ayetler",
+   "ciktilar": [
+    "DKAB.8.5.3 Yasin suresinin 78-83. ayetlerini okur, anlamını yorumlar",
+    "DKAB.8.5.4 Ahiret inancı ile ilgili çıkarımlarda bulunur"
+   ],
+   "anlatim": [
+    {
+     "b": "Ayetlerin anlamı (özet)",
+     "h": "<p>İnkârcı biri çürümüş bir kemiği ufalayarak \"<b>Çürümüş kemikleri kim diriltecek?</b>\" diye sorar. Ayetlerde şöyle cevap verilir:</p><ul><li>\"De ki: Onları ilk defa yaratan diriltecektir. O, her yaratılanı hakkıyla bilir.\"</li><li>\"O, size yeşil ağaçtan ateş çıkarandır.\"</li><li>\"Gökleri ve yeri yaratan, onların benzerini yaratmaya kadir değil midir?\"</li><li>\"Bir şeyi dilediğinde O'nun emri sadece \"<b>Ol!</b>\" demektir; o da hemen oluverir.\"</li><li>\"Her şeyin hükümranlığı elinde olan Allah'ın şanı yücedir. Siz O'na döndürüleceksiniz.\"</li></ul>"
+    },
+    {
+     "b": "Çıkarımlar",
+     "h": "<ul><li>Ölümden sonra <b>diriliş</b> (ahiret) gerçektir.</li><li>İlk kez yaratan, tekrar yaratmaya da güç yetirir.</li><li>Evrendeki düzen ve canlılık, Allah'ın kudretinin delilidir.</li><li>İnsan sonunda Allah'a dönecektir; bu yüzden sorumluluk bilinciyle yaşamalıdır.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Çürümüş kemikleri kim diriltecek?\" sorusuna ayetlerde verilen cevap nedir?",
+     "adim": [
+      "Cevap: Onları ilk defa yaratan"
+     ],
+     "cevap": "Onları ilk defa yaratan Allah diriltecektir."
+    },
+    {
+     "s": "Yasin suresinin bu ayetleri hangi iman esasıyla ilgilidir?",
+     "adim": [
+      "Ölümden sonra diriliş anlatılıyor"
+     ],
+     "cevap": "Ahirete iman"
+    }
+   ],
+   "test": [
+    {
+     "s": "Yasin suresinin 78-83. ayetlerinin ana konusu hangisidir?",
+     "o": [
+      "Ölümden sonra diriliş",
+      "Zekât",
+      "Ticaret ahlakı",
+      "Hz. Yusuf kıssası"
+     ],
+     "d": 0,
+     "c": "Ahiret ve diriliş."
+    },
+    {
+     "s": "Ayetlere göre insanları tekrar diriltecek olan kimdir?",
+     "o": [
+      "Onları ilk defa yaratan Allah",
+      "Melekler",
+      "Peygamberler",
+      "Doğa"
+     ],
+     "d": 0,
+     "c": "İlk defa yaratan."
+    },
+    {
+     "s": "\"Bir şeyi dilediğinde O'nun emri sadece 'Ol!' demektir.\" ifadesi neyi vurgular?",
+     "o": [
+      "Allah'ın sınırsız gücünü",
+      "İnsanın gücünü",
+      "Doğanın kendiliğinden oluştuğunu",
+      "Zamanın önemini"
+     ],
+     "d": 0,
+     "c": "Allah'ın kudreti."
+    },
+    {
+     "s": "Bu ayetlerde yeşil ağaçtan ateş çıkarılmasından söz edilir.",
+     "dy": true,
+     "c": "Ayet 80."
+    },
+    {
+     "s": "Bu ayetlerden çıkarılabilecek bir sonuç hangisidir?",
+     "o": [
+      "İnsan yaptıklarından sorumlu olarak Allah'a dönecektir",
+      "Ölümle her şey biter",
+      "Kemikler kendiliğinden dirilir",
+      "Ahiret yoktur"
+     ],
+     "d": 0,
+     "c": "İnsan Allah'a döndürülecektir."
+    },
+    {
+     "s": "Kur'an-ı Kerim'i Peygamberimize getiren melek kimdir?",
+     "d": [
+      "cebrail",
+      "cebrâil",
+      "hz. cebrail"
+     ],
+     "c": "Cebrail (a.s.)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Kur'an'ın günümüze kadar değişmeden gelmesini sağlayan iki etkeni yazınız.",
+   "adim": [
+    "Ayetlerin hem ezberlenmesi hem yazılması",
+    "Hz. Ebubekir döneminde toplanması, Hz. Osman döneminde çoğaltılması"
+   ],
+   "cevap": "Ezberlenip yazılması; mushaf hâlinde toplanıp çoğaltılması."
+  },
+  {
+   "s": "\"Kur'an evrenseldir.\" ifadesini açıklayınız.",
+   "adim": [
+    "Belli bir topluma değil bütün insanlığa gönderilmiştir",
+    "Her çağa hitap eder"
+   ],
+   "cevap": "Kur'an bütün insanlığa ve her çağa hitap eden son ilahi kitaptır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Kur'an-ı Kerim'in ilk sırasındaki sure hangisidir?",
+   "o": [
+    "Fâtiha",
+    "Bakara",
+    "Alak",
+    "Nâs"
+   ],
+   "d": 0,
+   "c": "Mushafta ilk sure Fâtiha'dır."
+  },
+  {
+   "s": "Hz. Ebubekir döneminde Kur'an ile ilgili yapılan çalışma hangisidir?",
+   "o": [
+    "Tek bir mushaf hâlinde toplanması",
+    "Çoğaltılıp şehirlere gönderilmesi",
+    "Harekelenmesi",
+    "Türkçeye çevrilmesi"
+   ],
+   "d": 0,
+   "c": "Cem (toplama) Hz. Ebubekir döneminde."
+  },
+  {
+   "s": "Hangisi Kur'an'ın ana konularından <b>biri değildir</b>?",
+   "o": [
+    "İnanç",
+    "İbadet",
+    "Ahlak",
+    "Spor müsabakaları"
+   ],
+   "d": 3,
+   "c": "Spor müsabakaları Kur'an'ın ana konusu değildir."
+  },
+  {
+   "s": "Kur'an-ı Kerim ilk olarak nerede inmeye başlamıştır?",
+   "o": [
+    "Hira mağarası",
+    "Sevr mağarası",
+    "Kâbe",
+    "Mescid-i Nebevi"
+   ],
+   "d": 0,
+   "c": "Hira mağarası."
+  },
+  {
+   "s": "Kur'an-ı Kerim'in son suresi Nâs suresidir.",
+   "dy": true,
+   "c": "Mushaftaki sıralamada son sure Nâs'tır."
+  },
+  {
+   "s": "Peygamberimiz döneminde vahyi yazan kişilere ne ad verilir?",
+   "o": [
+    "Vahiy kâtipleri",
+    "Hafızlar",
+    "Müezzinler",
+    "Muhacirler"
+   ],
+   "d": 0,
+   "c": "Vahiy kâtipleri."
+  },
+  {
+   "s": "Yasin suresi 78-83. ayetlerde inkârcının sorusu nedir?",
+   "o": [
+    "Çürümüş kemikleri kim diriltecek?",
+    "Zekât kime verilir?",
+    "Namaz kaç vakittir?",
+    "Kâbe'yi kim yaptı?"
+   ],
+   "d": 0,
+   "c": "Diriliş hakkında soru."
+  },
+  {
+   "s": "\"Gökleri ve yeri yaratan, onların benzerini yaratmaya kadir değil midir?\" ayetinde hangi akıl yürütme vardır?",
+   "o": [
+    "Büyüğü yaratan, benzerini yaratmaya da güç yetirir",
+    "Evren kendiliğinden oluşmuştur",
+    "Diriliş imkânsızdır",
+    "İnsan evreni yaratmıştır"
+   ],
+   "d": 0,
+   "c": "Kudret delili."
+  },
+  {
+   "s": "Kur'an-ı Kerim kaç sureden oluşur? (rakamla)",
+   "d": [
+    "114"
+   ],
+   "c": "114 sure."
+  },
+  {
+   "s": "Kur'an-ı Kerim yalnızca Arap toplumuna gönderilmiştir.",
+   "dy": false,
+   "c": "Kur'an evrenseldir, bütün insanlığa gönderilmiştir."
+  }
+ ]
+}

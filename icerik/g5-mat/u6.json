@@ -1,0 +1,125 @@
+{
+  "no": 6,
+  "ad": "İşlemlerle Cebirsel Düşünme",
+  "saat": 20,
+  "ciktilar": ["MAT.5.2.1", "MAT.5.2.2", "MAT.5.2.3", "MAT.5.2.4"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Eşitliğin korunumu ve işlem özellikleri",
+      "ciktilar": ["MAT.5.2.1 Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapma"],
+      "anlatim": [
+        {"b": "Eşitlik ve terazi", "h": "<p>Eşittir (=) işareti \"sonuç\" demek değildir; iki tarafın <b>aynı değerde</b> olduğunu söyler. Dengedeki bir terazi gibi düşün.</p><div class='fig'><svg viewBox='0 0 320 150' width='320'><path d='M160 30 V130 M110 130 H210' stroke='currentColor' stroke-width='4'/><path d='M40 50 H280' stroke='currentColor' stroke-width='4'/><path d='M60 50 L40 90 H100 L80 50 M240 50 L220 90 H280 L260 50' fill='none' stroke='currentColor' stroke-width='2'/><g font-family='Lexend' font-size='16' fill='currentColor' text-anchor='middle'><text x='70' y='84'>8 + 5</text><text x='250' y='84'>10 + 3</text></g><circle cx='160' cy='30' r='6' fill='var(--c)'/></svg></div><div class='box key'><b>Eşitliğin korunumu</b>Eşitliğin her iki tarafına aynı sayı eklenir ya da her iki tarafından aynı sayı çıkarılırsa, iki taraf aynı sayıyla çarpılır ya da (0 hariç) bölünürse eşitlik bozulmaz.</div><p>8 + 5 = 10 + 3 ise (8 + 5) + 4 = (10 + 3) + 4 de doğrudur.</p>"},
+        {"b": "İşlem özellikleri", "h": "<ul><li><b>Değişme özelliği:</b> Toplamada ve çarpmada sayıların yeri değişse de sonuç değişmez. 7 + 9 = 9 + 7, 6 × 4 = 4 × 6. (Çıkarma ve bölmede bu özellik yoktur.)</li><li><b>Birleşme özelliği:</b> Üç sayı toplanırken ya da çarpılırken hangi ikisinin önce işleme gireceği sonucu değiştirmez. (25 × 7) × 4 = 7 × (25 × 4) = 700.</li><li><b>Dağılma özelliği:</b> Çarpma, toplama ve çıkarma üzerine dağılır. 6 × (10 + 3) = 6 × 10 + 6 × 3 = 78. 9 × 98 = 9 × (100 − 2) = 900 − 18 = 882.</li></ul><div class='box'><b>Zihinden işlem</b>Bu özellikler hesaplamayı kolaylaştırır: 4 × 37 × 25 = (4 × 25) × 37 = 3 700.</div>"}
+      ],
+      "ornekler": [
+        {"s": "45 + 28 = 40 + □ eşitliğinde □ yerine hangi sayı gelmelidir?", "adim": ["Sol taraf: 45 + 28 = 73", "Sağ taraf da 73 olmalı: 40 + □ = 73", "□ = 33", "Kısa yol: Sol taraftaki 45, sağda 5 azalıp 40 olmuş; dengeyi korumak için 28'i 5 artır: 33."], "cevap": "33"},
+        {"s": "12 × 15 işlemini dağılma özelliğiyle zihinden yapınız.", "adim": ["12 × 15 = 12 × (10 + 5)", "= 12 × 10 + 12 × 5", "= 120 + 60 = 180"], "cevap": "180"},
+        {"s": "□ × 7 = 7 × 13 eşitliğinde □ kaçtır? Hangi özelliği kullandınız?", "adim": ["Çarpmada sayıların yeri değişince sonuç değişmez.", "□ = 13"], "cevap": "13, değişme özelliği"}
+      ],
+      "test": [
+        {"s": "36 + 17 = 17 + □ ise □ kaçtır?", "d": ["36"], "num": true, "c": "Toplamada değişme özelliği."},
+        {"s": "8 × (5 + 7) işlemi aşağıdakilerden hangisine eşittir?", "o": ["8 × 5 + 7", "8 × 5 + 8 × 7", "8 + 5 × 7", "40 + 7"], "d": 1, "c": "Dağılma özelliği: 40 + 56 = 96."},
+        {"s": "50 − 20 = 30 eşitliğinin her iki tarafına 6 eklenirse hangi eşitlik elde edilir?", "o": ["56 − 20 = 30", "50 − 20 + 6 = 36", "50 − 26 = 36", "56 − 26 = 30"], "d": 1, "c": "İki tarafa 6 eklenir: (50 − 20) + 6 = 30 + 6 = 36."},
+        {"s": "25 × 13 × 4 işleminin sonucu kaçtır?", "d": ["1300", "1 300"], "num": true, "c": "(25 × 4) × 13 = 100 × 13 = 1 300."},
+        {"s": "Çıkarma işleminde değişme özelliği vardır.", "dy": false, "c": "10 − 4 = 6 ama 4 − 10 = 6 değildir."},
+        {"s": "7 × 99 işlemini dağılma özelliğiyle yapan Ece sonucu kaç bulur?", "d": ["693"], "num": true, "c": "7 × (100 − 1) = 700 − 7 = 693."},
+        {"s": "63 + 29 = 60 + □ ise □ kaçtır?", "d": ["32"], "num": true, "c": "63 + 29 = 92; 92 − 60 = 32."},
+        {"s": "(12 + 18) + 7 = 12 + (18 + 7) eşitliği hangi özelliği gösterir?", "o": ["Değişme", "Birleşme", "Dağılma", "Etkisiz eleman"], "d": 1, "c": "Hangi ikisinin önce toplandığı değişti: birleşme."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "İşlem önceliği",
+      "ciktilar": ["MAT.5.2.2 Günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlama"],
+      "anlatim": [
+        {"b": "Hangi işlem önce yapılır?", "h": "<ol><li><b>Parantez içi</b></li><li><b>Üslü ifadeler</b> (kare ve küp)</li><li><b>Çarpma ve bölme</b> (soldan sağa, hangisi önce gelirse)</li><li><b>Toplama ve çıkarma</b> (soldan sağa)</li></ol><p>Örnek: 20 − 3 × 4 + 6 ÷ 2 = 20 − 12 + 3 = 11</p><div class='box warn'><b>Sık yapılan hata</b>Soldan sağa doğrudan işlem yapmak: 20 − 3 = 17, 17 × 4 = 68… Bu yanlıştır; önce çarpma ve bölme yapılır.</div>"},
+        {"b": "Kare ve küp", "h": "<p>Bir sayının kendisiyle çarpımına o sayının <b>karesi</b> denir: 5² = 5 × 5 = 25. Kendisiyle üç kez çarpımı <b>küp</b>tür: 2³ = 2 × 2 × 2 = 8.</p><p>Kenarı 5 cm olan karenin alanı 5² = 25 cm²'dir; adı da buradan gelir.</p><p>Örnek: 3 + 2² × 5 = 3 + 4 × 5 = 3 + 20 = 23</p>"},
+        {"b": "Günlük hayattan", "h": "<p>\"Tanesi 15 TL olan 3 kalem ve 40 TL'lik bir defter aldım.\" Toplam: 3 × 15 + 40 = 45 + 40 = 85 TL. Problemi işleme dönüştürürken parantez gerekip gerekmediğine dikkat et: \"4 arkadaş 120 TL'lik pizzayı ve 40 TL'lik içeceği eşit paylaşıyor\" → (120 + 40) ÷ 4 = 40 TL.</p>"}
+      ],
+      "ornekler": [
+        {"s": "48 ÷ (2 + 6) × 3 − 4 işleminin sonucu kaçtır?", "adim": ["Parantez: 2 + 6 = 8", "Soldan sağa bölme ve çarpma: 48 ÷ 8 = 6, 6 × 3 = 18", "Çıkarma: 18 − 4 = 14"], "cevap": "14"},
+        {"s": "Bir sinema biletinin fiyatı 120 TL'dir. Öğrenciler için her biletten 30 TL indirim yapılıyor. 5 öğrenci kaç TL öder? İşlemi tek satırda yazınız.", "adim": ["Bir öğrenci bileti: 120 − 30", "5 öğrenci: 5 × (120 − 30)", "= 5 × 90 = 450"], "cevap": "5 × (120 − 30) = 450 TL"},
+        {"s": "2³ + 3² işleminin sonucu kaçtır?", "adim": ["2³ = 8", "3² = 9", "8 + 9 = 17"], "cevap": "17"}
+      ],
+      "test": [
+        {"s": "6 + 4 × 5 işleminin sonucu kaçtır?", "d": ["26"], "num": true, "c": "Önce çarpma: 20; 6 + 20 = 26."},
+        {"s": "(6 + 4) × 5 işleminin sonucu kaçtır?", "d": ["50"], "num": true, "c": "Önce parantez: 10 × 5 = 50."},
+        {"s": "36 ÷ 4 × 3 işleminin sonucu kaçtır?", "o": ["3", "27", "12", "48"], "d": 1, "c": "Soldan sağa: 36 ÷ 4 = 9, 9 × 3 = 27."},
+        {"s": "7² kaçtır?", "d": ["49"], "num": true, "c": "7 × 7 = 49."},
+        {"s": "Hangisinin sonucu en büyüktür?", "o": ["20 − 5 × 2", "(20 − 5) × 2", "20 − 5 + 2", "20 ÷ 5 × 2"], "d": 1, "c": "Sonuçlar: 10, 30, 17, 8."},
+        {"s": "100 − 2 × 3² işleminin sonucu kaçtır?", "d": ["82"], "num": true, "c": "3² = 9, 2 × 9 = 18, 100 − 18 = 82."},
+        {"s": "\"Tanesi 25 TL olan 4 defter ve tanesi 10 TL olan 3 kalem\" alan birinin ödediği tutarı gösteren işlem hangisidir?", "o": ["(25 + 10) × 7", "4 × 25 + 3 × 10", "4 × (25 + 3) × 10", "25 × 4 × 10 × 3"], "d": 1, "c": "100 + 30 = 130 TL."},
+        {"s": "15 − 3 × 2 = 24 eşitliği doğrudur.", "dy": false, "c": "Önce çarpma: 15 − 6 = 9."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Örüntüler",
+      "ciktilar": ["MAT.5.2.3 Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapma"],
+      "anlatim": [
+        {"b": "Örüntü ve kural", "h": "<p>Belirli bir kurala göre devam eden sayı ya da şekil dizisine <b>örüntü</b>, dizideki her elemana <b>terim</b> denir.</p><ul><li>3, 7, 11, 15, … Kural: Her terim bir öncekinden 4 fazla (<b>4'er artan</b>).</li><li>2, 6, 18, 54, … Kural: Her terim bir öncekinin 3 katı.</li><li>1, 4, 9, 16, 25, … Kare sayılar: 1², 2², 3², …</li></ul>"},
+        {"b": "Adım sayısı ile terim arasındaki ilişki", "h": "<p>Kibrit çöpleriyle yan yana kareler yapalım:</p><div class='fig'><svg viewBox='0 0 360 90' width='360'><g fill='none' stroke='var(--c)' stroke-width='4' stroke-linecap='round'><rect x='16' y='20' width='40' height='40'/><rect x='96' y='20' width='40' height='40'/><rect x='136' y='20' width='40' height='40'/><rect x='216' y='20' width='40' height='40'/><rect x='256' y='20' width='40' height='40'/><rect x='296' y='20' width='40' height='40'/></g><g font-family='Lexend' font-size='13' fill='currentColor'><text x='14' y='82'>1. adım: 4</text><text x='100' y='82'>2. adım: 7</text><text x='236' y='82'>3. adım: 10</text></g></svg></div><p>Her adımda 3 çöp eklenir. Kural: <b>adım sayısı × 3 + 1</b>. 10. adımda 10 × 3 + 1 = 31 çöp gerekir.</p><div class='box key'><b>Doğrula</b>Bulduğun kuralı bilinen adımlarda dene: 1 × 3 + 1 = 4 ✓, 2 × 3 + 1 = 7 ✓, 3 × 3 + 1 = 10 ✓.</div>"}
+      ],
+      "ornekler": [
+        {"s": "5, 12, 19, 26, … örüntüsünün 10. terimi kaçtır?", "adim": ["Örüntü 7'şer artıyor.", "Kural: adım × 7 − 2 (1 × 7 − 2 = 5 ✓, 2 × 7 − 2 = 12 ✓)", "10. terim: 10 × 7 − 2 = 68"], "cevap": "68"},
+        {"s": "Bir örüntünün kuralı \"adım sayısının 4 katının 3 eksiği\"dir. İlk dört terimi yazınız.", "adim": ["1. adım: 4 − 3 = 1", "2. adım: 8 − 3 = 5", "3. adım: 12 − 3 = 9", "4. adım: 16 − 3 = 13"], "cevap": "1, 5, 9, 13"},
+        {"s": "Yukarıdaki kibrit örüntüsünde 46 çöp hangi adımda kullanılır?", "adim": ["Kural: adım × 3 + 1 = 46", "adım × 3 = 45", "adım = 15"], "cevap": "15. adım"}
+      ],
+      "test": [
+        {"s": "4, 9, 14, 19, … örüntüsünün bir sonraki terimi kaçtır?", "d": ["24"], "num": true, "c": "5'er artıyor: 19 + 5 = 24."},
+        {"s": "3, 6, 12, 24, … örüntüsünün kuralı hangisidir?", "o": ["3'er artar", "Her terim bir öncekinin 2 katı", "Her terim bir öncekinin 3 katı", "6'şar artar"], "d": 1, "c": "6 = 2 × 3, 12 = 2 × 6, 24 = 2 × 12."},
+        {"s": "Kuralı \"adım sayısı × 5 + 2\" olan örüntünün 8. terimi kaçtır?", "d": ["42"], "num": true, "c": "8 × 5 + 2 = 42."},
+        {"s": "1, 4, 9, 16, … örüntüsünün 6. terimi kaçtır?", "d": ["36"], "num": true, "c": "Kare sayılar: 6² = 36."},
+        {"s": "100, 93, 86, 79, … örüntüsünde 50'den küçük ilk terim kaçtır?", "d": ["44"], "num": true, "c": "7'şer azalıyor: 72, 65, 58, 51, 44."},
+        {"s": "Terimleri 6, 10, 14, 18 olan örüntünün kuralı hangisidir?", "o": ["adım × 4 + 2", "adım × 6", "adım + 4", "adım × 2 + 4"], "d": 0, "c": "1 × 4 + 2 = 6, 2 × 4 + 2 = 10 ✓."},
+        {"s": "2, 5, 8, 11, … örüntüsündeki bütün terimler tek sayıdır.", "dy": false, "c": "2 ve 8 çift sayıdır."},
+        {"s": "Her adımda 2 kare eklenen bir şekil örüntüsünün 1. adımında 3 kare vardır. 20. adımda kaç kare vardır?", "d": ["41"], "num": true, "c": "Kural: adım × 2 + 1. 20 × 2 + 1 = 41."}
+      ]
+    },
+    {
+      "no": 4,
+      "ad": "Algoritmalar",
+      "ciktilar": ["MAT.5.2.4 Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlama"],
+      "anlatim": [
+        {"b": "Algoritma nedir?", "h": "<p>Bir problemi çözmek için izlenen, sırası belli adımlar dizisine <b>algoritma</b> denir. Yemek tarifi, bölme işleminin adımları ya da bir robotu yönlendiren komutlar birer algoritmadır.</p><ol><li>Bir sayı seç.</li><li>Sayıyı 3 ile çarp.</li><li>Sonuca 4 ekle.</li><li>Sonucu yaz.</li></ol><p>Bu algoritmaya 5 girersek: 5 × 3 = 15, 15 + 4 = 19 çıkar.</p>"},
+        {"b": "Tablo ve işlem makinesi", "h": "<p>Algoritmanın girdi ve çıktılarını tabloyla gösterebiliriz:</p><div class='scroll'><table class='t'><tr><th>Girdi</th><td>1</td><td>2</td><td>5</td><td>10</td></tr><tr><th>Çıktı (×3 +4)</th><td>7</td><td>10</td><td>19</td><td>34</td></tr></table></div><p>Çıktıdan girdiyi bulmak için adımlar <b>tersten</b> ve <b>ters işlemlerle</b> yapılır: Çıktı 31 ise 31 − 4 = 27, 27 ÷ 3 = 9.</p><div class='box key'><b>Koşullu adım</b>Bazı algoritmalarda karar verilir: \"Sayı çift ise 2'ye böl, tek ise 1 ekle.\" Bu adım her girdide farklı çalışabilir.</div>"}
+      ],
+      "ornekler": [
+        {"s": "Algoritma: 1) Bir sayı al. 2) 6 çıkar. 3) Sonucu 4 ile çarp. 4) Sonucu yaz. Girdi 15 ise çıktı kaçtır?", "adim": ["15 − 6 = 9", "9 × 4 = 36"], "cevap": "36"},
+        {"s": "\"Sayıyı 2 ile çarp, 5 ekle\" algoritmasının çıktısı 43 ise girdi kaçtır?", "adim": ["Tersten git: 5 eklemenin tersi 5 çıkarmak: 43 − 5 = 38", "2 ile çarpmanın tersi 2'ye bölmek: 38 ÷ 2 = 19"], "cevap": "19"},
+        {"s": "Algoritma: Sayı çift ise 2'ye böl, tek ise 3 ile çarpıp 1 ekle. 6 ile başlayıp 1'e ulaşana kadar kaç adım gerekir?", "adim": ["6 → 3 (çift, böl)", "3 → 10 (tek)", "10 → 5", "5 → 16", "16 → 8 → 4 → 2 → 1", "Adımlar: 6→3→10→5→16→8→4→2→1: 8 adım"], "cevap": "8 adım"}
+      ],
+      "test": [
+        {"s": "\"Sayıyı 4 ile çarp, 7 çıkar\" algoritmasına 10 girilirse çıktı kaçtır?", "d": ["33"], "num": true, "c": "10 × 4 = 40, 40 − 7 = 33."},
+        {"s": "\"Sayıya 8 ekle, 3'e böl\" algoritmasının çıktısı 9 ise girdi kaçtır?", "d": ["19"], "num": true, "c": "Tersten: 9 × 3 = 27, 27 − 8 = 19."},
+        {"s": "Algoritmanın tanımı hangisidir?", "o": ["Rastgele yapılan işlemler", "Bir problemi çözmek için sırası belli adımlar", "Yalnızca bilgisayarda yapılan işlemler", "Bir grafik türü"], "d": 1, "c": "Algoritma, sıralı adımlar dizisidir."},
+        {"s": "Girdi 2 → çıktı 9, girdi 3 → çıktı 13, girdi 4 → çıktı 17 olan algoritma hangisidir?", "o": ["Sayıya 7 ekle", "Sayıyı 4 ile çarp, 1 ekle", "Sayıyı 3 ile çarp, 3 ekle", "Sayıyı 5 ile çarp, 1 çıkar"], "d": 1, "c": "2 × 4 + 1 = 9, 3 × 4 + 1 = 13, 4 × 4 + 1 = 17."},
+        {"s": "\"Sayı 50'den büyükse 10 çıkar, değilse 10 ekle\" algoritmasına 45 girilirse çıktı kaçtır?", "d": ["55"], "num": true, "c": "45, 50'den büyük değil: 45 + 10 = 55."},
+        {"s": "Bir algoritmada adımların sırası değişirse sonuç değişebilir.", "dy": true, "c": "Örneğin önce ×2 sonra +3: 5 → 13; önce +3 sonra ×2: 5 → 16."},
+        {"s": "\"Sayının karesini al, 1 çıkar\" algoritmasına 6 girilirse çıktı kaçtır?", "d": ["35"], "num": true, "c": "6² = 36, 36 − 1 = 35."},
+        {"s": "Bir robot her adımda 3 kare ileri gidiyor, her 4. adımdan sonra 2 kare geri dönüyor. 8 adım sonunda başlangıçtan kaç kare ileridedir?", "d": ["20"], "num": true, "c": "8 adım × 3 = 24 kare ileri; 4. ve 8. adımlardan sonra 2'şer geri: 24 − 4 = 20."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "□ + 37 = 50 + 18 eşitliğinde □ kaçtır?", "adim": ["Sağ taraf: 50 + 18 = 68", "□ + 37 = 68", "□ = 68 − 37 = 31"], "cevap": "31"},
+    {"s": "Bir kafede çay 15 TL, tost 60 TL'dir. 4 arkadaş birer çay ve birer tost alıp hesabı eşit bölüşüyor; ayrıca toplam hesaba 20 TL bahşiş ekliyorlar. Kişi başı kaç TL ödenir? Tek işlem olarak yazınız.", "adim": ["Bir kişinin siparişi: 15 + 60 = 75 TL", "Toplam: 4 × (15 + 60) + 20 = 300 + 20 = 320 TL", "Kişi başı: (4 × (15 + 60) + 20) ÷ 4 = 80 TL"], "cevap": "80 TL"},
+    {"s": "Bir şekil örüntüsünde 1. adımda 5, 2. adımda 9, 3. adımda 13 nokta vardır. 100 noktadan az olan en büyük terim hangi adımdadır?", "adim": ["Kural: adım × 4 + 1", "adım × 4 + 1 < 100 → adım × 4 < 99 → adım ≤ 24", "24. adım: 24 × 4 + 1 = 97"], "cevap": "24. adım (97 nokta)"},
+    {"s": "\"Sayıyı 5 ile çarp, sonra 12 çıkar, sonra 2'ye böl\" algoritmasının çıktısı 19 ise girdi kaçtır?", "adim": ["Tersten: 19 × 2 = 38", "38 + 12 = 50", "50 ÷ 5 = 10"], "cevap": "10"}
+  ],
+  "test": [
+    {"s": "9 × 102 işlemini dağılma özelliğiyle yapan biri sonucu kaç bulur?", "d": ["918"], "num": true, "c": "9 × 100 + 9 × 2 = 918."},
+    {"s": "72 − 18 = 70 − □ ise □ kaçtır?", "d": ["16"], "num": true, "c": "72 − 18 = 54; 70 − 16 = 54."},
+    {"s": "5 + 3 × (8 − 2) ÷ 9 işleminin sonucu kaçtır?", "d": ["7"], "num": true, "c": "(8 − 2) = 6; 3 × 6 = 18; 18 ÷ 9 = 2; 5 + 2 = 7."},
+    {"s": "4³ kaçtır?", "o": ["12", "64", "16", "7"], "d": 1, "c": "4 × 4 × 4 = 64."},
+    {"s": "Hangisi birleşme özelliğine örnektir?", "o": ["4 × 9 = 9 × 4", "(3 × 5) × 2 = 3 × (5 × 2)", "6 × (2 + 1) = 12 + 6", "8 + 0 = 8"], "d": 1, "c": "Hangi ikisinin önce çarpıldığı değişiyor."},
+    {"s": "8, 15, 22, 29, … örüntüsünün 20. terimi kaçtır?", "d": ["141"], "num": true, "c": "Kural: adım × 7 + 1. 20 × 7 + 1 = 141."},
+    {"s": "Girdi 3 için çıktı 10, girdi 7 için çıktı 22 olan algoritma hangisidir?", "o": ["×3 +1", "×4 −2", "+7", "×2 +4"], "d": 0, "c": "3 × 3 + 1 = 10, 7 × 3 + 1 = 22."},
+    {"s": "48 ÷ (4 + 2) işleminin sonucu, 48 ÷ 4 + 48 ÷ 2 işleminin sonucuna eşittir.", "dy": false, "c": "48 ÷ 6 = 8, oysa 12 + 24 = 36. Bölen bir toplam olduğunda bölme bu biçimde dağıtılamaz."},
+    {"s": "Bir eşitliğin her iki tarafı 3 ile çarpılırsa eşitlik bozulur.", "dy": false, "c": "İki taraf aynı sayıyla çarpılırsa eşitlik korunur."},
+    {"s": "Bir otoparkta ilk saat 40 TL, sonraki her saat 15 TL'dir. 5 saat park eden bir sürücü kaç TL öder?", "d": ["100"], "num": true, "c": "40 + 4 × 15 = 40 + 60 = 100 TL."},
+    {"s": "Kuralı \"adım × 6 − 1\" olan örüntüde 59 kaçıncı terimdir?", "d": ["10"], "num": true, "c": "adım × 6 = 60, adım = 10."},
+    {"s": "\"Sayı tek ise 5 ekle, çift ise 2'ye böl\" algoritmasına 7 girilip çıkan sonuç tekrar algoritmaya giriliyor. İkinci çıktı kaçtır?", "d": ["6"], "num": true, "c": "7 tek → 12; 12 çift → 6."}
+  ]
+}

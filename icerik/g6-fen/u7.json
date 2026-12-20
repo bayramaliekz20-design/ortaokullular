@@ -1,0 +1,309 @@
+{
+ "no": 7,
+ "ad": "Sürdürülebilir Yaşam ve Etkileşim",
+ "saat": 19,
+ "ciktilar": [
+  "FB.6.7.1",
+  "FB.6.7.2",
+  "FB.6.7.3",
+  "FB.6.7.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Biyoçeşitlilik ve tehditler",
+   "ciktilar": [
+    "FB.6.7.1 Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme",
+    "FB.6.7.2 Biyoçeşitliliği tehdit eden faktörleri tahmin edebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Biyoçeşitlilik",
+     "h": "<p>Bir bölgedeki canlı türlerinin çeşitliliğine <b>biyoçeşitlilik</b> denir. Türkiye; üç farklı iklim bölgesi, dağlar, göller ve denizler sayesinde biyoçeşitlilik bakımından zengindir. Pek çok <b>endemik</b> (yalnızca belirli bir bölgede yaşayan) türe sahiptir: Ankara keçisi, Van kedisi, Van balığı (inci kefali), sığla ağacı.</p><p><b>Önemi</b>: Besin, ilaç, temiz hava ve su; ekosistemlerin dengesi; tozlaşma; ekonomik değer.</p>"
+    },
+    {
+     "b": "Tehditler",
+     "h": "<table class='t'><tr><th>Tehdit</th><th>Örnek</th></tr><tr><td>Yaşam alanlarının yok edilmesi</td><td>Ormanların kesilmesi, sulak alanların kurutulması</td></tr><tr><td>Kirlilik</td><td>Hava, su, toprak kirliliği; plastik atıklar</td></tr><tr><td>Aşırı avlanma</td><td>Yasa dışı avcılık, küçük balıkların avlanması</td></tr><tr><td>İklim değişikliği</td><td>Küresel ısınma, kuraklık</td></tr><tr><td>İstilacı türler</td><td>Bir bölgeye dışarıdan gelen türlerin yerli türleri yok etmesi</td></tr><tr><td>Orman yangınları</td><td>Dikkatsizlik, anız yakma</td></tr></table><p>Koruma: milli parklar, av yasakları, gen bankaları (tohum bankası), bilinçli tüketim.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir bölgedeki arıların azalmasının o bölgedeki meyve üretimine etkisi ne olur?",
+     "adim": [
+      "Arılar tozlaşmayı sağlar",
+      "Tozlaşma azalırsa meyve ve tohum oluşumu azalır"
+     ],
+     "cevap": "Meyve üretimi azalır."
+    },
+    {
+     "s": "Van Gölü'nde yaşayan inci kefali neden koruma altındadır?",
+     "adim": [
+      "Endemik bir türdür: yalnızca bu bölgede yaşar",
+      "Yok olursa dünyadan tamamen silinir"
+     ],
+     "cevap": "Endemik olduğu ve yok olma riski taşıdığı için."
+    }
+   ],
+   "test": [
+    {
+     "s": "Yalnızca belirli bir bölgede yaşayan türlere ne ad verilir?",
+     "o": [
+      "Göçmen",
+      "Endemik",
+      "İstilacı",
+      "Evcil"
+     ],
+     "d": 1,
+     "c": "Endemik."
+    },
+    {
+     "s": "Hangisi biyoçeşitliliği tehdit eder?",
+     "o": [
+      "Ağaçlandırma",
+      "Milli park kurmak",
+      "Sulak alanların kurutulması",
+      "Av yasakları"
+     ],
+     "d": 2,
+     "c": "Yaşam alanı kaybı."
+    },
+    {
+     "s": "Türkiye biyoçeşitlilik bakımından zengin bir ülkedir.",
+     "dy": true,
+     "c": "Farklı iklim ve yeryüzü şekilleri."
+    },
+    {
+     "s": "İstilacı türler yerli türler için her zaman yararlıdır.",
+     "dy": false,
+     "c": "Yerli türleri tehdit eder."
+    },
+    {
+     "s": "Hangisi biyoçeşitliliği korumaya yönelik bir uygulamadır?",
+     "o": [
+      "Tohum bankası kurmak",
+      "Anız yakmak",
+      "Yasa dışı avlanmak",
+      "Atıkları dereye dökmek"
+     ],
+     "d": 0,
+     "c": "Tohumlar korunur."
+    },
+    {
+     "s": "Bir bölgedeki canlı türlerinin çeşitliliğine ne ad verilir?",
+     "d": [
+      "biyoçeşitlilik",
+      "biyocesitlilik",
+      "biyolojik çeşitlilik"
+     ],
+     "c": "Biyoçeşitlilik."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Isınma amaçlı yakıtlar ve çevre sorunlarına çözümler",
+   "ciktilar": [
+    "FB.6.7.3 Isınma amaçlı yakıt kullanımının insan ve çevre üzerine etkilerini tartışabilme",
+    "FB.6.7.4 Bir çevre problemini çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Yakıtlar ve etkileri",
+     "h": "<table class='t'><tr><th>Yakıt</th><th>Etki</th></tr><tr><td>Kömür</td><td>Kükürt dioksit ve is; hava kirliliği, solunum hastalıkları, asit yağmuru</td></tr><tr><td>Odun</td><td>Duman ve is; ormanların azalması</td></tr><tr><td>Doğal gaz</td><td>Daha temiz yanar ama yine de karbon dioksit salar</td></tr><tr><td>Fuel-oil</td><td>Hava kirliliği</td></tr></table><p>Kömür sobası ve doğal gaz cihazlarında havasız ortamda <b>karbon monoksit</b> oluşur. Renksiz ve kokusuzdur, <b>zehirlidir</b>. Önlem: bacaların temizliği, ortamın havalandırılması, karbon monoksit dedektörü.</p>"
+    },
+    {
+     "b": "Çözümler",
+     "h": "<ul><li>Yenilenebilir enerji kaynakları: güneş, rüzgâr, jeotermal</li><li>Evlerde ısı yalıtımı (daha az yakıt)</li><li>Toplu taşıma, bisiklet</li><li>Ağaçlandırma</li><li>Kaliteli yakıt ve filtreli bacalar</li></ul><p>Bir çevre problemi çözülürken: <b>problemi tanımla → nedenleri araştır → çözüm önerileri üret → uygula → sonucu değerlendir</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kışın bazı şehirlerde hava kirliliği neden artar?",
+     "adim": [
+      "Isınma için kömür ve odun kullanımı artar",
+      "Soğuk ve durgun havada kirli hava yere yakın kalır"
+     ],
+     "cevap": "Isınma amaçlı fosil yakıt kullanımı artar."
+    },
+    {
+     "s": "Sobalı evlerde yatmadan önce sobanın neden kapatılmaması (kömürün tam yanmadan havası kesilmemesi) gerekir?",
+     "adim": [
+      "Hava (oksijen) kesilince yanma tam olmaz",
+      "Zehirli karbon monoksit gazı oluşur"
+     ],
+     "cevap": "Karbon monoksit zehirlenmesi riskine karşı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Renksiz, kokusuz ve zehirli olan gaz hangisidir?",
+     "o": [
+      "Oksijen",
+      "Karbon monoksit",
+      "Azot",
+      "Su buharı"
+     ],
+     "d": 1,
+     "c": "CO."
+    },
+    {
+     "s": "Hangisi yenilenebilir enerji kaynağıdır?",
+     "o": [
+      "Kömür",
+      "Petrol",
+      "Rüzgâr",
+      "Doğal gaz"
+     ],
+     "d": 2,
+     "c": "Tükenmez."
+    },
+    {
+     "s": "Evlerde ısı yalıtımı yakıt tüketimini azaltır.",
+     "dy": true,
+     "c": "Isı kaybı azalır."
+    },
+    {
+     "s": "Kömür yakmak havayı temizler.",
+     "dy": false,
+     "c": "Hava kirliliğine neden olur."
+    },
+    {
+     "s": "Hava kirliliğini azaltmak için hangisi yapılabilir?",
+     "o": [
+      "Toplu taşıma kullanmak",
+      "Anız yakmak",
+      "Bacaları temizlememek",
+      "Daha çok kömür yakmak"
+     ],
+     "d": 0,
+     "c": "Egzoz gazı azalır."
+    },
+    {
+     "s": "Kükürtlü gazların yağmur suyuyla birleşmesiyle oluşan yağışa ne ad verilir?",
+     "d": [
+      "asit yağmuru",
+      "asit yagmuru"
+     ],
+     "c": "Asit yağmuru."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Okulunuzun yakınındaki derede plastik atıklar birikiyor. Bir çözüm planı hazırlayınız.",
+   "adim": [
+    "Problem: derede plastik kirliliği",
+    "Nedenler: bilinçsizlik, çöp kutusu eksikliği",
+    "Çözüm: temizlik etkinliği, çöp kutuları, bilgilendirme afişleri, belediye ile iş birliği",
+    "Değerlendirme: belirli aralıklarla gözlem"
+   ],
+   "cevap": "Temizlik, çöp kutusu, bilgilendirme ve takip"
+  },
+  {
+   "s": "Bir ormanın yok edilmesi besin zincirini nasıl etkiler?",
+   "adim": [
+    "Bitkiler azalır → otçullar besin bulamaz",
+    "Otçullar azalır → etçiller etkilenir",
+    "Biyoçeşitlilik azalır"
+   ],
+   "cevap": "Tüm besin zinciri zarar görür."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi endemik bir türümüzdür?",
+   "o": [
+    "Van kedisi",
+    "Kanguru",
+    "Panda",
+    "Penguen"
+   ],
+   "d": 0,
+   "c": "Van yöresine özgü."
+  },
+  {
+   "s": "Biyoçeşitliliğin azalmasının sonucu hangisi olabilir?",
+   "o": [
+    "Ekosistem dengesinin bozulması",
+    "Daha temiz hava",
+    "Daha çok tür",
+    "Tozlaşmanın artması"
+   ],
+   "d": 0,
+   "c": "Denge bozulur."
+  },
+  {
+   "s": "Hangisi ısınmada daha az hava kirliliğine yol açar?",
+   "o": [
+    "Kalitesiz kömür",
+    "Odun",
+    "Güneş enerjili sistemler",
+    "Lastik yakmak"
+   ],
+   "d": 2,
+   "c": "Temiz enerji."
+  },
+  {
+   "s": "Karbon monoksit zehirlenmesine karşı hangisi önlem değildir?",
+   "o": [
+    "Ortamı havalandırmak",
+    "Bacaları temizletmek",
+    "Dedektör kullanmak",
+    "Sobanın havasını kesip uyumak"
+   ],
+   "d": 3,
+   "c": "Zehirlenmeye yol açar."
+  },
+  {
+   "s": "Aşırı avlanma biyoçeşitliliği tehdit eder.",
+   "dy": true,
+   "c": "Türlerin sayısı azalır."
+  },
+  {
+   "s": "Milli parklar biyoçeşitliliği korumak için kurulur.",
+   "dy": true,
+   "c": "Doğal alanlar koruma altına alınır."
+  },
+  {
+   "s": "Çevre problemi çözme adımlarından ilki hangisidir?",
+   "o": [
+    "Uygulamak",
+    "Problemi tanımlamak",
+    "Sonucu değerlendirmek",
+    "Çözüm üretmek"
+   ],
+   "d": 1,
+   "c": "Önce problem tanımlanır."
+  },
+  {
+   "s": "Hangisi küresel ısınmanın sonuçlarından biridir?",
+   "o": [
+    "Buzulların erimesi",
+    "Ormanların artması",
+    "Yağışların düzenli olması",
+    "Türlerin çoğalması"
+   ],
+   "d": 0,
+   "c": "Sıcaklık artışı."
+  },
+  {
+   "s": "Renksiz, kokusuz ve zehirli gazın adı nedir?",
+   "d": [
+    "karbon monoksit",
+    "karbonmonoksit",
+    "co"
+   ],
+   "c": "Karbon monoksit."
+  },
+  {
+   "s": "Bir bölgeye dışarıdan gelip yerli türlere zarar veren türlere ne denir?",
+   "d": [
+    "istilacı tür",
+    "istilaci tur",
+    "istilacı"
+   ],
+   "c": "İstilacı tür."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+  "no": 4,
+  "ad": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+  "saat": 22,
+  "ciktilar": ["İTA.8.4.1", "İTA.8.4.2", "İTA.8.4.3", "İTA.8.4.4", "İTA.8.4.5", "İTA.8.4.6", "İTA.8.4.7", "İTA.8.4.8", "İTA.8.4.9"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Atatürk ilkeleri",
+      "ciktilar": ["İTA.8.4.1 Çağdaşlaşan Türkiye'nin temeli olan Atatürk ilkelerini açıklar"],
+      "anlatim": [
+        {"b": "Altı ilke", "h": "<table class='t'><tr><th>İlke</th><th>Anlamı</th><th>Örnek inkılap</th></tr><tr><td><b>Cumhuriyetçilik</b></td><td>Egemenliğin kayıtsız şartsız millete ait olması; yöneticilerin seçimle iş başına gelmesi</td><td>Cumhuriyetin ilanı, saltanatın kaldırılması</td></tr><tr><td><b>Milliyetçilik</b></td><td>Türk milletini bir arada tutan ortak dil, tarih, kültür ve ülkü birliği; bağımsızlık ve birlik</td><td>Türk Tarih ve Dil kurumları, Soyadı Kanunu</td></tr><tr><td><b>Halkçılık</b></td><td>Hiçbir kişi, aile ve zümreye ayrıcalık tanınmaması; kanun önünde eşitlik</td><td>Aşar vergisinin kaldırılması, unvanların kaldırılması</td></tr><tr><td><b>Devletçilik</b></td><td>Özel girişimin yetersiz kaldığı alanlarda devletin ekonomiye yatırım yapması</td><td>Sümerbank, Etibank, Beş Yıllık Sanayi Planı</td></tr><tr><td><b>Laiklik</b></td><td>Din ve devlet işlerinin ayrılması; din ve vicdan özgürlüğü</td><td>Halifeliğin kaldırılması, Tevhid-i Tedrisat, Medeni Kanun</td></tr><tr><td><b>İnkılapçılık</b></td><td>Yapılan inkılapları korumak ve çağın gereklerine göre geliştirmek</td><td>Diğer ilkelerin güvencesi</td></tr></table><div class='box key'><b>Bilgi</b>İlkeler birbirini tamamlar ve 1937'de Anayasa'ya girmiştir. Ortak amaç: Türk milletini çağdaş uygarlık düzeyinin üzerine çıkarmak.</div>"}
+      ],
+      "ornekler": [
+        {"s": "Soyadı Kanunu ile \"ağa, bey, paşa\" gibi unvanların kaldırılması hangi iki ilkeyle ilgilidir?", "adim": ["Ayrıcalıkların kaldırılması, eşitlik: Halkçılık", "Türkçe soyadları ve millî kimlik: Milliyetçilik"], "cevap": "Halkçılık ve milliyetçilik."}
+      ],
+      "test": [
+        {"s": "Din ve devlet işlerinin birbirinden ayrılmasını ifade eden ilke hangisidir?", "o": ["Halkçılık", "Laiklik", "Devletçilik", "Cumhuriyetçilik"], "d": 1, "c": "Laiklik."},
+        {"s": "Diğer ilkelerin korunmasını ve geliştirilmesini sağlayan ilke hangisidir?", "o": ["İnkılapçılık", "Milliyetçilik", "Halkçılık", "Devletçilik"], "d": 0, "c": "Güvence ilkesi."},
+        {"s": "Sümerbank ve Etibank'ın kurulması devletçilik ilkesiyle ilgilidir.", "dy": true, "c": "Devlet yatırımı."},
+        {"s": "Aşar vergisinin kaldırılması hangi ilkeyle ilgilidir?", "o": ["Laiklik", "Halkçılık", "Milliyetçilik", "İnkılapçılık"], "d": 1, "c": "Köylünün yükünü hafifletme, eşitlik."},
+        {"s": "Egemenliğin kayıtsız şartsız millete ait olmasını savunan ilke hangisidir?", "o": ["Cumhuriyetçilik", "Devletçilik", "Laiklik", "Milliyetçilik"], "d": 0, "c": "Cumhuriyetçilik."},
+        {"s": "Atatürk ilkeleri 1937'de Anayasa'ya girmiştir.", "dy": true, "c": "Teşkilat-ı Esasiye'de değişiklik."},
+        {"s": "Türk Tarih Kurumu'nun kurulması hangi ilkeyle doğrudan ilgilidir?", "o": ["Milliyetçilik", "Devletçilik", "Halkçılık", "Cumhuriyetçilik"], "d": 0, "c": "Millî tarih bilinci."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Siyasi ve hukuk alanındaki gelişmeler",
+      "ciktilar": ["İTA.8.4.2 Siyasi alanda meydana gelen gelişmeleri kavrar", "İTA.8.4.3 Hukuk alanındaki gelişmelerin toplumsal hayata yansımalarını kavrar"],
+      "anlatim": [
+        {"b": "Siyasi alan", "h": "<table class='t'><tr><th>Tarih</th><th>İnkılap</th><th>Sonuç</th></tr><tr><td>1 Kasım 1922</td><td>Saltanatın kaldırılması</td><td>Osmanlı Devleti sona erdi; millî egemenlik önündeki engel kalktı</td></tr><tr><td>13 Ekim 1923</td><td>Ankara başkent oldu</td><td>Millî Mücadele'nin merkezi; güvenli konum</td></tr><tr><td>29 Ekim 1923</td><td><b>Cumhuriyetin ilanı</b></td><td>Devletin adı ve yönetim biçimi belirlendi; Mustafa Kemal ilk cumhurbaşkanı, İsmet Paşa ilk başbakan oldu</td></tr><tr><td>3 Mart 1924</td><td>Halifeliğin kaldırılması</td><td>Laik devlet yolunda büyük adım</td></tr><tr><td>1924</td><td>Teşkilat-ı Esasiye (1924 Anayasası)</td><td>Cumhuriyetin ilk anayasası</td></tr></table>"},
+        {"b": "Hukuk alanı", "h": "<p>Osmanlı'da hukuk birliği yoktu (şer'i ve örfi hukuk, cemaat mahkemeleri). Cumhuriyet döneminde çağdaş, laik ve millî bir hukuk sistemi kuruldu:</p><ul><li><b>Türk Medeni Kanunu</b> (17 Şubat 1926, İsviçre'den uyarlandı): Kadın-erkek eşitliği sağlandı; tek eşle evlilik ve resmî nikâh zorunlu oldu; kadına boşanma, miras ve tanıklıkta eşit haklar verildi.</li><li>Ceza Kanunu (İtalya), Ticaret Kanunu (Almanya) alındı.</li><li>Kadınlara seçme ve seçilme hakkı: belediye seçimlerinde <b>1930</b>, muhtarlık <b>1933</b>, milletvekilliği <b>1934</b>. 1935 seçimlerinde 18 kadın milletvekili meclise girdi.</li></ul>"}
+      ],
+      "ornekler": [
+        {"s": "Cumhuriyetin ilanı ile hangi iki sorun çözülmüştür?", "adim": ["Yeni devletin adı belirsizdi", "Devlet başkanlığı ve hükûmetin kuruluşu sorunluydu (Meclis Hükûmeti sistemi)"], "cevap": "Devletin adı ve rejim sorunu; devlet başkanlığı sorunu."}
+      ],
+      "test": [
+        {"s": "Saltanat hangi tarihte kaldırılmıştır?", "o": ["1 Kasım 1922", "29 Ekim 1923", "3 Mart 1924", "13 Ekim 1923"], "d": 0, "c": "Osmanlı sona erdi."},
+        {"s": "Türkiye Cumhuriyeti'nin ilk başbakanı kimdir?", "o": ["Fevzi Çakmak", "İsmet İnönü", "Celal Bayar", "Rauf Orbay"], "d": 1, "c": "1923."},
+        {"s": "Türk Medeni Kanunu ile kadın-erkek eşitliği sağlanmıştır.", "dy": true, "c": "1926."},
+        {"s": "Kadınlar milletvekili seçme ve seçilme hakkını hangi yıl almıştır?", "o": ["1926", "1930", "1933", "1934"], "d": 3, "c": "5 Aralık 1934."},
+        {"s": "Halifeliğin kaldırılması hangi ilkeyle en çok ilgilidir?", "o": ["Laiklik", "Devletçilik", "Halkçılık", "Milliyetçilik"], "d": 0, "c": "Din ve devlet ayrımı."},
+        {"s": "Türk Medeni Kanunu hangi ülkenin kanunundan uyarlanmıştır?", "o": ["Fransa", "İsviçre", "İtalya", "Almanya"], "d": 1, "c": "1926."},
+        {"s": "Ankara, Cumhuriyetin ilanından sonra başkent olmuştur.", "dy": false, "c": "13 Ekim 1923; cumhuriyetin ilanından önce."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Eğitim, kültür ve toplumsal alanda inkılaplar",
+      "ciktilar": ["İTA.8.4.4 Eğitim ve kültür alanındaki inkılapları kavrar", "İTA.8.4.5 Toplumsal alandaki inkılapları kavrar"],
+      "anlatim": [
+        {"b": "Eğitim ve kültür", "h": "<ul><li><b>Tevhid-i Tedrisat Kanunu</b> (3 Mart 1924): Bütün eğitim kurumları Millî Eğitim Bakanlığına bağlandı; eğitimde birlik sağlandı, medreseler kapatıldı.</li><li><b>Harf İnkılabı</b> (1 Kasım 1928): Latin alfabesinden uyarlanan yeni Türk harfleri kabul edildi; okuma-yazmayı kolaylaştırdı.</li><li><b>Millet Mektepleri</b> (1929): Yetişkinlere yeni harflerle okuma-yazma öğretildi; Atatürk \"Başöğretmen\" unvanını aldı.</li><li><b>Türk Tarih Kurumu</b> (1931) ve <b>Türk Dil Kurumu</b> (1932): Millî tarih ve dil araştırmaları.</li><li><b>1933 Üniversite Reformu</b>: Darülfünun kapatılıp İstanbul Üniversitesi kuruldu; bilimsel gelişmeye önem verildi.</li><li>Halkevleri (1932), Ankara Devlet Konservatuvarı, müzeler.</li></ul>"},
+        {"b": "Toplumsal alan", "h": "<ul><li><b>Şapka Kanunu</b> (1925) ve kılık-kıyafet düzenlemesi.</li><li><b>Tekke, zaviye ve türbelerin kapatılması</b> (1925).</li><li><b>Uluslararası saat ve takvim</b> (1925), <b>ölçüler kanunu</b> (metre, kilogram, 1931), hafta tatilinin Pazar olması (1935).</li><li><b>Soyadı Kanunu</b> (1934): Herkes soyadı aldı; ağa, bey, paşa gibi unvanlar kaldırıldı. TBMM Mustafa Kemal'e <b>\"Atatürk\"</b> soyadını verdi.</li><li>Kadınlara sosyal hayatta eşit haklar, sporda ve sanatta yer alma.</li></ul>"}
+      ],
+      "ornekler": [
+        {"s": "Harf İnkılabı'ndan sonra Millet Mekteplerinin açılmasının amacı nedir?", "adim": ["Yeni harfleri halkın kısa sürede öğrenmesi gerekiyordu", "Okuma-yazma oranı çok düşüktü"], "cevap": "Yetişkinlere yeni harfleri öğretip okuryazarlığı artırmak."},
+        {"s": "Uluslararası takvim, saat ve ölçülerin kabul edilmesinin ortak amacı nedir?", "adim": ["Farklı ölçü ve takvimler karışıklığa yol açıyordu", "Dünya ile ticaret ve iletişim zorlaşıyordu"], "cevap": "Batı dünyası ile uyum sağlamak, ekonomik ve sosyal ilişkileri kolaylaştırmak."}
+      ],
+      "test": [
+        {"s": "Eğitimde birliği sağlayan kanun hangisidir?", "o": ["Tevhid-i Tedrisat", "Soyadı Kanunu", "Medeni Kanun", "Şapka Kanunu"], "d": 0, "c": "3 Mart 1924."},
+        {"s": "Atatürk'e \"Başöğretmen\" unvanı hangi gelişmeyle ilgili olarak verilmiştir?", "o": ["Millet Mektepleri", "Üniversite Reformu", "Halkevleri", "Türk Dil Kurumu"], "d": 0, "c": "1929."},
+        {"s": "Soyadı Kanunu ile ağa, bey, paşa gibi unvanlar kaldırılmıştır.", "dy": true, "c": "1934."},
+        {"s": "Yeni Türk harfleri hangi yıl kabul edilmiştir?", "o": ["1924", "1926", "1928", "1934"], "d": 2, "c": "1 Kasım 1928."},
+        {"s": "Türk Dil Kurumu hangi yıl kurulmuştur?", "o": ["1928", "1931", "1932", "1933"], "d": 2, "c": "Türk Tarih Kurumu 1931."},
+        {"s": "Metre, kilogram gibi ölçü birimleri Cumhuriyet döneminde kabul edilmiştir.", "dy": true, "c": "1931."},
+        {"s": "Darülfünun'un kapatılıp İstanbul Üniversitesi'nin kurulması hangi gelişmedir?", "o": ["1933 Üniversite Reformu", "Tevhid-i Tedrisat", "Harf İnkılabı", "Halkevleri"], "d": 0, "c": "Bilimsel gelişme."}
+      ]
+    },
+    {
+      "no": 4,
+      "ad": "Ekonomi, sağlık ve Cumhuriyet'in kazanımları",
+      "ciktilar": ["İTA.8.4.6 Ekonomi alanındaki gelişmeleri kavrar", "İTA.8.4.7 Sağlık alanındaki çalışmaları devletin temel görevleriyle ilişkilendirir", "İTA.8.4.8 Cumhuriyet'in kazanımlarını ve Atatürk'ün hedeflerini analiz eder", "İTA.8.4.9 Atatürk ilke ve inkılaplarının temel esaslarını kavrar"],
+      "anlatim": [
+        {"b": "Ekonomi ve sağlık", "h": "<ul><li><b>İzmir İktisat Kongresi</b> (1923): \"Misak-ı İktisadi\" kabul edildi; ekonomik bağımsızlık hedeflendi.</li><li><b>Aşar vergisi</b> kaldırıldı (1925), çiftçiye kredi ve modern tarım araçları verildi.</li><li>Türkiye İş Bankası (1924), Merkez Bankası (1930), Sümerbank, Etibank; <b>I. Beş Yıllık Sanayi Planı</b> (1934).</li><li>Demir yolları millîleştirildi, yeni hatlar yapıldı (\"Demir ağlarla ördük anayurdu dört baştan\").</li><li><b>Sağlık:</b> Sağlık ve Sosyal Yardım Bakanlığı kuruldu (Dr. Refik Saydam); sıtma, verem ve trahomla mücadele edildi; Hıfzıssıhha Enstitüsü'nde aşı ve serum üretildi. Sağlık, devletin temel görevlerinden biri sayıldı.</li></ul>"},
+        {"b": "Nutuk, Onuncu Yıl Nutku ve Gençliğe Hitabe", "h": "<p><b>Nutuk</b> (1927): Atatürk'ün 1919-1927 arasındaki olayları anlattığı eser. Sonunda <b>Gençliğe Hitabe</b> yer alır: \"Ey Türk gençliği! Birinci vazifen, Türk istiklalini, Türk Cumhuriyeti'ni, ilelebet muhafaza ve müdafaa etmektir.\"</p><p><b>Onuncu Yıl Nutku</b> (1933): \"Millî kültürümüzü muasır medeniyet seviyesinin üstüne çıkaracağız.\"</p><p><b>Temel esaslar:</b> Millî tarih bilinci, bağımsızlık ve özgürlük, egemenliğin millete ait olması, millî kültürün geliştirilmesi, çağdaş uygarlık seviyesinin üzerine çıkma ideali, millî birlik ve beraberlik, ülke bütünlüğü, aklın ve bilimin rehberliği, insan ve insanlık sevgisi, barışçılık.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Atatürk'ün \"Hayatta en hakiki mürşit ilimdir.\" sözü hangi temel esasla ilgilidir?", "adim": ["Mürşit: yol gösterici", "Yol göstericinin bilim olması vurgulanıyor"], "cevap": "Aklın ve bilimin rehberliği."}
+      ],
+      "test": [
+        {"s": "Ekonomik bağımsızlığı hedefleyen Misak-ı İktisadi hangi kongrede kabul edilmiştir?", "o": ["İzmir İktisat Kongresi", "Sivas Kongresi", "Maarif Kongresi", "Erzurum Kongresi"], "d": 0, "c": "1923."},
+        {"s": "Aşar vergisinin kaldırılmasından en çok hangi kesim yararlanmıştır?", "o": ["Çiftçiler", "Tüccarlar", "Memurlar", "Askerler"], "d": 0, "c": "Ürünün onda biri alınıyordu."},
+        {"s": "Gençliğe Hitabe, Nutuk'un sonunda yer alır.", "dy": true, "c": "1927."},
+        {"s": "\"Millî kültürümüzü muasır medeniyet seviyesinin üstüne çıkaracağız.\" sözü hangi konuşmada geçer?", "o": ["Onuncu Yıl Nutku", "Gençliğe Hitabe", "Amasya Genelgesi", "Erzurum Kongresi açılış konuşması"], "d": 0, "c": "1933."},
+        {"s": "Cumhuriyet döneminde sağlık alanında ilk bakan olarak öne çıkan kişi kimdir?", "o": ["Dr. Refik Saydam", "Celal Bayar", "Fevzi Çakmak", "Ziya Gökalp"], "d": 0, "c": "Sağlık ve Sosyal Yardım Bakanı."},
+        {"s": "I. Beş Yıllık Sanayi Planı devletçilik ilkesinin bir uygulamasıdır.", "dy": true, "c": "1934."},
+        {"s": "Hangisi Atatürk ilke ve inkılaplarının temel esaslarından değildir?", "o": ["Millî birlik ve beraberlik", "Aklın ve bilimin rehberliği", "Bağımsızlık ve özgürlük", "Saltanatın sürdürülmesi"], "d": 3, "c": "Egemenlik millete aittir."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Türk Medeni Kanunu, kadınların siyasi haklarını kazanmasına nasıl zemin hazırlamıştır?", "adim": ["Medeni Kanun ile kadın-erkek sosyal ve hukuki eşitliği sağlandı (1926)", "Bu eşitlik siyasi alana da yansıtıldı: 1930, 1933, 1934"], "cevap": "Sosyal ve hukuki eşitlik, siyasi hakların verilmesinin temelini oluşturdu."},
+    {"s": "Tevhid-i Tedrisat Kanunu ile halifeliğin aynı gün (3 Mart 1924) kabul edilmesi neyi gösterir?", "adim": ["Halifelik: din-devlet ayrımı", "Tevhid-i Tedrisat: eğitimde laiklik ve birlik"], "cevap": "Laik devlet ve laik eğitim adımlarının birlikte atıldığını gösterir."},
+    {"s": "Aşağıdaki inkılapları ilgili ilkelerle eşleştiriniz: Cumhuriyetin ilanı, Sümerbank, Soyadı Kanunu.", "adim": ["Cumhuriyetin ilanı → Cumhuriyetçilik", "Sümerbank → Devletçilik", "Soyadı Kanunu → Halkçılık ve milliyetçilik"], "cevap": "Cumhuriyetçilik; devletçilik; halkçılık-milliyetçilik"}
+  ],
+  "test": [
+    {"s": "Cumhuriyet hangi tarihte ilan edilmiştir?", "o": ["23 Nisan 1920", "1 Kasım 1922", "29 Ekim 1923", "3 Mart 1924"], "d": 2, "c": "Cumhuriyet Bayramı."},
+    {"s": "Hangisi laiklik ilkesiyle doğrudan ilgili değildir?", "o": ["Halifeliğin kaldırılması", "Tevhid-i Tedrisat", "Tekke ve zaviyelerin kapatılması", "Merkez Bankası'nın kurulması"], "d": 3, "c": "Ekonomi, devletçilik."},
+    {"s": "Mustafa Kemal'e \"Atatürk\" soyadı TBMM tarafından verilmiştir.", "dy": true, "c": "1934."},
+    {"s": "Harf İnkılabı'nın temel amacı hangisidir?", "o": ["Okuma-yazmayı kolaylaştırmak", "Vergi toplamak", "Orduyu güçlendirmek", "Dış borçları ödemek"], "d": 0, "c": "Türkçenin sesleri için uygun alfabe."},
+    {"s": "Hangisi kadınlara tanınan siyasi haklardan biridir?", "o": ["Belediye seçimlerinde seçme ve seçilme (1930)", "Resmî nikâh zorunluluğu (1926)", "Miras hakkı (1926)", "Boşanma hakkı (1926)"], "d": 0, "c": "Diğerleri Medeni Kanun'la gelen sosyal/hukuki haklar."},
+    {"s": "Türk Tarih Kurumu ve Türk Dil Kurumu'nun kurulması milliyetçilik ilkesiyle ilgilidir.", "dy": true, "c": "Millî kültür."},
+    {"s": "İnkılapçılık ilkesinin temel amacı hangisidir?", "o": ["Yapılan inkılapları korumak ve geliştirmek", "Devletin ekonomiye girmesi", "Saltanatı korumak", "Din ve devlet işlerini birleştirmek"], "d": 0, "c": "Koruma ve süreklilik."},
+    {"s": "Sıtma ve verem gibi hastalıklarla mücadele hangi alandaki çalışmalardandır?", "o": ["Sağlık", "Hukuk", "Ekonomi", "Eğitim"], "d": 0, "c": "Devletin temel görevi."},
+    {"s": "Şapka Kanunu toplumsal alanda yapılan bir inkılaptır.", "dy": true, "c": "1925."},
+    {"s": "Hangi eser 1919-1927 yılları arasındaki olayları anlatır?", "o": ["Nutuk", "Geometri", "Medeni Bilgiler", "Söylev ve Demeçler"], "d": 0, "c": "1927'de okundu."}
+  ]
+}

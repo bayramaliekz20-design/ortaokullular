@@ -1,0 +1,417 @@
+{
+ "no": 5,
+ "ad": "Maddenin Doğasına Yolculuk",
+ "saat": 36,
+ "ciktilar": [
+  "FB.7.5.1",
+  "FB.7.5.2",
+  "FB.7.5.3",
+  "FB.7.5.4",
+  "FB.7.5.5",
+  "FB.7.5.6",
+  "FB.7.5.7",
+  "FB.7.5.8",
+  "FB.7.5.9",
+  "FB.7.5.10"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Atom ve atom modelleri",
+   "ciktilar": [
+    "FB.7.5.1 Atomun yapısını ve temel parçacıklarını çözümleyebilme",
+    "FB.7.5.2 Atom kavramıyla ilgili bilimsel bilgilerin değişebileceğini sorgulayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Atomun yapısı",
+     "h": "<table class='t'><tr><th>Parçacık</th><th>Yük</th><th>Yeri</th></tr><tr><td>Proton</td><td>Pozitif (+)</td><td>Çekirdek</td></tr><tr><td>Nötron</td><td>Yüksüz</td><td>Çekirdek</td></tr><tr><td>Elektron</td><td>Negatif (−)</td><td>Çekirdeğin etrafındaki katmanlar (enerji düzeyleri)</td></tr></table><p>Nötr bir atomda <b>proton sayısı = elektron sayısı</b>. Proton sayısı elementi belirler (<b>atom numarası</b>). Atomun kütlesinin neredeyse tamamı çekirdektedir.</p>"
+    },
+    {
+     "b": "Atom modellerinin gelişimi",
+     "h": "<table class='t'><tr><th>Bilim insanı</th><th>Görüşü</th></tr><tr><td>Democritus</td><td>Madde bölünemeyen taneciklerden (atomos) oluşur (felsefi)</td></tr><tr><td>Dalton</td><td>Atom içi dolu, bölünemez küredir</td></tr><tr><td>Thomson</td><td>Üzümlü kek modeli: artı yüklü küre içinde elektronlar</td></tr><tr><td>Rutherford</td><td>Artı yük küçük bir çekirdekte; elektronlar etrafında</td></tr><tr><td>Bohr</td><td>Elektronlar belirli enerji düzeylerinde (katmanlarda) bulunur</td></tr><tr><td>Modern model</td><td>Elektronlar çekirdek etrafında bulunma olasılıklarının yüksek olduğu bölgelerdedir (elektron bulutu)</td></tr></table><p>Bilimsel bilgiler yeni kanıtlarla <b>değişebilir ve gelişebilir</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Proton sayısı 8 olan nötr bir atomda kaç elektron vardır?",
+     "adim": [
+      "Nötr atomda proton = elektron"
+     ],
+     "cevap": "8 elektron"
+    },
+    {
+     "s": "Rutherford'un deneyi Thomson modelinin hangi yönünü değiştirdi?",
+     "adim": [
+      "Thomson: pozitif yük atoma dağılmış",
+      "Rutherford: pozitif yük çok küçük bir çekirdekte toplanmış"
+     ],
+     "cevap": "Pozitif yükün küçük bir çekirdekte toplandığını gösterdi."
+    }
+   ],
+   "test": [
+    {
+     "s": "Atomda negatif yüklü parçacık hangisidir?",
+     "o": [
+      "Proton",
+      "Nötron",
+      "Elektron",
+      "Çekirdek"
+     ],
+     "d": 2,
+     "c": "Elektron."
+    },
+    {
+     "s": "Elementin kimliğini belirleyen hangisidir?",
+     "o": [
+      "Elektron sayısı",
+      "Nötron sayısı",
+      "Proton sayısı",
+      "Katman sayısı"
+     ],
+     "d": 2,
+     "c": "Atom numarası."
+    },
+    {
+     "s": "Üzümlü kek modelini kim ortaya koymuştur?",
+     "o": [
+      "Dalton",
+      "Thomson",
+      "Rutherford",
+      "Bohr"
+     ],
+     "d": 1,
+     "c": "Thomson."
+    },
+    {
+     "s": "Nötronlar yüksüzdür ve çekirdekte bulunur.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Atom modelleri hiç değişmemiştir.",
+     "dy": false,
+     "c": "Yeni kanıtlarla gelişmiştir."
+    },
+    {
+     "s": "Proton sayısı 11, nötron sayısı 12 olan nötr atomun elektron sayısı kaçtır?",
+     "d": [
+      "11"
+     ],
+     "c": "Proton = elektron.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Element, bileşik, molekül ve periyodik tablo",
+   "ciktilar": [
+    "FB.7.5.3 Farklı moleküllere ait model oluşturabilme",
+    "FB.7.5.4 Saf maddeleri element ve bileşik olarak sınıflandırabilme",
+    "FB.7.5.5 İlk 18 elementin isim ve sembolleri",
+    "FB.7.5.6 Grup ve periyotları karşılaştırabilme",
+    "FB.7.5.7 Bileşiklerin isim ve formülleri"
+   ],
+   "anlatim": [
+    {
+     "b": "Element ve bileşik",
+     "h": "<table class='t'><tr><th>Kavram</th><th>Tanım</th><th>Örnek</th></tr><tr><td>Element</td><td>Tek cins atomdan oluşan saf madde</td><td>Demir (Fe), oksijen (O₂), altın (Au)</td></tr><tr><td>Bileşik</td><td>Farklı cins atomların belirli oranlarda kimyasal olarak birleşmesiyle oluşan saf madde</td><td>Su (H₂O), karbon dioksit (CO₂), sofra tuzu (NaCl)</td></tr><tr><td>Molekül</td><td>İki ya da daha fazla atomun bağ yapmasıyla oluşan tanecik</td><td>O₂, H₂O, CO₂</td></tr></table><p>Bileşikler oluşturan elementlerin özelliklerini taşımaz: Hidrojen yanıcı, oksijen yakıcıdır ama su yangın söndürür.</p>"
+    },
+    {
+     "b": "İlk 18 element",
+     "h": "<table class='t'><tr><th>No</th><th>Ad</th><th>Sembol</th><th>No</th><th>Ad</th><th>Sembol</th></tr><tr><td>1</td><td>Hidrojen</td><td>H</td><td>10</td><td>Neon</td><td>Ne</td></tr><tr><td>2</td><td>Helyum</td><td>He</td><td>11</td><td>Sodyum</td><td>Na</td></tr><tr><td>3</td><td>Lityum</td><td>Li</td><td>12</td><td>Magnezyum</td><td>Mg</td></tr><tr><td>4</td><td>Berilyum</td><td>Be</td><td>13</td><td>Alüminyum</td><td>Al</td></tr><tr><td>5</td><td>Bor</td><td>B</td><td>14</td><td>Silisyum</td><td>Si</td></tr><tr><td>6</td><td>Karbon</td><td>C</td><td>15</td><td>Fosfor</td><td>P</td></tr><tr><td>7</td><td>Azot</td><td>N</td><td>16</td><td>Kükürt</td><td>S</td></tr><tr><td>8</td><td>Oksijen</td><td>O</td><td>17</td><td>Klor</td><td>Cl</td></tr><tr><td>9</td><td>Flor</td><td>F</td><td>18</td><td>Argon</td><td>Ar</td></tr></table><p>Sembolün ilk harfi büyük, ikinci harfi küçük yazılır (Co kobalt, CO karbon monoksit!).</p>"
+    },
+    {
+     "b": "Periyodik tablo ve formüller",
+     "h": "<p>Periyodik tabloda yatay sıralar <b>periyot</b> (7 tane), dikey sütunlar <b>grup</b>tur. Aynı gruptaki elementlerin kimyasal özellikleri benzerdir. Tabloda soldan sağa doğru: metaller, yarı metaller, ametaller; en sağda soy gazlar (He, Ne, Ar).</p><table class='t'><tr><th>Bileşik</th><th>Formül</th></tr><tr><td>Su</td><td>H₂O</td></tr><tr><td>Karbon dioksit</td><td>CO₂</td></tr><tr><td>Sofra tuzu (sodyum klorür)</td><td>NaCl</td></tr><tr><td>Amonyak</td><td>NH₃</td></tr><tr><td>Metan</td><td>CH₄</td></tr><tr><td>Hidroklorik asit</td><td>HCl</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "H₂O formülü ne anlatır?",
+     "adim": [
+      "H: hidrojen, alt indis 2 → 2 hidrojen atomu",
+      "O: oksijen, indis yok → 1 oksijen atomu"
+     ],
+     "cevap": "Bir su molekülünde 2 hidrojen ve 1 oksijen atomu vardır."
+    },
+    {
+     "s": "O₂ bir element mi, bileşik mi?",
+     "adim": [
+      "Yalnızca oksijen atomu içerir",
+      "Tek cins atom → element",
+      "İki atom bağlanmış → element molekülü"
+     ],
+     "cevap": "Element (element molekülü)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir bileşiktir?",
+     "o": [
+      "Demir",
+      "Oksijen gazı",
+      "Karbon dioksit",
+      "Altın"
+     ],
+     "d": 2,
+     "c": "C ve O farklı atomlar."
+    },
+    {
+     "s": "Sodyum elementinin sembolü hangisidir?",
+     "o": [
+      "S",
+      "So",
+      "Na",
+      "Sd"
+     ],
+     "d": 2,
+     "c": "Latince Natrium."
+    },
+    {
+     "s": "Periyodik tabloda dikey sütunlara ne ad verilir?",
+     "o": [
+      "Periyot",
+      "Grup",
+      "Katman",
+      "Sıra"
+     ],
+     "d": 1,
+     "c": "Grup."
+    },
+    {
+     "s": "Bileşikler oluştukları elementlerin özelliklerini taşır.",
+     "dy": false,
+     "c": "Yeni özellikler gösterir."
+    },
+    {
+     "s": "Kükürt elementinin sembolünü yazınız.",
+     "d": [
+      "S"
+     ],
+     "c": "Kükürt: S."
+    },
+    {
+     "s": "Amonyağın formülünü yazınız (sayıyı normal rakamla yazabilirsiniz).",
+     "d": [
+      "NH3",
+      "NH₃"
+     ],
+     "c": "NH₃."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Karışımlar, çözünme ve ayırma",
+   "ciktilar": [
+    "FB.7.5.8 Karışımları homojen ve heterojen olarak sınıflandırabilme",
+    "FB.7.5.9 Çözünme hızına etki eden faktörler",
+    "FB.7.5.10 Karışımları ayırmak için deney yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Karışımlar",
+     "h": "<p>Birden fazla maddenin <b>kimyasal özelliklerini kaybetmeden</b>, istenilen oranda bir araya gelmesiyle oluşan maddelere <b>karışım</b> denir.</p><table class='t'><tr><th>Tür</th><th>Özellik</th><th>Örnek</th></tr><tr><td>Homojen (çözelti)</td><td>Her yeri aynı özellikte; bileşenler ayırt edilemez</td><td>Şekerli su, tuzlu su, hava, alaşımlar (pirinç, çelik)</td></tr><tr><td>Heterojen</td><td>Bileşenler ayırt edilebilir; her yeri aynı değil</td><td>Zeytinyağı-su, kum-su, salata, ayran</td></tr></table><p>Çözeltide çok olan <b>çözücü</b>, az olan <b>çözünen</b>dir (şekerli suda su çözücü, şeker çözünen).</p>"
+    },
+    {
+     "b": "Çözünme hızı",
+     "h": "<p>Çözünme hızını <b>artıran</b> etkenler:</p><ul><li>Sıcaklığı artırmak (çay sıcakken şeker hızlı çözünür)</li><li>Karıştırmak</li><li>Çözünenin tanecik boyutunu küçültmek (toz şeker kesme şekerden hızlı çözünür)</li></ul>"
+    },
+    {
+     "b": "Karışımları ayırma",
+     "h": "<table class='t'><tr><th>Yöntem</th><th>Kullanıldığı karışım</th><th>Örnek</th></tr><tr><td>Süzme</td><td>Katı-sıvı (çözünmeyen)</td><td>Kum-su, çay demleme</td></tr><tr><td>Buharlaştırma</td><td>Katı-sıvı (çözünen)</td><td>Tuzlu sudan tuz eldesi</td></tr><tr><td>Damıtma</td><td>Sıvı-sıvı (kaynama noktası farklı)</td><td>Ham petrolün ayrılması, saf su eldesi</td></tr><tr><td>Mıknatısla ayırma</td><td>Manyetik maddeler</td><td>Demir tozu-kum</td></tr><tr><td>Yoğunluk farkı (ayırma hunisi)</td><td>Karışmayan sıvılar</td><td>Zeytinyağı-su</td></tr><tr><td>Eleme</td><td>Tanecik boyutu farklı katılar</td><td>Un-kepek, kum-çakıl</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Tuz, kum ve demir tozu karışımını nasıl ayırırsınız?",
+     "adim": [
+      "Mıknatısla demir tozu alınır",
+      "Kalan karışım suya konur; tuz çözünür",
+      "Süzme ile kum ayrılır",
+      "Süzüntü buharlaştırılarak tuz elde edilir"
+     ],
+     "cevap": "Mıknatıs → suda çözme → süzme → buharlaştırma"
+    },
+    {
+     "s": "Kesme şekeri sıcak çayda karıştırarak ve ezerek eritmek neden daha hızlıdır?",
+     "adim": [
+      "Sıcaklık artışı",
+      "Karıştırma",
+      "Tanecik boyutunun küçülmesi"
+     ],
+     "cevap": "Üç etken de çözünme hızını artırır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi homojen karışımdır?",
+     "o": [
+      "Zeytinyağı-su",
+      "Kum-su",
+      "Şekerli su",
+      "Salata"
+     ],
+     "d": 2,
+     "c": "Her yeri aynı."
+    },
+    {
+     "s": "Tuzlu sudan tuzu elde etmek için hangi yöntem kullanılır?",
+     "o": [
+      "Süzme",
+      "Buharlaştırma",
+      "Mıknatıs",
+      "Eleme"
+     ],
+     "d": 1,
+     "c": "Su buharlaşır, tuz kalır."
+    },
+    {
+     "s": "Hangisi çözünme hızını artırmaz?",
+     "o": [
+      "Karıştırmak",
+      "Isıtmak",
+      "Toz hâline getirmek",
+      "Soğutmak"
+     ],
+     "d": 3,
+     "c": "Soğutmak yavaşlatır."
+    },
+    {
+     "s": "Karışımı oluşturan maddeler kimyasal özelliklerini kaybetmez.",
+     "dy": true,
+     "c": "Fiziksel birleşmedir."
+    },
+    {
+     "s": "Zeytinyağı ve su homojen bir karışımdır.",
+     "dy": false,
+     "c": "Heterojendir; ayrı katmanlar oluşturur."
+    },
+    {
+     "s": "Kaynama noktaları farklı sıvıları ayırmak için kullanılan yöntem nedir?",
+     "d": [
+      "damıtma",
+      "damitma",
+      "ayrımsal damıtma"
+     ],
+     "c": "Damıtma."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir maddenin element mi, bileşik mi, karışım mı olduğunu nasıl anlarsınız? Hava, su ve altın için uygulayınız.",
+   "adim": [
+    "Tek cins atom → element: altın",
+    "Farklı atomlar belirli oranda kimyasal bağlı → bileşik: su (H₂O)",
+    "Maddeler oransız ve kimyasal bağsız → karışım: hava"
+   ],
+   "cevap": "Altın element, su bileşik, hava karışımdır."
+  },
+  {
+   "s": "Bir atomun 3 katmanı var ve 13 elektronu bulunuyor. Bu element hangisidir ve tablodaki yeri nedir?",
+   "adim": [
+    "13 elektron → nötr atomda 13 proton → atom numarası 13",
+    "13. element alüminyum (Al)",
+    "3 katman → 3. periyot"
+   ],
+   "cevap": "Alüminyum; 3. periyot"
+  }
+ ],
+ "test": [
+  {
+   "s": "Atomun kütlesinin büyük kısmı nerededir?",
+   "o": [
+    "Elektron katmanlarında",
+    "Çekirdekte",
+    "Atomun dışında",
+    "Eşit dağılmış"
+   ],
+   "d": 1,
+   "c": "Proton ve nötronlar."
+  },
+  {
+   "s": "Hangisi ilk 18 elementten biri değildir?",
+   "o": [
+    "Magnezyum",
+    "Fosfor",
+    "Demir",
+    "Argon"
+   ],
+   "d": 2,
+   "c": "Demir 26. elementtir."
+  },
+  {
+   "s": "CO₂ molekülünde kaç atom vardır?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "d": 2,
+   "c": "1 C + 2 O."
+  },
+  {
+   "s": "Un ile kepeği ayırmak için hangi yöntem kullanılır?",
+   "o": [
+    "Eleme",
+    "Damıtma",
+    "Buharlaştırma",
+    "Mıknatıs"
+   ],
+   "d": 0,
+   "c": "Tanecik boyutu farkı."
+  },
+  {
+   "s": "Soy gazlar periyodik tablonun en sağ sütunundadır.",
+   "dy": true,
+   "c": "He, Ne, Ar..."
+  },
+  {
+   "s": "Çelik bir alaşımdır ve homojen karışımdır.",
+   "dy": true,
+   "c": "Demir ve karbonun homojen karışımı."
+  },
+  {
+   "s": "Elektronların belirli enerji düzeylerinde bulunduğunu ileri süren bilim insanı kimdir?",
+   "o": [
+    "Dalton",
+    "Thomson",
+    "Bohr",
+    "Democritus"
+   ],
+   "d": 2,
+   "c": "Bohr modeli."
+  },
+  {
+   "s": "Hangisi saf maddedir?",
+   "o": [
+    "Hava",
+    "Deniz suyu",
+    "Su",
+    "Ayran"
+   ],
+   "d": 2,
+   "c": "Su bir bileşiktir, saf maddedir."
+  },
+  {
+   "s": "Klor elementinin sembolünü yazınız.",
+   "d": [
+    "Cl"
+   ],
+   "c": "Klor: Cl."
+  },
+  {
+   "s": "Periyodik tabloda kaç periyot vardır?",
+   "d": [
+    "7"
+   ],
+   "c": "7 yatay sıra.",
+   "num": true
+  }
+ ]
+}

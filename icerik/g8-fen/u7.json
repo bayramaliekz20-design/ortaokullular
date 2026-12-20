@@ -1,0 +1,92 @@
+{
+  "no": 7,
+  "ad": "Elektrik Yükleri ve Elektrik Enerjisi",
+  "saat": 18,
+  "ciktilar": ["F.8.7.1", "F.8.7.2", "F.8.7.3"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Elektriklenme ve elektrik yükleri",
+      "ciktilar": ["F.8.7.1.1 Elektriklenmeyi doğa olayları ve teknoloji örnekleriyle açıklar", "F.8.7.1.2 Elektrik yüklerini sınıflandırarak birbirlerine etkisini açıklar", "F.8.7.1.3 Elektriklenme çeşitlerini fark eder"],
+      "anlatim": [
+        {"b": "Yük türleri ve etkileşim", "h": "<p>Atomda <b>proton (+)</b>, <b>elektron (−)</b> ve yüksüz <b>nötron</b> bulunur. Elektriklenme sırasında yalnızca <b>elektronlar</b> yer değiştirir; protonlar çekirdekte sabittir.</p><ul><li><b>Nötr cisim:</b> Proton sayısı = elektron sayısı.</li><li><b>Negatif cisim:</b> Elektron fazlası var.</li><li><b>Pozitif cisim:</b> Elektron eksiği var.</li></ul><div class='box key'><b>Kural</b>Aynı cins yükler birbirini <b>iter</b>, zıt cins yükler birbirini <b>çeker</b>. Yüklü cisim, nötr cismi her zaman <b>çeker</b>.</div>"},
+        {"b": "Elektriklenme çeşitleri", "h": "<table class='t'><tr><th>Çeşit</th><th>Nasıl?</th><th>Sonuç</th></tr><tr><td>Sürtünme</td><td>İki nötr cisim birbirine sürtülür</td><td>Cisimler <b>zıt</b> ve eşit miktarda yüklenir</td></tr><tr><td>Dokunma</td><td>Yüklü cisim nötr cisme dokundurulur</td><td>İkisi <b>aynı</b> cins yükle yüklenir</td></tr><tr><td>Etki (tesir)</td><td>Yüklü cisim dokunmadan yaklaştırılır</td><td>Nötr cisimde yükler ayrışır; yakın uç zıt yükle yüklenir</td></tr></table><p>Örnekler: Saçı taranan tarağın kâğıt parçalarını çekmesi, kazağı çıkarırken çıtırdama, araba kapısında çarpılma, <b>şimşek ve yıldırım</b>. Fotokopi makinesi ve elektrostatik boyama elektriklenmeden yararlanır.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Cam çubuk ipek kumaşa sürtülünce cam pozitif yükleniyor. İpek kumaş hangi yükle yüklenir? Neden?", "adim": ["Sürtünmede cisimler zıt yükle yüklenir", "Camdan ipeğe elektron geçmiştir"], "cevap": "Negatif; cam elektron kaybetti, ipek elektron kazandı."}
+      ],
+      "test": [
+        {"s": "Elektriklenmede yer değiştiren tanecik hangisidir?", "o": ["Proton", "Nötron", "Elektron", "Çekirdek"], "d": 2, "c": "Yalnız elektron."},
+        {"s": "İki negatif yüklü cisim birbirini iter.", "dy": true, "c": "Aynı cins."},
+        {"s": "Sürtünme ile elektriklenen iki cisim için hangisi doğrudur?", "o": ["Aynı cins yüklenir", "Zıt cins ve eşit miktarda yüklenir", "İkisi de nötr kalır", "Yalnız biri yüklenir"], "d": 1, "c": "Elektron biri kaybeder, diğeri kazanır."},
+        {"s": "Elektron sayısı proton sayısından fazla olan cisim hangi yüklüdür?", "o": ["Pozitif", "Negatif", "Nötr", "Belirlenemez"], "d": 1, "c": "Elektron fazlası."},
+        {"s": "Pozitif yüklü bir cisim nötr bir cisme dokundurulursa nötr cisim hangi yükle yüklenir?", "o": ["Negatif", "Pozitif", "Nötr kalır", "Önce negatif sonra nötr"], "d": 1, "c": "Dokunmada aynı cins."},
+        {"s": "Yüklü bir cisim nötr bir cismi iter.", "dy": false, "c": "Her zaman çeker."},
+        {"s": "Şimşek ve yıldırım hangi olayın sonucudur?", "o": ["Elektriklenme", "Fotosentez", "Buharlaşma", "Mıknatıslanma"], "d": 0, "c": "Bulutlardaki yük birikimi."},
+        {"s": "Dokunmadan yalnızca yaklaştırılarak yapılan elektriklenme çeşidi hangisidir?", "o": ["Sürtünme", "Dokunma", "Etki", "Topraklama"], "d": 2, "c": "Tesirle elektriklenme."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Elektroskop ve topraklama",
+      "ciktilar": ["F.8.7.2.1 Cisimleri sahip oldukları elektrik yükleri bakımından sınıflandırır", "F.8.7.2.2 Topraklamayı açıklar"],
+      "anlatim": [
+        {"b": "Elektroskop", "h": "<p>Cisimlerin yüklü olup olmadığını ve yük cinsini anlamaya yarayan araçtır. Metal topuz, iletken çubuk ve ucundaki ince iki yapraktan oluşur.</p><div class='fig'><svg viewBox='0 0 160 160' width='160'><circle cx='80' cy='20' r='12' fill='#bbb' stroke='#333'/><line x1='80' y1='32' x2='80' y2='100' stroke='#333' stroke-width='3'/><rect x='35' y='60' width='90' height='95' fill='none' stroke='#36c' rx='10'/><line x1='80' y1='100' x2='62' y2='140' stroke='#c90' stroke-width='3'/><line x1='80' y1='100' x2='98' y2='140' stroke='#c90' stroke-width='3'/><text x='96' y='24' font-size='10'>topuz</text><text x='100' y='130' font-size='10'>yapraklar</text></svg></div><ul><li>Yapraklar <b>kapalıysa</b> elektroskop nötrdür.</li><li>Yapraklar <b>açıksa</b> elektroskop yüklüdür (yapraklar aynı yükle yüklenip birbirini iter).</li><li>Yüklü elektroskoba <b>aynı</b> cins yüklü cisim yaklaştırılırsa yapraklar daha çok açılır; <b>zıt</b> yüklü ya da nötr cisim yaklaştırılırsa yapraklar biraz kapanır.</li></ul>"},
+        {"b": "Topraklama", "h": "<p>Yüklü bir cismin fazla yükünün toprağa aktarılarak cismin <b>nötr</b> hâle getirilmesine <b>topraklama</b> denir. Dünya çok büyük olduğu için yükü alınca yüklenmiş sayılmaz.</p><ul><li><b>Paratoner (yıldırımsavar):</b> Binaya düşebilecek yıldırımı toprağa iletir.</li><li>Elektrikli ev aletlerinin <b>topraklı prizleri</b> çarpılmayı önler.</li><li>Akaryakıt tankerlerinin arkasındaki yere değen zincir, sürtünmeyle biriken yükü boşaltır.</li></ul>"}
+      ],
+      "ornekler": [
+        {"s": "Yaprakları açık negatif yüklü bir elektroskobun topuzuna parmakla dokunuluyor. Ne gözlenir?", "adim": ["İnsan vücudu yükü toprağa iletir: topraklama", "Fazla elektronlar toprağa akar", "Elektroskop nötr olur"], "cevap": "Yapraklar kapanır."}
+      ],
+      "test": [
+        {"s": "Elektroskobun yaprakları kapalıysa elektroskop hangi durumdadır?", "o": ["Pozitif yüklü", "Negatif yüklü", "Nötr", "Belirlenemez"], "d": 2, "c": "Yükü yok."},
+        {"s": "Paratonerin görevi hangisidir?", "o": ["Elektrik üretmek", "Yıldırımı toprağa iletmek", "Işık vermek", "Mıknatıslanmayı önlemek"], "d": 1, "c": "Topraklama."},
+        {"s": "Pozitif yüklü elektroskoba pozitif yüklü cisim yaklaştırılırsa yapraklar daha çok açılır.", "dy": true, "c": "Aynı cins: daha çok itme."},
+        {"s": "Yüklü bir cismin yükünü toprağa aktararak nötr hâle getirmeye ne denir?", "o": ["Topraklama", "Yalıtım", "Elektriklenme", "Kısa devre"], "d": 0, "c": "Tanım."},
+        {"s": "Akaryakıt tankerlerinin arkasında yere sürtünen zincir bulunmasının nedeni hangisidir?", "o": ["Süs", "Biriken yükü toprağa aktarmak", "Frenlemeye yardım", "Ses çıkarmak"], "d": 1, "c": "Kıvılcım riski."},
+        {"s": "Negatif yüklü elektroskoba nötr bir cisim yaklaştırıldığında yapraklar biraz kapanır.", "dy": true, "c": "Nötr cisim çeker, yükler topuza yönelir."},
+        {"s": "Elektrikli çamaşır makinesinin topraklı prize takılmasının amacı hangisidir?", "o": ["Daha az elektrik harcamak", "Çarpılmayı önlemek", "Daha hızlı çalışmak", "Sesini azaltmak"], "d": 1, "c": "Kaçak yük toprağa gider."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Elektrik enerjisinin dönüşümü ve santraller",
+      "ciktilar": ["F.8.7.3.1–2 Elektrik enerjisinin ısı, ışık ve hareket enerjisine dönüşümüne örnekler verir, model tasarlar", "F.8.7.3.3–4 Santrallerde elektrik üretimini açıklar, avantaj ve dezavantajları tartışır", "F.8.7.3.5–6 Elektriği bilinçli ve tasarruflu kullanmanın önemini tartışır"],
+      "anlatim": [
+        {"b": "Elektrik enerjisi neye dönüşür?", "h": "<table class='t'><tr><th>Dönüşüm</th><th>Örnekler</th></tr><tr><td>Isı enerjisine</td><td>Ütü, elektrikli ocak, saç kurutma makinesi, su ısıtıcısı</td></tr><tr><td>Işık enerjisine</td><td>Ampul, LED, ekran</td></tr><tr><td>Hareket enerjisine</td><td>Mikser, çamaşır makinesi, vantilatör, elektrikli araba</td></tr><tr><td>Ses enerjisine</td><td>Hoparlör, zil</td></tr></table><p>Bir cihaz birden fazla dönüşüm yapabilir: saç kurutma makinesi ısı ve hareket (fan) enerjisi üretir.</p>"},
+        {"b": "Santraller", "h": "<p>Santrallerin çoğunda bir enerji kaynağı <b>türbini</b> döndürür; türbine bağlı <b>jeneratör (üreteç)</b> hareket enerjisini elektrik enerjisine dönüştürür.</p><table class='t'><tr><th>Santral</th><th>Kaynak</th><th>Not</th></tr><tr><td>Hidroelektrik</td><td>Akan su</td><td>Yenilenebilir; baraj ekosistemi değiştirir</td></tr><tr><td>Rüzgâr</td><td>Rüzgâr</td><td>Temiz; rüzgârın sürekliliğine bağlı</td></tr><tr><td>Güneş</td><td>Güneş ışığı (güneş paneli)</td><td>Temiz; geniş alan, gece üretim yok</td></tr><tr><td>Jeotermal</td><td>Yer altı sıcak suyu</td><td>Yenilenebilir; belli bölgelerde</td></tr><tr><td>Termik</td><td>Kömür, doğal gaz</td><td>Kesintisiz; hava kirliliği ve sera gazı</td></tr><tr><td>Nükleer</td><td>Uranyum</td><td>Çok enerji; radyoaktif atık riski</td></tr></table>"},
+        {"b": "Tasarruf ve güvenlik", "h": "<p>Enerji verimlilik etiketinde <b>A sınıfı</b> cihazlar daha az enerji harcar. Ekonomik ampul kullanmak, cihazları bekleme konumunda bırakmamak, buzdolabı kapağını açık tutmamak tasarruf sağlar. Ödenen elektrik bedeli: <b>Enerji (kWh) = Güç (kW) × Süre (h)</b>.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Gücü 2 kW olan bir ütü günde 30 dakika çalıştırılıyor. 30 günde kaç kWh enerji harcanır?", "adim": ["Günlük: 2 · 0,5 = 1 kWh", "30 gün: 30 · 1"], "cevap": "30 kWh"},
+        {"s": "Rüzgâr santralinde gerçekleşen enerji dönüşümünü sırayla yazınız.", "adim": ["Rüzgârın hareket enerjisi pervaneyi döndürür", "Türbin ve jeneratör hareket enerjisini elektriğe çevirir"], "cevap": "Hareket (rüzgâr) → hareket (türbin) → elektrik"}
+      ],
+      "test": [
+        {"s": "Hangisinde elektrik enerjisi temel olarak ısı enerjisine dönüşür?", "o": ["Vantilatör", "Su ısıtıcısı", "Hoparlör", "Mikser"], "d": 1, "c": "Isıtıcı."},
+        {"s": "Santrallerde hareket enerjisini elektrik enerjisine dönüştüren düzenek hangisidir?", "o": ["Jeneratör", "Ampul", "Pil", "Transformatör"], "d": 0, "c": "Üreteç."},
+        {"s": "Termik santraller yenilenebilir enerji kaynağı kullanır.", "dy": false, "c": "Kömür, doğal gaz fosildir."},
+        {"s": "Hangisi yenilenebilir enerji kaynağı değildir?", "o": ["Rüzgâr", "Güneş", "Kömür", "Jeotermal"], "d": 2, "c": "Fosil."},
+        {"s": "Gücü 0,1 kW olan bir televizyon 5 saat çalışırsa kaç kWh enerji harcar?", "d": ["0,5", "0.5"], "c": "0,1 · 5."},
+        {"s": "Enerji etiketinde A sınıfı cihazlar daha az enerji harcar.", "dy": true, "c": "Verimli."},
+        {"s": "Mikserde elektrik enerjisi en çok hangi enerjiye dönüşür?", "o": ["Işık", "Hareket", "Kimyasal", "Ses"], "d": 1, "c": "Motor."},
+        {"s": "Nükleer santrallerin en önemli dezavantajı hangisidir?", "o": ["Az enerji üretmesi", "Radyoaktif atık", "Rüzgâra bağlı olması", "Gece çalışamaması"], "d": 1, "c": "Atık ve kaza riski."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "K, L ve M cisimleri ile yapılan deneyde K ile L birbirini itiyor, L ile M birbirini çekiyor. K pozitif yüklü ise L ve M'nin yükleri hakkında ne söylenebilir?", "adim": ["K ile L itiyor: aynı cins → L pozitif", "L ile M çekiyor: M negatif ya da nötr olabilir"], "cevap": "L pozitif; M negatif ya da nötr."},
+    {"s": "Gücü 1,5 kW olan klima günde 4 saat çalışıyor. 1 kWh'ın fiyatı 3 TL ise 30 günlük maliyet kaç TL'dir?", "adim": ["Günlük: 1,5 · 4 = 6 kWh", "30 gün: 180 kWh", "180 · 3"], "cevap": "540 TL"},
+    {"s": "Bir bölgede sürekli rüzgâr esiyor, güneşlenme süresi uzun ve akarsu yok. Bu bölge için hangi santraller uygundur? Gerekçelendiriniz.", "adim": ["Akarsu yok: hidroelektrik uygun değil", "Rüzgâr ve güneş bol"], "cevap": "Rüzgâr ve güneş santralleri; temiz ve yenilenebilirdir."}
+  ],
+  "test": [
+    {"s": "Nötr bir cisim elektron kazanırsa hangi yükle yüklenir?", "o": ["Pozitif", "Negatif", "Nötr kalır", "Önce pozitif"], "d": 1, "c": "Elektron fazlası."},
+    {"s": "Hangisinde elektriklenmeden yararlanılmaz?", "o": ["Fotokopi makinesi", "Elektrostatik boyama", "Hidroelektrik santrali", "Toz filtreleri"], "d": 2, "c": "Su ile elektrik üretimi."},
+    {"s": "Topraklanan cisim nötr hâle gelir.", "dy": true, "c": "Fazla yük toprağa gider."},
+    {"s": "Negatif yüklü bir çubuk nötr elektroskobun topuzuna dokundurulursa yapraklar ne olur?", "o": ["Açılır, negatif yüklenir", "Kapalı kalır", "Açılır, pozitif yüklenir", "Kopar"], "d": 0, "c": "Dokunmada aynı cins."},
+    {"s": "Hangisi güneş enerjisi santrallerinin dezavantajıdır?", "o": ["Sera gazı salması", "Gece üretim yapamaması", "Radyoaktif atık", "Yakıt maliyeti"], "d": 1, "c": "Işığa bağlı."},
+    {"s": "2 kW gücündeki fırın 3 saat çalışırsa kaç kWh enerji harcar?", "d": ["6"], "num": true, "c": "2 · 3."},
+    {"s": "Bekleme konumundaki (stand-by) cihazlar hiç enerji harcamaz.", "dy": false, "c": "Az da olsa harcar."},
+    {"s": "Bir balon saça sürtüldükten sonra duvara yapışıyor. Bunun nedeni hangisidir?", "o": ["Yüklü balonun nötr duvarı çekmesi", "Duvarın balonu itmesi", "Yer çekimi", "Hava basıncı"], "d": 0, "c": "Yüklü cisim nötr cismi çeker."},
+    {"s": "Hidroelektrik santralinde enerji dönüşümü hangisidir?", "o": ["Kimyasal → elektrik", "Suyun hareket (potansiyel) enerjisi → elektrik", "Işık → elektrik", "Nükleer → elektrik"], "d": 1, "c": "Akan su türbini döndürür."},
+    {"s": "Yüklü elektroskoba yaklaştırılan cisim yaprakları daha çok açtıysa bu cisim için ne söylenir?", "o": ["Elektroskopla aynı cins yüklüdür", "Zıt yüklüdür", "Nötrdür", "Metaldir"], "d": 0, "c": "Aynı cins yük itmeyi artırır."}
+  ]
+}

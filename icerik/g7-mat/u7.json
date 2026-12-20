@@ -1,0 +1,299 @@
+{
+ "no": 7,
+ "ad": "Veriden Olasılığa",
+ "saat": 8,
+ "ciktilar": [
+  "MAT.7.7.1",
+  "MAT.7.7.2",
+  "MAT.7.7.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Olay, tümleyen ve eş olasılık",
+   "ciktilar": [
+    "MAT.7.7.1 Bir olayın ve tümleyeninin olasılığına ilişkin akıl yürütebilme",
+    "MAT.7.7.2 Aynı deneye ait olayların eşit olasılıklı olma durumlarını değerlendirebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Olasılık hesabı",
+     "h": "<p>Tüm çıktıların gerçekleşme şansı eşitse:</p><p style='text-align:center'><b>P(A) = istenen çıktı sayısı ÷ tüm çıktı sayısı</b></p><p>Zar atıldığında asal sayı gelmesi: {2, 3, 5} → P = {{3/6}} = {{1/2}}.</p>"
+    },
+    {
+     "b": "Tümleyen",
+     "h": "<p>A olayının <b>gerçekleşmemesi</b> durumuna A'nın <b>tümleyeni</b> denir (A').</p><p style='text-align:center'><b>P(A) + P(A') = 1</b></p><p>Yağmur yağma olasılığı 0,3 ise yağmama olasılığı 0,7'dir.</p>"
+    },
+    {
+     "b": "Eş olasılıklı olaylar",
+     "h": "<p>Olasılıkları eşit olan olaylara <b>eş olasılıklı</b> denir. Para atışında yazı ve tura eş olasılıklıdır. Torbada 3 kırmızı, 5 mavi top varsa kırmızı ve mavi çekme eş olasılıklı <b>değildir</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Torbada 4 kırmızı, 6 mavi, 2 yeşil top var. Rastgele çekilen topun mavi olmaması olasılığı kaçtır?",
+     "adim": [
+      "Toplam: 12",
+      "P(mavi) = {{6/12}} = {{1/2}}",
+      "P(mavi değil) = 1 − {{1/2}}"
+     ],
+     "cevap": "{{1/2}}"
+    },
+    {
+     "s": "1'den 20'ye kadar numaralanmış kartlardan rastgele biri çekiliyor. 3'ün katı gelme olasılığı kaçtır?",
+     "adim": [
+      "3'ün katları: 3, 6, 9, 12, 15, 18 → 6 tane",
+      "P = {{6/20}}"
+     ],
+     "cevap": "{{3/10}}"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir zar atıldığında 4'ten büyük gelme olasılığı kaçtır?",
+     "o": [
+      "{{1/6}}",
+      "{{1/3}}",
+      "{{1/2}}",
+      "{{2/3}}"
+     ],
+     "d": 1,
+     "c": "{5, 6} → {{2/6}}."
+    },
+    {
+     "s": "Bir olayın olasılığı {{2/7}} ise tümleyeninin olasılığı kaçtır?",
+     "o": [
+      "{{2/7}}",
+      "{{5/7}}",
+      "{{7/2}}",
+      "1"
+     ],
+     "d": 1,
+     "c": "1 − {{2/7}}."
+    },
+    {
+     "s": "Para atıldığında yazı ve tura gelme olayları eş olasılıklıdır.",
+     "dy": true,
+     "c": "Her biri {{1/2}}."
+    },
+    {
+     "s": "3 kırmızı ve 7 beyaz top bulunan torbada kırmızı ve beyaz çekme eş olasılıklıdır.",
+     "dy": false,
+     "c": "{{3/10}} ≠ {{7/10}}."
+    },
+    {
+     "s": "Harfleri ayrı kartlara yazılmış MATEMATİK kelimesinden rastgele bir kart çekiliyor. A harfi gelme olasılığı kaçtır? (kesir)",
+     "d": [
+      "2/9",
+      "{{2/9}}"
+     ],
+     "c": "9 harf, 2 tane A."
+    },
+    {
+     "s": "Yağmur yağma olasılığı %35 ise yağmama olasılığı yüzde kaçtır?",
+     "d": [
+      "65"
+     ],
+     "c": "100 − 35.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ayrık olan ve olmayan olaylar",
+   "ciktilar": [
+    "MAT.7.7.3 Olayları ayrık olma ve ayrık olmama durumlarına göre sınıflandırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Ayrık olaylar",
+     "h": "<p>Aynı anda gerçekleşemeyen olaylara <b>ayrık olaylar</b> denir.</p><ul><li>Zarda \"çift gelmesi\" ve \"tek gelmesi\" → ayrık (ortak çıktı yok).</li><li>Zarda \"çift gelmesi\" ve \"asal gelmesi\" → ayrık <b>değil</b> (2 ortak).</li></ul><p>Bir olay ile tümleyeni her zaman ayrıktır.</p>"
+    },
+    {
+     "b": "Ayrık olaylarda olasılık",
+     "h": "<p>A ve B ayrık ise: <b>P(A veya B) = P(A) + P(B)</b>.</p><p>Zarda 1 veya 6 gelmesi: {{1/6}} + {{1/6}} = {{1/3}}.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir zar atılıyor. A: 3'ten küçük gelmesi, B: 5 gelmesi. A ve B ayrık mıdır? P(A veya B) kaçtır?",
+     "adim": [
+      "A = {1, 2}, B = {5}",
+      "Ortak çıktı yok → ayrık",
+      "P = {{2/6}} + {{1/6}} = {{3/6}}"
+     ],
+     "cevap": "Ayrıktır; {{1/2}}"
+    },
+    {
+     "s": "1-10 kartlarından biri çekiliyor. A: çift sayı, B: 5'ten büyük sayı. Ayrık mıdır?",
+     "adim": [
+      "A = {2, 4, 6, 8, 10}",
+      "B = {6, 7, 8, 9, 10}",
+      "Ortak: 6, 8, 10"
+     ],
+     "cevap": "Ayrık değildir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Zar atma deneyinde hangi olaylar ayrıktır?",
+     "o": [
+      "Çift gelmesi ve 4 gelmesi",
+      "3'ten büyük gelmesi ve 2 gelmesi",
+      "Asal gelmesi ve tek gelmesi",
+      "6 gelmesi ve çift gelmesi"
+     ],
+     "d": 1,
+     "c": "{4, 5, 6} ve {2} ortak değil."
+    },
+    {
+     "s": "Bir olay ile tümleyeni ayrık olaylardır.",
+     "dy": true,
+     "c": "Aynı anda gerçekleşemezler."
+    },
+    {
+     "s": "Zarda 'asal gelmesi' ile 'çift gelmesi' ayrık olaylardır.",
+     "dy": false,
+     "c": "2 her ikisinde de var."
+    },
+    {
+     "s": "Torbada 5 kırmızı, 3 sarı, 2 yeşil top var. Kırmızı veya yeşil çekme olasılığı kaçtır?",
+     "o": [
+      "{{1/2}}",
+      "{{3/5}}",
+      "{{7/10}}",
+      "{{1/5}}"
+     ],
+     "d": 2,
+     "c": "{{5/10}} + {{2/10}}."
+    },
+    {
+     "s": "Ayrık A ve B olayları için P(A) = 0,2 ve P(B) = 0,45 ise P(A veya B) kaçtır?",
+     "d": [
+      "0,65"
+     ],
+     "c": "0,2 + 0,45.",
+     "num": true
+    },
+    {
+     "s": "Zarda 1 veya 2 veya 3 gelmesi olasılığı ondalık olarak kaçtır?",
+     "d": [
+      "0,5"
+     ],
+     "c": "{{3/6}}.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir çarkıfelek 8 eş dilimden oluşuyor: 3 kırmızı, 2 mavi, 2 sarı, 1 yeşil. Kırmızı gelmeme olasılığı ve mavi veya sarı gelme olasılığı kaçtır?",
+   "adim": [
+    "P(kırmızı) = {{3/8}}; değil: {{5/8}}",
+    "Mavi ve sarı ayrık: {{2/8}} + {{2/8}} = {{4/8}}"
+   ],
+   "cevap": "{{5/8}}; {{1/2}}"
+  },
+  {
+   "s": "Hangi torbada kırmızı çekme olasılığı daha fazladır? A: 3 kırmızı 5 mavi, B: 4 kırmızı 8 mavi",
+   "adim": [
+    "A: {{3/8}} = 0,375",
+    "B: {{4/12}} ≈ 0,333"
+   ],
+   "cevap": "A torbası"
+  }
+ ],
+ "test": [
+  {
+   "s": "Bir sınıfta 12 kız, 18 erkek öğrenci var. Rastgele seçilen öğrencinin kız olma olasılığı kaçtır?",
+   "o": [
+    "{{2/5}}",
+    "{{3/5}}",
+    "{{2/3}}",
+    "{{12/18}}"
+   ],
+   "d": 0,
+   "c": "{{12/30}}."
+  },
+  {
+   "s": "Hangi olay imkânsızdır?",
+   "o": [
+    "Zarda 6 gelmesi",
+    "Zarda 0 gelmesi",
+    "Parada yazı gelmesi",
+    "Zarda tek gelmesi"
+   ],
+   "d": 1,
+   "c": "Zarda 0 yoktur."
+  },
+  {
+   "s": "P(A) = 0,45 ise P(A') kaçtır?",
+   "o": [
+    "0,45",
+    "0,55",
+    "0,65",
+    "1,45"
+   ],
+   "d": 1,
+   "c": "1 − 0,45."
+  },
+  {
+   "s": "Olasılığı 1 olan olay kesin olaydır.",
+   "dy": true,
+   "c": "Her zaman gerçekleşir."
+  },
+  {
+   "s": "Ayrık olmayan iki olay aynı anda gerçekleşebilir.",
+   "dy": true,
+   "c": "Ortak çıktıları vardır."
+  },
+  {
+   "s": "Haftanın günlerinden biri rastgele seçiliyor. 'P' harfiyle başlama olasılığı kaçtır?",
+   "o": [
+    "{{1/7}}",
+    "{{2/7}}",
+    "{{3/7}}",
+    "{{4/7}}"
+   ],
+   "d": 2,
+   "c": "Pazartesi, Perşembe ve Pazar → {{3/7}}."
+  },
+  {
+   "s": "Bir zar atılıyor. A: 2'den büyük, B: 5'ten küçük. Hangisi doğrudur?",
+   "o": [
+    "A ve B ayrıktır",
+    "A ve B ayrık değildir",
+    "A imkânsızdır",
+    "B kesindir"
+   ],
+   "d": 1,
+   "c": "3 ve 4 ortaktır."
+  },
+  {
+   "s": "İki tane 1 TL, üç tane 50 kuruşluk madeni para bulunan kumbaradan bir para düşüyor. 1 TL olma olasılığı kaçtır? (kesir)",
+   "d": [
+    "2/5",
+    "{{2/5}}"
+   ],
+   "c": "{{2/5}}."
+  },
+  {
+   "s": "Bir torbada 6 mavi ve bir miktar kırmızı top vardır. Mavi çekme olasılığı {{1/3}} ise kaç kırmızı top vardır?",
+   "d": [
+    "12"
+   ],
+   "c": "Toplam 18 top.",
+   "num": true
+  },
+  {
+   "s": "1'den 50'ye kadar sayılardan biri seçiliyor. 10'un katı olma olasılığı ondalık olarak kaçtır?",
+   "d": [
+    "0,1"
+   ],
+   "c": "5 ÷ 50.",
+   "num": true
+  }
+ ]
+}

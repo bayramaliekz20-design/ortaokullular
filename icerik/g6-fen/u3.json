@@ -1,0 +1,407 @@
+{
+ "no": 3,
+ "ad": "Canlılarda Sistemler",
+ "saat": 24,
+ "ciktilar": [
+  "FB.6.3.1",
+  "FB.6.3.2",
+  "FB.6.3.3",
+  "FB.6.3.4",
+  "FB.6.3.5",
+  "FB.6.3.6",
+  "FB.6.3.7",
+  "FB.6.3.8",
+  "FB.6.3.9"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Üreme: eşeyli ve eşeysiz üreme; bitki ve hayvanlarda üreme",
+   "ciktilar": [
+    "FB.6.3.1 Eşeyli ve eşeysiz üremeyi karşılaştırabilme",
+    "FB.6.3.2 Bitkilerde üreme, büyüme ve gelişme",
+    "FB.6.3.3 Tohumun çimlenmesine etki eden faktörler",
+    "FB.6.3.4 Hayvanlarda üreme, büyüme ve gelişme"
+   ],
+   "anlatim": [
+    {
+     "b": "Eşeyli ve eşeysiz üreme",
+     "h": "<table class='t'><tr><th>Özellik</th><th>Eşeyli üreme</th><th>Eşeysiz üreme</th></tr><tr><td>Üreme hücresi</td><td>Dişi ve erkek üreme hücreleri birleşir (döllenme)</td><td>Üreme hücresi gerekmez, tek ata</td></tr><tr><td>Yavrular</td><td>Atalarından ve birbirinden farklı</td><td>Atasıyla aynı özellikte</td></tr><tr><td>Örnek</td><td>İnsan, kuş, çiçekli bitkiler</td><td>Bakteri (bölünme), maya (tomurcuklanma), çilek (vegetatif), deniz yıldızı (rejenerasyon)</td></tr></table>"
+    },
+    {
+     "b": "Bitkilerde üreme",
+     "h": "<p>Çiçek, çiçekli bitkilerin <b>eşeyli üreme organıdır</b>. Erkek organ: <b>başçık</b> (polen üretir). Dişi organ: <b>pistil</b> (yumurtalık içerir).</p><p><b>Tozlaşma</b>: Polenin dişi organa taşınması (rüzgâr, böcek, su). <b>Döllenme</b> → <b>tohum</b>; yumurtalık gelişerek <b>meyve</b> olur.</p><p><b>Çimlenme</b> için: <b>su, uygun sıcaklık, oksijen</b> gerekir. Işık ve toprak çimlenme için zorunlu değildir (ıslak pamukta da çimlenir).</p>"
+    },
+    {
+     "b": "Hayvanlarda büyüme ve gelişme",
+     "h": "<p>Bazı hayvanlar yumurtadan çıktıktan sonra ergine benzemez ve <b>başkalaşım (metamorfoz)</b> geçirir:</p><ul><li><b>Tam başkalaşım</b>: yumurta → larva (tırtıl) → pupa (koza) → ergin (kelebek)</li><li><b>Yarım başkalaşım</b>: yumurta → nimf → ergin (çekirge)</li><li>Kurbağa: yumurta → iribaş → kurbağa</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Çilek bitkisinin yan dallarının toprağa değerek yeni bitki oluşturması hangi üreme türüdür?",
+     "adim": [
+      "Üreme hücresi kullanılmıyor",
+      "Yeni bitki atasının aynısı"
+     ],
+     "cevap": "Eşeysiz üreme (vejetatif üreme)"
+    },
+    {
+     "s": "Bir öğrenci iki fasulyeyi ıslak pamukta, birini kuru pamukta bekletiyor. Hangi değişken test ediliyor?",
+     "adim": [
+      "Tek farklılık su",
+      "Çimlenme gözleniyor"
+     ],
+     "cevap": "Suyun çimlenmeye etkisi"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi eşeysiz üreme örneğidir?",
+     "o": [
+      "İnsanın çoğalması",
+      "Bakterinin bölünmesi",
+      "Tavuğun yumurtlaması",
+      "Çiçekli bitkinin tohumla çoğalması"
+     ],
+     "d": 1,
+     "c": "Tek ata, üreme hücresi yok."
+    },
+    {
+     "s": "Çiçekte polen üreten kısım hangisidir?",
+     "o": [
+      "Pistil",
+      "Başçık",
+      "Taç yaprak",
+      "Çanak yaprak"
+     ],
+     "d": 1,
+     "c": "Erkek organ."
+    },
+    {
+     "s": "Tohumun çimlenmesi için hangisi zorunlu değildir?",
+     "o": [
+      "Su",
+      "Uygun sıcaklık",
+      "Oksijen",
+      "Toprak"
+     ],
+     "d": 3,
+     "c": "Islak pamukta da çimlenir."
+    },
+    {
+     "s": "Kelebek tam başkalaşım geçirir.",
+     "dy": true,
+     "c": "Yumurta-larva-pupa-ergin."
+    },
+    {
+     "s": "Eşeysiz üremede oluşan yavrular atasından farklı özellikler taşır.",
+     "dy": false,
+     "c": "Atasının aynısıdır."
+    },
+    {
+     "s": "Polenlerin dişi organa taşınmasına ne ad verilir?",
+     "d": [
+      "tozlaşma"
+     ],
+     "c": "Tozlaşma."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İnsanda üreme ve ergenlik",
+   "ciktilar": [
+    "FB.6.3.5 İnsanda üremeyi sağlayan yapı ve organlar",
+    "FB.6.3.8 Çocukluktan ergenliğe geçişte oluşan değişimleri genelleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Üreme sistemi",
+     "h": "<p>İnsanda üreme <b>eşeylidir</b>. Erkek üreme hücresi <b>sperm</b>, dişi üreme hücresi <b>yumurta</b>dır; bunların birleşmesine <b>döllenme</b> denir. Döllenmiş yumurta (<b>zigot</b>) gelişerek bebeği oluşturur.</p><p>Üreme sisteminin görevi neslin devamını sağlamaktır. Üreme organlarının olgunlaşması <b>ergenlik</b> döneminde gerçekleşir.</p>"
+    },
+    {
+     "b": "Ergenlik",
+     "h": "<p><b>Ergenlik</b>, çocukluktan yetişkinliğe geçiş dönemidir. Kızlarda genellikle erkeklerden biraz daha erken başlar.</p><table class='t'><tr><th>Bedensel değişimler</th><th>Ruhsal-duygusal değişimler</th></tr><tr><td>Boy ve kilonun hızla artması</td><td>Duygu durumunun sık değişmesi</td></tr><tr><td>Ses tonunun değişmesi</td><td>Bağımsız olma isteği</td></tr><tr><td>Terlemenin ve sivilcelerin artması</td><td>Arkadaş grubunun önem kazanması</td></tr><tr><td>Vücut şeklinin değişmesi</td><td>Dış görünüşe ilgi</td></tr></table><p>Bu değişimler <b>normaldir</b>; hormonlar tarafından düzenlenir. Dengeli beslenme, uyku, kişisel temizlik ve güvenilir yetişkinlerle konuşmak önemlidir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Döllenme nedir?",
+     "adim": [
+      "Erkek üreme hücresi: sperm",
+      "Dişi üreme hücresi: yumurta",
+      "İkisinin birleşmesi"
+     ],
+     "cevap": "Sperm ile yumurtanın birleşmesidir; zigot oluşur."
+    },
+    {
+     "s": "Ergenlik döneminde terlemenin artmasına karşı ne yapılmalıdır?",
+     "adim": [
+      "Terleme ve koku artar",
+      "Kişisel temizlik önem kazanır"
+     ],
+     "cevap": "Düzenli banyo yapmak, temiz giysiler giymek."
+    }
+   ],
+   "test": [
+    {
+     "s": "Döllenmiş yumurtaya ne ad verilir?",
+     "o": [
+      "Sperm",
+      "Zigot",
+      "Polen",
+      "Larva"
+     ],
+     "d": 1,
+     "c": "Zigot."
+    },
+    {
+     "s": "Hangisi ergenlikteki ruhsal değişimlerden biridir?",
+     "o": [
+      "Boyun uzaması",
+      "Sesin kalınlaşması",
+      "Bağımsız olma isteği",
+      "Sivilce"
+     ],
+     "d": 2,
+     "c": "Duygusal-ruhsal değişim."
+    },
+    {
+     "s": "Ergenlikteki değişimler hormonlar tarafından düzenlenir.",
+     "dy": true,
+     "c": "İç salgı bezleri."
+    },
+    {
+     "s": "Ergenlik herkeste tam olarak aynı yaşta başlar.",
+     "dy": false,
+     "c": "Kişiden kişiye değişir."
+    },
+    {
+     "s": "Üreme sisteminin temel görevi nedir?",
+     "o": [
+      "Besinleri sindirmek",
+      "Neslin devamını sağlamak",
+      "Kanı pompalamak",
+      "Oksijen almak"
+     ],
+     "d": 1,
+     "c": "Neslin devamı."
+    },
+    {
+     "s": "Çocukluktan yetişkinliğe geçiş dönemine ne ad verilir?",
+     "d": [
+      "ergenlik"
+     ],
+     "c": "Ergenlik."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Denetleyici ve düzenleyici sistemler",
+   "ciktilar": [
+    "FB.6.3.6 Sinir sisteminin görevlerini model üzerinde gözlemleyebilme",
+    "FB.6.3.7 İç salgı bezlerinin önemini yapılandırabilme",
+    "FB.6.3.9 Bu sistemlerin sağlığı için yapılması gerekenler"
+   ],
+   "anlatim": [
+    {
+     "b": "Sinir sistemi",
+     "h": "<table class='t'><tr><th>Bölüm</th><th>Yapı</th><th>Görev</th></tr><tr><td>Merkezi sinir sistemi</td><td>Beyin</td><td>Düşünme, öğrenme, hafıza, istemli hareketler</td></tr><tr><td></td><td>Beyincik</td><td>Denge ve hareketlerin uyumu</td></tr><tr><td></td><td>Omurilik soğanı</td><td>Kalp atışı, solunum gibi istemsiz olaylar</td></tr><tr><td></td><td>Omurilik</td><td>Beyinle vücut arasında iletişim; refleksler</td></tr><tr><td>Çevresel sinir sistemi</td><td>Sinirler</td><td>Duyu organlarından bilgi taşır, kaslara emir iletir</td></tr></table><p><b>Refleks</b>: Düşünmeden, çok hızlı verilen tepki (sıcak sobaya değince elin çekilmesi). Refleksin merkezi <b>omurilik</b>tir.</p>"
+    },
+    {
+     "b": "Endokrin (iç salgı) sistemi",
+     "h": "<table class='t'><tr><th>Bez</th><th>Görevi</th></tr><tr><td>Hipofiz</td><td>Büyüme hormonu; diğer bezleri yönetir (\"orkestra şefi\")</td></tr><tr><td>Tiroit</td><td>Metabolizma hızını ayarlar (iyot gerekir)</td></tr><tr><td>Pankreas</td><td>İnsülin ile kan şekerini düzenler</td></tr><tr><td>Böbrek üstü bezi</td><td>Heyecan ve stres anında adrenalin</td></tr><tr><td>Üreme bezleri</td><td>Ergenlik değişimleri</td></tr></table><p>Bezler salgıladıkları <b>hormonları</b> doğrudan kana verir.</p>"
+    },
+    {
+     "b": "Sağlık",
+     "h": "<ul><li>Yeterli uyku, dengeli beslenme (iyotlu tuz)</li><li>Başı koruyan kask ve emniyet kemeri</li><li>Bağımlılık yapan maddelerden uzak durmak</li><li>Stresle başa çıkma, spor</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Elimizi sıcak çaydanlığa değdirince düşünmeden hemen çekeriz. Bu tepkinin adı ve merkezi nedir?",
+     "adim": [
+      "Düşünmeden ani tepki → refleks",
+      "Merkez: omurilik"
+     ],
+     "cevap": "Refleks; merkezi omurilik"
+    },
+    {
+     "s": "Kan şekeri yükseldiğinde hangi bez ve hormon devreye girer?",
+     "adim": [
+      "Kan şekerini düzenleyen bez pankreastır",
+      "Kan şekerini düşüren hormon insülin"
+     ],
+     "cevap": "Pankreas, insülin"
+    }
+   ],
+   "test": [
+    {
+     "s": "Vücudun dengesini sağlayan yapı hangisidir?",
+     "o": [
+      "Beyin",
+      "Beyincik",
+      "Omurilik soğanı",
+      "Omurilik"
+     ],
+     "d": 1,
+     "c": "Beyincik."
+    },
+    {
+     "s": "Kalp atışını ve solunumu düzenleyen yapı hangisidir?",
+     "o": [
+      "Beyincik",
+      "Omurilik soğanı",
+      "Tiroit",
+      "Hipofiz"
+     ],
+     "d": 1,
+     "c": "İstemsiz olaylar."
+    },
+    {
+     "s": "Büyüme hormonunu salgılayan bez hangisidir?",
+     "o": [
+      "Pankreas",
+      "Tiroit",
+      "Hipofiz",
+      "Böbrek üstü"
+     ],
+     "d": 2,
+     "c": "Hipofiz."
+    },
+    {
+     "s": "Tiroit bezinin düzenli çalışması için iyot gereklidir.",
+     "dy": true,
+     "c": "İyotlu tuz kullanılmalı."
+    },
+    {
+     "s": "Refleksler beyin tarafından düşünülerek verilir.",
+     "dy": false,
+     "c": "Merkezi omuriliktir; düşünmeden olur."
+    },
+    {
+     "s": "Heyecan anında salgılanan hormon nedir?",
+     "d": [
+      "adrenalin"
+     ],
+     "c": "Böbrek üstü bezinden adrenalin."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Kurbağanın yaşam döngüsünü yazınız ve başkalaşım geçirip geçirmediğini belirtiniz.",
+   "adim": [
+    "Yumurta → iribaş (suda, solungaçlı)",
+    "İribaş → genç kurbağa",
+    "Ergin kurbağa"
+   ],
+   "cevap": "Yumurta → iribaş → kurbağa; başkalaşım geçirir."
+  },
+  {
+   "s": "Bir öğrenci sınavdan önce kalbinin hızlı attığını fark ediyor. Hangi sistemler ve hormon etkilidir?",
+   "adim": [
+    "Heyecan → böbrek üstü bezi",
+    "Adrenalin kalp atışını hızlandırır",
+    "Sinir sistemi ve endokrin sistem birlikte çalışır"
+   ],
+   "cevap": "Endokrin sistem (adrenalin) ve sinir sistemi"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi eşeyli üremenin özelliğidir?",
+   "o": [
+    "Tek ata yeterlidir",
+    "Döllenme gerçekleşir",
+    "Yavrular atasının aynısıdır",
+    "Bölünmeyle olur"
+   ],
+   "d": 1,
+   "c": "Üreme hücreleri birleşir."
+  },
+  {
+   "s": "Çiçekli bitkilerde döllenmeden sonra yumurtalık neye dönüşür?",
+   "o": [
+    "Tohum",
+    "Meyve",
+    "Polen",
+    "Kök"
+   ],
+   "d": 1,
+   "c": "Yumurtalık meyveye dönüşür."
+  },
+  {
+   "s": "Hangisi yarım başkalaşım geçirir?",
+   "o": [
+    "Kelebek",
+    "Çekirge",
+    "Arı",
+    "Sinek"
+   ],
+   "d": 1,
+   "c": "Yumurta-nimf-ergin."
+  },
+  {
+   "s": "Kan şekerini düzenleyen hormon hangisidir?",
+   "o": [
+    "Adrenalin",
+    "İnsülin",
+    "Büyüme hormonu",
+    "Tiroksin"
+   ],
+   "d": 1,
+   "c": "İnsülin."
+  },
+  {
+   "s": "Omurilik, beyin ile vücut arasında iletişimi sağlar.",
+   "dy": true,
+   "c": "Ayrıca refleks merkezidir."
+  },
+  {
+   "s": "Tohumun çimlenmesi için ışık mutlaka gereklidir.",
+   "dy": false,
+   "c": "Su, sıcaklık ve oksijen yeterlidir."
+  },
+  {
+   "s": "Hangisi ergenlikteki bedensel değişimlerden biridir?",
+   "o": [
+    "Arkadaşlarla daha çok vakit geçirmek",
+    "Duygu değişimleri",
+    "Boyun hızla uzaması",
+    "Bağımsızlık isteği"
+   ],
+   "d": 2,
+   "c": "Bedensel."
+  },
+  {
+   "s": "Sinir sistemini korumak için hangisi yapılmalıdır?",
+   "o": [
+    "Bisiklete kasksız binmek",
+    "Yeterli uyumak",
+    "Sürekli ekran başında olmak",
+    "Emniyet kemeri takmamak"
+   ],
+   "d": 1,
+   "c": "Uyku sinir sistemi için gerekir."
+  },
+  {
+   "s": "Düşünmeden çok hızlı verilen tepkilere ne ad verilir?",
+   "d": [
+    "refleks"
+   ],
+   "c": "Refleks."
+  },
+  {
+   "s": "İç salgı bezlerinin salgıladığı maddelere ne ad verilir?",
+   "d": [
+    "hormon",
+    "hormonlar"
+   ],
+   "c": "Hormon."
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "no": 1,
+ "ad": "Sayılar ve Nicelikler (1)",
+ "saat": 36,
+ "ciktilar": [
+  "MAT.7.1.1",
+  "MAT.7.1.2",
+  "MAT.7.1.3",
+  "MAT.7.1.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Tam sayılar ve rasyonel sayılar",
+   "ciktilar": [
+    "MAT.7.1.1 Doğal sayı, tam sayı ve rasyonel sayıları yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Sayı kümeleri",
+     "h": "<table class='t'><tr><th>Küme</th><th>Elemanlar</th><th>Örnek</th></tr><tr><td>Doğal sayılar</td><td>0, 1, 2, 3, …</td><td>15</td></tr><tr><td>Tam sayılar</td><td>…, −2, −1, 0, 1, 2, …</td><td>−7</td></tr><tr><td>Rasyonel sayılar</td><td>{{a/b}} biçiminde yazılabilen sayılar (a, b tam sayı, b ≠ 0)</td><td>−{{3/4}}, 0,5, 2</td></tr></table><p>Her doğal sayı bir tam sayıdır; her tam sayı bir rasyonel sayıdır: 5 = {{5/1}}, −3 = {{−6/2}}.</p>"
+    },
+    {
+     "b": "Sayı doğrusu ve mutlak değer",
+     "h": "<p>Sayı doğrusunda 0'ın sağındakiler <b>pozitif</b>, solundakiler <b>negatif</b>tir. Bir sayının 0'a olan uzaklığına <b>mutlak değer</b> denir: |−5| = 5, |3| = 3.</p><p>Günlük hayatta: deniz seviyesinin altı (−), sıfırın altındaki sıcaklık (−), borç (−).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "−{{12/4}} hangi sayı kümelerine aittir?",
+     "adim": [
+      "−{{12/4}} = −3",
+      "−3 doğal sayı değildir",
+      "Tam sayıdır ve rasyonel sayıdır"
+     ],
+     "cevap": "Tam sayı ve rasyonel sayı"
+    },
+    {
+     "s": "Bir dalgıç deniz seviyesinin 18 m altında, bir martı 12 m üstündedir. Aralarındaki dikey uzaklık kaç m'dir?",
+     "adim": [
+      "Dalgıç: −18, martı: +12",
+      "Uzaklık: 12 − (−18) = 30"
+     ],
+     "cevap": "30 m"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi tam sayı değildir?",
+     "o": [
+      "−8",
+      "0",
+      "{{7/2}}",
+      "15"
+     ],
+     "d": 2,
+     "c": "{{7/2}} = 3,5."
+    },
+    {
+     "s": "|−9| + |4| işleminin sonucu kaçtır?",
+     "o": [
+      "−5",
+      "5",
+      "13",
+      "−13"
+     ],
+     "d": 2,
+     "c": "9 + 4."
+    },
+    {
+     "s": "Her tam sayı aynı zamanda bir rasyonel sayıdır.",
+     "dy": true,
+     "c": "Paydası 1 olan kesir olarak yazılabilir."
+    },
+    {
+     "s": "0 bir pozitif tam sayıdır.",
+     "dy": false,
+     "c": "0 ne pozitif ne negatiftir."
+    },
+    {
+     "s": "Sıcaklık −6 °C'den 9 °C artarsa kaç °C olur?",
+     "d": [
+      "3"
+     ],
+     "c": "−6 + 9.",
+     "num": true
+    },
+    {
+     "s": "Sayı doğrusunda −4 ile 5 arasındaki uzaklık kaç birimdir?",
+     "d": [
+      "9"
+     ],
+     "c": "5 − (−4).",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Rasyonel sayıların ondalık gösterimi",
+   "ciktilar": [
+    "MAT.7.1.2 Rasyonel sayıların ondalık gösterimlerini yansıtabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Sonlu ve devirli ondalık gösterim",
+     "h": "<p>Bir rasyonel sayının pay paydaya bölünerek ondalık gösterimi bulunur.</p><ul><li><b>Sonlu</b>: {{3/8}} = 0,375</li><li><b>Devirli</b>: {{1/3}} = 0,333… = 0,<span style='text-decoration:overline'>3</span>; {{5/11}} = 0,<span style='text-decoration:overline'>45</span></li></ul><p>Sadeleştirilmiş kesrin paydasında yalnızca <b>2 ve 5</b> asal çarpanları varsa ondalık gösterim sonludur; başka asal çarpan varsa devirlidir.</p>"
+    },
+    {
+     "b": "Ondalık gösterimi kesre çevirme",
+     "h": "<p>Sonlu: 0,45 = {{45/100}} = {{9/20}}.</p><p>Devirli (basit): 0,<span style='text-decoration:overline'>7</span> = {{7/9}}; 0,<span style='text-decoration:overline'>12</span> = {{12/99}} = {{4/33}}.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "{{7/12}} kesrinin ondalık gösterimi sonlu mu, devirli mi?",
+     "adim": [
+      "Payda: 12 = 2² × 3",
+      "3 asal çarpanı var",
+      "7 ÷ 12 = 0,58333…"
+     ],
+     "cevap": "Devirli: 0,58<span style=\"text-decoration:overline\">3</span>"
+    },
+    {
+     "s": "0,<span style='text-decoration:overline'>6</span> sayısını kesir olarak yazınız.",
+     "adim": [
+      "Tek basamak devrediyor: {{6/9}}",
+      "Sadeleştir: {{2/3}}"
+     ],
+     "cevap": "{{2/3}}"
+    }
+   ],
+   "test": [
+    {
+     "s": "{{2/5}} sayısının ondalık gösterimi hangisidir?",
+     "o": [
+      "0,25",
+      "0,4",
+      "0,52",
+      "2,5"
+     ],
+     "d": 1,
+     "c": "2 ÷ 5."
+    },
+    {
+     "s": "Hangisinin ondalık gösterimi devirlidir?",
+     "o": [
+      "{{1/4}}",
+      "{{3/20}}",
+      "{{5/6}}",
+      "{{7/8}}"
+     ],
+     "d": 2,
+     "c": "6 = 2 × 3; 3 çarpanı var."
+    },
+    {
+     "s": "0,35 sayısının en sade kesir gösterimi hangisidir?",
+     "o": [
+      "{{35/10}}",
+      "{{7/20}}",
+      "{{3/5}}",
+      "{{7/2}}"
+     ],
+     "d": 1,
+     "c": "{{35/100}} = {{7/20}}."
+    },
+    {
+     "s": "{{1/3}} = 0,333… biçiminde sonsuza kadar devam eder.",
+     "dy": true,
+     "c": "3 rakamı devreder."
+    },
+    {
+     "s": "{{4/9}} kesrinin ondalık gösteriminde devreden rakam kaçtır?",
+     "d": [
+      "4"
+     ],
+     "c": "4 ÷ 9 = 0,444…",
+     "num": true
+    },
+    {
+     "s": "{{9/25}} kesrinin ondalık gösterimi kaçtır?",
+     "d": [
+      "0,36"
+     ],
+     "c": "{{36/100}}.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Rasyonel sayıları karşılaştırma ve sıralama",
+   "ciktilar": [
+    "MAT.7.1.3 Rasyonel sayıların karşılaştırma ve sıralama ilişkilerini yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kurallar",
+     "h": "<ul><li>Her pozitif sayı her negatif sayıdan büyüktür.</li><li>Negatif sayılarda mutlak değeri büyük olan <b>daha küçüktür</b>: −5 < −2.</li><li>Kesirler: paydalar (ya da paylar) eşitlenir veya ondalık gösterime çevrilir.</li><li>Payları eşit pozitif kesirlerde paydası küçük olan büyüktür: {{3/5}} > {{3/7}}.</li></ul>"
+    },
+    {
+     "b": "Sayı doğrusunda sıralama",
+     "h": "<p>−{{3/2}}, −0,8, {{1/4}}, 0,6 → sayı doğrusunda soldan sağa: −1,5 < −0,8 < 0,25 < 0,6.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "−{{2/3}} ve −{{3/4}} sayılarını karşılaştırınız.",
+     "adim": [
+      "Paydaları eşitle: −{{8/12}} ve −{{9/12}}",
+      "Negatiflerde mutlak değeri büyük olan küçüktür",
+      "9 > 8"
+     ],
+     "cevap": "−{{3/4}} < −{{2/3}}"
+    },
+    {
+     "s": "0,7; {{5/8}}; −0,9; {{3/4}} sayılarını küçükten büyüğe sıralayınız.",
+     "adim": [
+      "Ondalık: 0,7; 0,625; −0,9; 0,75",
+      "Negatif en küçük",
+      "Sıralama: −0,9 < 0,625 < 0,7 < 0,75"
+     ],
+     "cevap": "−0,9 < {{5/8}} < 0,7 < {{3/4}}"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi en küçüktür?",
+     "o": [
+      "−3",
+      "−{{1/2}}",
+      "0",
+      "−2,5"
+     ],
+     "d": 0,
+     "c": "−3 sayı doğrusunda en soldadır."
+    },
+    {
+     "s": "Hangisi doğrudur?",
+     "o": [
+      "−4 > −1",
+      "{{2/5}} > {{1/2}}",
+      "−0,3 < −0,2",
+      "{{3/8}} > 0,4"
+     ],
+     "d": 2,
+     "c": "−0,3 daha soldadır."
+    },
+    {
+     "s": "{{5/9}} > {{5/11}} eşitsizliği doğrudur.",
+     "dy": true,
+     "c": "Payları eşit kesirlerde paydası küçük olan büyüktür."
+    },
+    {
+     "s": "−{{1/4}} ile −{{1/5}} arasındaki ilişki hangisidir?",
+     "o": [
+      "−{{1/4}} > −{{1/5}}",
+      "−{{1/4}} < −{{1/5}}",
+      "Eşittirler",
+      "Karşılaştırılamaz"
+     ],
+     "d": 1,
+     "c": "−0,25 < −0,2."
+    },
+    {
+     "s": "−3,2 ile 2,8 arasında kaç tam sayı vardır?",
+     "d": [
+      "6"
+     ],
+     "c": "−3, −2, −1, 0, 1, 2.",
+     "num": true
+    },
+    {
+     "s": "{{7/10}} ve {{2/3}} sayılarından büyük olanı yazınız.",
+     "d": [
+      "7/10",
+      "{{7/10}}",
+      "0,7"
+     ],
+     "c": "0,7 > 0,666…"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Rasyonel sayılarla işlemler",
+   "ciktilar": [
+    "MAT.7.1.4 Rasyonel sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "İşaret kuralları",
+     "h": "<table class='t'><tr><th>İşlem</th><th>Kural</th><th>Örnek</th></tr><tr><td>Toplama (aynı işaret)</td><td>Topla, ortak işareti koy</td><td>−3 + (−5) = −8</td></tr><tr><td>Toplama (farklı işaret)</td><td>Büyükten küçüğü çıkar, büyüğün işaretini koy</td><td>−7 + 4 = −3</td></tr><tr><td>Çıkarma</td><td>Çıkanın işaretini değiştirip topla</td><td>2 − (−6) = 8</td></tr><tr><td>Çarpma/bölme</td><td>Aynı işaret +, farklı işaret −</td><td>(−4) · (−3) = 12, 15 ÷ (−5) = −3</td></tr></table>"
+    },
+    {
+     "b": "İşlem önceliği",
+     "h": "<p>Parantez → üslü ifadeler → çarpma/bölme (soldan sağa) → toplama/çıkarma (soldan sağa).</p><p>−2 + 3 · (−4) = −2 + (−12) = −14</p><p>{{1/2}} − {{3/4}} = {{2/4}} − {{3/4}} = −{{1/4}}</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "(−{{2/3}}) · {{9/4}} işleminin sonucunu bulunuz.",
+     "adim": [
+      "İşaret: − · + = −",
+      "{{2/3}} · {{9/4}} = {{18/12}} = {{3/2}}"
+     ],
+     "cevap": "−{{3/2}}"
+    },
+    {
+     "s": "Bir dalgıç her dakika 2,5 m aşağı iniyor. Deniz yüzeyinden başlayarak 6 dakika sonra konumu kaç m'dir?",
+     "adim": [
+      "Aşağı iniş negatif: −2,5",
+      "6 · (−2,5) = −15"
+     ],
+     "cevap": "−15 m (15 m derinlik)"
+    }
+   ],
+   "test": [
+    {
+     "s": "−8 + 3 − (−5) işleminin sonucu kaçtır?",
+     "o": [
+      "−10",
+      "−6",
+      "0",
+      "16"
+     ],
+     "d": 2,
+     "c": "−8 + 3 + 5 = 0."
+    },
+    {
+     "s": "(−6) · (−{{1/3}}) işleminin sonucu kaçtır?",
+     "o": [
+      "−2",
+      "2",
+      "−18",
+      "18"
+     ],
+     "d": 1,
+     "c": "Aynı işaret → +."
+    },
+    {
+     "s": "−{{3/5}} + {{1/2}} işleminin sonucu kaçtır?",
+     "o": [
+      "−{{1/10}}",
+      "{{1/10}}",
+      "−{{2/3}}",
+      "−{{4/7}}"
+     ],
+     "d": 0,
+     "c": "−{{6/10}} + {{5/10}}."
+    },
+    {
+     "s": "İki negatif sayının çarpımı negatiftir.",
+     "dy": false,
+     "c": "Pozitiftir."
+    },
+    {
+     "s": "(−24) ÷ (−6) işleminin sonucu kaçtır?",
+     "d": [
+      "4"
+     ],
+     "c": "Aynı işaret → +.",
+     "num": true
+    },
+    {
+     "s": "Bir hesapta 120 TL vardı; 175,50 TL harcama yapıldı. Hesap bakiyesi kaç TL olur?",
+     "d": [
+      "-55,5"
+     ],
+     "c": "120 − 175,5 = −55,5.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Erzurum'da sabah sıcaklığı −7,5 °C idi; öğlene kadar 12 °C arttı, akşam 6,5 °C düştü. Akşam sıcaklığı kaç °C'dir?",
+   "adim": [
+    "−7,5 + 12 = 4,5",
+    "4,5 − 6,5 = −2"
+   ],
+   "cevap": "−2 °C"
+  },
+  {
+   "s": "{{3/4}} − ({{−1/2}}) · {{2/3}} işlemini yapınız.",
+   "adim": [
+    "Önce çarpma: ({{−1/2}}) · {{2/3}} = −{{1/3}}",
+    "{{3/4}} − (−{{1/3}}) = {{3/4}} + {{1/3}}",
+    "{{9/12}} + {{4/12}} = {{13/12}}"
+   ],
+   "cevap": "{{13/12}}"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi rasyonel sayı <b>değildir</b>?",
+   "o": [
+    "−{{4/5}}",
+    "0,7",
+    "{{3/0}}",
+    "−12"
+   ],
+   "d": 2,
+   "c": "Payda 0 olamaz."
+  },
+  {
+   "s": "Hangisinin ondalık gösterimi sonludur?",
+   "o": [
+    "{{1/6}}",
+    "{{2/9}}",
+    "{{3/16}}",
+    "{{4/15}}"
+   ],
+   "d": 2,
+   "c": "16 = 2⁴."
+  },
+  {
+   "s": "(−3)·4 + (−10)÷(−2) işleminin sonucu kaçtır?",
+   "o": [
+    "−17",
+    "−7",
+    "7",
+    "17"
+   ],
+   "d": 1,
+   "c": "−12 + 5."
+  },
+  {
+   "s": "Hangisi −1 ile 0 arasındadır?",
+   "o": [
+    "−{{5/4}}",
+    "−{{3/7}}",
+    "{{1/2}}",
+    "−1,2"
+   ],
+   "d": 1,
+   "c": "−0,43."
+  },
+  {
+   "s": "−0,5 > −0,05 eşitsizliği doğrudur.",
+   "dy": false,
+   "c": "−0,5 daha küçüktür."
+  },
+  {
+   "s": "0,<span style='text-decoration:overline'>3</span> = {{1/3}}'tür.",
+   "dy": true,
+   "c": "3 ÷ 9 = 1 ÷ 3."
+  },
+  {
+   "s": "Bir asansör zemin kattan (0) 3 kat aşağı, sonra 7 kat yukarı çıkıyor. Hangi kattadır?",
+   "o": [
+    "−10",
+    "−4",
+    "4",
+    "10"
+   ],
+   "d": 2,
+   "c": "−3 + 7."
+  },
+  {
+   "s": "−{{5/6}} + {{1/3}} işleminin sonucunu ondalık olarak yazınız.",
+   "d": [
+    "-0,5"
+   ],
+   "c": "−{{5/6}} + {{2/6}} = −{{3/6}}.",
+   "num": true
+  },
+  {
+   "s": "|−7| − |−12| işleminin sonucu kaçtır?",
+   "d": [
+    "-5"
+   ],
+   "c": "7 − 12.",
+   "num": true
+  },
+  {
+   "s": "1,2 · (−0,5) işleminin sonucu kaçtır?",
+   "d": [
+    "-0,6"
+   ],
+   "c": "Farklı işaret → −.",
+   "num": true
+  }
+ ]
+}

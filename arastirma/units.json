@@ -1,0 +1,888 @@
+{
+ "matematik": {
+  "5": [
+   {
+    "ad": "Geometrik Şekiller",
+    "konular": [
+     "Temel Geometrik Çizimler ve İnşalar",
+     "Açı Ölçme",
+     "Çokgenler ve Çember"
+    ]
+   },
+   {
+    "ad": "Sayılar ve Nicelikler (1)",
+    "konular": [
+     "Çok Basamaklı Sayıları Okuma ve Yazma",
+     "Basamak Değerlerini Çözümleme",
+     "Doğal Sayılarla Dört İşlem İçeren Problem Çözme"
+    ]
+   },
+   {
+    "ad": "Geometrik Nicelikler",
+    "konular": [
+     "Dikdörtgenin Çevre Uzunluğu ve Alanı"
+    ]
+   },
+   {
+    "ad": "Sayılar ve Nicelikler (2)",
+    "konular": [
+     "Kesirlerin Farklı Gösterimleri",
+     "Kesirlerin Farklı Gösterimleri Kesirlerin Karşılaştırılması",
+     "Kesirlerin Karşılaştırılması"
+    ]
+   },
+   {
+    "ad": "İstatistiksel Araştırma Süreci",
+    "konular": [
+     "Kategorik Veri Dağılımları"
+    ]
+   },
+   {
+    "ad": "iŞLEMLERLE CEBİRSEL DÜŞÜNME",
+    "konular": [
+     "Değişme-Birleşme ve Dağılma Özellikleri",
+     "İşlem Önceliği Örüntüler",
+     "Örüntüler",
+     "Temel Aritmetik İşlemler ve Algoritma"
+    ]
+   },
+   {
+    "ad": "Veriden Olasılığa",
+    "konular": [
+     "Öznel Olasılık"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "ad": "Sayılar ve Nicelikler (1)",
+    "konular": [
+     "Bir Doğal Sayının Çarpanları ve Katları",
+     "Bölünebilme Kriterleri",
+     "Asal Sayılar ve Asal Çarpanlar Bir Doğal Sayının Çarpanları ve Katları"
+    ]
+   },
+   {
+    "ad": "Veriden Olasılığa",
+    "konular": [
+     "Deneysel Olasılık"
+    ]
+   },
+   {
+    "ad": "Sayılar ve Nicelikler (2)",
+    "konular": [
+     "Ondalık Gösterimleri Çözümleme Kesir-Bölme İlişkisi",
+     "Kesir-Bölme İlişkisi",
+     "Kesirlerle Dört İşlem İçeren Problem Çözme",
+     "Kesirlerle Dört İşlem İçeren Problem Çözme Uzunluk Ölçme"
+    ]
+   },
+   {
+    "ad": "İstatistiksel Araştırma Süreci",
+    "konular": [
+     "Kategorik ve Nicel (Kesikli) Veri Dağılımları",
+     "Kategorik ve Nicel (Sürekli) Veri Dağılımları"
+    ]
+   },
+   {
+    "ad": "Geometrik Şekiller",
+    "konular": [
+     "İki Paralel Doğrunun Bir Kesenile Oluşturduğu Açılar",
+     "Üçgenin Açıları Yamuk, Paralelkenar, Eşkenar Dörtgen, Dikdörtgen ve Karenin Kenar, Açı ve Köşegen Özellikleri",
+     "Yamuk, Paralelkenar, Eşkenar Dörtgen, Dikdörtgen ve Karenin Kenar, Açı ve Köşegen Özellikleri"
+    ]
+   },
+   {
+    "ad": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+    "konular": [
+     "Bilinmeyen Nicelikler",
+     "Örüntü",
+     "Cebirsel İfadeler ve Algoritma"
+    ]
+   },
+   {
+    "ad": "Geometrik Nicelikler",
+    "konular": [
+     "Uzunluk ve Alan Ölçme Birimleri Arasındaki İlişki",
+     "Paralelkenar ve Üçgenin Alanı",
+     "Uzunluk ve Alan Ölçme Birimleri Arasındaki İlişki Paralelkenar ve Üçgenin Alanı",
+     "Çemberin ve Çapın Uzunlukları Arasındaki İlişki",
+     "Çemberin ve Çapın Uzunlukları Arasındaki İlişki Çemberde Merkez Açı ve Gördüğü Yay Uzunluğu"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "ad": "Sayılar ve Nicelikler (1)",
+    "konular": [
+     "Tam Sayılar Rasyonel Sayılar ve Farklı Temsilleri",
+     "Rasyonel Sayılar ve Farklı Temsilleri",
+     "Rasyonel Sayılar ve Farklı Temsilleri Rasyonel Sayılarda Karşılaştırma ve Sıralama",
+     "Rasyonel Sayılarda Karşılaştırma ve Sıralama",
+     "Rasyonel Sayılarla İşlemler ve Problem Çözme"
+    ]
+   },
+   {
+    "ad": "Geometrik Nicelikler (1)",
+    "konular": [
+     "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı",
+     "Dikdörtgenler Prizmasının Hacmi ve Yüzey Alanı Hacim Ölçme Birimleri"
+    ]
+   },
+   {
+    "ad": "İstatistiksel Araştırma Süreci",
+    "konular": [
+     "Kategorik ve Nicel (Sürekli) Veri Dağılımları"
+    ]
+   },
+   {
+    "ad": "Dönüşüm",
+    "konular": [
+     "Yansıma Dönüşümü Orta Dikme ve Açıortay İnşası"
+    ]
+   },
+   {
+    "ad": "Geometrik Şekiller",
+    "konular": [
+     "Üçgenlerde Kenarortay ve İnşası, Açıortay, Yükseklik"
+    ]
+   },
+   {
+    "ad": "Sayılar ve Nicelikler (2)",
+    "konular": [
+     "Oran Orantılı Durumlar",
+     "Doğru Orantılı Durumlara İlişkin Problem Çözme"
+    ]
+   },
+   {
+    "ad": "Veriden Olasılığa",
+    "konular": [
+     "Teorik Olasılık"
+    ]
+   },
+   {
+    "ad": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+    "konular": [
+     "Cebirsel İfadelerle İşlemler",
+     "Cebirsel İfadelerle İşlemler Denklem ve Eşitsizlikler",
+     "Denklem ve Eşitsizlikler",
+     "Denklem ve Eşitsizlikler İspat",
+     "İspat",
+     "Cebirsel İfadelerle İşlemler ve Algoritma"
+    ]
+   },
+   {
+    "ad": "Geometrik Nicelikler (2)",
+    "konular": [
+     "Daire ve Daire Diliminin Alanı",
+     "Eşkenar Dörtgen ve Yamuk",
+     "Daire ve Daire Diliminin Alanı Eşkenar Dörtgen ve Yamuk"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "ad": "Sayılar ve İşlemler",
+    "konular": [
+     "M.8.1.1. Çarpanlar ve Katlar",
+     "M.8.1.2. Üslü İfadeler",
+     "M.8.1.3. Kareköklü İfadeler"
+    ]
+   },
+   {
+    "ad": "Veri İşleme",
+    "konular": [
+     "M.8.4.1. Veri Analizi"
+    ]
+   },
+   {
+    "ad": "Olasılık",
+    "konular": [
+     "M.8.5.1. Basit Olayların Olma Olasılığı"
+    ]
+   },
+   {
+    "ad": "Cebir",
+    "konular": [
+     "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler",
+     "M.8.2.1. Cebirsel İfadeler ve Özdeşlikler M.8.2.2. Doğrusal Denklemler",
+     "M.8.2.2. Doğrusal Denklemler",
+     "M.8.2.2. Doğrusal Denklemler M.8.2.3. Eşitsizlikler",
+     "M.8.2.3. Eşitsizlikler"
+    ]
+   },
+   {
+    "ad": "Geometri ve Ölçme",
+    "konular": [
+     "M.8.3.1.Üçgenler",
+     "M.8.3.1. Üçgenler",
+     "M.8.3.1. Üçgenler M.8.3.3.Eşlik ve Benzerlik",
+     "M.8.3.3.Eşlik ve Benzerlik",
+     "M.8.3.2.Dönüşüm Geometrisi",
+     "M.8.3.2. Dönüşüm Geometrisi",
+     "M.8.3.4. Geometrik Cisimler"
+    ]
+   }
+  ]
+ },
+ "fen": {
+  "5": [
+   {
+    "ad": "Gökyüzündeki Komşularımız ve Biz",
+    "konular": [
+     "Gökyüzündeki Komşumuz: Güneş",
+     "Gökyüzündeki Komşumuz: Ay",
+     "Dünya’mız ve Gökyüzündeki Komşularımız"
+    ]
+   },
+   {
+    "ad": "Kuvveti Tanıyalım",
+    "konular": [
+     "Kuvvet ve Kuvvetin Ölçülmesi",
+     "Kuvvet ve Kuvvetin Ölçülmesi Kütle ve Ağırlık İlişkisi",
+     "Kütle ve Ağırlık İlişkisi",
+     "Sürtünme Kuvveti"
+    ]
+   },
+   {
+    "ad": "Canlıların Yapısına Yolculuk",
+    "konular": [
+     "Hücre ve Organelleri",
+     "Destek ve Hareket Sistemi"
+    ]
+   },
+   {
+    "ad": "Işığın Dünyası",
+    "konular": [
+     "Işığın Yayılması",
+     "Madde ve Işık",
+     "Madde ve Işık Tam Gölgenin Oluşumu"
+    ]
+   },
+   {
+    "ad": "Maddenin Doğası",
+    "konular": [
+     "Maddenin Tanecikli Yapısı",
+     "Isı ve Sıcaklık",
+     "Maddenin Hâl Değişimi",
+     "Maddenin Hâl Değişimi Madde ve Isı",
+     "Madde ve Isı"
+    ]
+   },
+   {
+    "ad": "Yaşamımızdaki Elektrik",
+    "konular": [
+     "Devre Elemanlarının Sembollerle Gösterimi ve Devre Şemaları",
+     "Devre Elemanlarının Sembollerle Gösterimi ve Devre Şemalar Basit Bir Elektrik Devresinde Ampul Parlaklığını Etkileyen Değişkenler",
+     "Basit Bir Elektrik Devresinde Ampul Parlaklığını Etkileyen Değişkenler"
+    ]
+   },
+   {
+    "ad": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+    "konular": [
+     "Evsel Atıklar ve Geri Dönüşüm"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "ad": "Kuvvetin Etkisinde Hareket",
+    "konular": [
+     "Bileşke Kuvvet",
+     "Sabit Süratli ve Sabit Hızlı Hareket"
+    ]
+   },
+   {
+    "ad": "Güneş Sistemi ve Tutulmalar",
+    "konular": []
+   },
+   {
+    "ad": "Canlılarda Sistemler",
+    "konular": [
+     "Bitki ve Hayvanlarda Üreme, Büyüme ve Gelişme",
+     "Denetleyici ve Düzenleyici Sistemler"
+    ]
+   },
+   {
+    "ad": "Işığın Yansıması ve Renkler",
+    "konular": [
+     "Işığın Yansıması",
+     "Aynalar",
+     "Işığın Soğurulması"
+    ]
+   },
+   {
+    "ad": "Maddenin Ayırt Edici Özellikleri",
+    "konular": [
+     "Genleşme ve Büzülme",
+     "Maddenin Hâl Değişim Noktaları",
+     "Yoğunluk"
+    ]
+   },
+   {
+    "ad": "Elektriğin İletimi ve Direnç",
+    "konular": [
+     "Elektriğin İletimi",
+     "Elektriksel Direnç ve Bağlı Olduğu Faktörler"
+    ]
+   },
+   {
+    "ad": "Sürdürülebilir Yaşam ve Etkileşim",
+    "konular": [
+     "Biyoçeşitlilik",
+     "İnsan ve Çevre Etkileşimi"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "ad": "Uzay Çağı",
+    "konular": [
+     "Türkiye ve Uzay Araştırmaları",
+     "Uzayda Neler Var?"
+    ]
+   },
+   {
+    "ad": "Kuvvet ve Enerjiyi Keşfedelim",
+    "konular": [
+     "Kuvvet, İş ve Enerji İlişkisi",
+     "Kuvvet, İş ve Enerji İlişkisi Enerji Dönüşümleri",
+     "Enerji Dönüşümleri"
+    ]
+   },
+   {
+    "ad": "Vücudumuzdaki Sistemler",
+    "konular": [
+     "Sindirim Sistemi",
+     "Dolaşım Sistemi",
+     "Dolaşım Sistemi Solunum Sistemi",
+     "Solunum Sistemi",
+     "Solunum Sistemi Boşaltım Sistemi",
+     "Boşaltım Sistemi"
+    ]
+   },
+   {
+    "ad": "Işığın Kırılması ve Mercekler",
+    "konular": [
+     "Işığın Kırılması",
+     "Mercekler"
+    ]
+   },
+   {
+    "ad": "Maddenin Doğasına Yolculuk",
+    "konular": [
+     "Maddenin Tanecikli Yapısı",
+     "Maddenin Tanecikli Yapısı Saf Maddeler",
+     "Saf Maddeler",
+     "Karışımlar",
+     "Karışımların Ayrılması"
+    ]
+   },
+   {
+    "ad": "Elektriklenme",
+    "konular": [
+     "Elektrik Yükleri ve Elektriklenme"
+    ]
+   },
+   {
+    "ad": "Sürdürülebilir Yaşam ve Enerji",
+    "konular": [
+     "Besin Zinciri ve Enerji Akışı",
+     "Besin Zinciri ve Enerji Akışı Sürdürülebilir Yaşam",
+     "Sürdürülebilir Yaşam"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "ad": "Mevsimler ve İklim",
+    "konular": [
+     "8.1.1. Mevsimlerin Oluşumu",
+     "8.1.2. İklim ve Hava Hareketleri"
+    ]
+   },
+   {
+    "ad": "Dna ve Genetik Kod",
+    "konular": [
+     "8.2.1. DNA ve Genetik Kod 8.2.2. Kalıtım",
+     "8.2.2. Kalıtım",
+     "8.2.3. Mutasyon ve Modifikasyon 8.2.4. Adaptasyon (Çevreye Uyum)",
+     "8.2.5. Biyoteknoloji"
+    ]
+   },
+   {
+    "ad": "Basınç",
+    "konular": [
+     "8.3.1. Basınç"
+    ]
+   },
+   {
+    "ad": "Madde ve Endüstri",
+    "konular": [
+     "8.4.1. Periyodik Sistem 8.4.2. Fiziksel ve Kimyasal Değişimler",
+     "8.4.2. Fiziksel ve Kimyasal Değişimler 8.4.3. Kimyasal Tepkimeler",
+     "8.4.3. Kimyasal Tepkimeler 8.4.4. Asitler ve Bazlar",
+     "8.4.4. Asitler ve Bazlar",
+     "8.4.4. Asitler ve Bazlar 8.4.5. Maddenin Isı ile Etkileşimi",
+     "8.4.5. Maddenin Isı ile Etkileşimi 8.4.6.Türkiye’de Kimya Endüstrisi"
+    ]
+   },
+   {
+    "ad": "Basit Makineler",
+    "konular": [
+     "8.5.1. Basit Makineler"
+    ]
+   },
+   {
+    "ad": "Enerji Dönüşümleri ve Çevre Bilimi",
+    "konular": [
+     "8.6.1. Besin Zinciri ve Enerji Akışı 8.6.2. Enerji Dönüşümleri",
+     "8.6.2. Enerji Dönüşümleri",
+     "8.6.2. Enerji Dönüşümleri 8.6.3. Madde Döngüleri ve Çevre Sorunları",
+     "8.6.3. Madde Döngüleri ve Çevre Sorunları",
+     "8.6.3. Madde Döngüleri ve Çevre Sorunları 8.6.4. Sürdürülebilir Kalkınma",
+     "8.6.4. Sürdürülebilir Kalkınma"
+    ]
+   },
+   {
+    "ad": "Elektrik Yükleri ve Elektrik Enerjisi",
+    "konular": [
+     "8.7.1. Elektrik Yükleri ve Elektriklenme",
+     "8.7.1. Elektrik Yükleri ve Elektriklenme 8.7.2. Elektrik Yüklü Cisimler",
+     "8.7.2. Elektrik Yüklü Cisimler",
+     "8.7.2. Elektrik Yüklü Cisimler 8.7.3. Elektrik Enerjisinin Dönüşümü",
+     "8.7.3. Elektrik Enerjisinin Dönüşümü"
+    ]
+   },
+   {
+    "ad": "Fen Mühendislik ve Girişimcilik Uygulamaları",
+    "konular": [
+     "Yıl Sonu Bilim Şenliği (Öğrencilerin yıl içerisinde ortaya çıkardıkları ürünü etkili bir şekilde sunmaları beklenir.)"
+    ]
+   }
+  ]
+ },
+ "inkilap": {
+  "8": [
+   {
+    "ad": "Bir Kahraman Doğuyor",
+    "konular": [
+     "İTA.8.1.1. Avrupa’daki gelişmelerin yansımaları bağlamında Osmanlı Devleti’nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
+     "İTA.8.1.2. Mustafa Kemal’in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
+     "İTA.8.1.3. Gençlik döneminde Mustafa Kemal’in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
+     "İTA.8.1.4. Mustafa Kemal’in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir."
+    ]
+   },
+   {
+    "ad": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+    "konular": [
+     "İTA.8.2.1. Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar.",
+     "İTA.8.2.2. Birinci Dünya Savaşı’nda Osmanlı Devleti’nin durumu hakkında çıkarımlarda bulunur.",
+     "İTA.8.2.3. Mondros Ateşkes Antlaşması’nın imzalanması ve uygulanması karşısında Osmanlı yönetiminin, Mustafa Kemal’in ve halkın tutumunu analiz eder.",
+     "İTA.8.2.4. Kuvâ-yı Millîye’nin oluşum sürecini ve sonrasında meydana gelen gelişmeleri kavrar.",
+     "İTA.8.2.5. Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder.",
+     "İTA.8.2.7. Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder.",
+     "İTA.8.2.8. Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir."
+    ]
+   },
+   {
+    "ad": "Millî bir Destan: ya İstiklal ya Ölüm!",
+    "konular": [
+     "İTA.8.3.1. Millî Mücadele Dönemi’nde Doğu Cephesi ve Güney Cephesi’nde meydana gelen gelişmeleri kavrar.",
+     "İTA.8.3.2. Millî Mücadele Dönemi’nde Batı Cephesi’nde meydana gelen gelişmeleri kavrar.",
+     "İTA.8.3.5. Sakarya Meydan Savaşı’nın kazanılmasında ve Büyük Taarruz’un başarılı olmasında Mustafa Kemal’in rolüne ilişkin çıkarımlarda bulunur.",
+     "İTA.8.3.6. Lozan Antlaşması’nın sağladığı kazanımları analiz eder.",
+     "İTA.8.3.7. Millî Mücadele Dönemi’nin siyasi, sosyal ve kültürel olaylarının sanat ve edebiyat ürünlerine yansımalarına kanıtlar gösterir."
+    ]
+   },
+   {
+    "ad": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+    "konular": [
+     "İTA.8.4.1. Çağdaşlaşan Türkiye’nin temeli olan Atatürk ilkelerini açıklar.",
+     "İTA.8.4.2. Siyasi alanda meydana gelen gelişmeleri kavrar. iTA.8.4.3. Hukuk alanında meydana gelen gelişmelerin toplumsal hayata yansımalarını kavrar.",
+     "İTA.8.4.8. Cumhuriyet’in sağladığı kazanımları ve Atatürk’ün Türk milleti için gösterdiği hedeﬂeri analiz eder.",
+     "İTA.8.4.9. Atatürk ilke ve inkılaplarını oluşturan temel esasları kavrar."
+    ]
+   },
+   {
+    "ad": "Demokratikleşme Çabaları",
+    "konular": [
+     "İTA.8.5.1. Atatürk Dönemi’ndeki demokratikleşme yolunda atılan adımları açıklar.",
+     "İTA.8.5.2. Mustafa Kemal’e suikast girişimini analiz eder.",
+     "İTA.8.5.3. Cumhuriyetin ilk yıllarında Türkiye Cumhuriyetine yönelik tehditleri analiz eder."
+    ]
+   },
+   {
+    "ad": "Atatürk Dönemi Türk Dış Politikası",
+    "konular": [
+     "İTA.8.6.1. Atatürk Dönemi Türk dış politikasının temel ilkelerini ve amaçlarını açıklar.",
+     "İTA.8.6.2. Atatürk Dönemi Türk dış politikasında yaşanan gelişmeleri analiz eder.",
+     "İTA.8.6.3. Atatürk’ün Hatay’ı ülkemize katmak konusunda yaptıklarına ve bu uğurda gösterdiği özveriye kanıtlar gösterir."
+    ]
+   },
+   {
+    "ad": "Atatürk’ün Ölümü ve Sonrası",
+    "konular": [
+     "İTA.8.7.1. Atatürk’ün ölümüne ilişkin yansıma ve değerlendirmelerden hareketle onun fikir ve eserlerinin evrensel değerine ilişkin çıkarımlarda bulunur.",
+     "İTA.8.7.2. Atatürk’ün Türk Milleti’ne bıraktığı eserlerinden örnekler verir.",
+     "İTA.8.7.5. Türkiye’de çok partili siyasi hayata geçişi hızlandıran gelişmeleri, demokrasinin gerekleri açısından analiz eder."
+    ]
+   }
+  ]
+ },
+ "sosyal": {
+  "5": []
+ },
+ "ingilizce": {
+  "5": [
+   {
+    "ad": "School Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Classroom Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Personal Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Famıly Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In The Neıghbourhood And Cıty",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In The World",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In Nature",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In The Unıverse And Future",
+    "konular": []
+   }
+  ],
+  "6": [
+   {
+    "ad": "School Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Classroom Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Personal Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Famıly Lıfe",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In The Neıghbourhood And Cıty",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In The World And Culture",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In Nature",
+    "konular": []
+   },
+   {
+    "ad": "Lıfe In The Unıverse And Future",
+    "konular": []
+   }
+  ],
+  "7": [
+   {
+    "ad": "Appearance And Personality",
+    "konular": []
+   },
+   {
+    "ad": "Sports",
+    "konular": []
+   },
+   {
+    "ad": "Biographies",
+    "konular": []
+   },
+   {
+    "ad": "Wild Animals",
+    "konular": []
+   },
+   {
+    "ad": "Television",
+    "konular": []
+   },
+   {
+    "ad": "Celebrations",
+    "konular": []
+   },
+   {
+    "ad": "Dreams",
+    "konular": []
+   },
+   {
+    "ad": "Public Buildings",
+    "konular": []
+   },
+   {
+    "ad": "Environment",
+    "konular": []
+   },
+   {
+    "ad": "Planets",
+    "konular": []
+   }
+  ],
+  "8": [
+   {
+    "ad": "Friendship",
+    "konular": []
+   },
+   {
+    "ad": "Teen Life",
+    "konular": []
+   },
+   {
+    "ad": "In The Kitchen",
+    "konular": []
+   },
+   {
+    "ad": "On The Phone",
+    "konular": []
+   },
+   {
+    "ad": "The Internet",
+    "konular": []
+   },
+   {
+    "ad": "Adventures",
+    "konular": []
+   },
+   {
+    "ad": "Tourism",
+    "konular": []
+   },
+   {
+    "ad": "Chores",
+    "konular": []
+   },
+   {
+    "ad": "Science",
+    "konular": []
+   },
+   {
+    "ad": "Natural Forces",
+    "konular": []
+   }
+  ]
+ },
+ "turkce": {
+  "5": [
+   {
+    "ad": "Oyun Dünyası",
+    "konular": [
+     "OYUN DURDU! (DİNLEME/İZLEME)"
+    ]
+   },
+   {
+    "ad": "Atatürk'ü Tanımak",
+    "konular": [
+     "MUSTAFA (DİNLEME/İZLEME)",
+     "GAZİ MUSTAFA KEMAL VE SIĞIRTMAÇ MUSTAFA"
+    ]
+   },
+   {
+    "ad": "Duygularımı Tanıyorum",
+    "konular": [
+     "DUYGULARIMIZ"
+    ]
+   },
+   {
+    "ad": "Geleneklerimiz",
+    "konular": [
+     "NASREDDİN HOCA",
+     "MİSAFİR ODASI"
+    ]
+   },
+   {
+    "ad": "İletişim ve Sosyal İlişkiler",
+    "konular": [
+     "EV"
+    ]
+   },
+   {
+    "ad": "Sağlıklı Yaşıyorum",
+    "konular": [
+     "HAYDİ DOĞA YÜRÜYÜŞÜNE!",
+     "NE OLACAK BU YEMEK SORUNU?"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "ad": "Dilimizin Zenginliği",
+    "konular": [
+     "BİR KELİME SEYYAHI"
+    ]
+   },
+   {
+    "ad": "Bağımsızlık Yolu",
+    "konular": [
+     "CEPHEYE KOŞAN AT",
+     "RAFADAN TAYFA-İSTİKLÂL MARŞI (DİNLEME/İZLEME"
+    ]
+   },
+   {
+    "ad": "Farklı Dünyalar",
+    "konular": [
+     "OVA ÇOCUK",
+     "ÇOCUKLAR NEREDEYSE OKULLARI ORADA (DİNLEME/İZLEME)"
+    ]
+   },
+   {
+    "ad": "İletişim ve Sosyal İlişkiler",
+    "konular": [
+     "YENİ MAHALLEYE ALIŞMA KILAVUZU",
+     "GÜNDELİK HAYATIN BİLİMİ (DİNLEME/İZLEME)"
+    ]
+   },
+   {
+    "ad": "Bilim ve Teknoloji",
+    "konular": [
+     "DÜNYA VE ZAMAN"
+    ]
+   },
+   {
+    "ad": "Lider Ruhlar",
+    "konular": [
+     "AVRUPA ŞAMPİYONU DÜNYA İKİNCİSİ GÖNÜLLERİN BİRİNCİSİ SÜMEYYE BOYACI"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "ad": "Hayat Boyu Gelişim",
+    "konular": [
+     "MARTI JONATHAN LIVINGSTON"
+    ]
+   },
+   {
+    "ad": "Bir Hilal Uğruna",
+    "konular": [
+     "BAYRAĞIMIZIN ALTINDA",
+     "MİLLİ MÜCADELE SERGİSİ KAHRAMAN ÇOCUKLAR (DİNLEME/İZLEME)"
+    ]
+   },
+   {
+    "ad": "İletişim ve Sosyal İlişkiler",
+    "konular": [
+     "ESKİCİ"
+    ]
+   },
+   {
+    "ad": "Türk Sanatı",
+    "konular": [
+     "ANADOLU’DA KİLİM DEMEK",
+     "SÜLEYMANİYE"
+    ]
+   },
+   {
+    "ad": "Okuma Kültürü",
+    "konular": [
+     "ÇOCUKLAR SORUYOR İLBER HOCA CEVAPLIYOR GAZİ MUSTAFA KEMAL ATATÜRK"
+    ]
+   },
+   {
+    "ad": "Hak ve Sorumluluklar",
+    "konular": [
+     "KUTADGU BİLİG"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "ad": "Okuma Kültürü",
+    "konular": [
+     "KAĞIDIN SERÜVENİ",
+     "ÇAMUR TABLETTEN ELEKTRONİK TABLETE: KİTAP",
+     "UMUTLA UMUTSUZLUK",
+     "ATATÜRK BİZİMLE (DİNLEME/İZLEME METNİ)"
+    ]
+   },
+   {
+    "ad": "Millî Mücadele ve Atatürk",
+    "konular": [
+     "BU VATAN KİMİN?",
+     "215 OKKALIK MERMİ NASIL KALDIRILDI?",
+     "MEMLEKETİN HAYATI SÖZ KONUSU",
+     "ATATÜRK VE EĞİTİM, ÖĞRETİM, ÖĞRETMEN (DİNLEME/İZLEME METNİ)"
+    ]
+   },
+   {
+    "ad": "Erdemler",
+    "konular": [
+     "BİR SOMUN EKMEKTEN ALINAN DERS",
+     "GARDAŞIM",
+     "YANLIŞLARIMIZ…",
+     "MEŞE İLE SAZ (DİNLEME/İZLEME METNİ)"
+    ]
+   },
+   {
+    "ad": "Millî Kültürümüz",
+    "konular": [
+     "ERGENEKON DESTANI",
+     "TÜRKİYE",
+     "BİR HİKÂYE YAZ İÇİNDE İNSAN OLSUN",
+     "TÜRK HALK EDEBİYATI: ÂŞIK VEYSEL (DİNLEME/İZLEME METNİ)"
+    ]
+   },
+   {
+    "ad": "Bilim ve Teknoloji",
+    "konular": [
+     "HEZARFEN AHMET ÇELEBİ",
+     "YANKI ODASI NEDİR?",
+     "HAVA NASIL ORALARDA?",
+     "UZAYIN DERİNLİKLERİNE YOLCULUK: ROBOTLAR GEZEGENİ (DİNLEME/İZLEME METNİ)"
+    ]
+   },
+   {
+    "ad": "Duygular",
+    "konular": [
+     "TEPEDEKİ YALNIZ AĞAÇ",
+     "BU ÇAĞRI SANADIR",
+     "UMUT…",
+     "DOSTLUK DEDİĞİN (DİNLEME/İZLEME METNİ)"
+    ]
+   },
+   {
+    "ad": "Doğa ve Evren",
+    "konular": [
+     "ARDAHAN’DAN GELEN MEKTUP",
+     "BİTKİLER NASIL HAREKET EDER?",
+     "GAZLI GÖL",
+     "“GÖKYÜZÜNDEN MEKTUPLAR “ KAR KRİSTALLERİ (DİNLEME/İZLEME METNİ)"
+    ]
+   },
+   {
+    "ad": "Sağlık ve Spor",
+    "konular": [
+     "KAHVALTININ ÖNEMİ",
+     "SPOR YAP, BEYNİN FORMDA KALSIN!",
+     "OBEZİTE NEDİR?",
+     "ATATÜRK VE SPOR (DİNLEME/İZLEME METNİ)"
+    ]
+   }
+  ]
+ }
+}

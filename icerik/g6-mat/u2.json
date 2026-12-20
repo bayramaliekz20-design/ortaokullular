@@ -1,0 +1,213 @@
+{
+ "no": 2,
+ "ad": "Veriden Olasılığa",
+ "saat": 9,
+ "ciktilar": [
+  "MAT.6.6.1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Deneysel olasılık",
+   "ciktilar": [
+    "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Deney, çıktı, olay",
+     "h": "<p><b>Deney</b>: Sonucu önceden kesin bilinmeyen eylem (zar atmak, para atmak).<br><b>Çıktı</b>: Deneyin her bir sonucu (zar için 1, 2, …, 6).<br><b>Olay</b>: Çıktılardan oluşan istenen durum (\"çift sayı gelmesi\").</p>"
+    },
+    {
+     "b": "Gözleme dayalı olasılık",
+     "h": "<p>Bir deney çok kez tekrarlanır ve olayın kaç kez gerçekleştiği sayılır:</p><p style='text-align:center'><b>Deneysel olasılık = olayın gerçekleşme sayısı ÷ deneyin toplam tekrar sayısı</b></p><p>Bir para 50 kez atıldığında 22 kez yazı geldiyse yazı gelmesinin deneysel olasılığı {{22/50}} = {{11/25}} = 0,44 = %44 olur.</p><p>Deney sayısı arttıkça deneysel olasılık, beklenen (teorik) değere yaklaşır. Para için bu değer {{1/2}}'dir.</p><p>Olasılık 0 ile 1 arasında bir sayıdır: 0 → imkânsız, 1 → kesin.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir zar 60 kez atılıyor ve 12 kez 6 geliyor. 6 gelmesinin deneysel olasılığı kaçtır?",
+     "adim": [
+      "Olay sayısı: 12",
+      "Toplam deney: 60",
+      "12 ÷ 60"
+     ],
+     "cevap": "{{1/5}} = 0,2 = %20"
+    },
+    {
+     "s": "Bir torbadan geri atılarak 40 kez top çekiliyor: 10 kırmızı, 30 mavi. Bir sonraki çekilişte hangi rengin gelmesi daha olasıdır?",
+     "adim": [
+      "Kırmızı: {{10/40}} = {{1/4}}",
+      "Mavi: {{30/40}} = {{3/4}}",
+      "Mavinin deneysel olasılığı daha büyük"
+     ],
+     "cevap": "Mavi"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir para 20 kez atıldığında 9 kez tura geliyor. Tura gelmesinin deneysel olasılığı kaçtır?",
+     "o": [
+      "{{9/20}}",
+      "{{11/20}}",
+      "{{9/11}}",
+      "{{1/2}}"
+     ],
+     "d": 0,
+     "c": "9 ÷ 20."
+    },
+    {
+     "s": "Hangisi kesin olaydır?",
+     "o": [
+      "Zar atıldığında 7 gelmesi",
+      "Zar atıldığında 6'dan küçük veya 6 gelmesi",
+      "Paranın dik durması",
+      "Zarda 3 gelmesi"
+     ],
+     "d": 1,
+     "c": "Zarın tüm yüzleri 6 veya daha küçüktür."
+    },
+    {
+     "s": "Deney sayısı arttıkça deneysel olasılık beklenen olasılığa yaklaşır.",
+     "dy": true,
+     "c": "Büyük sayılar yasası."
+    },
+    {
+     "s": "Olasılığı 0 olan olaya ne denir?",
+     "o": [
+      "Kesin olay",
+      "İmkânsız olay",
+      "Eş olasılıklı olay",
+      "Çıktı"
+     ],
+     "d": 1,
+     "c": "Gerçekleşmesi mümkün olmayan olay."
+    },
+    {
+     "s": "Bir basketbolcu 25 atışın 15'inde basket yapmıştır. Basket yapmasının deneysel olasılığı yüzde kaçtır?",
+     "d": [
+      "60"
+     ],
+     "c": "15/25 = 0,6 = %60.",
+     "num": true
+    },
+    {
+     "s": "Deneysel olasılığı 0,3 olan bir olay 50 denemede yaklaşık kaç kez gerçekleşir?",
+     "d": [
+      "15"
+     ],
+     "c": "50 × 0,3 = 15.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir sınıfta yapılan 30 çekilişte 6 kez sarı kart çıkmıştır. 150 çekilişte yaklaşık kaç kez sarı kart çıkması beklenir?",
+   "adim": [
+    "Deneysel olasılık: 6 ÷ 30 = {{1/5}}",
+    "150 × {{1/5}} = 30"
+   ],
+   "cevap": "Yaklaşık 30 kez"
+  },
+  {
+   "s": "Olasılık değerlerini sıralayınız: kesin olay, imkânsız olay, para atışında yazı gelmesi.",
+   "adim": [
+    "İmkânsız: 0",
+    "Yazı: {{1/2}}",
+    "Kesin: 1"
+   ],
+   "cevap": "İmkânsız (0) < yazı ({{1/2}}) < kesin (1)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Bir zar 30 kez atıldığında 3 sayısı 4 kez gelmiştir. 3 gelmesinin deneysel olasılığı kaçtır?",
+   "o": [
+    "{{2/15}}",
+    "{{1/6}}",
+    "{{4/26}}",
+    "{{3/30}}"
+   ],
+   "d": 0,
+   "c": "4/30 = 2/15."
+  },
+  {
+   "s": "Hangisi bir olasılık değeri <b>olamaz</b>?",
+   "o": [
+    "0",
+    "0,75",
+    "1",
+    "1,2"
+   ],
+   "d": 3,
+   "c": "Olasılık 1'den büyük olamaz."
+  },
+  {
+   "s": "Bir torbadan geri atılarak çekilen 20 bilyenin 5'i yeşildir. Yeşil gelmesinin deneysel olasılığı yüzde kaçtır?",
+   "o": [
+    "%5",
+    "%20",
+    "%25",
+    "%40"
+   ],
+   "d": 2,
+   "c": "5/20 = %25."
+  },
+  {
+   "s": "Bir parayı 10 kez attığımızda tam 5 kez yazı gelmek zorundadır.",
+   "dy": false,
+   "c": "Deneysel sonuçlar beklenen değerden farklı olabilir."
+  },
+  {
+   "s": "Bir zarın atılması bir deneydir.",
+   "dy": true,
+   "c": "Sonucu önceden bilinmeyen eylem."
+  },
+  {
+   "s": "Bir okulda 200 öğrenciden 80'i servis kullanıyor. Rastgele seçilen bir öğrencinin servis kullanma olasılığı yaklaşık kaçtır?",
+   "o": [
+    "0,2",
+    "0,4",
+    "0,6",
+    "0,8"
+   ],
+   "d": 1,
+   "c": "80/200 = 0,4."
+  },
+  {
+   "s": "Zar atma deneyinde 'tek sayı gelmesi' olayının çıktıları hangileridir?",
+   "o": [
+    "1, 3, 5",
+    "2, 4, 6",
+    "1, 2, 3",
+    "5, 6"
+   ],
+   "d": 0,
+   "c": "Tek sayılar."
+  },
+  {
+   "s": "Bir oyunda 40 denemede 10 kez kazanılmıştır. Kazanmanın deneysel olasılığı ondalık olarak kaçtır?",
+   "d": [
+    "0,25"
+   ],
+   "c": "10/40 = 0,25.",
+   "num": true
+  },
+  {
+   "s": "Bir para 100 kez atılıyor, 47 kez yazı geliyor. Tura kaç kez gelmiştir?",
+   "d": [
+    "53"
+   ],
+   "c": "100 − 47 = 53.",
+   "num": true
+  },
+  {
+   "s": "Bir zar atıldığında kaç farklı çıktı oluşabilir?",
+   "d": [
+    "6"
+   ],
+   "c": "1, 2, 3, 4, 5, 6.",
+   "num": true
+  }
+ ]
+}

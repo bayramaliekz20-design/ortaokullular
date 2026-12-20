@@ -1,0 +1,494 @@
+{
+ "no": 7,
+ "ad": "Geometrik Nicelikler",
+ "saat": 35,
+ "ciktilar": [
+  "MAT.6.4.1",
+  "MAT.6.4.2",
+  "MAT.6.4.3",
+  "MAT.6.4.4",
+  "MAT.6.4.5",
+  "MAT.6.4.6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Alan ölçme birimleri",
+   "ciktilar": [
+    "MAT.6.4.1 Uzunluk ve alan ölçme birimleri arasındaki ilişkilerle ilgili analojik akıl yürütebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Birimler",
+     "h": "<p>Alan birimi, kenarı 1 birim olan karenin alanıdır: 1 m² kenarı 1 m olan karenin alanıdır.</p><p>1 m = 10 dm olduğu için 1 m² = 10 × 10 = <b>100 dm²</b>. Alan birimleri <b>100'er 100'er</b> büyür.</p><table class='t'><tr><th>km²</th><th>hm²</th><th>dam²</th><th>m²</th><th>dm²</th><th>cm²</th><th>mm²</th></tr><tr><td>× 100</td><td>× 100</td><td>× 100</td><td>1</td><td>÷ 100</td><td>÷ 100</td><td>÷ 100</td></tr></table>"
+    },
+    {
+     "b": "Tarım alanı birimleri",
+     "h": "<table class='t'><tr><th>Birim</th><th>Değeri</th></tr><tr><td>ar</td><td>1 dam² = 100 m²</td></tr><tr><td>dekar (dönüm)</td><td>1000 m²</td></tr><tr><td>hektar</td><td>1 hm² = 10 000 m²</td></tr></table><p>3 m² = 30 000 cm²; 25 000 m² = 2,5 hektar = 25 dekar.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "4,5 m² kaç cm²'dir?",
+     "adim": [
+      "m² → dm² → cm²: 2 basamak",
+      "× 100 × 100 = × 10 000",
+      "4,5 × 10 000"
+     ],
+     "cevap": "45 000 cm²"
+    },
+    {
+     "s": "Kenarları 50 m ve 80 m olan dikdörtgen biçimindeki tarlanın alanı kaç dekardır?",
+     "adim": [
+      "Alan: 50 × 80 = 4000 m²",
+      "1 dekar = 1000 m²"
+     ],
+     "cevap": "4 dekar"
+    }
+   ],
+   "test": [
+    {
+     "s": "1 m² kaç cm²'dir?",
+     "o": [
+      "100",
+      "1000",
+      "10 000",
+      "100 000"
+     ],
+     "d": 2,
+     "c": "100 × 100."
+    },
+    {
+     "s": "6 hektar kaç m²'dir?",
+     "o": [
+      "600",
+      "6000",
+      "60 000",
+      "600 000"
+     ],
+     "d": 2,
+     "c": "1 hektar = 10 000 m²."
+    },
+    {
+     "s": "1 dekar 1000 m²'dir.",
+     "dy": true,
+     "c": "Dönüm de denir."
+    },
+    {
+     "s": "2500 cm² kaç m²'dir?",
+     "o": [
+      "0,025",
+      "0,25",
+      "2,5",
+      "25"
+     ],
+     "d": 1,
+     "c": "2500 ÷ 10 000."
+    },
+    {
+     "s": "3 ar kaç m²'dir?",
+     "d": [
+      "300"
+     ],
+     "c": "1 ar = 100 m².",
+     "num": true
+    },
+    {
+     "s": "700 dm² kaç m²'dir?",
+     "d": [
+      "7"
+     ],
+     "c": "700 ÷ 100.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Paralelkenar ve üçgenin alanı",
+   "ciktilar": [
+    "MAT.6.4.2 Dikdörtgenin alan bağıntısına yönelik deneyimlerini paralelkenar ve üçgenin alan bağıntılarına yansıtabilme",
+    "MAT.6.4.3 Geometrik şekillerin alanları ile modellenen problemleri çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Paralelkenar",
+     "h": "<p>Paralelkenarın bir ucundan kesilen dik üçgen diğer uca taşınırsa <b>dikdörtgen</b> oluşur. Bu yüzden:</p><p style='text-align:center'><b>Paralelkenarın alanı = taban × yükseklik</b></p><div class='fig'><svg viewBox='0 0 240 110' width='240' role='img' aria-label='Paralelkenar ve yüksekliği'><polygon points='50,90 210,90 180,20 20,20' fill='none' stroke='currentColor' stroke-width='2'/><line x1='50' y1='20' x2='50' y2='90' stroke='#c0583a' stroke-dasharray='4'/><text x='54' y='60' font-size='12' fill='#c0583a'>h</text><text x='125' y='105' font-size='12' fill='currentColor'>a (taban)</text></svg></div>"
+    },
+    {
+     "b": "Üçgen",
+     "h": "<p>Eş iki üçgen birleştirilince bir paralelkenar oluşur. Bu yüzden:</p><p style='text-align:center'><b>Üçgenin alanı = (taban × yükseklik) ÷ 2</b></p><p>Yükseklik, bir köşeden karşı kenara (veya uzantısına) indirilen dikmedir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Tabanı 12 cm, yüksekliği 7 cm olan paralelkenarın alanı kaç cm²'dir?",
+     "adim": [
+      "Alan = taban × yükseklik",
+      "12 × 7"
+     ],
+     "cevap": "84 cm²"
+    },
+    {
+     "s": "Alanı 54 cm², tabanı 12 cm olan üçgenin bu tabana ait yüksekliği kaç cm'dir?",
+     "adim": [
+      "(12 × h) ÷ 2 = 54",
+      "12 × h = 108",
+      "h = 9"
+     ],
+     "cevap": "9 cm"
+    }
+   ],
+   "test": [
+    {
+     "s": "Tabanı 10 cm, yüksekliği 6 cm olan üçgenin alanı kaç cm²'dir?",
+     "o": [
+      "16",
+      "30",
+      "60",
+      "32"
+     ],
+     "d": 1,
+     "c": "60 ÷ 2."
+    },
+    {
+     "s": "Alanı 72 m², yüksekliği 8 m olan paralelkenarın tabanı kaç m'dir?",
+     "o": [
+      "8",
+      "9",
+      "64",
+      "18"
+     ],
+     "d": 1,
+     "c": "72 ÷ 8."
+    },
+    {
+     "s": "Taban ve yüksekliği aynı olan üçgenin alanı paralelkenarın alanının yarısıdır.",
+     "dy": true,
+     "c": "İki eş üçgen bir paralelkenar oluşturur."
+    },
+    {
+     "s": "Dik kenarları 6 cm ve 8 cm olan dik üçgenin alanı kaç cm²'dir?",
+     "o": [
+      "14",
+      "24",
+      "48",
+      "28"
+     ],
+     "d": 1,
+     "c": "(6 × 8) ÷ 2."
+    },
+    {
+     "s": "Tabanı 15 m, yüksekliği 4 m olan paralelkenar biçimindeki bahçenin alanı kaç m²'dir?",
+     "d": [
+      "60"
+     ],
+     "c": "15 × 4.",
+     "num": true
+    },
+    {
+     "s": "Tabanı 9 cm, yüksekliği 5 cm olan üçgenin alanı kaç cm²'dir?",
+     "d": [
+      "22,5"
+     ],
+     "c": "45 ÷ 2.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Çemberin uzunluğu",
+   "ciktilar": [
+    "MAT.6.4.4 Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik çıkarım yapabilme",
+    "MAT.6.4.5 Çemberin uzunluğu ile ilgili problemleri çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Pi sayısı",
+     "h": "<p>Farklı büyüklükteki çemberlerde <b>çevre ÷ çap</b> oranı hep aynıdır. Bu sabit sayıya <b>pi (π)</b> denir: π ≈ 3,14 (problemlerde çoğu zaman π = 3 alınır).</p><p style='text-align:center'><b>Çemberin uzunluğu = 2 · π · r = π · çap</b></p><p>r: yarıçap, çap = 2r.</p>"
+    },
+    {
+     "b": "Uygulamalar",
+     "h": "<ul><li>Bir tekerlek bir tam turda çevresi kadar yol alır.</li><li>Yarıçapı 5 cm olan çemberin uzunluğu (π = 3): 2 · 3 · 5 = 30 cm.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Yarıçapı 14 cm olan çemberin uzunluğu kaç cm'dir? (π = 3)",
+     "adim": [
+      "2 · π · r",
+      "2 · 3 · 14"
+     ],
+     "cevap": "84 cm"
+    },
+    {
+     "s": "Çapı 50 cm olan bir bisiklet tekerleği 100 tur attığında kaç m yol alır? (π = 3)",
+     "adim": [
+      "Bir tur: π · çap = 3 · 50 = 150 cm",
+      "100 tur: 15 000 cm",
+      "15 000 cm = 150 m"
+     ],
+     "cevap": "150 m"
+    }
+   ],
+   "test": [
+    {
+     "s": "Çapı 10 cm olan çemberin uzunluğu kaç cm'dir? (π = 3)",
+     "o": [
+      "15",
+      "30",
+      "60",
+      "300"
+     ],
+     "d": 1,
+     "c": "3 · 10."
+    },
+    {
+     "s": "Uzunluğu 48 cm olan çemberin yarıçapı kaç cm'dir? (π = 3)",
+     "o": [
+      "4",
+      "8",
+      "16",
+      "24"
+     ],
+     "d": 1,
+     "c": "2 · 3 · r = 48 → r = 8."
+    },
+    {
+     "s": "Bir çemberin uzunluğunun çapına oranı çemberin büyüklüğüne göre değişir.",
+     "dy": false,
+     "c": "Bu oran her zaman π'dir."
+    },
+    {
+     "s": "π sayısının yaklaşık değeri hangisidir?",
+     "o": [
+      "2,14",
+      "3,14",
+      "3,41",
+      "4,13"
+     ],
+     "d": 1,
+     "c": "π ≈ 3,14."
+    },
+    {
+     "s": "Yarıçapı 7 m olan dairesel bir havuzun etrafı çitle çevrilecektir. Kaç m çit gerekir? (π = 3)",
+     "d": [
+      "42"
+     ],
+     "c": "2 · 3 · 7.",
+     "num": true
+    },
+    {
+     "s": "Yarıçapı 20 cm olan bir tekerlek 5 tur attığında kaç cm yol alır? (π = 3)",
+     "d": [
+      "600"
+     ],
+     "c": "Bir tur 120 cm.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Merkez açı ve yay uzunluğu",
+   "ciktilar": [
+    "MAT.6.4.6 Çemberde merkez açının ölçüsü ile gördüğü yayın uzunluğu arasındaki ilişkiye dair tümevarımsal akıl yürütebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Merkez açı",
+     "h": "<p>Köşesi çemberin merkezinde olan açıya <b>merkez açı</b>, açının kolları arasında kalan çember parçasına <b>yay</b> denir. Tam çember 360°'dir.</p><p>Merkez açı kaç katına çıkarsa gördüğü yayın uzunluğu da o kadar katına çıkar:</p><p style='text-align:center'><b>Yay uzunluğu = çemberin uzunluğu × (merkez açı ÷ 360°)</b></p>"
+    },
+    {
+     "b": "Örnek değerler",
+     "h": "<table class='t'><tr><th>Merkez açı</th><th>Çemberin ne kadarı</th></tr><tr><td>90°</td><td>{{1/4}}</td></tr><tr><td>120°</td><td>{{1/3}}</td></tr><tr><td>180°</td><td>{{1/2}}</td></tr><tr><td>60°</td><td>{{1/6}}</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Yarıçapı 6 cm olan çemberde 120°'lik merkez açının gördüğü yay kaç cm'dir? (π = 3)",
+     "adim": [
+      "Çember: 2 · 3 · 6 = 36 cm",
+      "120° → {{1/3}}",
+      "36 ÷ 3"
+     ],
+     "cevap": "12 cm"
+    },
+    {
+     "s": "Uzunluğu 60 cm olan çemberde 15 cm'lik yayı gören merkez açı kaç derecedir?",
+     "adim": [
+      "15 ÷ 60 = {{1/4}}",
+      "360° × {{1/4}}"
+     ],
+     "cevap": "90°"
+    }
+   ],
+   "test": [
+    {
+     "s": "Tam çember kaç derecedir?",
+     "o": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "d": 3,
+     "c": "Bir tam tur."
+    },
+    {
+     "s": "Uzunluğu 72 cm olan çemberde 90°'lik merkez açının gördüğü yay kaç cm'dir?",
+     "o": [
+      "8",
+      "18",
+      "24",
+      "36"
+     ],
+     "d": 1,
+     "c": "72 ÷ 4."
+    },
+    {
+     "s": "Merkez açı iki katına çıkarsa gördüğü yay da iki katına çıkar.",
+     "dy": true,
+     "c": "Doğru orantılıdır."
+    },
+    {
+     "s": "Bir çemberin {{1/6}}'sı kadar olan yayı gören merkez açı kaç derecedir?",
+     "o": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ],
+     "d": 2,
+     "c": "360 ÷ 6."
+    },
+    {
+     "s": "Uzunluğu 90 cm olan çemberde 180°'lik merkez açının gördüğü yay kaç cm'dir?",
+     "d": [
+      "45"
+     ],
+     "c": "Yarım çember.",
+     "num": true
+    },
+    {
+     "s": "Uzunluğu 40 cm olan çemberde 10 cm'lik yayı gören merkez açı kaç derecedir?",
+     "d": [
+      "90"
+     ],
+     "c": "10/40 = 1/4.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir parkın krokisinde paralelkenar biçimindeki çim alanın tabanı 30 m, yüksekliği 20 m; ortasındaki dairesel havuzun yarıçapı 5 m'dir. Havuzun etrafına kaç m bordür döşenir? Çim alan kaç m²'dir (havuz dahil)? (π = 3)",
+   "adim": [
+    "Bordür = çember uzunluğu: 2 · 3 · 5 = 30 m",
+    "Alan = 30 × 20 = 600 m²"
+   ],
+   "cevap": "30 m bordür; 600 m²"
+  },
+  {
+   "s": "Üçgen biçimindeki bir arsanın tabanı 40 m, yüksekliği 25 m'dir. Arsa kaç dekardır?",
+   "adim": [
+    "Alan: (40 × 25) ÷ 2 = 500 m²",
+    "1 dekar = 1000 m²"
+   ],
+   "cevap": "0,5 dekar (yarım dönüm)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Tabanı 14 cm, yüksekliği 5 cm olan paralelkenarın alanı kaç cm²'dir?",
+   "o": [
+    "35",
+    "70",
+    "19",
+    "140"
+   ],
+   "d": 1,
+   "c": "14 × 5."
+  },
+  {
+   "s": "Yarıçapı 9 cm olan çemberin uzunluğu kaç cm'dir? (π = 3)",
+   "o": [
+    "27",
+    "54",
+    "81",
+    "243"
+   ],
+   "d": 1,
+   "c": "2 · 3 · 9."
+  },
+  {
+   "s": "Bir çemberde 60°'lik merkez açının gördüğü yay 8 cm ise çemberin uzunluğu kaç cm'dir?",
+   "o": [
+    "24",
+    "36",
+    "48",
+    "60"
+   ],
+   "d": 2,
+   "c": "60° → 1/6; 8 × 6."
+  },
+  {
+   "s": "5 m² kaç dm²'dir?",
+   "o": [
+    "50",
+    "500",
+    "5000",
+    "50 000"
+   ],
+   "d": 1,
+   "c": "× 100."
+  },
+  {
+   "s": "Üçgenin alanı taban ile yüksekliğin çarpımına eşittir.",
+   "dy": false,
+   "c": "Çarpımın yarısıdır."
+  },
+  {
+   "s": "Bir tekerlek bir tam dönüşte çemberinin uzunluğu kadar yol alır.",
+   "dy": true,
+   "c": "Tekerleğin çevresi zemine bir kez değer."
+  },
+  {
+   "s": "Alanı 40 cm² olan üçgenin yüksekliği 8 cm ise tabanı kaç cm'dir?",
+   "o": [
+    "5",
+    "10",
+    "16",
+    "20"
+   ],
+   "d": 1,
+   "c": "(t × 8) ÷ 2 = 40 → t = 10."
+  },
+  {
+   "s": "Kenarı 100 m olan kare biçimindeki tarla kaç hektardır?",
+   "d": [
+    "1"
+   ],
+   "c": "10 000 m² = 1 hektar.",
+   "num": true
+  },
+  {
+   "s": "Çapı 16 cm olan çemberin uzunluğu kaç cm'dir? (π = 3)",
+   "d": [
+    "48"
+   ],
+   "c": "3 · 16.",
+   "num": true
+  },
+  {
+   "s": "Uzunluğu 36 cm olan çemberde 270°'lik merkez açının gördüğü yay kaç cm'dir?",
+   "d": [
+    "27"
+   ],
+   "c": "36 × 3/4.",
+   "num": true
+  }
+ ]
+}

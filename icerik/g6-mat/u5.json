@@ -1,0 +1,396 @@
+{
+ "no": 5,
+ "ad": "Geometrik Şekiller",
+ "saat": 20,
+ "ciktilar": [
+  "MAT.6.3.1",
+  "MAT.6.3.2",
+  "MAT.6.3.3",
+  "MAT.6.3.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Paralel iki doğru ve bir kesenle oluşan açılar",
+   "ciktilar": [
+    "MAT.6.3.1 İki paralel doğru ve bir kesen ile oluşan açıları sınıflandırabilme",
+    "MAT.6.3.2 İki paralel doğrunun iki kesenle oluşturduğu şekillerin özelliklerine dair çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Açı çiftleri",
+     "h": "<div class='fig'><svg viewBox='0 0 260 150' width='260' role='img' aria-label='İki paralel doğru ve bir kesen'><line x1='10' y1='45' x2='250' y2='45' stroke='currentColor'/><line x1='10' y1='110' x2='250' y2='110' stroke='currentColor'/><line x1='90' y1='5' x2='190' y2='145' stroke='#c0583a' stroke-width='2'/><text x='238' y='40' font-size='12' fill='currentColor'>d1</text><text x='238' y='105' font-size='12' fill='currentColor'>d2</text><text x='93' y='40' font-size='12' fill='currentColor'>1</text><text x='128' y='40' font-size='12' fill='currentColor'>2</text><text x='100' y='60' font-size='12' fill='currentColor'>4</text><text x='128' y='60' font-size='12' fill='currentColor'>3</text><text x='140' y='105' font-size='12' fill='currentColor'>5</text><text x='176' y='105' font-size='12' fill='currentColor'>6</text><text x='148' y='126' font-size='12' fill='currentColor'>8</text><text x='176' y='126' font-size='12' fill='currentColor'>7</text></svg></div><table class='t'><tr><th>Açı çifti</th><th>Örnek</th><th>İlişki</th></tr><tr><td>Yöndeş açılar</td><td>1 ve 5, 2 ve 6</td><td>Eşit</td></tr><tr><td>İç ters açılar</td><td>3 ve 5, 4 ve 6</td><td>Eşit</td></tr><tr><td>Dış ters açılar</td><td>1 ve 7, 2 ve 8</td><td>Eşit</td></tr><tr><td>Karşı durumlu iç açılar</td><td>4 ve 5, 3 ve 6</td><td>Toplamı 180°</td></tr><tr><td>Ters açılar</td><td>1 ve 3, 2 ve 4</td><td>Eşit</td></tr><tr><td>Komşu bütünler açılar</td><td>1 ve 2</td><td>Toplamı 180°</td></tr></table>"
+    },
+    {
+     "b": "Özet",
+     "h": "<p>Paralel iki doğru bir kesenle kesildiğinde oluşan sekiz açıdan <b>dar açıların hepsi eşit</b>, <b>geniş açıların hepsi eşit</b>tir; bir dar ve bir geniş açının toplamı 180°'dir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Şekilde 1 numaralı açı 65° ise 6 ve 7 numaralı açılar kaç derecedir?",
+     "adim": [
+      "1 ile 2 komşu bütünler: 2 = 180° − 65° = 115°",
+      "6, 2 ile yöndeş → 115°",
+      "7, 1 ile dış ters → 65°"
+     ],
+     "cevap": "6 = 115°, 7 = 65°"
+    },
+    {
+     "s": "Karşı durumlu iç açılardan biri 3x, diğeri 2x ise x kaçtır?",
+     "adim": [
+      "Karşı durumlu iç açılar bütünlerdir",
+      "3x + 2x = 180°",
+      "5x = 180°"
+     ],
+     "cevap": "x = 36°"
+    }
+   ],
+   "test": [
+    {
+     "s": "Paralel iki doğru ve bir kesende yöndeş açılar için hangisi doğrudur?",
+     "o": [
+      "Toplamları 90°",
+      "Eşittir",
+      "Toplamları 180°",
+      "Biri diğerinin iki katı"
+     ],
+     "d": 1,
+     "c": "Yöndeş açılar eştir."
+    },
+    {
+     "s": "İç ters açılardan biri 48° ise diğeri kaç derecedir?",
+     "o": [
+      "42°",
+      "48°",
+      "132°",
+      "96°"
+     ],
+     "d": 1,
+     "c": "İç ters açılar eşittir."
+    },
+    {
+     "s": "Karşı durumlu iç açılardan biri 110° ise diğeri kaç derecedir?",
+     "o": [
+      "70°",
+      "90°",
+      "110°",
+      "250°"
+     ],
+     "d": 0,
+     "c": "Toplamları 180°."
+    },
+    {
+     "s": "Ters açılar her zaman eşittir.",
+     "dy": true,
+     "c": "Kesişen iki doğrunun oluşturduğu ters açılar eşittir."
+    },
+    {
+     "s": "Şekilde 4 numaralı açı 130° ise 8 numaralı açı kaç derecedir?",
+     "d": [
+      "130"
+     ],
+     "c": "4 ve 8 yöndeştir.",
+     "num": true
+    },
+    {
+     "s": "Paralel iki doğru ve bir kesen ile oluşan dar açılardan biri 55° ise geniş açılardan biri kaç derecedir?",
+     "d": [
+      "125"
+     ],
+     "c": "180 − 55.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Dörtgenler ve köşegenleri",
+   "ciktilar": [
+    "MAT.6.3.3 Birbirini ortalayan doğru parçalarını köşegen kabul eden dörtgenlere yönelik çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Köşegenleri birbirini ortalayan dörtgenler",
+     "h": "<p>Köşegenleri <b>birbirini ortalayan</b> (orta noktalarında kesişen) her dörtgen bir <b>paralelkenardır</b>.</p><table class='t'><tr><th>Dörtgen</th><th>Köşegenler</th></tr><tr><td>Paralelkenar</td><td>Birbirini ortalar</td></tr><tr><td>Dikdörtgen</td><td>Birbirini ortalar ve uzunlukları eşittir</td></tr><tr><td>Eşkenar dörtgen</td><td>Birbirini ortalar ve birbirine diktir</td></tr><tr><td>Kare</td><td>Birbirini ortalar, eşittir ve diktir</td></tr><tr><td>Yamuk</td><td>Genel olarak birbirini ortalamaz</td></tr></table>"
+    },
+    {
+     "b": "Kenar ve açı özellikleri",
+     "h": "<ul><li><b>Paralelkenar</b>: Karşılıklı kenarlar paralel ve eşit; karşılıklı açılar eşit; ardışık açılar toplamı 180°.</li><li><b>Dikdörtgen</b>: Tüm açılar 90°.</li><li><b>Eşkenar dörtgen</b>: Dört kenar eşit.</li><li><b>Kare</b>: Dört kenar eşit, açılar 90°.</li><li><b>Yamuk</b>: Yalnız bir çift karşılıklı kenar paralel.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Köşegenleri birbirini ortalayan ve birbirine dik olan, fakat uzunlukları farklı olan dörtgen hangisidir?",
+     "adim": [
+      "Birbirini ortalar → paralelkenar ailesi",
+      "Dik → eşkenar dörtgen veya kare",
+      "Uzunluklar farklı → kare değil"
+     ],
+     "cevap": "Eşkenar dörtgen"
+    },
+    {
+     "s": "Bir paralelkenarın bir açısı 70° ise diğer açıları kaç derecedir?",
+     "adim": [
+      "Karşı açı eşit: 70°",
+      "Ardışık açı: 180° − 70° = 110°"
+     ],
+     "cevap": "70°, 110°, 110°"
+    }
+   ],
+   "test": [
+    {
+     "s": "Köşegenlerinin uzunlukları eşit olan ve birbirini ortalayan dörtgen aşağıdakilerden hangisi olabilir?",
+     "o": [
+      "Yamuk",
+      "Dikdörtgen",
+      "Eşkenar dörtgen (kare olmayan)",
+      "Deltoit"
+     ],
+     "d": 1,
+     "c": "Dikdörtgenin köşegenleri eşittir."
+    },
+    {
+     "s": "Yalnızca bir çift karşılıklı kenarı paralel olan dörtgen hangisidir?",
+     "o": [
+      "Paralelkenar",
+      "Kare",
+      "Yamuk",
+      "Dikdörtgen"
+     ],
+     "d": 2,
+     "c": "Yamuğun tanımı."
+    },
+    {
+     "s": "Her kare aynı zamanda bir eşkenar dörtgendir.",
+     "dy": true,
+     "c": "Karenin dört kenarı eşittir."
+    },
+    {
+     "s": "Her paralelkenarın köşegenleri birbirine diktir.",
+     "dy": false,
+     "c": "Yalnızca eşkenar dörtgen ve karede diktir."
+    },
+    {
+     "s": "Bir paralelkenarın ardışık iki açısından biri 125° ise diğeri kaç derecedir?",
+     "d": [
+      "55"
+     ],
+     "c": "180 − 125.",
+     "num": true
+    },
+    {
+     "s": "Bir dikdörtgenin köşegenlerinden biri 10 cm ise diğeri kaç cm'dir?",
+     "d": [
+      "10"
+     ],
+     "c": "Dikdörtgenin köşegenleri eşittir.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Üçgen ve dörtgenlerde açı problemleri",
+   "ciktilar": [
+    "MAT.6.3.4 Üçgen, yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen ve karenin açıları ile ilgili problemleri çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Açılar toplamı",
+     "h": "<ul><li>Üçgenin iç açıları toplamı <b>180°</b>.</li><li>Dörtgenin iç açıları toplamı <b>360°</b> (bir köşegen dörtgeni iki üçgene ayırır).</li><li>Eşkenar üçgenin her açısı 60°; ikizkenar üçgende taban açıları eşit.</li><li>Yamukta paralel kenarlar arasındaki aynı yan taraftaki açıların toplamı 180°.</li></ul>"
+    },
+    {
+     "b": "Örnek tablo",
+     "h": "<table class='t'><tr><th>Şekil</th><th>Verilen</th><th>Bulunan</th></tr><tr><td>Üçgen</td><td>50°, 70°</td><td>60°</td></tr><tr><td>İkizkenar üçgen</td><td>Tepe açısı 40°</td><td>Taban açıları 70°</td></tr><tr><td>Dörtgen</td><td>90°, 100°, 80°</td><td>90°</td></tr><tr><td>Yamuk</td><td>Alt taban açısı 65°</td><td>Aynı kenar üstündeki açı 115°</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "İkizkenar bir üçgenin taban açılarından biri 52° ise tepe açısı kaç derecedir?",
+     "adim": [
+      "Taban açıları eşit: 52° + 52° = 104°",
+      "180° − 104°"
+     ],
+     "cevap": "76°"
+    },
+    {
+     "s": "Bir dörtgenin açıları x, 2x, 3x ve 4x'tir. En büyük açı kaç derecedir?",
+     "adim": [
+      "x + 2x + 3x + 4x = 360°",
+      "10x = 360° → x = 36°",
+      "4x = 144°"
+     ],
+     "cevap": "144°"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir üçgenin iki açısı 45° ve 75° ise üçüncü açı kaç derecedir?",
+     "o": [
+      "50°",
+      "60°",
+      "70°",
+      "120°"
+     ],
+     "d": 1,
+     "c": "180 − 120."
+    },
+    {
+     "s": "Eşkenar üçgenin bir açısı kaç derecedir?",
+     "o": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+     ],
+     "d": 1,
+     "c": "180 ÷ 3."
+    },
+    {
+     "s": "Bir yamukta paralel kenarlar arasında kalan, aynı yan kenar üzerindeki açılardan biri 72° ise diğeri kaç derecedir?",
+     "o": [
+      "72°",
+      "98°",
+      "108°",
+      "118°"
+     ],
+     "d": 2,
+     "c": "Toplam 180°."
+    },
+    {
+     "s": "Bir üçgenin iki açısı dik açı olabilir.",
+     "dy": false,
+     "c": "İki dik açı 180° eder; üçüncü açıya yer kalmaz."
+    },
+    {
+     "s": "Bir dörtgenin üç açısı 85°, 95° ve 100° ise dördüncü açı kaç derecedir?",
+     "d": [
+      "80"
+     ],
+     "c": "360 − 280.",
+     "num": true
+    },
+    {
+     "s": "İkizkenar bir üçgenin tepe açısı 100° ise taban açılarından biri kaç derecedir?",
+     "d": [
+      "40"
+     ],
+     "c": "(180 − 100) ÷ 2.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "ABCD paralelkenarında A açısı (2x + 10)°, B açısı (3x − 30)° ise A açısı kaç derecedir?",
+   "adim": [
+    "A ve B ardışık açılardır: toplam 180°",
+    "2x + 10 + 3x − 30 = 180 → 5x = 200 → x = 40",
+    "A = 2·40 + 10"
+   ],
+   "cevap": "90° (paralelkenar bu durumda dikdörtgendir)"
+  },
+  {
+   "s": "İki paralel doğru bir kesenle kesiliyor. Yöndeş iki açı (4x − 20)° ve (2x + 40)° ise x kaçtır?",
+   "adim": [
+    "Yöndeş açılar eşittir",
+    "4x − 20 = 2x + 40",
+    "2x = 60"
+   ],
+   "cevap": "x = 30"
+  }
+ ],
+ "test": [
+  {
+   "s": "Paralel iki doğru ve bir kesenle oluşan açılardan hangileri her zaman bütünlerdir?",
+   "o": [
+    "Yöndeş açılar",
+    "İç ters açılar",
+    "Karşı durumlu iç açılar",
+    "Dış ters açılar"
+   ],
+   "d": 2,
+   "c": "Toplamları 180°."
+  },
+  {
+   "s": "Köşegenleri birbirini dik ortalayan ve eşit olan dörtgen hangisidir?",
+   "o": [
+    "Dikdörtgen",
+    "Kare",
+    "Eşkenar dörtgen",
+    "Yamuk"
+   ],
+   "d": 1,
+   "c": "Karenin özellikleri."
+  },
+  {
+   "s": "Bir üçgenin açıları 2x, 3x ve 4x ise en küçük açı kaç derecedir?",
+   "o": [
+    "20°",
+    "40°",
+    "60°",
+    "80°"
+   ],
+   "d": 1,
+   "c": "9x = 180 → x = 20; 2x = 40°."
+  },
+  {
+   "s": "Dış ters açılardan biri 140° ise diğeri kaç derecedir?",
+   "o": [
+    "40°",
+    "140°",
+    "220°",
+    "70°"
+   ],
+   "d": 1,
+   "c": "Dış ters açılar eşittir."
+  },
+  {
+   "s": "Dörtgenin iç açıları toplamı 360°'dir.",
+   "dy": true,
+   "c": "Köşegen iki üçgen oluşturur: 2 × 180°."
+  },
+  {
+   "s": "Yamuğun köşegenleri her zaman birbirini ortalar.",
+   "dy": false,
+   "c": "Ortalasaydı paralelkenar olurdu."
+  },
+  {
+   "s": "Bir eşkenar dörtgenin bir açısı 60° ise diğer açılardan biri kaç derece olabilir?",
+   "o": [
+    "30°",
+    "90°",
+    "120°",
+    "150°"
+   ],
+   "d": 2,
+   "c": "Ardışık açılar toplamı 180°."
+  },
+  {
+   "s": "Dik üçgenin dar açılarından biri 34° ise diğeri kaç derecedir?",
+   "d": [
+    "56"
+   ],
+   "c": "90 − 34.",
+   "num": true
+  },
+  {
+   "s": "Paralel iki doğru ve bir kesende iç ters açılardan biri 3x, diğeri 75° ise x kaçtır?",
+   "d": [
+    "25"
+   ],
+   "c": "3x = 75.",
+   "num": true
+  },
+  {
+   "s": "Bir dikdörtgenin tüm iç açılarının toplamı kaç derecedir?",
+   "d": [
+    "360"
+   ],
+   "c": "4 × 90.",
+   "num": true
+  }
+ ]
+}

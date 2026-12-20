@@ -1,0 +1,529 @@
+{
+ "no": 3,
+ "ad": "Kareköklü İfadeler",
+ "saat": 21,
+ "ciktilar": [
+  "M.8.1.3.1",
+  "M.8.1.3.2",
+  "M.8.1.3.3",
+  "M.8.1.3.4",
+  "M.8.1.3.5",
+  "M.8.1.3.6",
+  "M.8.1.3.7",
+  "M.8.1.3.8"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Tam kare sayılar ve karekök",
+   "ciktilar": [
+    "M.8.1.3.1 Tam kare sayılarla karekökleri arasındaki ilişkiyi belirler",
+    "M.8.1.3.2 Tam kare olmayan kareköklü sayının hangi iki doğal sayı arasında olduğunu belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Tam kare ve karekök",
+     "h": "<p>Bir doğal sayının karesi olan sayılara <b>tam kare sayı</b> denir: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, …</p><p>Alanı 49 cm² olan karenin bir kenarı 7 cm'dir. Bu ilişki <b>karekök</b> ile gösterilir: √49 = 7.</p><div class='box key'><b>Kural</b>√(a²) = a (a ≥ 0). Karekök ile kare alma birbirinin tersidir.</div>"
+    },
+    {
+     "b": "Tam kare olmayan sayılar",
+     "h": "<p>√31 bir doğal sayı değildir. Hangi iki doğal sayı arasında olduğunu bulmak için 31'e en yakın tam kareler bulunur:</p><p>25 &lt; 31 &lt; 36 → √25 &lt; √31 &lt; √36 → <b>5 &lt; √31 &lt; 6</b></p><p>31, 36'ya daha yakın olduğu için √31 yaklaşık 6'ya daha yakındır (≈ 5,57).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "√90 hangi iki ardışık doğal sayı arasındadır?",
+     "adim": [
+      "81 < 90 < 100",
+      "√81 = 9, √100 = 10"
+     ],
+     "cevap": "9 ile 10 arasında"
+    },
+    {
+     "s": "Alanı 144 m² olan kare biçimindeki bahçenin çevresi kaç metredir?",
+     "adim": [
+      "Bir kenar √144 = 12 m",
+      "Çevre = 4 × 12"
+     ],
+     "cevap": "48 m"
+    },
+    {
+     "s": "√n sayısı 6 ile 7 arasında ise n'nin alabileceği kaç farklı doğal sayı değeri vardır?",
+     "adim": [
+      "36 < n < 49",
+      "n = 37, 38, …, 48",
+      "48 − 37 + 1 = 12"
+     ],
+     "cevap": "12"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi tam kare sayıdır?",
+     "o": [
+      "50",
+      "72",
+      "121",
+      "140"
+     ],
+     "d": 2,
+     "c": "11² = 121."
+    },
+    {
+     "s": "√169 kaçtır?",
+     "d": [
+      "13"
+     ],
+     "num": true,
+     "c": "13² = 169."
+    },
+    {
+     "s": "√55 hangi iki doğal sayı arasındadır?",
+     "o": [
+      "6 ve 7",
+      "7 ve 8",
+      "5 ve 6",
+      "8 ve 9"
+     ],
+     "d": 1,
+     "c": "49 < 55 < 64."
+    },
+    {
+     "s": "√40 en çok hangi doğal sayıya yakındır?",
+     "d": [
+      "6"
+     ],
+     "num": true,
+     "c": "36 < 40 < 49 ve 40, 36'ya daha yakın: 6."
+    },
+    {
+     "s": "Bir kenarı √20 cm olan karenin alanı kaç cm²'dir?",
+     "d": [
+      "20"
+     ],
+     "num": true,
+     "c": "(√20)² = 20."
+    },
+    {
+     "s": "1 ile 100 arasında (1 ve 100 dahil) kaç tam kare sayı vardır?",
+     "d": [
+      "10"
+     ],
+     "num": true,
+     "c": "1², 2², …, 10²: 10 tane."
+    },
+    {
+     "s": "√(5²) = 5 eşitliği doğrudur.",
+     "dy": true,
+     "c": "Karekök ve kare birbirini götürür."
+    },
+    {
+     "s": "4 < √x < 5 koşulunu sağlayan en büyük x doğal sayısı kaçtır?",
+     "d": [
+      "24"
+     ],
+     "num": true,
+     "c": "16 < x < 25, en büyük x = 24."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kareköklü ifadelerle işlemler",
+   "ciktilar": [
+    "M.8.1.3.3 a√b biçiminde yazar, katsayıyı kök içine alır",
+    "M.8.1.3.4 Çarpma ve bölme yapar",
+    "M.8.1.3.5 Toplama ve çıkarma yapar",
+    "M.8.1.3.6 Çarpımı doğal sayı yapan çarpanlara örnek verir"
+   ],
+   "anlatim": [
+    {
+     "b": "a√b biçiminde yazma",
+     "h": "<p>Kök içindeki sayı, bir çarpanı tam kare olacak şekilde ayrılır:</p><p>√72 = √(36 × 2) = 6√2      √50 = √(25 × 2) = 5√2</p><p>Tersine, katsayı kök içine karesi alınarak girer: 3√5 = √(9 × 5) = √45.</p><div class='box key'><b>İpucu</b>En büyük tam kare çarpanı seç: √72 = √(4 × 18) = 2√18 de doğrudur ama sadeleşmemiştir; 2√18 = 2 × 3√2 = 6√2.</div>"
+    },
+    {
+     "b": "Çarpma ve bölme",
+     "h": "<p>√a × √b = √(a × b)     √a ÷ √b = √(a ÷ b)</p><p>√8 × √2 = √16 = 4     3√6 × 2√3 = 6√18 = 6 × 3√2 = 18√2     √75 ÷ √3 = √25 = 5</p>"
+    },
+    {
+     "b": "Toplama ve çıkarma",
+     "h": "<p>Yalnızca kök içleri <b>aynı</b> olan ifadeler toplanıp çıkarılabilir; katsayılar toplanır:</p><p>4√3 + 2√3 = 6√3     √12 + √27 = 2√3 + 3√3 = 5√3</p><div class='box warn'><b>Sık yapılan hata</b>√9 + √16 ≠ √25. Doğrusu 3 + 4 = 7. Kök içleri toplanmaz.</div>"
+    },
+    {
+     "b": "Çarpınca doğal sayı yapan çarpan",
+     "h": "<p>√12 = 2√3 olduğundan √12 × √3 = √36 = 6 bir doğal sayıdır. Kök içini tam kare yapan en küçük çarpan aranır: √18 ifadesini doğal sayı yapan en küçük çarpan √2'dir (√18 × √2 = √36 = 6).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "√48 + √75 − √27 işleminin sonucu nedir?",
+     "adim": [
+      "√48 = 4√3, √75 = 5√3, √27 = 3√3",
+      "(4 + 5 − 3)√3"
+     ],
+     "cevap": "6√3"
+    },
+    {
+     "s": "2√5 × 3√10 işleminin sonucunu a√b biçiminde yazınız.",
+     "adim": [
+      "Katsayılar: 2 × 3 = 6, kökler: √50",
+      "√50 = 5√2",
+      "6 × 5√2 = 30√2"
+     ],
+     "cevap": "30√2"
+    },
+    {
+     "s": "Kenar uzunlukları √18 cm ve √8 cm olan dikdörtgenin çevresi ve alanı nedir?",
+     "adim": [
+      "√18 = 3√2, √8 = 2√2",
+      "Çevre = 2 × (3√2 + 2√2) = 10√2 cm",
+      "Alan = √18 × √8 = √144 = 12 cm²"
+     ],
+     "cevap": "Çevre 10√2 cm, alan 12 cm²"
+    }
+   ],
+   "test": [
+    {
+     "s": "√98 ifadesinin a√b biçiminde yazılışı hangisidir?",
+     "o": [
+      "7√2",
+      "2√7",
+      "9√8",
+      "49√2"
+     ],
+     "d": 0,
+     "c": "√(49 × 2) = 7√2."
+    },
+    {
+     "s": "4√3 ifadesi hangisine eşittir?",
+     "o": [
+      "√12",
+      "√48",
+      "√7",
+      "√36"
+     ],
+     "d": 1,
+     "c": "√(16 × 3) = √48."
+    },
+    {
+     "s": "√20 × √5 kaçtır?",
+     "d": [
+      "10"
+     ],
+     "num": true,
+     "c": "√100 = 10."
+    },
+    {
+     "s": "√32 + √8 işleminin sonucu hangisidir?",
+     "o": [
+      "√40",
+      "6√2",
+      "4√2",
+      "8√2"
+     ],
+     "d": 1,
+     "c": "4√2 + 2√2 = 6√2."
+    },
+    {
+     "s": "√90 ÷ √10 kaçtır?",
+     "d": [
+      "3"
+     ],
+     "num": true,
+     "c": "√9 = 3."
+    },
+    {
+     "s": "√16 + √9 = √25 eşitliği doğrudur.",
+     "dy": false,
+     "c": "4 + 3 = 7, √25 = 5."
+    },
+    {
+     "s": "√45 ile çarpıldığında sonucu doğal sayı yapan en küçük kareköklü ifade hangisidir?",
+     "o": [
+      "√3",
+      "√5",
+      "√9",
+      "√15"
+     ],
+     "d": 1,
+     "c": "√45 = 3√5; √5 ile çarpılınca 3 × 5 = 15."
+    },
+    {
+     "s": "(2√3)² kaçtır?",
+     "d": [
+      "12"
+     ],
+     "num": true,
+     "c": "4 × 3 = 12."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Ondalık ifadelerin karekökü ve gerçek sayılar",
+   "ciktilar": [
+    "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler",
+    "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Ondalık ifadelerin karekökü",
+     "h": "<p>Ondalık sayı kesre çevrilir; pay ve payda tam kare ise karekök kolayca bulunur:</p><p>√0,09 = √{{9/100}} = {{3/10}} = 0,3     √1,44 = √{{144/100}} = {{12/10}} = 1,2</p><p>0,4 tam kare değildir: {{40/100}} → √40 bir doğal sayı değil.</p>"
+    },
+    {
+     "b": "Rasyonel, irrasyonel, gerçek",
+     "h": "<ul><li><b>Rasyonel sayılar:</b> {{a/b}} (a, b tam sayı, b ≠ 0) biçiminde yazılabilen sayılar: 3, −{{2/5}}, 0,75, 0,333…, √25.</li><li><b>İrrasyonel sayılar:</b> Kesir olarak yazılamayan, ondalık gösterimi devirsiz ve sonsuz olan sayılar: √2, √3, √10, π.</li><li><b>Gerçek (reel) sayılar:</b> Rasyonel ve irrasyonel sayıların tamamı. Sayı doğrusunun her noktası bir gerçek sayıdır.</li></ul><div class='box key'><b>Hızlı test</b>Kök içi tam kare (ya da payı ve paydası tam kare olan kesir) ise karekök rasyoneldir; değilse irrasyoneldir.</div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "√0,16 + √0,25 işleminin sonucu kaçtır?",
+     "adim": [
+      "√0,16 = 0,4",
+      "√0,25 = 0,5",
+      "0,4 + 0,5"
+     ],
+     "cevap": "0,9"
+    },
+    {
+     "s": "√36, √12, π, −{{3/4}}, 0,7 sayılarından hangileri irrasyoneldir?",
+     "adim": [
+      "√36 = 6 rasyonel",
+      "√12 = 2√3 irrasyonel",
+      "π irrasyonel",
+      "−{{3/4}} ve 0,7 rasyonel"
+     ],
+     "cevap": "√12 ve π"
+    },
+    {
+     "s": "√2,25 kaçtır?",
+     "adim": [
+      "2,25 = {{225/100}}",
+      "√225 = 15, √100 = 10",
+      "{{15/10}} = 1,5"
+     ],
+     "cevap": "1,5"
+    }
+   ],
+   "test": [
+    {
+     "s": "√0,81 kaçtır?",
+     "d": [
+      "0,9",
+      "0.9"
+     ],
+     "c": "√{{81/100}} = {{9/10}}."
+    },
+    {
+     "s": "Hangisi irrasyonel sayıdır?",
+     "o": [
+      "√49",
+      "√0,04",
+      "√7",
+      "{{5/3}}"
+     ],
+     "d": 2,
+     "c": "7 tam kare değildir."
+    },
+    {
+     "s": "Hangisi rasyonel sayıdır?",
+     "o": [
+      "√3",
+      "π",
+      "√1,21",
+      "√5"
+     ],
+     "d": 2,
+     "c": "√1,21 = 1,1."
+    },
+    {
+     "s": "√0,0049 kaçtır?",
+     "o": [
+      "0,7",
+      "0,07",
+      "0,007",
+      "0,49"
+     ],
+     "d": 1,
+     "c": "√{{49/10000}} = {{7/100}} = 0,07."
+    },
+    {
+     "s": "Her irrasyonel sayı bir gerçek sayıdır.",
+     "dy": true,
+     "c": "Gerçek sayılar rasyonel ve irrasyonellerin birleşimidir."
+    },
+    {
+     "s": "√1,69 − √0,36 işleminin sonucu kaçtır?",
+     "d": [
+      "0,7",
+      "0.7"
+     ],
+     "c": "1,3 − 0,6 = 0,7."
+    },
+    {
+     "s": "√8 × √2 sonucunun türü nedir?",
+     "o": [
+      "İrrasyonel",
+      "Rasyonel (doğal sayı)",
+      "Tanımsız",
+      "Negatif"
+     ],
+     "d": 1,
+     "c": "√16 = 4."
+    },
+    {
+     "s": "0,4 sayısının karekökü rasyonel bir sayıdır.",
+     "dy": false,
+     "c": "0,4 = {{40/100}}; 40 tam kare değil, √0,4 irrasyoneldir."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Alanları 50 cm² ve 18 cm² olan iki kare yan yana konuluyor. Oluşan şeklin çevresi kaç cm'dir?",
+   "adim": [
+    "Kenarlar: √50 = 5√2 cm (büyük kare), √18 = 3√2 cm (küçük kare)",
+    "Şeklin dış sınırını dolaş: alt kenar 5√2 + 3√2 = 8√2",
+    "Üst taraf: büyük karenin üstü 5√2 ve küçük karenin üstü 3√2, toplam 8√2",
+    "Dikey kenarlar: sol 5√2, sağ 3√2, aradaki basamak 5√2 − 3√2 = 2√2",
+    "Çevre: 8√2 + 8√2 + 5√2 + 3√2 + 2√2 = 26√2"
+   ],
+   "cevap": "26√2 cm"
+  },
+  {
+   "s": "√a = 2√7 ise a kaçtır?",
+   "adim": [
+    "2√7 = √(4 × 7) = √28"
+   ],
+   "cevap": "28"
+  },
+  {
+   "s": "√12, 3√2 ve 2√5 sayılarını küçükten büyüğe sıralayınız.",
+   "adim": [
+    "Hepsini kök içine al: √12, √18, √20",
+    "12 < 18 < 20"
+   ],
+   "cevap": "√12 < 3√2 < 2√5"
+  },
+  {
+   "s": "Sayı doğrusunda √60'a en yakın tam sayı ile √60 arasında kaç tam sayı vardır? (√60 ≈ 7,75)",
+   "adim": [
+    "49 < 60 < 64 → 7 < √60 < 8",
+    "60, 64'e daha yakın: en yakın tam sayı 8",
+    "7,75 ile 8 arasında başka tam sayı yoktur."
+   ],
+   "cevap": "0"
+  }
+ ],
+ "test": [
+  {
+   "s": "√200 ifadesinin a√b biçimindeki yazılışında a + b kaçtır?",
+   "d": [
+    "12"
+   ],
+   "num": true,
+   "c": "√200 = 10√2; 10 + 2 = 12."
+  },
+  {
+   "s": "√27 + √12 − √3 işleminin sonucu hangisidir?",
+   "o": [
+    "4√3",
+    "6√3",
+    "√36",
+    "2√3"
+   ],
+   "d": 0,
+   "c": "3√3 + 2√3 − √3 = 4√3."
+  },
+  {
+   "s": "Alanı 72 cm² olan karenin bir kenarı kaç cm'dir?",
+   "o": [
+    "6√2",
+    "8√3",
+    "36",
+    "2√6"
+   ],
+   "d": 0,
+   "c": "√72 = 6√2."
+  },
+  {
+   "s": "3√2 × √8 kaçtır?",
+   "d": [
+    "12"
+   ],
+   "num": true,
+   "c": "3√16 = 3 × 4 = 12."
+  },
+  {
+   "s": "√(0,64) + √(0,01) kaçtır?",
+   "d": [
+    "0,9",
+    "0.9"
+   ],
+   "c": "0,8 + 0,1 = 0,9."
+  },
+  {
+   "s": "Hangisi en büyüktür?",
+   "o": [
+    "2√6",
+    "3√3",
+    "4√2",
+    "5"
+   ],
+   "d": 2,
+   "c": "√24, √27, √32, √25 → en büyük √32 = 4√2."
+  },
+  {
+   "s": "8 < √n < 9 koşulunu sağlayan kaç farklı n doğal sayısı vardır?",
+   "d": [
+    "16"
+   ],
+   "num": true,
+   "c": "64 < n < 81: 65'ten 80'e 16 değer."
+  },
+  {
+   "s": "√50 ÷ √2 kaçtır?",
+   "d": [
+    "5"
+   ],
+   "num": true,
+   "c": "√25 = 5."
+  },
+  {
+   "s": "Bütün kareköklü ifadeler irrasyoneldir.",
+   "dy": false,
+   "c": "√49 = 7 rasyoneldir."
+  },
+  {
+   "s": "Kenarları 2√3 cm ve √27 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "d": [
+    "18"
+   ],
+   "num": true,
+   "c": "√12 × √27 = √324 = 18."
+  },
+  {
+   "s": "√75 ile çarpıldığında sonucu doğal sayı yapan en küçük kareköklü ifade hangisidir?",
+   "o": [
+    "√5",
+    "√3",
+    "√15",
+    "√25"
+   ],
+   "d": 1,
+   "c": "√75 = 5√3; √3 ile çarpınca 5 × 3 = 15."
+  },
+  {
+   "s": "Hangisi bir gerçek sayı değildir?",
+   "o": [
+    "√2",
+    "−5",
+    "0,333…",
+    "Hiçbiri; hepsi gerçek sayıdır"
+   ],
+   "d": 3,
+   "c": "Hepsi gerçek sayılar kümesindedir."
+  }
+ ]
+}

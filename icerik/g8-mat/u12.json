@@ -1,0 +1,94 @@
+{
+  "no": 12,
+  "ad": "Geometrik Cisimler",
+  "saat": 18,
+  "ciktilar": ["M.8.3.4.1", "M.8.3.4.2", "M.8.3.4.3", "M.8.3.4.4", "M.8.3.4.5", "M.8.3.4.6"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Prizmalar",
+      "ciktilar": ["M.8.3.4.1 Dik prizmaları tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer"],
+      "anlatim": [
+        {"b": "Dik prizma", "h": "<p>Birbirine paralel ve eş iki <b>taban</b> ile tabanlara dik <b>yan yüzlerden</b> (dikdörtgen) oluşan cisimlere <b>dik prizma</b> denir. Adını tabanından alır: üçgen prizma, kare prizma, dikdörtgenler prizması, beşgen prizma…</p><table class='t'><tr><th>Taban n kenarlı ise</th><th>Sayı</th></tr><tr><td>Yüz</td><td>n + 2</td></tr><tr><td>Köşe</td><td>2n</td></tr><tr><td>Ayrıt</td><td>3n</td></tr></table><p>Üçgen prizma: 5 yüz, 6 köşe, 9 ayrıt. Küp, bütün yüzleri kare olan bir kare prizmadır.</p>"},
+        {"b": "Açınım", "h": "<p>Bir prizmanın yüzeyini kesip düzleme açarsak iki taban ve yan yüzlerden oluşan bir <b>açınım</b> elde ederiz. Yan yüzler yan yana dizildiğinde uzunluğu <b>taban çevresine</b>, genişliği <b>yüksekliğe</b> eşit bir dikdörtgen oluşur.</p><div class='fig'><svg viewBox='0 0 260 130' width='260'><rect x='10' y='40' width='240' height='50' fill='#cfe8ff' stroke='#333'/><line x1='70' y1='40' x2='70' y2='90' stroke='#333'/><line x1='130' y1='40' x2='130' y2='90' stroke='#333'/><line x1='190' y1='40' x2='190' y2='90' stroke='#333'/><rect x='70' y='0' width='60' height='40' fill='#ffe9a8' stroke='#333'/><rect x='70' y='90' width='60' height='40' fill='#ffe9a8' stroke='#333'/><text x='120' y='70' font-size='11'>yan yüzler</text></svg></div>"}
+      ],
+      "ornekler": [
+        {"s": "Ayrıt sayısı 18 olan dik prizmanın yüz ve köşe sayısını bulunuz.", "adim": ["3n = 18 → n = 6 (altıgen prizma)", "Yüz: 6 + 2 = 8, köşe: 12"], "cevap": "8 yüz, 12 köşe"}
+      ],
+      "test": [
+        {"s": "Beşgen dik prizmanın kaç ayrıtı vardır?", "d": ["15"], "num": true, "c": "3 · 5."},
+        {"s": "Dik prizmaların yan yüzleri dikdörtgendir.", "dy": true, "c": "Tabana dik."},
+        {"s": "Köşe sayısı 8 olan dik prizma hangisi olabilir?", "o": ["Üçgen prizma", "Kare prizma", "Beşgen prizma", "Altıgen prizma"], "d": 1, "c": "2n = 8 → n = 4."},
+        {"s": "Üçgen prizmanın yüz sayısı kaçtır?", "d": ["5"], "num": true, "c": "3 + 2."},
+        {"s": "Prizmanın açınımında yan yüzlerin oluşturduğu dikdörtgenin uzun kenarı hangisine eşittir?", "o": ["Yüksekliğe", "Taban çevresine", "Taban alanına", "Ayrıt sayısına"], "d": 1, "c": "Yan yüzler taban kenarları boyunca dizilir."},
+        {"s": "Küp bir kare prizmadır.", "dy": true, "c": "Tüm yüzleri kare."},
+        {"s": "Bir dik prizmanın yüz sayısı 10 ise tabanı kaç kenarlıdır?", "d": ["8"], "num": true, "c": "n + 2 = 10."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Silindir: yüzey alanı ve hacim",
+      "ciktilar": ["M.8.3.4.2 Dik dairesel silindirin temel elemanlarını belirler, inşa eder ve açınımını çizer", "M.8.3.4.3 Dik dairesel silindirin yüzey alanı bağıntısını oluşturur, ilgili problemleri çözer", "M.8.3.4.4 Dik dairesel silindirin hacim bağıntısını oluşturur, ilgili problemleri çözer"],
+      "anlatim": [
+        {"b": "Silindirin açınımı", "h": "<p>Silindirin iki daire biçiminde tabanı ve kıvrılınca bu dairelere sarılan bir <b>yanal yüzü</b> vardır. Açınımda yanal yüz bir dikdörtgendir: uzunluğu taban çevresi <b>2πr</b>, genişliği yükseklik <b>h</b>.</p><div class='fig'><svg viewBox='0 0 240 170' width='240'><circle cx='120' cy='25' r='22' fill='#ffe9a8' stroke='#333'/><rect x='20' y='47' width='200' height='70' fill='#cfe8ff' stroke='#333'/><circle cx='120' cy='139' r='22' fill='#ffe9a8' stroke='#333'/><text x='95' y='86' font-size='11'>2πr × h</text><text x='112' y='29' font-size='11'>r</text></svg></div>"},
+        {"b": "Formüller", "h": "<div class='box key'><b>Silindir</b>Taban alanı = πr²<br>Yanal alan = 2πr · h<br>Yüzey alanı = 2πr² + 2πrh<br>Hacim = πr² · h</div><p>r = 3 cm, h = 10 cm, π ≈ 3 alınırsa: Yanal alan = 2 · 3 · 3 · 10 = 180 cm². Yüzey alanı = 2 · 3 · 9 + 180 = 234 cm². Hacim = 3 · 9 · 10 = 270 cm³.</p><div class='box warn'><b>Dikkat</b>Problem \"kapaksız\" diyorsa yalnız bir taban alınır. Hacimde 1 dm³ = 1 L'dir.</div>"}
+      ],
+      "ornekler": [
+        {"s": "Taban yarıçapı 5 cm, yüksekliği 8 cm olan silindir biçimindeki kutunun hacmi kaç cm³'tür? (π ≈ 3)", "adim": ["V = πr²h = 3 · 25 · 8"], "cevap": "600 cm³"},
+        {"s": "Yarıçapı 2 m, yüksekliği 5 m olan silindir biçimli üstü açık su deposunun iç yüzeyi boyanacak. Boyanacak alan kaç m²'dir? (π ≈ 3)", "adim": ["Tek taban: 3 · 4 = 12 m²", "Yanal: 2 · 3 · 2 · 5 = 60 m²", "Toplam 72 m²"], "cevap": "72 m²"},
+        {"s": "Hacmi 360 cm³, taban yarıçapı 6 cm olan silindirin yüksekliği kaç cm'dir? (π ≈ 3)", "adim": ["3 · 36 · h = 360", "108h = 360 → h = {{10/3}}"], "cevap": "{{10/3}} cm"}
+      ],
+      "test": [
+        {"s": "Silindirin açınımında yanal yüz hangi şekildir?", "o": ["Daire", "Dikdörtgen", "Üçgen", "Yamuk"], "d": 1, "c": "2πr × h."},
+        {"s": "r = 2 cm, h = 10 cm olan silindirin hacmi kaç cm³'tür? (π ≈ 3)", "d": ["120"], "num": true, "c": "3 · 4 · 10."},
+        {"s": "r = 4 cm, h = 5 cm olan silindirin yanal alanı kaç cm²'dir? (π ≈ 3)", "d": ["120"], "num": true, "c": "2 · 3 · 4 · 5."},
+        {"s": "Silindirin yarıçapı 2 katına çıkarılır, yüksekliği aynı kalırsa hacmi kaç katına çıkar?", "o": ["2", "4", "6", "8"], "d": 1, "c": "r² → 4 kat."},
+        {"s": "r = 1 cm, h = 4 cm olan kapalı silindirin yüzey alanı kaç cm²'dir? (π ≈ 3)", "d": ["30"], "num": true, "c": "2 · 3 · 1 + 2 · 3 · 1 · 4 = 6 + 24."},
+        {"s": "Taban çevresi 24 cm, yüksekliği 10 cm olan silindirin yanal alanı 240 cm²'dir.", "dy": true, "c": "Çevre × yükseklik."},
+        {"s": "Yarıçapı 10 cm, yüksekliği 20 cm olan silindir biçimindeki sürahi kaç litre su alır? (π ≈ 3)", "o": ["3", "6", "60", "6 000"], "d": 1, "c": "6 000 cm³ = 6 L."},
+        {"s": "Hacmi 300 cm³ ve yüksekliği 4 cm olan silindirin yarıçapı kaç cm'dir? (π ≈ 3)", "d": ["5"], "num": true, "c": "3r² · 4 = 300 → r² = 25."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Piramit ve koni",
+      "ciktilar": ["M.8.3.4.5 Dik piramidi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer", "M.8.3.4.6 Dik koniyi tanır, temel elemanlarını belirler, inşa eder ve açınımını çizer"],
+      "anlatim": [
+        {"b": "Dik piramit", "h": "<p>Tabanı bir çokgen, yan yüzleri bir tepe noktasında birleşen <b>üçgenler</b> olan cisme piramit denir. Tepeden tabana inen dikme tabanın merkezine düşüyorsa <b>dik piramittir</b>; yan yüzleri ikizkenar üçgendir.</p><table class='t'><tr><th>Taban n kenarlı</th><th>Sayı</th></tr><tr><td>Yüz</td><td>n + 1</td></tr><tr><td>Köşe</td><td>n + 1</td></tr><tr><td>Ayrıt</td><td>2n</td></tr></table><p>Kare piramit: 5 yüz, 5 köşe, 8 ayrıt. Yan yüzün tepe noktasından taban kenarına dik uzunluğa <b>yan yüz yüksekliği</b> denir.</p>"},
+        {"b": "Dik koni", "h": "<p>Tabanı daire olan ve tepe noktası taban merkezinin tam üstünde bulunan cisme <b>dik koni</b> denir. Elemanları: taban yarıçapı r, yükseklik h, tepe noktası ve <b>ana doğru</b> (tepeden taban çemberine uzanan doğru parçası).</p><div class='fig'><svg viewBox='0 0 160 150' width='160'><polygon points='80,10 20,120 140,120' fill='#ffe9a8' stroke='#333'/><ellipse cx='80' cy='120' rx='60' ry='15' fill='#cfe8ff' stroke='#333'/><line x1='80' y1='10' x2='80' y2='120' stroke='#d33' stroke-dasharray='4'/><line x1='80' y1='120' x2='140' y2='120' stroke='#36c'/><text x='84' y='70' fill='#d33'>h</text><text x='106' y='116' fill='#36c'>r</text><text x='114' y='60'>ana doğru</text></svg></div><p>Dik koninin açınımı bir <b>daire</b> (taban) ve bir <b>daire dilimi</b>nden (yanal yüz) oluşur. h, r ve ana doğru bir dik üçgen oluşturduğu için Pisagor kullanılabilir.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Yüksekliği 12 cm, taban yarıçapı 5 cm olan dik koninin ana doğrusu kaç cm'dir?", "adim": ["l² = 12² + 5² = 169", "l = 13"], "cevap": "13 cm"},
+        {"s": "Ayrıt sayısı 12 olan dik piramidin tabanı hangi çokgendir? Kaç yüzü vardır?", "adim": ["2n = 12 → n = 6", "Yüz: n + 1 = 7"], "cevap": "Altıgen; 7 yüz"}
+      ],
+      "test": [
+        {"s": "Kare dik piramidin ayrıt sayısı kaçtır?", "d": ["8"], "num": true, "c": "2 · 4."},
+        {"s": "Dik koninin açınımında yanal yüz hangi şekildir?", "o": ["Dikdörtgen", "Üçgen", "Daire dilimi", "Kare"], "d": 2, "c": "Sarılınca koni olur."},
+        {"s": "Dik piramitlerin yan yüzleri ikizkenar üçgendir.", "dy": true, "c": "Tepe merkezin üstünde."},
+        {"s": "Köşe sayısı 7 olan piramidin tabanı kaç kenarlıdır?", "d": ["6"], "num": true, "c": "n + 1 = 7."},
+        {"s": "Ana doğrusu 10 cm, yüksekliği 8 cm olan dik koninin taban yarıçapı kaç cm'dir?", "d": ["6"], "num": true, "c": "100 − 64 = 36."},
+        {"s": "Hangisinin yüz sayısı ile köşe sayısı her zaman eşittir?", "o": ["Prizma", "Piramit", "Küp", "Silindir"], "d": 1, "c": "n + 1 ve n + 1."},
+        {"s": "Koninin tepe noktası ile taban merkezini birleştiren doğru parçası ana doğrudur.", "dy": false, "c": "O yüksekliktir."},
+        {"s": "Üçgen piramidin kaç yüzü vardır?", "d": ["4"], "num": true, "c": "3 + 1."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Taban yarıçapı 10 cm, yüksekliği 30 cm olan silindir biçimli kap tamamen suyla doludur. Bu su, taban yarıçapı 5 cm olan silindir biçimli kaplara dolduruluyor. Her kabın yüksekliği 20 cm ise kaç kap dolar? (π ≈ 3)", "adim": ["Büyük kap: 3 · 100 · 30 = 9 000 cm³", "Küçük kap: 3 · 25 · 20 = 1 500 cm³", "9 000 ÷ 1 500"], "cevap": "6 kap"},
+    {"s": "Bir rulo kâğıt havlunun yarıçapı 6 cm, uzunluğu 25 cm'dir. Rulonun dış yan yüzeyine etiket sarılacaktır. Etiket kaç cm² olmalıdır? (π ≈ 3)", "adim": ["Yanal alan = 2πrh", "2 · 3 · 6 · 25"], "cevap": "900 cm²"},
+    {"s": "Bir dikdörtgen biçimindeki kartonun boyutları 36 cm × 20 cm'dir. Karton 36 cm'lik kenarı taban çevresi olacak şekilde kıvrılarak silindirin yanal yüzü yapılıyor. Silindirin hacmi kaç cm³'tür? (π ≈ 3)", "adim": ["2πr = 36 → 6r = 36 → r = 6", "h = 20", "V = 3 · 36 · 20"], "cevap": "2 160 cm³"}
+  ],
+  "test": [
+    {"s": "Altıgen dik prizmanın köşe sayısı kaçtır?", "d": ["12"], "num": true, "c": "2 · 6."},
+    {"s": "Yarıçapı 3 cm, yüksekliği 7 cm olan silindirin hacmi kaç cm³'tür? (π ≈ 3)", "o": ["63", "126", "189", "441"], "d": 2, "c": "3 · 9 · 7."},
+    {"s": "Silindirin yüksekliği 3 katına çıkarılır, yarıçapı aynı kalırsa hacmi kaç katına çıkar?", "d": ["3"], "num": true, "c": "Hacim h ile doğru orantılı."},
+    {"s": "Hangisinin açınımında daire bulunmaz?", "o": ["Silindir", "Koni", "Kare piramit", "Hiçbiri"], "d": 2, "c": "Tabanı kare, yan yüzleri üçgen."},
+    {"s": "Taban çapı 8 cm, yüksekliği 10 cm olan silindir biçimli bardağa kaç cm³ su sığar? (π ≈ 3)", "d": ["480"], "num": true, "c": "r = 4: 3 · 16 · 10."},
+    {"s": "Yüksekliği 15 cm, ana doğrusu 17 cm olan dik koninin taban çapı kaç cm'dir?", "d": ["16"], "num": true, "c": "r = 8."},
+    {"s": "Silindirin yanal alanı taban çevresi ile yüksekliğin çarpımıdır.", "dy": true, "c": "2πr · h."},
+    {"s": "Taban alanı 48 cm² ve hacmi 480 cm³ olan silindirin yüksekliği kaç cm'dir?", "d": ["10"], "num": true, "c": "480 ÷ 48."},
+    {"s": "Ayrıt sayısı 10 olan piramidin yüz sayısı kaçtır?", "d": ["6"], "num": true, "c": "2n = 10 → n = 5, yüz 6."},
+    {"s": "Yarıçapı 5 cm, yüksekliği 6 cm olan kapalı silindirin yüzey alanı kaç cm²'dir? (π ≈ 3)", "o": ["150", "180", "330", "450"], "d": 2, "c": "2 · 75 + 2 · 3 · 5 · 6 = 150 + 180."},
+    {"s": "Bir silindirin yarıçapı ve yüksekliği 2'şer katına çıkarılırsa hacmi kaç katına çıkar?", "d": ["8"], "num": true, "c": "4 · 2."}
+  ]
+}

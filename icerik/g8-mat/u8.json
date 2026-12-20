@@ -1,0 +1,70 @@
+{
+  "no": 8,
+  "ad": "Eşitsizlikler",
+  "saat": 9,
+  "ciktilar": ["M.8.2.3.1", "M.8.2.3.2", "M.8.2.3.3"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Eşitsizlikleri ifade etme ve sayı doğrusunda gösterme",
+      "ciktilar": ["M.8.2.3.1 Gerçek yaşam durumlarına uygun birinci dereceden bir bilinmeyenli eşitsizlikleri yazar", "M.8.2.3.2 Birinci dereceden bir bilinmeyenli eşitsizlikleri sayı doğrusunda gösterir"],
+      "anlatim": [
+        {"b": "Eşitsizlik sembolleri", "h": "<table class='t'><tr><th>Sembol</th><th>Okunuşu</th><th>Günlük dil</th></tr><tr><td>x &gt; 3</td><td>büyüktür</td><td>3'ten fazla</td></tr><tr><td>x &lt; 3</td><td>küçüktür</td><td>3'ten az</td></tr><tr><td>x ≥ 3</td><td>büyük eşittir</td><td>en az 3</td></tr><tr><td>x ≤ 3</td><td>küçük eşittir</td><td>en fazla 3</td></tr></table><p>\"Otoyolda hız en fazla 120 km/sa\" → h ≤ 120. \"Ehliyet için en az 18 yaş\" → y ≥ 18.</p>"},
+        {"b": "Sayı doğrusunda gösterim", "h": "<p>≥ ve ≤ için sınır sayı dahildir: <b>içi dolu yuvarlak</b>. &gt; ve &lt; için dahil değildir: <b>içi boş yuvarlak</b>. Çözüm bölgesi ok ile boyanır.</p><div class='fig'><svg viewBox='0 0 300 90' width='300'><line x1='10' y1='30' x2='290' y2='30' stroke='#333'/><circle cx='110' cy='30' r='6' fill='#d33'/><line x1='110' y1='30' x2='285' y2='30' stroke='#d33' stroke-width='4'/><text x='104' y='52'>2</text><text x='180' y='18'>x ≥ 2</text><line x1='10' y1='70' x2='290' y2='70' stroke='#333'/><circle cx='190' cy='70' r='6' fill='white' stroke='#36c' stroke-width='2'/><line x1='15' y1='70' x2='184' y2='70' stroke='#36c' stroke-width='4'/><text x='184' y='88'>5</text><text x='60' y='62'>x &lt; 5</text></svg></div><p>−1 &lt; x ≤ 4 gibi iki sınırlı eşitsizlikte iki sınır arası boyanır.</p>"}
+      ],
+      "ornekler": [
+        {"s": "\"Bir asansör en fazla 8 kişi taşır\" ifadesini eşitsizlikle yazınız.", "adim": ["Kişi sayısı k olsun", "En fazla → ≤"], "cevap": "k ≤ 8"},
+        {"s": "−2 ≤ x &lt; 3 eşitsizliğini sağlayan tam sayıları yazınız.", "adim": ["−2 dahil, 3 dahil değil"], "cevap": "−2, −1, 0, 1, 2"}
+      ],
+      "test": [
+        {"s": "\"Bir yarışmaya katılmak için en az 12 yaşında olmak gerekir.\" ifadesine uygun eşitsizlik hangisidir?", "o": ["y > 12", "y < 12", "y ≥ 12", "y ≤ 12"], "d": 2, "c": "En az → ≥."},
+        {"s": "x > 4 gösteriminde 4 sayısının üzerinde içi boş yuvarlak kullanılır.", "dy": true, "c": "4 dahil değil."},
+        {"s": "−3 < x ≤ 2 eşitsizliğini sağlayan kaç tam sayı vardır?", "d": ["5"], "num": true, "c": "−2, −1, 0, 1, 2."},
+        {"s": "Sayı doğrusunda 1'in üzerinde dolu yuvarlak ve sola doğru boyalı bir ok hangi eşitsizliği gösterir?", "o": ["x < 1", "x ≤ 1", "x > 1", "x ≥ 1"], "d": 1, "c": "Dolu → dahil, sol → küçük."},
+        {"s": "\"Bir otoparka 3,5 m'den yüksek araçlar giremez.\" Giren araçların yüksekliği h için hangisi doğrudur?", "o": ["h > 3,5", "h ≥ 3,5", "h ≤ 3,5", "h < 3"], "d": 2, "c": "3,5 m ve altı girebilir."},
+        {"s": "x ≥ −1 eşitsizliğini sağlayan en küçük tam sayı kaçtır?", "d": ["-1"], "num": true, "c": "−1 dahil."},
+        {"s": "x < 0 eşitsizliğinin çözüm kümesinde 0 vardır.", "dy": false, "c": "0 dahil değil."},
+        {"s": "Hangisi 2 ≤ x < 6 aralığında değildir?", "o": ["2", "4,5", "5,9", "6"], "d": 3, "c": "6 dahil değil."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Eşitsizlikleri çözme",
+      "ciktilar": ["M.8.2.3.3 Birinci dereceden bir bilinmeyenli eşitsizlikleri çözer"],
+      "anlatim": [
+        {"b": "Çözüm kuralları", "h": "<p>Eşitsizlikler denklemler gibi çözülür; tek fark vardır:</p><div class='box warn'><b>Altın kural</b>Her iki taraf <b>negatif</b> bir sayıyla çarpılır ya da bölünürse eşitsizliğin yönü <b>değişir</b>.</div><p>2x + 5 &lt; 13 → 2x &lt; 8 → <b>x &lt; 4</b></p><p>−3x ≥ 12 → x <b>≤</b> −4 (−3'e bölünce yön döndü)</p><p>Kontrol: x = −5 için −3 · (−5) = 15 ≥ 12 ✓</p>"}
+      ],
+      "ornekler": [
+        {"s": "5 − 2x > 11 eşitsizliğini çözünüz.", "adim": ["−2x > 6", "−2'ye böl, yön değişir", "x < −3"], "cevap": "x < −3"},
+        {"s": "Bir öğrencinin 3 sınavdan aldığı notlar 70 ve 85'tir. Ortalamasının en az 80 olması için üçüncü sınavdan en az kaç alması gerekir?", "adim": ["(70 + 85 + x) ÷ 3 ≥ 80", "155 + x ≥ 240", "x ≥ 85"], "cevap": "85"}
+      ],
+      "test": [
+        {"s": "3x − 4 ≤ 11 eşitsizliğinin çözümü hangisidir?", "o": ["x ≤ 5", "x ≥ 5", "x ≤ 3", "x < 5"], "d": 0, "c": "3x ≤ 15."},
+        {"s": "−4x < 20 eşitsizliğinin çözümü hangisidir?", "o": ["x < −5", "x > −5", "x > 5", "x < 5"], "d": 1, "c": "Negatife bölünce yön değişir."},
+        {"s": "2(x − 1) > x + 3 eşitsizliğini sağlayan en küçük tam sayı kaçtır?", "d": ["6"], "num": true, "c": "x > 5."},
+        {"s": "Eşitsizliğin iki tarafına aynı negatif sayı eklenirse yön değişir.", "dy": false, "c": "Yalnız çarpma/bölmede değişir."},
+        {"s": "{{x/3}} + 1 ≥ 4 eşitsizliğinin çözümü hangisidir?", "o": ["x ≥ 9", "x ≥ 1", "x ≤ 9", "x ≥ 15"], "d": 0, "c": "{{x/3}} ≥ 3."},
+        {"s": "Tanesi 15 TL olan defterlerden 200 TL ile en fazla kaç tane alınabilir?", "d": ["13"], "num": true, "c": "15x ≤ 200 → x ≤ 13,3."},
+        {"s": "7 − x ≥ 2 eşitsizliğini sağlayan doğal sayılar kaç tanedir?", "d": ["6"], "num": true, "c": "x ≤ 5: 0, 1, 2, 3, 4, 5."},
+        {"s": "−2x + 3 ≤ −5 eşitsizliğinin çözümü hangisidir?", "o": ["x ≤ 4", "x ≥ 4", "x ≥ −4", "x ≤ −1"], "d": 1, "c": "−2x ≤ −8 → x ≥ 4."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Bir taksi açılışta 25 TL, her km için 12 TL alıyor. 145 TL'si olan biri en fazla kaç km yol gidebilir?", "adim": ["25 + 12x ≤ 145", "12x ≤ 120", "x ≤ 10"], "cevap": "10 km"},
+    {"s": "3x − 2 < 10 ve x + 4 ≥ 3 eşitsizliklerini birlikte sağlayan tam sayıları bulunuz.", "adim": ["3x < 12 → x < 4", "x ≥ −1", "−1 ≤ x < 4"], "cevap": "−1, 0, 1, 2, 3"},
+    {"s": "Bir üçgenin kenarları x, 2x ve 12 cm'dir. Çevresi 30 cm'den az ise x en çok hangi tam sayı olabilir?", "adim": ["3x + 12 < 30", "3x < 18 → x < 6"], "cevap": "5"}
+  ],
+  "test": [
+    {"s": "4x + 1 > 2x + 9 eşitsizliğinin çözümü hangisidir?", "o": ["x > 4", "x < 4", "x > 5", "x > 8"], "d": 0, "c": "2x > 8."},
+    {"s": "\"Bir sayının 2 katının 3 eksiği 15'ten büyüktür.\" Bu sayı için hangisi doğrudur?", "o": ["x > 6", "x > 9", "x < 9", "x ≥ 9"], "d": 1, "c": "2x − 3 > 15."},
+    {"s": "−1 ≤ x < 4 aralığındaki tam sayıların toplamı kaçtır?", "d": ["5"], "num": true, "c": "−1 + 0 + 1 + 2 + 3."},
+    {"s": "−{{x/2}} > 3 ise x < −6'dır.", "dy": true, "c": "−2 ile çarp, yön değişir."},
+    {"s": "Bir otelde gecelik ücret 800 TL'dir. 5 000 TL bütçeyle en fazla kaç gece kalınabilir?", "d": ["6"], "num": true, "c": "800x ≤ 5 000 → x ≤ 6,25."},
+    {"s": "Sayı doğrusunda −2'de boş yuvarlak, 3'te dolu yuvarlak ve aralarında boyalı bölge hangi eşitsizliktir?", "o": ["−2 ≤ x ≤ 3", "−2 < x ≤ 3", "−2 ≤ x < 3", "−2 < x < 3"], "d": 1, "c": "−2 dahil değil, 3 dahil."},
+    {"s": "5 − 3x ≥ −7 eşitsizliğini sağlayan en büyük tam sayı kaçtır?", "d": ["4"], "num": true, "c": "−3x ≥ −12 → x ≤ 4."},
+    {"s": "Bir telefon tarifesinde aylık 120 TL sabit ve dakikası 2 TL'dir. Faturanın 300 TL'yi geçmemesi için en fazla kaç dakika konuşulabilir?", "o": ["60", "90", "120", "150"], "d": 1, "c": "120 + 2x ≤ 300 → x ≤ 90."},
+    {"s": "a < b ise −3a < −3b'dir.", "dy": false, "c": "Negatifle çarpınca −3a > −3b."},
+    {"s": "x − 5 < 2x + 1 eşitsizliğinin çözümü hangisidir?", "o": ["x > −6", "x < −6", "x > 6", "x < 6"], "d": 0, "c": "−6 < x."}
+  ]
+}

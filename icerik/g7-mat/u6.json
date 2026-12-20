@@ -1,0 +1,306 @@
+{
+ "no": 6,
+ "ad": "Sayılar ve Nicelikler (2)",
+ "saat": 18,
+ "ciktilar": [
+  "MAT.7.1.5",
+  "MAT.7.1.6",
+  "MAT.7.1.7"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Oran",
+   "ciktilar": [
+    "MAT.7.1.5 Oran ilişkileri hakkında muhakeme yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Oran nedir?",
+     "h": "<p>Aynı ya da farklı birimlerdeki iki çokluğun bölme yoluyla karşılaştırılmasına <b>oran</b> denir: a : b ya da {{a/b}}.</p><ul><li>Sınıfta 12 kız, 18 erkek → kızların erkeklere oranı 12 : 18 = 2 : 3</li><li>Farklı birimler: 300 km'yi 4 saatte gitmek → 75 km/saat (<b>birim oran</b>)</li></ul>"
+    },
+    {
+     "b": "Birim fiyat",
+     "h": "<p>Hangi ürün daha ucuz? 2 kg 90 TL → 45 TL/kg; 3 kg 126 TL → 42 TL/kg. 3 kg'lık paket daha uygundur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir tarifte 3 su bardağı una 2 su bardağı süt konuyor. Un ve sütün oranı nedir? 12 bardak un için kaç bardak süt gerekir?",
+     "adim": [
+      "Oran: 3 : 2",
+      "12 ÷ 3 = 4 kat",
+      "2 · 4 = 8"
+     ],
+     "cevap": "3 : 2; 8 bardak süt"
+    },
+    {
+     "s": "Bir araç 6 litre yakıtla 90 km gidiyor. Birim oranı bulunuz.",
+     "adim": [
+      "90 ÷ 6"
+     ],
+     "cevap": "15 km/L"
+    }
+   ],
+   "test": [
+    {
+     "s": "24 : 36 oranının en sade biçimi hangisidir?",
+     "o": [
+      "2 : 3",
+      "3 : 4",
+      "4 : 6",
+      "6 : 9"
+     ],
+     "d": 0,
+     "c": "12'ye böl."
+    },
+    {
+     "s": "Hangisi daha ucuzdur?",
+     "o": [
+      "5 kalem 40 TL",
+      "4 kalem 30 TL",
+      "3 kalem 27 TL",
+      "2 kalem 19 TL"
+     ],
+     "d": 1,
+     "c": "7,5 TL/kalem en ucuz."
+    },
+    {
+     "s": "Oranda kullanılan çokluklar farklı birimlerde olabilir.",
+     "dy": true,
+     "c": "Örn. km/saat."
+    },
+    {
+     "s": "Bir sınıftaki kızların sayısının erkeklerin sayısına oranı 3 : 4'tür. Sınıf 28 kişiyse kaç kız vardır?",
+     "o": [
+      "9",
+      "12",
+      "16",
+      "21"
+     ],
+     "d": 1,
+     "c": "7 parça = 28 → 1 parça 4 → 12."
+    },
+    {
+     "s": "Bir koşucu 400 m'yi 80 saniyede koşuyor. Saniyede kaç metre koşar?",
+     "d": [
+      "5"
+     ],
+     "c": "400 ÷ 80.",
+     "num": true
+    },
+    {
+     "s": "Bir haritada 1 cm 5 km'yi gösteriyorsa 7 cm kaç km'dir?",
+     "d": [
+      "35"
+     ],
+     "c": "7 · 5.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Orantı ve doğru orantı",
+   "ciktilar": [
+    "MAT.7.1.6 Orantılı durumları yorumlayabilme",
+    "MAT.7.1.7 Doğru orantılı durumlara ilişkin problemleri çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Orantı",
+     "h": "<p>İki oranın eşitliğine <b>orantı</b> denir: {{a/b}} = {{c/d}}. Orantıda <b>içler çarpımı dışlar çarpımına eşittir</b>: a · d = b · c.</p><p>{{3/5}} = {{x/20}} → 5x = 60 → x = 12</p>"
+    },
+    {
+     "b": "Doğru orantı",
+     "h": "<p>Bir çokluk artarken diğeri <b>aynı oranda artıyorsa</b> bu iki çokluk <b>doğru orantılıdır</b>. Oranları sabittir: y = k · x (k: orantı sabiti).</p><table class='t'><tr><th>Ekmek sayısı</th><th>1</th><th>2</th><th>3</th><th>5</th></tr><tr><td>Fiyat (TL)</td><td>15</td><td>30</td><td>45</td><td>75</td></tr></table><p>Orantı sabiti 15. Grafiği <b>başlangıç noktasından geçen</b> bir doğrudur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "5 kg elma 200 TL ise 8 kg elma kaç TL'dir?",
+     "adim": [
+      "Doğru orantı: {{5/200}} = {{8/x}}",
+      "5x = 1600",
+      "x = 320"
+     ],
+     "cevap": "320 TL"
+    },
+    {
+     "s": "Tablo: x = 2, 4, 6; y = 7, 14, 21. Doğru orantılı mıdır? Orantı sabiti nedir?",
+     "adim": [
+      "y ÷ x: 7 ÷ 2 = 3,5; 14 ÷ 4 = 3,5; 21 ÷ 6 = 3,5",
+      "Oran sabit"
+     ],
+     "cevap": "Evet; k = 3,5"
+    }
+   ],
+   "test": [
+    {
+     "s": "{{4/x}} = {{6/9}} orantısında x kaçtır?",
+     "o": [
+      "5",
+      "6",
+      "8",
+      "12"
+     ],
+     "d": 1,
+     "c": "6x = 36."
+    },
+    {
+     "s": "Hangisi doğru orantıya örnektir?",
+     "o": [
+      "Hız artınca varış süresinin azalması",
+      "Alınan ürün sayısı ile ödenen para",
+      "Yaş ile boy",
+      "İşçi sayısı ile iş süresi"
+     ],
+     "d": 1,
+     "c": "Birim fiyat sabittir."
+    },
+    {
+     "s": "Doğru orantılı iki çokluğun grafiği başlangıç noktasından geçen bir doğrudur.",
+     "dy": true,
+     "c": "x = 0 iken y = 0."
+    },
+    {
+     "s": "3 defter 75 TL ise 7 defter kaç TL'dir?",
+     "o": [
+      "150",
+      "165",
+      "175",
+      "225"
+     ],
+     "d": 2,
+     "c": "Bir defter 25 TL."
+    },
+    {
+     "s": "Bir makine 4 saatte 120 parça üretiyorsa 9 saatte kaç parça üretir?",
+     "d": [
+      "270"
+     ],
+     "c": "Saatte 30 parça.",
+     "num": true
+    },
+    {
+     "s": "{{2/7}} = {{10/x}} orantısında x kaçtır?",
+     "d": [
+      "35"
+     ],
+     "c": "2x = 70.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir harita ölçeği 1 : 200 000'dir. Haritada 4,5 cm olan iki şehir arasındaki gerçek uzaklık kaç km'dir?",
+   "adim": [
+    "Gerçek: 4,5 · 200 000 = 900 000 cm",
+    "900 000 cm = 9000 m = 9 km"
+   ],
+   "cevap": "9 km"
+  },
+  {
+   "s": "Bir boya karışımında mavinin sarıya oranı 2 : 5'tir. 21 L karışımda kaç L sarı vardır?",
+   "adim": [
+    "Toplam parça: 2 + 5 = 7",
+    "Bir parça: 21 ÷ 7 = 3 L",
+    "Sarı: 5 · 3"
+   ],
+   "cevap": "15 L"
+  }
+ ],
+ "test": [
+  {
+   "s": "Bir otomobil 3 saatte 240 km yol alıyor. Aynı hızla 5 saatte kaç km yol alır?",
+   "o": [
+    "320",
+    "360",
+    "400",
+    "480"
+   ],
+   "d": 2,
+   "c": "Saatte 80 km."
+  },
+  {
+   "s": "18 : 24 oranına eşit olan oran hangisidir?",
+   "o": [
+    "3 : 5",
+    "6 : 8",
+    "9 : 16",
+    "4 : 3"
+   ],
+   "d": 1,
+   "c": "Sadeleştirilmiş 3 : 4."
+  },
+  {
+   "s": "x ve y doğru orantılıdır. x = 4 iken y = 10 ise x = 10 iken y kaçtır?",
+   "o": [
+    "16",
+    "20",
+    "25",
+    "40"
+   ],
+   "d": 2,
+   "c": "k = 2,5."
+  },
+  {
+   "s": "Hangisi bir orantıdır?",
+   "o": [
+    "{{2/3}} = {{4/9}}",
+    "{{3/4}} = {{9/12}}",
+    "{{5/6}} = {{6/5}}",
+    "{{1/2}} = {{2/3}}"
+   ],
+   "d": 1,
+   "c": "3 · 12 = 4 · 9."
+  },
+  {
+   "s": "Bir işi yapan işçi sayısı ile işin bitme süresi doğru orantılıdır.",
+   "dy": false,
+   "c": "İşçi artınca süre azalır."
+  },
+  {
+   "s": "Birim oran, bir birimdeki miktarı gösterir.",
+   "dy": true,
+   "c": "Örn. kg başına fiyat."
+  },
+  {
+   "s": "Kızların erkeklere oranı 5 : 4 olan bir kursta 20 kız varsa kaç erkek vardır?",
+   "o": [
+    "12",
+    "16",
+    "25",
+    "36"
+   ],
+   "d": 1,
+   "c": "5 parça 20 → 1 parça 4 → 16."
+  },
+  {
+   "s": "Bir musluk 6 dakikada 48 L su akıtıyorsa 15 dakikada kaç L akıtır?",
+   "d": [
+    "120"
+   ],
+   "c": "Dakikada 8 L.",
+   "num": true
+  },
+  {
+   "s": "Ölçeği 1 : 50 000 olan haritada 6 cm gerçekte kaç km'dir?",
+   "d": [
+    "3"
+   ],
+   "c": "300 000 cm = 3 km.",
+   "num": true
+  },
+  {
+   "s": "{{x/12}} = {{5/4}} orantısında x kaçtır?",
+   "d": [
+    "15"
+   ],
+   "c": "4x = 60.",
+   "num": true
+  }
+ ]
+}

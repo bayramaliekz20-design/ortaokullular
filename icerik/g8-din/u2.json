@@ -1,0 +1,413 @@
+{
+ "no": 2,
+ "ad": "Zekât ve Sadaka",
+ "saat": 7,
+ "ciktilar": [
+  "DKAB.8.2.1",
+  "DKAB.8.2.2",
+  "DKAB.8.2.3",
+  "DKAB.8.2.4",
+  "DKAB.8.2.5",
+  "DKAB.8.2.6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "İslam'ın paylaşma ve yardımlaşmaya verdiği önem; zekât",
+   "ciktilar": [
+    "DKAB.8.2.1 İslam'ın paylaşma ve yardımlaşmaya önem verdiğini fark eder",
+    "DKAB.8.2.2 Zekâtın kimlere farz olduğunu ve şartlarını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Zekât nedir?",
+     "h": "<p><b>Zekât</b>, dinen zengin sayılan Müslümanın malının belli bir kısmını, Allah rızası için ihtiyaç sahiplerine vermesidir. İslam'ın beş şartından biridir ve <b>mali bir ibadettir</b>.</p><p>Kelime anlamı: <i>artma, bereket, temizlenme</i>.</p>"
+    },
+    {
+     "b": "Zekâtın farz olmasının şartları",
+     "h": "<table class='t'><tr><th>Şart</th><th>Açıklama</th></tr><tr><td>Müslüman olmak</td><td>Gayrimüslime zekât farz değildir</td></tr><tr><td>Akıllı ve ergen (buluğ çağına girmiş) olmak</td><td>Akıl hastası ve çocuklar sorumlu değildir (Hanefi görüşü)</td></tr><tr><td>Nisap miktarı mala sahip olmak</td><td>Temel ihtiyaçlar ve borçlar dışında en az 80,18 g altın veya değerinde mal</td></tr><tr><td>Malın üzerinden bir yıl geçmesi</td><td>Kameri (hicri) takvime göre</td></tr><tr><td>Malın artıcı (nema) özellikte olması</td><td>Para, altın, ticaret malı, hayvan gibi</td></tr></table><p>Para, altın ve ticaret mallarının zekâtı <b>kırkta bir</b> ({{1/40}}), yani <b>%2,5</b> oranındadır. Toprak ürünlerinin zekâtına <b>öşür</b> denir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Nisap miktarının üstünde 40 000 TL birikimi olan ve üzerinden bir yıl geçen bir kişi ne kadar zekât verir?",
+     "adim": [
+      "Oran kırkta birdir",
+      "40 000 ÷ 40 = 1000"
+     ],
+     "cevap": "1000 TL"
+    },
+    {
+     "s": "Zekât neden \"mali ibadet\" olarak adlandırılır?",
+     "adim": [
+      "Namaz bedenle yapılır",
+      "Zekât malla yapılır"
+     ],
+     "cevap": "Çünkü mal ile yerine getirilir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Para ve ticaret mallarının zekât oranı nedir?",
+     "o": [
+      "Onda bir",
+      "Yirmide bir",
+      "Kırkta bir",
+      "Yüzde bir"
+     ],
+     "d": 2,
+     "c": "Kırkta bir = %2,5."
+    },
+    {
+     "s": "Toprak ürünlerinden verilen zekâta ne ad verilir?",
+     "o": [
+      "Fitre",
+      "Öşür",
+      "Sadaka-i cariye",
+      "Kurban"
+     ],
+     "d": 1,
+     "c": "Öşür toprak ürünlerinin zekâtıdır."
+    },
+    {
+     "s": "Hangisi zekâtın farz olma şartlarından <b>değildir</b>?",
+     "o": [
+      "Müslüman olmak",
+      "Nisap miktarı mala sahip olmak",
+      "Malın üzerinden bir yıl geçmesi",
+      "Hacca gitmiş olmak"
+     ],
+     "d": 3,
+     "c": "Hac zekât için şart değildir."
+    },
+    {
+     "s": "Zekât İslam'ın beş şartından biridir.",
+     "dy": true,
+     "c": "Kelime-i şehadet, namaz, oruç, zekât, hac."
+    },
+    {
+     "s": "\"Zekât\" kelimesinin sözlük anlamı hangisidir?",
+     "o": [
+      "Bereket, artma, temizlenme",
+      "Dua etmek",
+      "Yolculuk",
+      "Bağışlanma"
+     ],
+     "d": 0,
+     "c": "Zekât: artma, temizlenme."
+    },
+    {
+     "s": "80 000 TL için verilmesi gereken zekât kaç TL'dir? (kırkta bir)",
+     "d": [
+      "2000"
+     ],
+     "c": "80 000 ÷ 40 = 2000."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Zekât verilecek yerler, sadaka ve fitre",
+   "ciktilar": [
+    "DKAB.8.2.3 Zekâtın verileceği yerleri açıklar",
+    "DKAB.8.2.4 Sadakanın önemini ve çeşitlerini fark eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Zekât kimlere verilir? (Tevbe suresi, 60. ayet)",
+     "h": "<ol><li>Fakirler</li><li>Yoksullar (miskinler)</li><li>Zekât toplamakla görevli olanlar</li><li>Kalpleri İslam'a ısındırılmak istenenler</li><li>Esaret altında olanlar (köleler)</li><li>Borçlular</li><li>Allah yolunda olanlar</li><li>Yolda kalmışlar</li></ol><p class='not'>Kişi zekâtını <b>anne-babasına, dede-ninesine, çocuklarına, torunlarına ve eşine</b> veremez; çünkü bunların bakımı zaten onun sorumluluğundadır. <b>Kardeşlere</b> ve diğer akrabalara verilebilir.</p>"
+    },
+    {
+     "b": "Sadaka ve fitre",
+     "h": "<table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Sadaka</td><td>Allah rızası için gönüllü olarak yapılan her türlü yardım. Güler yüz, yoldaki engeli kaldırmak da sadakadır.</td></tr><tr><td>Sadaka-i cariye</td><td>Sevabı sürekli devam eden sadaka: çeşme, okul, kütüphane yaptırmak, faydalı bilgi bırakmak</td></tr><tr><td>Fitre (sadaka-i fıtr)</td><td>Ramazan ayında, bayram namazından önce verilmesi gereken sadaka; durumu iyi olan her Müslüman kendisi ve bakmakla yükümlü olduğu kişiler için verir</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ayşe Hanım zekâtını kardeşine verebilir mi, annesine verebilir mi?",
+     "adim": [
+      "Kardeşe zekât verilebilir",
+      "Anne-babaya verilemez; onların bakımı zaten çocukların sorumluluğundadır"
+     ],
+     "cevap": "Kardeşine verebilir, annesine veremez."
+    },
+    {
+     "s": "Bir köye okul yaptıran kişinin bu davranışı hangi kavramla ilgilidir?",
+     "adim": [
+      "Okuldan insanlar yıllarca faydalanır",
+      "Sevabı süren sadaka"
+     ],
+     "cevap": "Sadaka-i cariye"
+    }
+   ],
+   "test": [
+    {
+     "s": "Zekât verilecek yerler hangi surede bildirilmiştir?",
+     "o": [
+      "Fatiha",
+      "Tevbe",
+      "Asr",
+      "Kâfirûn"
+     ],
+     "d": 1,
+     "c": "Tevbe suresi 60. ayet."
+    },
+    {
+     "s": "Kişi zekâtını aşağıdakilerden hangisine <b>verebilir</b>?",
+     "o": [
+      "Babasına",
+      "Eşine",
+      "Kardeşine",
+      "Çocuğuna"
+     ],
+     "d": 2,
+     "c": "Kardeşe zekât verilebilir."
+    },
+    {
+     "s": "Ramazan bayramı namazından önce verilmesi gereken sadakaya ne denir?",
+     "o": [
+      "Öşür",
+      "Fitre",
+      "Kurban",
+      "Nisap"
+     ],
+     "d": 1,
+     "c": "Fitre (sadaka-i fıtr)."
+    },
+    {
+     "s": "Güler yüz göstermek de bir sadakadır.",
+     "dy": true,
+     "c": "Hadis: \"Kardeşine güler yüz göstermen sadakadır.\""
+    },
+    {
+     "s": "Hangisi sadaka-i cariyeye örnektir?",
+     "o": [
+      "Bir yoksula yemek vermek",
+      "Halkın kullanacağı bir çeşme yaptırmak",
+      "Komşuya selam vermek",
+      "Oruç tutmak"
+     ],
+     "d": 1,
+     "c": "Çeşme yıllarca kullanılır; sevabı devam eder."
+    },
+    {
+     "s": "Zekât verilecek yerlerin sayısı kaçtır? (rakamla)",
+     "d": [
+      "8"
+     ],
+     "c": "Tevbe 60'ta sekiz sınıf sayılır."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Hz. Şuayb (a.s.) ve Mâûn suresi",
+   "ciktilar": [
+    "DKAB.8.2.5 Hz. Şuayb'ın hayatını ana hatlarıyla tanır",
+    "DKAB.8.2.6 Mâûn suresini okur, anlamını yorumlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Hz. Şuayb (a.s.)",
+     "h": "<p>Hz. Şuayb, <b>Medyen</b> halkına gönderilmiş bir peygamberdir. Medyen halkı ticaretle uğraşıyor, <b>ölçü ve tartıda hile</b> yapıyordu.</p><p>Hz. Şuayb onları tek Allah'a inanmaya, <b>ölçüyü ve tartıyı tam yapmaya</b>, insanların hakkını yememeye çağırdı. Halk onu dinlemedi ve helak oldu.</p><p>Ders: Ticarette dürüstlük, kul hakkına saygı.</p>"
+    },
+    {
+     "b": "Mâûn suresi (107. sure, 7 ayet)",
+     "h": "<p>Anlamı: \"Dini yalanlayanı gördün mü? İşte o, yetimi itip kakar. Yoksulu doyurmaya teşvik etmez. Yazıklar olsun o namaz kılanlara ki onlar namazlarını ciddiye almazlar. Onlar gösteriş yaparlar ve <b>en küçük yardımı</b> bile engellerler.\"</p><p>Ana fikir: Gerçek inanç, ibadetle birlikte <b>yardımlaşmayı</b> ve <b>ihtiyaç sahiplerini gözetmeyi</b> gerektirir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mâûn suresine göre dini yalanlayan kişinin iki özelliğini yazınız.",
+     "adim": [
+      "Yetimi itip kakar",
+      "Yoksulu doyurmaya teşvik etmez"
+     ],
+     "cevap": "Yetimi itip kakar; yoksulu doyurmaya teşvik etmez."
+    },
+    {
+     "s": "Bir manavın terazisini eksik tartacak şekilde ayarlaması hangi peygamberin uyarısıyla ilgilidir?",
+     "adim": [
+      "Ölçü ve tartıda hile",
+      "Medyen halkı bu hatayı yapıyordu"
+     ],
+     "cevap": "Hz. Şuayb"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hz. Şuayb hangi topluma gönderilmiştir?",
+     "o": [
+      "Medyen",
+      "Mısır",
+      "Ad",
+      "Semud"
+     ],
+     "d": 0,
+     "c": "Medyen halkına."
+    },
+    {
+     "s": "Medyen halkının en belirgin kötü davranışı neydi?",
+     "o": [
+      "Ölçü ve tartıda hile yapmak",
+      "Puta tapmamak",
+      "Çok yardım etmek",
+      "Tarım yapmak"
+     ],
+     "d": 0,
+     "c": "Ticarette hile yapıyorlardı."
+    },
+    {
+     "s": "Mâûn suresinin ana konusu hangisidir?",
+     "o": [
+      "Yardımlaşma ve ihtiyaç sahiplerini gözetme",
+      "Kâbe'nin yapılışı",
+      "Ahiret günü",
+      "Abdestin alınışı"
+     ],
+     "d": 0,
+     "c": "Sure yardımlaşmayı vurgular."
+    },
+    {
+     "s": "Mâûn suresinde gösteriş için ibadet edenler eleştirilir.",
+     "dy": true,
+     "c": "\"Onlar gösteriş yaparlar.\""
+    },
+    {
+     "s": "Mâûn suresi kaç ayettir?",
+     "o": [
+      "3",
+      "5",
+      "6",
+      "7"
+     ],
+     "d": 3,
+     "c": "Mâûn suresi 7 ayettir."
+    },
+    {
+     "s": "Mâûn suresi Kur'an'ın kaçıncı suresidir? (rakamla)",
+     "d": [
+      "107"
+     ],
+     "c": "107. sure."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Zekât ve sadakanın topluma iki faydasını yazınız.",
+   "adim": [
+    "Zengin ile yoksul arasındaki uçurumu azaltır",
+    "Kardeşlik ve dayanışma duygularını güçlendirir"
+   ],
+   "cevap": "Gelir farkını azaltır; toplumda sevgi ve dayanışmayı artırır."
+  },
+  {
+   "s": "Zekât ile sadaka arasındaki fark nedir?",
+   "adim": [
+    "Zekât: şartları taşıyan kişiye farz, oranı belli",
+    "Sadaka: gönüllü, miktarı ve kişisi sınırsız"
+   ],
+   "cevap": "Zekât belirli şartlarda farzdır ve oranı bellidir; sadaka gönüllüdür ve herkes verebilir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi zekâtın topluma faydalarından <b>biri değildir</b>?",
+   "o": [
+    "Yardımlaşmayı artırması",
+    "Kıskançlığı azaltması",
+    "Gelir farkını azaltması",
+    "Bencilliği artırması"
+   ],
+   "d": 3,
+   "c": "Zekât bencilliği azaltır."
+  },
+  {
+   "s": "Zekât verilecek yerlerden \"yolda kalmış\" ifadesi neyi anlatır?",
+   "o": [
+    "Memleketinde zengin olsa da yolculukta parasız kalan kişi",
+    "Hiç malı olmayan kişi",
+    "Zekât memuru",
+    "Borçlu kişi"
+   ],
+   "d": 0,
+   "c": "İbnüssebil: yolda kalmış kişi."
+  },
+  {
+   "s": "Fitre ne zaman verilir?",
+   "o": [
+    "Kurban bayramında",
+    "Ramazan ayında, bayram namazından önce",
+    "Hicri yılbaşında",
+    "Kandil gecelerinde"
+   ],
+   "d": 1,
+   "c": "Ramazan bayramından önce verilir."
+  },
+  {
+   "s": "\"İki gününü eşit geçiren zarardadır.\" Hangi değerle ilgilidir?",
+   "o": [
+    "Zamanı iyi değerlendirmek",
+    "Zekât",
+    "Ölçü ve tartı",
+    "Fitre"
+   ],
+   "d": 0,
+   "c": "Kendini sürekli geliştirmeyi öğütler."
+  },
+  {
+   "s": "Zekât yalnızca para olarak verilebilir.",
+   "dy": false,
+   "c": "Zekât para dışında mal olarak da verilebilir."
+  },
+  {
+   "s": "Hz. Şuayb kıssasından çıkarılabilecek temel ders hangisidir?",
+   "o": [
+    "Ticarette dürüstlük",
+    "Denizde yolculuk",
+    "Rüya yorumu",
+    "Hendek kazmak"
+   ],
+   "d": 0,
+   "c": "Ölçü ve tartıyı tam yapmak."
+  },
+  {
+   "s": "Nisap miktarı mala sahip olan kişi için hangisi söylenebilir?",
+   "o": [
+    "Dinen zengin sayılır",
+    "Fakirdir",
+    "Zekât alabilir",
+    "Borçludur"
+   ],
+   "d": 0,
+   "c": "Nisaba sahip olan dinen zengindir."
+  },
+  {
+   "s": "Mâûn suresinde \"en küçük yardımı engelleyenler\" ifadesiyle anlatılmak istenen nedir?",
+   "o": [
+    "Paylaşmaktan kaçınan cimrilik",
+    "Çok çalışmak",
+    "Namaz kılmak",
+    "Ticaret yapmak"
+   ],
+   "d": 0,
+   "c": "Cimrilik eleştirilir."
+  },
+  {
+   "s": "Toprak ürünlerinden verilen zekâtın adı nedir?",
+   "d": [
+    "öşür",
+    "ösür",
+    "osur"
+   ],
+   "c": "Öşür."
+  },
+  {
+   "s": "Kişi zekâtını torununa veremez.",
+   "dy": true,
+   "c": "Torunlara zekât verilmez."
+  }
+ ]
+}

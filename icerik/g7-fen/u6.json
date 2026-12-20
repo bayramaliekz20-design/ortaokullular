@@ -1,0 +1,219 @@
+{
+ "no": 6,
+ "ad": "Elektriklenme",
+ "saat": 12,
+ "ciktilar": [
+  "FB.7.6.1",
+  "FB.7.6.2",
+  "FB.7.6.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Elektriklenme ve elektrik yükleri",
+   "ciktilar": [
+    "FB.7.6.1 Elektriklenme ile ilgili bilgi toplayabilme",
+    "FB.7.6.2 Elektriklenme çeşitlerini belirlemeye yönelik deney",
+    "FB.7.6.3 Cisimlerin elektrik yüklerini sınıflandırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Yükler",
+     "h": "<p>Cisimlerde pozitif (+) ve negatif (−) yükler bulunur. Elektrik yüklenmesinde yer değiştiren yükler <b>elektronlardır</b> (negatif yük); protonlar çekirdekte olduğu için yer değiştirmez.</p><table class='t'><tr><th>Cisim</th><th>Durum</th></tr><tr><td>Nötr</td><td>+ yük sayısı = − yük sayısı</td></tr><tr><td>Pozitif yüklü</td><td>+ yük sayısı > − yük sayısı (elektron kaybetmiş)</td></tr><tr><td>Negatif yüklü</td><td>− yük sayısı > + yük sayısı (elektron kazanmış)</td></tr></table><p>Aynı cins yükler birbirini <b>iter</b>, zıt cins yükler birbirini <b>çeker</b>. Yüklü cisimler nötr cisimleri de çeker (yüklü balonun kâğıt parçalarını çekmesi).</p>"
+    },
+    {
+     "b": "Elektriklenme çeşitleri",
+     "h": "<table class='t'><tr><th>Çeşit</th><th>Nasıl olur?</th><th>Sonuç</th></tr><tr><td>Sürtünme ile</td><td>İki nötr cisim birbirine sürtülür</td><td>Cisimler zıt cins yükle yüklenir (balon-saç)</td></tr><tr><td>Dokunma ile</td><td>Yüklü cisim nötr cisme dokundurulur</td><td>Cisimler aynı cins yükle yüklenir</td></tr><tr><td>Etki ile</td><td>Yüklü cisim nötr cisme dokundurulmadan yaklaştırılır</td><td>Nötr cisimde yükler kutuplanır; yakın uçta zıt yük toplanır</td></tr></table>"
+    },
+    {
+     "b": "Elektroskop ve topraklama",
+     "h": "<p><b>Elektroskop</b>: Bir cismin yüklü olup olmadığını ve yükün cinsini anlamaya yarar. Yüklü cisim dokundurulunca yapraklar aynı yükle yüklenip birbirini iterek <b>açılır</b>.</p><p><b>Topraklama</b>: Yüklü bir cismin toprakla bağlantısı kurularak nötr hâle getirilmesidir. <b>Paratoner</b> (yıldırımsavar) binaları yıldırımdan korur. <b>Şimşek</b> bulutlar arasında, <b>yıldırım</b> bulut ile yer arasında oluşan elektrik boşalmasıdır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Plastik tarakla saçımızı taradıktan sonra tarak kâğıt parçalarını neden çeker?",
+     "adim": [
+      "Sürtünme ile tarak yüklenir",
+      "Yüklü cisimler nötr cisimleri çeker"
+     ],
+     "cevap": "Tarak sürtünmeyle elektriklendiği için."
+    },
+    {
+     "s": "Negatif yüklü bir çubuk nötr bir elektroskopa dokunduruluyor. Elektroskop hangi yükle yüklenir, yaprakları ne yapar?",
+     "adim": [
+      "Dokunma ile elektriklenmede aynı cins yük",
+      "Yapraklar aynı yükle yüklenir ve birbirini iter"
+     ],
+     "cevap": "Negatif yüklenir; yapraklar açılır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Elektrik yüklenmesinde hangi parçacıklar yer değiştirir?",
+     "o": [
+      "Protonlar",
+      "Nötronlar",
+      "Elektronlar",
+      "Çekirdek"
+     ],
+     "d": 2,
+     "c": "Elektronlar."
+    },
+    {
+     "s": "Elektron kaybeden cisim hangi yükle yüklenir?",
+     "o": [
+      "Negatif",
+      "Pozitif",
+      "Nötr kalır",
+      "Hem pozitif hem negatif"
+     ],
+     "d": 1,
+     "c": "+ yük fazla kalır."
+    },
+    {
+     "s": "Sürtünme ile elektriklenen iki cisim hangi yükle yüklenir?",
+     "o": [
+      "Aynı cins",
+      "Zıt cins",
+      "İkisi de nötr",
+      "Yalnız biri yüklenir"
+     ],
+     "d": 1,
+     "c": "Elektron bir cisimden diğerine geçer."
+    },
+    {
+     "s": "Aynı cins yükler birbirini çeker.",
+     "dy": false,
+     "c": "İter."
+    },
+    {
+     "s": "Paratoner binaları yıldırımın zararlarından korur.",
+     "dy": true,
+     "c": "Yükü toprağa iletir."
+    },
+    {
+     "s": "Bir cismin yüklü olup olmadığını anlamaya yarayan araç nedir?",
+     "d": [
+      "elektroskop"
+     ],
+     "c": "Elektroskop."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Pozitif yüklü bir balon nötr bir duvara yaklaştırılınca duvara yapışıyor. Açıklayınız.",
+   "adim": [
+    "Balon duvara yaklaşınca etki ile elektriklenme olur",
+    "Duvarın yakın yüzeyinde negatif yükler toplanır",
+    "Zıt yükler birbirini çeker"
+   ],
+   "cevap": "Etki ile duvarın yakın yüzeyi negatif yüklenir ve balonu çeker."
+  },
+  {
+   "s": "Yıldırımlı havada açık arazide ağaç altına neden sığınılmamalıdır?",
+   "adim": [
+    "Yıldırım yüksek ve sivri cisimlere düşme eğilimindedir",
+    "Ağaç yıldırımı çekebilir"
+   ],
+   "cevap": "Yıldırım yüksek cisimlere düştüğü için tehlikelidir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Nötr bir cisimde hangisi doğrudur?",
+   "o": [
+    "Hiç yük yoktur",
+    "Pozitif ve negatif yük sayıları eşittir",
+    "Yalnız pozitif yük vardır",
+    "Negatif yük fazladır"
+   ],
+   "d": 1,
+   "c": "Eşit sayıda yük."
+  },
+  {
+   "s": "Etki ile elektriklenmede cisimlere ne olur?",
+   "o": [
+    "Dokunularak yük aktarılır",
+    "Dokunmadan yükler kutuplanır",
+    "Cisimler aynı yükle yüklenir",
+    "Yükler yok olur"
+   ],
+   "d": 1,
+   "c": "Yakın uçta zıt yük toplanır."
+  },
+  {
+   "s": "Bulut ile yer arasında oluşan elektrik boşalmasına ne denir?",
+   "o": [
+    "Şimşek",
+    "Yıldırım",
+    "Gök gürültüsü",
+    "Kıvılcım"
+   ],
+   "d": 1,
+   "c": "Yıldırım."
+  },
+  {
+   "s": "Elektroskopun yaprakları neden açılır?",
+   "o": [
+    "Zıt yükle yüklenip çekildiği için",
+    "Aynı yükle yüklenip itildiği için",
+    "Isındığı için",
+    "Mıknatıslandığı için"
+   ],
+   "d": 1,
+   "c": "Aynı yükler iter."
+  },
+  {
+   "s": "Topraklama ile yüklü bir cisim nötr hâle getirilebilir.",
+   "dy": true,
+   "c": "Fazla yük toprağa akar."
+  },
+  {
+   "s": "Dokunma ile elektriklenmede cisimler zıt cins yükle yüklenir.",
+   "dy": false,
+   "c": "Aynı cins yükle yüklenir."
+  },
+  {
+   "s": "Kazağımızı çıkarırken çıtırtı duyulmasının nedeni nedir?",
+   "o": [
+    "Sürtünme ile elektriklenme",
+    "Mıknatıslanma",
+    "Kırılma",
+    "Yansıma"
+   ],
+   "d": 0,
+   "c": "Sürtünme ile yüklenme ve boşalma."
+  },
+  {
+   "s": "Negatif yüklü iki cisim birbirine yaklaştırılırsa ne olur?",
+   "o": [
+    "Çekerler",
+    "İterler",
+    "Bir şey olmaz",
+    "Nötr olurlar"
+   ],
+   "d": 1,
+   "c": "Aynı cins yükler iter."
+  },
+  {
+   "s": "Bulutlar arasında oluşan elektrik boşalmasına ne ad verilir?",
+   "d": [
+    "şimşek",
+    "simsek"
+   ],
+   "c": "Şimşek."
+  },
+  {
+   "s": "Binaların yıldırımdan korunması için kullanılan düzeneğe ne denir?",
+   "d": [
+    "paratoner",
+    "yıldırımsavar",
+    "yildirimsavar"
+   ],
+   "c": "Paratoner."
+  }
+ ]
+}

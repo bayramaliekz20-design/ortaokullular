@@ -1,0 +1,327 @@
+{
+ "surum": "2026-2027",
+ "dersler": {
+  "mat": {
+   "ad": "Matematik",
+   "renk": "#e5483b"
+  },
+  "fen": {
+   "ad": "Fen Bilimleri",
+   "renk": "#0e8f7e"
+  },
+  "tr": {
+   "ad": "Türkçe",
+   "renk": "#2f63d6"
+  },
+  "sos": {
+   "ad": "Sosyal Bilgiler",
+   "renk": "#d97a12"
+  },
+  "ink": {
+   "ad": "T.C. İnkılap Tarihi ve Atatürkçülük",
+   "renk": "#b3263b"
+  },
+  "ing": {
+   "ad": "Yabancı Dil (İngilizce)",
+   "renk": "#6a48c9"
+  },
+  "din": {
+   "ad": "Din Kültürü ve Ahlak Bilgisi",
+   "renk": "#8a5a32"
+  }
+ },
+ "siniflar": {
+  "5": {
+   "program": "Türkiye Yüzyılı Maarif Modeli",
+   "dersler": {
+    "tr": {
+     "uniteler": [
+      "Oyun Dünyası",
+      "Atatürk'ü Tanımak",
+      "Duygularımı Tanıyorum",
+      "Geleneklerimiz",
+      "İletişim ve Sosyal İlişkiler",
+      "Sağlıklı Yaşıyorum"
+     ]
+    },
+    "mat": {
+     "hazir": true,
+     "dosya": "g5-mat.json",
+     "uniteler": [
+      "Geometrik Şekiller",
+      "Sayılar ve Nicelikler (1)",
+      "Geometrik Nicelikler",
+      "Sayılar ve Nicelikler (2)",
+      "İstatistiksel Araştırma Süreci",
+      "İşlemlerle Cebirsel Düşünme",
+      "Veriden Olasılığa"
+     ]
+    },
+    "fen": {
+     "uniteler": [
+      "Gökyüzündeki Komşularımız ve Biz",
+      "Kuvveti Tanıyalım",
+      "Canlıların Yapısına Yolculuk",
+      "Işığın Dünyası",
+      "Maddenin Doğası",
+      "Yaşamımızdaki Elektrik",
+      "Sürdürülebilir Yaşam ve Geri Dönüşüm"
+     ],
+     "hazir": true,
+     "dosya": "g5-fen.json"
+    },
+    "sos": {
+     "uniteler": [
+      "Birlikte Yaşamak",
+      "Evimiz Dünya",
+      "Ortak Mirasımız",
+      "Yaşayan Demokrasimiz",
+      "Hayatımızdaki Ekonomi",
+      "Teknoloji ve Sosyal Bilimler"
+     ]
+    },
+    "ing": {
+     "uniteler": [
+      "School Life",
+      "Classroom Life",
+      "Personal Life",
+      "Family Life",
+      "Life in the Neighbourhood and City",
+      "Life in the World",
+      "Life in Nature",
+      "Life in the Universe and Future"
+     ]
+    },
+    "din": {
+     "uniteler": []
+    }
+   }
+  },
+  "6": {
+   "program": "Türkiye Yüzyılı Maarif Modeli",
+   "dersler": {
+    "tr": {
+     "uniteler": [
+      "Dilimizin Zenginliği",
+      "Bağımsızlık Yolu",
+      "Farklı Dünyalar",
+      "İletişim ve Sosyal İlişkiler",
+      "Bilim ve Teknoloji",
+      "Lider Ruhlar"
+     ]
+    },
+    "mat": {
+     "uniteler": [
+      "Sayılar ve Nicelikler (1)",
+      "Veriden Olasılığa",
+      "Sayılar ve Nicelikler (2)",
+      "İstatistiksel Araştırma Süreci",
+      "Geometrik Şekiller",
+      "İşlemlerle Cebirsel Düşünme ve Değişimler",
+      "Geometrik Nicelikler"
+     ],
+     "hazir": true,
+     "dosya": "g6-mat.json"
+    },
+    "fen": {
+     "uniteler": [
+      "Güneş Sistemi ve Tutulmalar",
+      "Kuvvetin Etkisinde Hareket",
+      "Canlılarda Sistemler",
+      "Işığın Yansıması ve Renkler",
+      "Maddenin Ayırt Edici Özellikleri",
+      "Elektriğin İletimi ve Direnç",
+      "Sürdürülebilir Yaşam ve Etkileşim"
+     ],
+     "hazir": true,
+     "dosya": "g6-fen.json"
+    },
+    "sos": {
+     "uniteler": [
+      "Birlikte Yaşamak",
+      "Evimiz Dünya",
+      "Ortak Mirasımız",
+      "Yaşayan Demokrasimiz",
+      "Hayatımızdaki Ekonomi",
+      "Teknoloji ve Sosyal Bilimler"
+     ]
+    },
+    "ing": {
+     "uniteler": [
+      "School Life",
+      "Classroom Life",
+      "Personal Life",
+      "Family Life",
+      "Life in the Neighbourhood and City",
+      "Life in the World and Culture",
+      "Life in Nature",
+      "Life in the Universe and Future"
+     ]
+    },
+    "din": {
+     "uniteler": []
+    }
+   }
+  },
+  "7": {
+   "program": "Türkiye Yüzyılı Maarif Modeli",
+   "dersler": {
+    "tr": {
+     "uniteler": [
+      "Hayat Boyu Gelişim",
+      "Bir Hilal Uğruna",
+      "İletişim ve Sosyal İlişkiler",
+      "Türk Sanatı",
+      "Okuma Kültürü",
+      "Hak ve Sorumluluklar"
+     ]
+    },
+    "mat": {
+     "uniteler": [
+      "Sayılar ve Nicelikler (1)",
+      "Geometrik Nicelikler (1)",
+      "İstatistiksel Araştırma Süreci",
+      "Dönüşüm",
+      "Geometrik Şekiller",
+      "Sayılar ve Nicelikler (2)",
+      "Veriden Olasılığa",
+      "İşlemlerle Cebirsel Düşünme ve Değişimler",
+      "Geometrik Nicelikler (2)"
+     ],
+     "hazir": true,
+     "dosya": "g7-mat.json"
+    },
+    "fen": {
+     "uniteler": [
+      "Uzay Çağı",
+      "Kuvvet ve Enerjiyi Keşfedelim",
+      "Vücudumuzdaki Sistemler",
+      "Işığın Kırılması ve Mercekler",
+      "Maddenin Doğasına Yolculuk",
+      "Elektriklenme",
+      "Sürdürülebilir Yaşam ve Enerji"
+     ],
+     "hazir": true,
+     "dosya": "g7-fen.json"
+    },
+    "sos": {
+     "uniteler": [
+      "Birlikte Yaşamak",
+      "Evimiz Dünya",
+      "Ortak Mirasımız",
+      "Yaşayan Demokrasimiz",
+      "Hayatımızdaki Ekonomi",
+      "Teknoloji ve Sosyal Bilimler"
+     ]
+    },
+    "ing": {
+     "uniteler": [
+      "Appearance and Personality",
+      "Sports",
+      "Biographies",
+      "Wild Animals",
+      "Television",
+      "Celebrations",
+      "Dreams",
+      "Public Buildings",
+      "Environment",
+      "Planets"
+     ]
+    },
+    "din": {
+     "uniteler": []
+    }
+   }
+  },
+  "8": {
+   "program": "2018 öğretim programı (LGS)",
+   "dersler": {
+    "tr": {
+     "uniteler": [
+      "Okuma Kültürü",
+      "Millî Mücadele ve Atatürk",
+      "Erdemler",
+      "Millî Kültürümüz",
+      "Bilim ve Teknoloji",
+      "Duygular",
+      "Doğa ve Evren",
+      "Sağlık ve Spor"
+     ],
+     "hazir": true,
+     "dosya": "g8-tr.json"
+    },
+    "mat": {
+     "uniteler": [
+      "Çarpanlar ve Katlar",
+      "Üslü İfadeler",
+      "Kareköklü İfadeler",
+      "Veri Analizi",
+      "Basit Olayların Olma Olasılığı",
+      "Cebirsel İfadeler ve Özdeşlikler",
+      "Doğrusal Denklemler",
+      "Eşitsizlikler",
+      "Üçgenler",
+      "Eşlik ve Benzerlik",
+      "Dönüşüm Geometrisi",
+      "Geometrik Cisimler"
+     ],
+     "hazir": true,
+     "dosya": "g8-mat.json"
+    },
+    "fen": {
+     "uniteler": [
+      "Mevsimler ve İklim",
+      "DNA ve Genetik Kod",
+      "Basınç",
+      "Madde ve Endüstri",
+      "Basit Makineler",
+      "Enerji Dönüşümleri ve Çevre Bilimi",
+      "Elektrik Yükleri ve Elektrik Enerjisi"
+     ],
+     "hazir": true,
+     "dosya": "g8-fen.json"
+    },
+    "ink": {
+     "uniteler": [
+      "Bir Kahraman Doğuyor",
+      "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+      "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+      "Atatürkçülük ve Çağdaşlaşan Türkiye",
+      "Demokratikleşme Çabaları",
+      "Atatürk Dönemi Türk Dış Politikası",
+      "Atatürk'ün Ölümü ve Sonrası"
+     ],
+     "hazir": true,
+     "dosya": "g8-ink.json"
+    },
+    "ing": {
+     "uniteler": [
+      "Friendship",
+      "Teen Life",
+      "In the Kitchen",
+      "On the Phone",
+      "The Internet",
+      "Adventures",
+      "Tourism",
+      "Chores",
+      "Science",
+      "Natural Forces"
+     ],
+     "hazir": true,
+     "dosya": "g8-ing.json"
+    },
+    "din": {
+     "uniteler": [
+      "Kader İnancı",
+      "Zekât ve Sadaka",
+      "Din ve Hayat",
+      "Hz. Muhammed'in Örnekliği",
+      "Kur'an-ı Kerim ve Özellikleri"
+     ],
+     "hazir": true,
+     "dosya": "g8-din.json"
+    }
+   }
+  }
+ }
+}

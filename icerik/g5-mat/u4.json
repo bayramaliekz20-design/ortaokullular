@@ -1,0 +1,104 @@
+{
+  "no": 4,
+  "ad": "Sayılar ve Nicelikler (2)",
+  "saat": 33,
+  "ciktilar": ["MAT.5.1.3", "MAT.5.1.4"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Kesirler ve gösterimleri",
+      "ciktilar": ["MAT.5.1.3 Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil etme"],
+      "anlatim": [
+        {"b": "Birim kesirden kesire", "h": "<p>Bir bütün eş parçalara bölündüğünde parçalardan her biri <b>birim kesir</b>dir. Pizza 8 eş dilime bölünürse bir dilim {{1/8}}'dir.</p><div class='fig'><svg viewBox='0 0 320 70' width='320'><g stroke='currentColor' stroke-width='2'><rect x='10' y='10' width='300' height='44' fill='none'/><rect x='10' y='10' width='112.5' height='44' fill='var(--c)' opacity='.75'/><path d='M47.5 10v44M85 10v44M122.5 10v44M160 10v44M197.5 10v44M235 10v44M272.5 10v44'/></g></svg></div><p>Yukarıda 8 eş parçadan 3'ü boyalı: <b>{{3/8}}</b>. Çizginin üstündeki sayı <b>pay</b> (alınan parça sayısı), altındaki <b>payda</b> (bütünün bölündüğü eş parça sayısı)dır. {{3/8}}, üç tane {{1/8}}'den oluşur.</p>"},
+        {"b": "Basit, bileşik ve tam sayılı kesir", "h": "<ul><li><b>Basit kesir:</b> Payı paydasından küçük: {{2/5}}. Değeri 1'den küçüktür.</li><li><b>Bileşik kesir:</b> Payı paydasına eşit ya da büyük: {{7/4}}, {{5/5}}.</li><li><b>Tam sayılı kesir:</b> Bir doğal sayı ve bir basit kesirden oluşur: 1{{3/4}} (\"bir tam dörtte üç\").</li></ul><div class='box key'><b>Dönüşüm</b>{{7/4}} → 7 ÷ 4 = 1, kalan 3 → 1{{3/4}}. Tersine: 2{{1/3}} → (2 × 3 + 1) / 3 = {{7/3}}.</div>"},
+        {"b": "Denk kesirler", "h": "<p>Aynı büyüklüğü gösteren kesirlere <b>denk kesirler</b> denir. Bir kesrin payını ve paydasını 0 hariç aynı sayıyla çarparak ya da bölerek denk kesir elde ederiz:</p><p>{{1/2}} = {{2/4}} = {{3/6}} = {{50/100}}     ve     {{12/16}} = {{3/4}} (pay ve payda 4'e bölündü: <b>sadeleştirme</b>).</p><div class='box'><b>Model</b>Bir kâğıdı ikiye katla ve yarısını boya: {{1/2}}. Sonra bir kez daha katla: boyalı kısım değişmedi ama artık {{2/4}} olarak görünüyor.</div>"},
+        {"b": "Sayı doğrusunda kesirler", "h": "<div class='fig'><svg viewBox='0 0 340 70' width='340'><path d='M20 30 H320' stroke='currentColor' stroke-width='2.5'/><g stroke='currentColor' stroke-width='2'><path d='M30 22v16M105 24v12M180 24v12M255 24v12M330 22v16'/></g><circle cx='255' cy='30' r='6' fill='var(--c)'/><g font-family='Lexend' font-size='14' fill='currentColor' text-anchor='middle'><text x='30' y='60'>0</text><text x='105' y='60'>1/4</text><text x='180' y='60'>2/4</text><text x='255' y='60'>3/4</text><text x='330' y='60'>1</text></g></svg></div><p>0 ile 1 arası 4 eş parçaya bölündü; işaretli nokta {{3/4}}'tür.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Ali 2 pizzayı 6'şar eş dilime bölmüş ve toplam 9 dilim yemiştir. Yediği pizza miktarını bileşik ve tam sayılı kesirle gösteriniz.", "adim": ["Her pizza 6 dilim, bir dilim {{1/6}}.", "9 dilim = {{9/6}} (bileşik kesir)", "9 ÷ 6 = 1, kalan 3 → 1{{3/6}}", "{{3/6}} = {{1/2}} olduğu için 1{{1/2}} pizza"], "cevap": "{{9/6}} = 1{{3/6}} = 1{{1/2}}"},
+        {"s": "{{18/24}} kesrini en sade biçimde yazınız.", "adim": ["Pay ve paydayı bölen en büyük ortak sayı 6'dır.", "18 ÷ 6 = 3, 24 ÷ 6 = 4"], "cevap": "{{3/4}}"},
+        {"s": "3{{2/5}} kesrini bileşik kesre çeviriniz.", "adim": ["Tam kısmı paydayla çarp: 3 × 5 = 15", "Paya ekle: 15 + 2 = 17", "Payda aynı kalır."], "cevap": "{{17/5}}"}
+      ],
+      "test": [
+        {"s": "Bir bütünün 9 eş parçasından 4'ü alınırsa hangi kesir oluşur?", "o": ["{{9/4}}", "{{4/9}}", "{{4/5}}", "{{5/9}}"], "d": 1, "c": "Pay alınan parça (4), payda bütün (9)."},
+        {"s": "Hangisi bileşik kesirdir?", "o": ["{{3/8}}", "{{1/2}}", "{{9/7}}", "{{6/11}}"], "d": 2, "c": "Payı paydasından büyük: {{9/7}}."},
+        {"s": "{{11/4}} kesrinin tam sayılı gösterimi hangisidir?", "o": ["2{{3/4}}", "3{{1/4}}", "2{{1/4}}", "1{{7/4}}"], "d": 0, "c": "11 ÷ 4 = 2, kalan 3: 2{{3/4}}."},
+        {"s": "{{2/3}} kesrine denk olan hangisidir?", "o": ["{{4/5}}", "{{6/9}}", "{{3/4}}", "{{4/9}}"], "d": 1, "c": "Pay ve payda 3 ile çarpılırsa {{6/9}}."},
+        {"s": "2{{3/5}} kesri bileşik kesre çevrilirse payı kaç olur?", "d": ["13"], "num": true, "c": "2 × 5 + 3 = 13 → {{13/5}}."},
+        {"s": "{{15/20}} kesrinin en sade hâlinin paydası kaçtır?", "d": ["4"], "num": true, "c": "5'e bölünür: {{3/4}}."},
+        {"s": "Payı ile paydası eşit olan kesir 1 bütüne eşittir.", "dy": true, "c": "Örneğin {{5/5}} = 1."},
+        {"s": "Bir sınıftaki 28 öğrencinin {{1/4}}'ü gözlüklüdür. Kaç öğrenci gözlüklüdür?", "d": ["7"], "num": true, "c": "28 ÷ 4 = 7 öğrenci."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Ondalık gösterim ve yüzde",
+      "ciktilar": ["MAT.5.1.3 Kesirlerin ondalık ve yüzde gösterimlerini gerçek yaşamla ilişkilendirme"],
+      "anlatim": [
+        {"b": "Ondalık gösterim", "h": "<p>Paydası 10, 100, 1000 olan (ya da bunlara genişletilebilen) kesirler <b>ondalık gösterimle</b> yazılabilir. Virgülün solu tam kısım, sağı kesir kısmıdır.</p><div class='scroll'><table class='t'><tr><th>Kesir</th><td>{{3/10}}</td><td>{{45/100}}</td><td>{{7/100}}</td><td>2{{5/10}}</td><td>{{125/1000}}</td></tr><tr><th>Ondalık</th><td>0,3</td><td>0,45</td><td>0,07</td><td>2,5</td><td>0,125</td></tr><tr><th>Okunuşu</th><td>sıfır tam onda üç</td><td>sıfır tam yüzde kırk beş</td><td>sıfır tam yüzde yedi</td><td>iki tam onda beş</td><td>sıfır tam binde yüz yirmi beş</td></tr></table></div><p>Marketteki fiyatlar (24,75 TL), boy uzunluğu (1,42 m) ve sınav puanları ondalık gösterime örnektir.</p>"},
+        {"b": "Yüzde", "h": "<p>Paydası 100 olan kesirler <b>yüzde</b> sembolüyle (%) de gösterilir. {{35/100}} = 0,35 = <b>%35</b> (\"yüzde otuz beş\").</p><p>Yüzlük kart modeli: 100 kareden 35'i boyanırsa %35 boyanmış olur.</p><div class='box key'><b>Sık kullanılan eşitlikler</b>{{1/2}} = 0,5 = %50 · {{1/4}} = 0,25 = %25 · {{3/4}} = 0,75 = %75 · {{1/5}} = 0,2 = %20 · {{1/10}} = 0,1 = %10</div><p>Paydayı 100'e genişletebiliyorsan yüzdeye çevirmek kolaydır: {{3/20}} = {{15/100}} = %15.</p>"}
+      ],
+      "ornekler": [
+        {"s": "{{7/25}} kesrini ondalık gösterimle ve yüzde ile yazınız.", "adim": ["Paydayı 100'e genişlet: 25 × 4 = 100", "Payı da 4 ile çarp: 7 × 4 = 28 → {{28/100}}", "{{28/100}} = 0,28 = %28"], "cevap": "0,28 ve %28"},
+        {"s": "Bir okul bahçesinin %40'ı çimdir. Bunu en sade kesirle gösteriniz.", "adim": ["%40 = {{40/100}}", "20'ye böl: {{2/5}}"], "cevap": "{{2/5}}"},
+        {"s": "3,06 sayısını kesir olarak yazınız ve okuyunuz.", "adim": ["Virgülden sonra iki basamak var: yüzde birler.", "3,06 = 3{{6/100}}"], "cevap": "3{{6/100}}, \"üç tam yüzde altı\""}
+      ],
+      "test": [
+        {"s": "{{9/10}} kesrinin ondalık gösterimi hangisidir?", "o": ["9,10", "0,09", "0,9", "90"], "d": 2, "c": "Onda dokuz: 0,9."},
+        {"s": "0,45 sayısının yüzde ile gösterimi nedir?", "o": ["%4,5", "%45", "%0,45", "%450"], "d": 1, "c": "0,45 = {{45/100}} = %45."},
+        {"s": "%25'in en sade kesir gösteriminin paydası kaçtır?", "d": ["4"], "num": true, "c": "{{25/100}} = {{1/4}}."},
+        {"s": "{{3/5}} kaç yüzdedir? (Yalnızca sayıyı yaz)", "d": ["60"], "num": true, "c": "{{3/5}} = {{60/100}} = %60."},
+        {"s": "\"İki tam yüzde beş\" sayısı hangisidir?", "o": ["2,5", "2,05", "2,005", "25"], "d": 1, "c": "Yüzde beş: 0,05 → 2,05."},
+        {"s": "0,7 ile 0,70 aynı sayıyı gösterir.", "dy": true, "c": "{{7/10}} = {{70/100}}; sağdaki sıfır değeri değiştirmez."},
+        {"s": "Yüzlük kartın 100 karesinden 64'ü boyanmıştır. Boyanmayan kısmın ondalık gösterimi kaçtır?", "d": ["0,36", "0.36", ",36"], "c": "100 − 64 = 36 kare: 0,36."},
+        {"s": "Bir kitabın %50'sini okuyan Zeynep kitabın kaçta kaçını okumuştur?", "o": ["{{1/5}}", "{{1/2}}", "{{1/4}}", "{{1/50}}"], "d": 1, "c": "%50 = {{50/100}} = {{1/2}}."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Kesirleri karşılaştırma ve sıralama",
+      "ciktilar": ["MAT.5.1.4 Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapma"],
+      "anlatim": [
+        {"b": "Paydaları eşit kesirler", "h": "<p>Paydaları eşit kesirlerde bütün aynı sayıda parçaya bölünmüştür. <b>Payı büyük olan kesir daha büyüktür:</b> {{5/8}} &gt; {{3/8}}.</p>"},
+        {"b": "Payları eşit kesirler", "h": "<p>Payları eşitse aynı sayıda parça alınmıştır, ama parçaların büyüklüğü farklıdır. Bütün ne kadar az parçaya bölünürse parçalar o kadar büyük olur. <b>Paydası küçük olan kesir daha büyüktür:</b> {{2/5}} &gt; {{2/9}}.</p><div class='box key'><b>Birim kesirler</b>{{1/2}} &gt; {{1/3}} &gt; {{1/4}} &gt; {{1/5}} … Pastayı ne kadar çok kişiyle paylaşırsan sana düşen dilim o kadar küçülür.</div>"},
+        {"b": "Pay ve paydaları farklı kesirler", "h": "<ul><li><b>Denk kesir yöntemi:</b> Paydaları eşitle. {{2/3}} ile {{3/4}}: {{8/12}} ile {{9/12}} → {{3/4}} daha büyük.</li><li><b>Yarımla karşılaştırma:</b> {{3/7}} yarımdan küçük (3,5'ten az), {{5/9}} yarımdan büyük (4,5'ten fazla) → {{5/9}} &gt; {{3/7}}.</li><li><b>Farklı gösterimler:</b> Hepsini aynı gösterime çevir. {{3/5}}, 0,55 ve %58 → 0,60; 0,55; 0,58 → sıralama: 0,55 &lt; %58 &lt; {{3/5}}.</li><li><b>Sayı doğrusu:</b> Sağdaki sayı daha büyüktür.</li></ul>"},
+        {"b": "Ondalık gösterimleri karşılaştırma", "h": "<p>Önce tam kısımlar, eşitse onda birler, sonra yüzde birler basamağı karşılaştırılır. 0,7 ile 0,65: onda birlerde 7 &gt; 6 → 0,7 &gt; 0,65.</p><div class='box warn'><b>Sık yapılan hata</b>\"65 büyük 7'den, öyleyse 0,65 &gt; 0,7\" demek yanlıştır. 0,7 = 0,70 yazarak karşılaştır.</div>"}
+      ],
+      "ornekler": [
+        {"s": "{{5/6}}, {{2/3}} ve {{3/4}} kesirlerini küçükten büyüğe sıralayınız.", "adim": ["Ortak payda 12: {{10/12}}, {{8/12}}, {{9/12}}", "Paylar: 8 < 9 < 10"], "cevap": "{{2/3}} < {{3/4}} < {{5/6}}"},
+        {"s": "Ece bir yarışta yolun {{3/5}}'ini, Can %55'ini, Deniz 0,62'sini koşmuştur. En çok kim koşmuştur?", "adim": ["Hepsini ondalığa çevir: {{3/5}} = 0,60; %55 = 0,55; 0,62", "0,62 en büyük."], "cevap": "Deniz"},
+        {"s": "{{4/9}} ile {{4/7}} kesirlerinden hangisi büyüktür? Nedenini açıklayınız.", "adim": ["Paylar eşit (4).", "Paydası küçük olan kesirde parçalar daha büyüktür.", "7 < 9 olduğu için {{4/7}} daha büyüktür."], "cevap": "{{4/7}}"}
+      ],
+      "test": [
+        {"s": "Hangisi doğrudur?", "o": ["{{3/7}} > {{5/7}}", "{{1/4}} > {{1/3}}", "{{2/5}} > {{2/9}}", "{{6/10}} < {{5/10}}"], "d": 2, "c": "Payları eşit; paydası küçük olan büyüktür."},
+        {"s": "En büyük birim kesir hangisidir?", "o": ["{{1/3}}", "{{1/10}}", "{{1/6}}", "{{1/2}}"], "d": 3, "c": "Paydası en küçük birim kesir en büyüktür: {{1/2}}."},
+        {"s": "{{3/4}} ile 0,8'den hangisi büyüktür?", "o": ["{{3/4}}", "0,8", "Eşittir", "Karşılaştırılamaz"], "d": 1, "c": "{{3/4}} = 0,75 < 0,80."},
+        {"s": "0,9 ile 0,85'ten büyük olanı yazınız.", "d": ["0,9", "0.9", "0,90"], "c": "0,90 > 0,85."},
+        {"s": "Aşağıdakilerden hangisi yarımdan büyüktür?", "o": ["{{4/9}}", "{{5/12}}", "{{6/11}}", "{{2/5}}"], "d": 2, "c": "11'in yarısı 5,5; 6 > 5,5 olduğu için {{6/11}} yarımdan büyüktür."},
+        {"s": "%30, {{1/4}} ve 0,28 küçükten büyüğe nasıl sıralanır?", "o": ["{{1/4}} < 0,28 < %30", "%30 < 0,28 < {{1/4}}", "0,28 < {{1/4}} < %30", "{{1/4}} < %30 < 0,28"], "d": 0, "c": "0,25 < 0,28 < 0,30."},
+        {"s": "Paydaları eşit iki kesirden payı küçük olan daha büyüktür.", "dy": false, "c": "Paydalar eşitse payı büyük olan daha büyüktür."},
+        {"s": "Bir şişenin {{2/3}}'ü, başka bir eş şişenin {{5/6}}'sı doludur. Hangi şişede daha çok su vardır? (1 ya da 2 yaz; ilk şişe 1)", "d": ["2"], "num": true, "c": "{{2/3}} = {{4/6}} < {{5/6}}: ikinci şişe."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Bir sınıftaki 30 öğrencinin {{2/5}}'i futbol, %30'u voleybol oynuyor; geri kalanlar satranç oynuyor. Satranç oynayan kaç öğrenci vardır?", "adim": ["Futbol: 30'un {{2/5}}'i = 30 ÷ 5 × 2 = 12", "Voleybol: %30 = {{30/100}} = {{3/10}}; 30 ÷ 10 × 3 = 9", "Satranç: 30 − 12 − 9 = 9"], "cevap": "9 öğrenci"},
+    {"s": "Sayı doğrusunda 0 ile 1 arası 5 eş parçaya bölünmüştür. 0'dan başlayarak 4. çizgi hangi kesir, ondalık ve yüzdeyi gösterir?", "adim": ["Her parça {{1/5}}.", "4. çizgi {{4/5}}.", "{{4/5}} = {{8/10}} = 0,8 = %80"], "cevap": "{{4/5}} = 0,8 = %80"},
+    {"s": "Bir mağaza A ürününde %25, B ürününde {{1/5}}, C ürününde 0,3 oranında indirim yapıyor. İndirim oranları büyükten küçüğe nasıl sıralanır?", "adim": ["Ondalığa çevir: %25 = 0,25; {{1/5}} = 0,20; 0,3 = 0,30", "0,30 > 0,25 > 0,20"], "cevap": "C > A > B"},
+    {"s": "Pay ve paydasının toplamı 24 olan ve {{3/5}}'e denk olan kesir hangisidir?", "adim": ["{{3/5}}'in pay + payda toplamı 8.", "24 ÷ 8 = 3; pay ve paydayı 3 ile genişlet.", "{{9/15}}: 9 + 15 = 24"], "cevap": "{{9/15}}"}
+  ],
+  "test": [
+    {"s": "Bir pastanın 12 eş diliminden 5'i yenmiştir. Kalan pasta hangi kesirle gösterilir?", "o": ["{{5/12}}", "{{7/12}}", "{{12/7}}", "{{7/5}}"], "d": 1, "c": "12 − 5 = 7 dilim kaldı: {{7/12}}."},
+    {"s": "{{17/5}} kesrinin tam sayılı gösterimindeki tam kısım kaçtır?", "d": ["3"], "num": true, "c": "17 ÷ 5 = 3, kalan 2: 3{{2/5}}."},
+    {"s": "{{4/5}} kesrine denk olan ve paydası 20 olan kesrin payı kaçtır?", "d": ["16"], "num": true, "c": "Payda 4 ile çarpıldı, pay da: 16."},
+    {"s": "0,04 sayısının okunuşu hangisidir?", "o": ["Sıfır tam onda dört", "Sıfır tam yüzde dört", "Sıfır tam binde dört", "Dört tam yüzde sıfır"], "d": 1, "c": "Virgülden sonra iki basamak: yüzde dört."},
+    {"s": "{{13/20}} kaç yüzdedir? (Yalnızca sayıyı yaz)", "d": ["65"], "num": true, "c": "{{13/20}} = {{65/100}} = %65."},
+    {"s": "Hangisi diğerlerine eşit değildir?", "o": ["{{1/2}}", "0,5", "%50", "{{2/5}}"], "d": 3, "c": "{{2/5}} = 0,4."},
+    {"s": "{{5/8}} ile {{5/6}}'dan hangisi küçüktür?", "o": ["{{5/8}}", "{{5/6}}", "Eşittir", "Bilinemez"], "d": 0, "c": "Paylar eşit, paydası büyük olan küçüktür: {{5/8}}."},
+    {"s": "0,6; {{2/3}}; %62 sayılarının en büyüğü hangisidir?", "o": ["0,6", "{{2/3}}", "%62", "Hepsi eşit"], "d": 1, "c": "{{2/3}} ≈ 0,666…; 0,62 ve 0,60'tan büyüktür."},
+    {"s": "Bir depo %75 doludur. Deponun kaçta kaçı boştur?", "o": ["{{1/4}}", "{{3/4}}", "{{1/3}}", "{{1/75}}"], "d": 0, "c": "%25 boş = {{1/4}}."},
+    {"s": "2{{1/4}} sayısının ondalık gösterimi nedir?", "d": ["2,25", "2.25"], "c": "{{1/4}} = 0,25 → 2,25."},
+    {"s": "Bir sınıfın {{3/8}}'i kızdır. Kızlar erkeklerden azdır.", "dy": true, "c": "Erkekler {{5/8}}; {{3/8}} < {{5/8}}."},
+    {"s": "40 sayfalık bir kitabın %35'ini okuyan Mert kaç sayfa okumuştur?", "d": ["14"], "num": true, "c": "40'ın {{35/100}}'ü = 40 × 35 ÷ 100 = 14 sayfa."}
+  ]
+}

@@ -1,0 +1,305 @@
+{
+ "no": 3,
+ "ad": "İstatistiksel Araştırma Süreci",
+ "saat": 26,
+ "ciktilar": [
+  "MAT.7.6.1",
+  "MAT.7.6.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Sürekli veri, gösterimler ve merkezî eğilim",
+   "ciktilar": [
+    "MAT.7.6.1 Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Sürekli veri",
+     "h": "<p><b>Sürekli veri</b> ölçme ile elde edilir ve iki değer arasında sonsuz değer alabilir: boy (152,4 cm), kütle, süre, sıcaklık.</p><p><b>Kesikli veri</b> sayma ile elde edilir: kardeş sayısı.</p><p>Sürekli veriler <b>gruplandırılarak</b> (ör. 140-149, 150-159 cm) <b>histogram</b> ile ya da zamana bağlı değişim <b>çizgi grafiği</b> ile gösterilir.</p>"
+    },
+    {
+     "b": "Ortalama, ortanca, tepe değer",
+     "h": "<table class='t'><tr><th>Ölçü</th><th>Nasıl bulunur?</th><th>3, 5, 5, 7, 10</th></tr><tr><td>Aritmetik ortalama</td><td>Toplam ÷ veri sayısı</td><td>30 ÷ 5 = 6</td></tr><tr><td>Ortanca (medyan)</td><td>Veriler sıralanır, ortadaki değer (çift sayıda veri varsa ortadaki ikisinin ortalaması)</td><td>5</td></tr><tr><td>Tepe değer (mod)</td><td>En çok tekrar eden değer</td><td>5</td></tr><tr><td>Açıklık</td><td>En büyük − en küçük</td><td>7</td></tr></table><p>Uç değerler ortalamayı çok etkiler; bu durumda ortanca veriyi daha iyi temsil eder.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Veriler: 12, 15, 11, 18, 15, 20. Ortalama, ortanca ve tepe değeri bulunuz.",
+     "adim": [
+      "Sırala: 11, 12, 15, 15, 18, 20",
+      "Ortalama: 91 ÷ 6 ≈ 15,17",
+      "Ortanca: (15 + 15) ÷ 2 = 15",
+      "Tepe değer: 15"
+     ],
+     "cevap": "Ortalama ≈ 15,17; ortanca 15; tepe değer 15"
+    },
+    {
+     "s": "Bir sınıfta 5 kişinin cep harçlığı: 50, 60, 55, 65, 400 TL. Sınıfın harçlığını hangi ölçü daha iyi temsil eder?",
+     "adim": [
+      "Ortalama: 630 ÷ 5 = 126 (400 uç değer)",
+      "Ortanca: 60",
+      "Uç değer ortalamayı yükseltmiş"
+     ],
+     "cevap": "Ortanca (60 TL)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi sürekli veridir?",
+     "o": [
+      "Sınıftaki öğrenci sayısı",
+      "Bir öğrencinin boy uzunluğu",
+      "Ailedeki çocuk sayısı",
+      "Kitaptaki sayfa sayısı"
+     ],
+     "d": 1,
+     "c": "Boy ölçülerek bulunur."
+    },
+    {
+     "s": "4, 8, 6, 2, 10 verilerinin ortancası kaçtır?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "30"
+     ],
+     "d": 1,
+     "c": "Sıralı: 2, 4, 6, 8, 10."
+    },
+    {
+     "s": "3, 7, 7, 2, 9, 7, 3 verilerinin tepe değeri kaçtır?",
+     "o": [
+      "3",
+      "6",
+      "7",
+      "9"
+     ],
+     "d": 2,
+     "c": "7 üç kez tekrar ediyor."
+    },
+    {
+     "s": "Zamana bağlı değişimi göstermek için çizgi grafiği uygundur.",
+     "dy": true,
+     "c": "Örnek: günlük sıcaklık değişimi."
+    },
+    {
+     "s": "10, 20, 30, 40 verilerinin ortancası kaçtır?",
+     "d": [
+      "25"
+     ],
+     "c": "(20 + 30) ÷ 2.",
+     "num": true
+    },
+    {
+     "s": "Bir verinin açıklığı 18, en büyük değeri 45 ise en küçük değeri kaçtır?",
+     "d": [
+      "27"
+     ],
+     "c": "45 − 18.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İstatistiksel sonuçları tartışma",
+   "ciktilar": [
+    "MAT.7.6.2 Başkaları tarafından oluşturulan veriye dayalı istatistiksel sonuç veya yorumları tartışabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Eleştirel okuma",
+     "h": "<ul><li><b>Örneklem</b> yeterli büyüklükte ve temsil edici mi?</li><li>Grafiğin <b>ölçeği</b> ve eksen başlangıcı yanıltıcı mı?</li><li>Hangi merkezî eğilim ölçüsü seçilmiş ve neden?</li><li>Sonuç verilerden gerçekten çıkıyor mu?</li></ul>"
+    },
+    {
+     "b": "Örnek",
+     "h": "<p>Haber: \"Yeni ilaç kullananların ortalama iyileşme süresi 5 günden 4,8 güne düştü; büyük başarı!\" Grafikte dikey eksen 4,5'ten başladığı için düşüş çok büyük görünüyor. Gerçek fark yalnızca 0,2 gündür.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir firma \"Müşterilerimizin %90'ı memnun\" diyor; ankete yalnızca 10 müşteri katılmış. Bu ifadeyi değerlendiriniz.",
+     "adim": [
+      "Örneklem çok küçük",
+      "Binlerce müşteriyi temsil etmeyebilir"
+     ],
+     "cevap": "Güvenilir değildir; örneklem yetersizdir."
+    },
+    {
+     "s": "Maaşlar: 8 kişi 20 000 TL, 1 kişi 200 000 TL. Şirket \"ortalama maaşımız 40 000 TL\" diyor. Bu yorum yanıltıcı mıdır?",
+     "adim": [
+      "Ortalama: (160 000 + 200 000) ÷ 9 = 40 000",
+      "Ortanca: 20 000",
+      "Uç değer ortalamayı yükseltiyor"
+     ],
+     "cevap": "Evet; çalışanların çoğu 20 000 TL alır, ortanca daha doğru bilgi verir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir araştırmanın güvenilir olması için hangisi en önemlidir?",
+     "o": [
+      "Grafiğin renkli olması",
+      "Örneklemin temsil edici olması",
+      "Sonucun kısa olması",
+      "Yazarın ünlü olması"
+     ],
+     "d": 1,
+     "c": "Temsil edici örneklem gerekir."
+    },
+    {
+     "s": "Dikey ekseni 0'dan başlamayan bir grafik farkları olduğundan büyük gösterebilir.",
+     "dy": true,
+     "c": "Yanıltıcı grafik."
+    },
+    {
+     "s": "Uç değer bulunan verilerde ortalama her zaman en iyi temsil edicidir.",
+     "dy": false,
+     "c": "Ortanca daha iyi olabilir."
+    },
+    {
+     "s": "Bir okuldaki öğrencilerin uyku süresini araştırmak için en uygun örneklem hangisidir?",
+     "o": [
+      "Yalnız 8. sınıflar",
+      "Her sınıftan rastgele seçilmiş öğrenciler",
+      "Yalnız basketbol takımı",
+      "Öğretmenler"
+     ],
+     "d": 1,
+     "c": "Tüm okulu temsil eder."
+    },
+    {
+     "s": "2, 3, 3, 4, 50 verilerinde hangi ölçü uç değerden en çok etkilenir?",
+     "o": [
+      "Ortanca",
+      "Tepe değer",
+      "Aritmetik ortalama",
+      "Hiçbiri"
+     ],
+     "d": 2,
+     "c": "Ortalama 12,4 olur."
+    },
+    {
+     "s": "2, 3, 3, 4, 50 verilerinin ortancası kaçtır?",
+     "d": [
+      "3"
+     ],
+     "c": "Ortadaki değer.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir sınıftaki 7 öğrencinin boyları (cm): 148, 152, 155, 150, 160, 152, 157. Ortalama, ortanca, tepe değer ve açıklığı bulunuz.",
+   "adim": [
+    "Toplam: 1074; ortalama ≈ 153,4",
+    "Sıralı: 148, 150, 152, 152, 155, 157, 160 → ortanca 152",
+    "Tepe değer: 152",
+    "Açıklık: 160 − 148 = 12"
+   ],
+   "cevap": "Ortalama ≈ 153,4 cm; ortanca 152; tepe 152; açıklık 12"
+  },
+  {
+   "s": "Bir haftalık sıcaklık verisi için uygun grafik türünü seçiniz ve nedenini yazınız.",
+   "adim": [
+    "Veri zamana bağlı değişiyor",
+    "Artış ve azalışlar çizgiyle görülür"
+   ],
+   "cevap": "Çizgi grafiği"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi kesikli veridir?",
+   "o": [
+    "Koşu süresi",
+    "Sıcaklık",
+    "Bir ailedeki kişi sayısı",
+    "Kütle"
+   ],
+   "d": 2,
+   "c": "Sayılarak bulunur."
+  },
+  {
+   "s": "5, 9, 3, 9, 4 verilerinin ortalaması ile ortancasının farkı kaçtır?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "d": 1,
+   "c": "Ortalama 30 ÷ 5 = 6; sıralı 3, 4, 5, 9, 9 → ortanca 5; fark 1."
+  },
+  {
+   "s": "Gruplandırılmış sürekli veriler hangi grafikle gösterilir?",
+   "o": [
+    "Histogram",
+    "Pasta grafiği",
+    "Resim grafiği",
+    "Nokta grafiği"
+   ],
+   "d": 0,
+   "c": "Histogram."
+  },
+  {
+   "s": "Tepe değeri olmayan veri hangisidir?",
+   "o": [
+    "1, 2, 2, 3",
+    "4, 5, 6, 7",
+    "3, 3, 3, 1",
+    "8, 9, 9, 9"
+   ],
+   "d": 1,
+   "c": "Hiçbir değer tekrar etmiyor."
+  },
+  {
+   "s": "Ortanca bulunurken veriler önce sıralanır.",
+   "dy": true,
+   "c": "Sıralamadan ortanca bulunmaz."
+  },
+  {
+   "s": "Bir verinin ortalaması, ortancası ve tepe değeri her zaman farklıdır.",
+   "dy": false,
+   "c": "Eşit olabilirler."
+  },
+  {
+   "s": "Ortalaması 20 olan 6 sayıya 34 eklenirse yeni ortalama kaç olur?",
+   "o": [
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "d": 1,
+   "c": "(120 + 34) ÷ 7 = 22."
+  },
+  {
+   "s": "1, 4, 4, 6, 8, 9 verilerinin ortancası kaçtır?",
+   "d": [
+    "5"
+   ],
+   "c": "(4 + 6) ÷ 2.",
+   "num": true
+  },
+  {
+   "s": "Bir öğrencinin 4 sınav ortalaması 70'tir. 5. sınavdan kaç alırsa ortalaması 74 olur?",
+   "d": [
+    "90"
+   ],
+   "c": "74 · 5 − 280 = 90.",
+   "num": true
+  },
+  {
+   "s": "12, 7, 19, 15, 22 verilerinin açıklığı kaçtır?",
+   "d": [
+    "15"
+   ],
+   "c": "22 − 7.",
+   "num": true
+  }
+ ]
+}

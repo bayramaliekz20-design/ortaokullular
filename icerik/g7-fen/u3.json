@@ -1,0 +1,404 @@
+{
+ "no": 3,
+ "ad": "Vücudumuzdaki Sistemler",
+ "saat": 32,
+ "ciktilar": [
+  "FB.7.3.1",
+  "FB.7.3.2",
+  "FB.7.3.3",
+  "FB.7.3.4",
+  "FB.7.3.5",
+  "FB.7.3.6",
+  "FB.7.3.7",
+  "FB.7.3.8",
+  "FB.7.3.9"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Sindirim sistemi",
+   "ciktilar": [
+    "FB.7.3.1 Sindirim sistemini oluşturan yapı ve organların görevleri",
+    "FB.7.3.2 Sindirim sisteminin sağlığı"
+   ],
+   "anlatim": [
+    {
+     "b": "Sindirim",
+     "h": "<p>Besinlerin kana geçebilecek kadar küçük parçalara ayrılmasına <b>sindirim</b> denir.</p><ul><li><b>Mekanik sindirim</b>: Fiziksel parçalama (dişler, midenin kasılması).</li><li><b>Kimyasal sindirim</b>: Enzimlerle küçük yapı birimlerine ayırma.</li></ul><table class='t'><tr><th>Organ</th><th>Görev</th></tr><tr><td>Ağız</td><td>Mekanik sindirim (dişler), kimyasal sindirim başlar (karbonhidrat — tükürük)</td></tr><tr><td>Yutak ve yemek borusu</td><td>Besini mideye iletir (kimyasal sindirim yok)</td></tr><tr><td>Mide</td><td>Protein sindirimi başlar; mide özsuyu</td></tr><tr><td>İnce bağırsak</td><td>Sindirim tamamlanır; besinler kana emilir (bağırsak tüyleri)</td></tr><tr><td>Kalın bağırsak</td><td>Su ve mineral emilimi; posa oluşur</td></tr></table>"
+    },
+    {
+     "b": "Yardımcı organlar ve sağlık",
+     "h": "<ul><li><b>Karaciğer</b>: Safra üretir (yağları küçük damlacıklara ayırır); safra kesesinde depolanır.</li><li><b>Pankreas</b>: Sindirim enzimleri üretip ince bağırsağa gönderir.</li></ul><p><b>Sağlık</b>: Lifli besinler, bol su, yavaş yemek ve iyi çiğnemek, el yıkama, ağız ve diş sağlığı, aşırı yağlı ve asitli gıdalardan kaçınma.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir lokma ekmeği uzun süre çiğneyince tatlı tat alınmasının nedeni nedir?",
+     "adim": [
+      "Ekmek karbonhidrat (nişasta) içerir",
+      "Tükürükteki enzim nişastayı şekere parçalar"
+     ],
+     "cevap": "Ağızda karbonhidratların kimyasal sindirimi başlar."
+    },
+    {
+     "s": "Besinlerin büyük kısmı nerede kana geçer?",
+     "adim": [
+      "Sindirim ince bağırsakta tamamlanır",
+      "Bağırsak tüyleri emilim yüzeyini artırır"
+     ],
+     "cevap": "İnce bağırsak"
+    }
+   ],
+   "test": [
+    {
+     "s": "Proteinlerin kimyasal sindirimi nerede başlar?",
+     "o": [
+      "Ağız",
+      "Mide",
+      "İnce bağırsak",
+      "Kalın bağırsak"
+     ],
+     "d": 1,
+     "c": "Mide."
+    },
+    {
+     "s": "Safra hangi organda üretilir?",
+     "o": [
+      "Pankreas",
+      "Karaciğer",
+      "Mide",
+      "Safra kesesi"
+     ],
+     "d": 1,
+     "c": "Safra kesesinde depolanır."
+    },
+    {
+     "s": "Su emiliminin büyük kısmı nerede olur?",
+     "o": [
+      "Ağız",
+      "Yemek borusu",
+      "Kalın bağırsak",
+      "Mide"
+     ],
+     "d": 2,
+     "c": "Kalın bağırsak."
+    },
+    {
+     "s": "Yemek borusunda kimyasal sindirim olur.",
+     "dy": false,
+     "c": "Yalnızca besin taşınır."
+    },
+    {
+     "s": "Lifli besinler sindirim sisteminin sağlığı için yararlıdır.",
+     "dy": true,
+     "c": "Bağırsak hareketlerini düzenler."
+    },
+    {
+     "s": "Sindirimin tamamlandığı ve besinlerin kana geçtiği organ hangisidir?",
+     "d": [
+      "ince bağırsak",
+      "ince bagirsak"
+     ],
+     "c": "İnce bağırsak."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Dolaşım sistemi ve kan bağışı",
+   "ciktilar": [
+    "FB.7.3.3 Dolaşım sistemini oluşturan yapı ve organların görevleri",
+    "FB.7.3.4 Kan bağışının önemi",
+    "FB.7.3.5 Dolaşım sisteminin sağlığı"
+   ],
+   "anlatim": [
+    {
+     "b": "Kalp ve damarlar",
+     "h": "<p>Kalp <b>4 odacıklıdır</b>: üstte iki <b>kulakçık</b>, altta iki <b>karıncık</b>. Sağ taraf kirli (karbon dioksitçe zengin), sol taraf temiz (oksijence zengin) kan taşır.</p><table class='t'><tr><th>Damar</th><th>Görevi</th></tr><tr><td>Atardamar</td><td>Kalpten çıkan kanı taşır; çeperi kalın ve esnek</td></tr><tr><td>Toplardamar</td><td>Kalbe gelen kanı taşır; kapakçıklı</td></tr><tr><td>Kılcal damar</td><td>Atardamar ile toplardamarı bağlar; madde alışverişi burada olur</td></tr></table>"
+    },
+    {
+     "b": "Kan dolaşımları ve kan",
+     "h": "<ul><li><b>Küçük kan dolaşımı</b>: Kalp → akciğer → kalp (kan temizlenir).</li><li><b>Büyük kan dolaşımı</b>: Kalp → vücut → kalp (oksijen ve besin dağıtılır).</li></ul><table class='t'><tr><th>Kan bileşeni</th><th>Görev</th></tr><tr><td>Alyuvar</td><td>Oksijen taşır</td></tr><tr><td>Akyuvar</td><td>Mikroplarla savaşır</td></tr><tr><td>Kan pulcukları</td><td>Pıhtılaşmayı sağlar</td></tr><tr><td>Kan plazması</td><td>Sıvı kısım; besin, su, atık taşır</td></tr></table><p><b>Kan bağışı</b> hayat kurtarır; Türk Kızılay aracılığıyla yapılır. Kan grupları: A, B, AB, 0 ve Rh (+/−). Kan alışverişinde grupların uyumu önemlidir.</p><p><b>Sağlık</b>: Düzenli egzersiz, sigaradan uzak durmak, az tuz ve yağ, dengeli beslenme.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Akciğerlerden kalbe dönen kan hangi odacığa girer ve nasıl bir kandır?",
+     "adim": [
+      "Akciğerde oksijen alınır → temiz kan",
+      "Akciğer toplardamarları sol kulakçığa açılır"
+     ],
+     "cevap": "Sol kulakçık; temiz (oksijenli) kan"
+    },
+    {
+     "s": "Kan bağışının toplumsal dayanışma açısından önemi nedir?",
+     "adim": [
+      "Kaza, ameliyat ve hastalıklarda kana ihtiyaç duyulur",
+      "Kan yapay olarak üretilemez"
+     ],
+     "cevap": "Hayat kurtarır; yardımlaşmayı ve dayanışmayı güçlendirir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Vücuda oksijen taşıyan kan hücresi hangisidir?",
+     "o": [
+      "Akyuvar",
+      "Alyuvar",
+      "Kan pulcuğu",
+      "Plazma"
+     ],
+     "d": 1,
+     "c": "Alyuvar."
+    },
+    {
+     "s": "Madde alışverişinin gerçekleştiği damar hangisidir?",
+     "o": [
+      "Atardamar",
+      "Toplardamar",
+      "Kılcal damar",
+      "Aort"
+     ],
+     "d": 2,
+     "c": "İnce çeperli."
+    },
+    {
+     "s": "Küçük kan dolaşımının amacı nedir?",
+     "o": [
+      "Kanı vücuda dağıtmak",
+      "Kanı akciğerlerde temizlemek",
+      "Besinleri sindirmek",
+      "İdrar oluşturmak"
+     ],
+     "d": 1,
+     "c": "Oksijen alınır."
+    },
+    {
+     "s": "Kalbin sağ tarafında kirli kan bulunur.",
+     "dy": true,
+     "c": "Vücuttan gelen karbon dioksitli kan."
+    },
+    {
+     "s": "Kan pulcukları mikroplarla savaşır.",
+     "dy": false,
+     "c": "Pıhtılaşmayı sağlar; savaşan akyuvarlardır."
+    },
+    {
+     "s": "İnsan kalbi kaç odacıktan oluşur?",
+     "d": [
+      "4"
+     ],
+     "c": "İki kulakçık, iki karıncık.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Solunum ve boşaltım sistemi",
+   "ciktilar": [
+    "FB.7.3.6 Solunum sistemi yapı ve organları",
+    "FB.7.3.7 Solunum sisteminin sağlığı",
+    "FB.7.3.8 Boşaltım sistemi yapı ve organları",
+    "FB.7.3.9 Boşaltım sisteminin sağlığı"
+   ],
+   "anlatim": [
+    {
+     "b": "Solunum sistemi",
+     "h": "<p>Yol: <b>burun → yutak → gırtlak → soluk borusu → bronşlar → bronşçuklar → alveoller</b>. Gaz alışverişi <b>alveollerde</b> (hava kesecikleri) olur: kana oksijen geçer, kandan karbon dioksit alınır.</p><table class='t'><tr><th></th><th>Soluk alma</th><th>Soluk verme</th></tr><tr><td>Diyafram</td><td>Kasılır, düzleşir (aşağı iner)</td><td>Gevşer, kubbeleşir</td></tr><tr><td>Kaburgalar</td><td>Yukarı ve dışa</td><td>Aşağı ve içe</td></tr><tr><td>Göğüs boşluğu</td><td>Genişler</td><td>Daralır</td></tr></table><p>Burnun içindeki kıllar ve mukus havayı süzer, ısıtır ve nemlendirir. <b>Sağlık</b>: sigara dumanından uzak durmak, temiz havada spor, kapalı ortamları havalandırmak.</p>"
+    },
+    {
+     "b": "Boşaltım sistemi",
+     "h": "<p>Vücutta oluşan zararlı atıkların uzaklaştırılmasıdır. Boşaltım organları: <b>böbrekler</b> (idrar), <b>akciğerler</b> (karbon dioksit, su buharı), <b>deri</b> (ter).</p><p>Üriner sistem: <b>böbrek → üreter → idrar kesesi → üretra</b>. Böbreğin süzme birimine <b>nefron</b> denir.</p><p><b>Sağlık</b>: Bol su içmek, idrarı tutmamak, aşırı tuzdan kaçınmak, kişisel temizlik. Böbrekleri çalışmayan hastalar <b>diyaliz</b> ile tedavi edilir; <b>organ bağışı</b> hayat kurtarır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Soluk alırken diyafram ve göğüs boşluğunda ne olur?",
+     "adim": [
+      "Diyafram kasılır ve düzleşir",
+      "Kaburgalar yukarı kalkar",
+      "Göğüs boşluğu genişler, hava akciğerlere dolar"
+     ],
+     "cevap": "Diyafram kasılıp düzleşir, göğüs boşluğu genişler."
+    },
+    {
+     "s": "Ağız yerine burundan nefes almak neden daha sağlıklıdır?",
+     "adim": [
+      "Burundaki kıllar tozları tutar",
+      "Mukus mikropları yakalar, hava ısınır ve nemlenir"
+     ],
+     "cevap": "Hava süzülür, ısınır ve nemlenir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Gaz alışverişi solunum sisteminin hangi bölümünde olur?",
+     "o": [
+      "Soluk borusu",
+      "Bronş",
+      "Alveol",
+      "Gırtlak"
+     ],
+     "d": 2,
+     "c": "Alveoller."
+    },
+    {
+     "s": "İdrar hangi organda oluşur?",
+     "o": [
+      "İdrar kesesi",
+      "Böbrek",
+      "Üreter",
+      "Üretra"
+     ],
+     "d": 1,
+     "c": "Böbrek."
+    },
+    {
+     "s": "Hangisi boşaltım organı değildir?",
+     "o": [
+      "Böbrek",
+      "Deri",
+      "Akciğer",
+      "Mide"
+     ],
+     "d": 3,
+     "c": "Mide sindirim organıdır."
+    },
+    {
+     "s": "Soluk verirken diyafram gevşer ve kubbeleşir.",
+     "dy": true,
+     "c": "Göğüs boşluğu daralır."
+    },
+    {
+     "s": "Aşırı tuz tüketimi böbreklerin sağlığına yararlıdır.",
+     "dy": false,
+     "c": "Böbrekleri yorar."
+    },
+    {
+     "s": "Böbreği çalışmayan hastaların kanının makine ile temizlenmesine ne denir?",
+     "d": [
+      "diyaliz"
+     ],
+     "c": "Diyaliz."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir elma yediğimizde besinin izlediği yolu ve görevli sistemleri yazınız.",
+   "adim": [
+    "Sindirim: ağız → yemek borusu → mide → ince bağırsak (emilim)",
+    "Dolaşım: besin kanla hücrelere taşınır",
+    "Solunum: hücrede besin oksijenle enerjiye dönüşür",
+    "Boşaltım: oluşan atıklar uzaklaştırılır"
+   ],
+   "cevap": "Sindirim, dolaşım, solunum ve boşaltım sistemleri birlikte çalışır."
+  },
+  {
+   "s": "Koşu sonrası kalp atışı ve solunum hızı neden artar?",
+   "adim": [
+    "Kaslar daha çok enerji harcar",
+    "Daha çok oksijen ve besin gerekir",
+    "Daha çok karbon dioksit atılmalıdır"
+   ],
+   "cevap": "Kaslara daha çok oksijen taşımak ve karbon dioksiti atmak için."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi sindirime yardımcı organdır?",
+   "o": [
+    "Karaciğer",
+    "Yemek borusu",
+    "Kalın bağırsak",
+    "Ağız"
+   ],
+   "d": 0,
+   "c": "Safra üretir."
+  },
+  {
+   "s": "Kalpten vücuda temiz kan taşıyan damar türü hangisidir?",
+   "o": [
+    "Toplardamar",
+    "Atardamar",
+    "Kılcal damar",
+    "Lenf damarı"
+   ],
+   "d": 1,
+   "c": "Kalpten çıkan kan atardamarlarla taşınır."
+  },
+  {
+   "s": "Hangisi solunum yolunun doğru sırasıdır?",
+   "o": [
+    "Burun → gırtlak → yutak → bronş",
+    "Burun → yutak → gırtlak → soluk borusu",
+    "Ağız → mide → bronş",
+    "Soluk borusu → burun → alveol"
+   ],
+   "d": 1,
+   "c": "Doğru sıra."
+  },
+  {
+   "s": "Akyuvarların görevi nedir?",
+   "o": [
+    "Oksijen taşımak",
+    "Pıhtılaşma",
+    "Mikroplarla savaşmak",
+    "Besin sindirmek"
+   ],
+   "d": 2,
+   "c": "Bağışıklık."
+  },
+  {
+   "s": "Böbreğin süzme birimine nefron denir.",
+   "dy": true,
+   "c": "Kanı süzer."
+  },
+  {
+   "s": "Kan bağışı yalnızca bağışçının akrabalarına yapılabilir.",
+   "dy": false,
+   "c": "Uygun kan grubundaki herkes yararlanabilir."
+  },
+  {
+   "s": "Sigara en çok hangi sisteme doğrudan zarar verir?",
+   "o": [
+    "Sindirim",
+    "Solunum",
+    "Boşaltım",
+    "Destek ve hareket"
+   ],
+   "d": 1,
+   "c": "Akciğerler."
+  },
+  {
+   "s": "İdrarın vücuttan dışarı atıldığı kanal hangisidir?",
+   "o": [
+    "Üreter",
+    "Üretra",
+    "Böbrek",
+    "İdrar kesesi"
+   ],
+   "d": 1,
+   "c": "Üretra."
+  },
+  {
+   "s": "Akciğerdeki hava keseciklerine ne ad verilir?",
+   "d": [
+    "alveol",
+    "alveoller"
+   ],
+   "c": "Alveol."
+  },
+  {
+   "s": "Kalbin üst odacıklarına ne ad verilir?",
+   "d": [
+    "kulakçık",
+    "kulakcik",
+    "kulakçıklar"
+   ],
+   "c": "Kulakçık."
+  }
+ ]
+}

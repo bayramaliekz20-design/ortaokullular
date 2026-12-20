@@ -1,0 +1,304 @@
+{
+ "no": 7,
+ "ad": "Tourism",
+ "saat": 12,
+ "ciktilar": [
+  "E8.7.L1",
+  "E8.7.SI1",
+  "E8.7.SI2",
+  "E8.7.SP1",
+  "E8.7.SP2",
+  "E8.7.SP3",
+  "E8.7.R1",
+  "E8.7.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Turistik yerler ve tatil kelimeleri",
+   "ciktilar": [
+    "E8.7.SI2 Sevdiği turistik yerleri ayrıntı vererek anlatır",
+    "E8.7.SP1 Tercihlerini sebepleriyle ifade eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Kelimeler",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>sightseeing</td><td>gezip görme</td></tr><tr><td>historical site / ancient city</td><td>tarihî yer / antik kent</td></tr><tr><td>landmark</td><td>simge yapı</td></tr><tr><td>accommodation</td><td>konaklama</td></tr><tr><td>souvenir</td><td>hediyelik eşya</td></tr><tr><td>guided tour</td><td>rehberli tur</td></tr><tr><td>local food / cuisine</td><td>yöresel yemek / mutfak</td></tr><tr><td>crowded</td><td>kalabalık</td></tr><tr><td>breathtaking</td><td>nefes kesici</td></tr><tr><td>unforgettable</td><td>unutulmaz</td></tr></table>"
+    },
+    {
+     "b": "Türkiye'den örnekler",
+     "h": "<ul><li><b>Cappadocia</b> is famous for its fairy chimneys and hot-air balloons.</li><li><b>Ephesus</b> is an ancient city near İzmir.</li><li><b>Pamukkale</b> has white travertines.</li><li><b>Mount Nemrut</b> has huge stone heads.</li><li><b>Hagia Sophia</b> is a famous landmark in İstanbul.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Tatilde aldığımız küçük hatıra eşyası\" İngilizce nedir?",
+     "adim": [
+      "Hatıra eşyası = souvenir"
+     ],
+     "cevap": "souvenir"
+    },
+    {
+     "s": "\"I prefer the seaside to the mountains ____ I love swimming.\" Boşluğa ne gelir?",
+     "adim": [
+      "İkinci kısım tercihin sebebi",
+      "Sebep bağlacı"
+     ],
+     "cevap": "because"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Cappadocia is famous for its ____.\"",
+     "o": [
+      "fairy chimneys",
+      "white travertines",
+      "stone heads",
+      "skyscrapers"
+     ],
+     "d": 0,
+     "c": "Kapadokya peri bacalarıyla ünlüdür."
+    },
+    {
+     "s": "\"I bought a ____ for my mother from Ephesus.\"",
+     "o": [
+      "souvenir",
+      "landmark",
+      "accommodation",
+      "guide"
+     ],
+     "d": 0,
+     "c": "Hediyelik eşya: souvenir."
+    },
+    {
+     "s": "\"The streets were very ____. There were lots of tourists.\"",
+     "o": [
+      "crowded",
+      "empty",
+      "quiet",
+      "boring"
+     ],
+     "d": 0,
+     "c": "Çok turist → kalabalık."
+    },
+    {
+     "s": "\"accommodation\" konaklama demektir.",
+     "dy": true,
+     "c": "Otel, pansiyon gibi kalınacak yer."
+    },
+    {
+     "s": "Where can you see <b>white travertines</b> in Türkiye?",
+     "o": [
+      "Pamukkale",
+      "Mount Nemrut",
+      "Cappadocia",
+      "Ankara"
+     ],
+     "d": 0,
+     "c": "Beyaz travertenler Pamukkale'dedir."
+    },
+    {
+     "s": "\"The view was ____.\" (nefes kesici) Boşluğa tek kelime yazınız.",
+     "d": [
+      "breathtaking"
+     ],
+     "c": "breathtaking = nefes kesici."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Deneyimler: Present Perfect (have/has + V3)",
+   "ciktilar": [
+    "E8.7.SP3 Yerlerle ilgili deneyimlerini ifade eder",
+    "E8.7.SP2 Turistik yerleri basitçe karşılaştırır"
+   ],
+   "anlatim": [
+    {
+     "b": "Yapı",
+     "h": "<p>Hayatımızdaki <b>deneyimleri</b> (zamanı belirtmeden) anlatırken: <b>have/has + V3</b></p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I have visited Rome.</td><td>I haven't visited Rome.</td><td>Have you ever visited Rome?</td></tr><tr><td>She has been to Paris.</td><td>She hasn't been to Paris.</td><td>Has she ever been to Paris?</td></tr></table><p><b>ever</b> (hiç) soruda, <b>never</b> (hiç … -medi) olumlu cümlede kullanılır: <i>I have <b>never</b> seen the sea.</i></p>"
+    },
+    {
+     "b": "Zaman belirtilirse: Past Simple",
+     "h": "<ul><li>Have you ever been to Antalya? — Yes, I have. I went there <b>last summer</b>.</li><li>Belli zaman (<i>last year, in 2023, two days ago</i>) varsa geçmiş zaman (V2) kullanılır.</li></ul><p>Sık V3'ler: be → <b>been</b>, see → <b>seen</b>, go → <b>gone/been</b>, eat → <b>eaten</b>, visit → <b>visited</b>, try → <b>tried</b>, take → <b>taken</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Have you ever eaten baklava?\" — Olumlu kısa cevap veriniz.",
+     "adim": [
+      "Have ile sorulan soruya kısa cevap have ile",
+      "Yes, I have."
+     ],
+     "cevap": "Yes, I have."
+    },
+    {
+     "s": "\"She ____ (never / see) the Hagia Sophia.\" boşluğunu doldurunuz.",
+     "adim": [
+      "She → has",
+      "never → has'tan sonra",
+      "see → seen (V3)"
+     ],
+     "cevap": "has never seen"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Have you ever ____ to Mardin?\"",
+     "o": [
+      "be",
+      "was",
+      "been",
+      "being"
+     ],
+     "d": 2,
+     "c": "be → been (V3)."
+    },
+    {
+     "s": "\"My sister ____ Cappadocia twice.\"",
+     "o": [
+      "have visited",
+      "has visited",
+      "visit",
+      "visiting"
+     ],
+     "d": 1,
+     "c": "She → has + V3."
+    },
+    {
+     "s": "\"I went to Bodrum ____.\"",
+     "o": [
+      "ever",
+      "never",
+      "last summer",
+      "yet"
+     ],
+     "d": 2,
+     "c": "went (V2) belli zamanla kullanılır: last summer."
+    },
+    {
+     "s": "\"I have never seen the sea.\" cümlesi kişinin denizi hiç görmediğini söyler.",
+     "dy": true,
+     "c": "never = hiç (olumsuz anlam)."
+    },
+    {
+     "s": "\"Has he ever tried scuba diving?\" — \"No, he ____.\"",
+     "o": [
+      "hasn't",
+      "haven't",
+      "didn't",
+      "doesn't"
+     ],
+     "d": 0,
+     "c": "Has ile sorulan soruya: No, he hasn't."
+    },
+    {
+     "s": "\"take\" fiilinin V3 halini yazınız.",
+     "d": [
+      "taken"
+     ],
+     "c": "take → took → taken."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Read: \"I have been to İstanbul and Antalya. İstanbul is more crowded than Antalya, but it has more historical sites.\" İstanbul'u Antalya'dan ayıran iki özellik nedir?",
+   "adim": [
+    "more crowded → daha kalabalık",
+    "more historical sites → daha çok tarihî yer"
+   ],
+   "cevap": "Daha kalabalık ve daha çok tarihî yeri var."
+  },
+  {
+   "s": "Bir turistik yer için kısa tanıtım yazınız (Pamukkale).",
+   "adim": [
+    "Yeri söyle: Pamukkale is in Denizli.",
+    "Ünlü olduğu özellik: famous for its white travertines",
+    "Yapılabilecek bir şey: You can swim in the ancient pool."
+   ],
+   "cevap": "Pamukkale is in Denizli. It is famous for its white travertines. You can swim in the ancient pool."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Have you ever been to Mount Nemrut?\" — \"Yes, I ____. I went there in 2024.\"",
+   "o": [
+    "have",
+    "has",
+    "did",
+    "was"
+   ],
+   "d": 0,
+   "c": "Have you…? → Yes, I have."
+  },
+  {
+   "s": "\"We ____ a guided tour in Ephesus last year.\"",
+   "o": [
+    "have taken",
+    "took",
+    "take",
+    "has taken"
+   ],
+   "d": 1,
+   "c": "\"last year\" belli zaman → V2: took."
+  },
+  {
+   "s": "\"Antalya is ____ than Ankara in summer.\"",
+   "o": [
+    "hot",
+    "hotter",
+    "hottest",
+    "more hot"
+   ],
+   "d": 1,
+   "c": "hot → hotter (son harf ikilenir)."
+  },
+  {
+   "s": "Which is a <b>landmark</b> in İstanbul?",
+   "o": [
+    "Hagia Sophia",
+    "Pamukkale",
+    "Mount Nemrut",
+    "fairy chimneys"
+   ],
+   "d": 0,
+   "c": "Ayasofya İstanbul'dadır."
+  },
+  {
+   "s": "\"I have visited London last year.\" cümlesi doğrudur.",
+   "dy": false,
+   "c": "\"last year\" ile geçmiş zaman kullanılır: I visited London last year."
+  },
+  {
+   "s": "\"I prefer staying in a hotel ____ it is more comfortable.\"",
+   "o": [
+    "because",
+    "but",
+    "so",
+    "or"
+   ],
+   "d": 0,
+   "c": "Sebep: because."
+  },
+  {
+   "s": "\"The trip was ____. I will never forget it.\"",
+   "o": [
+    "unforgettable",
+    "boring",
+    "crowded",
+    "terrible"
+   ],
+   "d": 0,
+   "c": "Asla unutmayacağım → unutulmaz."
+  },
+  {
+   "s": "\"see\" fiilinin V3 halini yazınız.",
+   "d": [
+    "seen"
+   ],
+   "c": "see → saw → seen."
+  }
+ ]
+}

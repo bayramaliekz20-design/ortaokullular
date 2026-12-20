@@ -1,0 +1,391 @@
+{
+ "no": 2,
+ "ad": "Kuvveti Tanıyalım",
+ "saat": 24,
+ "ciktilar": [
+  "FB.5.2.1",
+  "FB.5.2.2",
+  "FB.5.2.3",
+  "FB.5.2.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Kuvvet ve ölçülmesi",
+   "ciktilar": [
+    "FB.5.2.1 Kuvveti büyüklüğü ile operasyonel tanımlayabilme",
+    "FB.5.2.2 Basit araç gereçle dinamometre modeli oluşturabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kuvvet nedir?",
+     "h": "<p>Cisimlere uygulanan <b>itme veya çekme</b> etkisine <b>kuvvet</b> denir. Kuvvet cisimlerin:</p><ul><li>Hareketsizken harekete geçmesini,</li><li>Hızının veya yönünün değişmesini,</li><li>Şeklinin değişmesini sağlayabilir.</li></ul><p>Kuvvetin birimi <b>newton (N)</b>'dur.</p>"
+    },
+    {
+     "b": "Dinamometre",
+     "h": "<p>Kuvvet <b>dinamometre</b> ile ölçülür. Dinamometrenin içinde bir <b>yay</b> vardır; asılan kuvvet büyüdükçe yay daha çok uzar.</p><p><b>Basit dinamometre modeli</b>: lastik ya da yay, karton (ölçek), kanca ve bilinen kütleler kullanılır. Eşit ağırlıklar eklendikçe uzama miktarı işaretlenerek ölçek çizilir.</p><p>Her dinamometrenin bir <b>ölçme sınırı</b> vardır; sınırın üstünde yay bozulur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir dinamometreye 2 N asıldığında yay 4 cm uzuyor. 5 N asılırsa yay kaç cm uzar? (sınır aşılmıyor)",
+     "adim": [
+      "1 N için 4 ÷ 2 = 2 cm",
+      "5 N için 5 · 2"
+     ],
+     "cevap": "10 cm"
+    },
+    {
+     "s": "Futbol topuna vurulduğunda kuvvetin hangi etkileri görülür?",
+     "adim": [
+      "Duran top hareket eder",
+      "Top bir an için ezilir (şekil değişir)"
+     ],
+     "cevap": "Harekete geçirme ve şekil değiştirme"
+    }
+   ],
+   "test": [
+    {
+     "s": "Kuvvetin birimi nedir?",
+     "o": [
+      "Kilogram",
+      "Newton",
+      "Metre",
+      "Litre"
+     ],
+     "d": 1,
+     "c": "Newton (N)."
+    },
+    {
+     "s": "Kuvveti ölçen araç hangisidir?",
+     "o": [
+      "Termometre",
+      "Dinamometre",
+      "Eşit kollu terazi",
+      "Barometre"
+     ],
+     "d": 1,
+     "c": "Dinamometre."
+    },
+    {
+     "s": "Kuvvet cisimlerin şeklini değiştirebilir.",
+     "dy": true,
+     "c": "Örneğin hamuru sıkmak."
+    },
+    {
+     "s": "Hangisi kuvvetin etkisi değildir?",
+     "o": [
+      "Hareketsiz cismin hareket etmesi",
+      "Hareketli cismin durması",
+      "Cismin renginin değişmesi",
+      "Cismin şeklinin değişmesi"
+     ],
+     "d": 2,
+     "c": "Renk kuvvetle değişmez."
+    },
+    {
+     "s": "Dinamometreye ölçme sınırından büyük kuvvet uygulanabilir.",
+     "dy": false,
+     "c": "Yay bozulur."
+    },
+    {
+     "s": "Bir yay 1 N için 3 cm uzuyorsa 4 N için kaç cm uzar?",
+     "d": [
+      "12"
+     ],
+     "c": "4 · 3.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kütle ve ağırlık",
+   "ciktilar": [
+    "FB.5.2.3 Kütle ve ağırlık kavramlarını karşılaştırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Karşılaştırma",
+     "h": "<table class='t'><tr><th>Özellik</th><th>Kütle</th><th>Ağırlık</th></tr><tr><td>Tanım</td><td>Bir cismin içerdiği madde miktarı</td><td>Cisme etki eden yer çekimi kuvveti</td></tr><tr><td>Birim</td><td>kilogram (kg), gram (g)</td><td>newton (N)</td></tr><tr><td>Ölçme aracı</td><td>Eşit kollu terazi</td><td>Dinamometre</td></tr><tr><td>Yere göre</td><td>Değişmez</td><td>Değişir (Ay'da azalır)</td></tr></table>"
+    },
+    {
+     "b": "Örnek",
+     "h": "<p>Dünya'da kütlesi 60 kg olan bir astronotun Ay'daki kütlesi yine <b>60 kg</b>'dır. Ancak Ay'ın çekim kuvveti Dünya'nınkinin yaklaşık {{1/6}}'sı olduğundan Ay'daki <b>ağırlığı</b> Dünya'dakinin yaklaşık {{1/6}}'sı olur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Dünya'da ağırlığı 600 N olan astronotun Ay'daki ağırlığı yaklaşık kaç N'dur?",
+     "adim": [
+      "Ay'daki ağırlık ≈ Dünya'dakinin {{1/6}}'sı",
+      "600 ÷ 6"
+     ],
+     "cevap": "100 N"
+    },
+    {
+     "s": "Kütle ölçmek için hangi aracı, ağırlık ölçmek için hangi aracı kullanırız?",
+     "adim": [
+      "Kütle: eşit kollu terazi",
+      "Ağırlık: dinamometre"
+     ],
+     "cevap": "Eşit kollu terazi ve dinamometre"
+    }
+   ],
+   "test": [
+    {
+     "s": "Kütlenin birimi hangisidir?",
+     "o": [
+      "Newton",
+      "Kilogram",
+      "Metre",
+      "Derece"
+     ],
+     "d": 1,
+     "c": "kg veya g."
+    },
+    {
+     "s": "Bir cismin Ay'a götürüldüğünde hangi özelliği değişir?",
+     "o": [
+      "Kütlesi",
+      "Ağırlığı",
+      "Rengi",
+      "Hacmi"
+     ],
+     "d": 1,
+     "c": "Ağırlık yer çekimine bağlıdır."
+    },
+    {
+     "s": "Kütle yerden yere değişmez.",
+     "dy": true,
+     "c": "Madde miktarı aynı kalır."
+    },
+    {
+     "s": "Ağırlık eşit kollu terazi ile ölçülür.",
+     "dy": false,
+     "c": "Ağırlık dinamometre ile ölçülür."
+    },
+    {
+     "s": "Ağırlık nedir?",
+     "o": [
+      "Madde miktarı",
+      "Cisme etki eden yer çekimi kuvveti",
+      "Kapladığı yer",
+      "Sıcaklık"
+     ],
+     "d": 1,
+     "c": "Ağırlık bir kuvvettir."
+    },
+    {
+     "s": "Ağırlık hangi birimle ifade edilir?",
+     "d": [
+      "newton",
+      "n"
+     ],
+     "c": "Newton."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Sürtünme kuvveti",
+   "ciktilar": [
+    "FB.5.2.4 Sürtünme kuvvetinin çeşitli ortamlardaki etkilerine yönelik akıl yürütebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Sürtünme",
+     "h": "<p>Birbirine temas eden yüzeyler arasında harekete <b>zıt yönde</b> oluşan kuvvete <b>sürtünme kuvveti</b> denir. Sürtünme hareketi <b>zorlaştırır</b> ve ısı açığa çıkarır (elleri ovuşturunca ısınması).</p><p>Pürüzlü yüzeylerde sürtünme fazla, pürüzsüz yüzeylerde azdır: halı &gt; tahta &gt; buz.</p><p>Sürtünme yalnız katılarda değil <b>havada ve suda</b> da oluşur (hava direnci, su direnci).</p>"
+    },
+    {
+     "b": "Yararları ve zararları",
+     "h": "<table class='t'><tr><th>Yararları</th><th>Zararları</th></tr><tr><td>Yürüyebilmemizi sağlar</td><td>Ayakkabı ve lastikleri aşındırır</td></tr><tr><td>Araçların fren yapmasını sağlar</td><td>Makinelerde enerji kaybı ve ısınma</td></tr><tr><td>Kibritin yanmasını sağlar</td><td>Hareketi zorlaştırır</td></tr></table><p>Sürtünmeyi <b>azaltmak</b> için: yağlama, tekerlek, rulman, cilalama. <b>Artırmak</b> için: kışın zincir takmak, kuma tuz/kum dökmek, ayakkabı tabanlarının tırtıllı olması.</p><p>Paraşüt, hava direncini artırarak düşüşü yavaşlatır; uçak, araba ve balıkların şekli sürtünmeyi azaltacak biçimdedir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kışın buzlu yollara neden kum dökülür?",
+     "adim": [
+      "Buz pürüzsüzdür, sürtünme azdır, kayma olur",
+      "Kum yüzeyi pürüzlü yapar",
+      "Sürtünme artar"
+     ],
+     "cevap": "Sürtünmeyi artırıp kaymayı önlemek için."
+    },
+    {
+     "s": "Aynı oyuncak araba halı, tahta ve buz zeminde aynı kuvvetle itiliyor. En uzun yolu hangisinde alır?",
+     "adim": [
+      "Sürtünme en az olan zeminde araba en çok yol alır",
+      "Buz en pürüzsüz yüzeydir"
+     ],
+     "cevap": "Buz"
+    }
+   ],
+   "test": [
+    {
+     "s": "Sürtünme kuvveti harekete göre hangi yöndedir?",
+     "o": [
+      "Aynı yönde",
+      "Zıt yönde",
+      "Yukarı",
+      "Dik"
+     ],
+     "d": 1,
+     "c": "Harekete zıt."
+    },
+    {
+     "s": "Hangisi sürtünmeyi azaltmak için yapılır?",
+     "o": [
+      "Kışın lastiklere zincir takmak",
+      "Kapı menteşesini yağlamak",
+      "Ayakkabı tabanını tırtıllı yapmak",
+      "Yola kum dökmek"
+     ],
+     "d": 1,
+     "c": "Yağlama sürtünmeyi azaltır."
+    },
+    {
+     "s": "Sürtünme kuvveti yalnızca katı yüzeyler arasında oluşur.",
+     "dy": false,
+     "c": "Hava ve suda da oluşur."
+    },
+    {
+     "s": "Paraşüt hava direncini artırarak düşüşü yavaşlatır.",
+     "dy": true,
+     "c": "Geniş yüzey hava direncini artırır."
+    },
+    {
+     "s": "Hangisi sürtünmenin yararlarından biridir?",
+     "o": [
+      "Makinelerin aşınması",
+      "Yürüyebilmemiz",
+      "Enerji kaybı",
+      "Lastiklerin aşınması"
+     ],
+     "d": 1,
+     "c": "Sürtünme olmasa kayardık."
+    },
+    {
+     "s": "Havada hareket eden cisimlere etki eden sürtünme kuvvetine ne ad verilir?",
+     "d": [
+      "hava direnci",
+      "hava sürtünmesi"
+     ],
+     "c": "Hava direnci."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir kayak sporcusunun kayaklarının altına neden mum sürülür, ayakkabılarının altı neden tırtıllıdır?",
+   "adim": [
+    "Mum kayak ile kar arasındaki sürtünmeyi azaltır → hızlı kayar",
+    "Tırtıllı taban yürürken sürtünmeyi artırır → kaymaz"
+   ],
+   "cevap": "Mum sürtünmeyi azaltır; tırtıllı taban artırır."
+  },
+  {
+   "s": "Kütlesi 5 kg olan bir çantanın Dünya'daki ağırlığı yaklaşık 50 N'dur. Ay'da kütlesi ve ağırlığı ne olur?",
+   "adim": [
+    "Kütle değişmez: 5 kg",
+    "Ağırlık ≈ {{1/6}}: 50 ÷ 6 ≈ 8,3 N"
+   ],
+   "cevap": "Kütle 5 kg; ağırlık yaklaşık 8,3 N"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi kuvvetin bir etkisidir?",
+   "o": [
+    "Topun rengi",
+    "Kalemin uzunluğu",
+    "Duran bisikletin hareket etmesi",
+    "Suyun tadı"
+   ],
+   "d": 2,
+   "c": "Harekete geçirme."
+  },
+  {
+   "s": "Dinamometrenin çalışma ilkesi hangisine dayanır?",
+   "o": [
+    "Yayın uzaması",
+    "Suyun kaynaması",
+    "Işığın yansıması",
+    "Mıknatıs"
+   ],
+   "d": 0,
+   "c": "Kuvvet arttıkça yay uzar."
+  },
+  {
+   "s": "Kütle ile ilgili hangisi doğrudur?",
+   "o": [
+    "Birimi newtondur",
+    "Dinamometreyle ölçülür",
+    "Yerden yere değişmez",
+    "Bir kuvvettir"
+   ],
+   "d": 2,
+   "c": "Kütle değişmez."
+  },
+  {
+   "s": "Hangi zeminde yürümek daha zordur?",
+   "o": [
+    "Asfalt",
+    "Halı",
+    "Buz",
+    "Kuru toprak"
+   ],
+   "d": 2,
+   "c": "Sürtünme azdır, kayarız."
+  },
+  {
+   "s": "Ellerimizi ovuşturduğumuzda ısınması sürtünme sonucudur.",
+   "dy": true,
+   "c": "Sürtünme ısı açığa çıkarır."
+  },
+  {
+   "s": "Balıkların vücut yapısı suyun direncini artıracak şekildedir.",
+   "dy": false,
+   "c": "Azaltacak şekildedir."
+  },
+  {
+   "s": "Bir cismin Dünya'daki ağırlığı 120 N ise Ay'daki ağırlığı yaklaşık kaç N'dur?",
+   "o": [
+    "20",
+    "60",
+    "120",
+    "720"
+   ],
+   "d": 0,
+   "c": "120 ÷ 6."
+  },
+  {
+   "s": "Rulman ve bilyeler ne amaçla kullanılır?",
+   "o": [
+    "Sürtünmeyi artırmak",
+    "Sürtünmeyi azaltmak",
+    "Kütle ölçmek",
+    "Isı üretmek"
+   ],
+   "d": 1,
+   "c": "Dönen parçalarda sürtünmeyi azaltır."
+  },
+  {
+   "s": "Bir yay 2 N'luk kuvvetle 5 cm uzuyorsa 6 N ile kaç cm uzar?",
+   "d": [
+    "15"
+   ],
+   "c": "1 N için 2,5 cm.",
+   "num": true
+  },
+  {
+   "s": "Kütle ölçmek için kullanılan araç nedir?",
+   "d": [
+    "eşit kollu terazi",
+    "terazi"
+   ],
+   "c": "Eşit kollu terazi."
+  }
+ ]
+}

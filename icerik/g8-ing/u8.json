@@ -1,0 +1,299 @@
+{
+ "no": 8,
+ "ad": "Chores",
+ "saat": 12,
+ "ciktilar": [
+  "E8.8.L1",
+  "E8.8.SI1",
+  "E8.8.SP1",
+  "E8.8.R1",
+  "E8.8.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Ev işleri",
+   "ciktilar": [
+    "E8.8.SI1 Ev işleri hakkında konuşur"
+   ],
+   "anlatim": [
+    {
+     "b": "Ev işleri kelimeleri",
+     "h": "<table class='t'><tr><th>İfade</th><th>Anlamı</th></tr><tr><td>do the dishes / wash the dishes</td><td>bulaşık yıkamak</td></tr><tr><td>do the laundry</td><td>çamaşır yıkamak</td></tr><tr><td>do the ironing</td><td>ütü yapmak</td></tr><tr><td>make the bed</td><td>yatağı toplamak</td></tr><tr><td>take out the rubbish</td><td>çöpü çıkarmak</td></tr><tr><td>tidy (up) the room</td><td>odayı toplamak</td></tr><tr><td>vacuum the carpet</td><td>halıyı süpürmek</td></tr><tr><td>dust the furniture</td><td>mobilyaların tozunu almak</td></tr><tr><td>set / lay the table</td><td>sofrayı kurmak</td></tr><tr><td>clear the table</td><td>sofrayı kaldırmak</td></tr><tr><td>water the plants</td><td>çiçekleri sulamak</td></tr><tr><td>feed the pet</td><td>evcil hayvanı beslemek</td></tr></table>"
+    },
+    {
+     "b": "do mı make mi?",
+     "h": "<ul><li><b>do</b>: the dishes, the laundry, the ironing, the shopping, homework</li><li><b>make</b>: the bed, breakfast, a cake, a mess (dağınıklık)</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Kirli tabakları yıkamak\" İngilizcede nasıl söylenir?",
+     "adim": [
+      "dishes = tabaklar/bulaşık",
+      "Bu iş \"do\" ile kullanılır"
+     ],
+     "cevap": "do the dishes (wash the dishes)"
+    },
+    {
+     "s": "\"I ____ my bed every morning.\" do mı make mi?",
+     "adim": [
+      "bed ile \"make\" kullanılır"
+     ],
+     "cevap": "make"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"I ____ the laundry on Saturdays.\"",
+     "o": [
+      "make",
+      "do",
+      "set",
+      "take"
+     ],
+     "d": 1,
+     "c": "do the laundry."
+    },
+    {
+     "s": "\"Can you ____ the table? Dinner is ready.\"",
+     "o": [
+      "set",
+      "do",
+      "feed",
+      "water"
+     ],
+     "d": 0,
+     "c": "set the table = sofrayı kurmak."
+    },
+    {
+     "s": "\"Please ____ the rubbish. It smells bad.\"",
+     "o": [
+      "take out",
+      "make",
+      "dust",
+      "iron"
+     ],
+     "d": 0,
+     "c": "take out the rubbish = çöpü çıkarmak."
+    },
+    {
+     "s": "\"water the plants\" bitkileri sulamak demektir.",
+     "dy": true,
+     "c": "water (fiil) = sulamak."
+    },
+    {
+     "s": "Which chore is done with a <b>vacuum cleaner</b>?",
+     "o": [
+      "vacuuming the carpet",
+      "doing the ironing",
+      "feeding the cat",
+      "making the bed"
+     ],
+     "d": 0,
+     "c": "Elektrik süpürgesiyle halı süpürülür."
+    },
+    {
+     "s": "\"You ____ a mess in the kitchen!\" (dağınıklık yapmak) Boşluğa tek kelime yazınız.",
+     "d": [
+      "made",
+      "make"
+     ],
+     "c": "\"make a mess\" kalıbı (made: geçmiş hali)."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Zorunluluk ve sorumluluk: have to / must / don't have to",
+   "ciktilar": [
+    "E8.8.SP1 Sorumluluklarını ve zorunluluklarını ifade eder",
+    "E8.8.W1 Ev işleriyle ilgili kısa bir yazı yazar"
+   ],
+   "anlatim": [
+    {
+     "b": "Anlamlar",
+     "h": "<table class='t'><tr><th>Yapı</th><th>Anlamı</th><th>Örnek</th></tr><tr><td>have to / has to</td><td>zorunda olmak (dışarıdan zorunluluk)</td><td>I have to tidy my room. Mum says so.</td></tr><tr><td>must</td><td>zorunda olmak (kural, kişisel karar)</td><td>You must wear a seat belt.</td></tr><tr><td>don't have to / doesn't have to</td><td>zorunda değil (gerek yok)</td><td>I don't have to cook. My dad cooks.</td></tr><tr><td>mustn't</td><td>yasak</td><td>You mustn't play with fire.</td></tr></table>"
+    },
+    {
+     "b": "Görev dağılımı ve sıklık",
+     "h": "<ul><li>Who <b>is responsible for</b> feeding the cat? — My brother is.</li><li>I <b>help</b> my mother <b>with</b> the dishes.</li><li>I <b>never</b> do the ironing, but I <b>always</b> make my bed.</li></ul><p class='not'>Dikkat: <b>don't have to</b> ile <b>mustn't</b> çok farklıdır: biri \"gerek yok\", öteki \"yasak\" demektir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Tomorrow is Sunday, so I ____ get up early.\" (gerek yok)",
+     "adim": [
+      "Pazar günü erken kalkmak zorunlu değil",
+      "Gerek yok → don't have to"
+     ],
+     "cevap": "don't have to"
+    },
+    {
+     "s": "\"My sister ____ (have to) walk the dog every evening.\" boşluğunu doldurunuz.",
+     "adim": [
+      "My sister → she → has to"
+     ],
+     "cevap": "has to"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"She ____ feed the cat every morning.\"",
+     "o": [
+      "have to",
+      "has to",
+      "having to",
+      "must to"
+     ],
+     "d": 1,
+     "c": "She → has to."
+    },
+    {
+     "s": "\"You ____ touch the iron. It is hot!\"",
+     "o": [
+      "mustn't",
+      "don't have to",
+      "have to",
+      "must"
+     ],
+     "d": 0,
+     "c": "Yasak/tehlike: mustn't."
+    },
+    {
+     "s": "\"We have a dishwasher, so I ____ wash the dishes by hand.\"",
+     "o": [
+      "don't have to",
+      "mustn't",
+      "must",
+      "has to"
+     ],
+     "d": 0,
+     "c": "Bulaşık makinesi var → gerek yok."
+    },
+    {
+     "s": "\"I don't have to\" ve \"I mustn't\" aynı anlama gelir.",
+     "dy": false,
+     "c": "don't have to = gerek yok; mustn't = yasak."
+    },
+    {
+     "s": "\"Who is ____ for taking out the rubbish?\"",
+     "o": [
+      "responsible",
+      "response",
+      "responsibly",
+      "responsibility"
+     ],
+     "d": 0,
+     "c": "\"be responsible for\" kalıbı."
+    },
+    {
+     "s": "\"I help my dad ____ the shopping.\" Boşluğa edat yazınız.",
+     "d": [
+      "with"
+     ],
+     "c": "\"help someone with something\"."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Tablo: Ali — make the bed (every day), do the dishes (never). Ali hakkında iki cümle yazınız.",
+   "adim": [
+    "every day → always",
+    "never → never",
+    "He ile fiile -s/-es gelir"
+   ],
+   "cevap": "Ali always makes his bed. He never does the dishes."
+  },
+  {
+   "s": "\"Mum is sick. I ____ cook dinner tonight.\" have to mu don't have to mu?",
+   "adim": [
+    "Annesi hasta → yemeği o yapmak zorunda",
+    "have to"
+   ],
+   "cevap": "have to"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"I ____ my room every weekend.\"",
+   "o": [
+    "tidy",
+    "tidies",
+    "tidying",
+    "am tidy"
+   ],
+   "d": 0,
+   "c": "I ile yalın fiil."
+  },
+  {
+   "s": "\"Can you ____ the plants while I'm away?\"",
+   "o": [
+    "water",
+    "make",
+    "do",
+    "clear"
+   ],
+   "d": 0,
+   "c": "water the plants."
+  },
+  {
+   "s": "Which one is <b>wrong</b>?",
+   "o": [
+    "do the dishes",
+    "make the bed",
+    "do the laundry",
+    "make the ironing"
+   ],
+   "d": 3,
+   "c": "Doğrusu: do the ironing."
+  },
+  {
+   "s": "\"After dinner, my brother ____ the table.\"",
+   "o": [
+    "clears",
+    "feeds",
+    "dusts",
+    "waters"
+   ],
+   "d": 0,
+   "c": "Yemekten sonra sofra kaldırılır: clears."
+  },
+  {
+   "s": "\"dust the furniture\" mobilyaların tozunu almak demektir.",
+   "dy": true,
+   "c": "dust (fiil) = tozunu almak."
+  },
+  {
+   "s": "\"It's Saturday. You ____ go to school.\"",
+   "o": [
+    "don't have to",
+    "mustn't",
+    "have to",
+    "must"
+   ],
+   "d": 0,
+   "c": "Cumartesi okula gitmeye gerek yok."
+  },
+  {
+   "s": "\"My dad ____ the shopping on Fridays.\"",
+   "o": [
+    "does",
+    "makes",
+    "do",
+    "make"
+   ],
+   "d": 0,
+   "c": "do the shopping; He → does."
+  },
+  {
+   "s": "\"çöpü çıkarmak\": \"take ____ the rubbish\". Boşluğa tek kelime yazınız.",
+   "d": [
+    "out"
+   ],
+   "c": "take out the rubbish."
+  }
+ ]
+}

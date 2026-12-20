@@ -1,0 +1,311 @@
+{
+ "no": 1,
+ "ad": "Uzay Çağı",
+ "saat": 16,
+ "ciktilar": [
+  "FB.7.1.1",
+  "FB.7.1.2",
+  "FB.7.1.3",
+  "FB.7.1.4",
+  "FB.7.1.5"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Uzay teknolojileri ve uzay kirliliği",
+   "ciktilar": [
+    "FB.7.1.1 Uzay araştırmaları için geliştirilen teknolojileri karşılaştırabilme",
+    "FB.7.1.2 Uzay gözlem araçları ile ilgili model oluşturabilme",
+    "FB.7.1.3 Uzay araştırmalarının yol açabileceği problemleri çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Uzay teknolojileri",
+     "h": "<table class='t'><tr><th>Teknoloji</th><th>Görevi</th></tr><tr><td>Teleskop</td><td>Uzak gök cisimlerini gözlemler (yer teleskopları, uzay teleskopları: Hubble, James Webb)</td></tr><tr><td>Uydu</td><td>İletişim, hava durumu, GPS, gözlem (Türksat, Göktürk)</td></tr><tr><td>Uzay mekiği/roket</td><td>Uzaya araç ve insan taşır</td></tr><tr><td>Uzay istasyonu</td><td>Uzayda uzun süreli araştırma (Uluslararası Uzay İstasyonu)</td></tr><tr><td>Uzay sondası</td><td>İnsansız olarak gezegenleri inceler (Voyager)</td></tr><tr><td>Gezgin (rover)</td><td>Gezegen yüzeyinde dolaşır (Mars gezginleri)</td></tr></table>"
+    },
+    {
+     "b": "Teleskop türleri",
+     "h": "<p><b>Mercekli teleskop</b>: ışığı mercekle toplar. <b>Aynalı teleskop</b>: ışığı çukur aynayla toplar. Uzay teleskopları atmosferin bozucu etkisinden uzak olduğu için daha net görüntü alır.</p><p>Uzay teknolojilerinden doğan günlük ürünler: GPS, hafızalı yatak (memory foam), kablosuz aletler, su arıtma sistemleri.</p>"
+    },
+    {
+     "b": "Uzay kirliliği",
+     "h": "<p>Görevini tamamlamış uydular, roket parçaları ve çarpışma parçaları <b>uzay çöpü</b> oluşturur. Bu parçalar çok hızlı hareket ettiği için çalışan uydulara ve uzay istasyonuna zarar verebilir.</p><p>Çözüm önerileri: görev sonunda uydunun atmosfere çekilerek yakılması, uzay çöplerini toplayan araçlar, uluslararası kurallar.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Uzay teleskoplarının yer teleskoplarına üstünlüğü nedir?",
+     "adim": [
+      "Atmosfer ışığı kırar, bulut ve ışık kirliliği gözlemi zorlaştırır",
+      "Uzay teleskopu atmosferin dışındadır"
+     ],
+     "cevap": "Atmosferin bozucu etkisi olmadığı için daha net görüntü alır."
+    },
+    {
+     "s": "Uzay çöplerinin oluşturduğu iki tehlikeyi yazınız.",
+     "adim": [
+      "Çalışan uydulara çarpabilir",
+      "Uzay istasyonundaki astronotları tehlikeye atabilir, atmosfere girerken yere düşebilir"
+     ],
+     "cevap": "Uydu ve istasyonlara çarpma; yere düşme riski"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hava durumu tahmini ve GPS hizmeti hangi teknolojiyle sağlanır?",
+     "o": [
+      "Teleskop",
+      "Yapay uydu",
+      "Mikroskop",
+      "Periskop"
+     ],
+     "d": 1,
+     "c": "Uydular."
+    },
+    {
+     "s": "İnsansız olarak gezegenlere gönderilen araca ne denir?",
+     "o": [
+      "Uzay sondası",
+      "Uzay istasyonu",
+      "Teleskop",
+      "Planetaryum"
+     ],
+     "d": 0,
+     "c": "Sonda."
+    },
+    {
+     "s": "Aynalı teleskoplar ışığı çukur ayna ile toplar.",
+     "dy": true,
+     "c": "Çukur ayna ışığı odaklar."
+    },
+    {
+     "s": "Uzay çöpleri çalışan uydular için bir tehlike oluşturmaz.",
+     "dy": false,
+     "c": "Çarpışma riski vardır."
+    },
+    {
+     "s": "Hangisi Türkiye'nin uydusudur?",
+     "o": [
+      "Hubble",
+      "Türksat",
+      "Voyager",
+      "Apollo"
+     ],
+     "d": 1,
+     "c": "Türksat haberleşme uydusu."
+    },
+    {
+     "s": "Mars yüzeyinde dolaşarak inceleme yapan araçlara ne ad verilir?",
+     "d": [
+      "gezgin",
+      "rover",
+      "uzay aracı"
+     ],
+     "c": "Gezgin (rover)."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yıldızlar, galaksiler ve evren",
+   "ciktilar": [
+    "FB.7.1.4 Yıldızların yaşamını açıklayarak yapılandırabilme",
+    "FB.7.1.5 Yıldız, galaksi ve evren kavramlarını yapılandırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Yıldızların yaşamı",
+     "h": "<p>Yıldızlar uzaydaki büyük gaz ve toz bulutlarında (<b>bulutsu / nebula</b>) doğar. Yaşam süreleri kütlelerine bağlıdır.</p><table class='t'><tr><th>Yıldız kütlesi</th><th>Yaşamının sonu</th></tr><tr><td>Güneş gibi orta kütleli</td><td>Kırmızı dev → gezegenimsi bulutsu → beyaz cüce</td></tr><tr><td>Çok büyük kütleli</td><td>Süper dev → süpernova patlaması → nötron yıldızı veya kara delik</td></tr></table><p>Yıldızların rengi sıcaklığı hakkında bilgi verir: <b>mavi</b> en sıcak, <b>kırmızı</b> en soğuk; Güneş <b>sarı</b> bir yıldızdır.</p>"
+    },
+    {
+     "b": "Galaksi ve evren",
+     "h": "<ul><li><b>Galaksi</b>: Milyarlarca yıldız, gaz ve tozdan oluşan dev sistem. Güneş sistemi <b>Samanyolu</b> galaksisindedir (sarmal galaksi). En yakın büyük komşu: <b>Andromeda</b>.</li><li>Galaksi türleri: sarmal, eliptik, düzensiz.</li><li><b>Evren</b>: Tüm galaksileri, maddeyi ve enerjiyi içeren uzay.</li><li><b>Takımyıldız</b>: Gökyüzünde belli bir şekil oluşturan yıldız grupları (Büyükayı, Kuğu).</li><li><b>Işık yılı</b>: Işığın bir yılda aldığı yol (uzaklık birimi).</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Güneş yaşamının sonunda hangi aşamalardan geçecektir?",
+     "adim": [
+      "Güneş orta kütleli bir yıldızdır",
+      "Kırmızı dev → gezegenimsi bulutsu → beyaz cüce"
+     ],
+     "cevap": "Kırmızı dev, gezegenimsi bulutsu ve beyaz cüce"
+    },
+    {
+     "s": "Işık yılı bir zaman birimi midir?",
+     "adim": [
+      "Işığın bir yılda aldığı yol",
+      "Yol, uzaklık ölçüsüdür"
+     ],
+     "cevap": "Hayır, bir uzaklık birimidir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Güneş sisteminin bulunduğu galaksi hangisidir?",
+     "o": [
+      "Andromeda",
+      "Samanyolu",
+      "Macellan",
+      "Büyükayı"
+     ],
+     "d": 1,
+     "c": "Samanyolu."
+    },
+    {
+     "s": "Yıldızların doğduğu gaz ve toz bulutuna ne denir?",
+     "o": [
+      "Kara delik",
+      "Bulutsu (nebula)",
+      "Süpernova",
+      "Beyaz cüce"
+     ],
+     "d": 1,
+     "c": "Nebula."
+    },
+    {
+     "s": "Hangi renkteki yıldızlar en sıcaktır?",
+     "o": [
+      "Kırmızı",
+      "Turuncu",
+      "Sarı",
+      "Mavi"
+     ],
+     "d": 3,
+     "c": "Mavi en sıcak."
+    },
+    {
+     "s": "Çok büyük kütleli yıldızlar süpernova olarak patlayabilir.",
+     "dy": true,
+     "c": "Sonra nötron yıldızı ya da kara delik oluşur."
+    },
+    {
+     "s": "Takımyıldızdaki yıldızlar birbirine çok yakındır ve aynı uzaklıktadır.",
+     "dy": false,
+     "c": "Yalnızca bizden bakınca bir şekil oluştururlar; uzaklıkları farklıdır."
+    },
+    {
+     "s": "Işığın bir yılda aldığı yola ne ad verilir?",
+     "d": [
+      "ışık yılı",
+      "isik yili"
+     ],
+     "c": "Işık yılı."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci ışık kirliliği olan şehirde yıldızları göremediğini söylüyor. Ne önerirsiniz?",
+   "adim": [
+    "Şehir ışıkları gökyüzünü aydınlatır",
+    "Işık kirliliğinden uzak, yüksek ve açık bir yerden gözlem yapmak",
+    "Teleskop veya dürbün kullanmak"
+   ],
+   "cevap": "Şehir ışıklarından uzak, açık ve yüksek bir yerden gözlem yapmak."
+  },
+  {
+   "s": "Yıldız, gezegen ve uydu kavramlarını karşılaştırınız.",
+   "adim": [
+    "Yıldız: kendi ışığını üretir (Güneş)",
+    "Gezegen: yıldız etrafında dolanır, ışığı yansıtır (Dünya)",
+    "Uydu: gezegen etrafında dolanır (Ay)"
+   ],
+   "cevap": "Yıldız ışık üretir; gezegen yıldızın, uydu gezegenin etrafında dolanır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi uzay teknolojilerinin günlük hayata kazandırdığı bir ürün değildir?",
+   "o": [
+    "GPS",
+    "Hafızalı yatak",
+    "Kablosuz aletler",
+    "Tahta kaşık"
+   ],
+   "d": 3,
+   "c": "Tahta kaşık uzay teknolojisi değildir."
+  },
+  {
+   "s": "Uzay istasyonları ile ilgili hangisi doğrudur?",
+   "o": [
+    "İnsanlar uzun süre kalıp araştırma yapar",
+    "Gezegenlerin yüzeyindedir",
+    "Yalnız Ay'dadır",
+    "İnsansızdır"
+   ],
+   "d": 0,
+   "c": "Uluslararası Uzay İstasyonu."
+  },
+  {
+   "s": "Güneş hangi renk yıldızdır?",
+   "o": [
+    "Mavi",
+    "Sarı",
+    "Kırmızı",
+    "Beyaz cüce"
+   ],
+   "d": 1,
+   "c": "Sarı."
+  },
+  {
+   "s": "Samanyolu nasıl bir galaksidir?",
+   "o": [
+    "Eliptik",
+    "Sarmal",
+    "Düzensiz",
+    "Küresel"
+   ],
+   "d": 1,
+   "c": "Sarmal kollu."
+  },
+  {
+   "s": "Kara delik, ışığın bile kaçamadığı çok yoğun bir gök cismidir.",
+   "dy": true,
+   "c": "Çekimi çok güçlüdür."
+  },
+  {
+   "s": "Bütün yıldızlar aynı sürede yaşar.",
+   "dy": false,
+   "c": "Kütleye bağlıdır."
+  },
+  {
+   "s": "Hangisi uzay çöpü sorununa bir çözüm önerisidir?",
+   "o": [
+    "Daha çok roket parçası bırakmak",
+    "Görevi biten uyduyu atmosfere çekip yakmak",
+    "Uydu göndermeyi tamamen yasaklamak",
+    "Çöpleri Ay'a atmak"
+   ],
+   "d": 1,
+   "c": "Kontrollü yok etme."
+  },
+  {
+   "s": "Uzaktaki gök cisimlerini gözlemlemek için kullanılan araç hangisidir?",
+   "o": [
+    "Mikroskop",
+    "Teleskop",
+    "Dinamometre",
+    "Barometre"
+   ],
+   "d": 1,
+   "c": "Teleskop."
+  },
+  {
+   "s": "Gökyüzünde belli bir şekil oluşturan yıldız gruplarına ne denir?",
+   "d": [
+    "takımyıldız",
+    "takimyildiz"
+   ],
+   "c": "Takımyıldız."
+  },
+  {
+   "s": "Samanyolu'na en yakın büyük sarmal galaksi hangisidir?",
+   "d": [
+    "andromeda"
+   ],
+   "c": "Andromeda."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "no": 4,
+ "ad": "Işığın Kırılması ve Mercekler",
+ "saat": 16,
+ "ciktilar": [
+  "FB.7.4.1",
+  "FB.7.4.2",
+  "FB.7.4.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Işığın kırılması",
+   "ciktilar": [
+    "FB.7.4.1 Ortam değiştiren ışığın izlediği yolu gözlemleyerek kırılma olayına yönelik çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kırılma",
+     "h": "<p>Işığın farklı yoğunluktaki saydam bir ortamdan diğerine geçerken <b>doğrultu değiştirmesine</b> <b>kırılma</b> denir.</p><div class='fig'><svg viewBox='0 0 240 150' width='240' role='img' aria-label='Havadan suya geçen ışığın normale yaklaşması'><rect x='10' y='75' width='220' height='70' fill='#9cc7e8' opacity='0.45'/><line x1='10' y1='75' x2='230' y2='75' stroke='currentColor'/><line x1='120' y1='5' x2='120' y2='145' stroke='currentColor' stroke-dasharray='5'/><line x1='50' y1='10' x2='120' y2='75' stroke='#c0583a' stroke-width='2'/><line x1='120' y1='75' x2='155' y2='140' stroke='#c0583a' stroke-width='2'/><text x='16' y='68' font-size='11' fill='currentColor'>hava</text><text x='16' y='92' font-size='11' fill='currentColor'>su</text><text x='124' y='16' font-size='11' fill='currentColor'>normal</text></svg></div><ul><li><b>Az yoğun → çok yoğun</b> (hava → su): ışık <b>normale yaklaşarak</b> kırılır.</li><li><b>Çok yoğun → az yoğun</b> (su → hava): ışık <b>normalden uzaklaşarak</b> kırılır.</li><li>Normal doğrultusunda gelen ışık <b>kırılmadan</b> geçer.</li></ul>"
+    },
+    {
+     "b": "Günlük hayatta kırılma",
+     "h": "<ul><li>Su dolu bardaktaki kalemin kırık görünmesi</li><li>Havuzun olduğundan daha sığ görünmesi</li><li>Gökkuşağının oluşması (ışık su damlalarında kırılır ve renklerine ayrılır)</li><li>Sıcak asfaltta su varmış gibi görünmesi (serap)</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Havuz neden olduğundan daha sığ görünür?",
+     "adim": [
+      "Dipten gelen ışık sudan havaya geçer",
+      "Normalden uzaklaşarak kırılır",
+      "Göz, ışığı geldiği doğrultuda algılar → dip daha yukarıda görünür"
+     ],
+     "cevap": "Işığın sudan havaya geçerken kırılması nedeniyle."
+    },
+    {
+     "s": "Işık camdan havaya geçerken nasıl kırılır?",
+     "adim": [
+      "Cam çok yoğun, hava az yoğun",
+      "Çok yoğundan az yoğuna geçen ışık normalden uzaklaşır"
+     ],
+     "cevap": "Normalden uzaklaşarak kırılır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Işık havadan suya geçerken nasıl kırılır?",
+     "o": [
+      "Normalden uzaklaşır",
+      "Normale yaklaşır",
+      "Kırılmaz",
+      "Geri yansır"
+     ],
+     "d": 1,
+     "c": "Az yoğundan çok yoğuna."
+    },
+    {
+     "s": "Hangisi kırılma olayına örnektir?",
+     "o": [
+      "Aynada görüntü",
+      "Gölge oluşumu",
+      "Bardaktaki kaşığın kırık görünmesi",
+      "Yankı"
+     ],
+     "d": 2,
+     "c": "Ortam değişimi."
+    },
+    {
+     "s": "Normal doğrultusunda gelen ışık kırılmadan geçer.",
+     "dy": true,
+     "c": "Doğrultu değişmez."
+    },
+    {
+     "s": "Işık aynı ortamda ilerlerken kırılır.",
+     "dy": false,
+     "c": "Kırılma için ortam değişmelidir."
+    },
+    {
+     "s": "Gökkuşağının oluşmasında hangi olay etkilidir?",
+     "o": [
+      "Yalnız yansıma",
+      "Kırılma ve renklere ayrılma",
+      "Soğurma",
+      "Gölge"
+     ],
+     "d": 1,
+     "c": "Su damlalarında kırılma."
+    },
+    {
+     "s": "Işığın ortam değiştirirken doğrultu değiştirmesine ne denir?",
+     "d": [
+      "kırılma",
+      "kirilma"
+     ],
+     "c": "Kırılma."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Mercekler ve kullanım alanları",
+   "ciktilar": [
+    "FB.7.4.2 Mercek çeşitlerine yönelik çıkarım yapabilme",
+    "FB.7.4.3 Merceklerin kullanım alanlarını sınıflandırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Mercek türleri",
+     "h": "<table class='t'><tr><th>Özellik</th><th>İnce kenarlı (yakınsak)</th><th>Kalın kenarlı (ıraksak)</th></tr><tr><td>Şekil</td><td>Ortası kalın, kenarları ince</td><td>Ortası ince, kenarları kalın</td></tr><tr><td>Işığa etkisi</td><td>Paralel ışınları bir noktada toplar (odak)</td><td>Paralel ışınları dağıtır</td></tr><tr><td>Görüntü</td><td>Yakındaki cismi büyük gösterir</td><td>Cismi küçük gösterir</td></tr><tr><td>Göz kusuru</td><td>Hipermetropi (yakını görememe)</td><td>Miyopi (uzağı görememe)</td></tr></table>"
+    },
+    {
+     "b": "Kullanım alanları",
+     "h": "<ul><li><b>İnce kenarlı</b>: büyüteç, mikroskop, teleskop, fotoğraf makinesi, projeksiyon, hipermetrop gözlüğü</li><li><b>Kalın kenarlı</b>: miyop gözlüğü, kapı dürbünü, bazı el fenerleri</li></ul><p class='not'>İnce kenarlı mercek güneş ışığını bir noktada toplayarak kâğıdı yakabilir; ormanlara atılan cam şişeler yangına neden olabilir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Uzağı net göremeyen bir öğrenci hangi gözlüğü kullanır?",
+     "adim": [
+      "Uzağı görememe → miyopi",
+      "Miyopide kalın kenarlı mercek kullanılır"
+     ],
+     "cevap": "Kalın kenarlı mercekli gözlük"
+    },
+    {
+     "s": "Ormanlara cam şişe atılmamasının nedeni nedir?",
+     "adim": [
+      "Cam şişe ince kenarlı mercek gibi davranabilir",
+      "Güneş ışınlarını toplayıp kuru otları tutuşturabilir"
+     ],
+     "cevap": "Güneş ışığını toplayarak yangına yol açabilir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Büyüteçte hangi mercek kullanılır?",
+     "o": [
+      "Kalın kenarlı",
+      "İnce kenarlı",
+      "Düz cam",
+      "Ayna"
+     ],
+     "d": 1,
+     "c": "Yakındaki cismi büyütür."
+    },
+    {
+     "s": "Paralel ışınları dağıtan mercek hangisidir?",
+     "o": [
+      "İnce kenarlı",
+      "Kalın kenarlı",
+      "Çukur ayna",
+      "Prizma"
+     ],
+     "d": 1,
+     "c": "Iraksak."
+    },
+    {
+     "s": "Miyop gözlüğünde hangi mercek kullanılır?",
+     "o": [
+      "İnce kenarlı",
+      "Kalın kenarlı",
+      "Tümsek ayna",
+      "Çukur ayna"
+     ],
+     "d": 1,
+     "c": "Uzağı görme kusuru."
+    },
+    {
+     "s": "İnce kenarlı mercekler ışığı bir noktada toplar.",
+     "dy": true,
+     "c": "Bu noktaya odak denir."
+    },
+    {
+     "s": "Kapı dürbününde ince kenarlı mercek kullanılır.",
+     "dy": false,
+     "c": "Kalın kenarlı mercek kullanılır; geniş alan gösterir."
+    },
+    {
+     "s": "İnce kenarlı merceğin ışınları topladığı noktaya ne ad verilir?",
+     "d": [
+      "odak",
+      "odak noktası"
+     ],
+     "c": "Odak."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci kâğıt üzerindeki yazıyı mercekle büyük görüyor. Merceği güneşe tutunca kâğıtta parlak bir nokta oluşuyor. Mercek hangi türdür?",
+   "adim": [
+    "Yazıyı büyütüyor",
+    "Işığı bir noktada topluyor",
+    "İki özellik ince kenarlı merceğe aittir"
+   ],
+   "cevap": "İnce kenarlı (yakınsak) mercek"
+  },
+  {
+   "s": "Su dolu bardaktaki kalemin kırık görünmesini açıklayınız.",
+   "adim": [
+    "Kalemden gelen ışık sudan havaya geçer",
+    "Ortam değiştiği için kırılır",
+    "Göz kalemi farklı yerde algılar"
+   ],
+   "cevap": "Işığın sudan havaya geçerken kırılması nedeniyle."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi ışığın kırılmasıyla ilgili değildir?",
+   "o": [
+    "Serap",
+    "Gökkuşağı",
+    "Havuzun sığ görünmesi",
+    "Aynada saçımızı taramak"
+   ],
+   "d": 3,
+   "c": "Ayna yansımadır."
+  },
+  {
+   "s": "Hipermetrop gözlüğünde hangi mercek kullanılır?",
+   "o": [
+    "İnce kenarlı",
+    "Kalın kenarlı",
+    "Düz cam",
+    "Renkli cam"
+   ],
+   "d": 0,
+   "c": "Yakını görme kusuru."
+  },
+  {
+   "s": "Işık sudan havaya geçerken nasıl kırılır?",
+   "o": [
+    "Normale yaklaşır",
+    "Normalden uzaklaşır",
+    "Kırılmaz",
+    "Durur"
+   ],
+   "d": 1,
+   "c": "Çok yoğundan az yoğuna."
+  },
+  {
+   "s": "Hangisinde ince kenarlı mercek kullanılmaz?",
+   "o": [
+    "Mikroskop",
+    "Fotoğraf makinesi",
+    "Miyop gözlüğü",
+    "Büyüteç"
+   ],
+   "d": 2,
+   "c": "Miyopide kalın kenarlı."
+  },
+  {
+   "s": "Kalın kenarlı mercekler cisimleri küçük gösterir.",
+   "dy": true,
+   "c": "Iraksak mercek."
+  },
+  {
+   "s": "Işık farklı ortamlara geçerken hızı değişir ve bu nedenle kırılır.",
+   "dy": true,
+   "c": "Kırılmanın nedeni hız değişimidir."
+  },
+  {
+   "s": "Merceklerin kullanıldığı bir meslek grubu hangisidir?",
+   "o": [
+    "Göz doktoru",
+    "Aşçı",
+    "Terzi",
+    "Şoför"
+   ],
+   "d": 0,
+   "c": "Göz muayenesi ve gözlük."
+  },
+  {
+   "s": "Ortası kalın, kenarları ince olan mercek hangisidir?",
+   "o": [
+    "Iraksak",
+    "Yakınsak",
+    "Düz",
+    "Tümsek ayna"
+   ],
+   "d": 1,
+   "c": "İnce kenarlı = yakınsak."
+  },
+  {
+   "s": "Uzağı net görememe kusuruna ne ad verilir?",
+   "d": [
+    "miyopi",
+    "miyop"
+   ],
+   "c": "Miyopi."
+  },
+  {
+   "s": "Yakını net görememe kusuruna ne ad verilir?",
+   "d": [
+    "hipermetropi",
+    "hipermetrop"
+   ],
+   "c": "Hipermetropi."
+  }
+ ]
+}

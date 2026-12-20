@@ -1,0 +1,397 @@
+{
+ "no": 5,
+ "ad": "Maddenin Doğası",
+ "saat": 26,
+ "ciktilar": [
+  "FB.5.5.1",
+  "FB.5.5.2",
+  "FB.5.5.3",
+  "FB.5.5.4",
+  "FB.5.5.5",
+  "FB.5.5.6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Maddenin tanecikli yapısı",
+   "ciktilar": [
+    "FB.5.5.1 Maddeleri tanecikli, boşluklu ve hareketli yapısına göre sınıflandırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Tanecikli yapı",
+     "h": "<p>Maddeler gözle görülemeyecek kadar küçük <b>taneciklerden</b> oluşur. Tanecikler arasında <b>boşluk</b> vardır ve tanecikler sürekli <b>hareket</b> eder.</p><table class='t'><tr><th>Hâl</th><th>Tanecikler arası boşluk</th><th>Hareket</th><th>Şekil/hacim</th></tr><tr><td>Katı</td><td>Çok az</td><td>Yalnız titreşim</td><td>Belirli şekil ve hacim</td></tr><tr><td>Sıvı</td><td>Katıdan fazla</td><td>Titreşim ve öteleme (birbiri üzerinden kayma)</td><td>Bulunduğu kabın şeklini alır, hacmi belirli</td></tr><tr><td>Gaz</td><td>Çok fazla</td><td>Serbest ve hızlı (titreşim, öteleme, dönme)</td><td>Belirli şekli ve hacmi yok</td></tr></table>"
+    },
+    {
+     "b": "Kanıtlar",
+     "h": "<ul><li>Su ile alkol karıştırılınca toplam hacim azalır → tanecikler arası boşluk vardır.</li><li>Parfüm kokusu odaya yayılır → gaz tanecikleri hareket eder.</li><li>Şırıngadaki hava sıkıştırılabilir, su sıkıştırılamaz (çok az) → gazlarda boşluk fazladır.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Şırınganın ucunu kapatıp pistonu ittiğimizde hava sıkışır, su sıkışmaz. Bu ne gösterir?",
+     "adim": [
+      "Sıkışma tanecikler arası boşluğun azalmasıdır",
+      "Gazlarda boşluk çok, sıvılarda az"
+     ],
+     "cevap": "Gaz tanecikleri arasındaki boşluk sıvılardakinden çok fazladır."
+    },
+    {
+     "s": "Su bardağa dökülünce bardağın şeklini alır, buz küpü almaz. Neden?",
+     "adim": [
+      "Sıvı tanecikleri birbiri üzerinden kayabilir",
+      "Katı tanecikleri yerinde titreşir"
+     ],
+     "cevap": "Sıvı tanecikleri öteleme hareketi yapar; katılar yalnız titreşir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Tanecikleri arasındaki boşluk en fazla olan hâl hangisidir?",
+     "o": [
+      "Katı",
+      "Sıvı",
+      "Gaz",
+      "Hepsi eşit"
+     ],
+     "d": 2,
+     "c": "Gaz."
+    },
+    {
+     "s": "Katı taneciklerinin yaptığı hareket hangisidir?",
+     "o": [
+      "Yalnız titreşim",
+      "Öteleme",
+      "Dönme",
+      "Hiç hareket etmez"
+     ],
+     "d": 0,
+     "c": "Katılar yerinde titreşir."
+    },
+    {
+     "s": "Sıvıların belirli bir hacmi vardır.",
+     "dy": true,
+     "c": "Şekilleri kaba göre değişir, hacimleri belirlidir."
+    },
+    {
+     "s": "Katı maddelerin tanecikleri hareket etmez.",
+     "dy": false,
+     "c": "Titreşim hareketi yaparlar."
+    },
+    {
+     "s": "Parfüm kokusunun odaya yayılması neyi kanıtlar?",
+     "o": [
+      "Taneciklerin hareketli olduğunu",
+      "Maddenin rengini",
+      "Katıların sıkıştırılabildiğini",
+      "Işığın yayıldığını"
+     ],
+     "d": 0,
+     "c": "Gaz tanecikleri hareket eder."
+    },
+    {
+     "s": "Maddeyi oluşturan çok küçük parçacıklara ne ad verilir?",
+     "d": [
+      "tanecik",
+      "tanecikler"
+     ],
+     "c": "Tanecik."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Isı ve sıcaklık; ısı alışverişi",
+   "ciktilar": [
+    "FB.5.5.2 Isı ve sıcaklık kavramlarını karşılaştırabilme",
+    "FB.5.5.3 Sıcaklığı farklı sıvıların karıştırılması sonucu ısı alışverişi olduğuna yönelik çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Isı ve sıcaklık",
+     "h": "<table class='t'><tr><th>Özellik</th><th>Isı</th><th>Sıcaklık</th></tr><tr><td>Tanım</td><td>Sıcaklığı yüksek maddeden düşük maddeye aktarılan enerji</td><td>Maddenin ne kadar sıcak ya da soğuk olduğunun ölçüsü</td></tr><tr><td>Birim</td><td>joule (J), kalori (cal)</td><td>derece Celsius (°C)</td></tr><tr><td>Ölçme aracı</td><td>Kalorimetre kabı</td><td>Termometre</td></tr><tr><td>Madde miktarına bağlı mı?</td><td>Evet</td><td>Hayır</td></tr></table>"
+    },
+    {
+     "b": "Isı alışverişi",
+     "h": "<p>Sıcaklıkları farklı iki madde temas ederse ısı <b>sıcaktan soğuğa</b> geçer; ısı alışverişi sıcaklıklar <b>eşitlenene</b> kadar sürer.</p><p>Aynı miktarda 20 °C ve 60 °C su karıştırılırsa son sıcaklık iki değerin arasında, yaklaşık <b>40 °C</b> olur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "80 °C'lik çaya 20 °C'lik metal kaşık konuyor. Isı alışverişi nasıl olur?",
+     "adim": [
+      "Isı sıcaktan soğuğa geçer",
+      "Çay ısı verir, kaşık ısı alır",
+      "Sıcaklıklar eşitlenene kadar sürer"
+     ],
+     "cevap": "Çay ısı verir, kaşık ısı alır; sıcaklıklar eşitlenir."
+    },
+    {
+     "s": "Eşit miktarda 10 °C ve 50 °C su karıştırıldığında son sıcaklık yaklaşık kaçtır?",
+     "adim": [
+      "Miktarlar eşit → ortalama",
+      "(10 + 50) ÷ 2"
+     ],
+     "cevap": "Yaklaşık 30 °C"
+    }
+   ],
+   "test": [
+    {
+     "s": "Sıcaklık hangi araçla ölçülür?",
+     "o": [
+      "Dinamometre",
+      "Termometre",
+      "Terazi",
+      "Barometre"
+     ],
+     "d": 1,
+     "c": "Termometre."
+    },
+    {
+     "s": "Isı ile ilgili hangisi doğrudur?",
+     "o": [
+      "Birimi °C'dir",
+      "Termometreyle ölçülür",
+      "Bir enerji türüdür",
+      "Soğuktan sıcağa geçer"
+     ],
+     "d": 2,
+     "c": "Isı aktarılan enerjidir."
+    },
+    {
+     "s": "Sıcaklık birimi derece Celsius (°C)'tır.",
+     "dy": true,
+     "c": "Termometre °C cinsinden ölçer."
+    },
+    {
+     "s": "Isı alışverişi soğuk maddeden sıcak maddeye doğru olur.",
+     "dy": false,
+     "c": "Sıcaktan soğuğa."
+    },
+    {
+     "s": "Isı alışverişi ne zaman durur?",
+     "o": [
+      "Sıcaklıklar eşitlenince",
+      "Kütleler eşitlenince",
+      "Renkler aynı olunca",
+      "Hiç durmaz"
+     ],
+     "d": 0,
+     "c": "Isıl denge."
+    },
+    {
+     "s": "Eşit miktarda 30 °C ve 70 °C su karıştırılıyor. Son sıcaklık yaklaşık kaç °C olur?",
+     "d": [
+      "50"
+     ],
+     "c": "(30 + 70) ÷ 2.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Hâl değişimi, ısı iletimi ve yalıtım",
+   "ciktilar": [
+    "FB.5.5.4 Maddenin ısı etkisiyle hâl değiştirebileceğini tahmin edebilme",
+    "FB.5.5.5 Maddeleri ısı iletimi bakımından sınıflandırabilme",
+    "FB.5.5.6 Isı yalıtımını gösteren model oluşturabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Hâl değişimleri",
+     "h": "<table class='t'><tr><th>Olay</th><th>Değişim</th><th>Isı</th><th>Örnek</th></tr><tr><td>Erime</td><td>Katı → sıvı</td><td>Alır</td><td>Buzun erimesi</td></tr><tr><td>Donma</td><td>Sıvı → katı</td><td>Verir</td><td>Suyun buz olması</td></tr><tr><td>Buharlaşma</td><td>Sıvı → gaz</td><td>Alır</td><td>Islak çamaşırın kuruması</td></tr><tr><td>Yoğuşma</td><td>Gaz → sıvı</td><td>Verir</td><td>Soğuk bardağın dışının terlemesi</td></tr><tr><td>Süblimleşme</td><td>Katı → gaz</td><td>Alır</td><td>Naftalinin küçülmesi</td></tr></table>"
+    },
+    {
+     "b": "Isı iletimi",
+     "h": "<table class='t'><tr><th>Grup</th><th>Özellik</th><th>Örnek</th></tr><tr><td>İyi iletkenler</td><td>Isıyı hızlı iletir</td><td>Metaller: bakır, alüminyum, demir</td></tr><tr><td>Kötü iletkenler (yalıtkanlar)</td><td>Isıyı yavaş iletir</td><td>Tahta, plastik, cam, yün, hava, köpük</td></tr></table><p>Tencerelerin gövdesi metal (ısıyı iletsin), sapı plastik ya da tahta (eli yakmasın) yapılır.</p>"
+    },
+    {
+     "b": "Isı yalıtımı",
+     "h": "<p>Isı kaybını ya da kazancını azaltmak için yapılan uygulamalara <b>ısı yalıtımı</b> denir: evlerde dış cephe mantolaması, çift cam pencere, termos, kışın yün giysiler.</p><p>Yalıtım <b>enerji tasarrufu</b> sağlar ve aile bütçesine, çevreye katkı yapar.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kış aylarında soğuk bir camın iç yüzeyinde su damlacıkları oluşur. Hangi hâl değişimi gerçekleşir?",
+     "adim": [
+      "Odadaki su buharı soğuk camla karşılaşır",
+      "Gaz hâlden sıvı hâle geçer"
+     ],
+     "cevap": "Yoğuşma"
+    },
+    {
+     "s": "Termosun çift cidarlı olması ve aradaki boşluk ne işe yarar?",
+     "adim": [
+      "Isı iletimi için madde (tanecik) gerekir",
+      "Boşluk ısı iletimini çok azaltır"
+     ],
+     "cevap": "Isı yalıtımı sağlar; içeceği uzun süre sıcak/soğuk tutar."
+    }
+   ],
+   "test": [
+    {
+     "s": "Islak çamaşırın güneşte kuruması hangi hâl değişimidir?",
+     "o": [
+      "Erime",
+      "Donma",
+      "Buharlaşma",
+      "Yoğuşma"
+     ],
+     "d": 2,
+     "c": "Sıvı → gaz."
+    },
+    {
+     "s": "Hangisi ısıyı en iyi iletir?",
+     "o": [
+      "Tahta kaşık",
+      "Plastik kaşık",
+      "Metal kaşık",
+      "Yün eldiven"
+     ],
+     "d": 2,
+     "c": "Metaller iyi iletkendir."
+    },
+    {
+     "s": "Hangisi ısı yalıtımı amacıyla yapılmaz?",
+     "o": [
+      "Çift cam pencere",
+      "Dış cephe mantolama",
+      "Termos kullanma",
+      "Metal tava kullanma"
+     ],
+     "d": 3,
+     "c": "Metal tava ısıyı iletir."
+    },
+    {
+     "s": "Erime sırasında madde ısı alır.",
+     "dy": true,
+     "c": "Katı → sıvı için ısı gerekir."
+    },
+    {
+     "s": "Donma sırasında madde ısı alır.",
+     "dy": false,
+     "c": "Isı verir."
+    },
+    {
+     "s": "Gaz hâlden sıvı hâle geçişe ne ad verilir?",
+     "d": [
+      "yoğuşma",
+      "yogusma"
+     ],
+     "c": "Yoğuşma."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Buzdolabından çıkarılan soğuk şişenin dışının ıslanması ile kar yağışından sonra tuzlanan yolların erimesi arasında hangi hâl değişimleri vardır?",
+   "adim": [
+    "Şişe: havadaki su buharı soğuk yüzeyde sıvılaşır → yoğuşma",
+    "Yollar: buz/kar sıvıya dönüşür → erime"
+   ],
+   "cevap": "Yoğuşma ve erime"
+  },
+  {
+   "s": "Bir evde kış faturası çok yüksek geliyor. Hangi önlemler alınabilir?",
+   "adim": [
+    "Isı kaybını azaltmak gerekir",
+    "Mantolama, çift cam, pencere kenarlarına fitil"
+   ],
+   "cevap": "Dış cephe yalıtımı, çift cam ve fitil kullanmak."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi gazların özelliğidir?",
+   "o": [
+    "Belirli şekilleri vardır",
+    "Belirli hacimleri vardır",
+    "Tanecikleri arası boşluk çok fazladır",
+    "Yalnız titreşim hareketi yaparlar"
+   ],
+   "d": 2,
+   "c": "Gazlar sıkıştırılabilir."
+  },
+  {
+   "s": "Isı ve sıcaklık ile ilgili hangisi yanlıştır?",
+   "o": [
+    "Sıcaklık termometre ile ölçülür",
+    "Isının birimi joule'dür",
+    "Isı ve sıcaklık aynı kavramdır",
+    "Isı sıcaktan soğuğa geçer"
+   ],
+   "d": 2,
+   "c": "Farklı kavramlardır."
+  },
+  {
+   "s": "Naftalinin zamanla küçülmesi hangi hâl değişimidir?",
+   "o": [
+    "Erime",
+    "Süblimleşme",
+    "Yoğuşma",
+    "Donma"
+   ],
+   "d": 1,
+   "c": "Katı → gaz."
+  },
+  {
+   "s": "Tencere sapının plastikten yapılmasının nedeni nedir?",
+   "o": [
+    "Plastiğin ısıyı iyi iletmesi",
+    "Plastiğin ısıyı iyi iletmemesi",
+    "Plastiğin pahalı olması",
+    "Plastiğin ağır olması"
+   ],
+   "d": 1,
+   "c": "Eli yakmaz."
+  },
+  {
+   "s": "Tanecikler arası boşluk sıvılarda katılardan daha fazladır.",
+   "dy": true,
+   "c": "Genel kural."
+  },
+  {
+   "s": "Eşit miktarda 20 °C ve 40 °C su karıştırılınca son sıcaklık 60 °C olur.",
+   "dy": false,
+   "c": "Yaklaşık 30 °C olur; sıcaklıklar toplanmaz."
+  },
+  {
+   "s": "Hangisi ısı yalıtkanıdır?",
+   "o": [
+    "Bakır",
+    "Alüminyum",
+    "Yün",
+    "Demir"
+   ],
+   "d": 2,
+   "c": "Yün kötü iletkendir."
+  },
+  {
+   "s": "Suyun donması sırasında ne olur?",
+   "o": [
+    "Su ısı alır",
+    "Su ısı verir",
+    "Sıcaklık artar",
+    "Su gaza dönüşür"
+   ],
+   "d": 1,
+   "c": "Donma ısı verir."
+  },
+  {
+   "s": "Katı hâlden sıvı hâle geçişe ne ad verilir?",
+   "d": [
+    "erime"
+   ],
+   "c": "Erime."
+  },
+  {
+   "s": "Sıcaklık hangi araçla ölçülür?",
+   "d": [
+    "termometre"
+   ],
+   "c": "Termometre."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "no": 7,
+  "ad": "Veriden Olasılığa",
+  "saat": 9,
+  "ciktilar": ["MAT.5.6.1", "MAT.5.6.2"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Olasılık spektrumu",
+      "ciktilar": ["MAT.5.6.1 Bir olayın olasılığının 0 ile 1 arasında olduğunu yorumlama", "MAT.5.6.2 Olayları az ya da çok olasılıklı şeklinde yapılandırma"],
+      "anlatim": [
+        {"b": "Olay ve olasılık", "h": "<p>Gerçekleşip gerçekleşmeyeceğini merak ettiğimiz duruma <b>olay</b> denir: \"Yarın yağmur yağacak.\", \"Zarı atınca 6 gelecek.\" Bir olayın gerçekleşme şansına <b>olasılık</b> denir.</p><p>Olasılık 0 ile 1 arasında (0 ve 1 dahil) bir sayıyla ifade edilir. Buna <b>olasılık spektrumu</b> diyoruz:</p><div class='fig'><svg viewBox='0 0 360 110' width='360'><defs><linearGradient id='og' x1='0' x2='1'><stop offset='0' stop-color='#c42f24'/><stop offset='1' stop-color='#127a4a'/></linearGradient></defs><rect x='20' y='30' width='320' height='16' rx='8' fill='url(#og)'/><g font-family='Lexend' font-size='13' fill='currentColor' text-anchor='middle'><text x='24' y='22'>0</text><text x='180' y='22'>0,5</text><text x='336' y='22'>1</text><text x='30' y='70'>İmkânsız</text><text x='100' y='70'>Az olasılıklı</text><text x='180' y='70'>Eşit</text><text x='260' y='70'>Çok olasılıklı</text><text x='330' y='70'>Kesin</text></g></svg></div><ul><li><b>İmkânsız olay (0):</b> Asla gerçekleşmez. \"Zarda 7 gelmesi.\"</li><li><b>Kesin olay (1):</b> Mutlaka gerçekleşir. \"Zarda 7'den küçük bir sayı gelmesi.\"</li><li><b>Eşit olasılıklı (yarım, 0,5, %50):</b> Gerçekleşme ve gerçekleşmeme şansı aynı. \"Madeni parada tura gelmesi.\"</li></ul>"},
+        {"b": "Az olasılıklı ve çok olasılıklı olaylar", "h": "<p>Bilgilerimize ve deneyimlerimize dayanarak olayları karşılaştırabiliriz (<b>öznel olasılık</b>):</p><ul><li>\"Temmuz ayında Antalya'ya kar yağması\" <b>az olasılıklı</b>dır (0'a yakın).</li><li>\"Ocak ayında Erzurum'a kar yağması\" <b>çok olasılıklı</b>dır (1'e yakın).</li></ul><div class='box key'><b>Torba örneği</b>Bir torbada 8 kırmızı, 2 mavi bilye var. Bakmadan bir bilye çekersek kırmızı gelmesi çok olasılıklı, mavi gelmesi az olasılıklıdır. Yeşil gelmesi imkânsızdır (0).</div><p>Olasılığı farklı biçimlerde yazabiliriz: yarım = {{1/2}} = 0,5 = %50.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Bir zar atılıyor. \"Çift sayı gelmesi\", \"6 gelmesi\" ve \"0 gelmesi\" olaylarını olasılık spektrumunda yerleştiriniz.", "adim": ["Zarda 1-6 arası sayılar var; 3 tanesi çift (2, 4, 6): eşit olasılıklı (0,5).", "6 gelmesi 6 sonuçtan yalnızca biri: az olasılıklı.", "Zarda 0 yok: imkânsız (0)."], "cevap": "0 gelmesi: 0 (imkânsız) · 6 gelmesi: az olasılıklı · çift gelmesi: 0,5"},
+        {"s": "Bir kutuda 3 sarı, 3 yeşil top var. Bakmadan çekilen topun sarı olma olasılığını kesir, ondalık ve yüzdeyle ifade ediniz.", "adim": ["Sarı ve yeşil top sayısı eşit: şanslar eşit.", "Olasılık yarım: {{1/2}} = 0,5 = %50"], "cevap": "{{1/2}}, 0,5, %50"},
+        {"s": "\"Yarın güneş doğacak\" olayı ile \"Yarın okulda yangın tatbikatı yapılacak\" olayından hangisi kesin olaya daha yakındır?", "adim": ["Güneşin doğması her gün gerçekleşir: kesin (1).", "Tatbikat belirli günlerde yapılır: az olasılıklı."], "cevap": "Yarın güneş doğacak"}
+      ],
+      "test": [
+        {"s": "Gerçekleşmesi imkânsız olan olayın olasılığı kaçtır?", "d": ["0"], "num": true, "c": "İmkânsız olay 0 ile gösterilir."},
+        {"s": "Kesin olayın olasılığı kaçtır?", "d": ["1"], "num": true, "c": "Kesin olay 1 ile gösterilir."},
+        {"s": "Hangisi bir olayın olasılığı olamaz?", "o": ["0", "0,3", "1", "1,5"], "d": 3, "c": "Olasılık 1'den büyük olamaz."},
+        {"s": "Madeni para atıldığında yazı gelme olasılığı hangisidir?", "o": ["0", "{{1/2}}", "1", "2"], "d": 1, "c": "İki eşit şanslı sonuçtan biri: {{1/2}}."},
+        {"s": "Torbada 9 beyaz, 1 siyah top var. Çekilen topun beyaz olması nasıl bir olaydır?", "o": ["İmkânsız", "Az olasılıklı", "Çok olasılıklı", "Kesin"], "d": 2, "c": "10 toptan 9'u beyaz: 1'e yakın, çok olasılıklı."},
+        {"s": "Bir zar atıldığında 1'den büyük ya da 1'e eşit bir sayı gelmesi kesin olaydır.", "dy": true, "c": "Zarın bütün yüzleri 1 ve üzeridir."},
+        {"s": "Olasılığı %50 olan bir olay için hangisi doğrudur?", "o": ["Asla gerçekleşmez", "Kesin gerçekleşir", "Gerçekleşme ve gerçekleşmeme şansı eşittir", "Az olasılıklıdır"], "d": 2, "c": "%50 = yarım."},
+        {"s": "Ağustos ayında İstanbul'da sıcaklığın 40 °C'nin altında olması nasıl bir olaydır?", "o": ["İmkânsız", "Az olasılıklı", "Çok olasılıklı", "Olasılığı 0"], "d": 2, "c": "İstanbul'da ağustos sıcaklıkları genelde 40 °C'nin altındadır: çok olasılıklı."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Bir çarkıfelek 8 eş dilime bölünmüştür: 4 kırmızı, 3 mavi, 1 sarı. Okun durduğu dilimin rengine göre olayları en az olasılıklıdan en çok olasılıklıya sıralayınız.", "adim": ["Sarı: 8'de 1 (az olasılıklı)", "Mavi: 8'de 3", "Kırmızı: 8'de 4 = yarım"], "cevap": "Sarı < Mavi < Kırmızı"},
+    {"s": "Bir torbada yalnızca 5 yeşil bilye var. \"Yeşil bilye çekme\" ve \"kırmızı bilye çekme\" olaylarının olasılıkları kaçtır?", "adim": ["Bütün bilyeler yeşil: yeşil çekmek kesin (1).", "Kırmızı yok: imkânsız (0)."], "cevap": "Yeşil: 1, kırmızı: 0"},
+    {"s": "Ece, 10 kez madeni para atmış ve 7 kez tura gelmiştir. Ece \"Bu parada tura gelme olasılığı her zaman yazıdan büyüktür.\" diyor. Bu yorum doğru mu?", "adim": ["Hilesiz bir parada yazı ve tura eşit olasılıklıdır.", "10 atış az sayıda bir denemedir; sonuçlar şans eseri farklı çıkabilir.", "Az veriyle kesin bir sonuca varılamaz."], "cevap": "Hayır, doğru değil."}
+  ],
+  "test": [
+    {"s": "Olasılık değeri hangi aralıktadır?", "o": ["0 ile 10 arası", "0 ile 1 arası (0 ve 1 dahil)", "1 ile 100 arası", "−1 ile 1 arası"], "d": 1, "c": "Olasılık spektrumu 0'dan 1'e uzanır."},
+    {"s": "\"Haftanın günlerinden birinin pazartesi olması\" olayı hangisidir?", "o": ["İmkânsız", "Kesin", "Az olasılıklı", "Eşit olasılıklı"], "d": 1, "c": "Her haftada pazartesi vardır: kesin."},
+    {"s": "Bir torbada 4 kırmızı ve 4 mavi top var. Kırmızı top çekme olasılığı yüzde kaçtır? (Yalnızca sayıyı yaz)", "d": ["50"], "num": true, "c": "Eşit sayıda: yarım = %50."},
+    {"s": "Hangisi az olasılıklı bir olaydır?", "o": ["Zar atınca 6'dan küçük ya da 6'ya eşit bir sayı gelmesi", "Piyango biletinin büyük ikramiye kazanması", "Kışın kar yağması (Kars'ta)", "Madeni parada yazı ya da tura gelmesi"], "d": 1, "c": "Çok sayıda bilet arasından büyük ikramiyenin çıkması az olasılıklıdır."},
+    {"s": "Olasılığı 0,9 olan olay, olasılığı 0,2 olan olaya göre daha çok olasılıklıdır.", "dy": true, "c": "1'e daha yakın olan daha çok olasılıklıdır."},
+    {"s": "Zarda 8 gelme olasılığı kaçtır?", "d": ["0"], "num": true, "c": "Zarda 8 yoktur: imkânsız."},
+    {"s": "Bir çarkın 10 eş diliminden 7'si yeşildir. Ok yeşilde durursa ödül kazanılıyor. Ödül kazanmak nasıl bir olaydır?", "o": ["İmkânsız", "Az olasılıklı", "Çok olasılıklı", "Kesin"], "d": 2, "c": "10'da 7: yarımdan fazla, çok olasılıklı."},
+    {"s": "{{1/2}}, 0,5 ve %50 aynı olasılığı gösterir.", "dy": true, "c": "Hepsi \"yarım\" demektir."}
+  ]
+}

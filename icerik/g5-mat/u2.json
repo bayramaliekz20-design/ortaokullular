@@ -1,0 +1,79 @@
+{
+  "no": 2,
+  "ad": "Sayılar ve Nicelikler (1)",
+  "saat": 28,
+  "ciktilar": ["MAT.5.1.1", "MAT.5.1.2"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Çok basamaklı sayılar",
+      "ciktilar": ["MAT.5.1.1 Altı basamaklı sayıları okuma ve yazmayı çok basamaklı sayılara genelleme"],
+      "anlatim": [
+        {"b": "Basamak ve bölük", "h": "<p>Sayıları sağdan sola üçerli gruplara ayırırız. Her gruba <b>bölük</b>, gruptaki her yere <b>basamak</b> denir.</p><div class='scroll'><table class='t'><tr><th colspan='3'>Milyarlar bölüğü</th><th colspan='3'>Milyonlar bölüğü</th><th colspan='3'>Binler bölüğü</th><th colspan='3'>Birler bölüğü</th></tr><tr><td>yüz</td><td>on</td><td>bir</td><td>yüz</td><td>on</td><td>bir</td><td>yüz</td><td>on</td><td>bir</td><td>yüz</td><td>on</td><td>bir</td></tr><tr><td></td><td></td><td>4</td><td>0</td><td>2</td><td>5</td><td>3</td><td>0</td><td>0</td><td>7</td><td>1</td><td>8</td></tr></table></div><p>Bu sayı <b>4 025 300 718</b> olarak yazılır ve \"dört milyar yirmi beş milyon üç yüz bin yedi yüz on sekiz\" diye okunur.</p><div class='box key'><b>Örüntü</b>Her bölükte okuma aynıdır: yüzler, onlar, birler okunur, ardından bölüğün adı söylenir. Sıfırlardan oluşan bölüğün adı okunmaz.</div>"},
+        {"b": "Basamak değeri ve çözümleme", "h": "<p>Bir rakamın bulunduğu basamağa göre aldığı değere <b>basamak değeri</b> denir. 3 725 406 sayısında 7 rakamının basamak değeri 700 000'dir.</p><p>Sayıyı basamak değerlerinin toplamı biçiminde yazmaya <b>çözümleme</b> denir:</p><p>3 725 406 = 3 000 000 + 700 000 + 20 000 + 5 000 + 400 + 6</p><p>ya da 3 725 406 = (3 × 1 000 000) + (7 × 100 000) + (2 × 10 000) + (5 × 1 000) + (4 × 100) + (6 × 1)</p>"},
+        {"b": "Günlük hayatta büyük sayılar", "h": "<p>Türkiye'nin nüfusu, şehirler arası uzaklıklar, bir ülkenin bütçesi ya da Dünya ile Güneş arasındaki uzaklık gibi bilgiler çok basamaklı sayılarla ifade edilir. Haberlerde bu sayılar bazen kısaltılır: \"85,7 milyon\" yazımı yaklaşık 85 700 000'i gösterir.</p>"}
+      ],
+      "ornekler": [
+        {"s": "\"Altmış iki milyon dört bin beş yüz\" sayısını rakamla yazınız.", "adim": ["Milyonlar bölüğü: 62", "Binler bölüğü: 004 (dört bin)", "Birler bölüğü: 500", "Bölükleri yan yana yaz."], "cevap": "62 004 500"},
+        {"s": "5 308 192 sayısında 3 rakamının basamak değeri ile 9 rakamının basamak değeri arasındaki fark kaçtır?", "adim": ["3 yüz binler basamağında: 300 000", "9 onlar basamağında: 90", "300 000 − 90 = 299 910"], "cevap": "299 910"},
+        {"s": "Rakamları birbirinden farklı yedi basamaklı en büyük sayı kaçtır?", "adim": ["En büyük rakamları büyükten küçüğe sıralarız: 9, 8, 7, 6, 5, 4, 3."], "cevap": "9 876 543"}
+      ],
+      "test": [
+        {"s": "2 406 015 sayısının okunuşu hangisidir?", "o": ["İki milyon dört yüz altı bin on beş", "İki milyon kırk altı bin on beş", "İki yüz kırk milyon altı bin on beş", "İki milyon dört yüz altmış bin on beş"], "d": 0, "c": "Milyonlar: 2, binler: 406, birler: 015."},
+        {"s": "\"On yedi milyon üç yüz bin\" sayısı rakamla nasıl yazılır?", "o": ["17 300", "17 300 000", "1 730 000", "173 000 000"], "d": 1, "c": "Milyonlar 17, binler 300, birler 000: 17 300 000."},
+        {"s": "8 452 106 sayısında 4 rakamının basamak değeri kaçtır?", "d": ["400000", "400 000"], "num": true, "c": "4 yüz binler basamağındadır: 400 000."},
+        {"s": "Bir sayının çözümlenmiş hâli 5 000 000 + 30 000 + 200 + 9 ise bu sayı kaçtır?", "d": ["5030209", "5 030 209"], "num": true, "c": "Boş basamaklara 0 yazılır: 5 030 209."},
+        {"s": "Milyonlar bölüğünün birler basamağında 6, diğer bütün basamaklarda 0 bulunan sayı kaçtır?", "o": ["600 000", "6 000 000", "60 000 000", "6 000"], "d": 1, "c": "6 000 000 (altı milyon)."},
+        {"s": "Rakamları farklı olan altı basamaklı en küçük sayı kaçtır?", "d": ["102345", "102 345"], "num": true, "c": "İlk basamağa 0 yazılamaz: 1, sonra 0, 2, 3, 4, 5 → 102 345."},
+        {"s": "7 007 007 sayısındaki 7 rakamlarının basamak değerleri toplamı sayının kendisine eşittir.", "dy": true, "c": "7 000 000 + 7 000 + 7 = 7 007 007."},
+        {"s": "Hangisi 30 milyondan büyüktür?", "o": ["3 000 000", "29 999 999", "30 000 001", "300 000"], "d": 2, "c": "30 milyon = 30 000 000; 30 000 001 ondan 1 fazladır."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Doğal sayılarla işlemler ve problemler",
+      "ciktilar": ["MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözme"],
+      "anlatim": [
+        {"b": "Problem çözme adımları", "h": "<ol><li><b>Anla:</b> Verilenler neler, istenen ne? Önemli bilgilerin altını çiz.</li><li><b>Plan yap:</b> Hangi işlemler gerekiyor? Şekil, tablo veya şerit modeli çiz.</li><li><b>Tahmin et:</b> Sonuç yaklaşık kaç olur? Yuvarlayarak düşün.</li><li><b>Uygula:</b> İşlemleri yap.</li><li><b>Kontrol et:</b> Sonuç tahminine yakın mı, soruya cevap veriyor mu?</li></ol>"},
+        {"b": "Dört işlemde dikkat edilecekler", "h": "<ul><li>Toplama ve çıkarmada basamaklar alt alta gelmelidir.</li><li>Çarpmada, çarpanlardan birinin sonundaki sıfırlar ayrıca yazılabilir: 240 × 30 = 24 × 3 = 72, sona iki sıfır: 7 200.</li><li>Bölmede kontrol: Bölünen = Bölen × Bölüm + Kalan. Kalan, bölenden küçük olmalıdır.</li></ul><div class='box key'><b>Tahmin</b>498 × 21 işleminin sonucu yaklaşık 500 × 20 = 10 000'dir. Gerçek sonuç 10 458'dir; tahmin bize hatayı fark etme fırsatı verir.</div>"},
+        {"b": "Zaman ölçme problemleri", "h": "<p>1 saat = 60 dakika, 1 dakika = 60 saniye, 1 gün = 24 saat, 1 hafta = 7 gündür.</p><p>Örneğin 08.45'te başlayan ve 2 saat 30 dakika süren bir yolculuk 11.15'te biter. Dakikalar 60'ı geçince 1 saate çevrilir.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Bir fabrika günde 1 250 paket üretiyor. 4 haftada (her hafta 6 gün çalışarak) kaç paket üretir?", "adim": ["Çalışılan gün: 4 × 6 = 24 gün", "1 250 × 24 = 30 000", "Tahmin: 1 000 × 25 = 25 000, sonuç bu civarda olmalı; 30 000 makul."], "cevap": "30 000 paket"},
+        {"s": "Bir kitap fuarına cumartesi 18 450, pazar 21 375 kişi gelmiştir. Pazar günü cumartesiden kaç kişi fazla gelmiştir?", "adim": ["Fark soruluyor: çıkarma yaparız.", "21 375 − 18 450 = 2 925"], "cevap": "2 925 kişi"},
+        {"s": "460 öğrenci 35 kişilik otobüslerle geziye gidecek. En az kaç otobüs gerekir?", "adim": ["460 ÷ 35 = 13, kalan 5 (35 × 13 = 455).", "Kalan 5 öğrenci için de bir otobüs gerekir.", "13 + 1 = 14"], "cevap": "14 otobüs"},
+        {"s": "Bir film 09.40'ta başlıyor ve 1 saat 55 dakika sürüyor. Film saat kaçta biter?", "adim": ["09.40 + 1 saat = 10.40", "10.40 + 55 dakika: 40 + 55 = 95 dakika = 1 saat 35 dakika", "10.40 + 55 dk = 11.35"], "cevap": "11.35"}
+      ],
+      "test": [
+        {"s": "24 080 + 9 925 işleminin sonucu kaçtır?", "d": ["34005", "34 005"], "num": true, "c": "24 080 + 9 925 = 34 005."},
+        {"s": "Bir okulda 1 248 öğrenci vardır. Öğrencilerin 579'u kızdır. Okulda kaç erkek öğrenci vardır?", "d": ["669"], "num": true, "c": "1 248 − 579 = 669."},
+        {"s": "Tanesi 45 TL olan defterlerden 120 tane alan bir okul kaç TL öder?", "o": ["4 500 TL", "5 400 TL", "5 040 TL", "4 050 TL"], "d": 1, "c": "45 × 120 = 5 400 TL."},
+        {"s": "Bir bölme işleminde bölen 12, bölüm 25, kalan 7'dir. Bölünen kaçtır?", "d": ["307"], "num": true, "c": "12 × 25 + 7 = 300 + 7 = 307."},
+        {"s": "395 × 41 işleminin sonucunu en iyi tahmin eden hangisidir?", "o": ["1 200", "12 000", "16 000", "160 000"], "d": 2, "c": "400 × 40 = 16 000. Gerçek sonuç 16 195."},
+        {"s": "1 000 cevizi 24'erli torbalara koyan bir satıcının elinde kaç ceviz artar?", "d": ["16"], "num": true, "c": "24 × 41 = 984, 1 000 − 984 = 16 ceviz artar."},
+        {"s": "Ders 13.25'te başlayıp 40 dakika sürüyor. Ders saat kaçta biter?", "o": ["13.65", "14.05", "14.25", "13.55"], "d": 1, "c": "25 + 40 = 65 dakika = 1 saat 5 dakika: 14.05."},
+        {"s": "Ayşe 3 gün boyunca her gün 2 saat 15 dakika kitap okudu. Toplam kaç dakika okudu?", "d": ["405"], "num": true, "c": "2 saat 15 dk = 135 dk; 3 × 135 = 405 dakika."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Bir belediye 3 450 000 TL'lik bütçesinin 1 280 000 TL'sini parka, 965 000 TL'sini yola harcamıştır. Kalan para 5 okula eşit dağıtılırsa her okula kaç TL düşer?", "adim": ["Harcanan: 1 280 000 + 965 000 = 2 245 000 TL", "Kalan: 3 450 000 − 2 245 000 = 1 205 000 TL", "Okul başına: 1 205 000 ÷ 5 = 241 000 TL"], "cevap": "241 000 TL"},
+    {"s": "Basamak değerleri toplamı 4 000 000 + 50 000 + 300 + 2 olan sayıdan 1 fazla olan sayının okunuşu nedir?", "adim": ["Sayı: 4 050 302", "1 fazlası: 4 050 303"], "cevap": "Dört milyon elli bin üç yüz üç"},
+    {"s": "Bir kargo şirketi her gün 08.30 ile 17.30 arasında çalışıyor ve her saat 240 paket dağıtıyor. Şirket 5 günde kaç paket dağıtır?", "adim": ["Günlük çalışma: 17.30 − 08.30 = 9 saat", "Günlük paket: 9 × 240 = 2 160", "5 günde: 5 × 2 160 = 10 800"], "cevap": "10 800 paket"},
+    {"s": "1 milyon saniye yaklaşık kaç gündür? (Gün sayısını doğal sayıya yuvarla.)", "adim": ["1 gün = 24 × 60 × 60 = 86 400 saniye", "1 000 000 ÷ 86 400 ≈ 11,57", "Yaklaşık 12 gün eder (11 gün 13 saat kadar)."], "cevap": "Yaklaşık 12 gün"}
+  ],
+  "test": [
+    {"s": "30 205 006 sayısının okunuşu hangisidir?", "o": ["Otuz milyon iki yüz beş bin altı", "Üç milyon iki yüz beş bin altı", "Otuz milyon yirmi beş bin altı", "Otuz milyon iki yüz elli bin altı"], "d": 0, "c": "Milyonlar 30, binler 205, birler 006."},
+    {"s": "6 819 403 sayısında binler bölüğünde bulunan rakamların toplamı kaçtır?", "d": ["18"], "num": true, "c": "Binler bölüğü: 819 → 8 + 1 + 9 = 18."},
+    {"s": "Hangisi doğru çözümlenmiştir?", "o": ["2 040 = 2 000 + 400", "50 060 = 50 000 + 60", "708 = 700 + 80", "9 009 = 9 000 + 90"], "d": 1, "c": "50 000 + 60 = 50 060."},
+    {"s": "Bir otobüs şirketi bir haftada 12 650 yolcu taşıyor. 4 haftada kaç yolcu taşır?", "d": ["50600", "50 600"], "num": true, "c": "12 650 × 4 = 50 600."},
+    {"s": "Bir bölme işleminde bölen 9 ise kalan en çok kaç olabilir?", "d": ["8"], "num": true, "c": "Kalan bölenden küçük olmalıdır: en çok 8."},
+    {"s": "Bir ürünün 18 taksitle fiyatı her ay 275 TL'dir. Peşin fiyatı 4 500 TL ise taksitli alan kaç TL fazla öder?", "o": ["450 TL", "300 TL", "4 950 TL", "500 TL"], "d": 0, "c": "18 × 275 = 4 950; 4 950 − 4 500 = 450 TL."},
+    {"s": "Rakamları farklı beş basamaklı en büyük çift sayı kaçtır?", "d": ["98764", "98 764"], "num": true, "c": "9, 8, 7, 6 ve sona çift ve kullanılmamış en büyük rakam: 4 → 98 764."},
+    {"s": "09.50'de başlayan bir sınav 1 saat 25 dakika sürüyor. Sınav saat kaçta biter?", "o": ["10.75", "11.15", "11.05", "10.15"], "d": 1, "c": "09.50 + 1 saat = 10.50; +25 dk = 11.15."},
+    {"s": "8 × 125 × 25 × 4 işlemini kolay yoldan yapan bir öğrenci sonucu kaç bulur?", "d": ["100000", "100 000"], "num": true, "c": "(8 × 125) × (25 × 4) = 1 000 × 100 = 100 000."},
+    {"s": "Bir çiftçi 2 750 kg domatesi 25 kg'lık kasalara koyuyor. Kaç kasa gerekir?", "d": ["110"], "num": true, "c": "2 750 ÷ 25 = 110 kasa."},
+    {"s": "Bir sayının 100 katı 45 000 ise bu sayının 10 katı kaçtır?", "d": ["4500", "4 500"], "num": true, "c": "Sayı 450, 10 katı 4 500."},
+    {"s": "On dört milyon yirmi bin sayısında kaç tane 0 rakamı vardır?", "d": ["5"], "num": true, "c": "14 020 000 → 1, 4, 0, 2, 0, 0, 0, 0: beş tane 0."}
+  ]
+}

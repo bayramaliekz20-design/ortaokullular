@@ -1,0 +1,307 @@
+{
+ "no": 9,
+ "ad": "Geometrik Nicelikler (2)",
+ "saat": 16,
+ "ciktilar": [
+  "MAT.7.4.7",
+  "MAT.7.4.8",
+  "MAT.7.4.9",
+  "MAT.7.4.10"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Dairenin ve daire diliminin alanı",
+   "ciktilar": [
+    "MAT.7.4.7 Deneyimlerini dairenin alan bağıntısına yansıtabilme",
+    "MAT.7.4.8 Daire ve daire diliminin alanları arasındaki ilişkiye yönelik akıl yürütebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Dairenin alanı",
+     "h": "<p>Daire çok sayıda eş dilime ayrılıp dilimler ters-düz dizilirse yaklaşık bir <b>paralelkenar</b> (dikdörtgen) oluşur: tabanı çemberin yarısı (π · r), yüksekliği r.</p><p style='text-align:center'><b>Dairenin alanı = π · r²</b></p><p>r = 4 cm, π = 3 → alan = 3 · 16 = 48 cm².</p>"
+    },
+    {
+     "b": "Daire dilimi",
+     "h": "<p>Merkez açısı α olan daire diliminin alanı:</p><p style='text-align:center'><b>Dilimin alanı = π · r² · (α ÷ 360°)</b></p><p>Çeyrek daire (90°) → dairenin {{1/4}}'ü; yarım daire (180°) → {{1/2}}'si.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Yarıçapı 6 cm olan dairenin alanı kaç cm²'dir? (π = 3)",
+     "adim": [
+      "π · r² = 3 · 36"
+     ],
+     "cevap": "108 cm²"
+    },
+    {
+     "s": "Yarıçapı 10 cm, merkez açısı 72° olan daire diliminin alanı kaç cm²'dir? (π = 3)",
+     "adim": [
+      "Daire: 3 · 100 = 300 cm²",
+      "72 ÷ 360 = {{1/5}}",
+      "300 ÷ 5"
+     ],
+     "cevap": "60 cm²"
+    }
+   ],
+   "test": [
+    {
+     "s": "Yarıçapı 5 cm olan dairenin alanı kaç cm²'dir? (π = 3)",
+     "o": [
+      "15",
+      "30",
+      "75",
+      "150"
+     ],
+     "d": 2,
+     "c": "3 · 25."
+    },
+    {
+     "s": "Alanı 147 cm² olan dairenin yarıçapı kaç cm'dir? (π = 3)",
+     "o": [
+      "7",
+      "9",
+      "21",
+      "49"
+     ],
+     "d": 0,
+     "c": "r² = 49."
+    },
+    {
+     "s": "Yarıçapı 4 cm olan çeyrek dairenin alanı kaç cm²'dir? (π = 3)",
+     "o": [
+      "3",
+      "12",
+      "24",
+      "48"
+     ],
+     "d": 1,
+     "c": "48 ÷ 4."
+    },
+    {
+     "s": "Yarıçap 2 katına çıkarsa dairenin alanı 4 katına çıkar.",
+     "dy": true,
+     "c": "r² ile orantılıdır."
+    },
+    {
+     "s": "Yarıçapı 8 m olan dairesel çim alanın yarısı ekilecektir. Ekilecek alan kaç m²'dir? (π = 3)",
+     "d": [
+      "96"
+     ],
+     "c": "3 · 64 ÷ 2.",
+     "num": true
+    },
+    {
+     "s": "Yarıçapı 6 cm, merkez açısı 120° olan daire diliminin alanı kaç cm²'dir? (π = 3)",
+     "d": [
+      "36"
+     ],
+     "c": "108 ÷ 3.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Eşkenar dörtgen ve yamuğun alanı",
+   "ciktilar": [
+    "MAT.7.4.9 Eşkenar dörtgen ve yamuğun alan bağıntılarına dair çıkarım yapabilme",
+    "MAT.7.4.10 Daire, daire dilimi, eşkenar dörtgen ve yamuğun alanına ilişkin problem çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Eşkenar dörtgen",
+     "h": "<p>Eşkenar dörtgenin köşegenleri birbirine diktir. Köşegenleri e ve f ise:</p><p style='text-align:center'><b>Alan = (e · f) ÷ 2</b></p><p>Eşkenar dörtgen bir paralelkenar olduğundan alanı <b>taban × yükseklik</b> ile de bulunur.</p>"
+    },
+    {
+     "b": "Yamuk",
+     "h": "<p>Yamuk, kendisine eş bir yamukla ters çevrilip birleştirilirse tabanı (a + c), yüksekliği h olan bir paralelkenar oluşur.</p><p style='text-align:center'><b>Yamuğun alanı = (a + c) · h ÷ 2</b></p><p>a ve c: paralel kenarlar (tabanlar), h: yükseklik.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Köşegenleri 12 cm ve 9 cm olan eşkenar dörtgenin alanı kaç cm²'dir?",
+     "adim": [
+      "(e · f) ÷ 2",
+      "(12 · 9) ÷ 2 = 108 ÷ 2"
+     ],
+     "cevap": "54 cm²"
+    },
+    {
+     "s": "Tabanları 8 m ve 14 m, yüksekliği 5 m olan yamuk biçimindeki bahçenin alanı kaç m²'dir?",
+     "adim": [
+      "(a + c) · h ÷ 2",
+      "(8 + 14) · 5 ÷ 2 = 22 · 5 ÷ 2"
+     ],
+     "cevap": "55 m²"
+    }
+   ],
+   "test": [
+    {
+     "s": "Köşegenleri 10 cm ve 6 cm olan eşkenar dörtgenin alanı kaç cm²'dir?",
+     "o": [
+      "16",
+      "30",
+      "60",
+      "32"
+     ],
+     "d": 1,
+     "c": "60 ÷ 2."
+    },
+    {
+     "s": "Tabanları 6 cm ve 10 cm, yüksekliği 4 cm olan yamuğun alanı kaç cm²'dir?",
+     "o": [
+      "32",
+      "40",
+      "64",
+      "20"
+     ],
+     "d": 0,
+     "c": "16 · 4 ÷ 2."
+    },
+    {
+     "s": "Eşkenar dörtgenin köşegenleri birbirine diktir.",
+     "dy": true,
+     "c": "Bu yüzden alan (e · f) ÷ 2 olur."
+    },
+    {
+     "s": "Alanı 48 cm², bir köşegeni 8 cm olan eşkenar dörtgenin diğer köşegeni kaç cm'dir?",
+     "o": [
+      "6",
+      "12",
+      "24",
+      "40"
+     ],
+     "d": 1,
+     "c": "8f ÷ 2 = 48."
+    },
+    {
+     "s": "Tabanları 12 ve 18 m olan yamuğun alanı 120 m² ise yüksekliği kaç m'dir?",
+     "d": [
+      "8"
+     ],
+     "c": "30h ÷ 2 = 120.",
+     "num": true
+    },
+    {
+     "s": "Bir kenarı 7 cm, bu kenara ait yüksekliği 5 cm olan eşkenar dörtgenin alanı kaç cm²'dir?",
+     "d": [
+      "35"
+     ],
+     "c": "Taban × yükseklik.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Kenarı 10 cm olan bir karenin içine çizilebilen en büyük dairenin dışında kalan alan kaç cm²'dir? (π = 3)",
+   "adim": [
+    "Karenin alanı: 100 cm²",
+    "Daire yarıçapı: 5 cm → alan 3 · 25 = 75 cm²",
+    "100 − 75"
+   ],
+   "cevap": "25 cm²"
+  },
+  {
+   "s": "Bir yamuk biçimindeki tarlanın tabanları 60 m ve 40 m, yüksekliği 30 m'dir. Tarla kaç dekardır?",
+   "adim": [
+    "Alan: (60 + 40) · 30 ÷ 2 = 1500 m²",
+    "1 dekar = 1000 m²"
+   ],
+   "cevap": "1,5 dekar"
+  }
+ ],
+ "test": [
+  {
+   "s": "Yarıçapı 3 cm olan dairenin alanı kaç cm²'dir? (π = 3,14)",
+   "o": [
+    "9,42",
+    "18,84",
+    "28,26",
+    "113,04"
+   ],
+   "d": 2,
+   "c": "3,14 · 9."
+  },
+  {
+   "s": "Yarıçapı 12 cm, merkez açısı 30° olan daire diliminin alanı kaç cm²'dir? (π = 3)",
+   "o": [
+    "12",
+    "36",
+    "48",
+    "432"
+   ],
+   "d": 1,
+   "c": "432 ÷ 12."
+  },
+  {
+   "s": "Köşegenleri 14 ve 8 cm olan eşkenar dörtgenin alanı kaç cm²'dir?",
+   "o": [
+    "22",
+    "56",
+    "112",
+    "44"
+   ],
+   "d": 1,
+   "c": "112 ÷ 2."
+  },
+  {
+   "s": "Tabanları 5 ve 9 cm, yüksekliği 6 cm olan yamuğun alanı kaç cm²'dir?",
+   "o": [
+    "42",
+    "84",
+    "70",
+    "28"
+   ],
+   "d": 0,
+   "c": "14 · 6 ÷ 2."
+  },
+  {
+   "s": "Yarım dairenin alanı π · r² ÷ 2'dir.",
+   "dy": true,
+   "c": "Dairenin yarısı."
+  },
+  {
+   "s": "Yamuğun alanı paralel kenarların çarpımının yarısıdır.",
+   "dy": false,
+   "c": "Toplamının yükseklikle çarpımının yarısıdır."
+  },
+  {
+   "s": "Bir pizzanın yarıçapı 15 cm'dir ve 6 eş dilime bölünüyor. Bir dilimin alanı kaç cm²'dir? (π = 3)",
+   "o": [
+    "75",
+    "112,5",
+    "135",
+    "225"
+   ],
+   "d": 1,
+   "c": "675 ÷ 6."
+  },
+  {
+   "s": "Alanı 75 cm² olan dairenin yarıçapı kaç cm'dir? (π = 3)",
+   "d": [
+    "5"
+   ],
+   "c": "r² = 25.",
+   "num": true
+  },
+  {
+   "s": "Tabanları 7 ve 13 cm olan yamuğun yüksekliği 9 cm ise alanı kaç cm²'dir?",
+   "d": [
+    "90"
+   ],
+   "c": "20 · 9 ÷ 2.",
+   "num": true
+  },
+  {
+   "s": "Köşegenlerinin uzunlukları eşit ve 10 cm olan eşkenar dörtgenin (kare) alanı kaç cm²'dir?",
+   "d": [
+    "50"
+   ],
+   "c": "100 ÷ 2.",
+   "num": true
+  }
+ ]
+}

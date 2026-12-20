@@ -1,0 +1,399 @@
+{
+ "no": 8,
+ "ad": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "saat": 40,
+ "ciktilar": [
+  "MAT.7.2.1",
+  "MAT.7.2.2",
+  "MAT.7.2.3",
+  "MAT.7.2.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Cebirsel ifadelerle işlemler",
+   "ciktilar": [
+    "MAT.7.2.1 Cebirsel ifadelerle toplama, çıkarma ve bir rasyonel sayıyla çarpma işlemlerini yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Benzer terimler",
+     "h": "<p>Değişkenleri ve üsleri aynı olan terimlere <b>benzer terimler</b> denir: 3x ve −5x benzer; 3x ve 3y benzer değil.</p><p>Toplama ve çıkarma yalnız benzer terimler arasında yapılır: <b>katsayılar toplanır</b>.</p><p>(4x + 3) + (2x − 7) = 6x − 4<br>(5a − 2) − (3a − 6) = 5a − 2 − 3a + 6 = 2a + 4</p>"
+    },
+    {
+     "b": "Bir sayıyla çarpma (dağılma)",
+     "h": "<p>Parantez önündeki sayı içerideki <b>her terimle</b> çarpılır:</p><p>3(2x − 5) = 6x − 15<br>−2(x + 4) = −2x − 8<br>{{1/2}}(4y + 6) = 2y + 3</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kenarları (2x + 1), (x + 3) ve (3x − 2) cm olan üçgenin çevresini bulunuz.",
+     "adim": [
+      "Topla: 2x + x + 3x = 6x",
+      "Sabitler: 1 + 3 − 2 = 2"
+     ],
+     "cevap": "6x + 2"
+    },
+    {
+     "s": "4(3m − 2) − 5m işlemini sadeleştiriniz.",
+     "adim": [
+      "Dağıt: 12m − 8",
+      "Benzer terimler: 12m − 5m = 7m"
+     ],
+     "cevap": "7m − 8"
+    }
+   ],
+   "test": [
+    {
+     "s": "(7x − 3) + (−2x + 8) işleminin sonucu hangisidir?",
+     "o": [
+      "5x + 5",
+      "9x + 5",
+      "5x − 11",
+      "9x − 11"
+     ],
+     "d": 0,
+     "c": "7x − 2x = 5x; −3 + 8 = 5."
+    },
+    {
+     "s": "−3(2a − 4) ifadesinin eşiti hangisidir?",
+     "o": [
+      "−6a − 12",
+      "−6a + 12",
+      "6a − 12",
+      "−6a + 4"
+     ],
+     "d": 1,
+     "c": "−3 · −4 = +12."
+    },
+    {
+     "s": "2x ve 2x² benzer terimlerdir.",
+     "dy": false,
+     "c": "Üsleri farklıdır."
+    },
+    {
+     "s": "(5y + 2) − (2y − 4) işleminin sonucu hangisidir?",
+     "o": [
+      "3y − 2",
+      "3y + 6",
+      "7y − 2",
+      "3y + 2"
+     ],
+     "d": 1,
+     "c": "5y + 2 − 2y + 4."
+    },
+    {
+     "s": "2(x + 3) + 3(x − 1) ifadesini sadeleştiriniz.",
+     "d": [
+      "5x+3"
+     ],
+     "c": "2x + 6 + 3x − 3."
+    },
+    {
+     "s": "x = −2 için 3x² − x ifadesinin değeri kaçtır?",
+     "d": [
+      "14"
+     ],
+     "c": "3 · 4 + 2.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Denklemler ve eşitsizlikler",
+   "ciktilar": [
+    "MAT.7.2.2 Birinci dereceden bir bilinmeyenli denklem ve eşitsizlik içeren problemleri çözebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Denklem çözme",
+     "h": "<p>Eşitliğin <b>iki tarafına aynı işlem</b> yapılırsa eşitlik bozulmaz.</p><p>3x + 5 = 20 → 3x = 15 → x = 5</p><p>2(x − 3) = x + 4 → 2x − 6 = x + 4 → x = 10</p>"
+    },
+    {
+     "b": "Eşitsizlik",
+     "h": "<p>&lt; (küçük), &gt; (büyük), ≤ (küçük eşit), ≥ (büyük eşit).</p><p>Eşitsizliğin iki tarafına aynı sayı eklenir/çıkarılır; <b>pozitif</b> sayıyla çarpılır/bölünür, yön değişmez.</p><p>2x + 3 &gt; 11 → 2x &gt; 8 → x &gt; 4</p><p>Sayı doğrusunda: x &gt; 4 için 4'te <b>içi boş</b> daire, sağa ok; x ≥ 4 için <b>içi dolu</b> daire.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir sayının 3 katının 7 eksiği, aynı sayının 5 fazlasına eşittir. Sayı kaçtır?",
+     "adim": [
+      "3x − 7 = x + 5",
+      "2x = 12",
+      "x = 6"
+     ],
+     "cevap": "6"
+    },
+    {
+     "s": "Bir öğrenci 50 TL'si ile tanesi 6 TL olan kalemlerden en fazla kaç tane alabilir?",
+     "adim": [
+      "6x ≤ 50",
+      "x ≤ 8,33…",
+      "Tam sayı olmalı"
+     ],
+     "cevap": "En fazla 8 kalem"
+    }
+   ],
+   "test": [
+    {
+     "s": "4x − 9 = 15 denkleminin çözümü kaçtır?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "d": 2,
+     "c": "4x = 24."
+    },
+    {
+     "s": "{{x/3}} + 2 = 7 denkleminde x kaçtır?",
+     "o": [
+      "3",
+      "5",
+      "15",
+      "21"
+     ],
+     "d": 2,
+     "c": "{{x/3}} = 5."
+    },
+    {
+     "s": "x + 7 < 12 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "19"
+     ],
+     "d": 0,
+     "c": "x < 5."
+    },
+    {
+     "s": "x ≥ 3 eşitsizliği sayı doğrusunda 3'te içi dolu daire ile gösterilir.",
+     "dy": true,
+     "c": "3 de çözüme dahildir."
+    },
+    {
+     "s": "5(x − 2) = 3x + 4 denkleminin çözümü kaçtır?",
+     "d": [
+      "7"
+     ],
+     "c": "5x − 10 = 3x + 4 → 2x = 14.",
+     "num": true
+    },
+    {
+     "s": "Ardışık üç tam sayının toplamı 48 ise en küçüğü kaçtır?",
+     "d": [
+      "15"
+     ],
+     "c": "x + x + 1 + x + 2 = 48.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Sayı özellikleri, ispat ve algoritmalar",
+   "ciktilar": [
+    "MAT.7.2.3 Sayılar ve özelliklerini içeren ispatlara ilişkin muhakeme yapabilme",
+    "MAT.7.2.4 İşlem içeren süreçleri algoritma ifade yöntemleriyle yapılandırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Cebirle ispat",
+     "h": "<p>Çift sayı: <b>2n</b>, tek sayı: <b>2n + 1</b> (n tam sayı).</p><ul><li><b>İki çift sayının toplamı çifttir</b>: 2a + 2b = 2(a + b).</li><li><b>Ardışık iki tam sayının toplamı tektir</b>: n + (n + 1) = 2n + 1.</li><li><b>Ardışık üç tam sayının toplamı 3'ün katıdır</b>: n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1).</li></ul><p>Birkaç örnekle doğrulamak ispat değildir; cebirsel gösterim tüm sayılar için geçerlidir.</p>"
+    },
+    {
+     "b": "Algoritma ifade yöntemleri",
+     "h": "<p>Bir algoritma <b>adım adım yazı</b>, <b>akış şeması</b> ya da <b>sözde kod</b> ile ifade edilir.</p><p>Akış şemasında: oval → başla/bitir, paralelkenar → girdi/çıktı, dikdörtgen → işlem, eşkenar dörtgen → karar (evet/hayır).</p><p>Örnek: \"Sayıyı al; çiftse 2'ye böl, tekse 3 ile çarpıp 1 ekle; sonucu yaz.\" 6 → 3; 7 → 22.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "İki tek sayının toplamının çift olduğunu gösteriniz.",
+     "adim": [
+      "Tek sayılar: 2a + 1 ve 2b + 1",
+      "Toplam: 2a + 2b + 2",
+      "= 2(a + b + 1) → 2'nin katı"
+     ],
+     "cevap": "Toplam 2(a + b + 1) olduğundan çifttir."
+    },
+    {
+     "s": "Algoritma: x'i al → x > 10 ise x − 10 yaz, değilse 2x yaz. Girdi 4 ve 15 için çıktılar nelerdir?",
+     "adim": [
+      "4 > 10 değil → 2 · 4 = 8",
+      "15 > 10 → 15 − 10 = 5"
+     ],
+     "cevap": "8 ve 5"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi her zaman tek sayıdır? (n tam sayı)",
+     "o": [
+      "2n",
+      "2n + 1",
+      "n + 1",
+      "4n"
+     ],
+     "d": 1,
+     "c": "Tek sayı gösterimi."
+    },
+    {
+     "s": "Ardışık üç tam sayının toplamı her zaman hangi sayının katıdır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "d": 1,
+     "c": "3(n + 1)."
+    },
+    {
+     "s": "Birkaç örnekte doğru olan bir özellik bütün sayılar için ispatlanmış sayılır.",
+     "dy": false,
+     "c": "Örnekler ispat değildir."
+    },
+    {
+     "s": "Akış şemasında karar adımı hangi şekille gösterilir?",
+     "o": [
+      "Oval",
+      "Dikdörtgen",
+      "Eşkenar dörtgen",
+      "Paralelkenar"
+     ],
+     "d": 2,
+     "c": "Evet/hayır sorusu."
+    },
+    {
+     "s": "\"Sayıyı al; çiftse 2'ye böl, tekse 3 ile çarpıp 1 ekle\" algoritmasına 9 girilirse çıktı kaç olur?",
+     "d": [
+      "28"
+     ],
+     "c": "3 · 9 + 1.",
+     "num": true
+    },
+    {
+     "s": "Bir çift sayı ile bir tek sayının çarpımı 2 ile bölünür mü? (evet ise 1, hayır ise 0 yazınız)",
+     "d": [
+      "1"
+     ],
+     "c": "2a · (2b + 1) = 2 · a(2b + 1).",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir dikdörtgenin uzun kenarı kısa kenarının 2 katından 3 cm fazladır. Çevresi 54 cm ise kısa kenarı kaç cm'dir?",
+   "adim": [
+    "Kısa: x, uzun: 2x + 3",
+    "Çevre: 2(x + 2x + 3) = 54",
+    "6x + 6 = 54 → x = 8"
+   ],
+   "cevap": "8 cm"
+  },
+  {
+   "s": "Bir sinemada öğrenci bileti 80 TL'dir. 1000 TL'den fazla para harcamamak için en fazla kaç bilet alınabilir?",
+   "adim": [
+    "80x ≤ 1000",
+    "x ≤ 12,5"
+   ],
+   "cevap": "12 bilet"
+  }
+ ],
+ "test": [
+  {
+   "s": "(3x − 4) − (x − 6) işleminin sonucu hangisidir?",
+   "o": [
+    "2x − 10",
+    "2x + 2",
+    "4x − 10",
+    "2x − 2"
+   ],
+   "d": 1,
+   "c": "3x − 4 − x + 6."
+  },
+  {
+   "s": "2x + 3 = x − 5 denkleminin çözümü kaçtır?",
+   "o": [
+    "−8",
+    "−2",
+    "2",
+    "8"
+   ],
+   "d": 0,
+   "c": "x = −8."
+  },
+  {
+   "s": "3x − 2 ≥ 10 eşitsizliğinin çözümü hangisidir?",
+   "o": [
+    "x ≥ 4",
+    "x ≤ 4",
+    "x > 4",
+    "x ≥ 12"
+   ],
+   "d": 0,
+   "c": "3x ≥ 12."
+  },
+  {
+   "s": "Ali'nin yaşı x'tir. Babası Ali'den 26 yaş büyüktür ve yaşları toplamı 50'dir. Ali kaç yaşındadır?",
+   "o": [
+    "10",
+    "12",
+    "24",
+    "38"
+   ],
+   "d": 1,
+   "c": "2x + 26 = 50."
+  },
+  {
+   "s": "6(x + 2) = 6x + 2 eşitliği her x için doğrudur.",
+   "dy": false,
+   "c": "6(x + 2) = 6x + 12."
+  },
+  {
+   "s": "İki ardışık tam sayının toplamı her zaman tektir.",
+   "dy": true,
+   "c": "2n + 1."
+  },
+  {
+   "s": "Hangi ifade x = 3 için 0 değerini alır?",
+   "o": [
+    "x + 3",
+    "2x − 6",
+    "3x − 3",
+    "x − 6"
+   ],
+   "d": 1,
+   "c": "6 − 6 = 0."
+  },
+  {
+   "s": "{{2x/5}} = 8 denkleminde x kaçtır?",
+   "d": [
+    "20"
+   ],
+   "c": "2x = 40.",
+   "num": true
+  },
+  {
+   "s": "Bir kalem x TL'dir. 4 kalem ve 30 TL'lik bir defter toplam 110 TL tutuyorsa x kaçtır?",
+   "d": [
+    "20"
+   ],
+   "c": "4x + 30 = 110.",
+   "num": true
+  },
+  {
+   "s": "x − 4 < 3 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+   "d": [
+    "6"
+   ],
+   "c": "x < 7.",
+   "num": true
+  }
+ ]
+}

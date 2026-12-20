@@ -1,0 +1,303 @@
+{
+ "no": 10,
+ "ad": "Natural Forces",
+ "saat": 12,
+ "ciktilar": [
+  "E8.10.L1",
+  "E8.10.SI1",
+  "E8.10.SI2",
+  "E8.10.SP1",
+  "E8.10.SP2",
+  "E8.10.R1",
+  "E8.10.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Doğal afetler",
+   "ciktilar": [
+    "E8.10.R1 Doğal afetlerle ilgili metinlerde belirli bilgileri bulur"
+   ],
+   "anlatim": [
+    {
+     "b": "Afet kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>earthquake</td><td>deprem</td></tr><tr><td>flood</td><td>sel</td></tr><tr><td>landslide</td><td>heyelan</td></tr><tr><td>avalanche</td><td>çığ</td></tr><tr><td>tsunami</td><td>tsunami (dev dalga)</td></tr><tr><td>volcanic eruption</td><td>yanardağ patlaması</td></tr><tr><td>drought</td><td>kuraklık</td></tr><tr><td>forest fire / wildfire</td><td>orman yangını</td></tr><tr><td>hurricane / storm</td><td>kasırga / fırtına</td></tr><tr><td>global warming / climate change</td><td>küresel ısınma / iklim değişikliği</td></tr></table>"
+    },
+    {
+     "b": "Afetlerde ne yapmalı?",
+     "h": "<ul><li>During an earthquake: <b>Drop, cover and hold on.</b> (Çök, kapan, tutun.)</li><li>You <b>should</b> prepare an emergency kit.</li><li>You <b>shouldn't</b> use the elevator during an earthquake.</li><li>In a flood, you <b>should</b> go to a high place.</li><li>Emergency number in Türkiye: <b>112</b>.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Dağdan büyük miktarda karın aşağı kayması\" hangi afettir?",
+     "adim": [
+      "Kar + dağdan kayma",
+      "avalanche"
+     ],
+     "cevap": "avalanche (çığ)"
+    },
+    {
+     "s": "Deprem sırasında asansör kullanmalı mıyız? should/shouldn't ile cevaplayınız.",
+     "adim": [
+      "Elektrik kesilebilir, asansörde mahsur kalınabilir",
+      "Olumsuz tavsiye"
+     ],
+     "cevap": "No, you shouldn't use the elevator."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"A long period without rain\" is a ____.",
+     "o": [
+      "flood",
+      "drought",
+      "tsunami",
+      "storm"
+     ],
+     "d": 1,
+     "c": "Uzun süre yağmur yağmaması: drought (kuraklık)."
+    },
+    {
+     "s": "Which one happens when a volcano becomes active?",
+     "o": [
+      "eruption",
+      "avalanche",
+      "drought",
+      "landslide"
+     ],
+     "d": 0,
+     "c": "Yanardağ patlaması: eruption."
+    },
+    {
+     "s": "\"During an earthquake, you should ____.\"",
+     "o": [
+      "use the elevator",
+      "drop, cover and hold on",
+      "run on the stairs",
+      "stand near the windows"
+     ],
+     "d": 1,
+     "c": "Doğru davranış: çök, kapan, tutun."
+    },
+    {
+     "s": "\"tsunami\" genellikle denizin altındaki depremlerden sonra oluşan dev dalgadır.",
+     "dy": true,
+     "c": "Deniz tabanı depremleri tsunamiye yol açabilir."
+    },
+    {
+     "s": "\"Heavy rain caused a ____ in the city. The streets were under water.\"",
+     "o": [
+      "flood",
+      "drought",
+      "fire",
+      "avalanche"
+     ],
+     "d": 0,
+     "c": "Sokaklar su altında → sel: flood."
+    },
+    {
+     "s": "Türkiye'de acil durum numarası kaçtır? (rakamla yazınız)",
+     "d": [
+      "112"
+     ],
+     "c": "Acil çağrı merkezi: 112."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Tahmin ve sebep-sonuç: will, so, because, if",
+   "ciktilar": [
+    "E8.10.SP1 Doğal afetlerle ilgili tahminlerde bulunur",
+    "E8.10.SP2 Tahminlerini destekleyen sebep ve sonuçları ifade eder",
+    "E8.10.W1 Doğal afetlerin sebep ve sonuçları hakkında paragraf yazar"
+   ],
+   "anlatim": [
+    {
+     "b": "Gelecekle ilgili tahmin",
+     "h": "<p><b>will / won't</b> + V1, inanç ve tahmin ifadeleri ile:</p><ul><li>I <b>think</b> there <b>will</b> be more droughts in the future.</li><li><b>Probably</b>, sea levels <b>will</b> rise.</li><li>I <b>don't think</b> people <b>will</b> stop using cars.</li></ul>"
+    },
+    {
+     "b": "Sebep ve sonuç",
+     "h": "<table class='t'><tr><th>Bağlaç</th><th>Anlamı</th><th>Örnek</th></tr><tr><td>because</td><td>çünkü (sebep)</td><td>Floods happen because it rains heavily.</td></tr><tr><td>so</td><td>bu yüzden (sonuç)</td><td>It rained heavily, so there was a flood.</td></tr><tr><td>If …, … will …</td><td>eğer … ise … olacak</td><td>If we cut down trees, there will be more floods.</td></tr><tr><td>cause / result in</td><td>neden olmak / sonuçlanmak</td><td>Global warming causes droughts.</td></tr></table><p class='not'>Birinci tür koşul cümlesinde <b>if</b> tarafında geniş zaman, ana cümlede <b>will</b> kullanılır: <i>If the ice melts, sea levels <b>will</b> rise.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"It didn't rain for months. There was a drought.\" cümlelerini \"so\" ile birleştiriniz.",
+     "adim": [
+      "İlk cümle sebep, ikincisi sonuç",
+      "Sonuçtan önce \"so\""
+     ],
+     "cevap": "It didn't rain for months, so there was a drought."
+    },
+    {
+     "s": "\"If people ____ (plant) more trees, there ____ (be) fewer landslides.\" boşluklarını doldurunuz.",
+     "adim": [
+      "If tarafı geniş zaman: plant",
+      "Ana cümle will + V1: will be"
+     ],
+     "cevap": "plant / will be"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"If temperatures keep rising, the glaciers ____.\"",
+     "o": [
+      "melt",
+      "will melt",
+      "melted",
+      "melting"
+     ],
+     "d": 1,
+     "c": "Birinci tür koşul: will + V1."
+    },
+    {
+     "s": "\"There was a strong earthquake, ____ many buildings collapsed.\"",
+     "o": [
+      "because",
+      "so",
+      "if",
+      "but"
+     ],
+     "d": 1,
+     "c": "Sonuç bildirir: so."
+    },
+    {
+     "s": "\"Forest fires happen ____ people leave fires in the forest.\"",
+     "o": [
+      "so",
+      "because",
+      "if",
+      "and"
+     ],
+     "d": 1,
+     "c": "Sebep bildirir: because."
+    },
+    {
+     "s": "\"If it rains a lot, there will be floods.\" cümlesinde \"if\" tarafında will kullanılmıştır.",
+     "dy": false,
+     "c": "If tarafında geniş zaman (rains) vardır; will ana cümlededir."
+    },
+    {
+     "s": "\"I think there ____ more hurricanes in the future.\"",
+     "o": [
+      "will be",
+      "is",
+      "were",
+      "are being"
+     ],
+     "d": 0,
+     "c": "Tahmin: will be."
+    },
+    {
+     "s": "\"Global warming ____ droughts.\" (neden olmak, geniş zaman) Boşluğa tek kelime yazınız.",
+     "d": [
+      "causes"
+     ],
+     "c": "Tekil özne: causes."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Read: \"Every year forests become smaller. Without trees, the soil cannot hold water, so floods and landslides happen.\" Sel ve heyelanın sebebi nedir?",
+   "adim": [
+    "\"so\" sonuçtan öncedir: floods and landslides",
+    "Sebep: ağaçların olmaması, toprağın suyu tutamaması"
+   ],
+   "cevap": "Ağaçlar azaldığı için toprak suyu tutamaz."
+  },
+  {
+   "s": "Write one prediction about climate change using \"I think … will …\".",
+   "adim": [
+    "I think ile başla",
+    "Gelecek: will + V1",
+    "Konu: deniz seviyesi, kuraklık vb."
+   ],
+   "cevap": "I think sea levels will rise in the future."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"A ____ is a strong wind with heavy rain.\"",
+   "o": [
+    "hurricane",
+    "drought",
+    "landslide",
+    "earthquake"
+   ],
+   "d": 0,
+   "c": "Kasırga: hurricane."
+  },
+  {
+   "s": "\"If we don't save water, we ____ face droughts.\"",
+   "o": [
+    "will",
+    "are",
+    "did",
+    "do"
+   ],
+   "d": 0,
+   "c": "If …, … will …"
+  },
+  {
+   "s": "\"The snow slid down the mountain. It was an ____.\"",
+   "o": [
+    "avalanche",
+    "eruption",
+    "flood",
+    "earthquake"
+   ],
+   "d": 0,
+   "c": "Kar kayması: avalanche."
+  },
+  {
+   "s": "\"It rained for three days, ____ the river overflowed.\"",
+   "o": [
+    "so",
+    "because",
+    "if",
+    "although"
+   ],
+   "d": 0,
+   "c": "Sonuç: so."
+  },
+  {
+   "s": "\"drought\" ile \"flood\" zıt anlamlı durumlardır (su azlığı / su fazlalığı).",
+   "dy": true,
+   "c": "Kuraklık suyun azlığı, sel fazlalığıdır."
+  },
+  {
+   "s": "Which one is a safety tip for floods?",
+   "o": [
+    "Go to a high place.",
+    "Swim in the flood water.",
+    "Stay in the basement.",
+    "Drive through deep water."
+   ],
+   "d": 0,
+   "c": "Sel sırasında yüksek bir yere çıkılır."
+  },
+  {
+   "s": "\"I don't think people ____ stop using fossil fuels soon.\"",
+   "o": [
+    "will",
+    "are",
+    "did",
+    "were"
+   ],
+   "d": 0,
+   "c": "Tahmin: will + V1."
+  },
+  {
+   "s": "\"deprem\" anlamına gelen İngilizce kelimeyi yazınız.",
+   "d": [
+    "earthquake"
+   ],
+   "c": "earthquake = deprem."
+  }
+ ]
+}

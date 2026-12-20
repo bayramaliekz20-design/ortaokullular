@@ -1,0 +1,304 @@
+{
+ "no": 7,
+ "ad": "Sürdürülebilir Yaşam ve Enerji",
+ "saat": 12,
+ "ciktilar": [
+  "FB.7.7.1",
+  "FB.7.7.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Besin zinciri ve enerji akışı",
+   "ciktilar": [
+    "FB.7.7.1 Besin zincirindeki canlılar arasındaki ilişkileri yapılandırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Besin zinciri",
+     "h": "<p>Canlılar arasındaki beslenme ilişkisine <b>besin zinciri</b> denir. Zincir her zaman bir <b>üreticiyle</b> başlar.</p><p style='text-align:center'>Ot → Çekirge → Kurbağa → Yılan → Kartal</p><table class='t'><tr><th>Grup</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Üretici</td><td>Fotosentezle kendi besinini üretir</td><td>Bitkiler, algler</td></tr><tr><td>Tüketici</td><td>Besinini dışarıdan hazır alır (otçul, etçil, hepçil)</td><td>Tavşan, kurt, ayı</td></tr><tr><td>Ayrıştırıcı</td><td>Ölü canlıları ve atıkları parçalayarak madde döngüsünü sağlar</td><td>Bakteri, mantar</td></tr></table>"
+    },
+    {
+     "b": "Enerji akışı",
+     "h": "<p>Enerji besin zincirinde <b>üreticiden tüketicilere</b> doğru aktarılır; her basamakta enerjinin büyük kısmı canlının yaşamsal faaliyetlerinde kullanılır ve ısı olarak kaybolur. Bu nedenle <b>üst basamaklara çıktıkça aktarılan enerji azalır</b>, canlı sayısı genellikle azalır (besin piramidi).</p><p>Bir halkanın yok olması bütün zinciri etkiler. Birbirine bağlı besin zincirleri <b>besin ağını</b> oluşturur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ot → fare → yılan → kartal zincirinde fareler azalırsa ne olur?",
+     "adim": [
+      "Yılanlar besin bulamaz, azalır",
+      "Otlar daha az yenir, artar",
+      "Kartallar da etkilenir"
+     ],
+     "cevap": "Yılanlar ve kartallar azalır, otlar artar."
+    },
+    {
+     "s": "Besin piramidinde neden en altta üreticiler en kalabalıktır?",
+     "adim": [
+      "Enerjinin kaynağı üreticilerdir",
+      "Her basamakta enerji azalır",
+      "Üst basamakları beslemek için çok sayıda üretici gerekir"
+     ],
+     "cevap": "Enerji üst basamaklara giderken azaldığı için."
+    }
+   ],
+   "test": [
+    {
+     "s": "Besin zinciri her zaman hangisiyle başlar?",
+     "o": [
+      "Etçil",
+      "Üretici",
+      "Ayrıştırıcı",
+      "Hepçil"
+     ],
+     "d": 1,
+     "c": "Enerji üreticilerle zincire girer."
+    },
+    {
+     "s": "Ölü canlıları parçalayan canlılar hangi gruptadır?",
+     "o": [
+      "Üretici",
+      "Otçul",
+      "Ayrıştırıcı",
+      "Etçil"
+     ],
+     "d": 2,
+     "c": "Bakteri ve mantarlar."
+    },
+    {
+     "s": "Besin zincirinde üst basamaklara doğru aktarılan enerji artar.",
+     "dy": false,
+     "c": "Azalır."
+    },
+    {
+     "s": "Besin zincirleri birleşerek besin ağını oluşturur.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Hangisi hepçildir?",
+     "o": [
+      "Tavşan",
+      "Aslan",
+      "Ayı",
+      "İnek"
+     ],
+     "d": 2,
+     "c": "Hem bitki hem hayvan yer."
+    },
+    {
+     "s": "Fotosentezle kendi besinini üreten canlılara ne denir?",
+     "d": [
+      "üretici",
+      "uretici",
+      "üreticiler"
+     ],
+     "c": "Üretici."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kaynakların tasarruflu kullanımı",
+   "ciktilar": [
+    "FB.7.7.2 Kaynakların tasarruflu kullanımının önemini sorgulayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kaynaklar",
+     "h": "<table class='t'><tr><th>Kaynak</th><th>Tür</th><th>Örnek</th></tr><tr><td>Yenilenebilir</td><td>Kısa sürede yenilenir, tükenmez</td><td>Güneş, rüzgâr, su, jeotermal, biyokütle</td></tr><tr><td>Yenilenemez</td><td>Oluşumu milyonlarca yıl sürer, tükenebilir</td><td>Kömür, petrol, doğal gaz</td></tr></table>"
+    },
+    {
+     "b": "Tasarruf",
+     "h": "<ul><li><b>Su</b>: Dişlerimizi fırçalarken musluğu kapatmak, damlatan muslukları onarmak, damla sulama.</li><li><b>Elektrik</b>: LED ampul, A+++ enerji sınıfı cihazlar, boş odada ışığı kapatmak, cihazları bekleme modunda bırakmamak.</li><li><b>Yakıt</b>: Toplu taşıma, ısı yalıtımı.</li><li><b>Besin</b>: İhtiyaç kadar almak, israf etmemek.</li></ul><p><b>Karbon ayak izi</b>: Bir kişinin faaliyetleriyle atmosfere saldığı sera gazı miktarıdır; tasarruf karbon ayak izini azaltır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Diş fırçalarken musluğu açık bırakan biri günde 2 kez, her seferinde 2 dakika boşa su akıtıyor. Musluk dakikada 6 L su akıtıyorsa günde kaç L su israf edilir?",
+     "adim": [
+      "Bir fırçalamada: 2 × 6 = 12 L",
+      "Günde 2 kez: 12 × 2"
+     ],
+     "cevap": "24 L"
+    },
+    {
+     "s": "Rüzgâr ve kömürü yenilenebilirlik açısından karşılaştırınız.",
+     "adim": [
+      "Rüzgâr sürekli oluşur → yenilenebilir",
+      "Kömür milyonlarca yılda oluşur → yenilenemez"
+     ],
+     "cevap": "Rüzgâr yenilenebilir, kömür yenilenemez."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi yenilenemez enerji kaynağıdır?",
+     "o": [
+      "Güneş",
+      "Rüzgâr",
+      "Petrol",
+      "Jeotermal"
+     ],
+     "d": 2,
+     "c": "Fosil yakıt."
+    },
+    {
+     "s": "Hangisi su tasarrufu sağlar?",
+     "o": [
+      "Damla sulama",
+      "Bahçeyi hortumla öğlen sulamak",
+      "Musluğu açık bırakmak",
+      "Bulaşığı akan suda yıkamak"
+     ],
+     "d": 0,
+     "c": "Az su kullanır."
+    },
+    {
+     "s": "Enerji verimliliği yüksek cihazlar daha az elektrik harcar.",
+     "dy": true,
+     "c": "A+++ sınıfı."
+    },
+    {
+     "s": "Fosil yakıtlar kısa sürede yeniden oluşur.",
+     "dy": false,
+     "c": "Milyonlarca yıl sürer."
+    },
+    {
+     "s": "Karbon ayak izini azaltmak için hangisi yapılabilir?",
+     "o": [
+      "Kısa mesafede araba kullanmak",
+      "Bisiklet kullanmak",
+      "Işıkları açık bırakmak",
+      "Gereğinden fazla alışveriş"
+     ],
+     "d": 1,
+     "c": "Yakıt kullanılmaz."
+    },
+    {
+     "s": "Günde 3 dakika boşa akan ve dakikada 5 L su akıtan musluk 1 haftada kaç L su israf eder?",
+     "d": [
+      "105"
+     ],
+     "c": "3 × 5 × 7.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir göldeki besin zinciri: algler → küçük balıklar → büyük balıklar → balıkçıl. Göle karışan zehirli bir madde en çok hangi canlıda birikir?",
+   "adim": [
+    "Zehir besinle bir üst basamağa aktarılır",
+    "Her basamakta birikerek artar",
+    "En üst basamak en çok etkilenir"
+   ],
+   "cevap": "Balıkçılda (en üst tüketici)."
+  },
+  {
+   "s": "Okulunuzda enerji tasarrufu için üç öneri yazınız.",
+   "adim": [
+    "Boş sınıflarda ışıkları kapatmak",
+    "Gün ışığından yararlanmak",
+    "Bilgisayar ve projeksiyonları kapatmak"
+   ],
+   "cevap": "Işıkları kapatmak, gün ışığından yararlanmak, cihazları kapatmak."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi besin zincirinde doğru bir sıralamadır?",
+   "o": [
+    "Kartal → yılan → fare → ot",
+    "Ot → fare → yılan → kartal",
+    "Fare → ot → kartal → yılan",
+    "Yılan → ot → fare → kartal"
+   ],
+   "d": 1,
+   "c": "Üreticiden başlar."
+  },
+  {
+   "s": "Hangisi ayrıştırıcıdır?",
+   "o": [
+    "Mantar",
+    "Kurt",
+    "Buğday",
+    "Koyun"
+   ],
+   "d": 0,
+   "c": "Ölü maddeleri parçalar."
+  },
+  {
+   "s": "Hangisi yenilenebilir enerji kaynağıdır?",
+   "o": [
+    "Doğal gaz",
+    "Kömür",
+    "Güneş",
+    "Petrol"
+   ],
+   "d": 2,
+   "c": "Tükenmez."
+  },
+  {
+   "s": "Besin zincirinde enerjinin bir kısmı her basamakta nasıl kaybolur?",
+   "o": [
+    "Isı olarak",
+    "Işık olarak",
+    "Ses olarak",
+    "Kaybolmaz"
+   ],
+   "d": 0,
+   "c": "Yaşamsal faaliyetlerde ısıya dönüşür."
+  },
+  {
+   "s": "Ayrıştırıcılar madde döngüsünde önemli rol oynar.",
+   "dy": true,
+   "c": "Maddeleri toprağa geri kazandırır."
+  },
+  {
+   "s": "Bir besin zincirinden bir canlının yok olması diğer canlıları etkilemez.",
+   "dy": false,
+   "c": "Zincirin tamamı etkilenir."
+  },
+  {
+   "s": "Hangisi elektrik tasarrufu sağlamaz?",
+   "o": [
+    "LED ampul kullanmak",
+    "Cihazları bekleme modunda bırakmak",
+    "Gün ışığından yararlanmak",
+    "A+++ cihaz kullanmak"
+   ],
+   "d": 1,
+   "c": "Bekleme modu enerji harcar."
+  },
+  {
+   "s": "Ot → çekirge → kurbağa zincirinde kurbağa hangi tüketicidir?",
+   "o": [
+    "Birincil",
+    "İkincil",
+    "Üçüncül",
+    "Üretici"
+   ],
+   "d": 1,
+   "c": "Çekirgeyi yer."
+  },
+  {
+   "s": "Birbirine bağlı besin zincirlerinin oluşturduğu yapıya ne ad verilir?",
+   "d": [
+    "besin ağı",
+    "besin agi"
+   ],
+   "c": "Besin ağı."
+  },
+  {
+   "s": "Bir kişinin faaliyetleriyle atmosfere saldığı sera gazı miktarına ne denir?",
+   "d": [
+    "karbon ayak izi",
+    "karbon ayakizi"
+   ],
+   "c": "Karbon ayak izi."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "no": 2,
+ "ad": "Kuvvetin Etkisinde Hareket",
+ "saat": 14,
+ "ciktilar": [
+  "FB.6.2.1",
+  "FB.6.2.2",
+  "FB.6.2.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Bileşke kuvvet ve dengelenmiş kuvvetler",
+   "ciktilar": [
+    "FB.6.2.1 Aynı doğrultudaki kuvvetlerin bileşkesini yapılandırabilme",
+    "FB.6.2.2 Dengelenmiş ve dengelenmemiş kuvvetlerin etkisindeki cismin hareketine yönelik deney yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Bileşke kuvvet",
+     "h": "<p>Bir cisme etki eden kuvvetlerin yaptığı etkiyi tek başına yapabilen kuvvete <b>bileşke kuvvet</b> denir. Kuvvet ok (vektör) ile gösterilir: okun uzunluğu büyüklüğü, ucu yönü gösterir.</p><table class='t'><tr><th>Durum</th><th>Bileşke</th><th>Örnek</th></tr><tr><td>Aynı yönlü kuvvetler</td><td>Büyüklükler toplanır; yön aynı</td><td>10 N + 15 N → 25 N</td></tr><tr><td>Zıt yönlü kuvvetler</td><td>Büyükten küçük çıkarılır; yön büyüğün yönü</td><td>20 N sağa, 8 N sola → 12 N sağa</td></tr></table>"
+    },
+    {
+     "b": "Dengelenmiş kuvvetler",
+     "h": "<table class='t'><tr><th></th><th>Dengelenmiş</th><th>Dengelenmemiş</th></tr><tr><td>Bileşke</td><td>Sıfır</td><td>Sıfırdan farklı</td></tr><tr><td>Duran cisim</td><td>Durmaya devam eder</td><td>Harekete geçer</td></tr><tr><td>Hareketli cisim</td><td>Sabit süratle doğrusal hareketine devam eder</td><td>Sürati veya yönü değişir</td></tr></table><p>Halat çekmede iki takım eşit kuvvet uygularsa halat hareket etmez (dengelenmiş); bir takımın kuvveti büyükse halat o tarafa gider.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir kutuya sağa doğru 30 N ve 20 N, sola doğru 15 N kuvvet uygulanıyor. Bileşke kuvvet nedir?",
+     "adim": [
+      "Sağa doğru toplam: 30 + 20 = 50 N",
+      "Sola: 15 N",
+      "50 − 15 = 35 N, yön sağa"
+     ],
+     "cevap": "35 N, sağa"
+    },
+    {
+     "s": "Masada duran bir kitaba etki eden kuvvetler dengelenmiş midir?",
+     "adim": [
+      "Kitap duruyor ve durmaya devam ediyor",
+      "Yer çekimi ile masanın tepkisi eşit ve zıt"
+     ],
+     "cevap": "Evet, dengelenmiştir (bileşke sıfır)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Aynı yönlü 12 N ve 18 N'luk kuvvetlerin bileşkesi kaç N'dur?",
+     "o": [
+      "6",
+      "18",
+      "30",
+      "216"
+     ],
+     "d": 2,
+     "c": "Toplanır."
+    },
+    {
+     "s": "Zıt yönlü 25 N ve 10 N'luk kuvvetlerin bileşkesi kaç N'dur?",
+     "o": [
+      "10",
+      "15",
+      "25",
+      "35"
+     ],
+     "d": 1,
+     "c": "25 − 10."
+    },
+    {
+     "s": "Dengelenmiş kuvvetlerin etkisindeki duran bir cisim harekete geçer.",
+     "dy": false,
+     "c": "Durmaya devam eder."
+    },
+    {
+     "s": "Bileşke kuvvet sıfır olduğunda kuvvetler dengelenmiştir.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Halat çekme oyununda A takımı 300 N, B takımı 260 N kuvvet uyguluyor. Halat hangi yöne hareket eder?",
+     "o": [
+      "A tarafına",
+      "B tarafına",
+      "Hareket etmez",
+      "Yukarı"
+     ],
+     "d": 0,
+     "c": "Bileşke 40 N, A yönünde."
+    },
+    {
+     "s": "Bir cisme sağa 50 N, sola 50 N kuvvet uygulanıyor. Bileşke kaç N'dur?",
+     "d": [
+      "0"
+     ],
+     "c": "Dengelenmiş kuvvetler.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Sürat ve hız",
+   "ciktilar": [
+    "FB.6.2.3 Sürat ve hız kavramlarını karşılaştırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Sürat",
+     "h": "<p>Birim zamanda alınan yola <b>sürat</b> denir:</p><p style='text-align:center'><b>Sürat = alınan yol ÷ geçen süre</b></p><p>Birimi: m/s veya km/sa. 120 km'yi 2 saatte giden aracın sürati 60 km/sa'tir.</p>"
+    },
+    {
+     "b": "Hız",
+     "h": "<p><b>Hız</b>, süratin <b>yön</b> belirtilmiş hâlidir: \"60 km/sa doğuya\". Sürat yalnızca büyüklük bildirir; hız büyüklük ve yön bildirir.</p><table class='t'><tr><th></th><th>Sürat</th><th>Hız</th></tr><tr><td>Büyüklük</td><td>Var</td><td>Var</td></tr><tr><td>Yön</td><td>Yok</td><td>Var</td></tr><tr><td>Örnek</td><td>20 m/s</td><td>20 m/s kuzeye</td></tr></table>"
+    },
+    {
+     "b": "Grafikler",
+     "h": "<p><b>Sabit süratli</b> hareket eden bir cisim eşit sürelerde eşit yollar alır. Yol-zaman grafiği başlangıçtan geçen eğik bir doğrudur; sürat-zaman grafiği yatay bir doğrudur.</p><table class='t'><tr><th>Zaman (s)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>Yol (m)</td><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td></tr></table><p>Bu tablodaki cismin sürati 5 m/s'dir ve sabittir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir koşucu 400 m'lik pisti 80 saniyede koşuyor. Sürati kaç m/s'dir?",
+     "adim": [
+      "Sürat = yol ÷ süre",
+      "400 ÷ 80"
+     ],
+     "cevap": "5 m/s"
+    },
+    {
+     "s": "Sürati 90 km/sa olan bir otobüs 3 saatte kaç km yol alır?",
+     "adim": [
+      "Yol = sürat × süre",
+      "90 × 3"
+     ],
+     "cevap": "270 km"
+    }
+   ],
+   "test": [
+    {
+     "s": "Sürat birimi hangisi olabilir?",
+     "o": [
+      "N",
+      "km/sa",
+      "kg",
+      "°C"
+     ],
+     "d": 1,
+     "c": "Yol/zaman."
+    },
+    {
+     "s": "Hangisi bir hız bildirir?",
+     "o": [
+      "50 km/sa",
+      "50 km/sa batıya",
+      "50 km",
+      "50 dakika"
+     ],
+     "d": 1,
+     "c": "Yön içerir."
+    },
+    {
+     "s": "150 m yolu 30 s'de alan bisikletlinin sürati kaç m/s'dir?",
+     "o": [
+      "3",
+      "5",
+      "15",
+      "4500"
+     ],
+     "d": 1,
+     "c": "150 ÷ 30."
+    },
+    {
+     "s": "Sabit süratle hareket eden cisim eşit zamanlarda eşit yollar alır.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Sürat ve hız tamamen aynı kavramlardır.",
+     "dy": false,
+     "c": "Hız yön de içerir."
+    },
+    {
+     "s": "Sürati 60 km/sa olan araç 240 km'yi kaç saatte alır?",
+     "d": [
+      "4"
+     ],
+     "c": "240 ÷ 60.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "İki araçtan A, 2 saatte 160 km; B, 3 saatte 210 km yol alıyor. Hangisi daha süratlidir?",
+   "adim": [
+    "A: 160 ÷ 2 = 80 km/sa",
+    "B: 210 ÷ 3 = 70 km/sa"
+   ],
+   "cevap": "A daha süratlidir (80 km/sa)."
+  },
+  {
+   "s": "Bir kayıkçı akıntıya karşı 40 N kuvvetle kürek çekiyor, akıntı kayığa 40 N kuvvet uyguluyor. Kayık hareket eder mi?",
+   "adim": [
+    "Kuvvetler eşit ve zıt yönlü",
+    "Bileşke sıfır → dengelenmiş",
+    "Duran kayık durmaya devam eder"
+   ],
+   "cevap": "Hayır; kıyıya göre yerinde kalır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Bir cisme kuzeye 40 N, güneye 25 N kuvvet uygulanıyor. Bileşke nedir?",
+   "o": [
+    "15 N kuzeye",
+    "15 N güneye",
+    "65 N kuzeye",
+    "0 N"
+   ],
+   "d": 0,
+   "c": "40 − 25, büyüğün yönünde."
+  },
+  {
+   "s": "Sabit süratli hareket eden bir cismin sürat-zaman grafiği nasıldır?",
+   "o": [
+    "Yatay doğru",
+    "Dikey doğru",
+    "Eğri",
+    "Nokta"
+   ],
+   "d": 0,
+   "c": "Sürat değişmez."
+  },
+  {
+   "s": "Hangisinde kuvvetler dengelenmemiştir?",
+   "o": [
+    "Masada duran vazo",
+    "Sabit süratle düz yolda giden araç",
+    "Frene basılınca yavaşlayan bisiklet",
+    "Tavanda asılı lamba"
+   ],
+   "d": 2,
+   "c": "Sürat değişiyor."
+  },
+  {
+   "s": "Sürati 4 m/s olan yürüyüşçü 1 dakikada kaç m yol alır?",
+   "o": [
+    "4",
+    "60",
+    "240",
+    "400"
+   ],
+   "d": 2,
+   "c": "4 × 60."
+  },
+  {
+   "s": "Bileşke kuvvet zıt yönlü kuvvetlerde büyük kuvvetin yönündedir.",
+   "dy": true,
+   "c": "Büyük olan baskın gelir."
+  },
+  {
+   "s": "Hız bildirirken yön belirtmeye gerek yoktur.",
+   "dy": false,
+   "c": "Hız yönlü bir büyüklüktür."
+  },
+  {
+   "s": "Aynı yönde iki kişi bir dolabı 120 N ve 80 N ile itiyor. Bileşke kaç N'dur?",
+   "o": [
+    "40",
+    "80",
+    "120",
+    "200"
+   ],
+   "d": 3,
+   "c": "120 + 80."
+  },
+  {
+   "s": "Yol-zaman tablosunda her saniye 3 m yol alan cismin 7 saniyede aldığı yol kaç m'dir?",
+   "o": [
+    "10",
+    "21",
+    "30",
+    "73"
+   ],
+   "d": 1,
+   "c": "3 × 7."
+  },
+  {
+   "s": "100 m'yi 20 saniyede koşan öğrencinin sürati kaç m/s'dir?",
+   "d": [
+    "5"
+   ],
+   "c": "100 ÷ 20.",
+   "num": true
+  },
+  {
+   "s": "Birim zamanda alınan yola ne ad verilir?",
+   "d": [
+    "sürat",
+    "surat"
+   ],
+   "c": "Sürat."
+  }
+ ]
+}

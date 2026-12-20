@@ -1,0 +1,501 @@
+{
+ "no": 1,
+ "ad": "Sayılar ve Nicelikler (1)",
+ "saat": 28,
+ "ciktilar": [
+  "MAT.6.1.1",
+  "MAT.6.1.2",
+  "MAT.6.1.3",
+  "MAT.6.1.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Çarpanlar ve katlar",
+   "ciktilar": [
+    "MAT.6.1.1 Bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Çarpan (bölen)",
+     "h": "<p>Bir doğal sayıyı <b>kalansız bölen</b> doğal sayılara o sayının <b>çarpanları</b> (bölenleri) denir.</p><p>12 = 1 × 12 = 2 × 6 = 3 × 4 → 12'nin çarpanları: <b>1, 2, 3, 4, 6, 12</b></p><p>Çarpanları bulurken sayıyı iki doğal sayının çarpımı olarak yazarız; çarpanlar <b>çiftler</b> hâlinde bulunur. 1 her sayının çarpanıdır; her sayı kendisinin de çarpanıdır.</p>"
+    },
+    {
+     "b": "Kat",
+     "h": "<p>Bir doğal sayının doğal sayılarla çarpımına o sayının <b>katları</b> denir.</p><p>4'ün katları: 0, 4, 8, 12, 16, 20, …</p><p>Bir sayının katları <b>sonsuz</b> tanedir, çarpanları ise sınırlı sayıdadır. \"12, 4'ün katıdır\" ile \"4, 12'nin çarpanıdır\" aynı anlama gelir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "36'nın çarpanlarını bulunuz.",
+     "adim": [
+      "36 = 1 × 36",
+      "36 = 2 × 18",
+      "36 = 3 × 12",
+      "36 = 4 × 9",
+      "36 = 6 × 6",
+      "Çarpanları sıralayalım"
+     ],
+     "cevap": "1, 2, 3, 4, 6, 9, 12, 18, 36 (9 tane)"
+    },
+    {
+     "s": "Bir öğretmen 24 öğrenciyi eşit sayıda öğrenciden oluşan gruplara ayıracaktır. Her grupta en az 2, en fazla 12 öğrenci olacaksa kaç farklı şekilde gruplayabilir?",
+     "adim": [
+      "24'ün çarpanları: 1, 2, 3, 4, 6, 8, 12, 24",
+      "2 ile 12 arasındakiler: 2, 3, 4, 6, 8, 12",
+      "6 farklı grup büyüklüğü"
+     ],
+     "cevap": "6 farklı şekilde"
+    }
+   ],
+   "test": [
+    {
+     "s": "18'in çarpanları kaç tanedir?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "d": 2,
+     "c": "1, 2, 3, 6, 9, 18 → 6 tane."
+    },
+    {
+     "s": "Hangisi 7'nin katı <b>değildir</b>?",
+     "o": [
+      "21",
+      "35",
+      "48",
+      "63"
+     ],
+     "d": 2,
+     "c": "48 ÷ 7 kalanlı bölünür."
+    },
+    {
+     "s": "Bir doğal sayının katları sonsuz tanedir.",
+     "dy": true,
+     "c": "Sayıyı istediğimiz kadar büyük doğal sayılarla çarpabiliriz."
+    },
+    {
+     "s": "Hangisi hem 3'ün hem de 4'ün katıdır?",
+     "o": [
+      "16",
+      "18",
+      "24",
+      "30"
+     ],
+     "d": 2,
+     "c": "24 = 3 × 8 = 4 × 6."
+    },
+    {
+     "s": "40'tan küçük, 6'nın katı olan en büyük doğal sayı kaçtır?",
+     "d": [
+      "36"
+     ],
+     "c": "6 × 6 = 36; 6 × 7 = 42 > 40.",
+     "num": true
+    },
+    {
+     "s": "Çarpanları 1, 2, 4, 5, 10 ve 20 olan sayı kaçtır?",
+     "d": [
+      "20"
+     ],
+     "c": "En büyük çarpan sayının kendisidir: 20.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Bölünebilme kuralları",
+   "ciktilar": [
+    "MAT.6.1.2 2, 3, 4, 5, 6, 9 ve 10 ile tam bölünebilme kriterlerine ilişkin çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kurallar",
+     "h": "<table class='t'><tr><th>Bölen</th><th>Kural</th><th>Örnek</th></tr><tr><td>2</td><td>Birler basamağı çift (0, 2, 4, 6, 8)</td><td>358</td></tr><tr><td>3</td><td>Rakamları toplamı 3'ün katı</td><td>471 → 4+7+1 = 12</td></tr><tr><td>4</td><td>Son iki basamağın oluşturduğu sayı 4'ün katı (veya 00)</td><td>1316 → 16</td></tr><tr><td>5</td><td>Birler basamağı 0 veya 5</td><td>845</td></tr><tr><td>6</td><td>Hem 2 hem 3 ile bölünür</td><td>252</td></tr><tr><td>9</td><td>Rakamları toplamı 9'un katı</td><td>738 → 18</td></tr><tr><td>10</td><td>Birler basamağı 0</td><td>590</td></tr></table>"
+    },
+    {
+     "b": "Kalanı bulma",
+     "h": "<ul><li>3 ve 9 ile bölümden kalan: rakamlar toplamının 3'e (9'a) bölümünden kalana eşittir. 725 → 7+2+5 = 14 → 14'ün 9'a bölümünden kalan 5.</li><li>5 ile bölümden kalan: birler basamağının 5'e bölümünden kalan. 238 → 8 → kalan 3.</li><li>10 ile bölümden kalan: birler basamağıdır.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Üç basamaklı 52A sayısı 3 ile tam bölünüyorsa A yerine gelebilecek rakamlar nelerdir?",
+     "adim": [
+      "Rakamlar toplamı: 5 + 2 + A = 7 + A",
+      "7 + A, 3'ün katı olmalı: 9, 12, 15",
+      "A = 2, 5, 8"
+     ],
+     "cevap": "2, 5, 8"
+    },
+    {
+     "s": "4716 sayısı 6 ile tam bölünür mü?",
+     "adim": [
+      "Birler basamağı 6 → çift → 2 ile bölünür",
+      "Rakamlar toplamı 4+7+1+6 = 18 → 3 ile bölünür",
+      "Hem 2 hem 3 ile bölündüğü için 6 ile bölünür"
+     ],
+     "cevap": "Evet"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi 9 ile tam bölünür?",
+     "o": [
+      "423",
+      "515",
+      "738",
+      "904"
+     ],
+     "d": 2,
+     "c": "7+3+8 = 18, 9'un katı."
+    },
+    {
+     "s": "Hangisi 4 ile tam bölünür?",
+     "o": [
+      "1214",
+      "2318",
+      "3524",
+      "4142"
+     ],
+     "d": 2,
+     "c": "Son iki basamak 24, 4'ün katı."
+    },
+    {
+     "s": "Hangisi hem 2 hem 5 ile tam bölünür?",
+     "o": [
+      "125",
+      "232",
+      "450",
+      "515"
+     ],
+     "d": 2,
+     "c": "Birler basamağı 0 olan sayı 10 ile, dolayısıyla 2 ve 5 ile bölünür."
+    },
+    {
+     "s": "3 ile tam bölünen her sayı 9 ile de tam bölünür.",
+     "dy": false,
+     "c": "Örnek: 12, 3 ile bölünür ama 9 ile bölünmez."
+    },
+    {
+     "s": "847 sayısının 5 ile bölümünden kalan kaçtır?",
+     "d": [
+      "2"
+     ],
+     "c": "Birler basamağı 7; 7'nin 5'e bölümünden kalan 2.",
+     "num": true
+    },
+    {
+     "s": "3A4 sayısı 9 ile tam bölünüyorsa A kaçtır?",
+     "d": [
+      "2"
+     ],
+     "c": "3 + A + 4 = 9 → A = 2.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Asal sayılar ve asal çarpanlar",
+   "ciktilar": [
+    "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Asal sayı",
+     "h": "<p>1 ve kendisinden başka çarpanı olmayan, 1'den büyük doğal sayılara <b>asal sayı</b> denir.</p><p>100'den küçük asal sayılar: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97</p><ul><li><b>1 asal değildir</b> (tek çarpanı vardır).</li><li><b>2</b> tek çift asal sayıdır.</li><li>Asal olmayan, 1'den büyük sayılara <b>bileşik sayı</b> denir.</li></ul><p>Bir sayının asal olup olmadığını anlamak için o sayıyı karekökünden küçük asal sayılara böleriz: 91 → 7 ile bölünür (91 = 7 × 13) → asal değil.</p>"
+    },
+    {
+     "b": "Asal çarpanlara ayırma",
+     "h": "<p>Bir sayı, asal çarpanlarının çarpımı biçiminde <b>tek bir şekilde</b> yazılır. <b>Bölen listesi</b> ya da <b>çarpan ağacı</b> kullanılır:</p><table class='t'><tr><th>60</th><th>Bölen</th></tr><tr><td>60</td><td>2</td></tr><tr><td>30</td><td>2</td></tr><tr><td>15</td><td>3</td></tr><tr><td>5</td><td>5</td></tr><tr><td>1</td><td></td></tr></table><p>60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. Asal çarpanları: <b>2, 3, 5</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "84 sayısını asal çarpanlarına ayırınız.",
+     "adim": [
+      "84 ÷ 2 = 42",
+      "42 ÷ 2 = 21",
+      "21 ÷ 3 = 7",
+      "7 ÷ 7 = 1"
+     ],
+     "cevap": "84 = 2² × 3 × 7; asal çarpanları 2, 3, 7"
+    },
+    {
+     "s": "51 asal sayı mıdır?",
+     "adim": [
+      "Rakamlar toplamı 5 + 1 = 6 → 3 ile bölünür",
+      "51 = 3 × 17"
+     ],
+     "cevap": "Hayır, 51 = 3 × 17"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi asal sayıdır?",
+     "o": [
+      "21",
+      "27",
+      "29",
+      "33"
+     ],
+     "d": 2,
+     "c": "29'un 1 ve kendisinden başka böleni yoktur."
+    },
+    {
+     "s": "72 sayısının asal çarpanları hangileridir?",
+     "o": [
+      "2 ve 3",
+      "2, 3 ve 6",
+      "2 ve 9",
+      "3 ve 8"
+     ],
+     "d": 0,
+     "c": "72 = 2³ × 3²."
+    },
+    {
+     "s": "1 bir asal sayıdır.",
+     "dy": false,
+     "c": "1'in yalnızca bir böleni vardır; asal değildir."
+    },
+    {
+     "s": "2 × 3² × 5 çarpımının sonucu kaçtır?",
+     "o": [
+      "30",
+      "60",
+      "90",
+      "180"
+     ],
+     "d": 2,
+     "c": "2 × 9 × 5 = 90."
+    },
+    {
+     "s": "10 ile 20 arasında kaç tane asal sayı vardır?",
+     "d": [
+      "4"
+     ],
+     "c": "11, 13, 17, 19.",
+     "num": true
+    },
+    {
+     "s": "45 sayısının asal çarpanlarının toplamı kaçtır?",
+     "d": [
+      "8"
+     ],
+     "c": "45 = 3² × 5; 3 + 5 = 8.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Ortak bölen (EBOB) ve ortak kat (EKOK)",
+   "ciktilar": [
+    "MAT.6.1.4 Ortak kat ve ortak böleni yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Ortak bölen ve EBOB",
+     "h": "<p>İki sayının ortak bölenlerinin en büyüğüne <b>en büyük ortak bölen (EBOB)</b> denir.</p><p>12'nin bölenleri: 1, 2, 3, 4, 6, 12 — 18'in bölenleri: 1, 2, 3, 6, 9, 18 → ortak bölenler 1, 2, 3, 6 → <b>EBOB = 6</b></p><p><b>Ne zaman?</b> Bir bütünü <b>en büyük eş parçalara</b> bölmek, karışık grupları <b>en az sayıda</b> eşit gruba ayırmak.</p>"
+    },
+    {
+     "b": "Ortak kat ve EKOK",
+     "h": "<p>İki sayının ortak katlarının (0 hariç) en küçüğüne <b>en küçük ortak kat (EKOK)</b> denir.</p><p>4'ün katları: 4, 8, <b>12</b>, 16, 20, 24 — 6'nın katları: 6, <b>12</b>, 18, 24 → <b>EKOK = 12</b></p><p><b>Ne zaman?</b> Olayların <b>yeniden aynı anda</b> gerçekleşmesi, küçük parçalardan <b>en küçük</b> bütünü oluşturmak.</p><table class='t'><tr><th>Sayılar</th><th>EBOB</th><th>EKOK</th></tr><tr><td>12, 18</td><td>6</td><td>36</td></tr><tr><td>8, 12</td><td>4</td><td>24</td></tr><tr><td>5, 7</td><td>1</td><td>35</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Uzunlukları 24 cm ve 36 cm olan iki kurdele, hiç artmayacak şekilde eşit uzunlukta en uzun parçalara bölünecektir. Bir parça kaç cm olur, toplam kaç parça elde edilir?",
+     "adim": [
+      "Eşit ve en uzun parça → EBOB",
+      "EBOB(24, 36) = 12",
+      "24 ÷ 12 = 2, 36 ÷ 12 = 3",
+      "Toplam 2 + 3 = 5 parça"
+     ],
+     "cevap": "Bir parça 12 cm; 5 parça"
+    },
+    {
+     "s": "Bir otobüs 15 dakikada, diğeri 20 dakikada bir duraktan kalkıyor. İkisi 08.00'de birlikte kalktıysa ilk kez saat kaçta yine birlikte kalkarlar?",
+     "adim": [
+      "Yeniden aynı anda → EKOK",
+      "EKOK(15, 20) = 60 dakika",
+      "08.00 + 60 dk"
+     ],
+     "cevap": "09.00"
+    }
+   ],
+   "test": [
+    {
+     "s": "EBOB(16, 24) kaçtır?",
+     "o": [
+      "4",
+      "8",
+      "12",
+      "48"
+     ],
+     "d": 1,
+     "c": "Ortak bölenler 1, 2, 4, 8; en büyüğü 8."
+    },
+    {
+     "s": "EKOK(6, 9) kaçtır?",
+     "o": [
+      "3",
+      "15",
+      "18",
+      "54"
+     ],
+     "d": 2,
+     "c": "6'nın katları 6, 12, 18; 9'un katları 9, 18 → 18."
+    },
+    {
+     "s": "Bir nöbetçi 3 günde bir, diğeri 4 günde bir nöbet tutuyor. Bugün birlikte nöbet tuttularsa en az kaç gün sonra yine birlikte tutarlar?",
+     "o": [
+      "7",
+      "12",
+      "24",
+      "1"
+     ],
+     "d": 1,
+     "c": "EKOK(3, 4) = 12."
+    },
+    {
+     "s": "Aralarında ortak bölen olarak yalnızca 1 bulunan iki sayının EKOK'u bu sayıların çarpımıdır.",
+     "dy": true,
+     "c": "Örnek: EKOK(5, 7) = 35."
+    },
+    {
+     "s": "30 elma ve 45 armut, her tabakta eşit sayıda elma ve eşit sayıda armut olacak şekilde en çok kaç tabağa paylaştırılabilir?",
+     "d": [
+      "15"
+     ],
+     "c": "EBOB(30, 45) = 15.",
+     "num": true
+    },
+    {
+     "s": "EKOK(8, 10) kaçtır?",
+     "d": [
+      "40"
+     ],
+     "c": "8: 8, 16, 24, 32, 40; 10: 10, 20, 30, 40.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Kenar uzunlukları 12 cm ve 18 cm olan dikdörtgen biçimindeki kartonlar aynı yönde yan yana dizilerek en küçük kare oluşturulacaktır. Karenin bir kenarı kaç cm olur ve kaç karton gerekir?",
+   "adim": [
+    "Küçük parçalardan en küçük bütün → EKOK",
+    "EKOK(12, 18) = 36 cm",
+    "Bir kenara 36 ÷ 12 = 3, diğerine 36 ÷ 18 = 2 karton",
+    "3 × 2 = 6 karton"
+   ],
+   "cevap": "36 cm; 6 karton"
+  },
+  {
+   "s": "Bir sayının 2, 3 ve 5 ile bölümünden kalan 0'dır. Bu koşulu sağlayan en küçük iki basamaklı sayı kaçtır?",
+   "adim": [
+    "2, 3 ve 5 ile tam bölünen sayı EKOK(2, 3, 5) = 30'un katıdır",
+    "30'un katları: 30, 60, 90",
+    "En küçük iki basamaklı: 30"
+   ],
+   "cevap": "30"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi 6 ile tam bölünür?",
+   "o": [
+    "316",
+    "424",
+    "534",
+    "746"
+   ],
+   "d": 2,
+   "c": "534 çift; 5+3+4 = 12 → 3'ün katı."
+  },
+  {
+   "s": "Hangisi bileşik sayıdır?",
+   "o": [
+    "31",
+    "37",
+    "39",
+    "41"
+   ],
+   "d": 2,
+   "c": "39 = 3 × 13."
+  },
+  {
+   "s": "90'ın asal çarpanlarına ayrılmış hâli hangisidir?",
+   "o": [
+    "2 × 45",
+    "2 × 3² × 5",
+    "2² × 3 × 5",
+    "9 × 10"
+   ],
+   "d": 1,
+   "c": "90 = 2 × 3 × 3 × 5."
+  },
+  {
+   "s": "EBOB(20, 30) + EKOK(20, 30) kaçtır?",
+   "o": [
+    "50",
+    "60",
+    "70",
+    "600"
+   ],
+   "d": 2,
+   "c": "EBOB = 10, EKOK = 60 → 70."
+  },
+  {
+   "s": "Ali her 4 günde bir, Ayşe her 6 günde bir kütüphaneye gidiyor. İkisi bugün birlikte gittiyse en az kaç gün sonra yine birlikte giderler?",
+   "o": [
+    "10",
+    "12",
+    "24",
+    "2"
+   ],
+   "d": 1,
+   "c": "EKOK(4, 6) = 12."
+  },
+  {
+   "s": "Bütün tek sayılar asal sayıdır.",
+   "dy": false,
+   "c": "9, 15, 21 gibi tek sayılar asal değildir."
+  },
+  {
+   "s": "Bir sayının en küçük çarpanı 1, en büyük çarpanı kendisidir.",
+   "dy": true,
+   "c": "Tanım gereği."
+  },
+  {
+   "s": "48 sayısının kaç tane çarpanı vardır?",
+   "d": [
+    "10"
+   ],
+   "c": "1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
+   "num": true
+  },
+  {
+   "s": "7A2 sayısı 4 ile tam bölünüyorsa A yerine gelebilecek en büyük rakam kaçtır?",
+   "d": [
+    "9"
+   ],
+   "c": "A2 4'ün katı: 12, 32, 52, 72, 92 → en büyük A = 9.",
+   "num": true
+  },
+  {
+   "s": "42 kırmızı ve 56 mavi boncuk, her kutuda yalnız bir renk ve eşit sayıda boncuk olacak şekilde en az kaç kutuya konur?",
+   "d": [
+    "7"
+   ],
+   "c": "EBOB(42, 56) = 14; 42/14 + 56/14 = 3 + 4 = 7 kutu.",
+   "num": true
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "no": 4,
+ "ad": "On the Phone",
+ "saat": 12,
+ "ciktilar": [
+  "E8.4.L1",
+  "E8.4.L2",
+  "E8.4.SI1",
+  "E8.4.SP1",
+  "E8.4.R1",
+  "E8.4.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Telefon konuşması ifadeleri",
+   "ciktilar": [
+    "E8.4.L2 Bir telefon konuşmasını takip eder",
+    "E8.4.SI1 Basit bir telefon görüşmesi yapar"
+   ],
+   "anlatim": [
+    {
+     "b": "Telefonda kullanılan kalıplar",
+     "h": "<table class='t'><tr><th>Amaç</th><th>İfade</th></tr><tr><td>Kendini tanıtma</td><td>Hello, this is Ahmet. / Ahmet speaking.</td></tr><tr><td>Birini isteme</td><td>Can I speak to Elif, please? / Is Elif there?</td></tr><tr><td>Bekletme</td><td>Hold on, please. / Hang on a minute.</td></tr><tr><td>Bağlama</td><td>I'll put you through.</td></tr><tr><td>Kişi yoksa</td><td>I'm afraid she isn't here at the moment. / She is out.</td></tr><tr><td>Mesaj</td><td>Can I take a message? / Can I leave a message?</td></tr><tr><td>Geri arama</td><td>I'll call back later. / Could you ask her to call me back?</td></tr><tr><td>Kapatma</td><td>Thanks for calling. Bye.</td></tr></table>"
+    },
+    {
+     "b": "Telefonla ilgili kelimeler",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>dial</td><td>numarayı çevirmek</td></tr><tr><td>hang up</td><td>telefonu kapatmak</td></tr><tr><td>pick up / answer</td><td>telefonu açmak</td></tr><tr><td>call back</td><td>geri aramak</td></tr><tr><td>busy / engaged</td><td>meşgul</td></tr><tr><td>missed call</td><td>cevapsız arama</td></tr><tr><td>text message</td><td>kısa mesaj</td></tr><tr><td>run out of battery</td><td>şarjı bitmek</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Telefonda: \"Hello, can I speak to Mr. Yılmaz, please?\" — \"____ He is in a meeting. Can I take a message?\" Boşluğa uygun ifade nedir?",
+     "adim": [
+      "Ardından Bay Yılmaz'ın toplantıda olduğu söyleniyor",
+      "Kibarca \"maalesef yok\" denmeli"
+     ],
+     "cevap": "I'm afraid he isn't available."
+    },
+    {
+     "s": "\"telefonu kapatmak\" anlamındaki öbek fiil nedir?",
+     "adim": [
+      "up ile kurulur",
+      "hang up"
+     ],
+     "cevap": "hang up"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Hello, ____ Deniz. Can I speak to Ece?\"",
+     "o": [
+      "I am",
+      "this is",
+      "here",
+      "there is"
+     ],
+     "d": 1,
+     "c": "Telefonda kendini tanıtırken \"this is …\" kullanılır."
+    },
+    {
+     "s": "\"Hold ____, please. I'll get her.\"",
+     "o": [
+      "in",
+      "up",
+      "on",
+      "off"
+     ],
+     "d": 2,
+     "c": "\"Hold on\" = hatta kalın."
+    },
+    {
+     "s": "\"She isn't here. Can I take a ____?\"",
+     "o": [
+      "call",
+      "message",
+      "phone",
+      "number"
+     ],
+     "d": 1,
+     "c": "\"take a message\" = not almak."
+    },
+    {
+     "s": "\"The line is engaged.\" cümlesi hattın meşgul olduğunu bildirir.",
+     "dy": true,
+     "c": "engaged = busy = meşgul."
+    },
+    {
+     "s": "\"I couldn't answer because my phone ____ of battery.\"",
+     "o": [
+      "ran out",
+      "hung up",
+      "picked up",
+      "called back"
+     ],
+     "d": 0,
+     "c": "\"run out of battery\" = şarjı bitmek."
+    },
+    {
+     "s": "\"I'll call you ____ later.\" (geri aramak) Boşluğa tek kelime yazınız.",
+     "d": [
+      "back"
+     ],
+     "c": "call back = geri aramak."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Anlık kararlar ve planlar: will / be going to",
+   "ciktilar": [
+    "E8.4.SP1 Konuşma anında aldığı kararları ifade eder"
+   ],
+   "anlatim": [
+    {
+     "b": "will — anlık karar",
+     "h": "<p>Konuşma <b>anında</b> verilen kararlar, teklifler ve sözler için <b>will + V1</b>:</p><ul><li>The phone is ringing. — I<b>'ll</b> answer it.</li><li>I'm hungry. — I<b>'ll</b> make you a sandwich.</li><li>Olumsuz: <b>won't</b> (will not)</li></ul>"
+    },
+    {
+     "b": "be going to — önceden yapılmış plan",
+     "h": "<p>Önceden <b>planlanmış</b> işler için <b>am/is/are going to + V1</b>:</p><ul><li>I<b>'m going to</b> visit my aunt this weekend. (Plan önceden yapılmış)</li><li>We <b>are going to</b> have a picnic on Sunday.</li></ul><table class='t'><tr><th>Durum</th><th>Yapı</th></tr><tr><td>Anlık karar / teklif</td><td>will</td></tr><tr><td>Önceden plan / niyet</td><td>be going to</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Oh no, I forgot to call Grandma!\" — \"Don't worry, I ____ her now.\" (call) Boşluğu doldurunuz.",
+     "adim": [
+      "Karar konuşma anında veriliyor",
+      "Anlık karar → will"
+     ],
+     "cevap": "I'll call her now. (I will call)"
+    },
+    {
+     "s": "\"We have bought the tickets. We ____ the match on Saturday.\" (watch)",
+     "adim": [
+      "Biletler önceden alınmış → plan",
+      "Plan → be going to",
+      "We → are"
+     ],
+     "cevap": "are going to watch"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Someone is at the door.\" — \"I ____ it.\"",
+     "o": [
+      "am going to open",
+      "'ll open",
+      "opens",
+      "opened"
+     ],
+     "d": 1,
+     "c": "Anlık karar: will."
+    },
+    {
+     "s": "\"I ____ my cousins next week. I booked the bus ticket yesterday.\"",
+     "o": [
+      "will visit",
+      "am going to visit",
+      "visit",
+      "visited"
+     ],
+     "d": 1,
+     "c": "Önceden bilet alınmış → plan: be going to."
+    },
+    {
+     "s": "\"It's cold in here.\" — \"I ____ the window.\"",
+     "o": [
+      "will close",
+      "am going to closing",
+      "closes",
+      "closed"
+     ],
+     "d": 0,
+     "c": "Anlık teklif/karar: will close."
+    },
+    {
+     "s": "\"won't\" ifadesi \"will not\" ifadesinin kısaltılmış halidir.",
+     "dy": true,
+     "c": "will not = won't."
+    },
+    {
+     "s": "\"She ____ study medicine. She decided it last year.\"",
+     "o": [
+      "will",
+      "is going to",
+      "are going to",
+      "goes to"
+     ],
+     "d": 1,
+     "c": "Önceden karar → is going to."
+    },
+    {
+     "s": "\"I'm thirsty.\" — \"I'll ____ you some water.\" (get) Boşluğa fiili yazınız.",
+     "d": [
+      "get"
+     ],
+     "c": "will + V1: I'll get."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Diyaloğu tamamlayınız: A: \"Hello, can I speak to Kemal?\" B: \"Sorry, he's out.\" A: \"____\" (mesaj bırakmak istiyor)",
+   "adim": [
+    "Mesaj bırakmak isteyen kişi: \"Can I leave a message?\"",
+    "\"take a message\" mesajı alan kişi içindir"
+   ],
+   "cevap": "Can I leave a message?"
+  },
+  {
+   "s": "\"The phone is ringing. I ____ (answer) it.\" ve \"I ____ (meet) Ali at 5. We arranged it yesterday.\" boşluklarını doldurunuz.",
+   "adim": [
+    "İlki konuşma anında karar → will",
+    "İkincisi önceden ayarlanmış → be going to"
+   ],
+   "cevap": "I'll answer it. / I'm going to meet Ali at 5."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Could you ask him to ____ me back?\"",
+   "o": [
+    "call",
+    "hang",
+    "pick",
+    "hold"
+   ],
+   "d": 0,
+   "c": "\"call back\" = geri aramak."
+  },
+  {
+   "s": "\"Sorry, wrong ____.\" (yanlış numara)",
+   "o": [
+    "call",
+    "line",
+    "number",
+    "message"
+   ],
+   "d": 2,
+   "c": "\"wrong number\" = yanlış numara."
+  },
+  {
+   "s": "\"I can't hear you. The ____ is bad.\"",
+   "o": [
+    "line",
+    "battery",
+    "text",
+    "number"
+   ],
+   "d": 0,
+   "c": "\"The line is bad\" = hat kötü / ses gelmiyor."
+  },
+  {
+   "s": "\"Look at the dark clouds! It ____ rain.\"",
+   "o": [
+    "are going to",
+    "is going to",
+    "going to",
+    "goes to"
+   ],
+   "d": 1,
+   "c": "Kanıta dayalı tahmin (bulutlar) → be going to."
+  },
+  {
+   "s": "\"Can I take a message?\" sorusunu telefonu açan kişi sorar.",
+   "dy": true,
+   "c": "Arayan kişiye \"not alayım mı?\" diye sorulur."
+  },
+  {
+   "s": "\"I tried to call you but you didn't ____ the phone.\"",
+   "o": [
+    "answer",
+    "hang up",
+    "dial",
+    "run out"
+   ],
+   "d": 0,
+   "c": "\"answer the phone\" = telefonu açmak."
+  },
+  {
+   "s": "\"This is a ____ call. You didn't answer.\"",
+   "o": [
+    "missed",
+    "busy",
+    "engaged",
+    "long"
+   ],
+   "d": 0,
+   "c": "\"missed call\" = cevapsız arama."
+  },
+  {
+   "s": "\"Please don't ____ up. I want to talk.\" Boşluğa tek kelime yazınız.",
+   "d": [
+    "hang"
+   ],
+   "c": "\"hang up\" = telefonu kapatmak."
+  }
+ ]
+}

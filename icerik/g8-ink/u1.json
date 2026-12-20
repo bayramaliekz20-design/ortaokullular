@@ -1,0 +1,68 @@
+{
+  "no": 1,
+  "ad": "Bir Kahraman Doğuyor",
+  "saat": 8,
+  "ciktilar": ["İTA.8.1.1", "İTA.8.1.2", "İTA.8.1.3", "İTA.8.1.4"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "20. yüzyılın başında Avrupa ve Osmanlı Devleti",
+      "ciktilar": ["İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin 20. yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar"],
+      "anlatim": [
+        {"b": "Avrupa'daki büyük değişimler", "h": "<ul><li><b>Rönesans ve Reform:</b> Bilim, sanat ve düşüncede yenilenme; kilisenin otoritesinin sarsılması.</li><li><b>Coğrafi Keşifler:</b> Avrupa'ya büyük zenginlik akışı, sömürgecilik.</li><li><b>Sanayi İnkılabı (18. yy):</b> Buhar gücüyle makineleşme. Avrupa'nın <b>hammadde ve pazar</b> ihtiyacı arttı, sömürge yarışı hızlandı.</li><li><b>Fransız İhtilali (1789):</b> <b>Milliyetçilik</b>, eşitlik, özgürlük, demokrasi gibi fikirleri yaydı. Milliyetçilik, çok uluslu imparatorlukları (Osmanlı, Avusturya-Macaristan) parçalanma tehlikesiyle karşı karşıya bıraktı.</li></ul>"},
+        {"b": "Osmanlı Devleti'nin durumu", "h": "<p>Osmanlı Devleti Sanayi İnkılabı'nı yakalayamadı; açık pazar hâline geldi, dış borçlar arttı (Düyun-ı Umumiye, 1881). Balkan milletleri milliyetçilikle ayaklandı, toprak kayıpları yaşandı.</p><p>Devleti kurtarmak için fikir akımları ortaya çıktı:</p><table class='t'><tr><th>Akım</th><th>Amaç</th></tr><tr><td>Osmanlıcılık</td><td>Din ve milliyet ayrımı yapmadan herkesi \"Osmanlı\" kimliğinde birleştirmek</td></tr><tr><td>İslamcılık</td><td>Müslümanları halife etrafında toplamak</td></tr><tr><td>Türkçülük</td><td>Türkleri ortak dil, tarih ve kültürle bir arada tutmak</td></tr><tr><td>Batıcılık</td><td>Batı'nın bilim ve teknolojisini örnek almak</td></tr></table><p>I. Meşrutiyet (1876) ve II. Meşrutiyet (1908) ile halk yönetime katılmaya başladı. Ancak Trablusgarp (1911-1912) ve Balkan Savaşları (1912-1913) ile önemli topraklar kaybedildi.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Fransız İhtilali'nin yaydığı milliyetçilik akımı Osmanlı Devleti'ni neden olumsuz etkilemiştir?", "adim": ["Osmanlı farklı milletleri barındıran çok uluslu bir devletti", "Milliyetçilik her milletin kendi devletini kurma isteğini güçlendirdi", "Balkan milletleri isyan edip ayrıldı"], "cevap": "Çok uluslu yapı nedeniyle isyanlar ve toprak kayıpları yaşandı."}
+      ],
+      "test": [
+        {"s": "Milliyetçilik akımı hangi olayla yayılmıştır?", "o": ["Rönesans", "Fransız İhtilali", "Coğrafi Keşifler", "Reform"], "d": 1, "c": "1789."},
+        {"s": "Sanayi İnkılabı sonrası Avrupa devletlerinin sömürgeciliği artırmasının temel nedeni hangisidir?", "o": ["Hammadde ve pazar ihtiyacı", "Din birliği", "Nüfusun azalması", "Tarımın gelişmesi"], "d": 0, "c": "Fabrikalara hammadde ve satış pazarı."},
+        {"s": "Osmanlıcılık akımı din ve milliyet ayrımı yapmadan herkesi birleştirmeyi amaçlar.", "dy": true, "c": "Osmanlı kimliği."},
+        {"s": "Türkleri ortak dil ve kültür etrafında birleştirmeyi amaçlayan fikir akımı hangisidir?", "o": ["Batıcılık", "İslamcılık", "Türkçülük", "Osmanlıcılık"], "d": 2, "c": "Ziya Gökalp gibi aydınlar."},
+        {"s": "Osmanlı Devleti'nde ilk anayasa (Kanun-ı Esasi) hangi dönemde ilan edildi?", "o": ["I. Meşrutiyet", "Tanzimat", "Lale Devri", "Cumhuriyet"], "d": 0, "c": "1876."},
+        {"s": "Balkan Savaşları sonunda Osmanlı Devleti toprak kazanmıştır.", "dy": false, "c": "Büyük kayıplar."},
+        {"s": "Osmanlı'nın borçlarını ödeyemeyince alacaklı devletlerin kurduğu kuruluş hangisidir?", "o": ["Düyun-ı Umumiye", "Meclis-i Mebusan", "Kuvâ-yı Millîye", "Divan-ı Hümayun"], "d": 0, "c": "1881."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Mustafa Kemal'in çocukluğu, öğrenimi ve askerlik hayatı",
+      "ciktilar": ["İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından kişilik özelliklerinin oluşumuna çıkarımda bulunur", "İTA.8.1.3 Fikir hayatını etkileyen kişileri ve olayları kavrar", "İTA.8.1.4 Askerlik hayatındaki olayları kişilik özellikleriyle ilişkilendirir"],
+      "anlatim": [
+        {"b": "Çocukluk ve öğrenim", "h": "<p>Mustafa 1881'de <b>Selanik</b>'te doğdu. Babası Ali Rıza Efendi, annesi Zübeyde Hanım'dır. Annesi mahalle mektebinde okumasını istedi, babası modern <b>Şemsi Efendi Okulu</b>nu seçti. Babasını küçük yaşta kaybetti.</p><table class='t'><tr><th>Okul</th><th>Yer</th><th>Not</th></tr><tr><td>Selanik Askerî Rüştiyesi</td><td>Selanik</td><td>Matematik öğretmeni ona \"<b>Kemal</b>\" adını verdi</td></tr><tr><td>Manastır Askerî İdadisi</td><td>Manastır</td><td>Ömer Naci ile tanıştı; edebiyata ve hitabete ilgi duydu; Fransızca öğrendi</td></tr><tr><td>Harbiye ve Harp Akademisi</td><td>İstanbul</td><td>1905'te kurmay yüzbaşı olarak mezun oldu</td></tr></table><p>Selanik'in kozmopolit yapısı ona farklı kültürleri tanıma imkânı verdi. Okuduğu Namık Kemal, Tevfik Fikret ve Ziya Gökalp'in eserleri ile Fransız düşünürlerinin fikirleri fikir hayatını etkiledi.</p>"},
+        {"b": "Askerlik hayatı", "h": "<ul><li><b>Şam'da</b> (1905) Vatan ve Hürriyet Cemiyeti'ni kurdu.</li><li><b>31 Mart Olayı</b> (1909) sırasında Hareket Ordusu'nun kurmay başkanı olarak İstanbul'a geldi.</li><li><b>Trablusgarp Savaşı</b>'nda (1911) Derne ve Tobruk'ta İtalyanlara karşı yerel halkı örgütledi.</li><li><b>Balkan Savaşları</b>'nda Gelibolu'da görev yaptı; Edirne'nin geri alınmasına katkı sağladı.</li><li>Sofya'da <b>ataşemiliter</b> olarak bulundu (1913-1915); Avrupa'yı yakından gözlemledi.</li><li><b>Çanakkale Cephesi</b>'nde (1915) Anafartalar'da büyük başarı kazandı: \"Ben size taarruzu değil, ölmeyi emrediyorum!\"</li><li>Doğu Cephesi'nde <b>Muş ve Bitlis</b>'i geri aldı; Suriye Cephesi'nde Yıldırım Orduları Grup Komutanı oldu.</li></ul><p>Bu olaylarda onun <b>vatanseverlik, liderlik, ileri görüşlülük, kararlılık ve teşkilatçılık</b> özellikleri görülür.</p>"}
+      ],
+      "ornekler": [
+        {"s": "Mustafa Kemal'in Trablusgarp'ta yerel halkı örgütleyerek İtalyanlara karşı savaşması hangi kişilik özelliğini gösterir?", "adim": ["Düzenli ordu ulaştırılamıyordu", "Halkı teşkilatlandırıp direniş oluşturdu"], "cevap": "Teşkilatçılık ve liderlik."}
+      ],
+      "test": [
+        {"s": "Mustafa Kemal nerede doğmuştur?", "o": ["İstanbul", "Selanik", "Manastır", "Sofya"], "d": 1, "c": "1881."},
+        {"s": "Mustafa'ya \"Kemal\" adını hangi okulda kim vermiştir?", "o": ["Askerî Rüştiye'de matematik öğretmeni", "Harbiye'de komutanı", "Şemsi Efendi Okulu'nda", "Manastır'da Ömer Naci"], "d": 0, "c": "Mustafa Sabri Bey."},
+        {"s": "Mustafa Kemal Çanakkale Savaşı'nda Anafartalar'da büyük başarı kazanmıştır.", "dy": true, "c": "1915."},
+        {"s": "Mustafa Kemal'in ataşemiliter olarak görev yaptığı şehir hangisidir?", "o": ["Paris", "Berlin", "Sofya", "Viyana"], "d": 2, "c": "1913-1915."},
+        {"s": "Mustafa Kemal'in Manastır'da tanıştığı ve edebiyata ilgisini artıran arkadaşı kimdir?", "o": ["Ömer Naci", "Ali Fuat", "Kazım Karabekir", "Fevzi Çakmak"], "d": 0, "c": "Şair Ömer Naci."},
+        {"s": "Doğu Cephesi'nde Muş ve Bitlis'i Ruslardan geri alan komutan kimdir?", "o": ["Enver Paşa", "Mustafa Kemal", "Cevat Paşa", "Talat Paşa"], "d": 1, "c": "1916."},
+        {"s": "Mustafa Kemal'in fikir hayatını etkileyen yazarlar arasında Namık Kemal de vardır.", "dy": true, "c": "Vatan ve hürriyet şairi."},
+        {"s": "Mustafa Kemal Harp Akademisi'nden hangi rütbeyle mezun oldu?", "o": ["Teğmen", "Kurmay yüzbaşı", "Albay", "Paşa"], "d": 1, "c": "1905."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "Mustafa Kemal'in Selanik'te büyümesi onun düşünce yapısını nasıl etkilemiştir?", "adim": ["Selanik bir liman ve ticaret şehriydi", "Farklı milletler bir arada yaşıyordu", "Avrupa'daki gelişmeler buraya hızla ulaşıyordu"], "cevap": "Farklı kültürleri ve yeni fikirleri erken tanıdı; açık görüşlü ve yenilikçi bir kişilik kazandı."},
+    {"s": "\"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum.\" sözü hangi cephede ve hangi amaçla söylenmiştir?", "adim": ["Çanakkale Cephesi, Conkbayırı (1915)", "Düşmanın ilerlemesini durdurmak için zaman kazanmak gerekiyordu"], "cevap": "Çanakkale'de; askerlerine fedakârlık aşılayıp düşmanı durdurmak için."},
+    {"s": "Babasının Mustafa'yı modern Şemsi Efendi Okulu'na göndermesi hangi düşünceyi gösterir?", "adim": ["Annesi geleneksel mahalle mektebini istiyordu", "Babası yeni yöntemle eğitim veren okulu seçti"], "cevap": "Babasının çağdaş eğitime önem verdiğini."}
+  ],
+  "test": [
+    {"s": "Osmanlı Devleti'ni dağılmaktan kurtarmak için ortaya çıkan fikir akımlarından hangisi Batı'nın bilim ve teknolojisini örnek almayı savunur?", "o": ["Batıcılık", "İslamcılık", "Türkçülük", "Osmanlıcılık"], "d": 0, "c": "Batıcılık."},
+    {"s": "Mustafa Kemal'in Şam'da kurduğu cemiyet hangisidir?", "o": ["İttihat ve Terakki", "Vatan ve Hürriyet", "Müdafaa-i Hukuk", "Hilal-i Ahmer"], "d": 1, "c": "1905."},
+    {"s": "Sanayi İnkılabı Osmanlı'da el tezgâhlarının gerilemesine yol açtı.", "dy": true, "c": "Ucuz fabrika malları."},
+    {"s": "Mustafa Kemal 31 Mart Olayı'nda hangi görevle İstanbul'a gelmiştir?", "o": ["Hareket Ordusu kurmay başkanı", "Sadrazam", "Mebus", "Ataşemiliter"], "d": 0, "c": "1909."},
+    {"s": "Trablusgarp Savaşı hangi devletle yapılmıştır?", "o": ["Rusya", "İngiltere", "İtalya", "Yunanistan"], "d": 2, "c": "1911-1912."},
+    {"s": "Mustafa Kemal'in annesinin adı nedir?", "o": ["Makbule", "Zübeyde", "Latife", "Fikriye"], "d": 1, "c": "Zübeyde Hanım."},
+    {"s": "Mustafa Kemal'in Sofya'daki görevi Avrupa'yı tanımasına katkı sağlamıştır.", "dy": true, "c": "Gözlem fırsatı."},
+    {"s": "I. ve II. Meşrutiyet'in ortak özelliği hangisidir?", "o": ["Halkın yönetime katılması", "Saltanatın kaldırılması", "Cumhuriyetin ilanı", "Halifeliğin kaldırılması"], "d": 0, "c": "Meclis ve anayasa."},
+    {"s": "Edirne'nin geri alınmasına katkı sağladığı savaş hangisidir?", "o": ["II. Balkan Savaşı", "Trablusgarp", "Çanakkale", "Sakarya"], "d": 0, "c": "1913."},
+    {"s": "Mustafa Kemal'in Çanakkale'deki başarısı onun hangi özelliğini öne çıkarır?", "o": ["Askerî dehası ve kararlılığı", "Edebî yeteneği", "Ticari başarısı", "Diplomatlığı"], "d": 0, "c": "Anafartalar."}
+  ]
+}

@@ -1,0 +1,403 @@
+{
+ "no": 6,
+ "ad": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "saat": 35,
+ "ciktilar": [
+  "MAT.6.2.1",
+  "MAT.6.2.2",
+  "MAT.6.2.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Bilinmeyen nicelikler ve cebirsel ifadeler",
+   "ciktilar": [
+    "MAT.6.2.1 Bilinen niceliklerden bilinmeyen niceliklere ilişkin muhakeme yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Değişken ve cebirsel ifade",
+     "h": "<p>Değeri bilinmeyen ya da değişebilen niceliklere <b>değişken</b> denir ve harflerle gösterilir (x, a, n…).</p><p>İçinde en az bir değişken ve işlem bulunan ifadelere <b>cebirsel ifade</b> denir.</p><table class='t'><tr><th>Sözel ifade</th><th>Cebirsel ifade</th></tr><tr><td>Bir sayının 3 fazlası</td><td>x + 3</td></tr><tr><td>Bir sayının 5 katı</td><td>5x</td></tr><tr><td>Bir sayının yarısı</td><td>x ÷ 2</td></tr><tr><td>Bir sayının 2 katının 4 eksiği</td><td>2x − 4</td></tr><tr><td>Ali'nin yaşı a ise 5 yıl önceki yaşı</td><td>a − 5</td></tr></table>"
+    },
+    {
+     "b": "Terim, katsayı, sabit",
+     "h": "<p>3x + 7 ifadesinde: <b>terimler</b> 3x ve 7; x'in <b>katsayısı</b> 3; <b>sabit terim</b> 7.</p><p><b>Değer hesaplama</b>: x = 4 için 3x + 7 = 3 · 4 + 7 = 19.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir kalem x TL, bir defter kalemden 12 TL pahalıdır. 3 defter ve 2 kalemin toplam fiyatını cebirsel ifadeyle yazınız.",
+     "adim": [
+      "Defter: x + 12",
+      "3 defter: 3(x + 12) = 3x + 36",
+      "2 kalem: 2x",
+      "Toplam: 5x + 36"
+     ],
+     "cevap": "5x + 36"
+    },
+    {
+     "s": "2n + 5 ifadesinin n = 7 için değerini bulunuz.",
+     "adim": [
+      "2 · 7 = 14",
+      "14 + 5"
+     ],
+     "cevap": "19"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Bir sayının 4 katının 3 fazlası\" hangisidir?",
+     "o": [
+      "4 + 3x",
+      "4x + 3",
+      "4(x + 3)",
+      "3x + 4"
+     ],
+     "d": 1,
+     "c": "Önce 4 kat, sonra 3 fazla."
+    },
+    {
+     "s": "7a − 2 ifadesinde a'nın katsayısı kaçtır?",
+     "o": [
+      "−2",
+      "2",
+      "7",
+      "a"
+     ],
+     "d": 2,
+     "c": "Değişkenin önündeki sayı."
+    },
+    {
+     "s": "x = 5 için 3x − 4 ifadesinin değeri kaçtır?",
+     "o": [
+      "11",
+      "15",
+      "19",
+      "1"
+     ],
+     "d": 0,
+     "c": "15 − 4 = 11."
+    },
+    {
+     "s": "\"Bir sayının yarısının 6 eksiği\" ifadesi x ÷ 2 − 6 şeklinde yazılır.",
+     "dy": true,
+     "c": "Önce yarısı, sonra 6 eksiği."
+    },
+    {
+     "s": "Ayşe'nin yaşı y'dir. 4 yıl sonra yaşı 15 olacaksa y kaçtır?",
+     "d": [
+      "11"
+     ],
+     "c": "y + 4 = 15.",
+     "num": true
+    },
+    {
+     "s": "5m + 2 ifadesinin m = 3 için değeri kaçtır?",
+     "d": [
+      "17"
+     ],
+     "c": "15 + 2.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Sayı ve şekil örüntüleri",
+   "ciktilar": [
+    "MAT.6.2.2 Sayı ve şekil örüntülerini yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Örüntünün kuralı",
+     "h": "<p>Terimleri arasında belirli bir ilişki bulunan dizilere <b>örüntü</b> denir. Ardışık terimler arasındaki fark sabitse kural <b>(fark) × n ± sayı</b> biçimindedir.</p><table class='t'><tr><th>Sıra (n)</th><th>1</th><th>2</th><th>3</th><th>4</th><th>n</th></tr><tr><td>Terim</td><td>5</td><td>8</td><td>11</td><td>14</td><td>3n + 2</td></tr></table><p>Fark 3 → 3n; birinci terim 3 · 1 + 2 = 5 → kural <b>3n + 2</b>. 20. terim: 3 · 20 + 2 = 62.</p>"
+    },
+    {
+     "b": "Şekil örüntüleri",
+     "h": "<p>Kibrit çöpleriyle yan yana kareler: 1 kare → 4 çöp, 2 kare → 7 çöp, 3 kare → 10 çöp. Her yeni kare 3 çöp ekler → <b>3n + 1</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "4, 9, 14, 19, … örüntüsünün kuralını ve 15. terimini bulunuz.",
+     "adim": [
+      "Fark: 5 → 5n",
+      "n = 1: 5 · 1 = 5; 4 için 1 çıkarılmalı",
+      "Kural: 5n − 1",
+      "15. terim: 5 · 15 − 1 = 74"
+     ],
+     "cevap": "Kural 5n − 1; 15. terim 74"
+    },
+    {
+     "s": "Kuralı 2n + 7 olan örüntünün kaçıncı terimi 41'dir?",
+     "adim": [
+      "2n + 7 = 41",
+      "2n = 34",
+      "n = 17"
+     ],
+     "cevap": "17. terim"
+    }
+   ],
+   "test": [
+    {
+     "s": "3, 7, 11, 15, … örüntüsünün kuralı hangisidir?",
+     "o": [
+      "3n",
+      "4n − 1",
+      "4n + 3",
+      "n + 4"
+     ],
+     "d": 1,
+     "c": "Fark 4; 4 · 1 − 1 = 3."
+    },
+    {
+     "s": "Kuralı 6n − 2 olan örüntünün 10. terimi kaçtır?",
+     "o": [
+      "58",
+      "60",
+      "62",
+      "64"
+     ],
+     "d": 0,
+     "c": "60 − 2."
+    },
+    {
+     "s": "Yan yana kareler örüntüsünde (3n + 1) 8 kare için kaç çöp gerekir?",
+     "o": [
+      "24",
+      "25",
+      "27",
+      "32"
+     ],
+     "d": 1,
+     "c": "3 · 8 + 1 = 25."
+    },
+    {
+     "s": "2, 4, 8, 16, … örüntüsünde ardışık terimler arasındaki fark sabittir.",
+     "dy": false,
+     "c": "Her terim bir öncekinin 2 katıdır; fark sabit değildir."
+    },
+    {
+     "s": "10, 13, 16, 19, … örüntüsünün 7. terimi kaçtır?",
+     "d": [
+      "28"
+     ],
+     "c": "3n + 7 → 3 · 7 + 7 = 28.",
+     "num": true
+    },
+    {
+     "s": "Kuralı 4n + 1 olan örüntünün kaçıncı terimi 61'dir?",
+     "d": [
+      "15"
+     ],
+     "c": "4n = 60.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Cebirsel ifadeler ve algoritmalar",
+   "ciktilar": [
+    "MAT.6.2.3 Cebirsel ifadeler içeren durumlardaki algoritmaları yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Algoritma",
+     "h": "<p><b>Algoritma</b>, bir problemi çözmek için izlenen sıralı adımlardır. Akış şeması ile gösterilebilir.</p><ol><li>Başla</li><li>Bir sayı al (x)</li><li>x'i 3 ile çarp</li><li>Sonuca 5 ekle</li><li>Sonucu yaz</li><li>Bitir</li></ol><p>Bu algoritma <b>3x + 5</b> ifadesini hesaplar. x = 4 → 17.</p>"
+    },
+    {
+     "b": "Tersine çalışma",
+     "h": "<p>Algoritmanın çıktısı biliniyorsa adımlar <b>ters sırayla ve ters işlemle</b> uygulanır. Çıktı 26 ise: 26 − 5 = 21, 21 ÷ 3 = 7 → girilen sayı 7.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Algoritma: Sayıyı al → 2 çıkar → 4 ile çarp → yaz. Bu algoritmanın cebirsel ifadesini yazınız ve 6 için çıktıyı bulunuz.",
+     "adim": [
+      "Önce 2 çıkar: x − 2",
+      "Sonra 4 ile çarp: 4(x − 2)",
+      "x = 6: 4 · 4 = 16"
+     ],
+     "cevap": "4(x − 2); çıktı 16"
+    },
+    {
+     "s": "\"Sayıyı 5 ile çarp, 3 ekle\" algoritmasının çıktısı 48 ise girilen sayı kaçtır?",
+     "adim": [
+      "Ters işlem: 48 − 3 = 45",
+      "45 ÷ 5 = 9"
+     ],
+     "cevap": "9"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Sayıyı al, 7 ekle, 2 ile çarp\" algoritmasının ifadesi hangisidir?",
+     "o": [
+      "2x + 7",
+      "2(x + 7)",
+      "x + 14",
+      "7x + 2"
+     ],
+     "d": 1,
+     "c": "Önce ekleme, sonra çarpma."
+    },
+    {
+     "s": "3x − 1 algoritmasına 10 girilirse çıktı kaç olur?",
+     "o": [
+      "27",
+      "29",
+      "31",
+      "30"
+     ],
+     "d": 1,
+     "c": "30 − 1."
+    },
+    {
+     "s": "Bir algoritmadaki adımların sırası değişirse sonuç değişebilir.",
+     "dy": true,
+     "c": "2(x + 7) ≠ 2x + 7."
+    },
+    {
+     "s": "Hangisi bir algoritmanın özelliği <b>değildir</b>?",
+     "o": [
+      "Adımlar sıralıdır",
+      "Bir başlangıcı vardır",
+      "Bir sonu vardır",
+      "Adımlar rastgele uygulanır"
+     ],
+     "d": 3,
+     "c": "Adımlar belirli bir sırayla uygulanır."
+    },
+    {
+     "s": "\"Sayıyı 4 ile çarp, 6 çıkar\" algoritmasının çıktısı 30 ise girilen sayı kaçtır?",
+     "d": [
+      "9"
+     ],
+     "c": "30 + 6 = 36, 36 ÷ 4 = 9.",
+     "num": true
+    },
+    {
+     "s": "x ÷ 2 + 8 ifadesinin x = 14 için değeri kaçtır?",
+     "d": [
+      "15"
+     ],
+     "c": "7 + 8.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir taksi açılışta 40 TL, her km için 25 TL alıyor. Ücreti km sayısı (k) ile ifade ediniz ve 12 km'nin ücretini bulunuz.",
+   "adim": [
+    "Sabit: 40",
+    "Değişen: 25 · k",
+    "Ücret: 25k + 40",
+    "k = 12: 300 + 40"
+   ],
+   "cevap": "25k + 40; 340 TL"
+  },
+  {
+   "s": "Bir örüntünün ilk dört terimi 1, 4, 9, 16'dır. Sonraki iki terimi yazınız ve kuralı açıklayınız.",
+   "adim": [
+    "1 = 1², 4 = 2², 9 = 3², 16 = 4²",
+    "Terim = sıra numarasının karesi",
+    "5² = 25, 6² = 36"
+   ],
+   "cevap": "25, 36; kural n · n"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Bir sayının 3 eksiğinin 5 katı\" hangisidir?",
+   "o": [
+    "5x − 3",
+    "3 − 5x",
+    "5(x − 3)",
+    "5 − 3x"
+   ],
+   "d": 2,
+   "c": "Önce 3 eksiği, sonra 5 katı."
+  },
+  {
+   "s": "9, 15, 21, 27, … örüntüsünün kuralı hangisidir?",
+   "o": [
+    "6n + 3",
+    "6n + 9",
+    "9n",
+    "n + 6"
+   ],
+   "d": 0,
+   "c": "Fark 6; 6 + 3 = 9."
+  },
+  {
+   "s": "a = 3, b = 4 için 2a + 3b kaçtır?",
+   "o": [
+    "14",
+    "17",
+    "18",
+    "24"
+   ],
+   "d": 2,
+   "c": "6 + 12."
+  },
+  {
+   "s": "Bir kutuda x tane kalem var. 8 kalem eklenip toplam 3 kişiye eşit paylaştırılıyor. Bir kişiye düşen kalem sayısı hangisidir?",
+   "o": [
+    "x + 8 ÷ 3",
+    "(x + 8) ÷ 3",
+    "3x + 8",
+    "x − 8 ÷ 3"
+   ],
+   "d": 1,
+   "c": "Önce toplama, sonra bölme; parantez gerekir."
+  },
+  {
+   "s": "4n + 2 kuralıyla oluşturulan örüntünün tüm terimleri çift sayıdır.",
+   "dy": true,
+   "c": "4n çift, çift + 2 çifttir."
+  },
+  {
+   "s": "2x ile x + 2 her x değeri için eşittir.",
+   "dy": false,
+   "c": "Yalnızca x = 2 için eşittir."
+  },
+  {
+   "s": "Kuralı 5n − 3 olan örüntünün ilk üç terimi hangisidir?",
+   "o": [
+    "2, 7, 12",
+    "5, 10, 15",
+    "3, 8, 13",
+    "2, 5, 8"
+   ],
+   "d": 0,
+   "c": "n = 1, 2, 3."
+  },
+  {
+   "s": "Yan yana üçgenler kibrit örüntüsünde (2n + 1) 20 üçgen için kaç çöp gerekir?",
+   "d": [
+    "41"
+   ],
+   "c": "2 · 20 + 1.",
+   "num": true
+  },
+  {
+   "s": "\"Sayıyı 3'e böl, 4 ekle\" algoritmasının çıktısı 11 ise girilen sayı kaçtır?",
+   "d": [
+    "21"
+   ],
+   "c": "11 − 4 = 7, 7 × 3 = 21.",
+   "num": true
+  },
+  {
+   "s": "Bir sayının 6 katının 5 fazlası 47 ise sayı kaçtır?",
+   "d": [
+    "7"
+   ],
+   "c": "6x + 5 = 47 → x = 7.",
+   "num": true
+  }
+ ]
+}

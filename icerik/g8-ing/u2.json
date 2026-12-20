@@ -1,0 +1,303 @@
+{
+ "no": 2,
+ "ad": "Teen Life",
+ "saat": 12,
+ "ciktilar": [
+  "E8.2.L1",
+  "E8.2.SI1",
+  "E8.2.SP1",
+  "E8.2.SP2",
+  "E8.2.R1",
+  "E8.2.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Tercihler: sevme, sevmeme",
+   "ciktilar": [
+    "E8.2.SP1 Tercihlerini, sevdiklerini ve sevmediklerini ifade eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Sevme derecesi",
+     "h": "<table class='t'><tr><th>İfade</th><th>Anlamı</th></tr><tr><td>adore / love</td><td>bayılmak / çok sevmek</td></tr><tr><td>like / enjoy / be fond of / be keen on</td><td>sevmek, hoşlanmak</td></tr><tr><td>don't mind</td><td>fark etmez, sorun etmem</td></tr><tr><td>don't like / dislike</td><td>sevmemek</td></tr><tr><td>hate / can't stand</td><td>nefret etmek, dayanamamak</td></tr></table><p class='not'>Bu fiillerden sonra fiil gelirse genellikle <b>V-ing</b> kullanılır: <i>I enjoy <b>reading</b>. She can't stand <b>waiting</b>. He is fond of <b>drawing</b>.</i></p>"
+    },
+    {
+     "b": "Tercih belirtme",
+     "h": "<ul><li><b>prefer A to B</b>: I prefer football <b>to</b> basketball.</li><li><b>prefer V-ing to V-ing</b>: I prefer reading <b>to</b> watching TV.</li><li><b>would rather + V1 + than + V1</b>: I would rather stay home <b>than</b> go out.</li></ul><p>Sebep vermek için: <i>because it is relaxing / exciting / boring …</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Ece can't stand loud music.\" Ece yüksek sesli müzik hakkında ne düşünür?",
+     "adim": [
+      "\"can't stand\" = dayanamamak, nefret etmek",
+      "En olumsuz ifadelerden biridir"
+     ],
+     "cevap": "Yüksek sesli müzikten nefret eder."
+    },
+    {
+     "s": "\"I prefer swimming ____ running.\" Boşluğa ne gelmelidir?",
+     "adim": [
+      "prefer A to B kalıbı",
+      "Karşılaştırılan ikinci şeyden önce \"to\" gelir"
+     ],
+     "cevap": "to"
+    }
+   ],
+   "test": [
+    {
+     "s": "Which one shows the <b>strongest</b> liking?",
+     "o": [
+      "like",
+      "don't mind",
+      "adore",
+      "dislike"
+     ],
+     "d": 2,
+     "c": "\"adore\" bayılmak demektir, en güçlü sevme ifadesidir."
+    },
+    {
+     "s": "\"I'm keen on ____ photos.\"",
+     "o": [
+      "take",
+      "taking",
+      "to take",
+      "took"
+     ],
+     "d": 1,
+     "c": "\"be keen on\" sonrası V-ing gelir."
+    },
+    {
+     "s": "\"I would rather play chess ____ watch TV.\"",
+     "o": [
+      "to",
+      "from",
+      "than",
+      "that"
+     ],
+     "d": 2,
+     "c": "\"would rather … than …\" kalıbı."
+    },
+    {
+     "s": "\"I don't mind doing the dishes.\" cümlesi bulaşık yıkamaktan nefret ettiğini gösterir.",
+     "dy": false,
+     "c": "\"don't mind\" = sorun etmem, fark etmez; nefret değil."
+    },
+    {
+     "s": "\"Berk hates ____ up early on Sundays.\"",
+     "o": [
+      "getting",
+      "gets",
+      "get up",
+      "got"
+     ],
+     "d": 0,
+     "c": "\"hate\" sonrası V-ing: getting."
+    },
+    {
+     "s": "\"I prefer pizza ____ hamburgers.\" Boşluğa tek kelime yazınız.",
+     "d": [
+      "to"
+     ],
+     "c": "prefer A to B."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Günlük rutinler ve sıklık zarfları",
+   "ciktilar": [
+    "E8.2.SP2 Günlük etkinliklerini basitçe anlatır",
+    "E8.2.W1 Gençlerin hayatı hakkında kısa bir yazı yazar"
+   ],
+   "anlatim": [
+    {
+     "b": "Sıklık zarfları (Adverbs of frequency)",
+     "h": "<table class='t'><tr><th>Zarf</th><th>Yaklaşık sıklık</th></tr><tr><td>always</td><td>%100</td></tr><tr><td>usually</td><td>%80-90</td></tr><tr><td>often / frequently</td><td>%60-70</td></tr><tr><td>sometimes</td><td>%40-50</td></tr><tr><td>rarely / seldom</td><td>%10-20</td></tr><tr><td>never</td><td>%0</td></tr></table><p>Zarf <b>ana fiilden önce</b>, <b>am/is/are'dan sonra</b> gelir: <i>I <b>usually</b> get up at 7. She is <b>always</b> late.</i></p>"
+    },
+    {
+     "b": "Geniş zaman (Simple Present)",
+     "h": "<p>Alışkanlıklar ve rutinler için kullanılır. He/She/It ile fiile <b>-s/-es</b> eklenir.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>She watches TV.</td><td>She doesn't watch TV.</td><td>Does she watch TV?</td></tr><tr><td>They play games.</td><td>They don't play games.</td><td>Do they play games?</td></tr></table><p>Sıklık sorusu: <b>How often</b> do you go to the gym? — Twice a week.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Selin goes to the library on Monday, Wednesday and Friday.\" Bunu bir sıklık ifadesiyle yazınız.",
+     "adim": [
+      "Haftada 3 gün gidiyor",
+      "three times a week"
+     ],
+     "cevap": "Selin goes to the library three times a week."
+    },
+    {
+     "s": "Kelimeleri sıraya koyunuz: late / is / never / he",
+     "adim": [
+      "Özne: he",
+      "be fiili: is",
+      "Sıklık zarfı be fiilinden sonra: never",
+      "late"
+     ],
+     "cevap": "He is never late."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"I ____ go to school by bus. I take the bus every day.\"",
+     "o": [
+      "never",
+      "always",
+      "rarely",
+      "seldom"
+     ],
+     "d": 1,
+     "c": "\"every day\" her zaman anlamındadır: always."
+    },
+    {
+     "s": "Which sentence is <b>correct</b>?",
+     "o": [
+      "She always is happy.",
+      "She is always happy.",
+      "Always she is happy.",
+      "She is happy always is."
+     ],
+     "d": 1,
+     "c": "Sıklık zarfı \"is\"den sonra gelir."
+    },
+    {
+     "s": "\"____ do you play computer games?\" — \"Every evening.\"",
+     "o": [
+      "How much",
+      "How often",
+      "How many",
+      "How long"
+     ],
+     "d": 1,
+     "c": "Sıklık sorusu \"How often\" ile sorulur."
+    },
+    {
+     "s": "\"My brother ____ his teeth twice a day.\"",
+     "o": [
+      "brush",
+      "brushes",
+      "brushing",
+      "is brush"
+     ],
+     "d": 1,
+     "c": "He/She/It ile -es eklenir: brushes."
+    },
+    {
+     "s": "\"rarely\" kelimesi \"sometimes\" kelimesinden daha sık bir durumu anlatır.",
+     "dy": false,
+     "c": "rarely (nadiren) sometimes'tan daha seyrektir."
+    },
+    {
+     "s": "\"Does Ali hang out with friends?\" sorusuna olumsuz kısa cevap veriniz: \"No, he ____.\"",
+     "d": [
+      "doesn't",
+      "does not"
+     ],
+     "c": "Does ile sorulan soruya kısa cevap: No, he doesn't."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Read: \"Kerem is 14. He adores playing the guitar but he can't stand doing homework. He usually hangs out with friends at weekends.\" Kerem neyi sevmez?",
+   "adim": [
+    "\"can't stand\" = dayanamamak",
+    "ardından \"doing homework\" gelir"
+   ],
+   "cevap": "Ödev yapmayı sevmez (nefret eder)."
+  },
+  {
+   "s": "\"I like rock music. My sister doesn't like it.\" cümlelerini \"but\" ile birleştiriniz.",
+   "adim": [
+    "İki zıt durum \"but\" ile bağlanır",
+    "İkinci cümledeki \"it\" yerine anlam korunur"
+   ],
+   "cevap": "I like rock music, but my sister doesn't like it."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Teenagers ____ chatting online with friends.\"",
+   "o": [
+    "enjoy",
+    "enjoys",
+    "enjoying",
+    "are enjoy"
+   ],
+   "d": 0,
+   "c": "Çoğul özne (teenagers) ile fiil yalın: enjoy."
+  },
+  {
+   "s": "\"I find shopping boring. I ____ it.\"",
+   "o": [
+    "love",
+    "adore",
+    "dislike",
+    "am fond of"
+   ],
+   "d": 2,
+   "c": "\"boring\" diyen kişi sevmez: dislike."
+  },
+  {
+   "s": "\"How often do you go to the cinema?\"",
+   "o": [
+    "At 8 p.m.",
+    "Once a month.",
+    "With my friends.",
+    "By bus."
+   ],
+   "d": 1,
+   "c": "Sıklık sorusuna sıklık cevabı: once a month."
+  },
+  {
+   "s": "\"She ____ late for school.\" (hiçbir zaman)",
+   "o": [
+    "is never",
+    "never is",
+    "never be",
+    "is not never"
+   ],
+   "d": 0,
+   "c": "be fiilinden sonra zarf: is never."
+  },
+  {
+   "s": "\"I would rather read a book than watch TV.\" cümlesine göre kişi kitap okumayı tercih eder.",
+   "dy": true,
+   "c": "would rather A than B → A tercih edilir."
+  },
+  {
+   "s": "Which one is an activity that teens <b>usually</b> do at weekends?",
+   "o": [
+    "hang out with friends",
+    "go to work",
+    "pay bills",
+    "drive a car"
+   ],
+   "d": 0,
+   "c": "Gençler hafta sonu arkadaşlarıyla takılır."
+  },
+  {
+   "s": "\"Zehra is fond of ____ pictures.\"",
+   "o": [
+    "draws",
+    "drawing",
+    "to drew",
+    "draw"
+   ],
+   "d": 1,
+   "c": "\"be fond of\" + V-ing."
+  },
+  {
+   "s": "\"I go swimming on Tuesdays and Saturdays.\" → \"I go swimming ____ a week.\" Boşluğa tek kelime yazınız.",
+   "d": [
+    "twice"
+   ],
+   "c": "Haftada iki kez: twice a week."
+  }
+ ]
+}

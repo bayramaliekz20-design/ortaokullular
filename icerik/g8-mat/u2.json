@@ -1,0 +1,103 @@
+{
+  "no": 2,
+  "ad": "Üslü İfadeler",
+  "saat": 15,
+  "ciktilar": ["M.8.1.2.1", "M.8.1.2.2", "M.8.1.2.3", "M.8.1.2.4", "M.8.1.2.5"],
+  "konular": [
+    {
+      "no": 1,
+      "ad": "Tam sayıların kuvvetleri",
+      "ciktilar": ["M.8.1.2.1 Tam sayıların, tam sayı kuvvetlerini hesaplar"],
+      "anlatim": [
+        {"b": "Üslü ifade", "h": "<p>aⁿ ifadesinde a <b>taban</b>, n <b>üs</b>tür ve a'nın n tane çarpımını gösterir: 3⁴ = 3 × 3 × 3 × 3 = 81.</p><ul><li>a¹ = a</li><li>a⁰ = 1 (a ≠ 0)</li><li>1ⁿ = 1</li></ul>"},
+        {"b": "Negatif tabanlar", "h": "<p>Negatif bir sayının <b>çift</b> kuvveti pozitif, <b>tek</b> kuvveti negatiftir:</p><p>(−2)⁴ = 16     (−2)³ = −8</p><div class='box warn'><b>Parantez farkı</b>(−3)² = (−3) × (−3) = 9 ama −3² = −(3 × 3) = −9. Parantez yoksa üs yalnızca sayıya etki eder.</div>"},
+        {"b": "Negatif üs", "h": "<p>Negatif üs, sayının <b>çarpma işlemine göre tersini</b> alır:</p><p>a⁻ⁿ = {{1/aⁿ}}    Örnek: 2⁻³ = {{1/8}},  5⁻¹ = {{1/5}},  ({{2/3}})⁻² = ({{3/2}})² = {{9/4}}</p><div class='box key'><b>İpucu</b>Negatif üs sayının işaretini değiştirmez: 2⁻² pozitif bir sayıdır ({{1/4}}).</div>"}
+      ],
+      "ornekler": [
+        {"s": "(−1)¹⁰¹ + (−1)¹⁰⁰ + 1⁹⁹ işleminin sonucu kaçtır?", "adim": ["(−1)¹⁰¹: tek kuvvet → −1", "(−1)¹⁰⁰: çift kuvvet → 1", "1⁹⁹ = 1", "−1 + 1 + 1"], "cevap": "1"},
+        {"s": "4⁻² işleminin sonucu kaçtır?", "adim": ["4⁻² = {{1/4²}}", "4² = 16"], "cevap": "{{1/16}}"},
+        {"s": "−2⁴ ile (−2)⁴ arasındaki fark kaçtır? (−2⁴ − (−2)⁴)", "adim": ["−2⁴ = −16", "(−2)⁴ = 16", "−16 − 16"], "cevap": "−32"}
+      ],
+      "test": [
+        {"s": "(−3)³ kaçtır?", "d": ["-27", "−27"], "c": "Negatif sayının tek kuvveti negatif: −27."},
+        {"s": "5⁰ + 0⁵ kaçtır?", "d": ["1"], "num": true, "c": "5⁰ = 1, 0⁵ = 0."},
+        {"s": "2⁻⁴ ifadesinin değeri hangisidir?", "o": ["−16", "−8", "{{1/16}}", "{{1/8}}"], "d": 2, "c": "{{1/2⁴}} = {{1/16}}."},
+        {"s": "Hangisinin sonucu negatiftir?", "o": ["(−4)²", "(−1)⁸", "−5²", "(−2)⁰"], "d": 2, "c": "−5² = −25."},
+        {"s": "({{1/3}})⁻² kaçtır?", "d": ["9"], "num": true, "c": "Ters çevir: 3² = 9."},
+        {"s": "(−2)⁵ ile 2⁵ birbirine eşittir.", "dy": false, "c": "(−2)⁵ = −32, 2⁵ = 32."},
+        {"s": "10⁻³ sayısının ondalık gösterimi hangisidir?", "o": ["0,01", "0,001", "−1000", "0,0001"], "d": 1, "c": "{{1/1000}} = 0,001."},
+        {"s": "3² + 3⁰ − 3⁻¹ işleminin sonucu hangisidir?", "o": ["{{29/3}}", "{{31/3}}", "10", "9"], "d": 0, "c": "9 + 1 − {{1/3}} = {{30/3}} − {{1/3}} = {{29/3}}."}
+      ]
+    },
+    {
+      "no": 2,
+      "ad": "Üslü ifadelerle işlemler",
+      "ciktilar": ["M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur"],
+      "anlatim": [
+        {"b": "Çarpma ve bölme", "h": "<ul><li>Tabanlar aynıysa çarpmada üsler toplanır: aᵐ × aⁿ = aᵐ⁺ⁿ.  2³ × 2⁴ = 2⁷</li><li>Tabanlar aynıysa bölmede üsler çıkarılır: aᵐ ÷ aⁿ = aᵐ⁻ⁿ.  5⁶ ÷ 5² = 5⁴</li><li>Üsler aynıysa tabanlar çarpılır: aⁿ × bⁿ = (a × b)ⁿ.  2³ × 5³ = 10³</li><li>Üssün üssü: (aᵐ)ⁿ = aᵐ·ⁿ.  (3²)⁴ = 3⁸</li></ul>"},
+        {"b": "Toplama ve çıkarma", "h": "<p>Üslü ifadelerde toplama ve çıkarma yapmak için <b>taban ve üsler aynı</b> olmalıdır; katsayılar toplanır:</p><p>3 × 2⁵ + 4 × 2⁵ = 7 × 2⁵     ve     2⁵ + 2⁵ = 2 × 2⁵ = 2⁶</p><div class='box warn'><b>Sık yapılan hata</b>2³ + 2⁴ ≠ 2⁷. Doğrusu: 8 + 16 = 24. Ortak çarpan parantezine alınabilir: 2³(1 + 2) = 24.</div>"},
+        {"b": "Tabanları eşitlemek", "h": "<p>4, 8, 16, 32 gibi sayılar 2'nin kuvveti; 9, 27, 81 ise 3'ün kuvvetidir. Soru çözerken tabanlar aynı yapılır:</p><p>8² × 4³ = (2³)² × (2²)³ = 2⁶ × 2⁶ = 2¹²</p>"}
+      ],
+      "ornekler": [
+        {"s": "{{2⁵ × 2³/2⁶}} işleminin sonucu kaçtır?", "adim": ["Pay: 2⁵⁺³ = 2⁸", "2⁸ ÷ 2⁶ = 2²"], "cevap": "4"},
+        {"s": "3¹⁰ + 3¹⁰ + 3¹⁰ toplamını 3'ün kuvveti olarak yazınız.", "adim": ["Aynı terimden 3 tane: 3 × 3¹⁰", "3¹ × 3¹⁰ = 3¹¹"], "cevap": "3¹¹"},
+        {"s": "27⁴ = 9ⁿ ise n kaçtır?", "adim": ["27⁴ = (3³)⁴ = 3¹²", "9ⁿ = (3²)ⁿ = 3²ⁿ", "2n = 12"], "cevap": "6"}
+      ],
+      "test": [
+        {"s": "5³ × 5⁴ ifadesi hangisine eşittir?", "o": ["5⁷", "5¹²", "25⁷", "10⁷"], "d": 0, "c": "Üsler toplanır."},
+        {"s": "7⁹ ÷ 7⁶ kaçtır?", "d": ["343"], "num": true, "c": "7³ = 343."},
+        {"s": "(2³)⁻² ifadesinin değeri hangisidir?", "o": ["{{1/64}}", "−64", "{{1/32}}", "64"], "d": 0, "c": "2⁻⁶ = {{1/64}}."},
+        {"s": "4⁵ + 4⁵ + 4⁵ + 4⁵ toplamı hangisidir?", "o": ["4⁶", "4²⁰", "16⁵", "4⁹"], "d": 0, "c": "4 × 4⁵ = 4⁶."},
+        {"s": "2⁶ × 5⁶ sayısı kaç basamaklıdır?", "d": ["7"], "num": true, "c": "10⁶ = 1 000 000: 7 basamak."},
+        {"s": "2³ + 2³ = 2⁶ eşitliği doğrudur.", "dy": false, "c": "2³ + 2³ = 2 × 2³ = 2⁴ = 16."},
+        {"s": "8³ = 2ⁿ ise n kaçtır?", "d": ["9"], "num": true, "c": "(2³)³ = 2⁹."},
+        {"s": "{{3⁻² × 3⁵/3²}} işleminin sonucu kaçtır?", "d": ["3"], "num": true, "c": "3⁻²⁺⁵⁻² = 3¹ = 3."}
+      ]
+    },
+    {
+      "no": 3,
+      "ad": "Ondalık gösterimler ve bilimsel gösterim",
+      "ciktilar": ["M.8.1.2.3 Ondalık gösterimleri 10'un tam sayı kuvvetleriyle çözümler", "M.8.1.2.4 Bir sayıyı 10'un farklı kuvvetlerini kullanarak ifade eder", "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder"],
+      "anlatim": [
+        {"b": "10'un kuvvetleriyle çözümleme", "h": "<p>10⁰ = 1, 10¹ = 10, 10² = 100, 10⁻¹ = 0,1, 10⁻² = 0,01, 10⁻³ = 0,001</p><p>82,53 = 8 × 10¹ + 2 × 10⁰ + 5 × 10⁻¹ + 3 × 10⁻²</p><p>Bir sayıyı farklı biçimlerde yazabiliriz: 3 400 = 34 × 10² = 340 × 10¹ = 0,34 × 10⁴.</p>"},
+        {"b": "Bilimsel gösterim", "h": "<p>Bir sayının <b>a × 10ⁿ</b> biçiminde, <b>1 ≤ a &lt; 10</b> ve n bir tam sayı olacak şekilde yazılmasına bilimsel gösterim denir.</p><div class='scroll'><table class='t'><tr><th>Sayı</th><th>Bilimsel gösterim</th></tr><tr><td>150 000 000 km (Dünya–Güneş)</td><td>1,5 × 10⁸</td></tr><tr><td>0,000 007 m (alyuvar çapı)</td><td>7 × 10⁻⁶</td></tr><tr><td>45 × 10³</td><td>4,5 × 10⁴</td></tr></table></div><div class='box key'><b>Kural</b>Virgülü sola kaydırdıkça üs artar, sağa kaydırdıkça üs azalır. 1'den küçük sayılarda üs negatiftir.</div>"},
+        {"b": "Karşılaştırma", "h": "<p>Bilimsel gösterimdeki sayılarda önce üslere bakılır; üssü büyük olan daha büyüktür. Üsler eşitse katsayılar karşılaştırılır: 3,2 × 10⁵ &gt; 9,8 × 10⁴.</p>"}
+      ],
+      "ornekler": [
+        {"s": "0,000 042 sayısını bilimsel gösterimle yazınız.", "adim": ["Katsayı 1 ile 10 arasında olmalı: 4,2", "Virgül 5 basamak sağa kaydı: üs −5"], "cevap": "4,2 × 10⁻⁵"},
+        {"s": "360 × 10⁻⁷ sayısını bilimsel gösterimle yazınız.", "adim": ["360 = 3,6 × 10²", "3,6 × 10² × 10⁻⁷ = 3,6 × 10⁻⁵"], "cevap": "3,6 × 10⁻⁵"},
+        {"s": "Bir bakteri 2 × 10⁻⁶ m uzunluğundadır. 5 × 10³ tanesi uç uca eklenirse toplam uzunluk kaç metre olur?", "adim": ["(2 × 5) × 10⁻⁶⁺³ = 10 × 10⁻³", "= 10⁻² m"], "cevap": "10⁻² m = 0,01 m"}
+      ],
+      "test": [
+        {"s": "Hangisi bilimsel gösterimdir?", "o": ["12 × 10⁴", "0,8 × 10³", "5,07 × 10⁻²", "10 × 10²"], "d": 2, "c": "Katsayı 1 ile 10 arasında olmalı: 5,07."},
+        {"s": "6 700 000 sayısının bilimsel gösterimi hangisidir?", "o": ["67 × 10⁵", "6,7 × 10⁶", "6,7 × 10⁵", "0,67 × 10⁷"], "d": 1, "c": "Virgül 6 basamak sola: 6,7 × 10⁶."},
+        {"s": "4 × 10⁻³ sayısının ondalık gösterimi hangisidir?", "o": ["0,04", "0,004", "4000", "0,0004"], "d": 1, "c": "4 × 0,001 = 0,004."},
+        {"s": "5,03 = 5 × 10⁰ + 3 × 10ⁿ ise n kaçtır?", "d": ["-2", "−2"], "c": "3 yüzde birler basamağında: 10⁻²."},
+        {"s": "Hangisi en büyüktür?", "o": ["9,9 × 10⁴", "1,2 × 10⁵", "8 × 10³", "9,99 × 10⁻⁵"], "d": 1, "c": "Üssü en büyük olan 10⁵."},
+        {"s": "0,25 × 10⁶ sayısının bilimsel gösterimdeki üssü kaçtır?", "d": ["5"], "num": true, "c": "0,25 × 10⁶ = 2,5 × 10⁵."},
+        {"s": "1'den küçük pozitif sayıların bilimsel gösteriminde 10'un üssü negatiftir.", "dy": true, "c": "Örneğin 0,3 = 3 × 10⁻¹."},
+        {"s": "Işık saniyede yaklaşık 3 × 10⁵ km yol alır. 2 × 10² saniyede kaç km yol alır?", "o": ["6 × 10⁷", "6 × 10¹⁰", "5 × 10⁷", "6 × 10³"], "d": 0, "c": "6 × 10⁵⁺² = 6 × 10⁷ km."}
+      ]
+    }
+  ],
+  "ornekler": [
+    {"s": "{{16² × 8³/4⁵}} işleminin sonucunu 2'nin kuvveti olarak yazınız.", "adim": ["16² = 2⁸, 8³ = 2⁹, 4⁵ = 2¹⁰", "2⁸⁺⁹⁻¹⁰ = 2⁷"], "cevap": "2⁷"},
+    {"s": "Bir telefonun hafızası 1,28 × 10¹¹ bayttır. Her biri 4 × 10⁶ bayt olan fotoğraflardan en çok kaç tane saklanabilir?", "adim": ["(1,28 ÷ 4) × 10¹¹⁻⁶ = 0,32 × 10⁵", "0,32 × 10⁵ = 32 000"], "cevap": "32 000 fotoğraf"},
+    {"s": "a = 2⁻¹, b = 3⁻¹, c = 4⁻¹ sayılarını küçükten büyüğe sıralayınız.", "adim": ["a = {{1/2}}, b = {{1/3}}, c = {{1/4}}", "Payları eşit kesirlerde paydası büyük olan küçüktür."], "cevap": "c < b < a"},
+    {"s": "5⁴ + 5⁴ + 5⁴ + 5⁴ + 5⁴ = 25ˣ ise x kaçtır?", "adim": ["Sol taraf: 5 × 5⁴ = 5⁵", "25ˣ = 5²ˣ", "2x = 5"], "cevap": "{{5/2}}"}
+  ],
+  "test": [
+    {"s": "(−2)⁴ − 2⁴ işleminin sonucu kaçtır?", "d": ["0"], "num": true, "c": "16 − 16 = 0."},
+    {"s": "9⁻¹ × 3³ işleminin sonucu kaçtır?", "d": ["3"], "num": true, "c": "3⁻² × 3³ = 3."},
+    {"s": "Hangisi 2¹⁰'a eşit değildir?", "o": ["4⁵", "32²", "2⁵ + 2⁵", "1024"], "d": 2, "c": "2⁵ + 2⁵ = 2⁶."},
+    {"s": "0,00052 sayısının bilimsel gösterimi hangisidir?", "o": ["5,2 × 10⁻⁴", "52 × 10⁻⁵", "5,2 × 10⁻³", "0,52 × 10⁻³"], "d": 0, "c": "Virgül 4 basamak sağa."},
+    {"s": "(3²)³ ÷ 3⁴ işleminin sonucu kaçtır?", "d": ["9"], "num": true, "c": "3⁶ ÷ 3⁴ = 3² = 9."},
+    {"s": "2⁸ × 5⁵ sayısı kaç basamaklıdır?", "d": ["6"], "num": true, "c": "2³ × (2⁵ × 5⁵) = 8 × 10⁵ = 800 000: 6 basamak."},
+    {"s": "Dünya'nın kütlesi yaklaşık 6 × 10²⁴ kg, Ay'ın kütlesi yaklaşık 7,3 × 10²² kg'dır. Hangisi doğrudur?", "o": ["Ay'ın kütlesi daha büyüktür", "Dünya'nın kütlesi Ay'ınkinin yaklaşık 80 katıdır", "Kütleler eşittir", "Dünya'nın kütlesi Ay'ınkinin yaklaşık 8 katıdır"], "d": 1, "c": "600 × 10²² ÷ 7,3 × 10²² ≈ 82."},
+    {"s": "3⁰ + 3⁻¹ + 3⁻² toplamı kaçtır?", "o": ["{{13/9}}", "{{4/9}}", "1", "{{3/9}}"], "d": 0, "c": "1 + {{1/3}} + {{1/9}} = {{9/9}} + {{3/9}} + {{1/9}} = {{13/9}}."},
+    {"s": "4,5 × 10⁻³ < 4,5 × 10⁻²", "dy": true, "c": "0,0045 < 0,045."},
+    {"s": "2ˣ = 32 ise 2ˣ⁻² kaçtır?", "d": ["8"], "num": true, "c": "x = 5; 2³ = 8."},
+    {"s": "7 × 10⁻³ + 2 × 10⁻² işleminin sonucu hangisidir?", "o": ["9 × 10⁻⁵", "0,027", "0,72", "9 × 10⁻³"], "d": 1, "c": "0,007 + 0,02 = 0,027."},
+    {"s": "Bir virüsün boyu 1,5 × 10⁻⁷ m'dir. Bunu nanometre (1 nm = 10⁻⁹ m) cinsinden yazınız.", "d": ["150"], "num": true, "c": "1,5 × 10⁻⁷ ÷ 10⁻⁹ = 1,5 × 10² = 150 nm."}
+  ]
+}
