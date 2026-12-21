@@ -363,6 +363,270 @@ function viewWrong() {
   };
 }
 
+/* ---------- sınavlar: LGS, İOKBS, OYSS, SBS ---------- */
+let SV = null;            // sinavlar.json
+let run = null;           // çalışan deneme
+let timerId = null;
+S.exams ||= {};
+const sinavlar = async () => SV || (SV = await load('sinavlar.json'));
+function rng(seed) { let s = seed >>> 0 || 1; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+function shuffle(a, r) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const hashStr = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+
+// Bir dersin bütün çoktan seçmeli sorularını ünite bilgisiyle toplar
+async function mcPool(g, d) {
+  const e = katalog.siniflar[g]?.dersler[d]; if (!e?.hazir) return [];
+  const data = await load(e.dosya), out = [];
+  data.uniteler.forEach(u => {
+    const add = (q, yer) => { if (q.o && q.o.length === 4) out.push({ ...q, _u: u.no, _yer: yer }); };
+    u.konular.forEach(k => k.test.forEach((q, i) => add(q, `${u.no}.${k.no}#${i}`)));
+    u.test.forEach((q, i) => add(q, `${u.no}#${i}`));
+  });
+  return out;
+}
+const testDers = (sv, g, d) => sv.sinifFarki?.[g]?.[d] || d;
+
+// Ünitelere yayılmış, birbiriyle çakışmayan denemeler: havuz karıştırılır, sırayla denemelere dağıtılır
+async function denemeSayisi(sv, g) {
+  let n = 99;
+  for (const o of sv.oturumlar) for (const t of o.testler) n = Math.min(n, Math.floor((await mcPool(g, testDers(sv, g, t.ders))).length / t.adet));
+  return Math.max(0, Math.min(n, 8));
+}
+async function denemeKur(sv, g, no, otId) {
+  const n = await denemeSayisi(sv, g), o = sv.oturumlar.find(x => x.id === otId);
+  const tests = [];
+  for (const t of o.testler) {
+    const d = testDers(sv, g, t.ders);
+    const pool = shuffle(await mcPool(g, d), rng(hashStr(`${sv.id}-${g}-${d}`)));
+    pool.sort((a, b) => a._u - b._u);
+    const mine = pool.filter((q, i) => i % n === no - 1).slice(0, t.adet);
+    tests.push({ ders: d, ad: katalog.dersler[d].ad, qs: mine.map(q => ({ ...q, _wid: `${sv.id}:g${g}-${d}#${q._yer}` })) });
+  }
+  return { o, tests };
+}
+
+function fmtTime(s) { s = Math.max(0, s); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }
+
+async function viewSinavlar() {
+  navOn('sinav'); setColor('#1d3b35');
+  const sv = await sinavlar(), g = S.grade;
+  const cards = sv.sinavlar.map(x => {
+    const ok = x.siniflar.includes(g);
+    return `<a class="subj exam ${ok ? '' : 'off'}" href="${ok ? `#s-${x.id}-${g}` : `#s-${x.id}-${x.siniflar[0]}`}" style="--c:${x.renk}">
+      <span class="tag ${ok ? '' : 'soon'}">${ok ? g + '. sınıf' : x.siniflar.join(', ') + '. sınıflar'}</span>
+      <span class="dot">${esc(x.ad.slice(0, 1))}</span><h3>${esc(x.ad)}</h3><small>${esc(x.uzun)}</small></a>`;
+  }).join('');
+  $app.innerHTML = `<section class="shead" style="background:var(--board)"><div class="wrap"><h1>Sınavlar</h1>
+    <div>Gerçek sınav biçiminde, süreli deneme ve yazılı provası. Optik form, net hesabı ve ders ders analiz.</div></div></section>
+    <div class="wrap">
+      <div class="grades" role="tablist" aria-label="Sınıf seçimi">${['5', '6', '7', '8'].map(x => `<button class="chip ${x === g ? 'on' : ''}" data-grade="${x}">${x}. sınıf</button>`).join('')}</div>
+      <div class="subjects">${cards}</div>
+    </div>`;
+  $app.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => { S.grade = b.dataset.grade; save(); viewSinavlar(); });
+}
+
+function examHead(sv, g, alt) {
+  return `<section class="shead" style="--c:${sv.renk};background:${sv.renk}"><div class="wrap">
+    <div class="crumb"><a href="#sinavlar">Sınavlar</a> · ${g}. sınıf</div><h1>${esc(sv.ad)}</h1><div>${esc(alt || sv.uzun)}</div></div></section>`;
+}
+
+async function viewSinav(id, g) {
+  navOn('sinav');
+  const sv = (await sinavlar()).sinavlar.find(x => x.id === id);
+  if (!sv || !sv.siniflar.includes(g)) return notFound();
+  setColor(sv.renk);
+  const other = sv.siniflar.length > 1 ? `<div class="grades">${sv.siniflar.map(x => `<a class="chip ${x === g ? 'on' : ''}" href="#s-${id}-${x}">${x}. sınıf</a>`).join('')}</div>` : '';
+  let body = '';
+  if (sv.tur === 'test') {
+    const n = await denemeSayisi(sv, g);
+    const fmtTbl = sv.oturumlar.map(o => `<tr><td>${esc(o.ad)}</td><td>${o.testler.map(t => `${esc(katalog.dersler[testDers(sv, g, t.ders)].ad)} ${t.adet}`).join(', ')}</td><td>${o.sure} dk</td></tr>`).join('');
+    const rows = [];
+    for (let i = 1; i <= n; i++) {
+      rows.push(`<div class="unit"><header><span class="no">${i}</span><div><b>${esc(sv.ad)} Deneme ${i}</b><small>Ortaokullular soru bankasından, ünitelere dağıtılmış</small></div></header>
+        <ul class="klist">${sv.oturumlar.map(o => { const r = S.exams[`${id}-${g}-${i}-${o.id}`];
+          return `<li><a href="#s-${id}-${g}-d${i}-${o.id}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : '▶'}</span><span>${esc(o.ad)} · ${o.testler.reduce((a, t) => a + t.adet, 0)} soru · ${o.sure} dk</span><span class="st ${r ? 'done' : ''}">${r ? 'Net: ' + r.net : ''}</span></a></li>`; }).join('')}</ul></div>`);
+    }
+    body = `<div class="box key">${esc(sv.bilgi)}</div>
+      <table class="t"><tr><th>Oturum</th><th>Testler (soru sayısı)</th><th>Süre</th></tr>${fmtTbl}</table>
+      <p class="prog-note">Net = Doğru − Yanlış ÷ ${sv.ceza}. Boş bırakılan soru puanı düşürmez.</p>
+      <h2>Denemeler</h2>${rows.join('') || '<p class="empty">Bu sınıf için deneme hazırlanıyor.</p>'}
+      <h2>Çıkmış sorular</h2><div class="box">MEB'in yayımladığı geçmiş yıl soru kitapçıkları cevap anahtarlarıyla birlikte buraya eklenecek.</div>`;
+  } else if (sv.tur === 'yazili') {
+    const dersler = sv.dersler.filter(d => !(sv.haric?.[g] || []).includes(d) && katalog.siniflar[g].dersler[d]?.hazir);
+    body = `<div class="box key">${esc(sv.bilgi)}</div>
+      <p>Her ders için dönemin iki ortak yazılısına prova yap. Kapsam, MEB yıllık planındaki ünite sırasına göre belirlendi. Açık uçlu sorularda cevabını yazdıktan sonra cevap anahtarıyla karşılaştırıp kendi puanını ver; kısa cevaplı sorular otomatik değerlendirilir.</p>
+      ${dersler.map(d => `<div class="unit"><header><span class="no" style="background:${katalog.dersler[d].renk}">${esc(katalog.dersler[d].ad.slice(0, 1))}</span><div><b>${esc(katalog.dersler[d].ad)}</b></div></header>
+        <ul class="klist">${YAZILI.map(y => { const r = S.exams[`oyss-${g}-${d}-${y.id}`];
+          return `<li><a href="#s-oyss-${g}-y-${d}-${y.id}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : '✎'}</span><span>${y.ad}</span><span class="st ${r ? 'done' : ''}">${r ? r.puan + ' puan' : ''}</span></a></li>`; }).join('')}</ul></div>`).join('')}`;
+  } else {
+    body = `<div class="box key">${esc(sv.bilgi)}</div><p class="empty">SBS çıkmış soruları hazırlanıyor.</p>`;
+  }
+  $app.innerHTML = examHead(sv, g) + `<div class="wrap"><div class="units">${other}${body}</div></div>`;
+}
+
+/* ----- süreli deneme ----- */
+async function startDeneme(id, g, no, otId) {
+  const sv = (await sinavlar()).sinavlar.find(x => x.id === id);
+  if (!sv || sv.tur !== 'test' || !sv.siniflar.includes(g)) return notFound();
+  const { o, tests } = await denemeKur(sv, g, no, otId);
+  if (!o || !tests.length || tests.some(t => !t.qs.length)) return notFound();
+  const qs = []; tests.forEach((t, ti) => t.qs.forEach(q => qs.push({ ...q, _t: ti })));
+  run = { key: `${id}-${g}-${no}-${otId}`, sv, g, no, o, tests, qs, ans: Array(qs.length).fill(null), i: 0, end: Date.now() + o.sure * 60000, start: Date.now(), done: false };
+  drawRun();
+}
+function drawRun() {
+  navOn('sinav'); setColor(run.sv.renk);
+  if (location.search === '?test') window.__run = run; // yalnızca otomatik denetim için
+  clearInterval(timerId);
+  const { qs, i, ans, tests } = run, q = qs[i], t = tests[q._t];
+  $app.innerHTML = `<div class="runbar" style="--c:${run.sv.renk}"><div class="wrap">
+      <b>${esc(run.sv.ad)} Deneme ${run.no} · ${esc(run.o.ad)}</b>
+      <span class="clock" id="clock" aria-live="off">${fmtTime(Math.round((run.end - Date.now()) / 1000))}</span>
+      <button class="btn" id="finish">Sınavı bitir</button></div></div>
+    <div class="wrap"><div class="quiz">
+      <div class="qtop"><span>${esc(t.ad)}</span><span>Soru ${i + 1} / ${qs.length}</span></div>
+      <div class="qtext">${fmt(q.s)}</div>
+      <div class="opts">${q.o.map((o, j) => `<button class="opt ${ans[i] === j ? 'sel' : ''}" data-v="${j}"><span class="L">${LET[j]}</span><span>${fmt(o)}</span></button>`).join('')}</div>
+      <div class="next" style="justify-content:space-between">
+        <button class="btn ghost" id="prev" ${i ? '' : 'disabled'}>Önceki</button>
+        ${ans[i] != null ? '<button class="btn ghost" id="clear">İşareti kaldır</button>' : ''}
+        <button class="btn" id="nxt">${i + 1 < qs.length ? 'Sonraki' : 'Optik forma bak'}</button>
+      </div>
+      <h3 class="optik-h">Optik form</h3>
+      <div class="optik">${tests.map((tt, ti) => `<div><small>${esc(tt.ad)}</small><div class="cells">${qs.map((x, k) => x._t === ti ? `<button class="cell ${k === i ? 'cur' : ''} ${ans[k] != null ? 'on' : ''}" data-k="${k}" aria-label="Soru ${k + 1}">${ans[k] != null ? LET[ans[k]] : k + 1}</button>` : '').join('')}</div></div>`).join('')}</div>
+    </div></div>`;
+  const go = k => { run.i = Math.max(0, Math.min(qs.length - 1, k)); drawRun(); };
+  $app.querySelectorAll('.opt').forEach(b => b.onclick = () => { run.ans[i] = +b.dataset.v; drawRun(); });
+  $app.querySelectorAll('.cell').forEach(b => b.onclick = () => go(+b.dataset.k));
+  document.getElementById('prev').onclick = () => go(i - 1);
+  document.getElementById('nxt').onclick = () => i + 1 < qs.length ? go(i + 1) : document.querySelector('.optik').scrollIntoView({ behavior: 'smooth' });
+  const cl = document.getElementById('clear'); if (cl) cl.onclick = () => { run.ans[i] = null; drawRun(); };
+  const fin = document.getElementById('finish');
+  fin.onclick = () => {
+    const bos = run.ans.filter(a => a == null).length;
+    if (fin.dataset.sure || !bos) return finishRun();
+    fin.dataset.sure = 1; fin.textContent = `${bos} boş soru var. Yine de bitir`;
+  };
+  const tick = () => {
+    const left = Math.round((run.end - Date.now()) / 1000), c = document.getElementById('clock');
+    if (c) { c.textContent = fmtTime(left); c.classList.toggle('low', left < 300); }
+    if (left <= 0) finishRun();
+  };
+  timerId = setInterval(tick, 1000);
+}
+function finishRun() {
+  clearInterval(timerId);
+  const { qs, ans, tests, sv } = run;
+  const rows = tests.map((t, ti) => {
+    let D = 0, Y = 0, B = 0;
+    qs.forEach((q, k) => { if (q._t !== ti) return; if (ans[k] == null) B++; else if (ans[k] === q.d) D++; else Y++; });
+    return { ad: t.ad, n: t.qs.length, D, Y, B, net: +(D - Y / sv.ceza).toFixed(2) };
+  });
+  const net = +rows.reduce((a, r) => a + r.net, 0).toFixed(2), n = qs.length;
+  qs.forEach((q, k) => {
+    if (ans[k] === q.d) { if (S.wrong[q._wid]) delete S.wrong[q._wid]; }
+    else S.wrong[q._wid] = { q: (({ _t, _u, _yer, _wid, ...r }) => r)(q), src: `${sv.ad} Deneme ${run.no} · ${tests[q._t].ad}`, at: today() };
+  });
+  const prev = S.exams[run.key];
+  S.exams[run.key] = { net: prev ? Math.max(prev.net, net) : net, last: net, at: today() };
+  activity(rows.reduce((a, r) => a + r.D, 0) * 2);
+  run.done = true; run.rows = rows; run.net = net; run.sure = Math.round((Date.now() - run.start) / 1000);
+  drawRunResult();
+}
+function drawRunResult() {
+  const { rows, net, qs, ans, sv, g, tests } = run, n = qs.length;
+  const p = Math.round(Math.max(0, net) / n * 100);
+  $app.innerHTML = examHead(sv, g, `Deneme ${run.no} · ${run.o.ad} sonucu`) + `<div class="wrap"><div class="lesson">
+    <div class="result"><h2>Toplam net: ${net} / ${n}</h2><p>Başarı yüzdesi (nete göre): %${p} · Süre: ${fmtTime(run.sure)}</p></div>
+    <table class="t"><tr><th>Test</th><th>Soru</th><th>Doğru</th><th>Yanlış</th><th>Boş</th><th>Net</th></tr>
+      ${rows.map(r => `<tr><td>${esc(r.ad)}</td><td>${r.n}</td><td>${r.D}</td><td>${r.Y}</td><td>${r.B}</td><td><b>${r.net}</b></td></tr>`).join('')}</table>
+    <p class="prog-note">Yanlış ve boş bıraktığın sorular Yanlışlarım sayfasına eklendi.</p>
+    <div class="next" style="justify-content:flex-start"><a class="btn" href="#s-${sv.id}-${g}">Denemelere dön</a><button class="btn ghost" id="again">Denemeyi yeniden çöz</button></div>
+    <h2>Soru soru çözümler</h2>
+    ${qs.map((q, k) => { const ok = ans[k] === q.d; return `<div class="ex ${ok ? '' : 'bad'}"><div class="q"><span class="n">${k + 1}. ${esc(tests[q._t].ad)} · ${ans[k] == null ? 'Boş' : ok ? 'Doğru' : 'Yanlış (' + LET[ans[k]] + ')'}</span>${fmt(q.s)}
+      <ul class="opts-static">${q.o.map((o, j) => `<li class="${j === q.d ? 'right' : ''}"><b>${LET[j]})</b> ${fmt(o)}</li>`).join('')}</ul></div>
+      <footer><button class="btn ghost" data-open>Çözümü göster</button></footer><div class="sol"><div class="ans">Cevap: ${LET[q.d]}</div><p>${fmt(q.c)}</p></div></div>`; }).join('')}
+  </div></div>`;
+  bindExamples();
+  document.getElementById('again').onclick = () => startDeneme(sv.id, g, run.no, run.o.id);
+  window.scrollTo(0, 0);
+}
+
+/* ----- OYSS yazılı provası ----- */
+const YAZILI = [
+  { id: '1-1', ad: '1. dönem 1. ortak yazılı', a: 0, b: 0.25 },
+  { id: '1-2', ad: '1. dönem 2. ortak yazılı', a: 0, b: 0.5 },
+  { id: '2-1', ad: '2. dönem 1. ortak yazılı', a: 0.5, b: 0.75 },
+  { id: '2-2', ad: '2. dönem 2. ortak yazılı', a: 0.5, b: 1 }
+];
+async function yaziliKur(g, d, yid) {
+  const y = YAZILI.find(x => x.id === yid), e = katalog.siniflar[g]?.dersler[d];
+  if (!y || !e?.hazir) return null;
+  const data = await load(e.dosya), top = data.uniteler.reduce((a, u) => a + u.saat, 0);
+  let acc = 0; const units = [];
+  data.uniteler.forEach(u => { const st = acc / top; acc += u.saat; if (st >= y.a - 1e-9 && st < y.b - 1e-9) units.push(u); });
+  const r = rng(hashStr(`oyss-${g}-${d}-${yid}`));
+  const acik = [], kisa = [], dyq = [];
+  units.forEach(u => {
+    const exs = [...u.konular.flatMap(k => k.ornekler.map((x, i) => ({ ...x, _yer: `${u.no}.${k.no}#o${i}` }))), ...u.ornekler.map((x, i) => ({ ...x, _yer: `${u.no}#o${i}` }))];
+    acik.push(...exs.filter(x => !x.o));
+    const qs = [...u.konular.flatMap(k => k.test.map((q, i) => ({ ...q, _yer: `${u.no}.${k.no}#${i}` }))), ...u.test.map((q, i) => ({ ...q, _yer: `${u.no}#${i}` }))];
+    kisa.push(...qs.filter(q => !q.o && q.dy === undefined));
+    dyq.push(...qs.filter(q => q.dy !== undefined).map(q => ({ ...q, dy: undefined, s: `Doğru mu, yanlış mı? ${q.s}`, d: [q.dy ? 'doğru' : 'yanlış', q.dy ? 'd' : 'y'] })));
+  });
+  const A = shuffle(acik, r).slice(0, 5);
+  let K = shuffle(kisa, r).slice(0, 10 - A.length);
+  if (K.length + A.length < 10) K = [...K, ...shuffle(dyq, r).slice(0, 10 - A.length - K.length)];
+  const items = [...K.map(q => ({ tip: 'kisa', q })), ...A.map(x => ({ tip: 'acik', q: x }))];
+  return { y, units, items };
+}
+async function viewYazili(g, d, yid) {
+  navOn('sinav');
+  const sv = (await sinavlar()).sinavlar.find(x => x.id === 'oyss');
+  if (!sv.siniflar.includes(g) || (sv.haric?.[g] || []).includes(d)) return notFound();
+  const P = await yaziliKur(g, d, yid);
+  if (!P || !P.items.length) return notFound();
+  setColor(sv.renk);
+  const puan = 100 / P.items.length;
+  const st = { val: {}, self: {}, shown: {} };
+  const draw = () => {
+    $app.innerHTML = examHead(sv, g, `${katalog.dersler[d].ad} · ${P.y.ad} provası`) + `<div class="wrap"><div class="lesson">
+      <div class="outcomes"><b>Kapsam:</b> ${P.units.map(u => `${u.no}. ${esc(u.ad)}`).join(' · ')}</div>
+      <p>${P.items.length} soru, her biri ${Math.round(puan * 10) / 10} puan. Önce bütün soruları cevapla, sonra "Kâğıdı değerlendir" düğmesine bas.</p>
+      ${P.items.map((it, k) => `<div class="ex ${st.shown[k] ? 'open' : ''}"><div class="q"><span class="n">${k + 1}. soru (${it.tip === 'acik' ? 'açık uçlu' : 'kısa cevaplı'})</span>${fmt(it.q.s)}</div>
+        ${it.tip === 'acik'
+          ? `<textarea class="yaz" data-k="${k}" rows="4" placeholder="Çözümünü ve cevabını yaz">${esc(st.val[k] || '')}</textarea>`
+          : `<input class="yaz" data-k="${k}" value="${esc(st.val[k] || '')}" placeholder="Cevabın" autocomplete="off">`}
+        ${st.checked ? (it.tip === 'acik'
+          ? `<div class="sol" style="display:block"><b>Cevap anahtarı</b><ol>${it.q.adim.map(a => `<li>${fmt(a)}</li>`).join('')}</ol><div class="ans">Cevap: ${fmt(it.q.cevap)}</div>
+              <div class="selfs">Kendini puanla: ${[[1, 'Tam'], [0.5, 'Kısmen'], [0, 'Yanlış/boş']].map(([v, l]) => `<button class="chip ${st.self[k] === v ? 'on' : ''}" data-self="${k}" data-v="${v}">${l}</button>`).join('')}</div></div>`
+          : `<div class="feedback ${isRight(it.q, st.val[k] || '') ? 'ok' : 'no'}"><h3>${isRight(it.q, st.val[k] || '') ? 'Doğru' : 'Yanlış'}</h3><p>Cevap: <b>${fmt(answerText(it.q))}</b></p><div>${fmt(it.q.c)}</div></div>`) : ''}
+      </div>`).join('')}
+      <div class="next">${st.checked ? `<div id="total"></div>` : '<button class="btn" id="eval">Kâğıdı değerlendir</button>'}</div>
+    </div></div>`;
+    $app.querySelectorAll('.yaz').forEach(x => x.oninput = () => { st.val[x.dataset.k] = x.value; });
+    const ev = document.getElementById('eval'); if (ev) ev.onclick = () => { st.checked = true; draw(); score(); };
+    $app.querySelectorAll('[data-self]').forEach(b => b.onclick = () => { st.self[b.dataset.self] = +b.dataset.v; const y = scrollY; draw(); scrollTo(0, y); score(); });
+    if (st.checked) score();
+  };
+  const score = () => {
+    let p = 0, bekleyen = 0;
+    P.items.forEach((it, k) => {
+      if (it.tip === 'kisa') {
+        const ok = isRight(it.q, st.val[k] || ''); if (ok) p += puan;
+        const wid = `oyss:g${g}-${d}#${it.q._yer}`;
+        if (!ok) S.wrong[wid] = { q: (({ _yer, ...r }) => r)(it.q), src: `OYSS provası · ${katalog.dersler[d].ad} · ${P.y.ad}`, at: today() }; else delete S.wrong[wid];
+      } else if (st.self[k] == null) bekleyen++; else p += puan * st.self[k];
+    });
+    p = Math.round(p);
+    const el = document.getElementById('total');
+    if (el) el.innerHTML = bekleyen ? `<p class="prog-note">Açık uçlu ${bekleyen} soru için kendi puanını ver. Şu ana kadar: <b>${p} puan</b></p>` : `<div class="result"><h2>Yazılı puanın: ${p} / 100</h2><a class="btn" href="#s-oyss-${g}">Yazılı listesine dön</a></div>`;
+    if (!bekleyen) { S.exams[`oyss-${g}-${d}-${yid}`] = { puan: Math.max(S.exams[`oyss-${g}-${d}-${yid}`]?.puan || 0, p), at: today() }; }
+    save();
+  };
+  draw(); window.scrollTo(0, 0);
+}
+
 /* ---------- kaynaklar ---------- */
 function viewSources() {
   navOn('kaynaklar'); setColor('#1d3b35');
@@ -378,6 +642,8 @@ function viewSources() {
       </ul>
       <h2>İçerik</h2>
       <p>Konu anlatımları, çözümlü örnekler ve değerlendirme soruları bu uygulama için özgün olarak yazıldı. Ders kitaplarından ve yayınevi kaynaklarından soru kopyalanmadı. Sorular, MEB'in ölçme yaklaşımına uygun olarak gerçek yaşam bağlamı, kısa cevaplı ve çoktan seçmeli türlerle hazırlandı.</p>
+      <h2>Sınavlar</h2>
+      <p>LGS ve İOKBS denemeleri, gerçek sınavın bölüm, soru sayısı, süre ve net hesabıyla (3 yanlış 1 doğruyu götürür) kurulur; sorular bu uygulamanın soru bankasından seçilir. OYSS provaları MEB'in ortak yazılı sınav takvimindeki dönemlere göre açık uçlu ve kısa cevaplı sorulardan oluşur. Sınav biçimi bilgileri MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü duyurularına dayanır (<a href="https://odsgm.meb.gov.tr" rel="noopener">odsgm.meb.gov.tr</a>). MEB'in yayımladığı çıkmış soru kitapçıkları ve cevap anahtarları kaynak gösterilerek eklenecektir; yayınevi ve özel sitelerin soru bankaları kopyalanmaz.</p>
       <h2>Bu cihazdaki kayıtlar</h2>
       <p>İlerlemen, puanın ve yanlışların yalnızca bu tarayıcıda saklanır. Hesap ya da kişisel bilgi istenmez.</p>
       <div class="settings">
@@ -389,7 +655,7 @@ function viewSources() {
   document.getElementById('big').onclick = () => { S.big = !S.big; save(); document.body.classList.toggle('big', S.big); viewSources(); };
   const rb = document.getElementById('reset');
   rb.onclick = () => {
-    if (rb.dataset.sure) { S.read = {}; S.tests = {}; S.wrong = {}; S.xp = 0; S.days = []; delete S.last; save(); document.getElementById('resetMsg').textContent = 'İlerleme sıfırlandı.'; rb.textContent = 'İlerlemeyi sıfırla'; delete rb.dataset.sure; }
+    if (rb.dataset.sure) { S.read = {}; S.tests = {}; S.wrong = {}; S.exams = {}; S.xp = 0; S.days = []; delete S.last; save(); document.getElementById('resetMsg').textContent = 'İlerleme sıfırlandı.'; rb.textContent = 'İlerlemeyi sıfırla'; delete rb.dataset.sure; }
     else { rb.dataset.sure = 1; rb.textContent = 'Emin misin? Tekrar dokun'; }
   };
 }
@@ -399,6 +665,7 @@ function notFound() { $app.innerHTML = `<div class="wrap"><p class="empty">Sayfa
 /* ---------- yönlendirme ---------- */
 async function route() {
   const h = location.hash.slice(1);
+  clearInterval(timerId);
   try {
     if (!katalog) katalog = await load('katalog.json');
     if (!h || h === 'ana') {
@@ -409,6 +676,13 @@ async function route() {
     }
     if (h === 'yanlislar') return viewWrong();
     if (h === 'kaynaklar') return viewSources();
+    if (h === 'sinavlar') return viewSinavlar();
+    let x = h.match(/^s-([a-z]+)-([5-8])$/);
+    if (x) return viewSinav(x[1], x[2]);
+    x = h.match(/^s-([a-z]+)-([5-8])-d(\d+)-([a-z]+)$/);
+    if (x) return startDeneme(x[1], x[2], +x[3], x[4]);
+    x = h.match(/^s-oyss-([5-8])-y-([a-z]+)-(\d-\d)$/);
+    if (x) return viewYazili(x[1], x[2], x[3]);
     const m = h.match(/^g([5-8])-([a-z]+)(?:-u(\d+))?(?:-k(\d+))?(-ornek|-test)?$/);
     if (!m) return notFound();
     const [, g, d, u, k, tab = ''] = m;

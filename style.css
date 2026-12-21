@@ -160,3 +160,23 @@ table.t th{background:var(--card)}
 @media print{.top,.bottomnav,.tabs,.next,.btn{display:none!important}.ex .sol{display:block!important}}
 .qtop span:last-child{white-space:nowrap}
 p.not{background:var(--card);border-left:4px solid var(--yellow);padding:8px 12px;border-radius:8px}
+/* sınavlar */
+.subj.exam.off{opacity:.55}
+.runbar{position:sticky;top:0;z-index:15;background:var(--c);color:#fff}
+.runbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+.runbar b{flex:1;min-width:160px}
+.runbar .btn{background:#fff;color:var(--c)}
+.clock{font-variant-numeric:tabular-nums;font-size:20px;font-weight:700;padding:4px 10px;border-radius:8px;background:rgba(0,0,0,.18)}
+.clock.low{background:#ffd84a;color:#1d3b35}
+.optik-h{margin:28px 0 8px}
+.optik>div{margin:0 0 12px}
+.optik small{display:block;color:var(--soft);margin:0 0 6px}
+.cells{display:flex;flex-wrap:wrap;gap:6px}
+.cell{width:40px;height:40px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer}
+.cell.on{background:var(--c);border-color:var(--c);color:#fff}
+.cell.cur{outline:3px solid #ffd84a;outline-offset:1px}
+.opts-static li.right{font-weight:700;color:var(--ok)}
+.ex.bad{border-left:4px solid var(--bad)}
+textarea.yaz,input.yaz{width:100%;margin:10px 0 0;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.selfs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+table.t{margin:12px 0}

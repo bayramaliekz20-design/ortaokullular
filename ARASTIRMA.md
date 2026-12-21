@@ -122,3 +122,38 @@ TYMM programı; kazanım kodları ve ünite saatleri MEB 2026-2027 taslak yıll�
 2. **Uygulama adı**: "Ortaokullular" (şimdilik). Eski çalışma adı "Ders Atlası" idi.
 3. **Din Kültürü kazanım kodları**: MEB yeni planı yayımlayınca resmî kodlarla değiştirilecek.
 4. **7. sınıf İngilizce**: MEB 7. sınıfı TYMM programına geçirince üniteler güncellenecek.
+
+## 11. Sınavlar modülü (İOKBS, OYSS, LGS, SBS)
+
+### Sınavların gerçek biçimi (MEB duyuruları)
+
+| Sınav | Sınıflar | Biçim | Not |
+|---|---|---|---|
+| LGS | 8 | Sözel 50 soru / 75 dk (Türkçe 20, İnkılap 10, Din 10, İngilizce 10); Sayısal 40 soru / 80 dk (Matematik 20, Fen 20); 4 seçenek | 3 yanlış 1 doğruyu götürür |
+| İOKBS (bursluluk) | 5, 6, 7, 8 | Tek oturum, 80 soru / 100 dk: Türkçe, Matematik, Fen, Sosyal (8. sınıfta İnkılap) 20'şer | Net = D − Y/3 |
+| OYSS (Ortak Yazılı Sınav Sistemi) | 5, 6, 7 (8. sınıf yok; 7. sınıf İngilizce hariç) | Okul ortak yazılısı; açık uçlu / kısa cevaplı, 100 puan, karneye işlenir | Merkezî sınav değil, "çıkmış soru" arşivi yok; MEB konu-soru dağılım tabloları var |
+| SBS | 6, 7, 8 (2008-2013) | Eski programa göre test | Kaldırıldı; yalnızca arşiv değeri var |
+
+Not: OYSS 8. sınıfı kapsamıyor; 8. sınıf için LGS ve İOKBS denemeleri var.
+
+### Benzer siteler ve uygulamalardan alınanlar
+
+| Kaynak | Öne çıkan özellik | Uygulamada karşılığı |
+|---|---|---|
+| MEBİ (mebi.eba.gov.tr) | LGS örnek soruları, deneme, konu testleri | Gerçek LGS biçiminde süreli denemeler |
+| ODSGM çıkmış sorular sayfası | Yıllara göre kitapçık + cevap anahtarı PDF | "Çıkmış sorular" bölümü (resmî kitapçıklar, kaynak gösterilerek) |
+| Tahta, sorubak vb. uygulamalar | Optik form, sayaç, net hesabı, ders bazlı analiz | Optik form, geri sayım, ders ders D/Y/B/net tablosu, en iyi net kaydı |
+| Rehberpanda vb. çıkmış soru araçları | Soruyu tek tek çözme, anında cevap | Bitirince çözümler ve yanlışlar "Yanlışlarım"a eklenir |
+| Okul yazılı provası siteleri | Dönemlere göre yazılı örnekleri | OYSS 1. dönem 1-2, 2. dönem 1-2 provaları, öz değerlendirme |
+
+### Yapılanlar
+
+- LGS: 6 deneme (her biri Sözel 50 + Sayısal 40 soru), soru bankasından tekrar etmeyecek biçimde.
+- İOKBS: 5-7. sınıflar 3'er, 8. sınıf 6 deneme (80 soru, 100 dk).
+- OYSS: 5-7. sınıflar, 6 ders × 4 dönem provası (7. sınıf İngilizce hariç); 5 açık uçlu + 5 kısa cevaplı soru.
+- SBS: bilgi sayfası (yalnızca arşiv).
+- Tüm denemeler tarayıcıda cevap anahtarıyla çözüldü: tam net, hata yok.
+
+### Telif
+
+MEB'in yayımladığı çıkmış soru kitapçıkları kaynak gösterilerek ve bağlantı verilerek eklenecek. Yayınevi, dershane ve özel sitelerin soru bankaları kopyalanmaz; onların yerine aynı soru tiplerinde özgün sorular yazılır.
