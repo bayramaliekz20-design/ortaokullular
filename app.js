@@ -450,7 +450,7 @@ async function viewSinav(id, g) {
       <table class="t"><tr><th>Oturum</th><th>Testler (soru sayısı)</th><th>Süre</th></tr>${fmtTbl}</table>
       <p class="prog-note">Net = Doğru − Yanlış ÷ ${sv.ceza}. Boş bırakılan soru puanı düşürmez.</p>
       <h2>Denemeler</h2>${rows.join('') || '<p class="empty">Bu sınıf için deneme hazırlanıyor.</p>'}
-      <h2>Çıkmış sorular</h2><div class="box">MEB'in yayımladığı geçmiş yıl soru kitapçıkları cevap anahtarlarıyla birlikte buraya eklenecek.</div>`;
+      ${await cikmisListe(sv, g)}`;
   } else if (sv.tur === 'yazili') {
     const dersler = sv.dersler.filter(d => !(sv.haric?.[g] || []).includes(d) && katalog.siniflar[g].dersler[d]?.hazir);
     body = `<div class="box key">${esc(sv.bilgi)}</div>
@@ -459,7 +459,10 @@ async function viewSinav(id, g) {
         <ul class="klist">${YAZILI.map(y => { const r = S.exams[`oyss-${g}-${d}-${y.id}`];
           return `<li><a href="#s-oyss-${g}-y-${d}-${y.id}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : '✎'}</span><span>${y.ad}</span><span class="st ${r ? 'done' : ''}">${r ? r.puan + ' puan' : ''}</span></a></li>`; }).join('')}</ul></div>`).join('')}`;
   } else {
-    body = `<div class="box key">${esc(sv.bilgi)}</div><p class="empty">SBS çıkmış soruları hazırlanıyor.</p>`;
+    const liste = await cikmisListe(sv, g);
+    body = `<div class="box key">${esc(sv.bilgi)}</div>
+      <p>SBS eski öğretim programına göre hazırlanmıştı; bazı konular bugünkü programda farklı sınıflarda ya da hiç yer almıyor. Yine de soru tarzını görmek ve tekrar yapmak için iyi bir kaynaktır.</p>
+      ${liste || `<p class="empty">MEB'in sitesinde hâlâ erişilebilen ${g}. sınıf SBS kitapçığı bulunamadı. 7. ve 8. sınıf 2011 SBS kitapçıklarına bakabilirsin.</p>`}`;
   }
   $app.innerHTML = examHead(sv, g) + `<div class="wrap"><div class="units">${other}${body}</div></div>`;
 }
@@ -520,7 +523,7 @@ function finishRun() {
   const rows = tests.map((t, ti) => {
     let D = 0, Y = 0, B = 0;
     qs.forEach((q, k) => { if (q._t !== ti) return; if (ans[k] == null) B++; else if (ans[k] === q.d) D++; else Y++; });
-    return { ad: t.ad, n: t.qs.length, D, Y, B, net: +(D - Y / sv.ceza).toFixed(2) };
+    return { ad: dersKisa(t.ders, t.ad), n: t.qs.length, D, Y, B, net: +(D - Y / sv.ceza).toFixed(2) };
   });
   const net = +rows.reduce((a, r) => a + r.net, 0).toFixed(2), n = qs.length;
   qs.forEach((q, k) => {
@@ -550,6 +553,92 @@ function drawRunResult() {
   bindExamples();
   document.getElementById('again').onclick = () => startDeneme(sv.id, g, run.no, run.o.id);
   window.scrollTo(0, 0);
+}
+
+/* ----- MEB çıkmış soru kitapçıkları (optik form ile) ----- */
+let cikmisData = null, cik = null;
+async function cikmis() { return cikmisData ||= await load('cikmis.json'); }
+const KISA = { ink: 'İnkılap Tarihi', din: 'Din Kültürü', ing: 'İngilizce' };
+const dersKisa = (d, ad) => KISA[d] || ad;
+const OTURUM_AD = { sozel: 'Sözel bölüm', sayisal: 'Sayısal bölüm', tek: 'Tek oturum' };
+function cikDersAd(k, d) { if (k.sinav === 'sbs' && d === 'fen') return 'Fen ve Teknoloji'; return k.sinav === 'iokbs' && k.sinif === '8' && d === 'sos' ? 'Sosyal Bilimler' : katalog.dersler[d].ad; }
+async function cikmisListe(sv, g) {
+  const L = (await cikmis()).kitapciklar.filter(k => k.sinav === sv.id && k.sinif === g);
+  if (!L.length) return '';
+  const yillar = [...new Set(L.map(k => k.yil))];
+  return `<h2>Çıkmış sorular (MEB resmî kitapçıkları)</h2>
+    <p>Kitapçık MEB'in sitesinden açılır; cevaplarını burada optik forma işaretlersin, uygulama MEB cevap anahtarıyla netini hesaplar ve yanlışlarını gösterir.</p>
+    ${yillar.map(y => `<div class="unit"><header><span class="no" style="background:${sv.renk}">${String(y).slice(2)}</span><div><b>${y} ${esc(sv.ad)}</b><small>${g}. sınıf · A kitapçığı</small></div></header>
+      <ul class="klist">${L.filter(k => k.yil === y).map(k => { const r = S.exams['c-' + k.id], n = k.testler.reduce((a, t) => a + t.anahtar.length, 0);
+        return `<li><a href="#c-${k.id}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : '▶'}</span><span>${OTURUM_AD[k.oturum]} · ${n} soru · ${k.sure} dk</span><span class="st ${r ? 'done' : ''}">${r ? 'Net: ' + r.net : ''}</span></a></li>`; }).join('')}</ul></div>`).join('')}
+    <p class="prog-note">Kaynak: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü. Kitapçıkların her hakkı MEB'e aittir; uygulamada soru metni kopyalanmaz, yalnızca MEB'in yayımladığı adrese bağlantı verilir.</p>`;
+}
+async function viewCikmis(id) {
+  navOn('sinav');
+  const k = (await cikmis()).kitapciklar.find(x => x.id === id);
+  if (!k) return notFound();
+  const sv = (await sinavlar()).sinavlar.find(x => x.id === k.sinav);
+  setColor(sv.renk);
+  if (!cik || cik.id !== id) cik = { id, k, sv, ans: k.testler.map(t => Array(t.anahtar.length).fill(null)), end: null, start: null, done: false };
+  drawCikmis();
+}
+function drawCikmis() {
+  const { k, sv, ans, done } = cik;
+  clearInterval(timerId);
+  const n = k.testler.reduce((a, t) => a + t.anahtar.length, 0), isaret = ans.flat().filter(a => a != null).length;
+  const bar = cik.end && !done ? `<div class="runbar" style="--c:${sv.renk}"><div class="wrap"><b>${k.yil} ${esc(sv.ad)} · ${OTURUM_AD[k.oturum]}</b>
+      <span class="clock" id="clock">${fmtTime(Math.round((cik.end - Date.now()) / 1000))}</span><button class="btn" id="finish">Sınavı bitir</button></div></div>` : '';
+  const res = done ? cik.rows : null;
+  $app.innerHTML = bar + (cik.end && !done ? '' : examHead(sv, k.sinif, `${k.yil} · ${OTURUM_AD[k.oturum]} · resmî kitapçık`)) + `<div class="wrap"><div class="lesson">
+    ${done ? `<div class="result"><h2>Toplam net: ${cik.net} / ${n}</h2><p>Başarı yüzdesi (nete göre): %${Math.round(Math.max(0, cik.net) / n * 100)}${cik.sure ? ' · Süre: ' + fmtTime(cik.sure) : ''}</p></div>
+      <table class="t"><tr><th>Test</th><th>Soru</th><th>Doğru</th><th>Yanlış</th><th>Boş</th><th>Net</th></tr>
+      ${res.map(r => `<tr><td>${esc(r.ad)}</td><td>${r.n}</td><td>${r.D}</td><td>${r.Y}</td><td>${r.B}</td><td><b>${r.net}</b></td></tr>`).join('')}</table>
+      <p class="prog-note">Yeşil: doğru cevap. Kırmızı: senin yanlış işaretin. Kitapçıkta bu soruları yeniden çözmeyi dene.</p>` : `
+      <div class="box key"><b>Nasıl çözülür?</b> 1) Kitapçığı MEB'in sitesinden aç. 2) İstersen süreyi başlat (${k.sure} dk). 3) Cevaplarını aşağıdaki optik forma işaretle. 4) "Sınavı bitir" ile netini gör. Net = Doğru − Yanlış ÷ ${sv.ceza}.</div>
+      <div class="next" style="justify-content:flex-start;flex-wrap:wrap">
+        <a class="btn" href="${esc(k.url)}" target="_blank" rel="noopener">Kitapçığı aç (MEB, PDF)</a>
+        ${cik.end ? '' : `<button class="btn ghost" id="timer">Süreyi başlat (${k.sure} dk)</button>`}
+        <a class="btn ghost" href="${esc(k.sayfa)}" target="_blank" rel="noopener">MEB duyurusu</a>
+      </div>`}
+    <h2>Optik form <small class="prog-note">${isaret}/${n} işaretli</small></h2>
+    <div class="oform">${k.testler.map((t, ti) => `<section><h3>${esc(cikDersAd(k, t.ders))} <small>${t.anahtar.length} soru</small></h3><ol class="orows">
+      ${[...t.anahtar].map((dog, qi) => { const a = ans[ti][qi];
+        return `<li><span class="no">${qi + 1}</span>${'ABCD'.split('').map(L => {
+          const cls = done ? (L === dog ? 'right' : L === a ? 'wrong' : '') : (L === a ? 'on' : '');
+          return `<button class="bub ${cls}" data-t="${ti}" data-q="${qi}" data-v="${L}" ${done ? 'disabled' : ''} aria-label="${qi + 1}. soru ${L}">${L}</button>`; }).join('')}</li>`; }).join('')}
+    </ol></section>`).join('')}</div>
+    <div class="next" style="justify-content:flex-start">${done ? `<a class="btn" href="#s-${sv.id}-${k.sinif}">Sınava dön</a><button class="btn ghost" id="again">Yeniden çöz</button>`
+      : `<button class="btn" id="finish2">Sınavı bitir</button>`}</div>
+  </div></div>`;
+  if (location.search === '?test') window.__cik = cik;
+  $app.querySelectorAll('.bub:not([disabled])').forEach(b => b.onclick = () => {
+    const t = +b.dataset.t, q = +b.dataset.q; cik.ans[t][q] = cik.ans[t][q] === b.dataset.v ? null : b.dataset.v;
+    const row = b.parentElement; row.querySelectorAll('.bub').forEach(x => x.classList.toggle('on', x.dataset.v === cik.ans[t][q]));
+    const h = $app.querySelector('.oform').previousElementSibling.querySelector('small'); if (h) h.textContent = `${cik.ans.flat().filter(a => a != null).length}/${n} işaretli`;
+  });
+  const tm = document.getElementById('timer'); if (tm) tm.onclick = () => { cik.start = Date.now(); cik.end = Date.now() + k.sure * 60000; drawCikmis(); };
+  const ag = document.getElementById('again'); if (ag) ag.onclick = () => { cik = null; viewCikmis(k.id); };
+  ['finish', 'finish2'].forEach(fid => { const f = document.getElementById(fid); if (!f) return;
+    f.onclick = () => { const bos = cik.ans.flat().filter(a => a == null).length;
+      if (f.dataset.sure || !bos) return finishCikmis(); f.dataset.sure = 1; f.textContent = `${bos} boş soru var. Yine de bitir`; }; });
+  if (cik.end && !done) timerId = setInterval(() => {
+    const left = Math.round((cik.end - Date.now()) / 1000), c = document.getElementById('clock');
+    if (c) { c.textContent = fmtTime(left); c.classList.toggle('low', left < 300); }
+    if (left <= 0) finishCikmis();
+  }, 1000);
+}
+function finishCikmis() {
+  clearInterval(timerId);
+  const { k, sv, ans } = cik;
+  cik.rows = k.testler.map((t, ti) => { let D = 0, Y = 0, B = 0;
+    [...t.anahtar].forEach((dog, qi) => { const a = ans[ti][qi]; if (a == null) B++; else if (a === dog) D++; else Y++; });
+    return { ad: dersKisa(t.ders, cikDersAd(k, t.ders)), n: t.anahtar.length, D, Y, B, net: +(D - Y / sv.ceza).toFixed(2) }; });
+  cik.net = +cik.rows.reduce((a, r) => a + r.net, 0).toFixed(2);
+  cik.sure = cik.start ? Math.round((Date.now() - cik.start) / 1000) : 0;
+  const prev = S.exams['c-' + k.id];
+  S.exams['c-' + k.id] = { net: prev ? Math.max(prev.net, cik.net) : cik.net, last: cik.net, at: today() };
+  activity(cik.rows.reduce((a, r) => a + r.D, 0));
+  cik.done = true; drawCikmis(); window.scrollTo(0, 0);
 }
 
 /* ----- OYSS yazılı provası ----- */
@@ -683,6 +772,7 @@ async function route() {
     if (x) return startDeneme(x[1], x[2], +x[3], x[4]);
     x = h.match(/^s-oyss-([5-8])-y-([a-z]+)-(\d-\d)$/);
     if (x) return viewYazili(x[1], x[2], x[3]);
+    if (/^c-[a-z]+-\d{4}-[5-8]-[a-z]+$/.test(h)) return viewCikmis(h.slice(2));
     const m = h.match(/^g([5-8])-([a-z]+)(?:-u(\d+))?(?:-k(\d+))?(-ornek|-test)?$/);
     if (!m) return notFound();
     const [, g, d, u, k, tab = ''] = m;

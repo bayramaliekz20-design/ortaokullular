@@ -1,34 +1,141 @@
 {
  "sinavlar": [
   {
-   "id": "lgs", "ad": "LGS", "uzun": "Liselere Geçiş Sistemi merkezi sınavı",
-   "renk": "#b3263b", "siniflar": ["8"], "tur": "test", "ceza": 3,
+   "id": "lgs",
+   "ad": "LGS",
+   "uzun": "Liselere Geçiş Sistemi merkezi sınavı",
+   "renk": "#b3263b",
+   "siniflar": [
+    "8"
+   ],
+   "tur": "test",
+   "ceza": 3,
    "bilgi": "8. sınıf öğrencilerinin girdiği merkezî sınavdır. Sözel ve sayısal olmak üzere iki oturumda, dört seçenekli 90 sorudan oluşur. Her derste 3 yanlış 1 doğruyu götürür. Sorular 8. sınıf öğretim programından ve ders kitaplarından hazırlanır.",
    "oturumlar": [
-    {"id": "sozel", "ad": "Sözel bölüm", "sure": 75, "testler": [{"ders": "tr", "adet": 20}, {"ders": "ink", "adet": 10}, {"ders": "din", "adet": 10}, {"ders": "ing", "adet": 10}]},
-    {"id": "sayisal", "ad": "Sayısal bölüm", "sure": 80, "testler": [{"ders": "mat", "adet": 20}, {"ders": "fen", "adet": 20}]}
+    {
+     "id": "sozel",
+     "ad": "Sözel bölüm",
+     "sure": 75,
+     "testler": [
+      {
+       "ders": "tr",
+       "adet": 20
+      },
+      {
+       "ders": "ink",
+       "adet": 10
+      },
+      {
+       "ders": "din",
+       "adet": 10
+      },
+      {
+       "ders": "ing",
+       "adet": 10
+      }
+     ]
+    },
+    {
+     "id": "sayisal",
+     "ad": "Sayısal bölüm",
+     "sure": 80,
+     "testler": [
+      {
+       "ders": "mat",
+       "adet": 20
+      },
+      {
+       "ders": "fen",
+       "adet": 20
+      }
+     ]
+    }
    ]
   },
   {
-   "id": "iokbs", "ad": "İOKBS", "uzun": "İlköğretim ve Ortaöğretim Kurumları Bursluluk Sınavı",
-   "renk": "#2f63d6", "siniflar": ["5", "6", "7", "8"], "tur": "test", "ceza": 3,
+   "id": "iokbs",
+   "ad": "İOKBS",
+   "uzun": "İlköğretim ve Ortaöğretim Kurumları Bursluluk Sınavı",
+   "renk": "#2f63d6",
+   "siniflar": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "tur": "test",
+   "ceza": 3,
    "bilgi": "MEB bursluluk sınavıdır. Her sınıf düzeyinde dört dersten 20'şer, toplam 80 soru sorulur; süre 100 dakikadır. Her testte yanlış sayısının üçte biri doğru sayısından çıkarılır. Sorular öğrencinin okuduğu sınıfın öğretim programından hazırlanır.",
    "oturumlar": [
-    {"id": "tek", "ad": "Tek oturum", "sure": 100, "testler": [{"ders": "tr", "adet": 20}, {"ders": "mat", "adet": 20}, {"ders": "fen", "adet": 20}, {"ders": "sos", "adet": 20}]}
+    {
+     "id": "tek",
+     "ad": "Tek oturum",
+     "sure": 100,
+     "testler": [
+      {
+       "ders": "tr",
+       "adet": 20
+      },
+      {
+       "ders": "mat",
+       "adet": 20
+      },
+      {
+       "ders": "fen",
+       "adet": 20
+      },
+      {
+       "ders": "sos",
+       "adet": 20
+      }
+     ]
+    }
    ],
-   "sinifFarki": {"8": {"sos": "ink"}}
+   "sinifFarki": {
+    "8": {
+     "sos": "ink"
+    }
+   }
   },
   {
-   "id": "oyss", "ad": "OYSS", "uzun": "Ortak Yazılı Sınav Sistemi (okul ortak yazılıları)",
-   "renk": "#0e8f7e", "siniflar": ["5", "6", "7"], "tur": "yazili",
+   "id": "oyss",
+   "ad": "OYSS",
+   "uzun": "Ortak Yazılı Sınav Sistemi (okul ortak yazılıları)",
+   "renk": "#0e8f7e",
+   "siniflar": [
+    "5",
+    "6",
+    "7"
+   ],
+   "tur": "yazili",
    "bilgi": "MEB'in 2026-2027'de başlattığı ortak yazılı sınav sistemidir. Bir merkezî sınav değildir; okulların ortak yazılıları bu sistemle hazırlanır ve dönem notuna girer. 5, 6 ve 7. sınıfları kapsar (8. sınıf bu ilk aşamada yoktur; 7. sınıf İngilizce de kapsam dışıdır). Sorular açık uçlu ve kısa cevaplıdır, sınav 100 puan üzerindendir.",
-   "dersler": ["tr", "mat", "fen", "sos", "ing", "din"],
-   "haric": {"7": ["ing"]}
+   "dersler": [
+    "tr",
+    "mat",
+    "fen",
+    "sos",
+    "ing",
+    "din"
+   ],
+   "haric": {
+    "7": [
+     "ing"
+    ]
+   }
   },
   {
-   "id": "sbs", "ad": "SBS", "uzun": "Seviye Belirleme Sınavı (2008-2013, arşiv)",
-   "renk": "#7a5af5", "siniflar": ["6", "7", "8"], "tur": "arsiv",
-   "bilgi": "2008-2013 yılları arasında 6, 7 ve 8. sınıflarda uygulanan, sonra kaldırılan merkezî sınavdır. O yılların öğretim programına göre hazırlandığı için bazı konular bugünkü programda yoktur. Sorular çalışma arşivi olarak eklenecektir."
+   "id": "sbs",
+   "ad": "SBS",
+   "uzun": "Seviye Belirleme Sınavı (2008-2013, arşiv)",
+   "renk": "#7a5af5",
+   "siniflar": [
+    "6",
+    "7",
+    "8"
+   ],
+   "tur": "arsiv",
+   "bilgi": "2008-2013 yılları arasında 6, 7 ve 8. sınıflarda uygulanan, sonra kaldırılan merkezî sınavdır. O yılların öğretim programına göre hazırlandığı için bazı konular bugünkü programda yoktur. MEB sitesinde hâlâ erişilebilen kitapçıklar optik formla çözülebilir.",
+   "ceza": 3
   }
  ]
 }
