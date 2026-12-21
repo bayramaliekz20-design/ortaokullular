@@ -159,12 +159,12 @@ Not: OYSS 8. sınıfı kapsamıyor; 8. sınıf için LGS ve İOKBS denemeleri va
 | Sınav | Yıllar | Kitapçık | Soru |
 |---|---|---|---|
 | İOKBS 5-8 | 2018, 2019, 2022, 2023, 2024, 2025, 2026 | 28 | 2.480 |
-| LGS 8 | 2019, 2020, 2021, 2022, 2024, 2025, 2026 (sözel + sayısal) | 14 | 630 |
+| LGS 8 | 2019-2026 (sözel + sayısal) | 16 | 720 |
 | SBS 7-8 | 2011 | 2 | 190 |
 
-- Kitapçıklar ODSGM ve meb.gov.tr duyurularından bulundu; cevap anahtarları kitapçıkların son sayfasından `tools/cikmis_anahtar.py` ile okundu ve kapaktaki soru sayılarıyla karşılaştırılarak doğrulandı (44 kitapçık, 3.380 soru).
+- Kitapçıklar ODSGM ve meb.gov.tr duyurularından bulundu; cevap anahtarları kitapçıkların son sayfasından `tools/cikmis_anahtar.py` ile okundu ve kapaktaki soru sayılarıyla karşılaştırılarak doğrulandı (46 kitapçık, 3.470 soru).
 - Kitapçıkların arka kapağında "Bu kitapçığın her hakkı saklıdır ... ODSGM'nin yazılı izni olmadan kopya edilmesi, ... bilgisayar ortamına alınması, ... yayımlanması yasaktır" uyarısı var. Bu yüzden soru metinleri ve görselleri uygulamaya **kopyalanmadı**. Uygulama kitapçığı MEB'in kendi adresinden açar; öğrenci uygulamadaki optik forma işaretler, uygulama yalnızca cevap anahtarındaki harflerle neti hesaplar.
-- Eksikler: LGS 2018 ve 2023 kitapçıkları MEB sayfalarında kısa bağlantı (meb.ai) ile veriliyor; 2008-2010, 2012-2013 SBS ve 6. sınıf SBS kitapçıkları MEB sitesinde artık erişilebilir değil.
+- Eksikler: LGS 2018 kitapçıklarının MEB'deki adresi bulunamadı; 2008-2010, 2012-2013 SBS ve 6. sınıf SBS kitapçıkları MEB sitesinde artık erişilebilir değil. LGS 2023 kitapçıkları MEB'in meb.ai kısa bağlantılarının yönlendirdiği cdn.eba.gov.tr adresinden alındı.
 
 ### Özgün yeni nesil soru setleri
 

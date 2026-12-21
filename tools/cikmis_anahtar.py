@@ -43,6 +43,8 @@ for g in '78':
     K.append(dict(dosya=f'y_sbs2011_{g}a.pdf', sinav='sbs', yil=2011, sinif=g, oturum='tek', sure=120,
                   url=f'{MB}/duyurular/duyurular2011/EGITEK/SBS2011/sbs2011_{g}a.pdf', sayfa=f'{MB}/duyurular/duyurular2011/EGITEK/SBS2011/sbs2011_{g}a.pdf',
                   dersler=['tr', 'mat', 'fen', 'sos', 'ing']))
+lgs('z_2023_sozel.pdf', 2023, 'sozel', f'{CDN}/2023/06/2023_sozel.pdf', f'{OD}/www/x/icerik/983/tr')
+lgs('z_2023_sayisal.pdf', 2023, 'sayisal', f'{CDN}/2023/06/2023_sayisal.pdf', f'{OD}/www/x/icerik/983/tr')
 lgs('822_2022_sozel_bolum_a_kitapcigi_ve_cevap_anahtari.pdf', 2022, 'sozel', 'https://cdn.eba.gov.tr/icerik/lgs/2022_sozel_bolum_a_kitapcigi_ve_cevap_anahtari.pdf', f'{OD}/www/x/icerik/822/tr')
 lgs('822_2022_sayisal_bolum_a_kitapcigi_ve_cevap_anahtari.pdf', 2022, 'sayisal', 'https://cdn.eba.gov.tr/icerik/lgs/2022_sayisal_bolum_a_kitapcigi_ve_cevap_anahtari.pdf', f'{OD}/www/x/icerik/822/tr')
 lgs('1245_2024sozel.pdf', 2024, 'sozel', f'{CDN}/2024/06/lgs/2024sozel.pdf', 'https://www.meb.gov.tr/x/haber/33944/tr')
