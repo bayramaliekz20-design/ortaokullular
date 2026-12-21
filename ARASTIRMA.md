@@ -166,6 +166,10 @@ Not: OYSS 8. sınıfı kapsamıyor; 8. sınıf için LGS ve İOKBS denemeleri va
 - Kitapçıkların arka kapağında "Bu kitapçığın her hakkı saklıdır ... ODSGM'nin yazılı izni olmadan kopya edilmesi, ... bilgisayar ortamına alınması, ... yayımlanması yasaktır" uyarısı var. Bu yüzden soru metinleri ve görselleri uygulamaya **kopyalanmadı**. Uygulama kitapçığı MEB'in kendi adresinden açar; öğrenci uygulamadaki optik forma işaretler, uygulama yalnızca cevap anahtarındaki harflerle neti hesaplar.
 - Eksikler: LGS 2018 ve 2023 kitapçıkları MEB sayfalarında kısa bağlantı (meb.ai) ile veriliyor; 2008-2010, 2012-2013 SBS ve 6. sınıf SBS kitapçıkları MEB sitesinde artık erişilebilir değil.
 
+### Özgün yeni nesil soru setleri
+
+`tools/yaz_yeninesil.py` → `data/yeninesil.json`: 18 set, 98 soru. LGS 8. sınıf (Matematik 12, Fen 10, Türkçe 10, İnkılap 6, Din 6, İngilizce 6) ve İOKBS 5-7. sınıflar (Türkçe, Matematik, Fen, Sosyal; 4'er soru). Sorular tablo, sütun grafiği (SVG), paragraf ve sözel mantık üzerine kuruldu; hepsi bu uygulama için yazıldı, her birinin çözümü var. Tüm setler tarayıcıda cevap anahtarıyla çözüldü: tam net, hata yok.
+
 ### Telif
 
 MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya bakın). Yayınevi, dershane ve özel sitelerin soru bankaları kopyalanmaz; onların yerine aynı soru tiplerinde özgün sorular yazılır.

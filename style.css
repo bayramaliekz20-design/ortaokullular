@@ -162,7 +162,7 @@ table.t th{background:var(--card)}
 p.not{background:var(--card);border-left:4px solid var(--yellow);padding:8px 12px;border-radius:8px}
 /* sınavlar */
 .subj.exam.off{opacity:.55}
-.runbar{position:sticky;top:0;z-index:15;background:var(--c);color:#fff}
+.runbar{position:sticky;top:50px;z-index:15;background:var(--c);color:#fff}
 .runbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
 .runbar b{flex:1;min-width:160px}
 .runbar .btn{background:#fff;color:var(--c)}
@@ -194,3 +194,4 @@ table.t{margin:12px 0}
 .bub.wrong { background: #d64545; border-color: #d64545; color: #fff; }
 .bub[disabled] { cursor: default; }
 @media (max-width:480px){table.t{font-size:14px}table.t td,table.t th{padding:6px 6px}}
+@media (max-width:480px){.runbar .wrap{padding:8px 16px;gap:8px}.runbar b{font-size:14px;min-width:0;flex-basis:100%}}

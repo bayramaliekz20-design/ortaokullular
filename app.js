@@ -450,6 +450,7 @@ async function viewSinav(id, g) {
       <table class="t"><tr><th>Oturum</th><th>Testler (soru sayısı)</th><th>Süre</th></tr>${fmtTbl}</table>
       <p class="prog-note">Net = Doğru − Yanlış ÷ ${sv.ceza}. Boş bırakılan soru puanı düşürmez.</p>
       <h2>Denemeler</h2>${rows.join('') || '<p class="empty">Bu sınıf için deneme hazırlanıyor.</p>'}
+      ${await ynListe(sv, g)}
       ${await cikmisListe(sv, g)}`;
   } else if (sv.tur === 'yazili') {
     const dersler = sv.dersler.filter(d => !(sv.haric?.[g] || []).includes(d) && katalog.siniflar[g].dersler[d]?.hazir);
@@ -474,7 +475,8 @@ async function startDeneme(id, g, no, otId) {
   const { o, tests } = await denemeKur(sv, g, no, otId);
   if (!o || !tests.length || tests.some(t => !t.qs.length)) return notFound();
   const qs = []; tests.forEach((t, ti) => t.qs.forEach(q => qs.push({ ...q, _t: ti })));
-  run = { key: `${id}-${g}-${no}-${otId}`, sv, g, no, o, tests, qs, ans: Array(qs.length).fill(null), i: 0, end: Date.now() + o.sure * 60000, start: Date.now(), done: false };
+  run = { key: `${id}-${g}-${no}-${otId}`, sv, g, no, o, tests, qs, ans: Array(qs.length).fill(null), i: 0, end: Date.now() + o.sure * 60000, start: Date.now(), done: false,
+    title: `${sv.ad} Deneme ${no} · ${o.ad}`, again: () => startDeneme(id, g, no, otId) };
   drawRun();
 }
 function drawRun() {
@@ -483,7 +485,7 @@ function drawRun() {
   clearInterval(timerId);
   const { qs, i, ans, tests } = run, q = qs[i], t = tests[q._t];
   $app.innerHTML = `<div class="runbar" style="--c:${run.sv.renk}"><div class="wrap">
-      <b>${esc(run.sv.ad)} Deneme ${run.no} · ${esc(run.o.ad)}</b>
+      <b>${esc(run.title)}</b>
       <span class="clock" id="clock" aria-live="off">${fmtTime(Math.round((run.end - Date.now()) / 1000))}</span>
       <button class="btn" id="finish">Sınavı bitir</button></div></div>
     <div class="wrap"><div class="quiz">
@@ -498,7 +500,7 @@ function drawRun() {
       <h3 class="optik-h">Optik form</h3>
       <div class="optik">${tests.map((tt, ti) => `<div><small>${esc(tt.ad)}</small><div class="cells">${qs.map((x, k) => x._t === ti ? `<button class="cell ${k === i ? 'cur' : ''} ${ans[k] != null ? 'on' : ''}" data-k="${k}" aria-label="Soru ${k + 1}">${ans[k] != null ? LET[ans[k]] : k + 1}</button>` : '').join('')}</div></div>`).join('')}</div>
     </div></div>`;
-  const go = k => { run.i = Math.max(0, Math.min(qs.length - 1, k)); drawRun(); };
+  const go = k => { run.i = Math.max(0, Math.min(qs.length - 1, k)); drawRun(); window.scrollTo(0, 0); };
   $app.querySelectorAll('.opt').forEach(b => b.onclick = () => { run.ans[i] = +b.dataset.v; drawRun(); });
   $app.querySelectorAll('.cell').forEach(b => b.onclick = () => go(+b.dataset.k));
   document.getElementById('prev').onclick = () => go(i - 1);
@@ -528,7 +530,7 @@ function finishRun() {
   const net = +rows.reduce((a, r) => a + r.net, 0).toFixed(2), n = qs.length;
   qs.forEach((q, k) => {
     if (ans[k] === q.d) { if (S.wrong[q._wid]) delete S.wrong[q._wid]; }
-    else S.wrong[q._wid] = { q: (({ _t, _u, _yer, _wid, ...r }) => r)(q), src: `${sv.ad} Deneme ${run.no} · ${tests[q._t].ad}`, at: today() };
+    else S.wrong[q._wid] = { q: (({ _t, _u, _yer, _wid, ...r }) => r)(q), src: `${run.title} · ${tests[q._t].ad}`, at: today() };
   });
   const prev = S.exams[run.key];
   S.exams[run.key] = { net: prev ? Math.max(prev.net, net) : net, last: net, at: today() };
@@ -539,20 +541,46 @@ function finishRun() {
 function drawRunResult() {
   const { rows, net, qs, ans, sv, g, tests } = run, n = qs.length;
   const p = Math.round(Math.max(0, net) / n * 100);
-  $app.innerHTML = examHead(sv, g, `Deneme ${run.no} · ${run.o.ad} sonucu`) + `<div class="wrap"><div class="lesson">
+  $app.innerHTML = examHead(sv, g, `${run.title} sonucu`) + `<div class="wrap"><div class="lesson">
     <div class="result"><h2>Toplam net: ${net} / ${n}</h2><p>Başarı yüzdesi (nete göre): %${p} · Süre: ${fmtTime(run.sure)}</p></div>
     <table class="t"><tr><th>Test</th><th>Soru</th><th>Doğru</th><th>Yanlış</th><th>Boş</th><th>Net</th></tr>
       ${rows.map(r => `<tr><td>${esc(r.ad)}</td><td>${r.n}</td><td>${r.D}</td><td>${r.Y}</td><td>${r.B}</td><td><b>${r.net}</b></td></tr>`).join('')}</table>
     <p class="prog-note">Yanlış ve boş bıraktığın sorular Yanlışlarım sayfasına eklendi.</p>
-    <div class="next" style="justify-content:flex-start"><a class="btn" href="#s-${sv.id}-${g}">Denemelere dön</a><button class="btn ghost" id="again">Denemeyi yeniden çöz</button></div>
+    <div class="next" style="justify-content:flex-start"><a class="btn" href="#s-${sv.id}-${g}">Sınava dön</a><button class="btn ghost" id="again">Yeniden çöz</button></div>
     <h2>Soru soru çözümler</h2>
     ${qs.map((q, k) => { const ok = ans[k] === q.d; return `<div class="ex ${ok ? '' : 'bad'}"><div class="q"><span class="n">${k + 1}. ${esc(tests[q._t].ad)} · ${ans[k] == null ? 'Boş' : ok ? 'Doğru' : 'Yanlış (' + LET[ans[k]] + ')'}</span>${fmt(q.s)}
       <ul class="opts-static">${q.o.map((o, j) => `<li class="${j === q.d ? 'right' : ''}"><b>${LET[j]})</b> ${fmt(o)}</li>`).join('')}</ul></div>
       <footer><button class="btn ghost" data-open>Çözümü göster</button></footer><div class="sol"><div class="ans">Cevap: ${LET[q.d]}</div><p>${fmt(q.c)}</p></div></div>`; }).join('')}
   </div></div>`;
   bindExamples();
-  document.getElementById('again').onclick = () => startDeneme(sv.id, g, run.no, run.o.id);
+  document.getElementById('again').onclick = () => run.again();
   window.scrollTo(0, 0);
+}
+
+/* ----- özgün yeni nesil soru setleri ----- */
+let ynData = null;
+async function yeninesil() { return ynData ||= await load('yeninesil.json'); }
+async function ynSetler(id, g) {
+  return (await yeninesil()).setler.filter(s => s.sinif === g && (s.sinav === id || (id === 'iokbs' && g === '8' && s.sinav === 'lgs' && ['tr', 'mat', 'fen', 'ink'].includes(s.ders))));
+}
+async function ynListe(sv, g) {
+  const L = await ynSetler(sv.id, g);
+  if (!L.length) return '';
+  return `<h2>Yeni nesil soru setleri</h2>
+    <p>Tablo, grafik, paragraf ve akıl yürütmeye dayalı, ${esc(sv.ad)} tarzında özgün sorular. Her soru çözümlüdür.</p>
+    <div class="unit"><ul class="klist">${L.map(s => { const r = S.exams[`yn-${s.sinav}-${g}-${s.ders}`];
+      return `<li><a href="#y-${s.sinav}-${g}-${s.ders}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : '★'}</span><span>${esc(katalog.dersler[s.ders].ad)} · ${s.qs.length} soru · ${s.qs.length * 2} dk</span><span class="st ${r ? 'done' : ''}">${r ? 'Net: ' + r.net : ''}</span></a></li>`; }).join('')}</ul></div>`;
+}
+async function startYeni(sinav, g, d) {
+  const sv = (await sinavlar()).sinavlar.find(x => x.id === sinav);
+  const set = (await yeninesil()).setler.find(s => s.sinav === sinav && s.sinif === g && s.ders === d);
+  if (!sv || !set) return notFound();
+  const ad = katalog.dersler[d].ad;
+  const qs = set.qs.map((q, i) => ({ ...q, _t: 0, _wid: `yn:${sinav}-${g}-${d}#${i}` }));
+  const o = { id: 'yn', ad, sure: qs.length * 2 };
+  run = { key: `yn-${sinav}-${g}-${d}`, sv, g, no: 0, o, tests: [{ ders: d, ad, qs }], qs, ans: Array(qs.length).fill(null), i: 0,
+    end: Date.now() + o.sure * 60000, start: Date.now(), done: false, title: `Yeni nesil · ${ad}`, again: () => startYeni(sinav, g, d) };
+  drawRun();
 }
 
 /* ----- MEB çıkmış soru kitapçıkları (optik form ile) ----- */
@@ -773,6 +801,8 @@ async function route() {
     x = h.match(/^s-oyss-([5-8])-y-([a-z]+)-(\d-\d)$/);
     if (x) return viewYazili(x[1], x[2], x[3]);
     if (/^c-[a-z]+-\d{4}-[5-8]-[a-z]+$/.test(h)) return viewCikmis(h.slice(2));
+    x = h.match(/^y-([a-z]+)-([5-8])-([a-z]+)$/);
+    if (x) return startYeni(x[1], x[2], x[3]);
     const m = h.match(/^g([5-8])-([a-z]+)(?:-u(\d+))?(?:-k(\d+))?(-ornek|-test)?$/);
     if (!m) return notFound();
     const [, g, d, u, k, tab = ''] = m;
