@@ -150,6 +150,7 @@ async function viewSubject(g, d) {
           <span class="st ${S.tests[`g${g}-${d}-u${u.no}-test`] ? 'done' : ''}">${S.tests[`g${g}-${d}-u${u.no}-test`] ? 'En iyi: %' + S.tests[`g${g}-${d}-u${u.no}-test`].best : u.test.length + ' soru'}</span></a></li>
       </ul>
     </article>`).join('')}
+    ${await havuzLink(g, d)}
   </div></div>`;
 }
 
@@ -497,6 +498,7 @@ function drawRun() {
         ${ans[i] != null ? '<button class="btn ghost" id="clear">İşareti kaldır</button>' : ''}
         <button class="btn" id="nxt">${i + 1 < qs.length ? 'Sonraki' : 'Optik forma bak'}</button>
       </div>
+      ${run.not ? `<p class="prog-note">${run.not}</p>` : ''}
       <h3 class="optik-h">Optik form</h3>
       <div class="optik">${tests.map((tt, ti) => `<div><small>${esc(tt.ad)}</small><div class="cells">${qs.map((x, k) => x._t === ti ? `<button class="cell ${k === i ? 'cur' : ''} ${ans[k] != null ? 'on' : ''}" data-k="${k}" aria-label="Soru ${k + 1}">${ans[k] != null ? LET[ans[k]] : k + 1}</button>` : '').join('')}</div></div>`).join('')}</div>
     </div></div>`;
@@ -541,12 +543,13 @@ function finishRun() {
 function drawRunResult() {
   const { rows, net, qs, ans, sv, g, tests } = run, n = qs.length;
   const p = Math.round(Math.max(0, net) / n * 100);
-  $app.innerHTML = examHead(sv, g, `${run.title} sonucu`) + `<div class="wrap"><div class="lesson">
+  $app.innerHTML = (run.head ? run.head(`${run.title} sonucu`) : examHead(sv, g, `${run.title} sonucu`)) + `<div class="wrap"><div class="lesson">
     <div class="result"><h2>Toplam net: ${net} / ${n}</h2><p>Başarı yüzdesi (nete göre): %${p} · Süre: ${fmtTime(run.sure)}</p></div>
     <table class="t"><tr><th>Test</th><th>Soru</th><th>Doğru</th><th>Yanlış</th><th>Boş</th><th>Net</th></tr>
       ${rows.map(r => `<tr><td>${esc(r.ad)}</td><td>${r.n}</td><td>${r.D}</td><td>${r.Y}</td><td>${r.B}</td><td><b>${r.net}</b></td></tr>`).join('')}</table>
     <p class="prog-note">Yanlış ve boş bıraktığın sorular Yanlışlarım sayfasına eklendi.</p>
-    <div class="next" style="justify-content:flex-start"><a class="btn" href="#s-${sv.id}-${g}">Sınava dön</a><button class="btn ghost" id="again">Yeniden çöz</button></div>
+    <div class="next" style="justify-content:flex-start"><a class="btn" href="${run.back || `#s-${sv.id}-${g}`}">${run.back ? 'Konulara dön' : 'Sınava dön'}</a><button class="btn ghost" id="again">${run.back ? 'Yeni sorular' : 'Yeniden çöz'}</button></div>
+    ${run.not ? `<p class="prog-note">${run.not}</p>` : ''}
     <h2>Soru soru çözümler</h2>
     ${qs.map((q, k) => { const ok = ans[k] === q.d; return `<div class="ex ${ok ? '' : 'bad'}"><div class="q"><span class="n">${k + 1}. ${esc(tests[q._t].ad)} · ${ans[k] == null ? 'Boş' : ok ? 'Doğru' : 'Yanlış (' + LET[ans[k]] + ')'}</span>${fmt(q.s)}
       <ul class="opts-static">${q.o.map((o, j) => `<li class="${j === q.d ? 'right' : ''}"><b>${LET[j]})</b> ${fmt(o)}</li>`).join('')}</ul></div>
@@ -583,6 +586,49 @@ async function startYeni(sinav, g, d) {
   drawRun();
 }
 
+
+/* ----- açık lisanslı ek soru havuzu (Matematik.ai, CC BY 4.0) ----- */
+let havIdx = null;
+async function havuzIdx() { return havIdx ||= await load('acik/index.json').catch(() => ({ dersler: [] })); }
+const HAV_NOT = `Kaynak: <a href="https://matematik.ai/" target="_blank" rel="noopener">Matematik.ai</a> (ZONTROY Yazılım A.Ş.) açık veri setleri, <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" target="_blank" rel="noopener">CC BY 4.0</a>. Görselsiz, çözümlü sorular seçildi; biçim dönüştürüldü. Bu sorular Ortaokullular tarafından yazılmadı; içerik yapay zekâ destekli üretilmiş olabilir, hata görürsen kitabınla karşılaştır.`;
+function havHead(g, d, alt) {
+  const m = katalog.dersler[d];
+  return `<section class="shead"><div class="wrap"><div class="crumb"><a href="#g${g}-${d}">${esc(m.ad)}</a> · ${g}. sınıf</div><h1>Ek soru havuzu</h1><div>${esc(alt)}</div></div></section>`;
+}
+async function havuzLink(g, d) {
+  const x = (await havuzIdx()).dersler.find(e => e.sinif === g && e.ders === d);
+  return x ? `<div class="unit"><ul class="klist"><li class="end"><a href="#h-${g}-${d}"><span class="ic">+</span><span>Ek soru havuzu (açık kaynak, ${x.soru} soru)</span><span class="st">${x.konular.length} konu</span></a></li></ul></div>` : '';
+}
+async function viewHavuz(g, d) {
+  navOn('ana');
+  const x = (await havuzIdx()).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];
+  if (!x || !m) return notFound();
+  setColor(m.renk);
+  $app.innerHTML = havHead(g, d, `${m.ad} · ${x.soru} çözümlü soru · açık kaynak`) + `<div class="wrap"><div class="units">
+    <div class="box key">Konu anlatımı ve testlerden sonra fazladan pratik için. Her seferinde konudan rastgele 10 soru gelir; yanlışların Yanlışlarım sayfasına eklenir.</div>
+    <div class="unit"><ul class="klist">
+      <li class="end"><a href="#h-${g}-${d}-k"><span class="ic">★</span><span>Karışık 10 soru (tüm konular)</span><span class="st">${S.exams[`h-${g}-${d}-k`] ? 'Net: ' + S.exams[`h-${g}-${d}-k`].net : ''}</span></a></li>
+      ${x.konular.map(([ad, n], i) => { const r = S.exams[`h-${g}-${d}-${i}`];
+        return `<li><a href="#h-${g}-${d}-${i}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : i + 1}</span><span>${esc(ad)}</span><span class="st ${r ? 'done' : ''}">${r ? 'Net: ' + r.net : n + ' soru'}</span></a></li>`; }).join('')}
+    </ul></div>
+    <p class="prog-note">${HAV_NOT}</p></div></div>`;
+}
+async function startHavuz(g, d, ki) {
+  const x = (await havuzIdx()).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];
+  if (!x || !m || (ki !== 'k' && !x.konular[+ki])) return notFound();
+  const data = await load(`acik/g${g}-${d}.json`);
+  const hepsi = data.konular.flatMap((k, i) => k.qs.map((q, j) => ({ ...q, _k: i, _j: j })));
+  const havuz = ki === 'k' ? hepsi : hepsi.filter(q => q._k === +ki);
+  const r = rng(Date.now());
+  const qs = shuffle(havuz, r).slice(0, 10).map(({ u, _k, _j, ...q }) => ({ ...q, _t: 0, _wid: `h:${g}-${d}-${_k}-${_j}` }));
+  const ad = ki === 'k' ? 'Karışık' : data.konular[+ki].ad;
+  const o = { id: 'h', ad, sure: qs.length * 2 };
+  run = { key: `h-${g}-${d}-${ki}`, sv: { id: 'h', ad: 'Ek soru havuzu', renk: m.renk, ceza: 3 }, g, no: 0, o, tests: [{ ders: d, ad: m.ad, qs }], qs,
+    ans: Array(qs.length).fill(null), i: 0, end: Date.now() + o.sure * 60000, start: Date.now(), done: false, title: `Ek sorular · ${ad}`,
+    again: () => startHavuz(g, d, ki), back: `#h-${g}-${d}`, not: HAV_NOT, head: alt => havHead(g, d, alt) };
+  drawRun();
+}
+
 /* ----- MEB çıkmış soru kitapçıkları (optik form ile) ----- */
 let cikmisData = null, cik = null;
 async function cikmis() { return cikmisData ||= await load('cikmis.json'); }
@@ -603,6 +649,7 @@ async function cikmisListe(sv, g) {
 }
 async function viewCikmis(id) {
   navOn('sinav');
+  if (!ortData) ortData = await load('ortalama.json').catch(() => ({}));
   const k = (await cikmis()).kitapciklar.find(x => x.id === id);
   if (!k) return notFound();
   const sv = (await sinavlar()).sinavlar.find(x => x.id === k.sinav);
@@ -621,6 +668,9 @@ function drawCikmis() {
     ${done ? `<div class="result"><h2>Toplam net: ${cik.net} / ${n}</h2><p>Başarı yüzdesi (nete göre): %${Math.round(Math.max(0, cik.net) / n * 100)}${cik.sure ? ' · Süre: ' + fmtTime(cik.sure) : ''}</p></div>
       <table class="t"><tr><th>Test</th><th>Soru</th><th>Doğru</th><th>Yanlış</th><th>Boş</th><th>Net</th></tr>
       ${res.map(r => `<tr><td>${esc(r.ad)}</td><td>${r.n}</td><td>${r.D}</td><td>${r.Y}</td><td>${r.B}</td><td><b>${r.net}</b></td></tr>`).join('')}</table>
+      ${cik.ort ? `<h3>Türkiye ortalamasıyla karşılaştır</h3><table class="t"><tr><th>Test</th><th>Senin doğrun</th><th>Türkiye ort. doğru${cik.ort.yaklasik ? ' (≈)' : ''}</th></tr>
+        ${k.testler.map((t, ti) => cik.ort.dogru[t.ders] == null ? '' : `<tr><td>${esc(res[ti].ad)}</td><td>${res[ti].D}</td><td>${String(cik.ort.dogru[t.ders]).replace('.', ',')}</td></tr>`).join('')}</table>
+        <p class="prog-note">Sınava giren tüm öğrencilerin test başına doğru cevap ortalaması${cik.ort.yaklasik ? '; bu yıl için raporda verilen ortalama güçlük × soru sayısıyla hesaplandı' : ''}. Kaynak: MEB ODSGM merkezî sınav raporları, <a href="${esc(cik.ortKaynak.url)}" target="_blank" rel="noopener">Lemma Akademi veri seti</a> (CC BY 4.0).</p>` : ''}
       <p class="prog-note">Yeşil: doğru cevap. Kırmızı: senin yanlış işaretin. Kitapçıkta bu soruları yeniden çözmeyi dene.</p>` : `
       <div class="box key"><b>Nasıl çözülür?</b> 1) Kitapçığı MEB'in sitesinden aç. 2) İstersen süreyi başlat (${k.sure} dk). 3) Cevaplarını aşağıdaki optik forma işaretle. 4) "Sınavı bitir" ile netini gör. Net = Doğru − Yanlış ÷ ${sv.ceza}.</div>
       <div class="next" style="justify-content:flex-start;flex-wrap:wrap">
@@ -655,6 +705,7 @@ function drawCikmis() {
     if (left <= 0) finishCikmis();
   }, 1000);
 }
+let ortData = null;
 function finishCikmis() {
   clearInterval(timerId);
   const { k, sv, ans } = cik;
@@ -663,6 +714,7 @@ function finishCikmis() {
     return { ad: dersKisa(t.ders, cikDersAd(k, t.ders)), n: t.anahtar.length, D, Y, B, net: +(D - Y / sv.ceza).toFixed(2) }; });
   cik.net = +cik.rows.reduce((a, r) => a + r.net, 0).toFixed(2);
   cik.sure = cik.start ? Math.round((Date.now() - cik.start) / 1000) : 0;
+  if (k.sinav === 'lgs') { const O = ortData || {}; cik.ort = O.lgs?.[k.yil]; cik.ortKaynak = O; }
   const prev = S.exams['c-' + k.id];
   S.exams['c-' + k.id] = { net: prev ? Math.max(prev.net, cik.net) : cik.net, last: cik.net, at: today() };
   activity(cik.rows.reduce((a, r) => a + r.D, 0));
@@ -760,7 +812,10 @@ function viewSources() {
       <h2>İçerik</h2>
       <p>Konu anlatımları, çözümlü örnekler ve değerlendirme soruları bu uygulama için özgün olarak yazıldı. Ders kitaplarından ve yayınevi kaynaklarından soru kopyalanmadı. Sorular, MEB'in ölçme yaklaşımına uygun olarak gerçek yaşam bağlamı, kısa cevaplı ve çoktan seçmeli türlerle hazırlandı.</p>
       <h2>Sınavlar</h2>
-      <p>LGS ve İOKBS denemeleri, gerçek sınavın bölüm, soru sayısı, süre ve net hesabıyla (3 yanlış 1 doğruyu götürür) kurulur; sorular bu uygulamanın soru bankasından seçilir. OYSS provaları MEB'in ortak yazılı sınav takvimindeki dönemlere göre açık uçlu ve kısa cevaplı sorulardan oluşur. Sınav biçimi bilgileri MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü duyurularına dayanır (<a href="https://odsgm.meb.gov.tr" rel="noopener">odsgm.meb.gov.tr</a>). MEB'in yayımladığı çıkmış soru kitapçıkları ve cevap anahtarları kaynak gösterilerek eklenecektir; yayınevi ve özel sitelerin soru bankaları kopyalanmaz.</p>
+      <p>LGS ve İOKBS denemeleri, gerçek sınavın bölüm, soru sayısı, süre ve net hesabıyla (3 yanlış 1 doğruyu götürür) kurulur; sorular bu uygulamanın soru bankasından seçilir. OYSS provaları MEB'in ortak yazılı sınav takvimindeki dönemlere göre açık uçlu ve kısa cevaplı sorulardan oluşur. Sınav biçimi bilgileri MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü duyurularına dayanır (<a href="https://odsgm.meb.gov.tr" rel="noopener">odsgm.meb.gov.tr</a>). MEB'in çıkmış soru kitapçıkları MEB'in kendi adresinden açılır; uygulamada yalnızca cevap anahtarı harfleri tutulur. Yayınevi ve özel sitelerin soru bankaları kopyalanmaz.</p>
+      <h2>Açık lisanslı kaynaklar</h2>
+      <p><b>Ek soru havuzu:</b> <a href="https://matematik.ai/" rel="noopener">Matematik.ai</a> (ZONTROY Yazılım A.Ş.) tarafından <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" rel="noopener">CC BY 4.0</a> lisansıyla yayımlanan <a href="https://huggingface.co/datasets/zontroy/matematik-ai-qa-tr-meb-maarif" rel="noopener">Maarif</a> ve <a href="https://huggingface.co/datasets/zontroy/matematik-ai-qa-tr-lgs" rel="noopener">LGS</a> soru veri setlerinden (18.12.2026 sürümü). Değişiklikler: yalnızca 5-8. sınıf, görselsiz, tek doğru cevaplı ve çözümlü sorular alındı; formüller ve tablolar uygulamanın biçimine çevrildi. Veri sahibi içeriğin yapay zekâ destekli üretilmiş olabileceğini belirtir; bu sorular örneklem ve otomatik denetimle kontrol edildi, tek tek incelenmedi.</p>
+      <p><b>LGS Türkiye ortalamaları:</b> MEB ODSGM merkezî sınav raporlarından derlenen <a href="https://huggingface.co/datasets/lemmaakademi/lgs-odsgm-raporlar-dagilimlar" rel="noopener">Lemma Akademi veri seti</a> (CC BY 4.0, doi:10.5281/zenodo.24841657).</p>
       <h2>Bu cihazdaki kayıtlar</h2>
       <p>İlerlemen, puanın ve yanlışların yalnızca bu tarayıcıda saklanır. Hesap ya da kişisel bilgi istenmez.</p>
       <div class="settings">
@@ -801,6 +856,8 @@ async function route() {
     x = h.match(/^s-oyss-([5-8])-y-([a-z]+)-(\d-\d)$/);
     if (x) return viewYazili(x[1], x[2], x[3]);
     if (/^c-[a-z]+-\d{4}-[5-8]-[a-z]+$/.test(h)) return viewCikmis(h.slice(2));
+    x = h.match(/^h-([5-8])-([a-z]+)(?:-(k|\d+))?$/);
+    if (x) return x[3] ? startHavuz(x[1], x[2], x[3]) : viewHavuz(x[1], x[2]);
     x = h.match(/^y-([a-z]+)-([5-8])-([a-z]+)$/);
     if (x) return startYeni(x[1], x[2], x[3]);
     const m = h.match(/^g([5-8])-([a-z]+)(?:-u(\d+))?(?:-k(\d+))?(-ornek|-test)?$/);

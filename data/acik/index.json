@@ -1,0 +1,1377 @@
+{
+"kaynak": "Matematik.ai (ZONTROY YAZILIM A.Ş.)",
+"lisans": "CC BY 4.0",
+"tarih": "2026-12-18",
+"veri": [
+"https://huggingface.co/datasets/zontroy/matematik-ai-qa-tr-meb-maarif",
+"https://huggingface.co/datasets/zontroy/matematik-ai-qa-tr-lgs"
+],
+"dersler": [
+{
+"sinif": "5",
+"ders": "din",
+"soru": 36,
+"konular": [
+[
+"Bir Sure Öğreniyorum",
+6
+],
+[
+"Karışık",
+30
+]
+]
+},
+{
+"sinif": "5",
+"ders": "fen",
+"soru": 275,
+"konular": [
+[
+"Gökyüzündeki Komşumuz",
+19
+],
+[
+"Kütle ve Ağırlık İlişkisi",
+12
+],
+[
+"Atık Yönetimi",
+12
+],
+[
+"Basit Bir Elektrik Devresinde Ampul Parlaklığını Etkileyen Değişkenler",
+12
+],
+[
+"Maddenin Hâl Değişimi",
+12
+],
+[
+"Tam Gölgenin Oluşumu",
+12
+],
+[
+"Dünya’mız ve Gökyüzündeki Komşularımız",
+12
+],
+[
+"Işığın Maddeyle Etkileşimi",
+12
+],
+[
+"Evsel Atıklar ve Geri Dönüşüm",
+11
+],
+[
+"Devre Elemanlarının Sembollerle Gösterimi ve Devre Şemaları",
+11
+],
+[
+"Isı ve Sıcaklık",
+11
+],
+[
+"Sürtünme Kuvveti",
+11
+],
+[
+"Kuvvet ve Kuvvetin Ölçülmesi",
+11
+],
+[
+"Destek ve Hareket Sistemi",
+10
+],
+[
+"Işığın Yayılması",
+7
+],
+[
+"Madde ve Isı",
+7
+],
+[
+"Hücre ve Organelleri",
+6
+],
+[
+"Karışık",
+87
+]
+]
+},
+{
+"sinif": "5",
+"ders": "mat",
+"soru": 321,
+"konular": [
+[
+"Dikdörtgenin Çevre Uzunluğu ve Alanı",
+22
+],
+[
+"Cebirsel Düşünme",
+22
+],
+[
+"Doğal Sayılar ve İşlemler",
+21
+],
+[
+"Kategorik Veri Dağılımları",
+21
+],
+[
+"Açı Ölçme",
+21
+],
+[
+"Temel Geometrik Çizimler ve İnşalar",
+21
+],
+[
+"Kesirler",
+21
+],
+[
+"Çokgenler ve Çember",
+20
+],
+[
+"Öznel Olasılık",
+17
+],
+[
+"Karışık",
+135
+]
+]
+},
+{
+"sinif": "5",
+"ders": "sos",
+"soru": 165,
+"konular": [
+[
+"Yaşadığı İlde Meydana Gelebilecek Afetlerin Etkileri",
+12
+],
+[
+"Teknolojik Gelişmelerin Toplum Hayatına Etkileri",
+12
+],
+[
+"Kaynakların Verimli Kullanımı",
+12
+],
+[
+"Ortak Miras Ögeleri Somut ve Somut Olmayan Kültürel Miras Ögeleri",
+12
+],
+[
+"Yaşadığı İlde Doğal ve Beşerî Çevredeki Değişim",
+12
+],
+[
+"Etkin Vatandaşın Özellikleri ve Önemi",
+11
+],
+[
+"Demokrasi ve Cumhuriyet Kavramının Temel Nitelikleri",
+11
+],
+[
+"Bütçe Oluşturma",
+11
+],
+[
+"Anadolu’nun İlk Yerleşim Yerlerinde Sosyal Hayat",
+11
+],
+[
+"Yaşadığı İlin Göreceli Konumu",
+11
+],
+[
+"Yardımlaşma ve Dayanışma Faaliyetlerinin Toplumsal Birliğe Etkisi",
+11
+],
+[
+"Mezopotamya ve Anadolu Medeniyetlerinin Ortak Mirasa Katkıları",
+10
+],
+[
+"Gruplar ve Roller",
+10
+],
+[
+"Kültürel Özelliklere Saygı ve Birlikte Yaşama Kültürü",
+10
+],
+[
+"Teknolojik Ürünlerin Bilinçli Kullanımı",
+9
+]
+]
+},
+{
+"sinif": "5",
+"ders": "tr",
+"soru": 1099,
+"konular": [
+[
+"Gerçek, Mecaz, Yan Anlamlı Sözcükler",
+22
+],
+[
+"Sözcükte Anlam Genel İçerikler",
+20
+],
+[
+"Gerçek ve Hayal Ürünü Cümleler",
+20
+],
+[
+"Deyimler, Atasözleri ve Vecizeler",
+20
+],
+[
+"İsmi Niteleyen ve Belirten Kelimeler",
+20
+],
+[
+"Sosyal Çevre ve İletişim",
+20
+],
+[
+"İkilemeler, Geçiş ve Bağlantı İfadeleri",
+20
+],
+[
+"Cümle Oluşturma ve Tamamlama",
+20
+],
+[
+"Kavram ve Çağrışımlar",
+20
+],
+[
+"Eş , Zıt ve Yakın Anlamlı, Eş Sesli, Genel ve Özel Anlamlı Sözcükler",
+20
+],
+[
+"İsmin Yerine Kullanılan Kelimeler",
+19
+],
+[
+"Selamlaşma, vedalaşma, kutlama, aile ve akrabalık ilişkileri, misafirp",
+19
+],
+[
+"Fiziksel Oyun",
+19
+],
+[
+"Atatürk'ün bireysel ve toplumsal yönleri",
+18
+],
+[
+"Neden-Sonuç, Amaç-Sonuç ve Koşul-Sonuç Cümleleri",
+17
+],
+[
+"Sözcük ve Sözcük Gruplarının Cümleye Kattığı Anlamlar",
+17
+],
+[
+"Altı Temel Duygu",
+16
+],
+[
+"Paragrafta Konu, Başlık ve Bütünlük",
+15
+],
+[
+"Kişileştirme (Teşhis)",
+15
+],
+[
+"Benzetme (Teşbih)",
+15
+],
+[
+"Metinler arasında karşılaştırma yap",
+15
+],
+[
+"Cümlede Çeşitli Anlam ve Düşünceler",
+15
+],
+[
+"Yazım Kuralları",
+10
+],
+[
+"hikaye unsurları",
+7
+],
+[
+"Karışık",
+680
+]
+]
+},
+{
+"sinif": "6",
+"ders": "fen",
+"soru": 332,
+"konular": [
+[
+"Bitki ve Hayvanlarda Üreme, Büyüme ve Gelişme",
+10
+],
+[
+"Işığın Yansıması",
+10
+],
+[
+"Maddenin Hâl Değişim Noktaları",
+10
+],
+[
+"Genleşme ve Büzülme",
+10
+],
+[
+"Sürat ve Hız İlişkisi",
+10
+],
+[
+"Güneş Sistemi ve Gezegenler",
+10
+],
+[
+"İnsan ve Çevre Etkileşimi",
+10
+],
+[
+"Biyoçeşitlilik",
+10
+],
+[
+"Elektriksel Direnç ve Bağlı Olduğu Faktörler",
+10
+],
+[
+"Elektriğin İletimi",
+10
+],
+[
+"Yoğunluk",
+10
+],
+[
+"Işığın Soğurulması",
+10
+],
+[
+"Aynalar",
+10
+],
+[
+"Denetleyici ve Düzenleyici Sistemler",
+10
+],
+[
+"Dengelenmiş ve Dengelenmemiş Kuvvetler",
+10
+],
+[
+"Güneş ve Ay Tutulmaları",
+10
+],
+[
+"Bileşke Kuvvet",
+7
+],
+[
+"Karışık",
+165
+]
+]
+},
+{
+"sinif": "6",
+"ders": "mat",
+"soru": 163,
+"konular": [
+[
+"Doğal Sayıların Çarpanları ve Katları",
+22
+],
+[
+"Kesirlerle İşlemler",
+20
+],
+[
+"Çemberde Merkez Açı ve Gördüğü Yay Uzunluğu",
+10
+],
+[
+"Çemberin ve Çapın Uzunlukları Arasındaki İlişki",
+10
+],
+[
+"Üçgenin Açıları Yamuk, Paralelkenar, Eşkenar Dörtgen, Dikdörtgen ve Ka",
+9
+],
+[
+"İki Paralel Doğrunun Bir Kesen ile Oluşturduğu Açılar",
+8
+],
+[
+"Paralelkenar ve Üçgenin Alanı",
+7
+],
+[
+"Karışık",
+77
+]
+]
+},
+{
+"sinif": "6",
+"ders": "sos",
+"soru": 127,
+"konular": [
+[
+"Türkistan’da Kurulan İlk Türk Devletlerinin Medeniyetimize Katkıları V",
+10
+],
+[
+"Ülkemizin, Kıtaların ve Okyanusların Konum Özellikleri",
+10
+],
+[
+"Ülkemizin Kaynakları ve Ekonomik Faaliyetler",
+10
+],
+[
+"İnsanlığın Ortak Mirasına Katkıları",
+10
+],
+[
+"Kültürel Bağlarımızın ve Millî Değerlerimizin Toplumsal Birlikteliğe E",
+10
+],
+[
+"Zaman İçinde Değişen Gruplar ve Roller",
+10
+],
+[
+"Temel Hak ve Sorumlulukların Toplumsal Düzenin Sürdürülmesindeki Önemi",
+9
+],
+[
+"Ekonomik Faaliyetler ve Meslekler",
+9
+],
+[
+"Yönetimin Karar Alma Sürecini Etkileyen Unsurlar",
+9
+],
+[
+"Doğal ve Beşerî Çevre Özellikleri Arasındaki İlişki",
+9
+],
+[
+"Ulaşım ve İletişim Teknolojilerinin Kültürel Etkileşimdeki Rolü",
+8
+],
+[
+"Telif ve Patent Süreci",
+8
+],
+[
+"Ülkemizin Türk Dünyasıyla Kültürel İş birlikleri",
+8
+],
+[
+"Toplumsal Sorunlar ve Çözümler Önerileri",
+7
+]
+]
+},
+{
+"sinif": "6",
+"ders": "tr",
+"soru": 187,
+"konular": [
+[
+"Merak duygusu, bilim ve teknolojiye yön veren bilim insanları, teknolo",
+20
+],
+[
+"Parçada Anlam Hikaye Unsurları (Anlatıcı)",
+15
+],
+[
+"Parçada Anlam, Parça Tamamlama",
+15
+],
+[
+"Noktalama İşaretleri",
+10
+],
+[
+"Yazım Kuralları",
+10
+],
+[
+"Karışık",
+117
+]
+]
+},
+{
+"sinif": "7",
+"ders": "fen",
+"soru": 334,
+"konular": [
+[
+"Sürdürülebilir Yaşam",
+10
+],
+[
+"Mercekler",
+10
+],
+[
+"Solunum Sistemi",
+10
+],
+[
+"Elektriklenme Çeşitleri",
+10
+],
+[
+"Elektriklenme",
+10
+],
+[
+"Elektrik Yükleri",
+10
+],
+[
+"Karışımların Ayrılması",
+10
+],
+[
+"Karışımlar",
+10
+],
+[
+"Maddenin Tanecikli Yapısı",
+10
+],
+[
+"Sindirim Sistemi",
+10
+],
+[
+"Enerji Dönüşümleri",
+10
+],
+[
+"Kuvvet, İş ve Enerji İlişkisi",
+10
+],
+[
+"Uzayda Neler Var?",
+10
+],
+[
+"Türkiye ve Uzay Araştırmaları",
+10
+],
+[
+"Besin Zinciri ve Enerji Akışı",
+7
+],
+[
+"Dolaşım Sistemi",
+7
+],
+[
+"Boşaltım Sistemi",
+6
+],
+[
+"Saf Maddeler",
+5
+],
+[
+"Işığın Kırılması",
+5
+],
+[
+"Karışık",
+164
+]
+]
+},
+{
+"sinif": "7",
+"ders": "ing",
+"soru": 579,
+"konular": [
+[
+"Quantifiers",
+20
+],
+[
+"Space technology",
+20
+],
+[
+"Offering and Making Invitations",
+20
+],
+[
+"Sports events in different parts of the world",
+20
+],
+[
+"Public services in the neighbourhood and city",
+20
+],
+[
+"Making Simple Suggestions With SHOULD",
+20
+],
+[
+"Life in different kinds of cities",
+20
+],
+[
+"Generation gap in the family",
+20
+],
+[
+"Family members' hobbies (sports, books, films, music, cooking)",
+20
+],
+[
+"The place of technology in people's lives",
+20
+],
+[
+"Body parts, illnesses, and keeping good health",
+20
+],
+[
+"Simple Past Tense",
+20
+],
+[
+"Simple Present Tense",
+20
+],
+[
+"Life in the future with robots",
+19
+],
+[
+"LIFE IN THE UNIVERSE & FUTURE",
+19
+],
+[
+"Animals and natural resources in nature",
+19
+],
+[
+"LIFE IN NATURE",
+19
+],
+[
+"LIFE IN THE WORLD AND CULTURE",
+19
+],
+[
+"LIFE IN THE NEIGHBOURHOOD AND CITY",
+19
+],
+[
+"Sports",
+19
+],
+[
+"Ordinal numbers 50-100",
+19
+],
+[
+"Cardinal numbers (500-1000)",
+19
+],
+[
+"Learning activities in the classroom",
+19
+],
+[
+"Technological tools for learning",
+19
+],
+[
+"National days and celebrations",
+19
+],
+[
+"comparatives / superlatives",
+19
+],
+[
+"FAMILY LIFE & HOME",
+18
+],
+[
+"Biographies",
+17
+],
+[
+"appearance-and-personality",
+17
+],
+[
+"Extra-curricular activities at school",
+10
+],
+[
+"Competitions and celebrations at school",
+10
+]
+]
+},
+{
+"sinif": "7",
+"ders": "mat",
+"soru": 6,
+"konular": [
+[
+"Karışık",
+6
+]
+]
+},
+{
+"sinif": "7",
+"ders": "sos",
+"soru": 89,
+"konular": [
+[
+"Osmanlı Devleti’nin Cihan Devleti Hâline Gelmesini Sağlayan Politikala",
+10
+],
+[
+"Türkiye Cumhuriyeti’nin Nitelikleri",
+10
+],
+[
+"Bölgesel ve Küresel Sorunların Çözümünde Ülkemizin Rolü",
+10
+],
+[
+"Özel Gereksinimli Bireyler İçin Fırsat Eşitliği",
+10
+],
+[
+"Gruplarda ve Sosyal Hayatta İletişimin Önemi",
+10
+],
+[
+"Millî Meseleler Karşısında Türk Toplumunun Tutum ve Davranışları",
+10
+],
+[
+"Ekonomik Gelişmişlik ile Üretim, Dağıtım ve Tüketim Arasındaki Döngü",
+9
+],
+[
+"Sosyal Bilimlerin Çalışma Alanları",
+7
+],
+[
+"Küreselleşmenin İnsan ve Toplum Hayatına Etkisi",
+7
+],
+[
+"Osmanlı Devleti’nin Uygulamaya Koyduğu Yenilikler",
+6
+]
+]
+},
+{
+"sinif": "7",
+"ders": "tr",
+"soru": 467,
+"konular": [
+[
+"Fiillerde Yapı",
+20
+],
+[
+"Okuma kültürü teması aracılığıyla bilgilendirici metinde anahtar kelim",
+20
+],
+[
+"Dinlediklerinin/izlediklerinin konusunu tespit et",
+20
+],
+[
+"Ek Fiil (Ek-Eylem)",
+20
+],
+[
+"Fiillerde Olumsuz, Soru Çekimi ve Anlam Kayması",
+20
+],
+[
+"Türk sanatı teması aracılığıyla metindeki unsurları sınıflandırabilme,",
+20
+],
+[
+"Bilgilendirici metin yaz",
+20
+],
+[
+"Dinledinklerine/izlediklerine yönelik sorulara cevap verir",
+20
+],
+[
+"Dinlediklerinde/izlediklerinde geçen bilmediği kelimelerin anlamını ta",
+20
+],
+[
+"şiir yaz",
+19
+],
+[
+"Metnin içeriğine uygun başlık",
+15
+],
+[
+"Metnin Konusu ve Anahtar Kelimeler",
+15
+],
+[
+"Büyük Harflerin Kullanıldığı Yerler",
+15
+],
+[
+"Paragrafta Anlam",
+15
+],
+[
+"Metnin Ana Düşüncesi",
+15
+],
+[
+"Söz Sanatları-Söyleşi, Günlük, Otobiyografi ve Biyografi",
+15
+],
+[
+"Söz Sanatları -Karşıtlık, Abartma, Konuşturma ve Kişileştirme",
+15
+],
+[
+"Cümlede Anlam",
+15
+],
+[
+"Cümlede Kavram ve Duygular",
+15
+],
+[
+"Sözcükler Arası Anlam İlişkileri",
+15
+],
+[
+"Hikâye edici metin yaz",
+14
+],
+[
+"Birleşik Kelimelerin Yazımı",
+13
+],
+[
+"Dilimize Yerleşmemiş Yabancı Kelimeler",
+11
+],
+[
+"cümlede anlam",
+10
+],
+[
+"Öznel ve Nesnel Cümleler",
+10
+],
+[
+"Metnin Yardımcı Düşünceleri",
+10
+],
+[
+"Neden, Amaç ve Koşul Cümleleri",
+10
+],
+[
+"Gerçek, Mecaz ve Terim Anlam",
+10
+],
+[
+"Karışık",
+30
+]
+]
+},
+{
+"sinif": "8",
+"ders": "fen",
+"soru": 316,
+"konular": [
+[
+"Ampullerin Bağlanma Şekli",
+10
+],
+[
+"Elektrik Enerjisinin Dönüşmesi",
+10
+],
+[
+"Asitler ve Bazlar",
+10
+],
+[
+"Sesin Madde İle Etkileşimi",
+10
+],
+[
+"Mutasyon ve Adaptasyon",
+10
+],
+[
+"Fiziksel ve Kimyasal Değişimler",
+9
+],
+[
+"Sesin Oluşumu ve Yayılması",
+9
+],
+[
+"Enerji Dönüşümleri",
+8
+],
+[
+"Periyodik Tablo",
+7
+],
+[
+"Madde Döngüleri ve Çevre Sorunları",
+6
+],
+[
+"Mitoz ve Mayoz",
+5
+],
+[
+"Karışık",
+222
+]
+]
+},
+{
+"sinif": "8",
+"ders": "ing",
+"soru": 610,
+"konular": [
+[
+"PERSONAL LIFE",
+76
+],
+[
+"FAMILY LIFE & HOME",
+39
+],
+[
+"CLASSROOM LIFE",
+38
+],
+[
+"CLASSROOM LIFE & LEARNING",
+37
+],
+[
+"LIFE IN THE WORLD & CULTURE",
+36
+],
+[
+"SCHOOL LIFE & EDUCATION",
+36
+],
+[
+"Future (will / be going to)",
+20
+],
+[
+"directions and instructions",
+20
+],
+[
+"Present Simple / Present Continuous",
+20
+],
+[
+"LIFE IN NATURE & GLOBAL PROBLEMS",
+20
+],
+[
+"Question Forms (Wh-/ Yes-No)",
+20
+],
+[
+"Modals (can / should / must)",
+19
+],
+[
+"LIFE IN THE WORLD",
+19
+],
+[
+"LIFE IN THE WORLD AND CULTURE",
+19
+],
+[
+"LIFE IN THE NEIGHBOURHOOD & CITY",
+19
+],
+[
+"LIFE IN THE NEIGHBOURHOOD & CITY & SOCIAL LIFE",
+19
+],
+[
+"LIFE IN THE NEIGHBOURHOOD & CITY AND SOCIAL LIFE",
+19
+],
+[
+"LIFE IN THE NEIGHBOURHOOD AND CITY",
+19
+],
+[
+"comparatives / superlatives",
+19
+],
+[
+"numbers, dates and times",
+18
+],
+[
+"Karışık",
+78
+]
+]
+},
+{
+"sinif": "8",
+"ders": "mat",
+"soru": 17,
+"konular": [
+[
+"Karışık",
+17
+]
+]
+},
+{
+"sinif": "8",
+"ders": "tr",
+"soru": 1323,
+"konular": [
+[
+"Hikâye edici metin yaz",
+39
+],
+[
+"Hazırlıksız konuşma yapabilme",
+30
+],
+[
+"Hazırlıklı konuşma",
+30
+],
+[
+"Metnin içeriğine uygun başlık",
+29
+],
+[
+"Paragrafta Konu",
+20
+],
+[
+"Cümlede Yargı ve Duygular",
+20
+],
+[
+"Dinlediği/izlediği hikâye edici metinleri canlandır",
+20
+],
+[
+"Neden - Sonuç, Amaç - Sonuç ve Koşul - Sonuç Cümleleri",
+20
+],
+[
+"Geçiş ve Bağlantı İfadeleri",
+20
+],
+[
+"Sözcüğün Cümle İçinde Kazandığı Anlamları",
+20
+],
+[
+"şiir yaz",
+20
+],
+[
+"Bağlamdan yararlanarak bilmediği kelime ve kelime gruplarının anlamını",
+20
+],
+[
+"Dinleme/izleme sürecine yönelik öz yansıtma yapabilme/kendini uyar lay",
+20
+],
+[
+"Fiilde Çatı -Öznesine Göre Fiiller",
+20
+],
+[
+"Paragrafın Başlığı",
+20
+],
+[
+"Metinle İlgili Sorular",
+20
+],
+[
+"Parçada Yapı, Metnin Bölümleri ve Metnin Akışını Bozan Cümle",
+20
+],
+[
+"Dinlediklerinin/izlediklerinin konusunu tespit et",
+20
+],
+[
+"Dinlediklerinde/izlediklerinde geçen olayların gelişimi ve sonucu hakk",
+20
+],
+[
+"dinlediğini özetle",
+20
+],
+[
+"Sözel Mantık ve Muhakeme",
+20
+],
+[
+"Yazım kuralları ve noktalama işaretlerini uygula",
+20
+],
+[
+"günlük hayatla ilgili metin yaz",
+20
+],
+[
+"Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlar",
+20
+],
+[
+"Dinlediklerinin/izlediklerinin ana fikrini/ana duygusunu tespit et",
+19
+],
+[
+"Dinlediklerinde/izlediklerinde geçen bilmediği kelimelerin anlamını ta",
+19
+],
+[
+"söz varlığını bağlama uygun şekilde kullan",
+19
+],
+[
+"Doğrudan ve Dolaylı Anlatım",
+18
+],
+[
+"Noktalama İşaretleri",
+16
+],
+[
+"Cümlenin Öğeleri",
+15
+],
+[
+"Yazım Kuralları",
+15
+],
+[
+"İsim Fiil",
+15
+],
+[
+"Giriş Gelişme Sonuç",
+15
+],
+[
+"Düşünceyi Geliştirme Yolları ve Anlatım Biçimleri",
+15
+],
+[
+"Metnin derin anlamını belirleme",
+15
+],
+[
+"Öznel ve Nesnel Anlatım",
+15
+],
+[
+"Paragrafta Ana Fikir",
+14
+],
+[
+"Deyimler, Atasözleri ve Vecizeler",
+14
+],
+[
+"söz sanatları",
+14
+],
+[
+"Düşünme ve Düşünme Türleri",
+10
+],
+[
+"Türk destanlarında yer alan olağanüstü öge, motif ve semboller",
+10
+],
+[
+"Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlaya bilme",
+10
+],
+[
+"Yüklemine ve Anlamına Göre Cümleler",
+10
+],
+[
+"Sanatın doğuşu ve gelişimi",
+10
+],
+[
+"Paragrafta Anlam ve Yardımcı Düşünce",
+10
+],
+[
+"Yaşadığımız Gezegen",
+10
+],
+[
+"Sözel Mantık -Görsel Okuma, Tablo Okuma ve Grafik Okuma",
+10
+],
+[
+"Anlatım Biçimleri",
+10
+],
+[
+"Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir",
+10
+],
+[
+"Dinledinklerine/izlediklerine yönelik sorulara cevap verir",
+10
+],
+[
+"Dinlediklerini/izlediklerini özetler",
+10
+],
+[
+"Dinleme",
+10
+],
+[
+"okuduklarını özetle",
+10
+],
+[
+"Metin Türleri ve Söz Sanatları",
+10
+],
+[
+"Anlatım Bozuklukları -Yapısal Bozukluklar",
+10
+],
+[
+"Anlatım Bozuklukları",
+10
+],
+[
+"Yaratıcı konuşma yapabilme",
+10
+],
+[
+"Bilgilendirici metin yaz",
+10
+],
+[
+"Konuşmasında amaç ve içeriğe yönelik seçimlerini yönetebilme",
+10
+],
+[
+"Dinlediğinin/izlediğinin derin anlamını belirlemeye yönelik basit çıka",
+10
+],
+[
+"Amaç - Sonuç İlişkisi",
+10
+],
+[
+"metinle ilgili soruları cevaplar",
+9
+],
+[
+"Fiilde Çatı-Nesnesine Göre Fiiller",
+9
+],
+[
+"metin içi anlam ilişkisi",
+9
+],
+[
+"yüzey anlam bulabilme",
+9
+],
+[
+"Metinler arasında karşılaştırma yap",
+7
+],
+[
+"hikaye unsurları",
+5
+],
+[
+"Neden - Sonuç (Gerekçe) İlişkisi",
+5
+],
+[
+"Karışık",
+284
+]
+]
+}
+]
+}

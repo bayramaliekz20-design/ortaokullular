@@ -1,0 +1,72 @@
+{
+ "kaynak": "Lemma Akademi, LGS ODSGM raporları veri seti (CC BY 4.0), MEB ODSGM raporlarından",
+ "url": "https://huggingface.co/datasets/lemmaakademi/lgs-odsgm-raporlar-dagilimlar",
+ "lgs": {
+  "2019": {
+   "yaklasik": false,
+   "dogru": {
+    "tr": 11.75,
+    "ink": 6.88,
+    "din": 6.83,
+    "ing": 4.65,
+    "mat": 5.09,
+    "fen": 9.97
+   }
+  },
+  "2020": {
+   "yaklasik": false,
+   "dogru": {
+    "tr": 10.0,
+    "ink": 5.05,
+    "din": 6.39,
+    "ing": 3.53,
+    "mat": 4.89,
+    "fen": 10.21
+   }
+  },
+  "2021": {
+   "yaklasik": false,
+   "dogru": {
+    "tr": 9.41,
+    "ink": 5.23,
+    "din": 6.35,
+    "ing": 4.93,
+    "mat": 4.2,
+    "fen": 8.04
+   }
+  },
+  "2022": {
+   "yaklasik": false,
+   "dogru": {
+    "tr": 9.22,
+    "ink": 5.54,
+    "din": 6.45,
+    "ing": 4.59,
+    "mat": 4.74,
+    "fen": 9.5
+   }
+  },
+  "2025": {
+   "yaklasik": true,
+   "dogru": {
+    "tr": 8.4,
+    "ink": 4.9,
+    "din": 5.9,
+    "ing": 4.4,
+    "mat": 5.6,
+    "fen": 8.8
+   }
+  },
+  "2026": {
+   "yaklasik": true,
+   "dogru": {
+    "tr": 9.4,
+    "ink": 5.3,
+    "din": 6.3,
+    "ing": 4.4,
+    "mat": 5.6,
+    "fen": 9.0
+   }
+  }
+ }
+}

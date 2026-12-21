@@ -170,6 +170,21 @@ Not: OYSS 8. sınıfı kapsamıyor; 8. sınıf için LGS ve İOKBS denemeleri va
 
 `tools/yaz_yeninesil.py` → `data/yeninesil.json`: 18 set, 98 soru. LGS 8. sınıf (Matematik 12, Fen 10, Türkçe 10, İnkılap 6, Din 6, İngilizce 6) ve İOKBS 5-7. sınıflar (Türkçe, Matematik, Fen, Sosyal; 4'er soru). Sorular tablo, sütun grafiği (SVG), paragraf ve sözel mantık üzerine kuruldu; hepsi bu uygulama için yazıldı, her birinin çözümü var. Tüm setler tarayıcıda cevap anahtarıyla çözüldü: tam net, hata yok.
 
+### Açık lisanslı kaynaklar (Aralık 2026 taraması)
+
+| Kaynak | Lisans | Kullanım |
+|---|---|---|
+| Matematik.ai Maarif ve LGS soru veri setleri (Hugging Face, `zontroy/matematik-ai-qa-tr-meb-maarif`, `zontroy/matematik-ai-qa-tr-lgs`) | CC BY 4.0 | **Eklendi**: ders sayfalarında "Ek soru havuzu" (6.446 soru) |
+| Lemma Akademi, LGS ODSGM raporları dağılımlar (`lemmaakademi/lgs-odsgm-raporlar-dagilimlar`) | CC BY 4.0 | **Eklendi**: çıkmış LGS sonuçlarında Türkiye ortalaması |
+| MEBİ LGS örnek soruları, MEB Öğrenme Etkinlikleri Seti, MEB yardımcı kaynaklar | MEB, her hakkı saklı | Yalnızca bağlantı |
+| TurkishMMLU | Lise düzeyi, e-postayla erişim | Alınmadı |
+| alibayram/turkish_mmlu | CC BY-NC-ND, kapalı erişim | Alınmadı (türev esere izin yok) |
+| aysteacher/LGS | Boş depo | Alınmadı |
+
+Matematik.ai süzgeci (`tools/acik_havuz.py`): 24.160 kayıttan 5-8. sınıf çoktan seçmeli 9.828; görsele dayanan, 4 seçenekli olmayan, tek doğru cevabı olmayan, çözümü kısa olan 3.361 ve tekrar eden içerik eleniyor. Çözümde yazan harf cevap anahtarıyla çelişen 14 soru ve LaTeX'i çevrilemeyen 7 soru atıldı. Kalan 6.446 soru 18 sınıf-ders dosyasına (`data/acik/`) bölündü. Rastgele 22 soru elle incelendi, cevap anahtarları doğruydu; bazı konu etiketleri genel ("Karışık"). Veri kartındaki uyarı gereği uygulama her sayfada kaynak, lisans ve "yapay zekâ destekli üretilmiş olabilir" notunu gösterir. Matematik 7-8. sınıfta veri setinde görselsiz soru az (6 ve 17).
+
+LGS ortalamaları (`tools/odsgm_ortalama.py` → `data/ortalama.json`): 2019-2022 için rapordaki doğru cevap ortalaması, 2025-2026 için güçlük × soru sayısı (yaklaşık). 2023 ve 2024 raporlarında test ortalaması yok.
+
 ### Telif
 
 MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya bakın). Yayınevi, dershane ve özel sitelerin soru bankaları kopyalanmaz; onların yerine aynı soru tiplerinde özgün sorular yazılır.
