@@ -1,0 +1,302 @@
+{
+ "no": 1,
+ "ad": "Peygamber ve İlahi Kitaplara İman",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.6.1.1",
+  "DKAB.6.1.2",
+  "DKAB.6.1.3",
+  "DKAB.6.1.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Peygamberlere iman",
+   "ciktilar": [
+    "DKAB.6.1.1 Allah'ın insanlara peygamber göndermesinin amaçlarını açıklar",
+    "DKAB.6.1.2 Peygamberlerin özelliklerini ve görevlerini açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Peygamber ve vahiy",
+     "h": "<p><b>Peygamber (nebi, resul)</b>, Allah'ın mesajlarını insanlara ileten seçkin kişidir. Allah'ın peygamberlerine bildirdiği mesaja <b>vahiy</b> denir; vahyi getiren melek <b>Cebrail</b>'dir.</p><p>Kur'an'da adı geçen peygamber sayısı <b>25</b>'tir. İlki <b>Hz. Âdem</b>, sonuncusu <b>Hz. Muhammed</b>'dir.</p>"
+    },
+    {
+     "b": "Peygamberlerin özellikleri",
+     "h": "<table class='t'><tr><th>Özellik</th><th>Anlamı</th></tr><tr><td>Sıdk</td><td>Doğru sözlü olmak</td></tr><tr><td>Emanet</td><td>Güvenilir olmak</td></tr><tr><td>İsmet</td><td>Günah işlemekten korunmuş olmak</td></tr><tr><td>Fetanet</td><td>Akıllı ve zeki olmak</td></tr><tr><td>Tebliğ</td><td>Allah'ın emirlerini eksiksiz iletmek</td></tr></table><p>Peygamberler insanlara doğru yolu gösterir, örnek olur ve Allah'ın emirlerini açıklar.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Peygamberlerin \"tebliğ\" sıfatı ne anlama gelir?",
+     "adim": [
+      "Tebliğ: iletmek, bildirmek",
+      "Vahyi eksiksiz ve değiştirmeden iletmek"
+     ],
+     "cevap": "Allah'ın emirlerini eksiksiz insanlara iletmek."
+    },
+    {
+     "s": "Vahiy hangi melek aracılığıyla peygamberlere ulaştırılmıştır?",
+     "adim": [
+      "Vahiy meleği Cebrail'dir"
+     ],
+     "cevap": "Cebrail"
+    }
+   ],
+   "test": [
+    {
+     "s": "Kur'an'da adı geçen peygamber sayısı kaçtır?",
+     "o": [
+      "10",
+      "25",
+      "40",
+      "124"
+     ],
+     "d": 1,
+     "c": "25."
+    },
+    {
+     "s": "İlk peygamber kimdir?",
+     "o": [
+      "Hz. Nuh",
+      "Hz. Âdem",
+      "Hz. İbrahim",
+      "Hz. Musa"
+     ],
+     "d": 1,
+     "c": "Hz. Âdem."
+    },
+    {
+     "s": "Peygamberlerin günah işlemekten korunmuş olmasına ne denir?",
+     "o": [
+      "Sıdk",
+      "İsmet",
+      "Fetanet",
+      "Emanet"
+     ],
+     "d": 1,
+     "c": "İsmet."
+    },
+    {
+     "s": "Fetanet akıllı ve zeki olmak demektir.",
+     "dy": true,
+     "c": "Fetanet."
+    },
+    {
+     "s": "Son peygamber Hz. İsa'dır.",
+     "dy": false,
+     "c": "Hz. Muhammed'dir."
+    },
+    {
+     "s": "Allah'ın peygamberlerine bildirdiği mesaja ne denir?",
+     "d": [
+      "vahiy",
+      "vahy"
+     ],
+     "c": "Vahiy."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İlahi kitaplar ve sahifeler",
+   "ciktilar": [
+    "DKAB.6.1.3 İlahi kitapları ve gönderildikleri peygamberleri eşleştirir",
+    "DKAB.6.1.4 Kur'an'ın korunmuşluğunu açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Dört büyük kitap",
+     "h": "<table class='t'><tr><th>Kitap</th><th>Peygamber</th></tr><tr><td>Tevrat</td><td>Hz. Musa</td></tr><tr><td>Zebur</td><td>Hz. Davud</td></tr><tr><td>İncil</td><td>Hz. İsa</td></tr><tr><td>Kur'an-ı Kerim</td><td>Hz. Muhammed</td></tr></table><p>Bazı peygamberlere küçük kitapçıklar olan <b>sahifeler</b> gönderilmiştir (Hz. Âdem, Hz. Şit, Hz. İdris, Hz. İbrahim).</p>"
+    },
+    {
+     "b": "Kur'an'ın korunmuşluğu",
+     "h": "<p>Kur'an-ı Kerim <b>610</b>'da indirilmeye başlamış, yaklaşık <b>23 yılda</b> tamamlanmıştır. Vahiy kâtipleri tarafından yazılmış, Hz. Ebû Bekir döneminde <b>kitap hâline (mushaf)</b> getirilmiş, Hz. Osman döneminde çoğaltılmıştır.</p><p class='not'>\"Kur'an'ı biz indirdik, onu koruyacak olan da biziz.\" (Hicr suresi, 9)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Zebur hangi peygambere indirilmiştir?",
+     "adim": [
+      "Dört büyük kitaptan biri",
+      "Hz. Davud"
+     ],
+     "cevap": "Hz. Davud"
+    },
+    {
+     "s": "Kur'an hangi halife döneminde kitap hâline getirilmiştir?",
+     "adim": [
+      "İlk halife Hz. Ebû Bekir",
+      "Mushaf hâline getirildi"
+     ],
+     "cevap": "Hz. Ebû Bekir döneminde."
+    }
+   ],
+   "test": [
+    {
+     "s": "Tevrat hangi peygambere gönderilmiştir?",
+     "o": [
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Davud",
+      "Hz. Nuh"
+     ],
+     "d": 0,
+     "c": "Hz. Musa."
+    },
+    {
+     "s": "İncil hangi peygambere gönderilmiştir?",
+     "o": [
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Muhammed",
+      "Hz. İbrahim"
+     ],
+     "d": 1,
+     "c": "Hz. İsa."
+    },
+    {
+     "s": "Kur'an yaklaşık kaç yılda indirilmiştir?",
+     "o": [
+      "10",
+      "23",
+      "40",
+      "63"
+     ],
+     "d": 1,
+     "c": "23 yıl."
+    },
+    {
+     "s": "Sahifeler küçük kitapçıklardır.",
+     "dy": true,
+     "c": "Sahife."
+    },
+    {
+     "s": "Kur'an Hz. Osman döneminde ilk kez yazılmaya başlamıştır.",
+     "dy": false,
+     "c": "Vahiy kâtipleri yazıyordu; Hz. Osman çoğalttı."
+    },
+    {
+     "s": "Kur'an'ın kitap hâline getirilmiş şekline ne denir?",
+     "d": [
+      "mushaf",
+      "mushâf"
+     ],
+     "c": "Mushaf."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir peygamberin yalan söylemesi mümkün müdür? Hangi sıfatla açıklarsınız?",
+   "adim": [
+    "Peygamberler doğru sözlüdür",
+    "Sıdk sıfatı"
+   ],
+   "cevap": "Hayır; peygamberler sıdk (doğruluk) sıfatına sahiptir."
+  },
+  {
+   "s": "Hicr suresi 9. ayet Kur'an hakkında neyi bildirir?",
+   "adim": [
+    "\"Onu koruyacak olan da biziz\"",
+    "Allah Kur'an'ı koruma altına almıştır"
+   ],
+   "cevap": "Kur'an'ın Allah tarafından korunduğunu."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi peygamberlerin sıfatlarından değildir?",
+   "o": [
+    "Sıdk",
+    "Emanet",
+    "Kibir",
+    "Tebliğ"
+   ],
+   "d": 2,
+   "c": "Kibir."
+  },
+  {
+   "s": "Son ilahi kitap hangisidir?",
+   "o": [
+    "Tevrat",
+    "Zebur",
+    "İncil",
+    "Kur'an-ı Kerim"
+   ],
+   "d": 3,
+   "c": "Kur'an."
+  },
+  {
+   "s": "Kur'an'ı çoğaltarak farklı bölgelere gönderen halife kimdir?",
+   "o": [
+    "Hz. Ebû Bekir",
+    "Hz. Ömer",
+    "Hz. Osman",
+    "Hz. Ali"
+   ],
+   "d": 2,
+   "c": "Hz. Osman."
+  },
+  {
+   "s": "Peygamberlerin güvenilir olmasını ifade eden sıfat hangisidir?",
+   "o": [
+    "Emanet",
+    "Fetanet",
+    "İsmet",
+    "Tebliğ"
+   ],
+   "d": 0,
+   "c": "Emanet."
+  },
+  {
+   "s": "Vahiy meleği kimdir?",
+   "o": [
+    "Mikail",
+    "Cebrail",
+    "İsrafil",
+    "Azrail"
+   ],
+   "d": 1,
+   "c": "Cebrail."
+  },
+  {
+   "s": "Kur'an'ın indirilmeye başladığı yıl hangisidir?",
+   "o": [
+    "571",
+    "610",
+    "622",
+    "632"
+   ],
+   "d": 1,
+   "c": "610."
+  },
+  {
+   "s": "Hz. Âdem'e sahife gönderilmiştir.",
+   "dy": true,
+   "c": "Sahife."
+  },
+  {
+   "s": "Peygamberler insanlar için örnek alınacak kişilerdir.",
+   "dy": true,
+   "c": "Örnek."
+  },
+  {
+   "s": "Doğru sözlü olmak anlamına gelen peygamber sıfatı nedir?",
+   "d": [
+    "sıdk",
+    "sidk"
+   ],
+   "c": "Sıdk."
+  },
+  {
+   "s": "Kur'an'da adı geçen peygamber sayısını rakamla yazınız.",
+   "d": [
+    "25"
+   ],
+   "c": "25.",
+   "num": true
+  }
+ ]
+}

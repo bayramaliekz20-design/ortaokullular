@@ -1,0 +1,304 @@
+{
+ "no": 2,
+ "ad": "Classroom Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.6.2.L3",
+  "ENG.6.2.R3",
+  "ENG.6.2.V1",
+  "ENG.6.2.G1",
+  "ENG.6.2.S2",
+  "ENG.6.2.W2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Study routines and Present Progressive",
+   "ciktilar": [
+    "ENG.6.2.V1 Günlük ve ders çalışma rutinleriyle ilgili kelimeleri kullanır",
+    "ENG.6.2.G1 Şimdiki zaman ile geniş zamanı ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Çalışma rutinleri",
+     "h": "<table class='t'><tr><th>Fiil</th><th>Türkçe</th></tr><tr><td>review (notes)</td><td>gözden geçirmek</td></tr><tr><td>revise</td><td>tekrar etmek (sınava çalışmak)</td></tr><tr><td>practise</td><td>alıştırma yapmak</td></tr><tr><td>focus</td><td>odaklanmak</td></tr><tr><td>search</td><td>araştırmak</td></tr><tr><td>work in pairs / groups</td><td>ikili / grup çalışmak</td></tr><tr><td>read aloud / silently</td><td>sesli / sessiz okumak</td></tr></table><p><i>I usually review my notes after school. We work in groups in Science class.</i></p>"
+    },
+    {
+     "b": "Present Progressive vs Simple Present",
+     "h": "<table class='t'><tr><th>Simple Present (rutin)</th><th>Present Progressive (şu an)</th></tr><tr><td>I brush my teeth every morning.</td><td>Today I am brushing them after breakfast.</td></tr><tr><td>every day, usually, normally, on Fridays</td><td>now, at the moment, today, right now</td></tr><tr><td>They study in the library every day.</td><td>They are studying in the classroom now.</td></tr></table><p><b>How often?</b> sıklık sorar: <i>How often do you review your notes? — Twice a week.</i></p><p>Question tags: <i>She is marking the tests now, <b>isn't she</b>? They study every day, <b>don't they</b>?</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Normally I ___ (read) silently, but now I ___ (read) aloud.\" boşlukları doldurunuz.",
+     "adim": [
+      "Normally → rutin: read",
+      "now → şu an: am reading"
+     ],
+     "cevap": "read / am reading"
+    },
+    {
+     "s": "\"He practises English every day, ___?\" soru ekini yazınız.",
+     "adim": [
+      "Olumlu geniş zaman, he",
+      "Yardımcı fiil does → doesn't he"
+     ],
+     "cevap": "doesn't he"
+    }
+   ],
+   "test": [
+    {
+     "s": "Look! The students ___ in pairs.",
+     "o": [
+      "work",
+      "are working",
+      "works",
+      "is working"
+     ],
+     "d": 1,
+     "c": "Look! → şimdi."
+    },
+    {
+     "s": "How ___ do you revise for exams?",
+     "o": [
+      "much",
+      "many",
+      "often",
+      "old"
+     ],
+     "d": 2,
+     "c": "Sıklık → How often."
+    },
+    {
+     "s": "She ___ her notes every evening.",
+     "o": [
+      "reviews",
+      "is reviewing",
+      "review",
+      "are reviewing"
+     ],
+     "d": 0,
+     "c": "Every evening → rutin."
+    },
+    {
+     "s": "\"Read silently\" sessiz okumak demektir.",
+     "dy": true,
+     "c": "Silently."
+    },
+    {
+     "s": "\"right now\" geniş zamanın zaman ifadesidir.",
+     "dy": false,
+     "c": "Şimdiki zaman."
+    },
+    {
+     "s": "\"Odaklanmak\" İngilizcede hangi fiildir?",
+     "d": [
+      "focus",
+      "to focus"
+     ],
+     "c": "Focus."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Learning activities and numbers",
+   "ciktilar": [
+    "ENG.6.2.S2 Sınıf içi öğrenme etkinliklerini anlatır",
+    "ENG.6.2.L3 100-500 sayıları ve 1-50 sıra sayılarını anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Sayılar",
+     "h": "<table class='t'><tr><th>Sayı</th><th>İngilizce</th></tr><tr><td>100</td><td>one hundred</td></tr><tr><td>150</td><td>one hundred and fifty</td></tr><tr><td>275</td><td>two hundred and seventy-five</td></tr><tr><td>340</td><td>three hundred and forty</td></tr><tr><td>500</td><td>five hundred</td></tr></table><table class='t'><tr><th>Sıra sayısı</th><th>İngilizce</th></tr><tr><td>1st</td><td>first</td></tr><tr><td>2nd</td><td>second</td></tr><tr><td>3rd</td><td>third</td></tr><tr><td>5th</td><td>fifth</td></tr><tr><td>12th</td><td>twelfth</td></tr><tr><td>21st</td><td>twenty-first</td></tr><tr><td>50th</td><td>fiftieth</td></tr></table>"
+    },
+    {
+     "b": "Öğrenme etkinlikleri ve kelime sırası",
+     "h": "<p>Etkinlikler: <i>task (görev), exercise (alıştırma), diary (günlük), method (yöntem), peer (akran)</i>. Zarflar: <i>in turns (sırayla), one after another (birbiri ardına), together (birlikte)</i>.</p><p><b>İyelik sıfatları:</b> <i>I always keep <b>my</b> diary on the table.</i></p><p><b>Zarf sırası:</b> sıklık zarfı fiilden önce: <i>He <b>normally</b> brushes his teeth after breakfast.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Our class is on the ___ (3.) floor.\" boşluğunu doldurunuz.",
+     "adim": [
+      "3 → üçüncü",
+      "Sıra sayısı: third"
+     ],
+     "cevap": "third"
+    },
+    {
+     "s": "\"Two hundred and sixty\" sayısını rakamla yazınız.",
+     "adim": [
+      "two hundred = 200",
+      "sixty = 60"
+     ],
+     "cevap": "260"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Four hundred and twelve\" = ?",
+     "o": [
+      "412",
+      "420",
+      "402",
+      "214"
+     ],
+     "d": 0,
+     "c": "400+12."
+    },
+    {
+     "s": "Which one is an ordinal number?",
+     "o": [
+      "twelve",
+      "twelfth",
+      "twenty",
+      "two"
+     ],
+     "d": 1,
+     "c": "Sıra sayısı."
+    },
+    {
+     "s": "We read the text ___ . First Ali, then Ayşe, then me.",
+     "o": [
+      "in turns",
+      "silently",
+      "alone",
+      "never"
+     ],
+     "d": 0,
+     "c": "Sırayla."
+    },
+    {
+     "s": "\"Fifth\" beşinci demektir.",
+     "dy": true,
+     "c": "5th."
+    },
+    {
+     "s": "\"Peer\" öğretmen demektir.",
+     "dy": false,
+     "c": "Akran."
+    },
+    {
+     "s": "\"Three hundred and five\" rakamla kaçtır?",
+     "d": [
+      "305"
+     ],
+     "c": "305.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"It's 10 o'clock. We are in the Science lab. Our teacher is explaining the experiment and we are working in groups. I normally sit at the front, but today I am sitting at the back.\" Konuşan kişi normalde nerede oturur?",
+   "adim": [
+    "\"I normally sit at the front\""
+   ],
+   "cevap": "Önde."
+  },
+  {
+   "s": "\"How often does she practise the piano?\" — \"Haftada üç kez.\"",
+   "adim": [
+    "Sıklık: three times a week"
+   ],
+   "cevap": "Three times a week."
+  }
+ ],
+ "test": [
+  {
+   "s": "Right now, the teacher ___ our exams.",
+   "o": [
+    "marks",
+    "is marking",
+    "mark",
+    "marking"
+   ],
+   "d": 1,
+   "c": "Right now."
+  },
+  {
+   "s": "\"Twentieth\" hangi sayıdır?",
+   "o": [
+    "2.",
+    "12.",
+    "20.",
+    "200"
+   ],
+   "d": 2,
+   "c": "20th."
+  },
+  {
+   "s": "They ___ in the library every Friday.",
+   "o": [
+    "study",
+    "are studying",
+    "studies",
+    "is studying"
+   ],
+   "d": 0,
+   "c": "Every Friday."
+  },
+  {
+   "s": "We are working in pairs, ___?",
+   "o": [
+    "aren't we",
+    "don't we",
+    "are we",
+    "isn't we"
+   ],
+   "d": 0,
+   "c": "Olumlu → aren't we."
+  },
+  {
+   "s": "Which word means \"tekrar etmek / sınava çalışmak\"?",
+   "o": [
+    "revise",
+    "count",
+    "share",
+    "mark"
+   ],
+   "d": 0,
+   "c": "Revise."
+  },
+  {
+   "s": "\"500\" İngilizce nasıl yazılır?",
+   "o": [
+    "five hundred",
+    "fifty",
+    "five thousand",
+    "fifteen"
+   ],
+   "d": 0,
+   "c": "Five hundred."
+  },
+  {
+   "s": "\"Together\" birlikte demektir.",
+   "dy": true,
+   "c": "Together."
+  },
+  {
+   "s": "\"She is reading every day.\" doğal bir rutin cümlesidir.",
+   "dy": false,
+   "c": "She reads every day."
+  },
+  {
+   "s": "\"Birinci\" İngilizcede hangi sıra sayısıdır?",
+   "d": [
+    "first",
+    "1st"
+   ],
+   "c": "First."
+  },
+  {
+   "s": "Boşluğu doldurunuz: \"I ___ (write) in my diary at the moment.\"",
+   "d": [
+    "am writing",
+    "'m writing",
+    "im writing"
+   ],
+   "c": "am writing."
+  }
+ ]
+}

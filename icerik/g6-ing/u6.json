@@ -1,0 +1,302 @@
+{
+ "no": 6,
+ "ad": "Life in the World and Culture",
+ "saat": 9,
+ "ciktilar": [
+  "ENG.6.6.L3",
+  "ENG.6.6.R3",
+  "ENG.6.6.V1",
+  "ENG.6.6.G1",
+  "ENG.6.6.S6",
+  "ENG.6.6.W6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Countries, nationalities and languages",
+   "ciktilar": [
+    "ENG.6.6.V1 Ülke, milliyet ve dilleri adlandırır",
+    "ENG.6.6.R3 Farklı kültürlerle ilgili kısa metinleri anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Ülke – milliyet – dil",
+     "h": "<table class='t'><tr><th>Ülke</th><th>Milliyet</th><th>Dil</th></tr><tr><td>Türkiye</td><td>Turkish</td><td>Turkish</td></tr><tr><td>Germany</td><td>German</td><td>German</td></tr><tr><td>Austria</td><td>Austrian</td><td>German</td></tr><tr><td>Greece</td><td>Greek</td><td>Greek</td></tr><tr><td>the Netherlands</td><td>Dutch</td><td>Dutch</td></tr><tr><td>Belgium</td><td>Belgian</td><td>Dutch, French, German</td></tr><tr><td>Poland</td><td>Polish</td><td>Polish</td></tr><tr><td>Sweden</td><td>Swedish</td><td>Swedish</td></tr><tr><td>India</td><td>Indian</td><td>Hindi, English</td></tr></table><p><i>Where are you from? — I'm from Poland. I'm Polish. I speak Polish.</i></p>"
+    },
+    {
+     "b": "Kültür kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>capital</td><td>başkent</td></tr><tr><td>tradition</td><td>gelenek</td></tr><tr><td>heritage</td><td>miras</td></tr><tr><td>official language</td><td>resmî dil</td></tr><tr><td>foreign</td><td>yabancı</td></tr><tr><td>nation</td><td>ulus</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Maria is from Spain. She is ___. She speaks ___.\" boşlukları doldurunuz.",
+     "adim": [
+      "İspanya → Spanish (milliyet)",
+      "Dil: Spanish"
+     ],
+     "cevap": "Spanish / Spanish"
+    },
+    {
+     "s": "Avusturya'da hangi dil konuşulur?",
+     "adim": [
+      "Austria → Austrian (milliyet)",
+      "Resmî dil Almanca"
+     ],
+     "cevap": "German"
+    }
+   ],
+   "test": [
+    {
+     "s": "People from the Netherlands are ___.",
+     "o": [
+      "Dutch",
+      "Danish",
+      "Swedish",
+      "Polish"
+     ],
+     "d": 0,
+     "c": "Hollandalı."
+    },
+    {
+     "s": "The capital of Türkiye is ___.",
+     "o": [
+      "İstanbul",
+      "Ankara",
+      "İzmir",
+      "Bursa"
+     ],
+     "d": 1,
+     "c": "Ankara."
+    },
+    {
+     "s": "He is from Greece. He is ___.",
+     "o": [
+      "German",
+      "Greek",
+      "Greece",
+      "Grecian"
+     ],
+     "d": 1,
+     "c": "Greek."
+    },
+    {
+     "s": "\"Heritage\" miras demektir.",
+     "dy": true,
+     "c": "Heritage."
+    },
+    {
+     "s": "People in Sweden speak Danish.",
+     "dy": false,
+     "c": "Swedish."
+    },
+    {
+     "s": "\"Almanya\" İngilizcede nedir?",
+     "d": [
+      "germany"
+     ],
+     "c": "Germany."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "World food and the Simple Past",
+   "ciktilar": [
+    "ENG.6.6.S6 Farklı ülkelerin yemekleri ve etkinlikleri hakkında konuşur",
+    "ENG.6.6.G1 Düzenli fiillerle geçmiş zamanı ve soru eklerini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Dünya mutfakları",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>cuisine</td><td>mutfak (yemek kültürü)</td></tr><tr><td>ingredient</td><td>malzeme</td></tr><tr><td>dish</td><td>yemek (tabak)</td></tr><tr><td>dumplings</td><td>mantı/hamur tatlısı türü</td></tr><tr><td>street food</td><td>sokak yemeği</td></tr><tr><td>spicy / sour / bitter</td><td>acı-baharatlı / ekşi / acı (tat)</td></tr><tr><td>crunchy / crispy</td><td>çıtır</td></tr></table>"
+    },
+    {
+     "b": "Simple Past (düzenli fiiller)",
+     "h": "<p>Düzenli fiillere <b>-ed</b> eklenir: <i>visit → visited, enjoy → enjoyed, taste → tasted, try → tried, stop → stopped</i>.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>We enjoyed the cuisine.</td><td>We didn't enjoy …</td><td>Did you enjoy …?</td></tr></table><p>Question tag: <i>They visited the capital of Greece, <b>didn't they</b>? She didn't taste the soup, <b>did she</b>?</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Last summer we ___ (try) Italian pasta.\" boşluğunu doldurunuz.",
+     "adim": [
+      "try ünsüz + y ile bitiyor",
+      "y → i + ed: tried"
+     ],
+     "cevap": "tried"
+    },
+    {
+     "s": "\"You tasted the dumplings, ___?\" soru ekini yazınız.",
+     "adim": [
+      "Olumlu geçmiş zaman",
+      "didn't you"
+     ],
+     "cevap": "didn't you"
+    }
+   ],
+   "test": [
+    {
+     "s": "We ___ the food festival last weekend.",
+     "o": [
+      "visit",
+      "visited",
+      "visits",
+      "are visiting"
+     ],
+     "d": 1,
+     "c": "Last weekend."
+    },
+    {
+     "s": "Lemons are ___.",
+     "o": [
+      "sour",
+      "sweet",
+      "crunchy",
+      "bitter"
+     ],
+     "d": 0,
+     "c": "Ekşi."
+    },
+    {
+     "s": "She didn't like the dish, ___?",
+     "o": [
+      "did she",
+      "didn't she",
+      "does she",
+      "was she"
+     ],
+     "d": 0,
+     "c": "Olumsuz → did she."
+    },
+    {
+     "s": "\"Ingredient\" malzeme demektir.",
+     "dy": true,
+     "c": "Ingredient."
+    },
+    {
+     "s": "\"Did you enjoyed the meal?\" doğrudur.",
+     "dy": false,
+     "c": "Did you enjoy."
+    },
+    {
+     "s": "\"stop\" fiilinin geçmiş hali nedir?",
+     "d": [
+      "stopped"
+     ],
+     "c": "Stopped."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Last year, I visited Belgium with my family. People there speak Dutch, French and German. We tasted Belgian waffles and we enjoyed the street food.\" Belçika'da hangi diller konuşulur?",
+   "adim": [
+    "\"People there speak Dutch, French and German\""
+   ],
+   "cevap": "Felemenkçe (Dutch), Fransızca ve Almanca."
+  },
+  {
+   "s": "\"Enjoy your meal!\" ifadesinin Türkçe karşılığı nedir?",
+   "adim": [
+    "Yemekten önce söylenen dilek"
+   ],
+   "cevap": "Afiyet olsun!"
+  }
+ ],
+ "test": [
+  {
+   "s": "People in Poland speak ___.",
+   "o": [
+    "Polish",
+    "Dutch",
+    "Greek",
+    "Danish"
+   ],
+   "d": 0,
+   "c": "Lehçe."
+  },
+  {
+   "s": "Indian food is often ___.",
+   "o": [
+    "spicy",
+    "bitter",
+    "sour",
+    "tasteless"
+   ],
+   "d": 0,
+   "c": "Baharatlı."
+  },
+  {
+   "s": "They ___ the museum yesterday.",
+   "o": [
+    "didn't visit",
+    "didn't visited",
+    "don't visit",
+    "not visited"
+   ],
+   "d": 0,
+   "c": "didn't + yalın fiil."
+  },
+  {
+   "s": "Which is a nationality?",
+   "o": [
+    "Sweden",
+    "Swedish",
+    "Stockholm",
+    "Swede-land"
+   ],
+   "d": 1,
+   "c": "İsveçli."
+  },
+  {
+   "s": "We ___ in Athens for three days.",
+   "o": [
+    "stayed",
+    "stay",
+    "staied",
+    "stays"
+   ],
+   "d": 0,
+   "c": "stay → stayed."
+  },
+  {
+   "s": "\"Did you like the dumplings?\" — \"Yes, I ___.\"",
+   "o": [
+    "did",
+    "do",
+    "was",
+    "liked"
+   ],
+   "d": 0,
+   "c": "Yes, I did."
+  },
+  {
+   "s": "\"Foreign\" yabancı demektir.",
+   "dy": true,
+   "c": "Foreign."
+  },
+  {
+   "s": "\"Austria\" ile \"Australia\" aynı ülkedir.",
+   "dy": false,
+   "c": "Avusturya ve Avustralya farklı."
+  },
+  {
+   "s": "\"Başkent\" İngilizcede nedir?",
+   "d": [
+    "capital",
+    "a capital",
+    "the capital"
+   ],
+   "c": "Capital."
+  },
+  {
+   "s": "\"They cooked dinner, ___ they?\"",
+   "d": [
+    "didn't",
+    "didnt"
+   ],
+   "c": "didn't."
+  }
+ ]
+}

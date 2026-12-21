@@ -1,0 +1,302 @@
+{
+ "no": 9,
+ "ad": "Environment",
+ "saat": 16,
+ "ciktilar": [
+  "E7.9.L1",
+  "E7.9.SI1",
+  "E7.9.SP1",
+  "E7.9.R1",
+  "E7.9.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Environmental problems and obligations",
+   "ciktilar": [
+    "E7.9.L1 Çevreyle ilgili sık kullanılan kelime ve ifadeleri anlar",
+    "E7.9.SI1 Zorunluluklar hakkında konuşur"
+   ],
+   "anlatim": [
+    {
+     "b": "Çevre kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>air / water / soil pollution</td><td>hava / su / toprak kirliliği</td></tr><tr><td>global warming</td><td>küresel ısınma</td></tr><tr><td>deforestation</td><td>ormansızlaşma</td></tr><tr><td>waste</td><td>atık</td></tr><tr><td>natural resources</td><td>doğal kaynaklar</td></tr><tr><td>public transportation</td><td>toplu taşıma</td></tr><tr><td>rain forest</td><td>yağmur ormanı</td></tr><tr><td>renewable energy</td><td>yenilenebilir enerji</td></tr></table>"
+    },
+    {
+     "b": "Have to / must / should",
+     "h": "<table class='t'><tr><th>Yapı</th><th>Örnek</th></tr><tr><td>have to / has to</td><td>We have to start using public transportation.</td></tr><tr><td>must</td><td>We must stop destroying forests.</td></tr><tr><td>should</td><td>We should save water.</td></tr><tr><td>Emir</td><td>Stop polluting the rivers! Turn off the lights!</td></tr></table><p><i>What should we do for our environment?</i> sorusuna bu kalıplarla cevap veririz.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Su tasarrufu için bir zorunluluk cümlesi yazınız (must).",
+     "adim": [
+      "must + yalın fiil",
+      "save water"
+     ],
+     "cevap": "We must save water."
+    },
+    {
+     "s": "\"Deforestation\" ne demektir ve neden zararlıdır?",
+     "adim": [
+      "Ağaçların kesilip ormanların yok olması",
+      "Oksijen azalır, hayvanlar yaşam alanını kaybeder"
+     ],
+     "cevap": "Ormansızlaşma; oksijeni azaltır ve yaşam alanlarını yok eder."
+    }
+   ],
+   "test": [
+    {
+     "s": "Factory smoke causes ___ pollution.",
+     "o": [
+      "air",
+      "noise",
+      "light",
+      "water only"
+     ],
+     "d": 0,
+     "c": "Hava kirliliği."
+    },
+    {
+     "s": "We ___ recycle paper and glass.",
+     "o": [
+      "have to",
+      "has to",
+      "having to",
+      "had to be"
+     ],
+     "d": 0,
+     "c": "We have to."
+    },
+    {
+     "s": "Which is renewable energy?",
+     "o": [
+      "coal",
+      "solar energy",
+      "oil",
+      "gas"
+     ],
+     "d": 1,
+     "c": "Güneş enerjisi."
+    },
+    {
+     "s": "\"Global warming\" küresel ısınma demektir.",
+     "dy": true,
+     "c": "Global warming."
+    },
+    {
+     "s": "\"Waste\" kaynak demektir.",
+     "dy": false,
+     "c": "Atık."
+    },
+    {
+     "s": "\"Yağmur ormanı\" İngilizcede nedir?",
+     "d": [
+      "rain forest",
+      "rainforest"
+     ],
+     "c": "Rain forest."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Describing processes and giving reasons",
+   "ciktilar": [
+    "E7.9.L2 Basit bir sürecin anlatımını takip eder",
+    "E7.9.SI2 Bir süreç için basit talimatlar verir"
+   ],
+   "anlatim": [
+    {
+     "b": "Süreç anlatma",
+     "h": "<p>Bir işin adımlarını <b>emir cümleleri</b> ve sıralama kelimeleriyle anlatırız:</p><p><i><b>First</b>, get the seeds. <b>Then</b>, plant them. <b>Next</b>, water them. <b>Finally</b>, wait for them to grow.</i></p><table class='t'><tr><th>Geri dönüşüm adımları</th></tr><tr><td>First, collect the waste.</td></tr><tr><td>Then, separate glass, paper and plastic.</td></tr><tr><td>Next, put them into recycling bins.</td></tr><tr><td>Finally, the factory recycles them.</td></tr></table>"
+    },
+    {
+     "b": "Sebep bildirme",
+     "h": "<p><i>Rain forests are important <b>because</b> they are necessary for oxygen. We should protect wild animals <b>because</b> they are important for the ecosystem.</i></p><p>3R: <b>Reduce</b> (azalt), <b>Reuse</b> (yeniden kullan), <b>Recycle</b> (geri dönüştür).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir fidan dikme sürecini dört adımda yazınız.",
+     "adim": [
+      "First: dig a hole",
+      "Then: put the sapling",
+      "Next: cover with soil",
+      "Finally: water it"
+     ],
+     "cevap": "First, dig a hole. Then, put the sapling in it. Next, cover it with soil. Finally, water it."
+    },
+    {
+     "s": "\"Why should we protect rain forests?\"",
+     "adim": [
+      "Sebep: because",
+      "Oksijen için gerekli"
+     ],
+     "cevap": "Because they are necessary for oxygen."
+    }
+   ],
+   "test": [
+    {
+     "s": "___, separate the waste. Then, put it into the bins.",
+     "o": [
+      "First",
+      "Finally",
+      "Because",
+      "But"
+     ],
+     "d": 0,
+     "c": "İlk adım."
+    },
+    {
+     "s": "Using a shopping bag again and again is ___.",
+     "o": [
+      "reuse",
+      "pollution",
+      "waste",
+      "deforestation"
+     ],
+     "d": 0,
+     "c": "Yeniden kullanmak."
+    },
+    {
+     "s": "Trees are important ___ they give us oxygen.",
+     "o": [
+      "because",
+      "but",
+      "so",
+      "or"
+     ],
+     "d": 0,
+     "c": "Sebep."
+    },
+    {
+     "s": "\"Reduce\" azaltmak demektir.",
+     "dy": true,
+     "c": "Reduce."
+    },
+    {
+     "s": "Süreç anlatımında genellikle emir cümleleri kullanılır.",
+     "dy": true,
+     "c": "Talimat."
+    },
+    {
+     "s": "3R'nin son harfi (geri dönüştür) hangi kelimedir?",
+     "d": [
+      "recycle"
+     ],
+     "c": "Recycle."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Our world is in danger. People cut down trees and pollute the seas. We have to use public transportation. We must recycle our waste because natural resources are limited.\" Neden atıkları geri dönüştürmeliyiz?",
+   "adim": [
+    "\"because natural resources are limited\""
+   ],
+   "cevap": "Çünkü doğal kaynaklar sınırlı."
+  },
+  {
+   "s": "\"Turn off the tap while brushing your teeth.\" Bu cümle hangi amaca hizmet eder?",
+   "adim": [
+    "Musluğu kapatmak su tasarrufu sağlar"
+   ],
+   "cevap": "Su tasarrufu."
+  }
+ ],
+ "test": [
+  {
+   "s": "Cars and factories cause ___.",
+   "o": [
+    "air pollution",
+    "renewable energy",
+    "rain forests",
+    "recycling"
+   ],
+   "d": 0,
+   "c": "Hava kirliliği."
+  },
+  {
+   "s": "We ___ throw rubbish into the sea.",
+   "o": [
+    "mustn't",
+    "must",
+    "have to",
+    "should"
+   ],
+   "d": 0,
+   "c": "Yasak."
+  },
+  {
+   "s": "She ___ to walk to school because there is no bus.",
+   "o": [
+    "has",
+    "have",
+    "must",
+    "should"
+   ],
+   "d": 0,
+   "c": "has to."
+  },
+  {
+   "s": "Which is a good habit?",
+   "o": [
+    "leaving the lights on",
+    "using both sides of paper",
+    "wasting water",
+    "using plastic bags"
+   ],
+   "d": 1,
+   "c": "Kâğıdın iki yüzü."
+  },
+  {
+   "s": "___, wait for the plant to grow.",
+   "o": [
+    "Finally",
+    "First",
+    "Because",
+    "But"
+   ],
+   "d": 0,
+   "c": "Son adım."
+  },
+  {
+   "s": "\"Natural resources\" ne demektir?",
+   "o": [
+    "doğal kaynaklar",
+    "doğal afetler",
+    "yağmur ormanları",
+    "atıklar"
+   ],
+   "d": 0,
+   "c": "Doğal kaynaklar."
+  },
+  {
+   "s": "Solar energy is renewable.",
+   "dy": true,
+   "c": "Yenilenebilir."
+  },
+  {
+   "s": "\"Deforestation\" ağaçlandırma demektir.",
+   "dy": false,
+   "c": "Ormansızlaşma."
+  },
+  {
+   "s": "\"Toplu taşıma\": public ___",
+   "d": [
+    "transportation",
+    "transport"
+   ],
+   "c": "Transportation."
+  },
+  {
+   "s": "\"Atık\" İngilizcede nedir?",
+   "d": [
+    "waste"
+   ],
+   "c": "Waste."
+  }
+ ]
+}

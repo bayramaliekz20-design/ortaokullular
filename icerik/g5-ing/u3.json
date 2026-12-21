@@ -1,0 +1,303 @@
+{
+ "no": 3,
+ "ad": "Personal Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.5.3.L3",
+  "ENG.5.3.R3",
+  "ENG.5.3.V1",
+  "ENG.5.3.G1",
+  "ENG.5.3.S3",
+  "ENG.5.3.W3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Body parts, appearance and clothes",
+   "ciktilar": [
+    "ENG.5.3.V1 Vücut bölümleri, dış görünüş ve kıyafetleri tanımlar",
+    "ENG.5.3.G1 İyelik sıfatlarını kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Vücut ve dış görünüş",
+     "h": "<table class='t'><tr><th>Vücut</th><th>Türkçe</th><th>Görünüş</th><th>Türkçe</th></tr><tr><td>head</td><td>baş</td><td>tall / short</td><td>uzun / kısa boylu</td></tr><tr><td>neck</td><td>boyun</td><td>thin</td><td>zayıf</td></tr><tr><td>finger</td><td>parmak</td><td>curly hair</td><td>kıvırcık saç</td></tr><tr><td>foot / feet</td><td>ayak / ayaklar</td><td>straight hair</td><td>düz saç</td></tr><tr><td>tooth / teeth</td><td>diş / dişler</td><td>wavy hair</td><td>dalgalı saç</td></tr><tr><td>face</td><td>yüz</td><td>round / oval face</td><td>yuvarlak / oval yüz</td></tr></table><p><i>She is tall and thin. She has got long, curly hair and a round face.</i></p>"
+    },
+    {
+     "b": "Kıyafetler ve iyelik sıfatları",
+     "h": "<p>Kıyafetler: <b>coat, jacket, scarf, gloves, boots, jumper, skirt, trousers, cap, sunglasses, raincoat, umbrella</b>. Fiiller: <i>wear</i> (giymek), <i>try on</i> (denemek).</p><table class='t'><tr><th>Zamir</th><th>İyelik sıfatı</th><th>Örnek</th></tr><tr><td>I</td><td>my</td><td>I love my bag.</td></tr><tr><td>you</td><td>your</td><td>Is this your scarf?</td></tr><tr><td>he</td><td>his</td><td>His jacket is blue.</td></tr><tr><td>she</td><td>her</td><td>Her boots are new.</td></tr><tr><td>we</td><td>our</td><td>Our uniforms are grey.</td></tr><tr><td>they</td><td>their</td><td>Their caps are red.</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Ali has got short, straight hair. ___ eyes are brown.\" boşluğa ne gelir?",
+     "adim": [
+      "Ali erkektir → he",
+      "he'nin iyelik sıfatı his"
+     ],
+     "cevap": "His"
+    },
+    {
+     "s": "Yağmurlu bir günde ne giyersiniz? İki kıyafet yazınız.",
+     "adim": [
+      "Yağmurdan korunmak gerekir",
+      "raincoat (yağmurluk), boots (bot); umbrella da taşınır"
+     ],
+     "cevap": "a raincoat and boots"
+    }
+   ],
+   "test": [
+    {
+     "s": "We wear ___ on our hands in winter.",
+     "o": [
+      "gloves",
+      "boots",
+      "a cap",
+      "a belt"
+     ],
+     "d": 0,
+     "c": "Eldiven."
+    },
+    {
+     "s": "\"Teeth\" kelimesinin tekili nedir?",
+     "o": [
+      "teeths",
+      "tooth",
+      "tooths",
+      "teath"
+     ],
+     "d": 1,
+     "c": "tooth – teeth."
+    },
+    {
+     "s": "She loves ___ new dress.",
+     "o": [
+      "his",
+      "her",
+      "their",
+      "my"
+     ],
+     "d": 1,
+     "c": "She → her."
+    },
+    {
+     "s": "\"Curly hair\" kıvırcık saç demektir.",
+     "dy": true,
+     "c": "Curly."
+    },
+    {
+     "s": "Sunglasses are for rainy days.",
+     "dy": false,
+     "c": "Güneşli günler için."
+    },
+    {
+     "s": "\"Uzun boylu\" İngilizcede hangi sıfattır?",
+     "d": [
+      "tall"
+     ],
+     "c": "Tall."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Daily routines and frequency",
+   "ciktilar": [
+    "ENG.5.3.S3 Günlük rutinlerini sıklık zarflarıyla anlatır",
+    "ENG.5.3.G1 Geniş zaman ve soru eklerini (question tags) kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Geniş zaman (Simple Present)",
+     "h": "<p>Alışkanlıkları ve rutinleri <b>Simple Present</b> ile anlatırız. He/she/it ile fiile <b>-s</b> eklenir.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I read a book every day.</td><td>I don't read …</td><td>Do you read …?</td></tr><tr><td>She wears a coat.</td><td>She doesn't wear …</td><td>Does she wear …?</td></tr></table><p><b>Question tags:</b> <i>She reads a book every evening, <b>doesn't she</b>?</i> <i>You don't watch TV, <b>do you</b>?</i> Olumlu cümleye olumsuz, olumsuz cümleye olumlu soru eki gelir.</p>"
+    },
+    {
+     "b": "Sıklık zarfları (How often?)",
+     "h": "<table class='t'><tr><th>Zarf</th><th>Sıklık</th></tr><tr><td>always</td><td>%100 – her zaman</td></tr><tr><td>usually</td><td>%80 – genellikle</td></tr><tr><td>often</td><td>%60 – sık sık</td></tr><tr><td>sometimes</td><td>%40 – bazen</td></tr><tr><td>rarely</td><td>%10 – nadiren</td></tr><tr><td>never</td><td>%0 – asla</td></tr></table><p>Sıklık zarfı fiilden önce, <i>to be</i>'den sonra gelir: <i>He <b>usually</b> wears sunglasses. She is <b>always</b> happy.</i></p><p><i>How often do you go shopping? — I sometimes go shopping.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"My father ___ (read) a newspaper every morning.\" boşluğunu doldurunuz.",
+     "adim": [
+      "Özne my father → he",
+      "Simple Present'ta he ile fiile -s eklenir"
+     ],
+     "cevap": "reads"
+    },
+    {
+     "s": "\"Zeynep plays video games, ___?\" soru ekini yazınız.",
+     "adim": [
+      "Cümle olumlu ve Simple Present",
+      "Zeynep → she, yardımcı fiil does",
+      "Olumsuz soru eki: doesn't she"
+     ],
+     "cevap": "doesn't she"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"I ___ eat fast food. It is unhealthy.\" (asla)",
+     "o": [
+      "always",
+      "never",
+      "usually",
+      "often"
+     ],
+     "d": 1,
+     "c": "Never = asla."
+    },
+    {
+     "s": "She ___ to school by bus.",
+     "o": [
+      "go",
+      "goes",
+      "going",
+      "is go"
+     ],
+     "d": 1,
+     "c": "She + goes."
+    },
+    {
+     "s": "They watch TV in the evening, ___?",
+     "o": [
+      "don't they",
+      "doesn't they",
+      "do they",
+      "aren't they"
+     ],
+     "d": 0,
+     "c": "Olumlu → olumsuz tag."
+    },
+    {
+     "s": "\"Rarely\" sıklığı \"always\"tan fazladır.",
+     "dy": false,
+     "c": "Rarely = nadiren."
+    },
+    {
+     "s": "\"He doesn't draw pictures.\" cümlesi olumsuzdur.",
+     "dy": true,
+     "c": "doesn't."
+    },
+    {
+     "s": "\"How often\" sorusuna \"Her zaman\" anlamında cevap veren zarf hangisidir?",
+     "d": [
+      "always"
+     ],
+     "c": "Always."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"This is my cousin, Kerem. He is tall and he has got wavy hair. He usually wears jeans and a cap. He always draws pictures after school, but he never goes shopping.\" Kerem okuldan sonra ne yapar?",
+   "adim": [
+    "\"He always draws pictures after school\" cümlesi",
+    "always = her zaman"
+   ],
+   "cevap": "He always draws pictures."
+  },
+  {
+   "s": "\"She is always late, ___?\" soru ekini yazınız.",
+   "adim": [
+    "Fiil to be (is), olumlu",
+    "Olumsuz soru eki: isn't she"
+   ],
+   "cevap": "isn't she"
+  }
+ ],
+ "test": [
+  {
+   "s": "Which word is a body part?",
+   "o": [
+    "scarf",
+    "neck",
+    "belt",
+    "ring"
+   ],
+   "d": 1,
+   "c": "Boyun."
+  },
+  {
+   "s": "He ___ his blue jacket in autumn.",
+   "o": [
+    "wear",
+    "wears",
+    "wearing",
+    "are wearing"
+   ],
+   "d": 1,
+   "c": "He + wears."
+  },
+  {
+   "s": "We love ___ school.",
+   "o": [
+    "our",
+    "us",
+    "we",
+    "their"
+   ],
+   "d": 0,
+   "c": "We → our."
+  },
+  {
+   "s": "\"I go to the cinema twice a year.\" Hangi zarf uygundur?",
+   "o": [
+    "always",
+    "rarely",
+    "usually",
+    "often"
+   ],
+   "d": 1,
+   "c": "Yılda iki kez → nadiren."
+  },
+  {
+   "s": "Where do you wear a necklace?",
+   "o": [
+    "on your feet",
+    "around your neck",
+    "on your fingers",
+    "on your head"
+   ],
+   "d": 1,
+   "c": "Kolye boyna takılır."
+  },
+  {
+   "s": "Kerem doesn't like football, ___?",
+   "o": [
+    "does he",
+    "doesn't he",
+    "is he",
+    "do he"
+   ],
+   "d": 0,
+   "c": "Olumsuz → olumlu tag."
+  },
+  {
+   "s": "\"Their\" iyelik sıfatı \"they\" zamirine aittir.",
+   "dy": true,
+   "c": "they → their."
+  },
+  {
+   "s": "\"She never smile.\" cümlesi doğrudur.",
+   "dy": false,
+   "c": "She never smiles."
+  },
+  {
+   "s": "\"Atkı\" İngilizcede nedir?",
+   "d": [
+    "scarf",
+    "a scarf"
+   ],
+   "c": "Scarf."
+  },
+  {
+   "s": "Boşluğu doldurunuz: \"My sister ___ (watch) cartoons every Sunday.\"",
+   "d": [
+    "watches"
+   ],
+   "c": "watch → watches."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "no": 5,
+ "ad": "Life in the Neighbourhood and City",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.5.5.L3",
+  "ENG.5.5.R3",
+  "ENG.5.5.V1",
+  "ENG.5.5.G1",
+  "ENG.5.5.S5",
+  "ENG.5.5.W5"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Places in the city and comparatives",
+   "ciktilar": [
+    "ENG.5.5.V1 Şehir ve mahalledeki eğlence ve gezi yerlerini adlandırır",
+    "ENG.5.5.G1 Sıfatların karşılaştırma derecesini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Şehirdeki yerler",
+     "h": "<table class='t'><tr><th>Yer</th><th>Türkçe</th><th>Ne yapılır?</th></tr><tr><td>art gallery</td><td>sanat galerisi</td><td>look at paintings</td></tr><tr><td>sports centre</td><td>spor merkezi</td><td>do sports</td></tr><tr><td>castle</td><td>kale</td><td>take a tour</td></tr><tr><td>museum</td><td>müze</td><td>see ancient objects</td></tr><tr><td>square</td><td>meydan</td><td>meet friends</td></tr><tr><td>street fair</td><td>sokak festivali/panayırı</td><td>attend an event</td></tr><tr><td>mosque</td><td>cami</td><td>visit historic places</td></tr></table><p>Sıfatlar: <i>ancient (antik), crowded (kalabalık), quiet (sessiz), modern, traditional, peaceful (huzurlu), famous (ünlü)</i>.</p>"
+    },
+    {
+     "b": "Karşılaştırma (Comparatives)",
+     "h": "<table class='t'><tr><th>Sıfat türü</th><th>Kural</th><th>Örnek</th></tr><tr><td>Kısa sıfat</td><td>+ -er than</td><td>The tower is taller than the castle.</td></tr><tr><td>-y ile biten</td><td>y → -ier</td><td>busy → busier</td></tr><tr><td>Uzun sıfat</td><td>more … than</td><td>The sofa is more comfortable than the armchair.</td></tr><tr><td>Düzensiz</td><td>good → better, bad → worse</td><td>This café is better than that one.</td></tr></table><p class='not'>Kısa sıfatta ünlü-ünsüz ile bitenlerde son harf çiftlenir: big → bigger, hot → hotter.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"The city centre is ___ (crowded) than our village.\" boşluğunu doldurunuz.",
+     "adim": [
+      "crowded üç heceli uzun sıfat",
+      "more … than kullanılır"
+     ],
+     "cevap": "more crowded"
+    },
+    {
+     "s": "\"The museum is old. The castle is very old.\" Bu iki yeri karşılaştırınız.",
+     "adim": [
+      "old kısa sıfat → older",
+      "Kale daha eski"
+     ],
+     "cevap": "The castle is older than the museum."
+    }
+   ],
+   "test": [
+    {
+     "s": "You can look at paintings in an ___.",
+     "o": [
+      "art gallery",
+      "sports centre",
+      "gym",
+      "square"
+     ],
+     "d": 0,
+     "c": "Sanat galerisi."
+    },
+    {
+     "s": "Ankara is ___ than my town.",
+     "o": [
+      "big",
+      "bigger",
+      "more big",
+      "biggest"
+     ],
+     "d": 1,
+     "c": "big → bigger."
+    },
+    {
+     "s": "This park is ___ than the square.",
+     "o": [
+      "quieter",
+      "more quiet than",
+      "quietest",
+      "quiet"
+     ],
+     "d": 0,
+     "c": "quiet → quieter."
+    },
+    {
+     "s": "\"good\" sıfatının karşılaştırma hali \"gooder\"dır.",
+     "dy": false,
+     "c": "better."
+    },
+    {
+     "s": "\"Ancient\" antik, çok eski demektir.",
+     "dy": true,
+     "c": "Ancient."
+    },
+    {
+     "s": "\"Kale\" İngilizcede nedir?",
+     "d": [
+      "castle",
+      "a castle"
+     ],
+     "c": "Castle."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Houses, rooms and furniture",
+   "ciktilar": [
+    "ENG.5.5.S5 Evini, odalarını ve eşyalarını tanıtır",
+    "ENG.5.5.G1 There is/are ve 's iyelik yapısını kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Odalar ve eşyalar",
+     "h": "<table class='t'><tr><th>Oda</th><th>Eşya</th></tr><tr><td>kitchen (mutfak)</td><td>fridge, oven, dishwasher, cupboard</td></tr><tr><td>bedroom (yatak odası)</td><td>bed, wardrobe, lamp</td></tr><tr><td>sitting/living room (oturma odası)</td><td>sofa, armchair, bookcase</td></tr><tr><td>bathroom (banyo)</td><td>mirror, towel</td></tr><tr><td>dining room (yemek odası)</td><td>table, chairs, plates</td></tr></table><p>Ev türleri: <i>flat/apartment (apartman dairesi), detached house (müstakil ev)</i>. <i>balcony, garden, garage, lift (asansör), roof (çatı)</i>.</p>"
+    },
+    {
+     "b": "There is/are ve 's (iyelik)",
+     "h": "<p><i>There <b>is</b> a wide sofa in the living room. There <b>are</b> two bedrooms in our flat.</i></p><p>Bir şeyin kime ait olduğunu <b>'s</b> ile gösteririz: <i>This is <b>Anna's</b> bicycle. My <b>brother's</b> room is upstairs.</i></p><p>Malzeme sıfatları: <i>wooden (ahşap), metal, plastic, glass (cam), handmade (el yapımı)</i>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Bu Ali'nin odası.\" cümlesini İngilizce yazınız.",
+     "adim": [
+      "Ali'nin → Ali's",
+      "oda → room"
+     ],
+     "cevap": "This is Ali's room."
+    },
+    {
+     "s": "Mutfakta yiyecekleri soğuk tutan eşya nedir?",
+     "adim": [
+      "Soğuk tutan beyaz eşya buzdolabıdır"
+     ],
+     "cevap": "fridge (refrigerator)"
+    }
+   ],
+   "test": [
+    {
+     "s": "We sleep in the ___.",
+     "o": [
+      "kitchen",
+      "bedroom",
+      "garage",
+      "balcony"
+     ],
+     "d": 1,
+     "c": "Yatak odası."
+    },
+    {
+     "s": "We keep our clothes in a ___.",
+     "o": [
+      "wardrobe",
+      "fridge",
+      "oven",
+      "sofa"
+     ],
+     "d": 0,
+     "c": "Gardırop."
+    },
+    {
+     "s": "There ___ four chairs in the dining room.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "d": 1,
+     "c": "Çoğul."
+    },
+    {
+     "s": "\"My mother's car\" annemin arabası demektir.",
+     "dy": true,
+     "c": "'s iyelik."
+    },
+    {
+     "s": "An oven is in the bathroom.",
+     "dy": false,
+     "c": "Fırın mutfaktadır."
+    },
+    {
+     "s": "\"Asansör\" İngiliz İngilizcesinde nedir?",
+     "d": [
+      "lift",
+      "a lift"
+     ],
+     "c": "Lift (AmE: elevator)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"I live in a flat in İzmir. There are three bedrooms. My sister's room is bigger than mine. Near our flat, there is an old castle and a modern sports centre. The castle is quieter than the sports centre.\" Hangi oda daha büyüktür?",
+   "adim": [
+    "My sister's room is bigger than mine",
+    "mine = benim odam"
+   ],
+   "cevap": "Kız kardeşinin odası."
+  },
+  {
+   "s": "\"The armchair is comfortable. The sofa is very comfortable.\" karşılaştırınız.",
+   "adim": [
+    "comfortable uzun sıfat",
+    "more comfortable than"
+   ],
+   "cevap": "The sofa is more comfortable than the armchair."
+  }
+ ],
+ "test": [
+  {
+   "s": "A ___ is a big open place in the city centre.",
+   "o": [
+    "square",
+    "wardrobe",
+    "lift",
+    "lamp"
+   ],
+   "d": 0,
+   "c": "Meydan."
+  },
+  {
+   "s": "This street is ___ than that street.",
+   "o": [
+    "busier",
+    "busyer",
+    "more busy",
+    "busiest"
+   ],
+   "d": 0,
+   "c": "busy → busier."
+  },
+  {
+   "s": "Which one is made of wood?",
+   "o": [
+    "a glass table",
+    "a wooden chair",
+    "a metal door",
+    "a plastic box"
+   ],
+   "d": 1,
+   "c": "Wooden = ahşap."
+  },
+  {
+   "s": "\"___ bike is red.\" (Tom'un)",
+   "o": [
+    "Tom's",
+    "Toms",
+    "Tom'",
+    "Tom is"
+   ],
+   "d": 0,
+   "c": "Tom's."
+  },
+  {
+   "s": "We can do sports in a ___.",
+   "o": [
+    "library",
+    "sports centre",
+    "mosque",
+    "castle"
+   ],
+   "d": 1,
+   "c": "Spor merkezi."
+  },
+  {
+   "s": "Istanbul is ___ than Bolu.",
+   "o": [
+    "crowded",
+    "more crowded",
+    "crowdeder",
+    "most crowded"
+   ],
+   "d": 1,
+   "c": "more crowded."
+  },
+  {
+   "s": "\"There is two beds in my room.\" doğrudur.",
+   "dy": false,
+   "c": "There are two beds."
+  },
+  {
+   "s": "\"peaceful\" huzurlu demektir.",
+   "dy": true,
+   "c": "Peaceful."
+  },
+  {
+   "s": "Boşluğu doldurunuz: \"My room is ___ (small) than yours.\"",
+   "d": [
+    "smaller"
+   ],
+   "c": "small → smaller."
+  },
+  {
+   "s": "\"Buzdolabı\" İngilizcede (kısa hâli)?",
+   "d": [
+    "fridge",
+    "a fridge",
+    "refrigerator"
+   ],
+   "c": "Fridge."
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "no": 4,
+ "ad": "Family Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.6.4.L3",
+  "ENG.6.4.R3",
+  "ENG.6.4.V1",
+  "ENG.6.4.G1",
+  "ENG.6.4.S4",
+  "ENG.6.4.W4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Jobs, workplaces and routines",
+   "ciktilar": [
+    "ENG.6.4.V1 Meslekleri, iş yerlerini ve iş rutinlerini adlandırır",
+    "ENG.6.4.G1 Which, when/while ve dönüşlü zamirleri kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Meslekler ve iş yerleri",
+     "h": "<table class='t'><tr><th>Meslek</th><th>İş yeri</th></tr><tr><td>dentist (diş hekimi)</td><td>clinic / hospital</td></tr><tr><td>pilot</td><td>plane / airport</td></tr><tr><td>journalist / reporter (gazeteci / muhabir)</td><td>newspaper / TV channel</td></tr><tr><td>lawyer (avukat)</td><td>court / office</td></tr><tr><td>engineer (mühendis)</td><td>factory / construction</td></tr><tr><td>cook (aşçı)</td><td>restaurant</td></tr><tr><td>soldier (asker)</td><td>army</td></tr></table><p><i>employer</i> (işveren) – <i>employee</i> (çalışan); <i>earn money</i> (para kazanmak).</p>"
+    },
+    {
+     "b": "Which, when/while ve dönüşlü zamirler",
+     "h": "<p><b>Which</b> seçenekler arasında sorar: <i>Which job does your cousin do? Which room is upstairs?</i></p><p><b>when</b> (-dığında), <b>while</b> (-iken): <i>The cook prepares the food <b>when</b> the guests arrive. I wait outside <b>while</b> you are in the meeting.</i></p><table class='t'><tr><th>Zamir</th><th>Dönüşlü zamir</th></tr><tr><td>I</td><td>myself</td></tr><tr><td>you</td><td>yourself</td></tr><tr><td>he / she</td><td>himself / herself</td></tr><tr><td>we</td><td>ourselves</td></tr><tr><td>they</td><td>themselves</td></tr></table><p><i>The reporter is introducing <b>herself</b> to the audience.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Where does a dentist work?\" sorusunu cevaplayınız.",
+     "adim": [
+      "Diş hekimi klinikte veya hastanede çalışır"
+     ],
+     "cevap": "In a clinic (or a hospital)."
+    },
+    {
+     "s": "\"He fixed the bike by ___.\" (kendisi)",
+     "adim": [
+      "he → himself"
+     ],
+     "cevap": "himself"
+    }
+   ],
+   "test": [
+    {
+     "s": "A ___ flies a plane.",
+     "o": [
+      "pilot",
+      "lawyer",
+      "cook",
+      "designer"
+     ],
+     "d": 0,
+     "c": "Pilot."
+    },
+    {
+     "s": "___ room is yours? — The blue one.",
+     "o": [
+      "Who",
+      "Which",
+      "When",
+      "Whose"
+     ],
+     "d": 1,
+     "c": "Seçim → Which."
+    },
+    {
+     "s": "We enjoyed ___ at the party.",
+     "o": [
+      "ourselves",
+      "themselves",
+      "myself",
+      "yourself"
+     ],
+     "d": 0,
+     "c": "we → ourselves."
+    },
+    {
+     "s": "\"Employer\" işveren demektir.",
+     "dy": true,
+     "c": "Employer."
+    },
+    {
+     "s": "A journalist works in a factory.",
+     "dy": false,
+     "c": "Gazete/TV."
+    },
+    {
+     "s": "\"Avukat\" İngilizcede nedir?",
+     "d": [
+      "lawyer",
+      "a lawyer"
+     ],
+     "c": "Lawyer."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Homes and future arrangements",
+   "ciktilar": [
+    "ENG.6.4.S4 Ev türlerini ve eşyalarını anlatır",
+    "ENG.6.4.G1 Gelecek için şimdiki zaman ve geniş zamanı kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Ev ve eşyalar",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>upstairs / downstairs</td><td>üst kat / alt kat</td></tr><tr><td>curtain</td><td>perde</td></tr><tr><td>carpet</td><td>halı</td></tr><tr><td>pillow / blanket</td><td>yastık / battaniye</td></tr><tr><td>drawer</td><td>çekmece</td></tr><tr><td>sink</td><td>lavabo</td></tr><tr><td>cooker</td><td>ocak</td></tr><tr><td>entrance</td><td>giriş</td></tr></table>"
+    },
+    {
+     "b": "Gelecek planları ve tarifeler",
+     "h": "<table class='t'><tr><th>Yapı</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>Present Progressive</td><td>Kesinleşmiş planlar</td><td>We are moving to a new apartment next week.</td></tr><tr><td>Simple Present</td><td>Tarife, program</td><td>The plane to London takes off at 9:15 tomorrow morning.</td></tr></table><p class='not'>İpucu: Otobüs, tren, uçak, ders programı gibi <b>tarifeli</b> olaylar gelecek anlamında da geniş zamanla söylenir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"The train ___ (leave) at 6 p.m. tomorrow.\" boşluğunu doldurunuz.",
+     "adim": [
+      "Tren tarifesi → Simple Present",
+      "The train → leaves"
+     ],
+     "cevap": "leaves"
+    },
+    {
+     "s": "\"My aunt ___ (visit) us this weekend.\" (kesin plan)",
+     "adim": [
+      "Kesin plan → Present Progressive",
+      "is visiting"
+     ],
+     "cevap": "is visiting"
+    }
+   ],
+   "test": [
+    {
+     "s": "We ___ to Bursa next Saturday. We have got the tickets.",
+     "o": [
+      "move",
+      "are moving",
+      "moves",
+      "moved"
+     ],
+     "d": 1,
+     "c": "Kesin plan."
+    },
+    {
+     "s": "The film ___ at 8 o'clock tonight.",
+     "o": [
+      "starts",
+      "is start",
+      "starting",
+      "start"
+     ],
+     "d": 0,
+     "c": "Program."
+    },
+    {
+     "s": "You put your head on a ___ when you sleep.",
+     "o": [
+      "carpet",
+      "pillow",
+      "sink",
+      "drawer"
+     ],
+     "d": 1,
+     "c": "Yastık."
+    },
+    {
+     "s": "\"Downstairs\" alt kat demektir.",
+     "dy": true,
+     "c": "Downstairs."
+    },
+    {
+     "s": "\"The bus leave at 7.\" doğrudur.",
+     "dy": false,
+     "c": "The bus leaves."
+    },
+    {
+     "s": "\"Perde\" İngilizcede nedir?",
+     "d": [
+      "curtain",
+      "a curtain",
+      "curtains"
+     ],
+     "c": "Curtain."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"My mother is a journalist. She works for a TV channel. She usually reports the news while I am at school. Next month, we are moving to a bigger flat. My room is going to be upstairs.\" Aile gelecek ay ne yapacak?",
+   "adim": [
+    "\"Next month, we are moving to a bigger flat\""
+   ],
+   "cevap": "Daha büyük bir daireye taşınacaklar."
+  },
+  {
+   "s": "\"I cook dinner ___ my dad sets the table.\" (-iken)",
+   "adim": [
+    "Aynı anda iki iş → while"
+   ],
+   "cevap": "while"
+  }
+ ],
+ "test": [
+  {
+   "s": "A ___ works in a court.",
+   "o": [
+    "lawyer",
+    "pilot",
+    "cook",
+    "farmer"
+   ],
+   "d": 0,
+   "c": "Avukat."
+  },
+  {
+   "s": "She looked at ___ in the mirror.",
+   "o": [
+    "her",
+    "herself",
+    "himself",
+    "she"
+   ],
+   "d": 1,
+   "c": "Dönüşlü."
+  },
+  {
+   "s": "The meeting ___ at 10 a.m. tomorrow.",
+   "o": [
+    "begins",
+    "is begin",
+    "begin",
+    "began"
+   ],
+   "d": 0,
+   "c": "Program."
+  },
+  {
+   "s": "___ job does your father do? — He is an engineer.",
+   "o": [
+    "Which",
+    "Who",
+    "Whose",
+    "Where"
+   ],
+   "d": 0,
+   "c": "Which job."
+  },
+  {
+   "s": "We keep socks in a ___.",
+   "o": [
+    "drawer",
+    "cooker",
+    "sink",
+    "roof"
+   ],
+   "d": 0,
+   "c": "Çekmece."
+  },
+  {
+   "s": "I am visiting my grandparents ___.",
+   "o": [
+    "yesterday",
+    "next weekend",
+    "last week",
+    "every day"
+   ],
+   "d": 1,
+   "c": "Gelecek plan."
+  },
+  {
+   "s": "\"Earn\" kazanmak (para) demektir.",
+   "dy": true,
+   "c": "Earn."
+  },
+  {
+   "s": "\"while\" sözcüğü \"-iken\" anlamında kullanılabilir.",
+   "dy": true,
+   "c": "While."
+  },
+  {
+   "s": "\"Mühendis\" İngilizcede nedir?",
+   "d": [
+    "engineer",
+    "an engineer"
+   ],
+   "c": "Engineer."
+  },
+  {
+   "s": "\"They built the treehouse by ___.\" (kendileri)",
+   "d": [
+    "themselves"
+   ],
+   "c": "Themselves."
+  }
+ ]
+}

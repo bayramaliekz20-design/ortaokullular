@@ -1,0 +1,304 @@
+{
+ "no": 3,
+ "ad": "Adap ve Nezaket",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.5.3.1",
+  "DKAB.5.3.2",
+  "DKAB.5.3.3",
+  "DKAB.5.3.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Selamlaşma, konuşma ve yeme-içme adabı",
+   "ciktilar": [
+    "DKAB.5.3.1 Selamlaşma ve konuşma adabına uygun davranır",
+    "DKAB.5.3.2 Yeme-içme adabını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Selamlaşma ve konuşma adabı",
+     "h": "<p><b>Adap</b>, bir işi yaparken uyulması gereken güzel davranış kurallarıdır; <b>nezaket</b> ise incelik ve kibarlıktır.</p><table class='t'><tr><th>Adap</th><th>Örnek davranış</th></tr><tr><td>Selamlaşma</td><td>\"Esselamü aleyküm\" – \"Ve aleyküm selam\"; tanıdık-tanımadık herkese selam vermek</td></tr><tr><td>Konuşma</td><td>Sözü kesmemek, yüksek sesle konuşmamak, doğru ve güzel söz söylemek</td></tr><tr><td>Dinleme</td><td>Karşıdakinin yüzüne bakmak, dikkatle dinlemek</td></tr></table><p>Hz. Muhammed: <i>\"Selamı aranızda yayınız.\"</i></p>"
+    },
+    {
+     "b": "Yeme-içme adabı",
+     "h": "<p>Yemeğe <b>besmele</b> ile başlanır, sağ elle yenir, önümüzden yenir, israf edilmez, yemek sonunda <b>şükredilir</b> (\"Elhamdülillah\"). Yemeğin aşırısından kaçınılır; Peygamberimiz midenin üçte birini yemeğe, üçte birini suya, üçte birini nefese ayırmayı tavsiye etmiştir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir arkadaşınız \"Esselamü aleyküm\" dediğinde nasıl karşılık verirsiniz?",
+     "adim": [
+      "Selama karşılık vermek bir görevdir",
+      "\"Ve aleyküm selam\""
+     ],
+     "cevap": "Ve aleyküm selam."
+    },
+    {
+     "s": "Tabağına yiyebileceğinden fazla yemek alan bir öğrenci hangi adaba uymamıştır?",
+     "adim": [
+      "Fazla alınan yemek israf olur",
+      "Yeme-içme adabı israfı yasaklar"
+     ],
+     "cevap": "Yeme-içme adabına (israf etmemek)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi konuşma adabına uygundur?",
+     "o": [
+      "Sözü kesmek",
+      "Bağırarak konuşmak",
+      "Karşıdakini dikkatle dinlemek",
+      "Alay etmek"
+     ],
+     "d": 2,
+     "c": "Dinlemek."
+    },
+    {
+     "s": "Yemeğe nasıl başlanır?",
+     "o": [
+      "Besmele ile",
+      "Şikâyetle",
+      "Telefonla oynayarak",
+      "Ayakta"
+     ],
+     "d": 0,
+     "c": "Besmele."
+    },
+    {
+     "s": "\"Adap\" kavramının anlamı nedir?",
+     "o": [
+      "Güzel davranış kuralları",
+      "Yasaklar listesi",
+      "İbadet türü",
+      "Bayram"
+     ],
+     "d": 0,
+     "c": "Adap."
+    },
+    {
+     "s": "Yemek sonunda şükretmek yeme-içme adabındandır.",
+     "dy": true,
+     "c": "Şükür."
+    },
+    {
+     "s": "Selam yalnızca tanıdıklara verilir.",
+     "dy": false,
+     "c": "Tanıdık-tanımadık herkese."
+    },
+    {
+     "s": "Selama verilen karşılık nedir? (Ve aleyküm ...)",
+     "d": [
+      "selam",
+      "ve aleyküm selam"
+     ],
+     "c": "Ve aleyküm selam."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Misafirlik, ziyaret ve camide adap",
+   "ciktilar": [
+    "DKAB.5.3.3 Misafirlik ve ziyaret adabını açıklar",
+    "DKAB.5.3.4 Mescit ve camide uyulması gereken kuralları açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Misafirlik ve ziyaret",
+     "h": "<table class='t'><tr><th>Misafir olarak</th><th>Ev sahibi olarak</th></tr><tr><td>Ziyaretten önce haber vermek</td><td>Misafiri güler yüzle karşılamak</td></tr><tr><td>Uygun saatte gitmek, ziyareti uzatmamak</td><td>İkramda bulunmak</td></tr><tr><td>Kapıyı çalıp izin istemek</td><td>Misafire saygı göstermek</td></tr></table><p>Hasta ziyareti, bayram ziyareti ve taziye ziyareti toplumsal bağları güçlendirir.</p>"
+    },
+    {
+     "b": "Cami ve mescit adabı",
+     "h": "<p>Camiye <b>temiz</b> ve <b>abdestli</b> gidilir, ayakkabılar çıkarılır, içeri sağ ayakla girilir, yüksek sesle konuşulmaz, cep telefonu kapatılır, namaz kılanın önünden geçilmez.</p><p class='not'>Cami: Cuma namazı kılınan büyük ibadet yeri. Mescit: Cuma namazı kılınmayan küçük ibadet yeri.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Camide namaz kılan birinin önünden geçmek neden doğru değildir?",
+     "adim": [
+      "Namaz kılanın dikkatini dağıtır",
+      "Cami adabına aykırıdır"
+     ],
+     "cevap": "Namaz kılanın dikkatini dağıttığı ve cami adabına aykırı olduğu için."
+    },
+    {
+     "s": "Hasta bir arkadaşınızı ziyaret ederken nelere dikkat edersiniz? İki örnek veriniz.",
+     "adim": [
+      "Kısa tutmak",
+      "Moral vermek, sessiz olmak"
+     ],
+     "cevap": "Ziyareti kısa tutmak ve moral verici konuşmak."
+    }
+   ],
+   "test": [
+    {
+     "s": "Camiye girerken hangisi yapılmaz?",
+     "o": [
+      "Ayakkabıları çıkarmak",
+      "Telefonu kapatmak",
+      "Yüksek sesle konuşmak",
+      "Abdest almak"
+     ],
+     "d": 2,
+     "c": "Sessiz olunur."
+    },
+    {
+     "s": "Misafirliğe giderken hangisi adaba uygundur?",
+     "o": [
+      "Habersiz ve gece yarısı gitmek",
+      "Önceden haber vermek",
+      "Ziyareti çok uzatmak",
+      "Kapıyı çalmadan girmek"
+     ],
+     "d": 1,
+     "c": "Haber vermek."
+    },
+    {
+     "s": "Cuma namazı kılınmayan küçük ibadet yerine ne denir?",
+     "o": [
+      "Cami",
+      "Mescit",
+      "Medrese",
+      "Türbe"
+     ],
+     "d": 1,
+     "c": "Mescit."
+    },
+    {
+     "s": "Camiye temiz ve abdestli gidilmelidir.",
+     "dy": true,
+     "c": "Temizlik."
+    },
+    {
+     "s": "Ev sahibi misafire ikramda bulunmamalıdır.",
+     "dy": false,
+     "c": "İkram güzel davranıştır."
+    },
+    {
+     "s": "Cuma namazı kılınan büyük ibadet yerine ne denir?",
+     "d": [
+      "cami",
+      "camii"
+     ],
+     "c": "Cami."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Ahmet bayram sabahı camiden çıkınca cemaatle selamlaştı, sonra dedesini ziyaret etti; masada sağ eliyle yedi ve sonunda \"Elhamdülillah\" dedi. Ahmet hangi adaplara uymuştur?",
+   "adim": [
+    "Selamlaşma adabı",
+    "Ziyaret adabı",
+    "Yeme-içme adabı (sağ el, şükür)"
+   ],
+   "cevap": "Selamlaşma, ziyaret ve yeme-içme adabına."
+  },
+  {
+   "s": "\"Nezaket\" kavramını bir örnekle açıklayınız.",
+   "adim": [
+    "Nezaket: incelik, kibarlık",
+    "Örn. otobüste yaşlılara yer vermek"
+   ],
+   "cevap": "İnce ve kibar davranmak; örneğin otobüste yaşlıya yer vermek."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi nezaket örneğidir?",
+   "o": [
+    "Teşekkür etmek",
+    "Sıraya girmemek",
+    "Bağırmak",
+    "Söz kesmek"
+   ],
+   "d": 0,
+   "c": "Teşekkür."
+  },
+  {
+   "s": "Yemek hangi elle yenir?",
+   "o": [
+    "Sağ",
+    "Sol",
+    "İki elle",
+    "Fark etmez"
+   ],
+   "d": 0,
+   "c": "Sağ el."
+  },
+  {
+   "s": "Camiye hangi ayakla girilmesi tavsiye edilir?",
+   "o": [
+    "Sağ",
+    "Sol",
+    "İkisi birden",
+    "Fark etmez"
+   ],
+   "d": 0,
+   "c": "Sağ ayak."
+  },
+  {
+   "s": "Hangisi israfa örnektir?",
+   "o": [
+    "Tabaktaki yemeği bitirmek",
+    "Musluğu açık bırakmak",
+    "Ekmeği değerlendirmek",
+    "Işığı söndürmek"
+   ],
+   "d": 1,
+   "c": "Su israfı."
+  },
+  {
+   "s": "Taziye ziyareti hangi durumda yapılır?",
+   "o": [
+    "Düğünde",
+    "Vefat durumunda",
+    "Bayramda",
+    "Doğum gününde"
+   ],
+   "d": 1,
+   "c": "Vefat."
+  },
+  {
+   "s": "Konuşma adabına aykırı olan hangisidir?",
+   "o": [
+    "Doğru söylemek",
+    "Gıybet etmek",
+    "Güzel söz söylemek",
+    "Dinlemek"
+   ],
+   "d": 1,
+   "c": "Gıybet."
+  },
+  {
+   "s": "Selamı yaymak Peygamberimizin tavsiyelerindendir.",
+   "dy": true,
+   "c": "Hadis."
+  },
+  {
+   "s": "Ziyaretlerin uzun tutulması her zaman tavsiye edilir.",
+   "dy": false,
+   "c": "Uzatmamak tavsiye edilir."
+  },
+  {
+   "s": "İncelik ve kibarlık anlamına gelen kavram nedir?",
+   "d": [
+    "nezaket"
+   ],
+   "c": "Nezaket."
+  },
+  {
+   "s": "Bir işi yaparken uyulması gereken güzel davranış kurallarına ne denir?",
+   "d": [
+    "adap",
+    "âdâp",
+    "adab"
+   ],
+   "c": "Adap."
+  }
+ ]
+}

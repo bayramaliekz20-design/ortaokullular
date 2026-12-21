@@ -1,0 +1,298 @@
+{
+ "no": 10,
+ "ad": "Planets",
+ "saat": 20,
+ "ciktilar": [
+  "E7.10.L1",
+  "E7.10.SI1",
+  "E7.10.SP1",
+  "E7.10.R1",
+  "E7.10.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Comparing planets",
+   "ciktilar": [
+    "E7.10.SI1 Basit karşılaştırmalar yapar",
+    "E7.10.SP1 Genel gerçekleri çeşitli yollarla aktarır"
+   ],
+   "anlatim": [
+    {
+     "b": "Güneş Sistemi",
+     "h": "<table class='t'><tr><th>Gezegen</th><th>Bilgi</th></tr><tr><td>Mercury</td><td>the smallest planet; closest to the Sun</td></tr><tr><td>Venus</td><td>the hottest planet</td></tr><tr><td>Earth</td><td>the only planet with known life</td></tr><tr><td>Mars</td><td>the Red Planet</td></tr><tr><td>Jupiter</td><td>the largest planet</td></tr><tr><td>Saturn</td><td>famous for its rings</td></tr><tr><td>Uranus</td><td>rotates on its side</td></tr><tr><td>Neptune</td><td>the farthest planet from the Sun</td></tr></table><p>Genel gerçekler geniş zamanla: <i>The Earth <b>goes</b> around the Sun. The Moon <b>orbits</b> the Earth.</i></p>"
+    },
+    {
+     "b": "Karşılaştırma",
+     "h": "<p><i>Jupiter is <b>larger than</b> Saturn. Uranus is <b>cooler than</b> Saturn. Venus is <b>the hottest</b> planet. Neptune is <b>farther</b> from the Sun <b>than</b> Uranus.</i></p><table class='t'><tr><th>Sıfat</th><th>Comparative</th><th>Superlative</th></tr><tr><td>large</td><td>larger</td><td>the largest</td></tr><tr><td>hot</td><td>hotter</td><td>the hottest</td></tr><tr><td>far</td><td>farther</td><td>the farthest</td></tr><tr><td>bright</td><td>brighter</td><td>the brightest</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Mars is ___ (small) than the Earth.\" boşluğunu doldurunuz.",
+     "adim": [
+      "small → smaller"
+     ],
+     "cevap": "smaller"
+    },
+    {
+     "s": "Güneş'e en uzak gezegen hangisidir? İngilizce cümle kurunuz.",
+     "adim": [
+      "Neptün en uzak",
+      "far → the farthest"
+     ],
+     "cevap": "Neptune is the farthest planet from the Sun."
+    }
+   ],
+   "test": [
+    {
+     "s": "___ is the largest planet.",
+     "o": [
+      "Mars",
+      "Jupiter",
+      "Venus",
+      "Mercury"
+     ],
+     "d": 1,
+     "c": "Jüpiter."
+    },
+    {
+     "s": "Venus is ___ than Mars.",
+     "o": [
+      "hotter",
+      "hottest",
+      "more hot",
+      "the hotter"
+     ],
+     "d": 0,
+     "c": "hotter."
+    },
+    {
+     "s": "The Moon ___ the Earth.",
+     "o": [
+      "orbits",
+      "orbit",
+      "is orbit",
+      "orbited always"
+     ],
+     "d": 0,
+     "c": "Genel gerçek."
+    },
+    {
+     "s": "Saturn is famous for its rings.",
+     "dy": true,
+     "c": "Halkalar."
+    },
+    {
+     "s": "Mercury is the largest planet.",
+     "dy": false,
+     "c": "En küçük."
+    },
+    {
+     "s": "\"Kızıl Gezegen\" hangisidir? (İngilizce adı)",
+     "d": [
+      "mars"
+     ],
+     "c": "Mars."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Space discoveries and past events",
+   "ciktilar": [
+    "E7.10.SI2 Geçmiş olaylar hakkında konuşur",
+    "E7.10.L1 Popüler bilim konularını tanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Uzay keşifleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>astronaut</td><td>astronot</td></tr><tr><td>spacecraft / rocket</td><td>uzay aracı / roket</td></tr><tr><td>telescope</td><td>teleskop</td></tr><tr><td>discover</td><td>keşfetmek</td></tr><tr><td>launch</td><td>fırlatmak</td></tr><tr><td>surface</td><td>yüzey</td></tr><tr><td>evidence</td><td>kanıt</td></tr><tr><td>solar system</td><td>güneş sistemi</td></tr></table>"
+    },
+    {
+     "b": "Geçmiş olaylar ve sorular",
+     "h": "<p><i>When did scientists discover Pluto? — In 1930. In 2003, the Mars Exploration Mission began. They discovered evidence of water.</i></p><p><i>In 1969, Neil Armstrong <b>walked</b> on the Moon.</i></p><p>Bilgi soruları: <i>Is there any water on the surface of Mars? Is there life on other planets? What do you know about our solar system?</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"When did people first walk on the Moon?\" sorusunu cevaplayınız.",
+     "adim": [
+      "1969, Apollo 11",
+      "In 1969"
+     ],
+     "cevap": "In 1969."
+    },
+    {
+     "s": "\"Is there any water on Mars?\" sorusuna uygun cevap veriniz.",
+     "adim": [
+      "Bilim insanları Mars'ta su (buz) kanıtı buldu"
+     ],
+     "cevap": "Yes, scientists found evidence of water (ice) on Mars."
+    }
+   ],
+   "test": [
+    {
+     "s": "An ___ travels into space.",
+     "o": [
+      "astronaut",
+      "engineer",
+      "astronomer",
+      "pilot"
+     ],
+     "d": 0,
+     "c": "Astronot."
+    },
+    {
+     "s": "Scientists ___ a new planet last year.",
+     "o": [
+      "discover",
+      "discovered",
+      "discovers",
+      "are discover"
+     ],
+     "d": 1,
+     "c": "Geçmiş."
+    },
+    {
+     "s": "We use a ___ to look at stars.",
+     "o": [
+      "telescope",
+      "microscope",
+      "rocket",
+      "surface"
+     ],
+     "d": 0,
+     "c": "Teleskop."
+    },
+    {
+     "s": "\"Launch\" fırlatmak demektir.",
+     "dy": true,
+     "c": "Launch."
+    },
+    {
+     "s": "\"Evidence\" kanıt değil, hayal demektir.",
+     "dy": false,
+     "c": "Kanıt."
+    },
+    {
+     "s": "\"Güneş sistemi\" İngilizcede nedir?",
+     "d": [
+      "solar system",
+      "the solar system"
+     ],
+     "c": "Solar system."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Jupiter is the largest planet in our solar system. It is bigger than all the other planets together. In 1610, Galileo discovered four moons of Jupiter with his telescope.\" Galileo Jüpiter'in uydularını neyle keşfetti?",
+   "adim": [
+    "\"with his telescope\""
+   ],
+   "cevap": "Teleskobuyla."
+  },
+  {
+   "s": "\"Uranus is cold. Neptune is colder.\" Neptün ve Uranüs'ü karşılaştırınız.",
+   "adim": [
+    "cold → colder"
+   ],
+   "cevap": "Neptune is colder than Uranus."
+  }
+ ],
+ "test": [
+  {
+   "s": "The Earth is ___ than Mars.",
+   "o": [
+    "bigger",
+    "biggest",
+    "more big",
+    "the biggest"
+   ],
+   "d": 0,
+   "c": "Daha büyük."
+  },
+  {
+   "s": "When ___ the first astronaut go into space?",
+   "o": [
+    "did",
+    "does",
+    "was",
+    "is"
+   ],
+   "d": 0,
+   "c": "Geçmiş soru."
+  },
+  {
+   "s": "Which planet is closest to the Sun?",
+   "o": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Neptune"
+   ],
+   "d": 0,
+   "c": "Merkür."
+  },
+  {
+   "s": "They ___ a rocket in 2020.",
+   "o": [
+    "launched",
+    "launch",
+    "launches",
+    "launching"
+   ],
+   "d": 0,
+   "c": "Geçmiş."
+  },
+  {
+   "s": "\"Is there life on other planets?\" Bu soru hangi konudadır?",
+   "o": [
+    "popüler bilim / uzay",
+    "spor",
+    "yemek",
+    "moda"
+   ],
+   "d": 0,
+   "c": "Uzay."
+  },
+  {
+   "s": "Venus is ___ planet in the solar system.",
+   "o": [
+    "the hottest",
+    "hotter",
+    "hot",
+    "more hot"
+   ],
+   "d": 0,
+   "c": "Superlative."
+  },
+  {
+   "s": "The Sun is a star.",
+   "dy": true,
+   "c": "Güneş bir yıldızdır."
+  },
+  {
+   "s": "\"Surface\" atmosfer demektir.",
+   "dy": false,
+   "c": "Yüzey."
+  },
+  {
+   "s": "\"Astronot\" İngilizcede nedir?",
+   "d": [
+    "astronaut",
+    "an astronaut"
+   ],
+   "c": "Astronaut."
+  },
+  {
+   "s": "\"discover\" fiilinin geçmiş hali nedir?",
+   "d": [
+    "discovered"
+   ],
+   "c": "Discovered."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "no": 5,
+ "ad": "Temel Değerlerimiz",
+ "saat": 15,
+ "ciktilar": [
+  "DKAB.6.5.1",
+  "DKAB.6.5.2",
+  "DKAB.6.5.3",
+  "DKAB.6.5.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Din ve temel değerler",
+   "ciktilar": [
+    "DKAB.6.5.1 Dinin temel değerlerle ilişkisini açıklar",
+    "DKAB.6.5.2 Vatan sevgisi, bayrak ve istiklal değerlerinin önemini açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Değer nedir?",
+     "h": "<p><b>Değer</b>, bir topluluğun doğru ve önemli kabul ettiği ilke ve inançlardır. İslam; <b>adalet, dürüstlük, merhamet, saygı, sevgi, sorumluluk, yardımlaşma</b> gibi değerleri öğütler.</p><table class='t'><tr><th>Değer</th><th>Ayet / hadisten örnek</th></tr><tr><td>Adalet</td><td>\"Adaletli olun; bu takvaya daha yakındır.\" (Mâide, 8)</td></tr><tr><td>Dürüstlük</td><td>\"Doğruluk iyiliğe götürür.\" (Hadis)</td></tr><tr><td>Merhamet</td><td>\"Merhamet etmeyene merhamet edilmez.\" (Hadis)</td></tr></table>"
+    },
+    {
+     "b": "Vatan, bayrak, istiklal",
+     "h": "<p><b>Vatan</b>; üzerinde yaşadığımız, bağımsızlığımızı koruduğumuz topraklardır. <b>Bayrak</b> bağımsızlığın, <b>ezan</b> ise İslam'ın sembolüdür. İstiklal Marşı'nda bayrak, ezan ve vatan sevgisi birlikte işlenir.</p><p class='not'>\"Şehit\": Allah yolunda, vatanı ve milleti için canını feda eden kişi. \"Gazi\": Bu uğurda savaşıp hayatta kalan kişi.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir öğrencinin bulduğu cüzdanı sahibine teslim etmesi hangi değere örnektir?",
+     "adim": [
+      "Başkasının hakkına saygı",
+      "Dürüstlük ve emanete riayet"
+     ],
+     "cevap": "Dürüstlük (emanete riayet)."
+    },
+    {
+     "s": "\"Şehit\" ile \"gazi\" arasındaki farkı açıklayınız.",
+     "adim": [
+      "Şehit: vatan için canını feda eden",
+      "Gazi: savaşıp hayatta kalan"
+     ],
+     "cevap": "Şehit vatan için canını veren, gazi ise bu uğurda savaşıp hayatta kalan kişidir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Mâide suresi 8. ayette hangi değer öğütlenir?",
+     "o": [
+      "Adalet",
+      "Cömertlik",
+      "Sabır",
+      "Temizlik"
+     ],
+     "d": 0,
+     "c": "Adalet."
+    },
+    {
+     "s": "Bağımsızlığımızın sembolü hangisidir?",
+     "o": [
+      "Bayrak",
+      "Saat",
+      "Kalem",
+      "Kitap"
+     ],
+     "d": 0,
+     "c": "Bayrak."
+    },
+    {
+     "s": "\"Merhamet etmeyene merhamet edilmez\" hadisi hangi değerle ilgilidir?",
+     "o": [
+      "Merhamet",
+      "Temizlik",
+      "Tasarruf",
+      "Çalışkanlık"
+     ],
+     "d": 0,
+     "c": "Merhamet."
+    },
+    {
+     "s": "Vatan sevgisi temel değerlerimizdendir.",
+     "dy": true,
+     "c": "Vatan sevgisi."
+    },
+    {
+     "s": "Gazi, savaşta canını feda eden kişidir.",
+     "dy": false,
+     "c": "Bu şehittir."
+    },
+    {
+     "s": "Allah yolunda vatanı için canını feda eden kişiye ne denir?",
+     "d": [
+      "şehit",
+      "sehit",
+      "şehid"
+     ],
+     "c": "Şehit."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Aile, yardımlaşma ve sorumluluk",
+   "ciktilar": [
+    "DKAB.6.5.3 Aile ve akraba ilişkilerinin önemini açıklar",
+    "DKAB.6.5.4 Yardımlaşma, sorumluluk ve hak kavramlarını örneklerle açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Aile ve akraba",
+     "h": "<p>İslam anne-babaya iyiliği Allah'a ibadetten hemen sonra anar: <i>\"Rabbin, yalnız kendisine ibadet etmenizi ve anne-babaya iyilik etmenizi emretti.\"</i> (İsrâ, 23). Akrabayı ziyaret etmeye ve gözetmeye <b>sıla-i rahim</b> denir.</p>"
+    },
+    {
+     "b": "Yardımlaşma ve hak",
+     "h": "<table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Yardımlaşma</td><td>İhtiyaç sahiplerine maddi ve manevi destek olmak</td></tr><tr><td>Sorumluluk</td><td>Üstlendiği görevi yerine getirmek</td></tr><tr><td>Kul hakkı</td><td>Başkalarının hakları; sahibi helal etmedikçe affedilmez</td></tr><tr><td>Komşu hakkı</td><td>\"Komşusu açken tok yatan bizden değildir.\" (Hadis)</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bayramda akrabaları ziyaret etmek hangi kavramla ifade edilir?",
+     "adim": [
+      "Akrabayı ziyaret etmek, gözetmek",
+      "Sıla-i rahim"
+     ],
+     "cevap": "Sıla-i rahim"
+    },
+    {
+     "s": "Okul kantininden aldığı ürünün parasını eksik ödeyen biri hangi hakkı çiğnemiş olur?",
+     "adim": [
+      "Başkasının hakkı",
+      "Kul hakkı"
+     ],
+     "cevap": "Kul hakkını."
+    }
+   ],
+   "test": [
+    {
+     "s": "Akraba ziyaretine ne denir?",
+     "o": [
+      "Sıla-i rahim",
+      "Zekât",
+      "Sadaka",
+      "İtikâf"
+     ],
+     "d": 0,
+     "c": "Sıla-i rahim."
+    },
+    {
+     "s": "İsrâ suresi 23. ayette Allah'a ibadetten sonra ne emredilir?",
+     "o": [
+      "Anne-babaya iyilik",
+      "Ticaret",
+      "Yolculuk",
+      "Spor"
+     ],
+     "d": 0,
+     "c": "Anne-baba."
+    },
+    {
+     "s": "Hangisi kul hakkına örnektir?",
+     "o": [
+      "Sıra bekleyenlerin önüne geçmek",
+      "Namaz kılmak",
+      "Oruç tutmak",
+      "Kitap okumak"
+     ],
+     "d": 0,
+     "c": "Başkalarının hakkı."
+    },
+    {
+     "s": "Komşu hakkı İslam'da önemlidir.",
+     "dy": true,
+     "c": "Komşu."
+    },
+    {
+     "s": "Kul hakkı, hak sahibi helal etmese de kendiliğinden affedilir.",
+     "dy": false,
+     "c": "Hak sahibinin helal etmesi gerekir."
+    },
+    {
+     "s": "Başkalarının hakkına ne ad verilir? (... hakkı)",
+     "d": [
+      "kul hakkı",
+      "kul"
+     ],
+     "c": "Kul hakkı."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "İstiklal Marşı'nda \"Şüheda fışkıracak toprağı sıksan, şüheda!\" dizesinde hangi değer vurgulanır?",
+   "adim": [
+    "Şüheda: şehitler",
+    "Vatan toprağı şehit kanıyla korunmuştur"
+   ],
+   "cevap": "Vatan sevgisi ve şehitlik."
+  },
+  {
+   "s": "Sınıf başkanı olan Ayşe görevlerini aksatmadan yapıyor. Hangi değeri gösteriyor?",
+   "adim": [
+    "Üstlendiği görevi yerine getirmek"
+   ],
+   "cevap": "Sorumluluk."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi yardımlaşmaya örnektir?",
+   "o": [
+    "Depremzedelere bağış yapmak",
+    "Sırayı bozmak",
+    "Yalan söylemek",
+    "Alay etmek"
+   ],
+   "d": 0,
+   "c": "Yardımlaşma."
+  },
+  {
+   "s": "\"Komşusu açken tok yatan bizden değildir.\" hadisi neyi vurgular?",
+   "o": [
+    "Komşu hakkı ve yardımlaşma",
+    "Ticaret",
+    "Temizlik",
+    "Bilim"
+   ],
+   "d": 0,
+   "c": "Komşu."
+  },
+  {
+   "s": "Hangisi İslam'ın öğütlediği bir değer değildir?",
+   "o": [
+    "Adalet",
+    "Kibir",
+    "Merhamet",
+    "Dürüstlük"
+   ],
+   "d": 1,
+   "c": "Kibir."
+  },
+  {
+   "s": "İstiklal Marşı'nın şairi kimdir?",
+   "o": [
+    "Mehmet Âkif Ersoy",
+    "Yunus Emre",
+    "Namık Kemal",
+    "Ziya Gökalp"
+   ],
+   "d": 0,
+   "c": "Mehmet Âkif."
+  },
+  {
+   "s": "Üstlendiği görevi yerine getirmek hangi değerdir?",
+   "o": [
+    "Sorumluluk",
+    "Cömertlik",
+    "Sabır",
+    "Tevazu"
+   ],
+   "d": 0,
+   "c": "Sorumluluk."
+  },
+  {
+   "s": "Anne-babaya iyilik ile ilgili ayet hangi suredendir?",
+   "o": [
+    "İsrâ",
+    "Fatiha",
+    "Kevser",
+    "Nas"
+   ],
+   "d": 0,
+   "c": "İsrâ 23."
+  },
+  {
+   "s": "Ezan, İslam'ın sembollerindendir.",
+   "dy": true,
+   "c": "Ezan."
+  },
+  {
+   "s": "Değerler toplumun önemli ve doğru kabul ettiği ilkelerdir.",
+   "dy": true,
+   "c": "Değer."
+  },
+  {
+   "s": "Vatanı için savaşıp hayatta kalan kişiye ne denir?",
+   "d": [
+    "gazi"
+   ],
+   "c": "Gazi."
+  },
+  {
+   "s": "Bir topluluğun doğru ve önemli kabul ettiği ilkelere ne denir?",
+   "d": [
+    "değer",
+    "değerler",
+    "deger"
+   ],
+   "c": "Değer."
+  }
+ ]
+}

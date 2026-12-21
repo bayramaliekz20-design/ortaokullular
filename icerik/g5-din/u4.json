@@ -1,0 +1,306 @@
+{
+ "no": 4,
+ "ad": "Hz. Muhammed ve Aile Hayatı",
+ "saat": 15,
+ "ciktilar": [
+  "DKAB.5.4.1",
+  "DKAB.5.4.2",
+  "DKAB.5.4.3",
+  "DKAB.5.4.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Hz. Muhammed'in çocukluğu ve gençliği",
+   "ciktilar": [
+    "DKAB.5.4.1 Hz. Muhammed'in çocukluk ve gençlik yıllarını özetler",
+    "DKAB.5.4.2 Hz. Muhammed'in güvenilir kişiliğini örneklerle açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Çocukluk yılları",
+     "h": "<table class='t'><tr><th>Olay</th><th>Bilgi</th></tr><tr><td>Doğum</td><td>571 yılında Mekke'de doğdu.</td></tr><tr><td>Babası</td><td>Abdullah; Peygamberimiz doğmadan vefat etti.</td></tr><tr><td>Annesi</td><td>Âmine; Peygamberimiz 6 yaşındayken vefat etti.</td></tr><tr><td>Süt annesi</td><td>Halime; çölde, Benî Sa'd yurdunda büyüdü.</td></tr><tr><td>Dedesi</td><td>Abdülmuttalip; 8 yaşına kadar ona baktı.</td></tr><tr><td>Amcası</td><td>Ebû Tâlib; dedesinin vefatından sonra yanında büyüdü.</td></tr></table>"
+    },
+    {
+     "b": "Gençlik yılları ve el-Emîn",
+     "h": "<p>Gençliğinde çobanlık ve ticaret yaptı. Dürüstlüğü sebebiyle halk ona <b>\"el-Emîn\"</b> (güvenilir kişi) dedi. Haksızlığa uğrayanları korumak için kurulan <b>Hilfu'l-Fudûl</b> (Erdemliler Topluluğu) cemiyetinde yer aldı.</p><p>Kâbe onarımında <b>Hacerü'l-Esved</b>'in yerine konması konusundaki anlaşmazlığı, taşı bir örtünün ortasına koyup kabile temsilcilerine taşıtarak barışla çözdü.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Peygamberimize \"el-Emîn\" denmesinin sebebi nedir?",
+     "adim": [
+      "el-Emîn = güvenilir",
+      "Doğruluğu ve dürüstlüğü herkesçe bilinirdi"
+     ],
+     "cevap": "Dürüst ve güvenilir olduğu için."
+    },
+    {
+     "s": "Hacerü'l-Esved olayında Hz. Muhammed'in davranışı hangi özelliğini gösterir?",
+     "adim": [
+      "Anlaşmazlığı herkesi memnun edecek şekilde çözdü",
+      "Adalet ve barışçı kişilik"
+     ],
+     "cevap": "Adaletli, barışçı ve problem çözen kişiliğini."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hz. Muhammed hangi yıl doğmuştur?",
+     "o": [
+      "571",
+      "610",
+      "622",
+      "632"
+     ],
+     "d": 0,
+     "c": "571."
+    },
+    {
+     "s": "Peygamberimizin süt annesi kimdir?",
+     "o": [
+      "Âmine",
+      "Halime",
+      "Hatice",
+      "Fatıma"
+     ],
+     "d": 1,
+     "c": "Halime."
+    },
+    {
+     "s": "Dedesinin vefatından sonra Peygamberimizi kim yanına aldı?",
+     "o": [
+      "Ebû Tâlib",
+      "Abdullah",
+      "Ebû Leheb",
+      "Hz. Ebû Bekir"
+     ],
+     "d": 0,
+     "c": "Amcası."
+    },
+    {
+     "s": "Hz. Muhammed gençliğinde ticaretle uğraşmıştır.",
+     "dy": true,
+     "c": "Ticaret."
+    },
+    {
+     "s": "Peygamberimizin annesi o 20 yaşındayken vefat etmiştir.",
+     "dy": false,
+     "c": "6 yaşındayken."
+    },
+    {
+     "s": "\"Güvenilir kişi\" anlamına gelen ve Peygamberimize verilen lakap nedir?",
+     "d": [
+      "el-emin",
+      "emin",
+      "el-emîn",
+      "muhammedülemin"
+     ],
+     "c": "el-Emîn."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Hz. Muhammed'in aile hayatı",
+   "ciktilar": [
+    "DKAB.5.4.3 Hz. Muhammed'in eşleri ve çocuklarıyla ilişkilerini örneklerle açıklar",
+    "DKAB.5.4.4 Aile içinde sevgi, saygı ve yardımlaşmanın önemini fark eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Aile hayatı",
+     "h": "<p>Peygamberimiz 25 yaşında <b>Hz. Hatice</b> ile evlendi. Çocukları: <b>Kasım, Zeynep, Rukiye, Ümmü Gülsüm, Fatıma, Abdullah ve İbrahim</b>. Erkek çocukları küçük yaşta vefat etti.</p><p>Evde ev işlerine yardım eder, söküğünü diker, ayakkabısını tamir ederdi. Kızı Fatıma geldiğinde ayağa kalkar, onu sevgiyle karşılardı.</p>"
+    },
+    {
+     "b": "Aile içi ilişkiler",
+     "h": "<table class='t'><tr><th>Değer</th><th>Peygamberimizden örnek</th></tr><tr><td>Sevgi</td><td>Torunları Hz. Hasan ve Hz. Hüseyin'i sevip öperdi.</td></tr><tr><td>Saygı</td><td>Eşlerine ve çocuklarına nazik davranırdı.</td></tr><tr><td>Yardımlaşma</td><td>Ev işlerinde aile bireylerine yardım ederdi.</td></tr><tr><td>İstişare</td><td>Önemli konularda eşlerine danışırdı.</td></tr></table><p class='not'>Hadis: \"Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır.\"</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır.\" hadisinden nasıl bir sonuç çıkarılabilir?",
+     "adim": [
+      "İyilik önce aileden başlar",
+      "Aile içi davranışlar insanın değerini gösterir"
+     ],
+     "cevap": "İyi insan olmanın aile bireylerine iyi davranmakla başladığı sonucu."
+    },
+    {
+     "s": "Evde bulaşık yıkamaya yardım eden bir öğrenci, Peygamberimizin hangi örnek davranışını uygulamıştır?",
+     "adim": [
+      "Peygamberimiz ev işlerine yardım ederdi"
+     ],
+     "cevap": "Aile içinde yardımlaşma."
+    }
+   ],
+   "test": [
+    {
+     "s": "Peygamberimizin ilk eşi kimdir?",
+     "o": [
+      "Hz. Hatice",
+      "Hz. Fatıma",
+      "Hz. Âmine",
+      "Hz. Halime"
+     ],
+     "d": 0,
+     "c": "Hz. Hatice."
+    },
+    {
+     "s": "Hangisi Peygamberimizin kızlarından biri değildir?",
+     "o": [
+      "Zeynep",
+      "Fatıma",
+      "Rukiye",
+      "Halime"
+     ],
+     "d": 3,
+     "c": "Halime süt annesidir."
+    },
+    {
+     "s": "Peygamberimizin torunları kimlerdir?",
+     "o": [
+      "Hasan ve Hüseyin",
+      "Kasım ve İbrahim",
+      "Ali ve Ömer",
+      "Ebû Bekir ve Osman"
+     ],
+     "d": 0,
+     "c": "Hasan ve Hüseyin."
+    },
+    {
+     "s": "Peygamberimiz ev işlerine yardım ederdi.",
+     "dy": true,
+     "c": "Yardımlaşma."
+    },
+    {
+     "s": "Peygamberimiz önemli kararlarda kimseye danışmazdı.",
+     "dy": false,
+     "c": "İstişare ederdi."
+    },
+    {
+     "s": "Peygamberimizin Hz. Ali ile evlenen ve Hasan ile Hüseyin'in annesi olan kızı kimdir?",
+     "d": [
+      "fatıma",
+      "fatima",
+      "hz. fatıma",
+      "hz fatıma"
+     ],
+     "c": "Fatıma."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Peygamberimizin çocukluğunda annesini, babasını ve dedesini kaybetmesi; onun yetimlere karşı tutumunu nasıl etkilemiş olabilir?",
+   "adim": [
+    "Yetim büyüdü, yalnızlığı yaşadı",
+    "Bu yüzden yetimlere özel ilgi gösterdi, onları korumayı tavsiye etti"
+   ],
+   "cevap": "Yetimlere karşı çok merhametli olmasında etkili olmuştur."
+  },
+  {
+   "s": "Danışarak karar vermeye ne denir? Peygamberimiz ailesinde bunu uygular mıydı?",
+   "adim": [
+    "Danışma = istişare",
+    "Eşlerine danışırdı"
+   ],
+   "cevap": "İstişare; evet, eşlerine danışırdı."
+  }
+ ],
+ "test": [
+  {
+   "s": "Peygamberimiz kaç yaşında Hz. Hatice ile evlendi?",
+   "o": [
+    "20",
+    "25",
+    "40",
+    "53"
+   ],
+   "d": 1,
+   "c": "25."
+  },
+  {
+   "s": "Peygamberimizin babasının adı nedir?",
+   "o": [
+    "Abdullah",
+    "Abdülmuttalip",
+    "Ebû Tâlib",
+    "Hamza"
+   ],
+   "d": 0,
+   "c": "Abdullah."
+  },
+  {
+   "s": "Haksızlığa uğrayanları korumak için kurulan topluluk hangisidir?",
+   "o": [
+    "Hilfu'l-Fudûl",
+    "Dâru'n-Nedve",
+    "Suffa",
+    "Ensar"
+   ],
+   "d": 0,
+   "c": "Erdemliler topluluğu."
+  },
+  {
+   "s": "Peygamberimizin aile hayatında öne çıkan değer hangisi değildir?",
+   "o": [
+    "Sevgi",
+    "Saygı",
+    "Kibir",
+    "Yardımlaşma"
+   ],
+   "d": 2,
+   "c": "Kibir."
+  },
+  {
+   "s": "Peygamberimiz hangi şehirde doğmuştur?",
+   "o": [
+    "Medine",
+    "Mekke",
+    "Taif",
+    "Kudüs"
+   ],
+   "d": 1,
+   "c": "Mekke."
+  },
+  {
+   "s": "Kızı Fatıma geldiğinde Peygamberimiz ne yapardı?",
+   "o": [
+    "Ayağa kalkıp sevgiyle karşılardı",
+    "İlgilenmezdi",
+    "Kızardı",
+    "Odadan çıkardı"
+   ],
+   "d": 0,
+   "c": "Sevgi."
+  },
+  {
+   "s": "Peygamberimiz Kâbe onarımındaki anlaşmazlığı barışla çözmüştür.",
+   "dy": true,
+   "c": "Hacerü'l-Esved."
+  },
+  {
+   "s": "Peygamberimiz gençliğinde hiç çalışmamıştır.",
+   "dy": false,
+   "c": "Çobanlık ve ticaret yaptı."
+  },
+  {
+   "s": "Peygamberimizin annesinin adı nedir?",
+   "d": [
+    "âmine",
+    "amine",
+    "hz. amine"
+   ],
+   "c": "Âmine."
+  },
+  {
+   "s": "Danışarak karar vermeye ne denir?",
+   "d": [
+    "istişare"
+   ],
+   "c": "İstişare."
+  }
+ ]
+}

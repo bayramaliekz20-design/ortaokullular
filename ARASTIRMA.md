@@ -98,9 +98,27 @@ TYMM programı; kazanım kodları ve ünite saatleri MEB 2026-2027 taslak yıll�
 - Tarayıcı testi: 792 sorunun hepsi cevap anahtarıyla çözüldü; hata ve yanlış değerlendirme yok.
 - Yayın: https://bayramaliekz20-design.github.io/ortaokullular/ (GitHub Pages, `main` dalına her gönderimde kendiliğinden güncellenir).
 
-## 9. Onay bekleyen adımlar
+## 9. 5. parti: 5-7. sınıf İngilizce ve Din Kültürü (tamamlandı)
 
-1. **Sonraki parti** (öneri): 5-7. sınıf İngilizce ve Din Kültürü (son parti).
-2. **Yayın yeri**: GitHub Pages (tamamlandı).
-3. **Uygulama adı**: "Ortaokullular" (şimdilik). Eski çalışma adı "Ders Atlası" idi.
-4. **Din Kültürü kazanım kodları**: MEB 2026-2027 planı yayımlanınca resmî kodlarla değiştirilecek.
+| Ders | Ünite | Konu | Çözümlü örnek | Soru |
+|---|---|---|---|---|
+| 5. sınıf İngilizce | 8 | 16 | 48 | 176 |
+| 6. sınıf İngilizce | 8 | 16 | 48 | 176 |
+| 7. sınıf İngilizce | 10 | 20 | 60 | 220 |
+| 5. sınıf Din Kültürü | 5 | 10 | 30 | 110 |
+| 6. sınıf Din Kültürü | 5 | 10 | 30 | 110 |
+| 7. sınıf Din Kültürü | 5 | 10 | 30 | 110 |
+| **Toplam** | **41** | **82** | **246** | **902** |
+
+- İngilizce 5-6: Tema, alt tema, hedef kelime ve dil yapıları MEB 2026-2027 TYMM taslak çerçeve planından (ENG.g.u.x kodları). 7. sınıf planı hâlâ 2018 programının 10 ünitesine göre (E7.u.x kodları); ders saatleri plandan.
+- Din Kültürü 5-7: TYMM sitesinde ve plan arşivinde bu sınıflar için yeni program/plan bulunamadı; 8. sınıfta olduğu gibi 2018 programının ünite yapısı kullanıldı. DKAB.g.u.k kodları uygulamaya özeldir.
+- Kısa cevaplı sorularda cevap denetimi esnetildi: telefon klavyelerindeki ’ işareti ve büyük I / küçük ı farkı artık yanlış sayılmıyor.
+- 902 sorunun tamamı tarayıcıda cevap anahtarıyla çözüldü: 0 hata, 0 yanlış.
+- Böylece 5-8. sınıfların tüm dersleri tamamlandı: 24 ders (4 sınıf × 6 ders), 4.136 değerlendirme sorusu.
+
+## 10. Açık kalan konular
+
+1. **Yayın yeri**: GitHub Pages (tamamlandı).
+2. **Uygulama adı**: "Ortaokullular" (şimdilik). Eski çalışma adı "Ders Atlası" idi.
+3. **Din Kültürü kazanım kodları**: MEB yeni planı yayımlayınca resmî kodlarla değiştirilecek.
+4. **7. sınıf İngilizce**: MEB 7. sınıfı TYMM programına geçirince üniteler güncellenecek.

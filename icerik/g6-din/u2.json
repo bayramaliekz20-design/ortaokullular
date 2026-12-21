@@ -1,0 +1,302 @@
+{
+ "no": 2,
+ "ad": "Namaz",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.6.2.1",
+  "DKAB.6.2.2",
+  "DKAB.6.2.3",
+  "DKAB.6.2.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Namazın önemi ve hazırlık",
+   "ciktilar": [
+    "DKAB.6.2.1 Namazın anlamını ve önemini açıklar",
+    "DKAB.6.2.2 Namaza hazırlık olarak abdest ve temizliğin önemini açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Namaz",
+     "h": "<p><b>Namaz</b>; belirli vakitlerde, belirli hareket ve sözlerle Allah'a yapılan ibadettir. Günde <b>beş vakit</b> kılınır ve İslam'ın beş şartından biridir. Peygamberimiz namazı \"dinin direği\" olarak nitelemiştir.</p><table class='t'><tr><th>Vakit</th><th>Farz rekât</th></tr><tr><td>Sabah</td><td>2</td></tr><tr><td>Öğle</td><td>4</td></tr><tr><td>İkindi</td><td>4</td></tr><tr><td>Akşam</td><td>3</td></tr><tr><td>Yatsı</td><td>4</td></tr></table>"
+    },
+    {
+     "b": "Namazın şartları",
+     "h": "<table class='t'><tr><th>Dış şartlar (namazdan önce)</th><th>İç şartlar (namazın içinde)</th></tr><tr><td>Hadesten taharet (abdest)</td><td>İftitah tekbiri</td></tr><tr><td>Necasetten taharet (temizlik)</td><td>Kıyam (ayakta durmak)</td></tr><tr><td>Setr-i avret (örtünme)</td><td>Kıraat (Kur'an okumak)</td></tr><tr><td>İstikbal-i kıble (kıbleye yönelme)</td><td>Rükû</td></tr><tr><td>Vakit</td><td>Secde</td></tr><tr><td>Niyet</td><td>Ka'de-i ahîre (son oturuş)</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Günde kılınan beş vakit namazın farz rekâtları toplamı kaçtır?",
+     "adim": [
+      "2+4+4+3+4",
+      "17"
+     ],
+     "cevap": "17"
+    },
+    {
+     "s": "Kıbleye yönelmek namazın dış şartı mıdır, iç şartı mı?",
+     "adim": [
+      "Namaza başlamadan önce sağlanır",
+      "Dış şart (istikbal-i kıble)"
+     ],
+     "cevap": "Dış şartıdır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Akşam namazının farzı kaç rekâttır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "d": 1,
+     "c": "3."
+    },
+    {
+     "s": "Hangisi namazın iç şartlarındandır?",
+     "o": [
+      "Abdest",
+      "Rükû",
+      "Vakit",
+      "Niyet"
+     ],
+     "d": 1,
+     "c": "Rükû."
+    },
+    {
+     "s": "Peygamberimiz namazı neye benzetmiştir?",
+     "o": [
+      "Dinin direği",
+      "Kalbin ışığı",
+      "Hayatın tuzu",
+      "Yolun sonu"
+     ],
+     "d": 0,
+     "c": "Dinin direği."
+    },
+    {
+     "s": "Namaz günde beş vakit kılınır.",
+     "dy": true,
+     "c": "Beş vakit."
+    },
+    {
+     "s": "Sabah namazının farzı 4 rekâttır.",
+     "dy": false,
+     "c": "2 rekât."
+    },
+    {
+     "s": "Öğle namazının farzı kaç rekâttır?",
+     "d": [
+      "4"
+     ],
+     "c": "4.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Namaz çeşitleri ve namazın kazandırdıkları",
+   "ciktilar": [
+    "DKAB.6.2.3 Namaz çeşitlerini tanır",
+    "DKAB.6.2.4 Namazın bireye ve topluma kazandırdıklarını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Namaz çeşitleri",
+     "h": "<table class='t'><tr><th>Namaz</th><th>Hükmü / Özelliği</th></tr><tr><td>Beş vakit namaz</td><td>Farz</td></tr><tr><td>Cuma namazı</td><td>Erkeklere farz; cemaatle kılınır, hutbe okunur</td></tr><tr><td>Cenaze namazı</td><td>Farz-ı kifâye; rükû ve secdesi yoktur</td></tr><tr><td>Bayram namazları</td><td>Vacip; Ramazan ve Kurban bayramlarında kılınır</td></tr><tr><td>Vitir namazı</td><td>Vacip; yatsıdan sonra 3 rekât</td></tr><tr><td>Teravih</td><td>Sünnet; Ramazan'da kılınır</td></tr></table>"
+    },
+    {
+     "b": "Namazın kazandırdıkları",
+     "h": "<p>Namaz; Allah'a yakınlık, <b>zaman bilinci</b> ve <b>düzen</b>, beden ve ruh <b>temizliği</b>, kötülüklerden uzaklaşma, cemaatle kılındığında <b>birlik ve kardeşlik</b> duygusu kazandırır.</p><p class='not'>\"Namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.\" (Ankebût suresi, 45)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Cenaze namazının diğer namazlardan farkı nedir?",
+     "adim": [
+      "Ayakta kılınır",
+      "Rükû ve secde yoktur"
+     ],
+     "cevap": "Rükû ve secdesi yoktur; ayakta kılınır."
+    },
+    {
+     "s": "Cemaatle namaz kılmanın topluma katkısı nedir?",
+     "adim": [
+      "İnsanlar bir araya gelir",
+      "Birlik, beraberlik, kardeşlik"
+     ],
+     "cevap": "Birlik ve kardeşlik duygusunu güçlendirir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Rükû ve secdesi olmayan namaz hangisidir?",
+     "o": [
+      "Cuma",
+      "Cenaze",
+      "Bayram",
+      "Teravih"
+     ],
+     "d": 1,
+     "c": "Cenaze."
+    },
+    {
+     "s": "Hutbe okunan namaz hangisidir?",
+     "o": [
+      "Vitir",
+      "Cuma",
+      "Teravih",
+      "Sabah"
+     ],
+     "d": 1,
+     "c": "Cuma."
+    },
+    {
+     "s": "Vitir namazı kaç rekâttır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "8"
+     ],
+     "d": 1,
+     "c": "3."
+    },
+    {
+     "s": "Namaz zamanı iyi kullanma alışkanlığı kazandırır.",
+     "dy": true,
+     "c": "Zaman bilinci."
+    },
+    {
+     "s": "Teravih namazı Kurban Bayramı'nda kılınır.",
+     "dy": false,
+     "c": "Ramazan'da."
+    },
+    {
+     "s": "Ramazan ayında yatsıdan sonra kılınan namaz hangisidir?",
+     "d": [
+      "teravih",
+      "teravih namazı"
+     ],
+     "c": "Teravih."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci her gün beş vakit namazını kılmak için gününü planlıyor. Namaz ona hangi alışkanlığı kazandırmaktadır?",
+   "adim": [
+    "Belirli vakitlere göre plan",
+    "Zaman bilinci, düzen"
+   ],
+   "cevap": "Zamanı planlama ve düzenli olma alışkanlığı."
+  },
+  {
+   "s": "Ankebût suresi 45. ayete göre namazın insana etkisi nedir?",
+   "adim": [
+    "\"Hayâsızlıktan ve kötülükten alıkoyar\""
+   ],
+   "cevap": "Namaz insanı kötülükten alıkoyar."
+  }
+ ],
+ "test": [
+  {
+   "s": "Yatsı namazının farzı kaç rekâttır?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "d": 2,
+   "c": "4."
+  },
+  {
+   "s": "Hangisi namazın dış şartıdır?",
+   "o": [
+    "Kıyam",
+    "Secde",
+    "Abdest (hadesten taharet)",
+    "Kıraat"
+   ],
+   "d": 2,
+   "c": "Abdest."
+  },
+  {
+   "s": "Bayram namazının hükmü nedir?",
+   "o": [
+    "Farz",
+    "Vacip",
+    "Sünnet",
+    "Mubah"
+   ],
+   "d": 1,
+   "c": "Vacip."
+  },
+  {
+   "s": "Namazda Kur'an okumaya ne denir?",
+   "o": [
+    "Kıraat",
+    "Kıyam",
+    "Rükû",
+    "Tekbir"
+   ],
+   "d": 0,
+   "c": "Kıraat."
+  },
+  {
+   "s": "Namaza \"Allahu Ekber\" diyerek başlamaya ne denir?",
+   "o": [
+    "İftitah tekbiri",
+    "Selam",
+    "Kamet",
+    "Tesbih"
+   ],
+   "d": 0,
+   "c": "İftitah."
+  },
+  {
+   "s": "Hangisi namazın kazandırdıklarından biri değildir?",
+   "o": [
+    "Temizlik",
+    "Düzen",
+    "Tembellik",
+    "Kardeşlik"
+   ],
+   "d": 2,
+   "c": "Tembellik."
+  },
+  {
+   "s": "Cuma namazı cemaatle kılınır.",
+   "dy": true,
+   "c": "Cemaat."
+  },
+  {
+   "s": "Necasetten taharet, beden, elbise ve namaz yerinin temiz olmasıdır.",
+   "dy": true,
+   "c": "Temizlik."
+  },
+  {
+   "s": "Namazda ayakta durmaya ne denir?",
+   "d": [
+    "kıyam",
+    "kiyam"
+   ],
+   "c": "Kıyam."
+  },
+  {
+   "s": "Beş vakit namazın farz rekâtları toplamı kaçtır?",
+   "d": [
+    "17"
+   ],
+   "c": "17.",
+   "num": true
+  }
+ ]
+}

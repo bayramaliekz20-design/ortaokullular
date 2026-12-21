@@ -1,0 +1,307 @@
+{
+ "no": 1,
+ "ad": "Melek ve Ahiret İnancı",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.7.1.1",
+  "DKAB.7.1.2",
+  "DKAB.7.1.3",
+  "DKAB.7.1.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Görünen ve görünmeyen varlıklar; melekler",
+   "ciktilar": [
+    "DKAB.7.1.1 Görünen ve görünmeyen varlıkları ayırt eder",
+    "DKAB.7.1.2 Meleklerin özelliklerini ve görevlerini açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Görünen ve görünmeyen varlıklar",
+     "h": "<p>Evrende duyularımızla algılayabildiğimiz varlıklar (insan, hayvan, bitki) yanında algılayamadığımız varlıklar da vardır. Duyularla algılanamayan âleme <b>gayb</b> denir. Melekler, cinler ve şeytan bu varlıklardandır.</p><table class='t'><tr><th>Varlık</th><th>Özelliği</th></tr><tr><td>Melek</td><td>Nurdan yaratılmış; Allah'a isyan etmez</td></tr><tr><td>Cin</td><td>Ateşten yaratılmış; iradesi vardır, sorumludur</td></tr><tr><td>Şeytan</td><td>İnsanı kötülüğe çağıran, Allah'ın rahmetinden kovulmuş varlık</td></tr></table>"
+    },
+    {
+     "b": "Melekler ve görevleri",
+     "h": "<p>Meleklere iman, imanın şartlarındandır. Melekler yemez, içmez, uyumaz; erkeklik-dişilik özellikleri yoktur.</p><table class='t'><tr><th>Melek</th><th>Görevi</th></tr><tr><td>Cebrail</td><td>Vahiy getirmek</td></tr><tr><td>Mikail</td><td>Tabiat olaylarını yönetmek</td></tr><tr><td>İsrafil</td><td>Sûr'a üflemek (kıyameti başlatmak)</td></tr><tr><td>Azrail</td><td>Ölüm meleği; canları almak</td></tr><tr><td>Kirâmen Kâtibîn</td><td>İnsanların iyi ve kötü amellerini yazmak</td></tr><tr><td>Münker ve Nekir</td><td>Kabirde sorgulamak</td></tr><tr><td>Hafaza melekleri</td><td>İnsanları korumak</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kıyameti başlatmak için Sûr'a üfleyecek melek kimdir?",
+     "adim": [
+      "Sûr'a üfleme görevi",
+      "İsrafil"
+     ],
+     "cevap": "İsrafil"
+    },
+    {
+     "s": "Meleklerin insanlardan farkı nedir? İki özellik yazınız.",
+     "adim": [
+      "Nurdan yaratılmışlar",
+      "Yeme, içme, uyuma ihtiyaçları yok; Allah'a isyan etmezler"
+     ],
+     "cevap": "Nurdan yaratılmışlardır ve Allah'a isyan etmezler; yemez, içmez, uyumazlar."
+    }
+   ],
+   "test": [
+    {
+     "s": "Vahiy getiren melek hangisidir?",
+     "o": [
+      "Mikail",
+      "Cebrail",
+      "Azrail",
+      "İsrafil"
+     ],
+     "d": 1,
+     "c": "Cebrail."
+    },
+    {
+     "s": "İnsanların amellerini yazan meleklere ne denir?",
+     "o": [
+      "Kirâmen Kâtibîn",
+      "Münker-Nekir",
+      "Hafaza",
+      "Mikail"
+     ],
+     "d": 0,
+     "c": "Kirâmen Kâtibîn."
+    },
+    {
+     "s": "Cinler neyden yaratılmıştır?",
+     "o": [
+      "Nur",
+      "Ateş",
+      "Toprak",
+      "Su"
+     ],
+     "d": 1,
+     "c": "Ateş."
+    },
+    {
+     "s": "Melekler Allah'a isyan etmez.",
+     "dy": true,
+     "c": "Melek."
+    },
+    {
+     "s": "Tabiat olaylarını yöneten melek Azrail'dir.",
+     "dy": false,
+     "c": "Mikail'dir."
+    },
+    {
+     "s": "Duyularla algılanamayan âleme ne denir?",
+     "d": [
+      "gayb",
+      "gaib",
+      "gayp"
+     ],
+     "c": "Gayb."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ahiret inancı",
+   "ciktilar": [
+    "DKAB.7.1.3 Ahiret hayatının aşamalarını açıklar",
+    "DKAB.7.1.4 Ahiret inancının insan davranışlarına etkisini yorumlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Ahiret hayatının aşamaları",
+     "h": "<table class='t'><tr><th>Aşama</th><th>Açıklama</th></tr><tr><td>Ölüm</td><td>Dünya hayatının sona ermesi</td></tr><tr><td>Kabir (berzah)</td><td>Ölüm ile yeniden diriliş arasındaki hayat</td></tr><tr><td>Kıyamet</td><td>Evrenin düzeninin bozulup dünya hayatının sona ermesi</td></tr><tr><td>Ba's (yeniden diriliş)</td><td>Bütün insanların yeniden diriltilmesi</td></tr><tr><td>Haşir</td><td>İnsanların hesap için toplanması</td></tr><tr><td>Mizan</td><td>Amellerin tartılması</td></tr><tr><td>Hesap</td><td>Dünyada yapılanların sorgulanması</td></tr><tr><td>Sırat</td><td>Cehennem üzerinde kurulu köprü</td></tr><tr><td>Cennet / Cehennem</td><td>Ebedî mutluluk / ceza yurdu</td></tr></table>"
+    },
+    {
+     "b": "Ahiret inancı ve davranışlarımız",
+     "h": "<p>Ahirete inanan kişi yaptıklarından hesap vereceğini bilir; bu yüzden <b>sorumluluk bilinci</b> gelişir, haksızlıktan kaçınır, iyilik yapmaya yönelir. Ahiret inancı, dünyada cezasız kalan haksızlıkların karşılık bulacağı güvencesini verir ve insana <b>umut</b> aşılar.</p><p class='not'>\"Kim zerre ağırlığınca bir hayır işlerse onu görür. Kim de zerre ağırlığınca bir kötülük işlerse onu görür.\" (Zilzâl suresi, 7-8)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ahiret aşamalarını sıralayınız: Mizan – Kabir – Ba's – Kıyamet",
+     "adim": [
+      "Ölümden sonra kabir",
+      "Sonra kıyamet ve yeniden diriliş (ba's)",
+      "Sonra amellerin tartılması (mizan)"
+     ],
+     "cevap": "Kabir – Kıyamet – Ba's – Mizan"
+    },
+    {
+     "s": "Zilzâl suresi 7-8. ayetlere göre küçük bir iyiliğin karşılığı var mıdır?",
+     "adim": [
+      "\"Zerre ağırlığınca hayır işleyen onu görür\"",
+      "Her iyiliğin karşılığı vardır"
+     ],
+     "cevap": "Evet; zerre kadar iyiliğin bile karşılığı görülecektir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Amellerin tartılmasına ne denir?",
+     "o": [
+      "Mizan",
+      "Sırat",
+      "Haşir",
+      "Berzah"
+     ],
+     "d": 0,
+     "c": "Mizan."
+    },
+    {
+     "s": "İnsanların hesap için bir araya toplanmasına ne denir?",
+     "o": [
+      "Haşir",
+      "Ba's",
+      "Kıyamet",
+      "Kabir"
+     ],
+     "d": 0,
+     "c": "Haşir."
+    },
+    {
+     "s": "Cehennem üzerine kurulmuş köprüye ne denir?",
+     "o": [
+      "Mizan",
+      "Sırat",
+      "Sûr",
+      "Berzah"
+     ],
+     "d": 1,
+     "c": "Sırat."
+    },
+    {
+     "s": "Ahiret inancı insanda sorumluluk bilinci geliştirir.",
+     "dy": true,
+     "c": "Sorumluluk."
+    },
+    {
+     "s": "Kabir hayatına \"haşir\" denir.",
+     "dy": false,
+     "c": "Berzah denir."
+    },
+    {
+     "s": "Ölümden sonra bütün insanların yeniden diriltilmesine ne denir?",
+     "d": [
+      "ba's",
+      "bas",
+      "baas",
+      "yeniden diriliş",
+      "diriliş"
+     ],
+     "c": "Ba's."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Kirâmen Kâtibîn\" ile \"mizan\" arasında nasıl bir ilişki kurulabilir?",
+   "adim": [
+    "Kirâmen Kâtibîn amelleri yazar",
+    "Mizanda bu ameller tartılır"
+   ],
+   "cevap": "Kirâmen Kâtibîn'in yazdığı ameller ahirette mizanda tartılır."
+  },
+  {
+   "s": "Kimsenin görmediği bir yerde yere atılmış çöpü toplayan öğrencinin davranışını ahiret inancıyla ilişkilendiriniz.",
+   "adim": [
+    "Her davranış kaydedilir",
+    "Zerre kadar iyiliğin karşılığı vardır"
+   ],
+   "cevap": "Her iyiliğin Allah katında karşılık bulacağına inandığı için görülmese de iyilik yapar."
+  }
+ ],
+ "test": [
+  {
+   "s": "Ölüm meleği hangisidir?",
+   "o": [
+    "Azrail",
+    "Mikail",
+    "Cebrail",
+    "İsrafil"
+   ],
+   "d": 0,
+   "c": "Azrail."
+  },
+  {
+   "s": "Kabirde sorgulama yapan melekler hangileridir?",
+   "o": [
+    "Münker ve Nekir",
+    "Cebrail ve Mikail",
+    "Hafaza",
+    "Kirâmen Kâtibîn"
+   ],
+   "d": 0,
+   "c": "Münker-Nekir."
+  },
+  {
+   "s": "Hangisi ahiret hayatının aşamalarından değildir?",
+   "o": [
+    "Kıyamet",
+    "Mizan",
+    "Hicret",
+    "Haşir"
+   ],
+   "d": 2,
+   "c": "Hicret."
+  },
+  {
+   "s": "İnsanı kötülüğe çağıran varlık hangisidir?",
+   "o": [
+    "Melek",
+    "Şeytan",
+    "Peygamber",
+    "Hafaza"
+   ],
+   "d": 1,
+   "c": "Şeytan."
+  },
+  {
+   "s": "Ölüm ile yeniden diriliş arasındaki hayata ne denir?",
+   "o": [
+    "Berzah",
+    "Mizan",
+    "Sırat",
+    "Cennet"
+   ],
+   "d": 0,
+   "c": "Berzah."
+  },
+  {
+   "s": "Ahiret inancı hangisine yol açmaz?",
+   "o": [
+    "Sorumluluk bilinci",
+    "Umut",
+    "Haksızlığa yönelme",
+    "İyiliğe yönelme"
+   ],
+   "d": 2,
+   "c": "Haksızlıktan uzaklaştırır."
+  },
+  {
+   "s": "Meleklere iman imanın şartlarındandır.",
+   "dy": true,
+   "c": "İman esası."
+  },
+  {
+   "s": "İsrafil vahiy getiren melektir.",
+   "dy": false,
+   "c": "Cebrail getirir."
+  },
+  {
+   "s": "İnsanları koruyan meleklere ne denir?",
+   "d": [
+    "hafaza",
+    "hafaza melekleri"
+   ],
+   "c": "Hafaza."
+  },
+  {
+   "s": "Amellerin tartıldığı ölçüye ne denir?",
+   "d": [
+    "mizan"
+   ],
+   "c": "Mizan."
+  }
+ ]
+}

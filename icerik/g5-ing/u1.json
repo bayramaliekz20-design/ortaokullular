@@ -1,0 +1,304 @@
+{
+ "no": 1,
+ "ad": "School Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.5.1.L1",
+  "ENG.5.1.R3",
+  "ENG.5.1.V1",
+  "ENG.5.1.G1",
+  "ENG.5.1.S1",
+  "ENG.5.1.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "People, places and rules at school",
+   "ciktilar": [
+    "ENG.5.1.V1 Okuldaki kişi, yer ve kurallarla ilgili kelimeleri kullanır",
+    "ENG.5.1.G1 To be, mustn't/can't ve emir cümlelerini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Okuldaki kişiler ve yerler",
+     "h": "<table class='t'><tr><th>İngilizce</th><th>Türkçe</th></tr><tr><td>headmaster / headmistress</td><td>okul müdürü (erkek / kadın)</td></tr><tr><td>secretary</td><td>sekreter</td></tr><tr><td>coach</td><td>antrenör</td></tr><tr><td>library</td><td>kütüphane</td></tr><tr><td>canteen</td><td>kantin</td></tr><tr><td>lab (laboratory)</td><td>laboratuvar</td></tr><tr><td>sports field</td><td>spor sahası</td></tr><tr><td>conference hall</td><td>konferans salonu</td></tr><tr><td>notice board</td><td>duyuru panosu</td></tr><tr><td>gate</td><td>okul kapısı</td></tr></table><p><b>To be (am/is/are):</b> I <b>am</b> a student. She <b>is</b> our coach. They <b>are</b> in the library.</p>"
+    },
+    {
+     "b": "Okul kuralları",
+     "h": "<p>Yasakları <b>mustn't</b> veya <b>can't</b> ile; talimatları <b>emir cümlesi (imperative)</b> ile söyleriz.</p><table class='t'><tr><th>Yapı</th><th>Örnek</th><th>Anlamı</th></tr><tr><td>mustn't + fiil</td><td>You mustn't run in the corridor.</td><td>Koridorda koşmamalısın.</td></tr><tr><td>can't + fiil</td><td>You can't eat in the library.</td><td>Kütüphanede yemek yiyemezsin.</td></tr><tr><td>Emir (olumlu)</td><td>Wear your uniform.</td><td>Üniformanı giy.</td></tr><tr><td>Emir (olumsuz)</td><td>Don't shout!</td><td>Bağırma!</td></tr></table><p class='not'>İpucu: Emir cümlesi özne almaz ve fiilin yalın hâliyle başlar: <i>Be on time. Line up!</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"You ___ shout in the library.\" cümlesindeki boşluğa hangisi gelir? (must / mustn't)",
+     "adim": [
+      "Kütüphanede bağırmak bir yasaktır",
+      "Yasak mustn't ile anlatılır"
+     ],
+     "cevap": "mustn't"
+    },
+    {
+     "s": "\"Where can you eat a sandwich at school?\" sorusunu cevaplayınız.",
+     "adim": [
+      "Okulda yemek yenen yer: canteen",
+      "Cevap cümlesi: You can eat it in the canteen."
+     ],
+     "cevap": "In the canteen."
+    }
+   ],
+   "test": [
+    {
+     "s": "Students play football on the ___.",
+     "o": [
+      "library",
+      "sports field",
+      "notice board",
+      "lab"
+     ],
+     "d": 1,
+     "c": "Futbol spor sahasında oynanır."
+    },
+    {
+     "s": "\"Don't run!\" hangi tür cümledir?",
+     "o": [
+      "Soru",
+      "Olumsuz emir",
+      "Olumlu emir",
+      "Ünlem değil, soru"
+     ],
+     "d": 1,
+     "c": "Don't + fiil = olumsuz emir."
+    },
+    {
+     "s": "We do experiments in the ___.",
+     "o": [
+      "canteen",
+      "gate",
+      "lab",
+      "corridor"
+     ],
+     "d": 2,
+     "c": "Deney laboratuvarda yapılır."
+    },
+    {
+     "s": "\"You mustn't be late.\" cümlesi bir yasağı anlatır.",
+     "dy": true,
+     "c": "mustn't = yasak."
+    },
+    {
+     "s": "\"She are our teacher.\" cümlesi doğrudur.",
+     "dy": false,
+     "c": "She is our teacher."
+    },
+    {
+     "s": "Okul duyurularının asıldığı pano İngilizcede nedir? (iki kelime)",
+     "d": [
+      "notice board",
+      "noticeboard"
+     ],
+     "c": "Notice board."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Clubs, countries and celebrations",
+   "ciktilar": [
+    "ENG.5.1.S1 Okul kulüpleri ve sevdiği etkinlikler hakkında konuşur",
+    "ENG.5.1.R3 Ülkeler ve milli günlerle ilgili kısa metinleri anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Kulüpler ve \"Do you like …ing?\"",
+     "h": "<table class='t'><tr><th>Kulüp</th><th>Etkinlik</th></tr><tr><td>chess club</td><td>playing chess</td></tr><tr><td>drama club</td><td>acting</td></tr><tr><td>science club</td><td>doing experiments</td></tr><tr><td>music club</td><td>playing the guitar</td></tr><tr><td>folk dance club</td><td>dancing</td></tr><tr><td>environment club</td><td>planting trees</td></tr></table><p><b>Do you like + fiil-ing?</b> → <i>Do you like playing chess?</i> — <i>Yes, I do. / No, I don't.</i></p><p>Kişi zamirleri: <b>I, you, he, she, it, we, they</b>. <i>He loves acting. They like dancing.</i></p>"
+    },
+    {
+     "b": "Ülkeler, a/an/the ve milli günler",
+     "h": "<table class='t'><tr><th>Ülke</th><th>Örnek cümle</th></tr><tr><td>Türkiye</td><td>Ankara is the capital of Türkiye.</td></tr><tr><td>France</td><td>The Eiffel Tower is in France.</td></tr><tr><td>Japan</td><td>Tokyo is in Japan.</td></tr><tr><td>the UK</td><td>London is in the UK.</td></tr><tr><td>Azerbaijan</td><td>Baku is in Azerbaijan.</td></tr></table><p><b>a</b>: ünsüzle başlayan sözcük (a club), <b>an</b>: ünlü sesle başlayan sözcük (an art club), <b>the</b>: bilinen, tek olan şey (the Eiffel Tower).</p><p><b>Wh- soruları:</b> <i>Who</i> (kim) – <i>Who is your teacher?</i>; <i>What</i> (ne) – <i>What is your favourite club?</i></p><p>Milli günler: 29 October Republic Day, 23 April National Sovereignty and Children's Day, 19 May Commemoration of Atatürk, Youth and Sports Day.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"___ art club\" boşluğuna a mı an mi gelir?",
+     "adim": [
+      "art sözcüğü ünlü ses (a) ile başlıyor",
+      "Ünlü sesten önce an kullanılır"
+     ],
+     "cevap": "an art club"
+    },
+    {
+     "s": "Ece: \"Do you like playing chess?\" Can: \"No, I don't. I like acting.\" Can hangi kulübe katılmalıdır?",
+     "adim": [
+      "Can satranç oynamayı sevmiyor",
+      "Oyunculuğu (acting) seviyor",
+      "Oyunculuk drama kulübünde yapılır"
+     ],
+     "cevap": "Drama club"
+    }
+   ],
+   "test": [
+    {
+     "s": "Which club is good for a student who likes doing experiments?",
+     "o": [
+      "music club",
+      "science club",
+      "chess club",
+      "ballet club"
+     ],
+     "d": 1,
+     "c": "Deney → science club."
+    },
+    {
+     "s": "___ is your English teacher? — Mrs. Kaya.",
+     "o": [
+      "What",
+      "Who",
+      "Where",
+      "When"
+     ],
+     "d": 1,
+     "c": "Kişi sorulur → Who."
+    },
+    {
+     "s": "Which is correct?",
+     "o": [
+      "a orange",
+      "an club",
+      "an umbrella",
+      "a apple"
+     ],
+     "d": 2,
+     "c": "umbrella ünlüyle başlar → an."
+    },
+    {
+     "s": "23 April is National Sovereignty and Children's Day.",
+     "dy": true,
+     "c": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı."
+    },
+    {
+     "s": "\"Do you like play football?\" doğru bir sorudur.",
+     "dy": false,
+     "c": "Do you like playing football?"
+    },
+    {
+     "s": "\"She\" yerine erkek biri için hangi zamir kullanılır?",
+     "d": [
+      "he"
+     ],
+     "c": "He."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Okul tanıtım metni: \"Hello! I am Elif. This is my school. There is a big library and a sports field. Our coach is Mr. Demir. You mustn't run in the corridors. I am in the drama club because I love acting.\" Elif hangi kulüptedir ve okulda hangi kural vardır?",
+   "adim": [
+    "\"I am in the drama club\" cümlesi kulübü verir",
+    "\"You mustn't run in the corridors\" kuralı verir"
+   ],
+   "cevap": "Drama kulübü; koridorlarda koşmak yasak."
+  },
+  {
+   "s": "Cümleleri tamamlayınız: \"Tokyo is in ___. ___ (o – erkek) likes playing chess.\"",
+   "adim": [
+    "Tokyo Japonya'nın başkentidir",
+    "Erkek için he kullanılır"
+   ],
+   "cevap": "Japan / He"
+  }
+ ],
+ "test": [
+  {
+   "s": "Our ___ trains the school football team.",
+   "o": [
+    "secretary",
+    "coach",
+    "headmaster",
+    "librarian"
+   ],
+   "d": 1,
+   "c": "Takımı antrenör çalıştırır."
+  },
+  {
+   "s": "You ___ use your phone in the exam.",
+   "o": [
+    "mustn't",
+    "must",
+    "can",
+    "are"
+   ],
+   "d": 0,
+   "c": "Sınavda telefon yasak."
+  },
+  {
+   "s": "\"Line up, nice and straight!\" ne demektir?",
+   "o": [
+    "Sıraya düzgünce girin!",
+    "Sessiz olun!",
+    "Oturun!",
+    "Kitaplarınızı açın!"
+   ],
+   "d": 0,
+   "c": "Line up = sıraya girmek."
+  },
+  {
+   "s": "The Eiffel Tower is in ___.",
+   "o": [
+    "Italy",
+    "Spain",
+    "France",
+    "Japan"
+   ],
+   "d": 2,
+   "c": "Paris, Fransa."
+  },
+  {
+   "s": "I ___ a student at Atatürk Middle School.",
+   "o": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "d": 2,
+   "c": "I am."
+  },
+  {
+   "s": "Which one is a rule?",
+   "o": [
+    "I like chess.",
+    "Don't fight!",
+    "Tokyo is in Japan.",
+    "He is a coach."
+   ],
+   "d": 1,
+   "c": "Olumsuz emir kuraldır."
+  },
+  {
+   "s": "\"They\" çoğul kişiler için kullanılır.",
+   "dy": true,
+   "c": "Onlar."
+  },
+  {
+   "s": "\"an\" sözcüğü ünsüz harfle başlayan kelimeden önce gelir.",
+   "dy": false,
+   "c": "Ünlü sesten önce gelir."
+  },
+  {
+   "s": "\"Okul sekreteri\" İngilizcede nasıl söylenir? (school ___)",
+   "d": [
+    "secretary",
+    "school secretary"
+   ],
+   "c": "School secretary."
+  },
+  {
+   "s": "Boşluğu doldurunuz: \"Do you like ___ (dance)?\"",
+   "d": [
+    "dancing"
+   ],
+   "c": "like + -ing → dancing."
+  }
+ ]
+}

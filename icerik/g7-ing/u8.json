@@ -1,0 +1,300 @@
+{
+ "no": 8,
+ "ad": "Public Buildings",
+ "saat": 12,
+ "ciktilar": [
+  "E7.8.L1",
+  "E7.8.SI1",
+  "E7.8.SP1",
+  "E7.8.R1",
+  "E7.8.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Public buildings",
+   "ciktilar": [
+    "E7.8.L1 Kamu binalarının adlarını tanır",
+    "E7.8.R1 Kamu binalarıyla ilgili basit metinleri anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Kamu binaları",
+     "h": "<table class='t'><tr><th>Bina</th><th>Türkçe</th><th>Ne yapılır?</th></tr><tr><td>police station</td><td>karakol</td><td>report a crime</td></tr><tr><td>hospital</td><td>hastane</td><td>see a doctor</td></tr><tr><td>post office</td><td>postane</td><td>send a letter</td></tr><tr><td>bank</td><td>banka</td><td>withdraw money</td></tr><tr><td>town hall</td><td>belediye binası</td><td>pay taxes, ask for services</td></tr><tr><td>fire station</td><td>itfaiye</td><td>call firefighters</td></tr><tr><td>courthouse</td><td>adliye</td><td>go to court</td></tr><tr><td>art gallery / museum</td><td>sanat galerisi / müze</td><td>see works of art</td></tr></table>"
+    },
+    {
+     "b": "Diğer yerler",
+     "h": "<table class='t'><tr><th>Yer</th><th>Türkçe</th></tr><tr><td>bakery</td><td>fırın</td></tr><tr><td>chemist / pharmacy</td><td>eczane</td></tr><tr><td>bookshop</td><td>kitapçı</td></tr><tr><td>shopping mall</td><td>alışveriş merkezi</td></tr><tr><td>amusement park</td><td>lunapark</td></tr><tr><td>dentist</td><td>diş hekimi muayenehanesi</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mektup göndermek için nereye gidersiniz?",
+     "adim": [
+      "Mektup → postane"
+     ],
+     "cevap": "To the post office."
+    },
+    {
+     "s": "Yangın olursa hangi kamu kurumunu ararsınız?",
+     "adim": [
+      "Yangın → itfaiye"
+     ],
+     "cevap": "The fire station (firefighters)."
+    }
+   ],
+   "test": [
+    {
+     "s": "You can buy medicine at the ___.",
+     "o": [
+      "bakery",
+      "pharmacy",
+      "bank",
+      "courthouse"
+     ],
+     "d": 1,
+     "c": "Eczane."
+    },
+    {
+     "s": "You can buy bread at the ___.",
+     "o": [
+      "bakery",
+      "bookshop",
+      "fire station",
+      "town hall"
+     ],
+     "d": 0,
+     "c": "Fırın."
+    },
+    {
+     "s": "Where do you report a burglary?",
+     "o": [
+      "at the police station",
+      "at the bakery",
+      "at the art gallery",
+      "at the mall"
+     ],
+     "d": 0,
+     "c": "Karakol."
+    },
+    {
+     "s": "\"Town hall\" belediye binası demektir.",
+     "dy": true,
+     "c": "Town hall."
+    },
+    {
+     "s": "You send letters at the hospital.",
+     "dy": false,
+     "c": "Postane."
+    },
+    {
+     "s": "\"Postane\" İngilizcede nedir?",
+     "d": [
+      "post office",
+      "the post office",
+      "a post office"
+     ],
+     "c": "Post office."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Giving reasons with to + verb",
+   "ciktilar": [
+    "E7.8.SI1 Sebep belirterek açıklama yapar",
+    "E7.8.L2 Sebep içeren açıklamaları anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Amaç bildiren to",
+     "h": "<p>Bir yere <b>neden</b> gittiğimizi <b>to + yalın fiil</b> ile anlatırız.</p><table class='t'><tr><th>Örnek</th><th>Anlamı</th></tr><tr><td>I usually visit the hospital to see my doctor.</td><td>Doktorumu görmek için</td></tr><tr><td>She went to the cinema to watch a documentary.</td><td>Belgesel izlemek için</td></tr><tr><td>You may go to the police station to report the burglary.</td><td>Hırsızlığı bildirmek için</td></tr><tr><td>They went to the bookshop to buy a magazine.</td><td>Dergi almak için</td></tr></table>"
+    },
+    {
+     "b": "Should / can / may ile",
+     "h": "<p><i>You <b>should</b> play in the new park <b>to make</b> friends. You <b>can</b> go to the shopping mall <b>to buy</b> anything.</i></p><p>Soru: <i>Why did you go to the bank? — <b>To</b> withdraw money.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Why did you go to the bakery?\" sorusunu cevaplayınız.",
+     "adim": [
+      "Amaç: to + fiil",
+      "buy bread"
+     ],
+     "cevap": "To buy bread."
+    },
+    {
+     "s": "\"She went to the post office. She wanted to send a parcel.\" İki cümleyi to ile birleştiriniz.",
+     "adim": [
+      "Amaç cümlesi to + send"
+     ],
+     "cevap": "She went to the post office to send a parcel."
+    }
+   ],
+   "test": [
+    {
+     "s": "I went to the library ___ some books.",
+     "o": [
+      "borrow",
+      "to borrow",
+      "borrowing",
+      "borrowed"
+     ],
+     "d": 1,
+     "c": "to + fiil."
+    },
+    {
+     "s": "Why do people go to the town hall?",
+     "o": [
+      "To pay taxes.",
+      "To swim.",
+      "To buy bread.",
+      "To see a film."
+     ],
+     "d": 0,
+     "c": "Vergi."
+    },
+    {
+     "s": "He went to the dentist ___ his teeth checked.",
+     "o": [
+      "to get",
+      "for get",
+      "getting",
+      "got"
+     ],
+     "d": 0,
+     "c": "to get."
+    },
+    {
+     "s": "\"to see my doctor\" ifadesi amaç bildirir.",
+     "dy": true,
+     "c": "Amaç."
+    },
+    {
+     "s": "\"I went there for buy a book.\" doğrudur.",
+     "dy": false,
+     "c": "to buy."
+    },
+    {
+     "s": "\"Why did you go to the bank?\" — \"To ___ money.\" (para çekmek)",
+     "d": [
+      "withdraw",
+      "get"
+     ],
+     "c": "Withdraw."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Yesterday was busy. First, I went to the bank to withdraw money. Then, I visited the post office to send a letter to my grandma. Finally, I went to the bookshop to buy a sports magazine.\" Postaneye neden gitti?",
+   "adim": [
+    "\"to send a letter to my grandma\""
+   ],
+   "cevap": "Büyükannesine mektup göndermek için."
+  },
+  {
+   "s": "Hasta olduğunuzda nereye gitmelisiniz? should ve to kullanınız.",
+   "adim": [
+    "should go to the hospital",
+    "to see a doctor"
+   ],
+   "cevap": "You should go to the hospital to see a doctor."
+  }
+ ],
+ "test": [
+  {
+   "s": "Firefighters work at the ___.",
+   "o": [
+    "fire station",
+    "courthouse",
+    "bakery",
+    "bank"
+   ],
+   "d": 0,
+   "c": "İtfaiye."
+  },
+  {
+   "s": "We went to the amusement park ___ fun.",
+   "o": [
+    "to have",
+    "having",
+    "have",
+    "for having to"
+   ],
+   "d": 0,
+   "c": "to have fun."
+  },
+  {
+   "s": "You can see paintings at the ___.",
+   "o": [
+    "art gallery",
+    "pharmacy",
+    "post office",
+    "police station"
+   ],
+   "d": 0,
+   "c": "Galeri."
+  },
+  {
+   "s": "\"Why did she go to the chemist?\" — \"___\"",
+   "o": [
+    "To buy some medicine.",
+    "Because of the post.",
+    "At 5 o'clock.",
+    "By bus."
+   ],
+   "d": 0,
+   "c": "Amaç."
+  },
+  {
+   "s": "Judges work in a ___.",
+   "o": [
+    "courthouse",
+    "bakery",
+    "fire station",
+    "mall"
+   ],
+   "d": 0,
+   "c": "Adliye."
+  },
+  {
+   "s": "You ___ go to the new park to make friends.",
+   "o": [
+    "should",
+    "shouldn't",
+    "did",
+    "are"
+   ],
+   "d": 0,
+   "c": "Öneri."
+  },
+  {
+   "s": "\"Shopping mall\" alışveriş merkezi demektir.",
+   "dy": true,
+   "c": "Mall."
+  },
+  {
+   "s": "\"Bakery\" eczane demektir.",
+   "dy": false,
+   "c": "Fırın."
+  },
+  {
+   "s": "\"Karakol\" İngilizcede: police ___",
+   "d": [
+    "station",
+    "police station"
+   ],
+   "c": "Station."
+  },
+  {
+   "s": "\"I went to the cinema ___ watch a film.\"",
+   "d": [
+    "to"
+   ],
+   "c": "To."
+  }
+ ]
+}

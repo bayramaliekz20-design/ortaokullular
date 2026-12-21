@@ -1,0 +1,301 @@
+{
+ "no": 7,
+ "ad": "Life in Nature",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.5.7.L3",
+  "ENG.5.7.R3",
+  "ENG.5.7.V1",
+  "ENG.5.7.G1",
+  "ENG.5.7.S2",
+  "ENG.5.7.W2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Wild animals and abilities",
+   "ciktilar": [
+    "ENG.5.7.V1 Vahşi hayvanları, vücut bölümlerini ve yaşam alanlarını adlandırır",
+    "ENG.5.7.G1 Can ile yetenek, must ile zorunluluk bildirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Hayvanlar ve yaşam alanları",
+     "h": "<table class='t'><tr><th>Hayvan</th><th>Yaşam alanı (habitat)</th></tr><tr><td>lion, zebra, giraffe</td><td>savanna</td></tr><tr><td>monkey, gorilla, snake</td><td>jungle</td></tr><tr><td>bear, wolf</td><td>forest</td></tr><tr><td>whale, shark, seal</td><td>ocean</td></tr><tr><td>penguin</td><td>coast / ice</td></tr><tr><td>eagle, parrot</td><td>sky, trees</td></tr></table><p>Hayvan grupları: <i>mammal (memeli), bird (kuş), reptile (sürüngen), insect (böcek)</i>. Vücut: <i>tail (kuyruk), wing (kanat), paw (pati), tusk (fildişi/azı dişi)</i>.</p>"
+    },
+    {
+     "b": "Can / Can't ve Must",
+     "h": "<p><b>Can</b> yetenek bildirir: <i>Eagles <b>can</b> fly. Penguins <b>can't</b> fly but they <b>can</b> swim.</i> <b>Can</b> + yalın fiil; özneye göre değişmez.</p><p><b>Must</b> dış zorunluluk bildirir: <i>Birds <b>must</b> travel long distances to find warmer places.</i></p><p><b>Where</b> ile yer sorulur: <i>Where can you find lions? — In the savanna.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Can a snake climb trees?\" sorusuna cevap veriniz.",
+     "adim": [
+      "Yılanlar ağaca tırmanabilir",
+      "Kısa cevap: Yes, it can."
+     ],
+     "cevap": "Yes, it can."
+    },
+    {
+     "s": "\"Penguin\" hangi hayvan grubundadır?",
+     "adim": [
+      "Penguenin tüyleri ve kanatları var, yumurtlar",
+      "Uçamasa da kuştur"
+     ],
+     "cevap": "bird"
+    }
+   ],
+   "test": [
+    {
+     "s": "Where do whales live?",
+     "o": [
+      "in the jungle",
+      "in the ocean",
+      "in the desert",
+      "on a farm"
+     ],
+     "d": 1,
+     "c": "Okyanus."
+    },
+    {
+     "s": "Monkeys ___ climb trees.",
+     "o": [
+      "can",
+      "can't",
+      "must not",
+      "are"
+     ],
+     "d": 0,
+     "c": "Maymunlar tırmanır."
+    },
+    {
+     "s": "Which animal has got wings?",
+     "o": [
+      "zebra",
+      "eagle",
+      "bear",
+      "shark"
+     ],
+     "d": 1,
+     "c": "Kartal."
+    },
+    {
+     "s": "A crocodile is a reptile.",
+     "dy": true,
+     "c": "Timsah sürüngendir."
+    },
+    {
+     "s": "\"Giraffes can fly.\" doğru bir cümledir.",
+     "dy": false,
+     "c": "Zürafa uçamaz."
+    },
+    {
+     "s": "\"Kuyruk\" İngilizcede nedir?",
+     "d": [
+      "tail",
+      "a tail"
+     ],
+     "c": "Tail."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Comparing animals",
+   "ciktilar": [
+    "ENG.5.7.S2 Hayvanları karşılaştırır",
+    "ENG.5.7.G1 Sıfatların üstünlük derecesini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Comparative ve superlative",
+     "h": "<table class='t'><tr><th>Sıfat</th><th>Comparative</th><th>Superlative</th></tr><tr><td>fast</td><td>faster than</td><td>the fastest</td></tr><tr><td>big</td><td>bigger than</td><td>the biggest</td></tr><tr><td>heavy</td><td>heavier than</td><td>the heaviest</td></tr><tr><td>dangerous</td><td>more dangerous than</td><td>the most dangerous</td></tr><tr><td>good</td><td>better than</td><td>the best</td></tr></table><p><i>A tiger is <b>bigger than</b> a monkey. The blue whale is <b>the biggest</b> animal in the world.</i></p>"
+    },
+    {
+     "b": "Hayvanları anlatmak",
+     "h": "<p>Sıfatlar: <i>huge/enormous (devasa), furry (tüylü), scary (korkutucu), strong (güçlü), quick/fast (hızlı), slow (yavaş)</i>.</p><p>Fiiller: <i>hunt (avlanmak), attack (saldırmak), survive (hayatta kalmak), swing (sallanmak)</i>.</p><p><i>Cheetahs are <b>the fastest</b> land animals. They hunt in the savanna.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"An elephant is ___ (heavy) than a lion.\" boşluğunu doldurunuz.",
+     "adim": [
+      "heavy -y ile biter",
+      "y → i + er: heavier"
+     ],
+     "cevap": "heavier"
+    },
+    {
+     "s": "Kaplumbağa, tavşan ve çita için en hızlıyı yazınız.",
+     "adim": [
+      "Çita karada en hızlı hayvandır",
+      "fast → the fastest"
+     ],
+     "cevap": "The cheetah is the fastest."
+    }
+   ],
+   "test": [
+    {
+     "s": "The blue whale is ___ animal in the world.",
+     "o": [
+      "bigger",
+      "the biggest",
+      "big",
+      "more big"
+     ],
+     "d": 1,
+     "c": "Superlative."
+    },
+    {
+     "s": "A snail is ___ than a rabbit.",
+     "o": [
+      "slower",
+      "slowest",
+      "more slow",
+      "the slowest"
+     ],
+     "d": 0,
+     "c": "slow → slower."
+    },
+    {
+     "s": "Sharks are ___ than seals.",
+     "o": [
+      "dangerouser",
+      "more dangerous",
+      "most dangerous",
+      "the dangerous"
+     ],
+     "d": 1,
+     "c": "Uzun sıfat."
+    },
+    {
+     "s": "\"good\" kelimesinin superlative hali \"the best\"tir.",
+     "dy": true,
+     "c": "good – better – the best."
+    },
+    {
+     "s": "\"furry\" tüylü demektir.",
+     "dy": true,
+     "c": "Furry."
+    },
+    {
+     "s": "Boşluğu doldurunuz: \"The lion is the ___ (strong) animal in the forest.\"",
+     "d": [
+      "strongest"
+     ],
+     "c": "Strongest."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Gorillas live in the jungle. They are very strong. They can't swim but they can climb. Gorillas are bigger than monkeys.\" Goriller ne yapamaz?",
+   "adim": [
+    "They can't swim"
+   ],
+   "cevap": "They can't swim."
+  },
+  {
+   "s": "\"Birds ___ travel to warm places in winter.\" (zorunluluk)",
+   "adim": [
+    "Dış zorunluluk → must"
+   ],
+   "cevap": "must"
+  }
+ ],
+ "test": [
+  {
+   "s": "Where can you find lions?",
+   "o": [
+    "in the ocean",
+    "in the savanna",
+    "in the sky",
+    "in the river"
+   ],
+   "d": 1,
+   "c": "Savan."
+  },
+  {
+   "s": "Penguins can't ___.",
+   "o": [
+    "swim",
+    "fly",
+    "walk",
+    "eat fish"
+   ],
+   "d": 1,
+   "c": "Uçamaz."
+  },
+  {
+   "s": "Which is the biggest?",
+   "o": [
+    "a mouse",
+    "a cat",
+    "an elephant",
+    "a dog"
+   ],
+   "d": 2,
+   "c": "Fil."
+  },
+  {
+   "s": "A parrot is a ___.",
+   "o": [
+    "mammal",
+    "reptile",
+    "bird",
+    "insect"
+   ],
+   "d": 2,
+   "c": "Papağan kuş."
+  },
+  {
+   "s": "Eagles ___ see very well.",
+   "o": [
+    "can",
+    "can't",
+    "are",
+    "do"
+   ],
+   "d": 0,
+   "c": "Keskin göz."
+  },
+  {
+   "s": "The cheetah is ___ than the zebra.",
+   "o": [
+    "fast",
+    "faster",
+    "fastest",
+    "more fast"
+   ],
+   "d": 1,
+   "c": "faster."
+  },
+  {
+   "s": "\"Hunt\" avlanmak demektir.",
+   "dy": true,
+   "c": "Hunt."
+  },
+  {
+   "s": "Bears live in the ocean.",
+   "dy": false,
+   "c": "Ormanda yaşar."
+  },
+  {
+   "s": "\"Orman\" İngilizcede nedir?",
+   "d": [
+    "forest",
+    "a forest"
+   ],
+   "c": "Forest."
+  },
+  {
+   "s": "\"dangerous\" sıfatının superlative hali: the most ___",
+   "d": [
+    "dangerous"
+   ],
+   "c": "the most dangerous."
+  }
+ ]
+}

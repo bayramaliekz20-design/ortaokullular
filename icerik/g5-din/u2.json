@@ -1,0 +1,302 @@
+{
+ "no": 2,
+ "ad": "Ramazan ve Oruç",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.5.2.1",
+  "DKAB.5.2.2",
+  "DKAB.5.2.3",
+  "DKAB.5.2.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Oruç ibadeti",
+   "ciktilar": [
+    "DKAB.5.2.1 Orucun anlamını, farz oluşunu ve hikmetlerini açıklar",
+    "DKAB.5.2.2 Orucu bozan ve bozmayan durumları ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Oruç nedir?",
+     "h": "<p><b>Oruç</b>; imsak vaktinden iftar vaktine kadar yemeden, içmeden ve orucu bozan şeylerden uzak durmaktır. Ramazan orucu, İslam'ın beş şartından biridir ve <b>farz</b>dır.</p><table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Sahur</td><td>İmsaktan önce yenen yemek</td></tr><tr><td>İmsak</td><td>Orucun başladığı vakit (tan yeri ağarması)</td></tr><tr><td>İftar</td><td>Güneş batınca orucun açılması</td></tr><tr><td>Fidye</td><td>Oruç tutamayacak durumdaki yaşlı/hastanın bir yoksulu doyurması</td></tr><tr><td>Kaza</td><td>Tutulamayan orucun sonra tutulması</td></tr></table>"
+    },
+    {
+     "b": "Orucun hikmetleri",
+     "h": "<p>Oruç; <b>sabrı ve iradeyi</b> güçlendirir, açların hâlini anlamayı sağlar, <b>yardımlaşmayı</b> artırır, nimetlerin değerini hatırlatır ve sağlığa katkı sunar.</p><p class='not'>Hasta, yolcu, hamile kişiler oruç tutmayabilir; tutamadıkları günleri daha sonra <b>kaza</b> ederler. Unutarak yiyip içmek orucu bozmaz.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Oruçlu biri unutarak su içerse orucu bozulur mu?",
+     "adim": [
+      "Unutarak yiyip içmek orucu bozmaz",
+      "Hatırlayınca hemen bırakır ve oruca devam eder"
+     ],
+     "cevap": "Hayır, bozulmaz; hatırlayınca bırakıp oruca devam eder."
+    },
+    {
+     "s": "Hastalığı nedeniyle Ramazan'da 3 gün oruç tutamayan biri ne yapmalıdır?",
+     "adim": [
+      "Hasta oruç tutmayabilir",
+      "İyileşince 3 günü kaza eder"
+     ],
+     "cevap": "İyileşince 3 günü kaza etmelidir."
+    }
+   ],
+   "test": [
+    {
+     "s": "İmsaktan önce yenen yemeğe ne denir?",
+     "o": [
+      "İftar",
+      "Sahur",
+      "Fidye",
+      "Kaza"
+     ],
+     "d": 1,
+     "c": "Sahur."
+    },
+    {
+     "s": "Orucun açıldığı vakte ne ad verilir?",
+     "o": [
+      "İmsak",
+      "İftar",
+      "Teravih",
+      "Kadir"
+     ],
+     "d": 1,
+     "c": "İftar."
+    },
+    {
+     "s": "Hangisi orucun hikmetlerinden biri değildir?",
+     "o": [
+      "Sabrı artırmak",
+      "Açların hâlini anlamak",
+      "İsrafı artırmak",
+      "İradeyi güçlendirmek"
+     ],
+     "d": 2,
+     "c": "Oruç israfı azaltır."
+    },
+    {
+     "s": "Ramazan orucu farzdır.",
+     "dy": true,
+     "c": "Farz."
+    },
+    {
+     "s": "Unutarak yemek yemek orucu bozar.",
+     "dy": false,
+     "c": "Bozmaz."
+    },
+    {
+     "s": "Tutulamayan orucun sonradan tutulmasına ne denir?",
+     "d": [
+      "kaza"
+     ],
+     "c": "Kaza."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ramazan ayı ve bayram",
+   "ciktilar": [
+    "DKAB.5.2.3 Ramazan ayının önemini ve Kadir Gecesi'ni açıklar",
+    "DKAB.5.2.4 Fıtır sadakası ve Ramazan Bayramı'nın anlamını kavrar"
+   ],
+   "anlatim": [
+    {
+     "b": "Ramazan ayı",
+     "h": "<p>Ramazan, <b>Kur'an-ı Kerim'in indirilmeye başlandığı</b> aydır. Bu ayda <b>teravih namazı</b> kılınır, <b>mukabele</b> okunur (Kur'an'ın baştan sona okunup takip edilmesi).</p><p><b>Kadir Gecesi</b>: Kur'an'ın indirilmeye başlandığı gecedir. Kadir suresinde \"bin aydan daha hayırlı\" olduğu bildirilir.</p>"
+    },
+    {
+     "b": "Fıtır sadakası ve bayram",
+     "h": "<table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Fıtır sadakası (fitre)</td><td>Ramazan Bayramı namazından önce ihtiyaç sahiplerine verilen sadaka</td></tr><tr><td>Ramazan Bayramı</td><td>Oruç ibadetinin tamamlanmasının sevinciyle kutlanan bayram; 3 gün sürer</td></tr><tr><td>Bayramlaşma</td><td>Büyükleri ziyaret, küslerin barışması, çocukların sevindirilmesi</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kadir Gecesi neden önemlidir?",
+     "adim": [
+      "Kur'an bu gecede indirilmeye başlanmıştır",
+      "Kadir suresine göre bin aydan hayırlıdır"
+     ],
+     "cevap": "Kur'an'ın indirilmeye başlandığı ve bin aydan hayırlı olan gece olduğu için."
+    },
+    {
+     "s": "Fitre ne zaman verilmelidir?",
+     "adim": [
+      "Ramazan içinde",
+      "En geç bayram namazından önce"
+     ],
+     "cevap": "Ramazan Bayramı namazından önce."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kur'an'ın indirilmeye başlandığı gece hangisidir?",
+     "o": [
+      "Kandil",
+      "Kadir Gecesi",
+      "Arefe",
+      "Miraç"
+     ],
+     "d": 1,
+     "c": "Kadir."
+    },
+    {
+     "s": "Ramazan'da yatsıdan sonra kılınan namaz hangisidir?",
+     "o": [
+      "Teravih",
+      "Bayram",
+      "Cuma",
+      "Cenaze"
+     ],
+     "d": 0,
+     "c": "Teravih."
+    },
+    {
+     "s": "Kur'an'ın baştan sona okunup dinleyenlerce takip edilmesine ne denir?",
+     "o": [
+      "Mukabele",
+      "Hatim duası",
+      "Ezan",
+      "Kamet"
+     ],
+     "d": 0,
+     "c": "Mukabele."
+    },
+    {
+     "s": "Ramazan Bayramı'nda küslerin barışması tavsiye edilir.",
+     "dy": true,
+     "c": "Bayramlaşma."
+    },
+    {
+     "s": "Fıtır sadakası bayram namazından sonra verilmelidir.",
+     "dy": false,
+     "c": "Önce verilir."
+    },
+    {
+     "s": "Ramazan Bayramı'ndan önce verilen sadakanın kısa adı nedir?",
+     "d": [
+      "fitre",
+      "fıtır sadakası",
+      "fitır sadakası"
+     ],
+     "c": "Fitre."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Elif, Ramazan'da komşusundaki yaşlı teyzeye iftarlık götürüyor ve bayramda büyüklerinin elini öpüyor. Bu davranışlar Ramazan'ın hangi yönlerini gösterir?",
+   "adim": [
+    "İftarlık götürmek: yardımlaşma ve paylaşma",
+    "El öpmek: bayramlaşma, büyüklere saygı"
+   ],
+   "cevap": "Yardımlaşma-paylaşma ve bayramlaşma (saygı, sevgi)."
+  },
+  {
+   "s": "İmsak 04.30, iftar 19.45 ise oruç süresi ne kadardır?",
+   "adim": [
+    "19.45 − 04.30",
+    "15 saat 15 dakika"
+   ],
+   "cevap": "15 saat 15 dakika"
+  }
+ ],
+ "test": [
+  {
+   "s": "Orucun başladığı vakit hangisidir?",
+   "o": [
+    "İmsak",
+    "İftar",
+    "Öğle",
+    "Akşam"
+   ],
+   "d": 0,
+   "c": "İmsak."
+  },
+  {
+   "s": "Hangisi orucu bozar?",
+   "o": [
+    "Unutarak su içmek",
+    "Bilerek yemek yemek",
+    "Diş fırçalarken su yutmadan ağzı çalkalamak",
+    "Kitap okumak"
+   ],
+   "d": 1,
+   "c": "Bilerek yemek."
+  },
+  {
+   "s": "Ramazan Bayramı kaç gündür?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "d": 2,
+   "c": "3 gün."
+  },
+  {
+   "s": "Kadir suresine göre Kadir Gecesi kaç aydan hayırlıdır?",
+   "o": [
+    "Yüz",
+    "Bin",
+    "On",
+    "Elli"
+   ],
+   "d": 1,
+   "c": "Bin ay."
+  },
+  {
+   "s": "Oruç tutamayacak kadar yaşlı biri ne yapar?",
+   "o": [
+    "Fidye verir",
+    "Hiçbir şey yapmaz",
+    "Kurban keser",
+    "Hacca gider"
+   ],
+   "d": 0,
+   "c": "Fidye."
+  },
+  {
+   "s": "Oruç hangi duygu ve özelliği özellikle geliştirir?",
+   "o": [
+    "Sabır",
+    "Kıskançlık",
+    "Bencillik",
+    "Öfke"
+   ],
+   "d": 0,
+   "c": "Sabır."
+  },
+  {
+   "s": "Ramazan ayı Kur'an'ın indirilmeye başlandığı aydır.",
+   "dy": true,
+   "c": "Ramazan."
+  },
+  {
+   "s": "Yolcular Ramazan'da oruç tutmazsa kaza etmez.",
+   "dy": false,
+   "c": "Kaza eder."
+  },
+  {
+   "s": "Oruç İslam'ın kaç şartından biridir? (rakamla)",
+   "d": [
+    "5",
+    "beş"
+   ],
+   "c": "5."
+  },
+  {
+   "s": "Güneş batınca orucun açılmasına ne denir?",
+   "d": [
+    "iftar"
+   ],
+   "c": "İftar."
+  }
+ ]
+}

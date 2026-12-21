@@ -38,7 +38,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const fmt = h => String(h ?? '').replace(/\{\{([^{}\/]+)\/([^{}]+)\}\}/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
 const LET = ['A', 'B', 'C', 'D', 'E'];
 const trLower = s => s.replace(/I/g, 'ı').replace(/İ/g, 'i').toLowerCase();
-const normAns = s => trLower(String(s)).replace(/−/g, '-').replace(/\s+/g, '').replace(/,/g, '.').replace(/[°'"]/g, '').replace(/\.$/, '');
+const normAns = s => trLower(String(s)).replace(/−/g, '-').replace(/\s+/g, '').replace(/,/g, '.').replace(/[°'"’‘`]/g, '').replace(/ı/g, 'i').replace(/\.$/, '');
 
 async function load(file) {
   if (cache[file]) return cache[file];

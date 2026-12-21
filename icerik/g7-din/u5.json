@@ -1,0 +1,306 @@
+{
+ "no": 5,
+ "ad": "İslam Düşüncesinde Yorumlar",
+ "saat": 15,
+ "ciktilar": [
+  "DKAB.7.5.1",
+  "DKAB.7.5.2",
+  "DKAB.7.5.3",
+  "DKAB.7.5.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Din anlayışındaki farklılıklar ve sebepleri",
+   "ciktilar": [
+    "DKAB.7.5.1 İslam düşüncesinde yorum farklılıklarının sebeplerini açıklar",
+    "DKAB.7.5.2 Yorum farklılıklarını bir zenginlik olarak değerlendirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Din ve din anlayışı",
+     "h": "<p><b>Din</b>, Allah'ın gönderdiği ilahi kurallardır; değişmez. <b>Din anlayışı</b> ise insanların dini anlama ve yorumlama biçimidir; farklılık gösterebilir.</p><table class='t'><tr><th>Farklılığın sebebi</th><th>Açıklama</th></tr><tr><td>Kur'an ayetlerinin farklı anlaşılması</td><td>Bazı kelimelerin birden çok anlamı olması</td></tr><tr><td>Hadislere ulaşma farklılığı</td><td>Bazı âlimlere ulaşan hadislerin diğerlerine ulaşmaması</td></tr><tr><td>Bölge ve kültür farkı</td><td>Farklı coğrafya ve geleneklerin etkisi</td></tr><tr><td>İnsanın anlama kapasitesi</td><td>Bilgi, yetenek ve bakış açısı farkları</td></tr></table>"
+    },
+    {
+     "b": "Yorum farklılıkları zenginliktir",
+     "h": "<p>Temel inanç ve ibadetlerde (Allah'ın birliği, namaz, oruç, hac, zekât) farklılık yoktur; farklılıklar <b>ayrıntılarda</b>dır. Bu farklılıklar bir <b>zenginlik</b> ve <b>kolaylık</b> olarak görülmüştür. Önemli olan farklılıkların ayrılığa değil, <b>hoşgörü ve kardeşliğe</b> dönüşmesidir.</p><p class='not'>\"Hep birlikte Allah'ın ipine sımsıkı sarılın; parçalanıp bölünmeyin.\" (Âl-i İmrân, 103)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Din\" ile \"din anlayışı\" arasındaki fark nedir?",
+     "adim": [
+      "Din: ilahi, değişmez",
+      "Din anlayışı: insanların yorumu, farklılaşabilir"
+     ],
+     "cevap": "Din Allah'ın gönderdiği değişmez kurallardır; din anlayışı insanların bu kuralları yorumlama biçimidir."
+    },
+    {
+     "s": "Âl-i İmrân 103. ayet yorum farklılıklarına bakışta neyi öğütler?",
+     "adim": [
+      "Allah'ın ipine sarılmak",
+      "Bölünmemek, birlik içinde olmak"
+     ],
+     "cevap": "Farklılıklara rağmen birlik içinde olmayı ve bölünmemeyi."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi yorum farklılıklarının sebeplerinden değildir?",
+     "o": [
+      "Kelimelerin farklı anlamları",
+      "Bölge ve kültür farkı",
+      "Allah'ın birliğinde şüphe",
+      "Hadislere ulaşma farkı"
+     ],
+     "d": 2,
+     "c": "Temel inançta farklılık yoktur."
+    },
+    {
+     "s": "Yorum farklılıkları en çok hangi alanda görülür?",
+     "o": [
+      "Ayrıntılarda",
+      "Allah'ın birliğinde",
+      "Namazın farz oluşunda",
+      "Peygamberin kim olduğunda"
+     ],
+     "d": 0,
+     "c": "Ayrıntılar."
+    },
+    {
+     "s": "Yorum farklılıklarına nasıl bakılmalıdır?",
+     "o": [
+      "Zenginlik ve hoşgörüyle",
+      "Düşmanlıkla",
+      "Küçümseyerek",
+      "Yok sayarak"
+     ],
+     "d": 0,
+     "c": "Zenginlik."
+    },
+    {
+     "s": "Din anlayışı farklılık gösterebilir.",
+     "dy": true,
+     "c": "Yorum."
+    },
+    {
+     "s": "Namazın farz oluşu konusunda mezhepler arasında görüş ayrılığı vardır.",
+     "dy": false,
+     "c": "Temel ibadetlerde ayrılık yoktur."
+    },
+    {
+     "s": "Farklı düşüncelere saygıyla yaklaşmaya ne denir?",
+     "d": [
+      "hoşgörü",
+      "hosgoru"
+     ],
+     "c": "Hoşgörü."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İtikadi, fıkhi mezhepler ve tasavvufi yorumlar",
+   "ciktilar": [
+    "DKAB.7.5.3 İtikadi ve fıkhi mezhepleri tanır",
+    "DKAB.7.5.4 Tasavvufi yorumları ve Anadolu'daki temsilcilerini tanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Mezhepler",
+     "h": "<table class='t'><tr><th>Tür</th><th>Konusu</th><th>Örnekler</th></tr><tr><td>İtikadi (inançla ilgili)</td><td>İnanç esaslarının yorumu</td><td>Maturidilik (İmam Maturidi), Eş'arilik (İmam Eş'ari)</td></tr><tr><td>Fıkhi (ibadet ve uygulamayla ilgili)</td><td>İbadet ve günlük hayatla ilgili hükümler</td><td>Hanefilik (İmam-ı Azam Ebû Hanife), Şafiilik (İmam Şafii), Malikilik (İmam Malik), Hanbelilik (Ahmed b. Hanbel), Caferilik (Cafer es-Sadık)</td></tr></table><p>Türkiye'de Müslümanların çoğunluğu itikatta <b>Maturidi</b>, fıkıhta <b>Hanefi</b>'dir; Doğu ve Güneydoğu Anadolu'da Şafii mezhebi de yaygındır.</p>"
+    },
+    {
+     "b": "Tasavvufi yorumlar",
+     "h": "<p><b>Tasavvuf</b>, İslam'ın manevi ve ahlaki boyutunu öne çıkaran yorumdur. Sevgi, hoşgörü ve güzel ahlakı esas alır. Tasavvufi yoldaki gruplara <b>tarikat</b> denir.</p><table class='t'><tr><th>Temsilci</th><th>Bilgi</th></tr><tr><td>Ahmed Yesevi</td><td>Yesevilik; \"Divan-ı Hikmet\"</td></tr><tr><td>Mevlana Celaleddin-i Rumi</td><td>Mevlevilik; \"Mesnevi\"</td></tr><tr><td>Hacı Bektaş-ı Veli</td><td>Bektaşilik; \"Makâlât\"</td></tr><tr><td>Yunus Emre</td><td>İlahileri ve sevgi dolu şiirleri</td></tr><tr><td>Alevilik</td><td>Hz. Ali sevgisi ve Ehl-i beyt muhabbeti; cem, semah, musahiplik</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hanefi mezhebinin kurucusu kimdir ve bu mezhep hangi türdendir?",
+     "adim": [
+      "İmam-ı Azam Ebû Hanife",
+      "İbadet ve uygulama → fıkhi mezhep"
+     ],
+     "cevap": "Ebû Hanife; fıkhi mezheptir."
+    },
+    {
+     "s": "Mevlana'nın ünlü eseri hangisidir?",
+     "adim": [
+      "Mevlana: Mevlevilik",
+      "Eseri: Mesnevi"
+     ],
+     "cevap": "Mesnevi"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi itikadi mezheptir?",
+     "o": [
+      "Hanefilik",
+      "Maturidilik",
+      "Şafiilik",
+      "Malikilik"
+     ],
+     "d": 1,
+     "c": "Maturidilik."
+    },
+    {
+     "s": "\"Divan-ı Hikmet\" kimin eseridir?",
+     "o": [
+      "Ahmed Yesevi",
+      "Mevlana",
+      "Yunus Emre",
+      "Hacı Bektaş-ı Veli"
+     ],
+     "d": 0,
+     "c": "Ahmed Yesevi."
+    },
+    {
+     "s": "Türkiye'de çoğunluğun fıkıhta bağlı olduğu mezhep hangisidir?",
+     "o": [
+      "Hanefi",
+      "Maliki",
+      "Hanbeli",
+      "Caferi"
+     ],
+     "d": 0,
+     "c": "Hanefi."
+    },
+    {
+     "s": "Tasavvuf İslam'ın manevi ve ahlaki boyutunu öne çıkarır.",
+     "dy": true,
+     "c": "Tasavvuf."
+    },
+    {
+     "s": "Fıkhi mezhepler yalnızca inanç esaslarıyla ilgilenir.",
+     "dy": false,
+     "c": "İbadet ve uygulamayla ilgilenir."
+    },
+    {
+     "s": "Hacı Bektaş-ı Veli'nin eserinin adı nedir?",
+     "d": [
+      "makâlât",
+      "makalat"
+     ],
+     "c": "Makâlât."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir Hanefi ile bir Şafii aynı camide yan yana namaz kılabilir mi? Gerekçesini yazınız.",
+   "adim": [
+    "Temel ibadette (namaz) birlik var",
+    "Ayrıntılardaki farklar birliğe engel değil"
+   ],
+   "cevap": "Evet; temel ibadetlerde birlik vardır, farklılıklar ayrıntılardadır ve zenginlik kabul edilir."
+  },
+  {
+   "s": "Yunus Emre'nin \"Yaratılanı severiz Yaratandan ötürü\" sözü tasavvufun hangi yönünü yansıtır?",
+   "adim": [
+    "Tasavvuf sevgi ve hoşgörüyü esas alır"
+   ],
+   "cevap": "Sevgi ve hoşgörü yönünü."
+  }
+ ],
+ "test": [
+  {
+   "s": "Eş'ariliğin kurucusu kimdir?",
+   "o": [
+    "İmam Eş'ari",
+    "İmam Maturidi",
+    "Ebû Hanife",
+    "İmam Malik"
+   ],
+   "d": 0,
+   "c": "Eş'ari."
+  },
+  {
+   "s": "Tasavvufi yoldaki gruplara ne denir?",
+   "o": [
+    "Tarikat",
+    "Mezhep",
+    "Medrese",
+    "Vakıf"
+   ],
+   "d": 0,
+   "c": "Tarikat."
+  },
+  {
+   "s": "Cem, semah ve musahiplik hangi yorumla ilişkilidir?",
+   "o": [
+    "Alevilik",
+    "Hanbelilik",
+    "Malikilik",
+    "Eş'arilik"
+   ],
+   "d": 0,
+   "c": "Alevilik."
+  },
+  {
+   "s": "Hangisi fıkhi mezhep değildir?",
+   "o": [
+    "Hanefilik",
+    "Şafiilik",
+    "Maturidilik",
+    "Hanbelilik"
+   ],
+   "d": 2,
+   "c": "Maturidilik itikadi."
+  },
+  {
+   "s": "\"Mesnevi\" hangi tarikat geleneğiyle ilişkilidir?",
+   "o": [
+    "Mevlevilik",
+    "Bektaşilik",
+    "Yesevilik",
+    "Nakşibendilik"
+   ],
+   "d": 0,
+   "c": "Mevlevilik."
+  },
+  {
+   "s": "Yorum farklılıkları hangi sonuca yol açmamalıdır?",
+   "o": [
+    "Ayrılık ve düşmanlık",
+    "Zenginlik",
+    "Kolaylık",
+    "Hoşgörü"
+   ],
+   "d": 0,
+   "c": "Ayrılık."
+  },
+  {
+   "s": "Mezhepler dinin kendisi değil, dinin yorumlarıdır.",
+   "dy": true,
+   "c": "Yorum."
+  },
+  {
+   "s": "Ahmed Yesevi'nin eseri Mesnevi'dir.",
+   "dy": false,
+   "c": "Divan-ı Hikmet."
+  },
+  {
+   "s": "İmam-ı Azam olarak bilinen fıkıh âliminin adı nedir?",
+   "d": [
+    "ebû hanife",
+    "ebu hanife",
+    "ebuhanife",
+    "imam-ı azam ebu hanife"
+   ],
+   "c": "Ebû Hanife."
+  },
+  {
+   "s": "Türkiye'de çoğunluğun itikatta bağlı olduğu mezhep hangisidir?",
+   "d": [
+    "maturidilik",
+    "maturidi",
+    "mâtürîdîlik",
+    "maturidiyye"
+   ],
+   "c": "Maturidilik."
+  }
+ ]
+}

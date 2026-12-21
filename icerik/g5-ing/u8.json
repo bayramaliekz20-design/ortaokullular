@@ -1,0 +1,301 @@
+{
+ "no": 8,
+ "ad": "Life in the Universe and Future",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.5.8.L3",
+  "ENG.5.8.R3",
+  "ENG.5.8.V1",
+  "ENG.5.8.G1",
+  "ENG.5.8.S3",
+  "ENG.5.8.W3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Planet Earth",
+   "ciktilar": [
+    "ENG.5.8.V1 Dünya'nın coğrafi şekillerini ve mevsimleri adlandırır",
+    "ENG.5.8.R3 Dünya ile ilgili kısa metinleri anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Yeryüzü şekilleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>continent</td><td>kıta</td></tr><tr><td>ocean</td><td>okyanus</td></tr><tr><td>desert</td><td>çöl</td></tr><tr><td>valley</td><td>vadi</td></tr><tr><td>lake</td><td>göl</td></tr><tr><td>island</td><td>ada</td></tr><tr><td>canyon</td><td>kanyon</td></tr><tr><td>coral reef</td><td>mercan resifi</td></tr><tr><td>sand dune</td><td>kum tepesi</td></tr></table><p>İklim ve mevsim: <i>climate (iklim), season (mevsim): spring, summer, autumn, winter; temperature (sıcaklık)</i>.</p>"
+    },
+    {
+     "b": "Dünya hakkında cümleler",
+     "h": "<p><i>There are seven continents on Earth. The Pacific is the biggest ocean. The Sahara is a hot desert. Türkiye has got four seasons.</i></p><p>Bilgi verirken <b>Simple Present</b> kullanırız: <i>The sun <b>rises</b> in the east.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"How many continents are there on Earth?\" sorusunu cevaplayınız.",
+     "adim": [
+      "Asya, Afrika, Avrupa, Kuzey ve Güney Amerika, Antarktika, Avustralya (Okyanusya)",
+      "Toplam yedi"
+     ],
+     "cevap": "There are seven continents."
+    },
+    {
+     "s": "Etrafı suyla çevrili kara parçasına ne denir?",
+     "adim": [
+      "Her yanı su: ada"
+     ],
+     "cevap": "island"
+    }
+   ],
+   "test": [
+    {
+     "s": "The Sahara is a ___.",
+     "o": [
+      "lake",
+      "desert",
+      "valley",
+      "island"
+     ],
+     "d": 1,
+     "c": "Çöl."
+    },
+    {
+     "s": "Which one is a season?",
+     "o": [
+      "ocean",
+      "autumn",
+      "canyon",
+      "rock"
+     ],
+     "d": 1,
+     "c": "Sonbahar."
+    },
+    {
+     "s": "The sun ___ in the east.",
+     "o": [
+      "rise",
+      "rises",
+      "rising",
+      "is rise"
+     ],
+     "d": 1,
+     "c": "Genel gerçek."
+    },
+    {
+     "s": "A lake is bigger than an ocean.",
+     "dy": false,
+     "c": "Okyanus daha büyük."
+    },
+    {
+     "s": "\"Climate\" iklim demektir.",
+     "dy": true,
+     "c": "Climate."
+    },
+    {
+     "s": "\"Ada\" İngilizcede nedir?",
+     "d": [
+      "island",
+      "an island"
+     ],
+     "c": "Island."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Holiday plans with be going to",
+   "ciktilar": [
+    "ENG.5.8.S3 Tatil planlarını anlatır",
+    "ENG.5.8.G1 Be going to ile gelecek planlarını ifade eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Be going to",
+     "h": "<p>Önceden yapılmış planları <b>am/is/are + going to + fiil</b> ile anlatırız.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I'm going to visit my grandma.</td><td>I'm not going to stay at home.</td><td>Are you going to travel?</td></tr><tr><td>She is going to swim in the sea.</td><td>She isn't going to …</td><td>Is she going to …?</td></tr><tr><td>They are going to explore the island.</td><td>They aren't going to …</td><td>Are they going to …?</td></tr></table><p>Zaman ifadeleri: <i>tomorrow, next week, next summer, this weekend, in the summer holiday</i>.</p>"
+    },
+    {
+     "b": "Tatil kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>pack (a suitcase)</td><td>bavul hazırlamak</td></tr><tr><td>go sightseeing</td><td>gezip görmek</td></tr><tr><td>seaside / beach</td><td>deniz kenarı / plaj</td></tr><tr><td>amusement park</td><td>lunapark</td></tr><tr><td>build a sandcastle</td><td>kumdan kale yapmak</td></tr><tr><td>collect seashells</td><td>deniz kabuğu toplamak</td></tr><tr><td>book a hotel</td><td>otel ayırtmak</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"We ___ (visit) Kapadokya next summer.\" boşluğunu be going to ile doldurunuz.",
+     "adim": [
+      "Özne we → are",
+      "are going to + visit"
+     ],
+     "cevap": "are going to visit"
+    },
+    {
+     "s": "\"Is Deniz going to stay at home?\" — Hayır, plaja gidecek. Cevabı yazınız.",
+     "adim": [
+      "Kısa olumsuz cevap: No, he isn't (veya she isn't)",
+      "Plan: going to go to the beach"
+     ],
+     "cevap": "No, he isn't. He is going to go to the beach."
+    }
+   ],
+   "test": [
+    {
+     "s": "I ___ going to pack my suitcase tonight.",
+     "o": [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     "d": 1,
+     "c": "I am."
+    },
+    {
+     "s": "They are going ___ an amusement park.",
+     "o": [
+      "visit",
+      "to visit",
+      "visiting",
+      "visits"
+     ],
+     "d": 1,
+     "c": "going to + fiil."
+    },
+    {
+     "s": "Which is a future plan?",
+     "o": [
+      "I visited Rize.",
+      "I am going to visit Rize next week.",
+      "I visit Rize every year.",
+      "I am visiting Rize now."
+     ],
+     "d": 1,
+     "c": "next week + going to."
+    },
+    {
+     "s": "\"next summer\" gelecek zamanı gösterir.",
+     "dy": true,
+     "c": "Gelecek yaz."
+    },
+    {
+     "s": "\"She are going to swim.\" doğrudur.",
+     "dy": false,
+     "c": "She is going to swim."
+    },
+    {
+     "s": "\"Kumdan kale yapmak\": build a ___",
+     "d": [
+      "sandcastle"
+     ],
+     "c": "Sandcastle."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Next summer, my family is going to visit Antalya. We are going to stay at a hotel near the beach. I am going to build sandcastles and my brother is going to go sightseeing.\" Kardeş ne yapacak?",
+   "adim": [
+    "\"my brother is going to go sightseeing\""
+   ],
+   "cevap": "He is going to go sightseeing."
+  },
+  {
+   "s": "\"Ben bu hafta sonu bir müzeyi ziyaret edeceğim.\" İngilizce yazınız.",
+   "adim": [
+    "I'm going to + visit",
+    "this weekend"
+   ],
+   "cevap": "I'm going to visit a museum this weekend."
+  }
+ ],
+ "test": [
+  {
+   "s": "We ___ going to explore the canyon.",
+   "o": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "d": 2,
+   "c": "We are."
+  },
+  {
+   "s": "Antarctica is a very cold ___.",
+   "o": [
+    "continent",
+    "lake",
+    "reef",
+    "valley"
+   ],
+   "d": 0,
+   "c": "Kıta."
+  },
+  {
+   "s": "\"Are you going to travel by plane?\" — \"Yes, ___.\"",
+   "o": [
+    "I am",
+    "I do",
+    "I going",
+    "I will"
+   ],
+   "d": 0,
+   "c": "Yes, I am."
+  },
+  {
+   "s": "You can see colourful fish at a ___.",
+   "o": [
+    "desert",
+    "coral reef",
+    "sand dune",
+    "canyon"
+   ],
+   "d": 1,
+   "c": "Mercan resifi."
+  },
+  {
+   "s": "Which word is NOT about holidays?",
+   "o": [
+    "sightseeing",
+    "seaside",
+    "homework",
+    "amusement park"
+   ],
+   "d": 2,
+   "c": "Ödev."
+  },
+  {
+   "s": "He isn't going ___ at home.",
+   "o": [
+    "stay",
+    "to stay",
+    "staying",
+    "stays"
+   ],
+   "d": 1,
+   "c": "going to stay."
+  },
+  {
+   "s": "\"Season\" mevsim demektir.",
+   "dy": true,
+   "c": "Season."
+  },
+  {
+   "s": "\"Be going to\" geçmişteki olayları anlatır.",
+   "dy": false,
+   "c": "Gelecek planları."
+  },
+  {
+   "s": "\"Çöl\" İngilizcede nedir?",
+   "d": [
+    "desert",
+    "a desert"
+   ],
+   "c": "Desert."
+  },
+  {
+   "s": "Boşluğu doldurunuz: \"She is going ___ swim in the sea.\"",
+   "d": [
+    "to"
+   ],
+   "c": "to."
+  }
+ ]
+}

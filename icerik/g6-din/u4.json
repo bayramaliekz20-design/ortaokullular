@@ -1,0 +1,307 @@
+{
+ "no": 4,
+ "ad": "Hz. Muhammed'in Hayatı",
+ "saat": 15,
+ "ciktilar": [
+  "DKAB.6.4.1",
+  "DKAB.6.4.2",
+  "DKAB.6.4.3",
+  "DKAB.6.4.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Peygamberlik ve Mekke dönemi",
+   "ciktilar": [
+    "DKAB.6.4.1 Hz. Muhammed'e peygamberliğin gelişini açıklar",
+    "DKAB.6.4.2 Mekke döneminde yaşanan olayları özetler"
+   ],
+   "anlatim": [
+    {
+     "b": "Peygamberlik",
+     "h": "<p>Hz. Muhammed <b>40 yaşında</b> (610), Hira mağarasında tefekkür ederken Cebrail'in getirdiği ilk vahyi aldı. İlk ayetler <b>Alak suresinin ilk beş ayeti</b>dir; ilk emir <b>\"Oku!\"</b>dur.</p><table class='t'><tr><th>İlk Müslümanlar</th><th></th></tr><tr><td>Hz. Hatice</td><td>İlk iman eden kadın</td></tr><tr><td>Hz. Ebû Bekir</td><td>İlk iman eden yetişkin erkek</td></tr><tr><td>Hz. Ali</td><td>İlk iman eden çocuk</td></tr><tr><td>Zeyd b. Hârise</td><td>İlk iman eden azatlı köle</td></tr></table>"
+    },
+    {
+     "b": "Mekke dönemi",
+     "h": "<p>İlk üç yıl davet gizli yapıldı; sonra açık davete geçildi. Müşrikler Müslümanlara baskı yaptı. Bazı Müslümanlar <b>Habeşistan</b>'a hicret etti. <b>Boykot</b> yılları ve ardından Hz. Hatice ile Ebû Tâlib'in vefat ettiği <b>Hüzün Yılı</b> yaşandı. Peygamberimiz Taif'e gitti, burada taşlandı ama beddua etmedi. <b>İsra ve Miraç</b> olayı yaşandı; beş vakit namaz farz kılındı.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "İlk vahiy nerede ve hangi sureden gelmiştir?",
+     "adim": [
+      "Hira mağarası",
+      "Alak suresinin ilk beş ayeti"
+     ],
+     "cevap": "Hira mağarasında, Alak suresinin ilk beş ayeti."
+    },
+    {
+     "s": "Hz. Hatice ve Ebû Tâlib'in vefat ettiği yıla neden \"Hüzün Yılı\" denmiştir?",
+     "adim": [
+      "Peygamberimiz en büyük iki destekçisini kaybetti",
+      "Bu yüzden çok üzüldü"
+     ],
+     "cevap": "Peygamberimiz en büyük destekçilerini kaybettiği için."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hz. Muhammed'e ilk vahiy kaç yaşında geldi?",
+     "o": [
+      "25",
+      "40",
+      "53",
+      "63"
+     ],
+     "d": 1,
+     "c": "40."
+    },
+    {
+     "s": "İlk iman eden çocuk kimdir?",
+     "o": [
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Zeyd"
+     ],
+     "d": 0,
+     "c": "Hz. Ali."
+    },
+    {
+     "s": "İlk inen ayetlerde verilen ilk emir hangisidir?",
+     "o": [
+      "Oku",
+      "Yaz",
+      "Git",
+      "Bekle"
+     ],
+     "d": 0,
+     "c": "Oku."
+    },
+    {
+     "s": "Beş vakit namaz Miraç'ta farz kılınmıştır.",
+     "dy": true,
+     "c": "Miraç."
+    },
+    {
+     "s": "Peygamberimiz Taif'te kendisini taşlayanlara beddua etmiştir.",
+     "dy": false,
+     "c": "Beddua etmedi."
+    },
+    {
+     "s": "Müslümanların ilk hicret ettiği ülke hangisidir?",
+     "d": [
+      "habeşistan",
+      "habesistan",
+      "etiyopya"
+     ],
+     "c": "Habeşistan."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Medine dönemi",
+   "ciktilar": [
+    "DKAB.6.4.3 Hicretin ve Medine döneminin önemini açıklar",
+    "DKAB.6.4.4 Peygamberimizin vefatını ve Veda Hutbesi'ni özetler"
+   ],
+   "anlatim": [
+    {
+     "b": "Hicret ve Medine",
+     "h": "<p><b>622</b>'de Mekke'den Medine'ye yapılan göçe <b>hicret</b> denir; hicri takvim bu olayla başlar. Medine'de <b>Mescid-i Nebevi</b> yapıldı. Mekkeli göçmenlere <b>muhacir</b>, onlara kucak açan Medinelilere <b>ensar</b> denir; aralarında <b>kardeşlik</b> kuruldu. Eğitim için <b>Suffa</b> kuruldu.</p>"
+    },
+    {
+     "b": "Önemli olaylar",
+     "h": "<table class='t'><tr><th>Yıl</th><th>Olay</th></tr><tr><td>624</td><td>Bedir Savaşı</td></tr><tr><td>625</td><td>Uhud Savaşı</td></tr><tr><td>627</td><td>Hendek Savaşı</td></tr><tr><td>628</td><td>Hudeybiye Antlaşması</td></tr><tr><td>630</td><td>Mekke'nin fethi</td></tr><tr><td>632</td><td>Veda Haccı, Veda Hutbesi ve Peygamberimizin vefatı</td></tr></table><p>Veda Hutbesi'nde can, mal ve namus dokunulmazlığı, kadın haklarına saygı, insanların eşitliği vurgulandı.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hicri takvim hangi olayı başlangıç kabul eder?",
+     "adim": [
+      "Mekke'den Medine'ye göç",
+      "622 yılı"
+     ],
+     "cevap": "Hicreti (622)."
+    },
+    {
+     "s": "Ensar ve muhacir arasında kurulan kardeşlik neyi gösterir?",
+     "adim": [
+      "Medineliler malını paylaştı",
+      "Yardımlaşma ve dayanışma"
+     ],
+     "cevap": "Yardımlaşma ve dayanışmayı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Mekke'den Medine'ye göç eden Müslümanlara ne denir?",
+     "o": [
+      "Ensar",
+      "Muhacir",
+      "Ashab-ı Suffa",
+      "Müşrik"
+     ],
+     "d": 1,
+     "c": "Muhacir."
+    },
+    {
+     "s": "Mekke hangi yıl fethedildi?",
+     "o": [
+      "622",
+      "624",
+      "630",
+      "632"
+     ],
+     "d": 2,
+     "c": "630."
+    },
+    {
+     "s": "Veda Hutbesi hangi olay sırasında okundu?",
+     "o": [
+      "Veda Haccı",
+      "Bedir Savaşı",
+      "Hicret",
+      "Miraç"
+     ],
+     "d": 0,
+     "c": "Veda Haccı."
+    },
+    {
+     "s": "Suffa, Medine'de kurulan ilk eğitim yeridir.",
+     "dy": true,
+     "c": "Suffa."
+    },
+    {
+     "s": "Peygamberimiz 622 yılında vefat etmiştir.",
+     "dy": false,
+     "c": "632."
+    },
+    {
+     "s": "Muhacirlere kucak açan Medineli Müslümanlara ne denir?",
+     "d": [
+      "ensar",
+      "ensâr"
+     ],
+     "c": "Ensar."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Peygamberimizin hayatını sırayla yazınız: Hicret – İlk vahiy – Mekke'nin fethi – Doğum",
+   "adim": [
+    "Doğum 571",
+    "İlk vahiy 610",
+    "Hicret 622",
+    "Fetih 630"
+   ],
+   "cevap": "Doğum (571) – İlk vahiy (610) – Hicret (622) – Mekke'nin fethi (630)"
+  },
+  {
+   "s": "Veda Hutbesi'nde \"Hiçbir Arap'ın Arap olmayana üstünlüğü yoktur\" ifadesi hangi ilkeyi vurgular?",
+   "adim": [
+    "Irk ve soy üstünlük sebebi değildir",
+    "İnsanların eşitliği"
+   ],
+   "cevap": "İnsanların eşitliği ilkesini."
+  }
+ ],
+ "test": [
+  {
+   "s": "İlk iman eden yetişkin erkek kimdir?",
+   "o": [
+    "Hz. Ebû Bekir",
+    "Hz. Ali",
+    "Hz. Ömer",
+    "Hz. Hamza"
+   ],
+   "d": 0,
+   "c": "Hz. Ebû Bekir."
+  },
+  {
+   "s": "Medine'de yapılan ilk mescit hangisidir?",
+   "o": [
+    "Mescid-i Haram",
+    "Mescid-i Nebevi",
+    "Mescid-i Aksa",
+    "Kubbetü's-Sahra"
+   ],
+   "d": 1,
+   "c": "Mescid-i Nebevi."
+  },
+  {
+   "s": "Bedir Savaşı hangi yıl yapıldı?",
+   "o": [
+    "624",
+    "625",
+    "627",
+    "630"
+   ],
+   "d": 0,
+   "c": "624."
+  },
+  {
+   "s": "Peygamberimiz kaç yaşında vefat etti?",
+   "o": [
+    "40",
+    "53",
+    "63",
+    "70"
+   ],
+   "d": 2,
+   "c": "63."
+  },
+  {
+   "s": "Hangisi Mekke döneminde yaşanmıştır?",
+   "o": [
+    "Hendek Savaşı",
+    "Taif yolculuğu",
+    "Mekke'nin fethi",
+    "Hudeybiye"
+   ],
+   "d": 1,
+   "c": "Taif."
+  },
+  {
+   "s": "İlk vahiy hangi mağarada geldi?",
+   "o": [
+    "Sevr",
+    "Hira",
+    "Uhud",
+    "Kâbe"
+   ],
+   "d": 1,
+   "c": "Hira."
+  },
+  {
+   "s": "Hudeybiye bir barış antlaşmasıdır.",
+   "dy": true,
+   "c": "Antlaşma."
+  },
+  {
+   "s": "Veda Hutbesi kadın haklarına saygıyı öğütler.",
+   "dy": true,
+   "c": "Kadın hakları."
+  },
+  {
+   "s": "Peygamberimizin bir gecede Mekke'den Kudüs'e, oradan göklere yükseltilmesine ne denir? (İsra ve ...)",
+   "d": [
+    "miraç",
+    "mirac",
+    "isra ve miraç"
+   ],
+   "c": "Miraç."
+  },
+  {
+   "s": "Hicret hangi yıl gerçekleşti?",
+   "d": [
+    "622"
+   ],
+   "c": "622.",
+   "num": true
+  }
+ ]
+}

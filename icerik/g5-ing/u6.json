@@ -1,0 +1,302 @@
+{
+ "no": 6,
+ "ad": "Life in the World",
+ "saat": 9,
+ "ciktilar": [
+  "ENG.5.6.L3",
+  "ENG.5.6.R3",
+  "ENG.5.6.V1",
+  "ENG.5.6.G1",
+  "ENG.5.6.S6",
+  "ENG.5.6.W6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Food types and countable/uncountable nouns",
+   "ciktilar": [
+    "ENG.5.6.V1 Temel yiyecek türlerini ve tarif fiillerini kullanır",
+    "ENG.5.6.G1 Sayılabilen/sayılamayan isimleri ve have got yapısını kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Yiyecekler ve tarif fiilleri",
+     "h": "<table class='t'><tr><th>Yiyecek</th><th>Türkçe</th><th>Fiil</th><th>Türkçe</th></tr><tr><td>flour</td><td>un</td><td>boil</td><td>kaynatmak</td></tr><tr><td>butter</td><td>tereyağı</td><td>cut / slice</td><td>kesmek / dilimlemek</td></tr><tr><td>beans</td><td>fasulye</td><td>wash</td><td>yıkamak</td></tr><tr><td>garlic</td><td>sarımsak</td><td>heat</td><td>ısıtmak</td></tr><tr><td>dairy</td><td>süt ürünleri</td><td>mash</td><td>ezmek</td></tr><tr><td>nuts</td><td>kuruyemiş</td><td>taste</td><td>tadına bakmak</td></tr></table><p>Sıfatlar: <i>fresh (taze), home-made (ev yapımı), healthy (sağlıklı), fatty (yağlı), delicious/tasty (lezzetli)</i>.</p>"
+    },
+    {
+     "b": "Countable / Uncountable ve have got",
+     "h": "<table class='t'><tr><th>Sayılabilen</th><th>Sayılamayan</th></tr><tr><td>a lemon, two lemons</td><td>sugar, salt, flour, butter, oil</td></tr><tr><td>How many lemons?</td><td>How much sugar?</td></tr><tr><td>many, a few</td><td>much, a little</td></tr></table><p><b>Have got / Has got</b> (sahiplik): <i>I have got some eggs. She <b>has got</b> a new recipe. Have you got any salt?</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"How ___ milk do we need?\" much mi many mi?",
+     "adim": [
+      "milk sayılamaz bir isimdir",
+      "Sayılamayanlar için How much"
+     ],
+     "cevap": "much"
+    },
+    {
+     "s": "\"My mum ___ a lot of recipes.\" (have got)",
+     "adim": [
+      "Özne my mum → she",
+      "she ile has got"
+     ],
+     "cevap": "has got"
+    }
+   ],
+   "test": [
+    {
+     "s": "How ___ eggs do you need for the cake?",
+     "o": [
+      "much",
+      "many",
+      "any",
+      "a little"
+     ],
+     "d": 1,
+     "c": "Egg sayılabilir."
+    },
+    {
+     "s": "Which one is uncountable?",
+     "o": [
+      "apple",
+      "lemon",
+      "sugar",
+      "biscuit"
+     ],
+     "d": 2,
+     "c": "Şeker sayılamaz."
+    },
+    {
+     "s": "He ___ got a big bowl.",
+     "o": [
+      "have",
+      "has",
+      "is",
+      "are"
+     ],
+     "d": 1,
+     "c": "He has got."
+    },
+    {
+     "s": "\"Boil the water\" suyu kaynat demektir.",
+     "dy": true,
+     "c": "Boil."
+    },
+    {
+     "s": "\"flour\" sayılabilen bir isimdir.",
+     "dy": false,
+     "c": "Un sayılamaz."
+    },
+    {
+     "s": "\"Taze\" anlamına gelen İngilizce sıfat hangisidir?",
+     "d": [
+      "fresh"
+     ],
+     "c": "Fresh."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ordering in a restaurant",
+   "ciktilar": [
+    "ENG.5.6.S6 Restoranda sipariş verir, izin ister",
+    "ENG.5.6.L3 Restoran konuşmalarını anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Restoran kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>starter (appetizer)</td><td>başlangıç</td></tr><tr><td>main dish</td><td>ana yemek</td></tr><tr><td>dessert</td><td>tatlı</td></tr><tr><td>drink</td><td>içecek</td></tr><tr><td>chef</td><td>aşçıbaşı</td></tr><tr><td>order</td><td>sipariş / sipariş vermek</td></tr><tr><td>book a table</td><td>masa ayırtmak</td></tr><tr><td>pay in cash</td><td>nakit ödemek</td></tr></table>"
+    },
+    {
+     "b": "Can ile izin ve sipariş",
+     "h": "<table class='t'><tr><th>Garson</th><th>Müşteri</th></tr><tr><td>Are you ready to order?</td><td>Yes. Can I have the soup, please?</td></tr><tr><td>What would you like for the main dish?</td><td>I'd like grilled fish, please.</td></tr><tr><td>Anything to drink?</td><td>A glass of ayran, please.</td></tr><tr><td></td><td>Can I pay in cash? / Can I have the bill, please?</td></tr></table><p><b>Can I …?</b> kibarca izin istemek için kullanılır. Cevap: <i>Yes, of course. / Sorry, you can't.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Restoranda hesabı nasıl istersiniz?",
+     "adim": [
+      "İzin/istek: Can I have …?",
+      "Hesap: the bill"
+     ],
+     "cevap": "Can I have the bill, please?"
+    },
+    {
+     "s": "Menü: \"Starters: lentil soup / Main dishes: köfte, fish / Desserts: baklava\". Ali ana yemek olarak ne seçebilir?",
+     "adim": [
+      "Main dishes bölümüne bakılır",
+      "köfte veya fish"
+     ],
+     "cevap": "Köfte or fish."
+    }
+   ],
+   "test": [
+    {
+     "s": "Baklava is a ___.",
+     "o": [
+      "starter",
+      "drink",
+      "dessert",
+      "main dish"
+     ],
+     "d": 2,
+     "c": "Tatlı."
+    },
+    {
+     "s": "\"___ I pay by card?\" — \"Yes, of course.\"",
+     "o": [
+      "Can",
+      "Do",
+      "Am",
+      "Have"
+     ],
+     "d": 0,
+     "c": "İzin → Can."
+    },
+    {
+     "s": "Garson ne sorar?",
+     "o": [
+      "Are you ready to order?",
+      "How old are you?",
+      "Where do you live?",
+      "What time is it?"
+     ],
+     "d": 0,
+     "c": "Sipariş."
+    },
+    {
+     "s": "\"Book a table\" masa ayırtmak demektir.",
+     "dy": true,
+     "c": "Rezervasyon."
+    },
+    {
+     "s": "A chef pays the bill.",
+     "dy": false,
+     "c": "Aşçı yemek yapar."
+    },
+    {
+     "s": "\"Tatlı\" (yemek sonu) İngilizcede nedir?",
+     "d": [
+      "dessert",
+      "a dessert"
+     ],
+     "c": "Dessert."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Tarif: \"Wash two tomatoes. Slice them. Heat a little oil. Add the tomatoes and some salt.\" Hangi malzemeler sayılabilir?",
+   "adim": [
+    "tomatoes → two tomatoes, sayılabilir",
+    "oil ve salt sayılamaz"
+   ],
+   "cevap": "Tomatoes."
+  },
+  {
+   "s": "Garson: \"What would you like?\" Siz: mercimek çorbası isteyin.",
+   "adim": [
+    "Kibar istek: Can I have …? / I'd like …",
+    "mercimek çorbası = lentil soup"
+   ],
+   "cevap": "Can I have the lentil soup, please?"
+  }
+ ],
+ "test": [
+  {
+   "s": "How ___ salt do you need?",
+   "o": [
+    "many",
+    "much",
+    "a few",
+    "any"
+   ],
+   "d": 1,
+   "c": "Sayılamaz."
+  },
+  {
+   "s": "We ___ got some bread and cheese.",
+   "o": [
+    "has",
+    "have",
+    "are",
+    "is"
+   ],
+   "d": 1,
+   "c": "We have got."
+  },
+  {
+   "s": "Which one is a drink?",
+   "o": [
+    "soup",
+    "juice",
+    "bread",
+    "jam"
+   ],
+   "d": 1,
+   "c": "Meyve suyu."
+  },
+  {
+   "s": "\"Slice the bread\" ne demektir?",
+   "o": [
+    "Ekmeği dilimle",
+    "Ekmeği yıka",
+    "Ekmeği kaynat",
+    "Ekmeği ısıt"
+   ],
+   "d": 0,
+   "c": "Slice."
+  },
+  {
+   "s": "Waiter: \"Here is your soup.\" You: \"___\"",
+   "o": [
+    "Thank you.",
+    "Goodbye.",
+    "Good night.",
+    "Sorry."
+   ],
+   "d": 0,
+   "c": "Teşekkür."
+  },
+  {
+   "s": "Which is healthy?",
+   "o": [
+    "fresh salad",
+    "fatty chips",
+    "too much sugar",
+    "lots of sweets"
+   ],
+   "d": 0,
+   "c": "Taze salata."
+  },
+  {
+   "s": "\"Delicious\" lezzetli demektir.",
+   "dy": true,
+   "c": "Delicious."
+  },
+  {
+   "s": "\"How many sugar?\" doğru bir sorudur.",
+   "dy": false,
+   "c": "How much sugar?"
+  },
+  {
+   "s": "\"Nakit ödemek\": pay in ___",
+   "d": [
+    "cash"
+   ],
+   "c": "Cash."
+  },
+  {
+   "s": "\"She ___ got a new recipe.\" boşluğa ne gelir?",
+   "d": [
+    "has"
+   ],
+   "c": "Has."
+  }
+ ]
+}

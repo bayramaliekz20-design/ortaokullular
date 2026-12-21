@@ -94,10 +94,20 @@
       "Life in the World",
       "Life in Nature",
       "Life in the Universe and Future"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g5-ing.json"
     },
     "din": {
-     "uniteler": []
+     "uniteler": [
+      "Allah İnancı",
+      "Ramazan ve Oruç",
+      "Adap ve Nezaket",
+      "Hz. Muhammed ve Aile Hayatı",
+      "Çevremizde Dinin İzleri"
+     ],
+     "hazir": true,
+     "dosya": "g5-din.json"
     }
    }
   },
@@ -164,10 +174,20 @@
       "Life in the World and Culture",
       "Life in Nature",
       "Life in the Universe and Future"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g6-ing.json"
     },
     "din": {
-     "uniteler": []
+     "uniteler": [
+      "Peygamber ve İlahi Kitaplara İman",
+      "Namaz",
+      "Zararlı Alışkanlıklar",
+      "Hz. Muhammed'in Hayatı",
+      "Temel Değerlerimiz"
+     ],
+     "hazir": true,
+     "dosya": "g6-din.json"
     }
    }
   },
@@ -238,10 +258,20 @@
       "Public Buildings",
       "Environment",
       "Planets"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g7-ing.json"
     },
     "din": {
-     "uniteler": []
+     "uniteler": [
+      "Melek ve Ahiret İnancı",
+      "Hac ve Kurban",
+      "Ahlaki Davranışlar",
+      "Allah'ın Kulu ve Elçisi: Hz. Muhammed",
+      "İslam Düşüncesinde Yorumlar"
+     ],
+     "hazir": true,
+     "dosya": "g7-din.json"
     }
    }
   },

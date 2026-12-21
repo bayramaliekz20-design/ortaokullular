@@ -1,0 +1,301 @@
+{
+ "no": 4,
+ "ad": "Allah'ın Kulu ve Elçisi: Hz. Muhammed",
+ "saat": 15,
+ "ciktilar": [
+  "DKAB.7.4.1",
+  "DKAB.7.4.2",
+  "DKAB.7.4.3",
+  "DKAB.7.4.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Hz. Muhammed'in insani yönü ve peygamberlik görevleri",
+   "ciktilar": [
+    "DKAB.7.4.1 Hz. Muhammed'in bir insan ve Allah'ın kulu olduğunu açıklar",
+    "DKAB.7.4.2 Peygamberlik görevlerini açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Allah'ın kulu",
+     "h": "<p>Hz. Muhammed de diğer insanlar gibi yemek yer, uyur, hastalanır, sevinir ve üzülürdü. Kur'an'da: <i>\"De ki: Ben de sizin gibi bir insanım; ancak bana vahyolunuyor.\"</i> (Kehf, 110) buyrulur. Peygamberimiz kendisinin aşırı övülmesini istemezdi; <b>Allah'ın kulu ve elçisi</b> olarak anılmayı tercih ederdi.</p>"
+    },
+    {
+     "b": "Peygamberlik görevleri",
+     "h": "<table class='t'><tr><th>Görev</th><th>Açıklama</th></tr><tr><td>Tebliğ</td><td>Vahyi insanlara eksiksiz ulaştırmak</td></tr><tr><td>Tebyin</td><td>Kur'an'ı açıklamak, yorumlamak (Kur'an'da namazın emredilmesi, kılınışını Peygamberimizin göstermesi)</td></tr><tr><td>Teşri</td><td>Dinî konularda hüküm koymak (Allah'ın izniyle)</td></tr><tr><td>Örneklik (üsve-i hasene)</td><td>Davranışlarıyla en güzel örnek olmak</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Namazın Kur'an'da emredilip kılınışının Peygamberimiz tarafından gösterilmesi hangi görevine örnektir?",
+     "adim": [
+      "Kur'an'daki emri açıkladı, uyguladı",
+      "Tebyin (açıklama)"
+     ],
+     "cevap": "Tebyin."
+    },
+    {
+     "s": "Kehf suresi 110. ayetten Hz. Muhammed'le ilgili hangi sonuç çıkar?",
+     "adim": [
+      "\"Ben de sizin gibi bir insanım\"",
+      "Ancak vahiy alır"
+     ],
+     "cevap": "Onun bir insan olduğu, ancak Allah'tan vahiy aldığı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Vahyi insanlara eksiksiz ulaştırma görevi hangisidir?",
+     "o": [
+      "Tebliğ",
+      "Tebyin",
+      "Teşri",
+      "Tefekkür"
+     ],
+     "d": 0,
+     "c": "Tebliğ."
+    },
+    {
+     "s": "\"En güzel örnek\" anlamındaki kavram hangisidir?",
+     "o": [
+      "Üsve-i hasene",
+      "Esmaü'l-hüsna",
+      "Hulefa-i Raşidin",
+      "Ehl-i beyt"
+     ],
+     "d": 0,
+     "c": "Üsve-i hasene."
+    },
+    {
+     "s": "Peygamberimizin dinî konularda hüküm koyma görevine ne denir?",
+     "o": [
+      "Teşri",
+      "Tebliğ",
+      "Tebyin",
+      "Tevhid"
+     ],
+     "d": 0,
+     "c": "Teşri."
+    },
+    {
+     "s": "Hz. Muhammed de hastalanır, üzülür ve sevinirdi.",
+     "dy": true,
+     "c": "İnsani yön."
+    },
+    {
+     "s": "Peygamberimiz kendisinin aşırı övülmesinden hoşlanırdı.",
+     "dy": false,
+     "c": "Hoşlanmazdı."
+    },
+    {
+     "s": "Kur'an'ı açıklama ve yorumlama görevine ne denir?",
+     "d": [
+      "tebyin"
+     ],
+     "c": "Tebyin."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Hz. Muhammed'in örnek ahlakı",
+   "ciktilar": [
+    "DKAB.7.4.3 Hz. Muhammed'in örnek ahlakını olaylarla açıklar",
+    "DKAB.7.4.4 Peygamberimizin insanlara ve tüm canlılara merhametini açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Örnek ahlak",
+     "h": "<table class='t'><tr><th>Özellik</th><th>Olay</th></tr><tr><td>Tevazu</td><td>Ashabıyla birlikte oturur, kendisi için ayağa kalkılmasını istemezdi</td></tr><tr><td>Adalet</td><td>\"Kızım Fatıma bile hırsızlık yapsa cezasını verirdim\" diyerek adalette ayrım gözetmedi</td></tr><tr><td>Affedicilik</td><td>Mekke'nin fethinde kendisine eziyet edenleri affetti</td></tr><tr><td>İstişare</td><td>Hendek Savaşı'nda Selman-ı Farisi'nin hendek kazma önerisini kabul etti</td></tr></table>"
+    },
+    {
+     "b": "Merhamet",
+     "h": "<p>Peygamberimiz çocuklara, yaşlılara, yetimlere ve hayvanlara merhametliydi. Bir kediyi uyandırmamak için üzerinde uyuduğu elbisesinin eteğini kestiği rivayet edilir. Susuz bir köpeğe su veren kişinin bağışlandığını bildirmiştir.</p><p class='not'>\"Biz seni ancak âlemlere rahmet olarak gönderdik.\" (Enbiyâ suresi, 107)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mekke'nin fethinde Peygamberimizin Mekkelilere tavrı hangi ahlaki özelliğini gösterir?",
+     "adim": [
+      "Yıllarca eziyet edenler vardı",
+      "Hepsini affetti"
+     ],
+     "cevap": "Affediciliğini."
+    },
+    {
+     "s": "Hendek Savaşı'nda Selman-ı Farisi'nin önerisini kabul etmesi hangi özelliğini gösterir?",
+     "adim": [
+      "Danışarak karar verdi"
+     ],
+     "cevap": "İstişareye önem vermesini."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Âlemlere rahmet\" ifadesi hangi surede geçer?",
+     "o": [
+      "Enbiyâ",
+      "İhlas",
+      "Nas",
+      "Kevser"
+     ],
+     "d": 0,
+     "c": "Enbiyâ 107."
+    },
+    {
+     "s": "Hendek kazma önerisini yapan sahabi kimdir?",
+     "o": [
+      "Selman-ı Farisi",
+      "Bilal-i Habeşi",
+      "Hz. Ömer",
+      "Hz. Hamza"
+     ],
+     "d": 0,
+     "c": "Selman-ı Farisi."
+    },
+    {
+     "s": "\"Kızım Fatıma bile hırsızlık yapsa…\" sözü hangi değeri vurgular?",
+     "o": [
+      "Adalet",
+      "Cömertlik",
+      "Tevazu",
+      "Sabır"
+     ],
+     "d": 0,
+     "c": "Adalet."
+    },
+    {
+     "s": "Peygamberimiz hayvanlara karşı da merhametliydi.",
+     "dy": true,
+     "c": "Merhamet."
+    },
+    {
+     "s": "Peygamberimiz Mekke'nin fethinde düşmanlarından intikam aldı.",
+     "dy": false,
+     "c": "Affetti."
+    },
+    {
+     "s": "Peygamberimizin örnek ahlakı için kullanılan \"en güzel örnek\" ifadesinin Arapça karşılığı nedir? (üsve-i ...)",
+     "d": [
+      "hasene",
+      "üsve-i hasene",
+      "usve-i hasene"
+     ],
+     "c": "Üsve-i hasene."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Peygamberimizin namazı nasıl kıldığını göstermesi ile \"Benim namaz kıldığımı gördüğünüz gibi namaz kılın.\" sözü arasındaki ilişki nedir?",
+   "adim": [
+    "Kur'an namazı emreder ama kılınışı ayrıntılı anlatmaz",
+    "Peygamberimiz uygulayarak açıklamıştır (tebyin) ve örnek olmuştur"
+   ],
+   "cevap": "Peygamberimiz Kur'an'daki namaz emrini uygulamasıyla açıklamış (tebyin) ve örnek olmuştur."
+  },
+  {
+   "s": "Peygamberimizin hayvanlara merhametine bir örnek veriniz.",
+   "adim": [
+    "Kedi ve elbise rivayeti",
+    "Susuz köpeğe su veren kişinin bağışlanması"
+   ],
+   "cevap": "Susuz köpeğe su veren kişinin bağışlandığını bildirmesi (veya kedi rivayeti)."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi Peygamberimizin görevlerinden değildir?",
+   "o": [
+    "Tebliğ",
+    "Tebyin",
+    "Teşri",
+    "Ticaret"
+   ],
+   "d": 3,
+   "c": "Ticaret görev değildir."
+  },
+  {
+   "s": "\"Ben de sizin gibi bir insanım\" ifadesi hangi surededir?",
+   "o": [
+    "Kehf",
+    "Fatiha",
+    "Yasin",
+    "Mülk"
+   ],
+   "d": 0,
+   "c": "Kehf 110."
+  },
+  {
+   "s": "Peygamberimiz ashabıyla birlikte otururken onlardan ayırt edilmezdi. Bu durum hangi özelliğini gösterir?",
+   "o": [
+    "Tevazu",
+    "Kibir",
+    "Öfke",
+    "Cimrilik"
+   ],
+   "d": 0,
+   "c": "Tevazu."
+  },
+  {
+   "s": "Mekke'nin fethi hangi yıl gerçekleşti?",
+   "o": [
+    "622",
+    "624",
+    "630",
+    "632"
+   ],
+   "d": 2,
+   "c": "630."
+  },
+  {
+   "s": "\"Örnek davranışlarıyla model olma\" hangi görevi ifade eder?",
+   "o": [
+    "Örneklik",
+    "Teşri",
+    "Tebliğ",
+    "Hicret"
+   ],
+   "d": 0,
+   "c": "Örneklik."
+  },
+  {
+   "s": "Peygamberimizin merhameti kimleri kapsar?",
+   "o": [
+    "Yalnız Müslümanları",
+    "Yalnız akrabalarını",
+    "Tüm insanları ve canlıları",
+    "Yalnız çocukları"
+   ],
+   "d": 2,
+   "c": "Âlemlere rahmet."
+  },
+  {
+   "s": "Tebliğ, vahyi insanlara ulaştırma görevidir.",
+   "dy": true,
+   "c": "Tebliğ."
+  },
+  {
+   "s": "Peygamberimiz hiçbir zaman ashabına danışmazdı.",
+   "dy": false,
+   "c": "İstişare ederdi."
+  },
+  {
+   "s": "Peygamberimizin vahyi insanlara ulaştırma görevine ne denir?",
+   "d": [
+    "tebliğ",
+    "teblig"
+   ],
+   "c": "Tebliğ."
+  },
+  {
+   "s": "Danışarak karar vermeye ne denir?",
+   "d": [
+    "istişare"
+   ],
+   "c": "İstişare."
+  }
+ ]
+}

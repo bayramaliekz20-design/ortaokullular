@@ -1,0 +1,310 @@
+{
+ "no": 2,
+ "ad": "Classroom Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.5.2.L3",
+  "ENG.5.2.R3",
+  "ENG.5.2.V1",
+  "ENG.5.2.G1",
+  "ENG.5.2.S2",
+  "ENG.5.2.W2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Classroom objects, rules and subjects",
+   "ciktilar": [
+    "ENG.5.2.V1 Sınıf eşyaları ve dersleri adlandırır",
+    "ENG.5.2.G1 There is/are ve nesne zamirlerini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Sınıf eşyaları ve dersler",
+     "h": "<table class='t'><tr><th>Sınıf eşyası</th><th>Türkçe</th><th>Ders</th><th>Türkçe</th></tr><tr><td>rubber (eraser)</td><td>silgi</td><td>Maths</td><td>Matematik</td></tr><tr><td>pencil case</td><td>kalem kutusu</td><td>Science</td><td>Fen Bilimleri</td></tr><tr><td>rubbish bin</td><td>çöp kutusu</td><td>Social Studies</td><td>Sosyal Bilgiler</td></tr><tr><td>smartboard</td><td>akıllı tahta</td><td>P.E.</td><td>Beden Eğitimi</td></tr><tr><td>dictionary</td><td>sözlük</td><td>IT</td><td>Bilişim Teknolojileri</td></tr><tr><td>bookshelf</td><td>kitaplık</td><td>Religion and Morals</td><td>Din Kültürü</td></tr></table><p>Sınıf dili: <i>Raise your hand.</i> (Parmak kaldır.) <i>Can I borrow your rubber?</i> (Silgini ödünç alabilir miyim?) <i>Tidy up your desk.</i> (Sırânı topla.)</p>"
+    },
+    {
+     "b": "There is / There are ve nesne zamirleri",
+     "h": "<table class='t'><tr><th>Yapı</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>There is</td><td>Tekil</td><td>There is a new student in the class.</td></tr><tr><td>There are</td><td>Çoğul</td><td>There are fifty students in my class.</td></tr><tr><td>Is there …?</td><td>Soru</td><td>Is there a dictionary on the desk?</td></tr></table><table class='t'><tr><th>Özne zamiri</th><th>Nesne zamiri</th></tr><tr><td>I</td><td>me</td></tr><tr><td>you</td><td>you</td></tr><tr><td>he</td><td>him</td></tr><tr><td>she</td><td>her</td></tr><tr><td>we</td><td>us</td></tr><tr><td>they</td><td>them</td></tr></table><p><i>Can you give <b>me</b> your eraser? I like <b>her</b>.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"There ___ three posters on the wall.\" boşluğa ne gelir?",
+     "adim": [
+      "three posters çoğuldur",
+      "Çoğul için there are"
+     ],
+     "cevap": "are"
+    },
+    {
+     "s": "\"Can you help ___? (biz)\" boşluğunu doldurunuz.",
+     "adim": [
+      "we özne zamiridir",
+      "Fiilden sonra nesne zamiri gelir: us"
+     ],
+     "cevap": "us"
+    }
+   ],
+   "test": [
+    {
+     "s": "We use a ___ to find the meaning of a word.",
+     "o": [
+      "rubbish bin",
+      "dictionary",
+      "poster",
+      "seat"
+     ],
+     "d": 1,
+     "c": "Sözlük."
+    },
+    {
+     "s": "There ___ a smartboard in our classroom.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "d": 1,
+     "c": "Tekil → is."
+    },
+    {
+     "s": "Please give the book to ___. (he)",
+     "o": [
+      "he",
+      "his",
+      "him",
+      "she"
+     ],
+     "d": 2,
+     "c": "Nesne zamiri him."
+    },
+    {
+     "s": "In ___ class, we play basketball.",
+     "o": [
+      "Maths",
+      "P.E.",
+      "Turkish",
+      "IT"
+     ],
+     "d": 1,
+     "c": "Beden eğitimi."
+    },
+    {
+     "s": "\"Raise your hand\" parmak kaldır demektir.",
+     "dy": true,
+     "c": "Sınıf dili."
+    },
+    {
+     "s": "\"Silgi\" kelimesinin İngiliz İngilizcesindeki karşılığı nedir?",
+     "d": [
+      "rubber",
+      "a rubber"
+     ],
+     "c": "Rubber (AmE: eraser)."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Timetables, days and time",
+   "ciktilar": [
+    "ENG.5.2.S2 Ders programı ve saat hakkında soru sorup cevaplar",
+    "ENG.5.2.L3 Saat ve günle ilgili kısa konuşmaları anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Günler ve ders programı",
+     "h": "<p>Günler: <b>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</b>. Hafta içi <i>weekday</i>, hafta sonu <i>weekend</i>.</p><table class='t'><tr><th>Soru</th><th>Cevap</th></tr><tr><td>When do you have Science?</td><td>We have Science on Monday.</td></tr><tr><td>What time does the English class start?</td><td>It starts at nine o'clock.</td></tr><tr><td>What time does school finish?</td><td>It finishes at quarter past three.</td></tr></table><p>Günlerden önce <b>on</b>, saatlerden önce <b>at</b> kullanılır: <i>on Monday, at 9 o'clock</i>.</p>"
+    },
+    {
+     "b": "What time is it?",
+     "h": "<table class='t'><tr><th>Saat</th><th>İngilizce</th></tr><tr><td>08.00</td><td>It's eight o'clock.</td></tr><tr><td>08.15</td><td>It's quarter past eight.</td></tr><tr><td>08.30</td><td>It's half past eight.</td></tr><tr><td>08.45</td><td>It's quarter to nine.</td></tr><tr><td>08.10</td><td>It's ten past eight.</td></tr><tr><td>08.50</td><td>It's ten to nine.</td></tr></table><p class='not'>past = geçiyor (yarıma kadar), to = var (yarımdan sonra bir sonraki saate).</p><p>Sayılar 50-100: fifty, sixty, seventy, eighty, ninety, one hundred.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Saat 10.30'u İngilizce yazınız.",
+     "adim": [
+      "30 dakika = half",
+      "Yarım geçe: half past"
+     ],
+     "cevap": "It's half past ten."
+    },
+    {
+     "s": "Saat 3.45'i İngilizce yazınız.",
+     "adim": [
+      "45 dakika = 15 dakika kala",
+      "Bir sonraki saat 4",
+      "quarter to four"
+     ],
+     "cevap": "It's quarter to four."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"It's quarter past seven.\" Saat kaçtır?",
+     "o": [
+      "7.15",
+      "7.45",
+      "6.45",
+      "7.30"
+     ],
+     "d": 0,
+     "c": "quarter past = çeyrek geçe."
+    },
+    {
+     "s": "Which day comes after Wednesday?",
+     "o": [
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Monday"
+     ],
+     "d": 1,
+     "c": "Çarşamba → Perşembe."
+    },
+    {
+     "s": "We have Music ___ Friday.",
+     "o": [
+      "in",
+      "at",
+      "on",
+      "to"
+     ],
+     "d": 2,
+     "c": "Günlerden önce on."
+    },
+    {
+     "s": "Saturday and Sunday are weekdays.",
+     "dy": false,
+     "c": "Hafta sonudur."
+    },
+    {
+     "s": "\"Ninety\" 90 demektir.",
+     "dy": true,
+     "c": "90."
+    },
+    {
+     "s": "\"Seventy-five\" kaç eder? (rakamla)",
+     "d": [
+      "75"
+     ],
+     "c": "75.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Ders programı: \"Monday: Maths 9.00, English 10.00 / Tuesday: Science 9.00, P.E. 11.00\". \"When do we have P.E.?\" sorusunu cevaplayınız.",
+   "adim": [
+    "P.E. salı günü programda",
+    "Saat 11.00 = eleven o'clock"
+   ],
+   "cevap": "On Tuesday at eleven o'clock."
+  },
+  {
+   "s": "\"There are 60 students in the hall.\" cümlesindeki sayıyı İngilizce yazınız.",
+   "adim": [
+    "6 = six",
+    "60 = sixty"
+   ],
+   "cevap": "sixty"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"It's ten to twelve.\" Saat kaçtır?",
+   "o": [
+    "12.10",
+    "11.50",
+    "10.12",
+    "11.10"
+   ],
+   "d": 1,
+   "c": "12'ye 10 var."
+  },
+  {
+   "s": "Put your rubbish in the ___.",
+   "o": [
+    "bookshelf",
+    "rubbish bin",
+    "pencil case",
+    "desk"
+   ],
+   "d": 1,
+   "c": "Çöp kutusu."
+  },
+  {
+   "s": "Look at ___! (they)",
+   "o": [
+    "they",
+    "their",
+    "them",
+    "theirs"
+   ],
+   "d": 2,
+   "c": "Nesne zamiri them."
+  },
+  {
+   "s": "___ there a dictionary on the desk?",
+   "o": [
+    "Are",
+    "Is",
+    "Do",
+    "Does"
+   ],
+   "d": 1,
+   "c": "Tekil soru → Is there."
+  },
+  {
+   "s": "Which one is NOT a school subject?",
+   "o": [
+    "Maths",
+    "Science",
+    "Canteen",
+    "Art"
+   ],
+   "d": 2,
+   "c": "Kantin bir yer."
+  },
+  {
+   "s": "The English class starts ___ 9 o'clock.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "d": 2,
+   "c": "Saatten önce at."
+  },
+  {
+   "s": "\"Quarter\" 15 dakika anlamında kullanılır.",
+   "dy": true,
+   "c": "Çeyrek."
+  },
+  {
+   "s": "\"Can I borrow your pencil?\" izin isteme cümlesidir.",
+   "dy": true,
+   "c": "Ödünç alma isteği."
+  },
+  {
+   "s": "Haftanın ilk iş günü (Pazartesi) İngilizcede nedir?",
+   "d": [
+    "monday"
+   ],
+   "c": "Monday."
+  },
+  {
+   "s": "Saat 6.30: \"It's half past ___.\"",
+   "d": [
+    "six"
+   ],
+   "c": "six."
+  }
+ ]
+}

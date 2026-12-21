@@ -1,0 +1,300 @@
+{
+ "no": 8,
+ "ad": "Life in the Universe and Future",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.6.8.L3",
+  "ENG.6.8.R3",
+  "ENG.6.8.V1",
+  "ENG.6.8.G1",
+  "ENG.6.8.S3",
+  "ENG.6.8.W3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Planets and extreme weather",
+   "ciktilar": [
+    "ENG.6.8.V1 Gezegenleri ve aşırı hava olaylarını adlandırır",
+    "ENG.6.8.R3 Uzay ve hava olaylarıyla ilgili metinleri anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Gezegenler",
+     "h": "<table class='t'><tr><th>Gezegen</th><th>Özellik</th></tr><tr><td>Mercury</td><td>Güneş'e en yakın gezegen</td></tr><tr><td>Venus</td><td>En sıcak gezegen</td></tr><tr><td>Earth</td><td>Üzerinde yaşam olan gezegen</td></tr><tr><td>Mars</td><td>Kızıl gezegen</td></tr><tr><td>Jupiter</td><td>En büyük gezegen</td></tr><tr><td>Saturn</td><td>Halkalarıyla ünlü</td></tr><tr><td>Uranus / Neptune</td><td>Soğuk, uzak gezegenler</td></tr></table><p>Kelimeler: <i>orbit (yörünge), atmosphere (atmosfer), the Sun, the Moon, bright (parlak), far (uzak), close (yakın)</i>.</p>"
+    },
+    {
+     "b": "Aşırı hava olayları",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>storm / thunderstorm</td><td>fırtına / gök gürültülü fırtına</td></tr><tr><td>lightning / thunder</td><td>şimşek / gök gürültüsü</td></tr><tr><td>flood</td><td>sel</td></tr><tr><td>drought</td><td>kuraklık</td></tr><tr><td>tornado / hurricane</td><td>hortum / kasırga</td></tr><tr><td>blizzard</td><td>kar fırtınası</td></tr><tr><td>freezing</td><td>dondurucu</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Which planet is the biggest?\" sorusunu cevaplayınız.",
+     "adim": [
+      "Güneş Sistemi'nin en büyük gezegeni Jüpiter"
+     ],
+     "cevap": "Jupiter is the biggest planet."
+    },
+    {
+     "s": "Uzun süre yağmur yağmaması hangi doğa olayıdır?",
+     "adim": [
+      "Yağmursuzluk → kuraklık"
+     ],
+     "cevap": "drought"
+    }
+   ],
+   "test": [
+    {
+     "s": "Which planet is famous for its rings?",
+     "o": [
+      "Mars",
+      "Saturn",
+      "Mercury",
+      "Venus"
+     ],
+     "d": 1,
+     "c": "Satürn."
+    },
+    {
+     "s": "A ___ is a very strong snowstorm.",
+     "o": [
+      "blizzard",
+      "flood",
+      "drought",
+      "tornado"
+     ],
+     "d": 0,
+     "c": "Kar fırtınası."
+    },
+    {
+     "s": "The Earth moves around the Sun in an ___.",
+     "o": [
+      "orbit",
+      "atmosphere",
+      "ocean",
+      "island"
+     ],
+     "d": 0,
+     "c": "Yörünge."
+    },
+    {
+     "s": "Mars is called the Red Planet.",
+     "dy": true,
+     "c": "Kızıl gezegen."
+    },
+    {
+     "s": "\"Flood\" kuraklık demektir.",
+     "dy": false,
+     "c": "Sel."
+    },
+    {
+     "s": "\"Şimşek\" İngilizcede nedir?",
+     "d": [
+      "lightning"
+     ],
+     "c": "Lightning."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Life on Earth in the future",
+   "ciktilar": [
+    "ENG.6.8.S3 Gelecekle ilgili tahmin ve planlarını anlatır",
+    "ENG.6.8.G1 Be going to, will ve gelecek zaman soru eklerini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Will ve be going to",
+     "h": "<table class='t'><tr><th>Yapı</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>be going to</td><td>Plan / niyet</td><td>Scientists are going to build new space stations.</td></tr><tr><td>will</td><td>Tahmin (I think …)</td><td>I think new planets will have water.</td></tr><tr><td>won't</td><td>Olumsuz tahmin</td><td>People won't live on Mars soon.</td></tr></table><p>Tahmin kelimeleri: <i>I think, I hope, I expect, I suppose, probably, maybe</i>.</p>"
+    },
+    {
+     "b": "Gelecek zaman soru ekleri",
+     "h": "<p><i>The Earth will become warmer if we don't act quickly, <b>won't it</b>?</i></p><p><i>They are going to build robots, <b>aren't they</b>?</i></p><p>Kelimeler: <i>technology, population (nüfus), invent (icat etmek), predict (tahmin etmek), run out (tükenmek), source (kaynak)</i>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"I think robots ___ (do) our homework in the future.\" (tahmin)",
+     "adim": [
+      "Tahmin → will",
+      "will + yalın fiil"
+     ],
+     "cevap": "will do"
+    },
+    {
+     "s": "\"People will live on the Moon, ___?\" soru ekini yazınız.",
+     "adim": [
+      "Olumlu will",
+      "won't they"
+     ],
+     "cevap": "won't they"
+    }
+   ],
+   "test": [
+    {
+     "s": "Look at the clouds! It ___ rain.",
+     "o": [
+      "is going to",
+      "will be",
+      "going",
+      "is go to"
+     ],
+     "d": 0,
+     "c": "Kanıta dayalı → going to."
+    },
+    {
+     "s": "I hope we ___ find clean energy sources.",
+     "o": [
+      "will",
+      "are",
+      "going",
+      "did"
+     ],
+     "d": 0,
+     "c": "Tahmin/umut → will."
+    },
+    {
+     "s": "Oil will run out one day, ___?",
+     "o": [
+      "won't it",
+      "will it",
+      "doesn't it",
+      "isn't it"
+     ],
+     "d": 0,
+     "c": "Olumlu → won't it."
+    },
+    {
+     "s": "\"Population\" nüfus demektir.",
+     "dy": true,
+     "c": "Population."
+    },
+    {
+     "s": "\"won't\" sözcüğü \"will not\"ın kısaltmasıdır.",
+     "dy": true,
+     "c": "won't = will not."
+    },
+    {
+     "s": "\"İcat etmek\" İngilizcede hangi fiildir?",
+     "d": [
+      "invent",
+      "to invent"
+     ],
+     "c": "Invent."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"In the future, people will probably travel to Mars. Scientists are going to send a new rocket next year. I think there will be flying cars, but there won't be enough water for everyone.\" Bilim insanları gelecek yıl ne yapacak?",
+   "adim": [
+    "\"Scientists are going to send a new rocket next year\""
+   ],
+   "cevap": "Yeni bir roket gönderecekler."
+  },
+  {
+   "s": "\"Venus is ___ (hot) planet in our solar system.\"",
+   "adim": [
+    "Superlative → the hottest"
+   ],
+   "cevap": "the hottest"
+  }
+ ],
+ "test": [
+  {
+   "s": "Which planet is the closest to the Sun?",
+   "o": [
+    "Mercury",
+    "Neptune",
+    "Mars",
+    "Earth"
+   ],
+   "d": 0,
+   "c": "Merkür."
+  },
+  {
+   "s": "There was a ___ and many houses were under water.",
+   "o": [
+    "flood",
+    "drought",
+    "blizzard",
+    "orbit"
+   ],
+   "d": 0,
+   "c": "Sel."
+  },
+  {
+   "s": "I think cars ___ fly in 2050.",
+   "o": [
+    "will",
+    "are",
+    "did",
+    "going"
+   ],
+   "d": 0,
+   "c": "Tahmin."
+  },
+  {
+   "s": "We ___ visit the planetarium tomorrow. We have tickets.",
+   "o": [
+    "are going to",
+    "will be",
+    "went",
+    "go to"
+   ],
+   "d": 0,
+   "c": "Plan."
+  },
+  {
+   "s": "\"Predict\" ne demektir?",
+   "o": [
+    "tahmin etmek",
+    "icat etmek",
+    "yok etmek",
+    "korumak"
+   ],
+   "d": 0,
+   "c": "Tahmin."
+  },
+  {
+   "s": "Scientists are going to study Mars, ___?",
+   "o": [
+    "aren't they",
+    "won't they",
+    "don't they",
+    "are they"
+   ],
+   "d": 0,
+   "c": "going to → aren't they."
+  },
+  {
+   "s": "\"Freezing\" dondurucu soğuk demektir.",
+   "dy": true,
+   "c": "Freezing."
+  },
+  {
+   "s": "Jupiter is smaller than the Earth.",
+   "dy": false,
+   "c": "Jüpiter çok daha büyük."
+  },
+  {
+   "s": "\"Atmosfer\" İngilizcede nedir?",
+   "d": [
+    "atmosphere",
+    "the atmosphere"
+   ],
+   "c": "Atmosphere."
+  },
+  {
+   "s": "\"will not\" ifadesinin kısaltması nedir?",
+   "d": [
+    "won't",
+    "wont"
+   ],
+   "c": "won't."
+  }
+ ]
+}

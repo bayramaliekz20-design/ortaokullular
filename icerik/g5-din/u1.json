@@ -1,0 +1,309 @@
+{
+ "no": 1,
+ "ad": "Allah İnancı",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.5.1.1",
+  "DKAB.5.1.2",
+  "DKAB.5.1.3",
+  "DKAB.5.1.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Evrendeki düzen ve Allah'ın varlığı",
+   "ciktilar": [
+    "DKAB.5.1.1 Evrendeki düzen ile Allah'ın varlığı ve birliği arasında ilişki kurar",
+    "DKAB.5.1.2 Allah'ın her şeyi yaratan olduğunu fark eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Evrendeki düzen",
+     "h": "<p>Güneş her gün doğudan doğar, mevsimler sırayla gelir, gece ile gündüz birbirini izler. Evrendeki bu <b>düzen ve uyum</b>, her şeyin bir ölçüye göre yaratıldığını gösterir.</p><table class='t'><tr><th>Düzen örneği</th><th>Ne gösterir?</th></tr><tr><td>Dünya'nın Güneş çevresinde dönmesi</td><td>Mevsimlerin oluşması</td></tr><tr><td>Bitkilerin fotosentez yapması</td><td>Canlıların oksijen ve besin bulması</td></tr><tr><td>İnsan vücudundaki sistemler</td><td>Her organın bir görevi olması</td></tr></table><p>İslam'a göre bu düzeni kuran ve koruyan <b>Allah</b>'tır. Kur'an'da insanlar evrene bakıp düşünmeye davet edilir.</p>"
+    },
+    {
+     "b": "Allah'ın birliği (tevhid)",
+     "h": "<p>Allah'ın bir ve tek olduğuna inanmaya <b>tevhid</b> denir. Allah'ın eşi, benzeri, ortağı yoktur. Bu inanç <b>İhlas suresinde</b> şöyle anlatılır:</p><p class='not'>\"De ki: O Allah birdir. Allah her şeyden müstağnidir, her şey O'na muhtaçtır. O doğurmamış ve doğmamıştır. Hiçbir şey O'na denk değildir.\" (İhlas suresi, 1-4)</p><p>Allah'a ortak koşmaya <b>şirk</b> denir; İslam'da en büyük günahtır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mevsimlerin düzenli olarak birbirini izlemesi neyi gösterir?",
+     "adim": [
+      "Mevsimler belli bir sırayla gelir",
+      "Bu düzen rastgele değildir",
+      "İslam'a göre düzenin yaratıcısı Allah'tır"
+     ],
+     "cevap": "Evrende bir düzen olduğunu ve bu düzenin bir yaratıcısı bulunduğunu gösterir."
+    },
+    {
+     "s": "İhlas suresi hangi inanç esasını anlatır?",
+     "adim": [
+      "\"O Allah birdir\" ifadesi",
+      "Allah'ın tekliği → tevhid"
+     ],
+     "cevap": "Allah'ın birliğini (tevhid)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Allah'ın bir ve tek olduğuna inanmaya ne denir?",
+     "o": [
+      "Şirk",
+      "Tevhid",
+      "İbadet",
+      "Ahlak"
+     ],
+     "d": 1,
+     "c": "Tevhid."
+    },
+    {
+     "s": "Allah'a ortak koşmaya ne ad verilir?",
+     "o": [
+      "Şirk",
+      "Tevhid",
+      "Hamd",
+      "Şükür"
+     ],
+     "d": 0,
+     "c": "Şirk."
+    },
+    {
+     "s": "Hangisi evrendeki düzene örnek değildir?",
+     "o": [
+      "Gece ile gündüzün oluşması",
+      "Mevsimlerin sırayla gelmesi",
+      "Bir öğrencinin ödevini unutması",
+      "Ay'ın Dünya çevresinde dönmesi"
+     ],
+     "d": 2,
+     "c": "Bireysel bir unutkanlık düzen örneği değildir."
+    },
+    {
+     "s": "İhlas suresi Allah'ın birliğini anlatır.",
+     "dy": true,
+     "c": "Tevhid."
+    },
+    {
+     "s": "İslam'a göre evrendeki düzen tesadüfen oluşmuştur.",
+     "dy": false,
+     "c": "Allah tarafından yaratılmıştır."
+    },
+    {
+     "s": "Allah'ın birliğini anlatan, dört ayetlik sure hangisidir?",
+     "d": [
+      "ihlas",
+      "ihlas suresi",
+      "ihlâs"
+     ],
+     "c": "İhlas suresi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Allah'ın isim ve sıfatları, Allah sevgisi",
+   "ciktilar": [
+    "DKAB.5.1.3 Allah'ın bazı isim ve sıfatlarını açıklar",
+    "DKAB.5.1.4 Allah'ın sevgisini ve merhametini örneklerle açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Esmaü'l-Hüsna",
+     "h": "<p>Allah'ın güzel isimlerine <b>Esmaü'l-Hüsna</b> denir.</p><table class='t'><tr><th>İsim</th><th>Anlamı</th></tr><tr><td>Rahman</td><td>Dünyada bütün varlıklara merhamet eden</td></tr><tr><td>Rahîm</td><td>Ahirette müminlere merhamet eden</td></tr><tr><td>Halık</td><td>Yaratan</td></tr><tr><td>Rezzak</td><td>Rızık veren</td></tr><tr><td>Alîm</td><td>Her şeyi bilen</td></tr><tr><td>Basîr</td><td>Her şeyi gören</td></tr><tr><td>Semî</td><td>Her şeyi işiten</td></tr><tr><td>Vedûd</td><td>Çok seven, sevilmeye layık olan</td></tr></table>"
+    },
+    {
+     "b": "Allah'ın sevgisi ve merhameti",
+     "h": "<p>Allah'ın bize verdiği nimetler (sağlık, aile, yiyecekler, doğa) O'nun sevgi ve merhametinin işaretleridir. Müslümanlar her işe <b>besmele</b> ile başlar: <i>\"Bismillâhirrahmânirrahîm\"</i> (Rahman ve Rahîm olan Allah'ın adıyla).</p><p>Nimetlere karşı teşekkür etmeye <b>şükür</b> denir. Şükür; sözle (Elhamdülillah), davranışla (nimeti israf etmemek) ve ibadetle yapılır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Besmeledeki \"Rahman\" ve \"Rahîm\" isimlerinin anlamlarını yazınız.",
+     "adim": [
+      "Rahman: dünyada bütün canlılara merhamet eden",
+      "Rahîm: ahirette müminlere merhamet eden"
+     ],
+     "cevap": "Rahman: dünyada her varlığa; Rahîm: ahirette müminlere merhamet eden."
+    },
+    {
+     "s": "Ekmeği israf etmemek hangi kavramla ilgilidir?",
+     "adim": [
+      "Nimetin kıymetini bilmek",
+      "Davranışla teşekkür"
+     ],
+     "cevap": "Şükür (davranışla şükür)."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Rezzak\" isminin anlamı nedir?",
+     "o": [
+      "Yaratan",
+      "Rızık veren",
+      "Gören",
+      "İşiten"
+     ],
+     "d": 1,
+     "c": "Rızık veren."
+    },
+    {
+     "s": "Allah'ın güzel isimlerine ne denir?",
+     "o": [
+      "Esmaü'l-Hüsna",
+      "Hadis",
+      "Sünnet",
+      "Besmele"
+     ],
+     "d": 0,
+     "c": "Esmaü'l-Hüsna."
+    },
+    {
+     "s": "\"Her şeyi bilen\" anlamındaki isim hangisidir?",
+     "o": [
+      "Basîr",
+      "Alîm",
+      "Halık",
+      "Semî"
+     ],
+     "d": 1,
+     "c": "Alîm."
+    },
+    {
+     "s": "Besmele \"Rahman ve Rahîm olan Allah'ın adıyla\" demektir.",
+     "dy": true,
+     "c": "Besmele."
+    },
+    {
+     "s": "Şükür yalnızca sözle yapılır.",
+     "dy": false,
+     "c": "Davranış ve ibadetle de yapılır."
+    },
+    {
+     "s": "\"Elhamdülillah\" diyerek nimetlere teşekkür etmeye ne denir?",
+     "d": [
+      "şükür",
+      "sukur"
+     ],
+     "c": "Şükür."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Hiçbir şey O'na denk değildir.\" ayeti ile \"Halık\" ismi arasında nasıl bir ilişki kurulabilir?",
+   "adim": [
+    "Allah her şeyin yaratıcısıdır (Halık)",
+    "Yaratılanlar yaratıcıya denk olamaz",
+    "Bu, tevhid inancını destekler"
+   ],
+   "cevap": "Her şeyi yaratan Allah'tır; yaratılmış hiçbir şey O'na denk olamaz."
+  },
+  {
+   "s": "Bir öğrenci her sabah kahvaltıdan önce besmele çekiyor, sonra \"Elhamdülillah\" diyor. Bu davranışlar neyi gösterir?",
+   "adim": [
+    "Besmele: işe Allah'ın adıyla başlamak",
+    "Elhamdülillah: şükür"
+   ],
+   "cevap": "Allah'ı anarak işe başlamayı ve nimete şükretmeyi."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Her şeyi gören\" anlamındaki isim hangisidir?",
+   "o": [
+    "Basîr",
+    "Semî",
+    "Alîm",
+    "Vedûd"
+   ],
+   "d": 0,
+   "c": "Basîr."
+  },
+  {
+   "s": "Tevhid inancının karşıtı hangisidir?",
+   "o": [
+    "Şirk",
+    "Şükür",
+    "Merhamet",
+    "Sabır"
+   ],
+   "d": 0,
+   "c": "Şirk."
+  },
+  {
+   "s": "Hangisi davranışla şükre örnektir?",
+   "o": [
+    "Suyu boşa akıtmamak",
+    "Yemeği israf etmek",
+    "Kitabı yırtmak",
+    "Işıkları açık bırakmak"
+   ],
+   "d": 0,
+   "c": "Nimeti korumak."
+  },
+  {
+   "s": "\"Vedûd\" isminin anlamı hangisidir?",
+   "o": [
+    "Çok seven",
+    "Rızık veren",
+    "Yaratan",
+    "Bilen"
+   ],
+   "d": 0,
+   "c": "Vedûd."
+  },
+  {
+   "s": "İhlas suresine göre hangisi yanlıştır?",
+   "o": [
+    "Allah birdir.",
+    "Allah doğurmamıştır.",
+    "Allah'ın bir benzeri vardır.",
+    "Her şey O'na muhtaçtır."
+   ],
+   "d": 2,
+   "c": "Hiçbir şey O'na denk değildir."
+  },
+  {
+   "s": "Kur'an insanları evrene bakarak ne yapmaya davet eder?",
+   "o": [
+    "Düşünmeye",
+    "Unutmaya",
+    "Korkmaya",
+    "Uyumaya"
+   ],
+   "d": 0,
+   "c": "Tefekkür."
+  },
+  {
+   "s": "\"Halık\" yaratan demektir.",
+   "dy": true,
+   "c": "Halık."
+  },
+  {
+   "s": "Rahîm ismi, Allah'ın ahirette müminlere merhamet etmesini ifade eder.",
+   "dy": true,
+   "c": "Rahîm."
+  },
+  {
+   "s": "Allah'ın her şeyi işittiğini bildiren isim nedir?",
+   "d": [
+    "semi",
+    "semî",
+    "es-semi"
+   ],
+   "c": "Semî."
+  },
+  {
+   "s": "Allah'ın her şeyi yarattığını bildiren isim nedir?",
+   "d": [
+    "halik",
+    "halık",
+    "hâlık",
+    "el-halik"
+   ],
+   "c": "Halık."
+  }
+ ]
+}

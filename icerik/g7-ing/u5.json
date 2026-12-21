@@ -1,0 +1,298 @@
+{
+ "no": 5,
+ "ad": "Television",
+ "saat": 16,
+ "ciktilar": [
+  "E7.5.L1",
+  "E7.5.SI1",
+  "E7.5.SP1",
+  "E7.5.R1",
+  "E7.5.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "TV programs and preferences",
+   "ciktilar": [
+    "E7.5.SI1 Başkalarının tercihleri hakkında sorular sorar",
+    "E7.5.SP1 Tercihlerini ifade eder"
+   ],
+   "anlatim": [
+    {
+     "b": "TV programları",
+     "h": "<table class='t'><tr><th>Program</th><th>Türkçe</th></tr><tr><td>news</td><td>haberler</td></tr><tr><td>documentary</td><td>belgesel</td></tr><tr><td>talk show</td><td>sohbet programı</td></tr><tr><td>reality show</td><td>gerçeklik şovu</td></tr><tr><td>soap opera</td><td>pembe dizi</td></tr><tr><td>cartoon</td><td>çizgi film</td></tr><tr><td>quiz show</td><td>yarışma</td></tr><tr><td>sports program</td><td>spor programı</td></tr><tr><td>sitcom</td><td>durum komedisi</td></tr></table>"
+    },
+    {
+     "b": "Tercih ve fikir bildirme",
+     "h": "<table class='t'><tr><th>İşlev</th><th>Örnek</th></tr><tr><td>Tercih</td><td>I prefer documentaries to soap operas.</td></tr><tr><td>Favori</td><td>My favourite TV program is a quiz show.</td></tr><tr><td>Fikir</td><td>I think reality shows are pretty boring.</td></tr><tr><td>Fikir sorma</td><td>What do you think about cartoons?</td></tr></table><p>Sıfatlar: <i>amusing/funny, boring, educational (öğretici), exciting, informative (bilgilendirici), violent (şiddet içeren)</i>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"I like documentaries more than cartoons.\" cümlesini prefer ile yazınız.",
+     "adim": [
+      "prefer A to B"
+     ],
+     "cevap": "I prefer documentaries to cartoons."
+    },
+    {
+     "s": "Haberleri hangi sıfatla tanımlarsınız? (bilgilendirici)",
+     "adim": [
+      "Bilgi veren → informative"
+     ],
+     "cevap": "informative"
+    }
+   ],
+   "test": [
+    {
+     "s": "A program about animals and nature is a ___.",
+     "o": [
+      "soap opera",
+      "documentary",
+      "sitcom",
+      "quiz show"
+     ],
+     "d": 1,
+     "c": "Belgesel."
+    },
+    {
+     "s": "She ___ talk shows to reality shows.",
+     "o": [
+      "prefers",
+      "likes than",
+      "prefer",
+      "is prefer"
+     ],
+     "d": 0,
+     "c": "prefers … to."
+    },
+    {
+     "s": "\"What do you think about soap operas?\" — \"___\"",
+     "o": [
+      "I think they are boring.",
+      "At 8 p.m.",
+      "On channel 5.",
+      "Yes, I do."
+     ],
+     "d": 0,
+     "c": "Fikir."
+    },
+    {
+     "s": "\"Educational\" öğretici demektir.",
+     "dy": true,
+     "c": "Educational."
+    },
+    {
+     "s": "A cartoon is a program about news.",
+     "dy": false,
+     "c": "Çizgi film."
+    },
+    {
+     "s": "\"Haberler\" İngilizcede nedir?",
+     "d": [
+      "news",
+      "the news"
+     ],
+     "c": "News."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Routines and past experiences about TV",
+   "ciktilar": [
+    "E7.5.SI2 Geçmiş olaylar ve kişisel deneyimler hakkında konuşur",
+    "E7.5.L1 Günlük rutin ve tercihlerle ilgili konuşmaları anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Rutinler",
+     "h": "<p><i>I never/sometimes/often/usually/always watch football matches at weekends. I can't wait for it!</i></p><p>TV ile ilgili kelimeler: <i>channel (kanal), remote control (kumanda), episode (bölüm), series (dizi), audience (izleyici), broadcast (yayınlamak)</i>.</p>"
+    },
+    {
+     "b": "Geçmişte izlediklerimiz",
+     "h": "<table class='t'><tr><th>Soru</th><th>Cevap</th></tr><tr><td>Did you watch the match last night?</td><td>Yes, I did. It was exciting! / No, I didn't.</td></tr><tr><td>What did you watch yesterday?</td><td>I watched a documentary about whales.</td></tr><tr><td>Was it interesting?</td><td>Yes, it was. / No, it wasn't.</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Did you watch the news yesterday?\" — Evet, izledim, bilgilendiriciydi.",
+     "adim": [
+      "Kısa cevap: Yes, I did.",
+      "It was informative."
+     ],
+     "cevap": "Yes, I did. It was informative."
+    },
+    {
+     "s": "\"The new series is on channel 4 every Tuesday.\" Dizi ne zaman yayınlanır?",
+     "adim": [
+      "every Tuesday"
+     ],
+     "cevap": "Her salı."
+    }
+   ],
+   "test": [
+    {
+     "s": "I lost the ___. I can't change the channel.",
+     "o": [
+      "remote control",
+      "episode",
+      "audience",
+      "series"
+     ],
+     "d": 0,
+     "c": "Kumanda."
+    },
+    {
+     "s": "What ___ you watch last night?",
+     "o": [
+      "did",
+      "do",
+      "were",
+      "was"
+     ],
+     "d": 0,
+     "c": "Geçmiş soru."
+    },
+    {
+     "s": "He ___ watches horror films. He hates them.",
+     "o": [
+      "never",
+      "always",
+      "usually",
+      "often"
+     ],
+     "d": 0,
+     "c": "Asla."
+    },
+    {
+     "s": "\"Episode\" bölüm demektir.",
+     "dy": true,
+     "c": "Episode."
+    },
+    {
+     "s": "\"Did you watched the film?\" doğrudur.",
+     "dy": false,
+     "c": "Did you watch."
+    },
+    {
+     "s": "\"Kanal\" İngilizcede nedir?",
+     "d": [
+      "channel",
+      "a channel"
+     ],
+     "c": "Channel."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Diyalog: \"A: Did you watch the quiz show last night? B: No, I didn't. I prefer documentaries. I watched one about the ocean. It was very educational.\" B dün akşam ne izledi?",
+   "adim": [
+    "\"I watched one about the ocean\" → belgesel"
+   ],
+   "cevap": "Okyanus hakkında bir belgesel."
+  },
+  {
+   "s": "\"I think reality shows are ___ (sıkıcı).\"",
+   "adim": [
+    "boring"
+   ],
+   "cevap": "boring"
+  }
+ ],
+ "test": [
+  {
+   "s": "Which is a funny program?",
+   "o": [
+    "news",
+    "sitcom",
+    "documentary",
+    "weather forecast"
+   ],
+   "d": 1,
+   "c": "Komedi."
+  },
+  {
+   "s": "My favourite TV program ___ a cartoon.",
+   "o": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "d": 0,
+   "c": "is."
+  },
+  {
+   "s": "\"Did they like the film?\" — \"No, they ___.\"",
+   "o": [
+    "didn't",
+    "don't",
+    "weren't",
+    "did"
+   ],
+   "d": 0,
+   "c": "No, they didn't."
+  },
+  {
+   "s": "People who watch a TV program are the ___.",
+   "o": [
+    "audience",
+    "channel",
+    "remote",
+    "episode"
+   ],
+   "d": 0,
+   "c": "İzleyici."
+  },
+  {
+   "s": "Violent films are not good for children. \"Violent\" = ?",
+   "o": [
+    "şiddet içeren",
+    "eğlenceli",
+    "öğretici",
+    "sıkıcı"
+   ],
+   "d": 0,
+   "c": "Şiddet."
+  },
+  {
+   "s": "I prefer quiz shows ___ talk shows.",
+   "o": [
+    "to",
+    "than",
+    "from",
+    "with"
+   ],
+   "d": 0,
+   "c": "prefer … to."
+  },
+  {
+   "s": "\"Soap opera\" pembe dizi demektir.",
+   "dy": true,
+   "c": "Soap opera."
+  },
+  {
+   "s": "\"I can't wait for it\" ifadesi sabırsızlık/heyecan bildirir.",
+   "dy": true,
+   "c": "Sabırsızlıkla bekliyorum."
+  },
+  {
+   "s": "\"Belgesel\" İngilizcede nedir?",
+   "d": [
+    "documentary",
+    "a documentary"
+   ],
+   "c": "Documentary."
+  },
+  {
+   "s": "\"What ___ you think about the news?\" (fikir sorusu)",
+   "d": [
+    "do"
+   ],
+   "c": "Do."
+  }
+ ]
+}

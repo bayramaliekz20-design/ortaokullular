@@ -1,0 +1,299 @@
+{
+ "no": 2,
+ "ad": "Sports",
+ "saat": 16,
+ "ciktilar": [
+  "E7.2.L1",
+  "E7.2.SI1",
+  "E7.2.SP1",
+  "E7.2.R1",
+  "E7.2.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Frequency adverbs and routines",
+   "ciktilar": [
+    "E7.2.L1 Sıklık zarflarını tanır",
+    "E7.2.SI1 Olayların sıklığıyla ilgili sorular sorar"
+   ],
+   "anlatim": [
+    {
+     "b": "How often?",
+     "h": "<table class='t'><tr><th>Soru</th><th>Cevap</th></tr><tr><td>How often do you exercise?</td><td>Twice a week.</td></tr><tr><td>How often does he train?</td><td>Every day.</td></tr><tr><td>How often do they play tennis?</td><td>Once a month.</td></tr></table><p><i>once (bir kez), twice (iki kez), three times (üç kez) + a day/week/month/year</i>.</p>"
+    },
+    {
+     "b": "Sıklık zarfları",
+     "h": "<p><b>always > usually > often > sometimes > rarely/seldom > never</b></p><p><i>He <b>usually</b> goes jogging in the park. I <b>never</b> go on a diet.</i></p><table class='t'><tr><th>Spor</th><th>Fiil</th></tr><tr><td>football, basketball, tennis, chess</td><td>play</td></tr><tr><td>swimming, jogging, skiing, cycling</td><td>go</td></tr><tr><td>karate, judo, gymnastics, yoga</td><td>do</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"I play tennis on Mondays and Thursdays.\" How often?",
+     "adim": [
+      "Haftada iki gün",
+      "twice a week"
+     ],
+     "cevap": "Twice a week."
+    },
+    {
+     "s": "Boşluğa play, go veya do yazınız: \"She ___ karate.\"",
+     "adim": [
+      "Dövüş sporları ve bireysel disiplinler do ile"
+     ],
+     "cevap": "does"
+    }
+   ],
+   "test": [
+    {
+     "s": "He ___ swimming every summer.",
+     "o": [
+      "plays",
+      "goes",
+      "does",
+      "makes"
+     ],
+     "d": 1,
+     "c": "go swimming."
+    },
+    {
+     "s": "\"How often do you watch matches?\" — \"___\"",
+     "o": [
+      "At 9 p.m.",
+      "Once a week.",
+      "In the stadium.",
+      "With my dad."
+     ],
+     "d": 1,
+     "c": "Sıklık."
+    },
+    {
+     "s": "Which adverb means \"%0\"?",
+     "o": [
+      "always",
+      "sometimes",
+      "never",
+      "often"
+     ],
+     "d": 2,
+     "c": "Never."
+    },
+    {
+     "s": "\"We do yoga.\" doğru bir kullanımdır.",
+     "dy": true,
+     "c": "do yoga."
+    },
+    {
+     "s": "\"Twice\" üç kez demektir.",
+     "dy": false,
+     "c": "İki kez."
+    },
+    {
+     "s": "\"Bir kez\" İngilizcede nedir?",
+     "d": [
+      "once"
+     ],
+     "c": "Once."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Talking about sports with reasons",
+   "ciktilar": [
+    "E7.2.SP1 Rutinlerini sıklık zarflarıyla ve sebepleriyle anlatır",
+    "E7.2.R1 Spor rutinleriyle ilgili metinleri anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Spor kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>train</td><td>antrenman yapmak</td></tr><tr><td>tournament</td><td>turnuva</td></tr><tr><td>champion</td><td>şampiyon</td></tr><tr><td>score a goal</td><td>gol atmak</td></tr><tr><td>win / lose</td><td>kazanmak / kaybetmek</td></tr><tr><td>healthy diet</td><td>sağlıklı beslenme</td></tr><tr><td>go on a diet</td><td>diyet yapmak</td></tr></table>"
+    },
+    {
+     "b": "Sebep ve açıklama",
+     "h": "<p><i>She eats healthy food <b>because</b> she wants to be fit. He trains every day <b>to</b> win the tournament.</i></p><p>Tercih: <i>I <b>prefer</b> swimming <b>to</b> running.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Why does she train every day?\" — Turnuvayı kazanmak istiyor.",
+     "adim": [
+      "Sebep: because she wants to …",
+      "win the tournament"
+     ],
+     "cevap": "Because she wants to win the tournament."
+    },
+    {
+     "s": "\"Koşmaya yüzmeyi tercih ederim.\" İngilizce yazınız.",
+     "adim": [
+      "prefer A to B",
+      "swimming to running"
+     ],
+     "cevap": "I prefer swimming to running."
+    }
+   ],
+   "test": [
+    {
+     "s": "A person who wins the final is the ___.",
+     "o": [
+      "champion",
+      "coach",
+      "referee",
+      "player"
+     ],
+     "d": 0,
+     "c": "Şampiyon."
+    },
+    {
+     "s": "She ___ trains on Sundays. She always rests.",
+     "o": [
+      "never",
+      "always",
+      "usually",
+      "often"
+     ],
+     "d": 0,
+     "c": "Asla."
+    },
+    {
+     "s": "Our team ___ the match yesterday. We were sad.",
+     "o": [
+      "won",
+      "lost",
+      "scored",
+      "trained"
+     ],
+     "d": 1,
+     "c": "Kaybetti."
+    },
+    {
+     "s": "\"Tournament\" turnuva demektir.",
+     "dy": true,
+     "c": "Tournament."
+    },
+    {
+     "s": "\"I prefer football than basketball.\" doğrudur.",
+     "dy": false,
+     "c": "prefer … to …"
+    },
+    {
+     "s": "\"Gol atmak\": ___ a goal",
+     "d": [
+      "score"
+     ],
+     "c": "Score."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Kaan is a basketball player. He trains three times a week. He always eats healthy food because he wants to be strong. He never plays computer games late at night.\" Kaan haftada kaç kez antrenman yapar?",
+   "adim": [
+    "\"He trains three times a week\""
+   ],
+   "cevap": "Haftada üç kez."
+  },
+  {
+   "s": "\"She rarely goes cycling.\" Rarely ne anlama gelir?",
+   "adim": [
+    "Sıklık zarfı",
+    "Çok az"
+   ],
+   "cevap": "Nadiren."
+  }
+ ],
+ "test": [
+  {
+   "s": "They ___ football after school.",
+   "o": [
+    "play",
+    "go",
+    "do",
+    "make"
+   ],
+   "d": 0,
+   "c": "play football."
+  },
+  {
+   "s": "I ___ go jogging. Maybe once a year.",
+   "o": [
+    "rarely",
+    "always",
+    "usually",
+    "often"
+   ],
+   "d": 0,
+   "c": "Nadiren."
+  },
+  {
+   "s": "How often ___ she do gymnastics?",
+   "o": [
+    "do",
+    "does",
+    "is",
+    "are"
+   ],
+   "d": 1,
+   "c": "she → does."
+  },
+  {
+   "s": "Which one is NOT a sport?",
+   "o": [
+    "judo",
+    "chess",
+    "tournament",
+    "skiing"
+   ],
+   "d": 2,
+   "c": "Turnuva."
+  },
+  {
+   "s": "He trains hard ___ he wants to be a champion.",
+   "o": [
+    "because",
+    "but",
+    "or",
+    "so"
+   ],
+   "d": 0,
+   "c": "Sebep."
+  },
+  {
+   "s": "\"Three times a day\" ne demektir?",
+   "o": [
+    "günde üç kez",
+    "haftada üç kez",
+    "yılda üç kez",
+    "üç günde bir"
+   ],
+   "d": 0,
+   "c": "Günde üç kez."
+  },
+  {
+   "s": "\"go skiing\" doğru bir kullanımdır.",
+   "dy": true,
+   "c": "go + -ing."
+  },
+  {
+   "s": "\"Always\" ile \"never\" aynı anlamdadır.",
+   "dy": false,
+   "c": "Zıt."
+  },
+  {
+   "s": "\"İki kez\" İngilizcede nedir?",
+   "d": [
+    "twice",
+    "two times"
+   ],
+   "c": "Twice."
+  },
+  {
+   "s": "\"She ___ (do) karate every Friday.\"",
+   "d": [
+    "does"
+   ],
+   "c": "Does."
+  }
+ ]
+}

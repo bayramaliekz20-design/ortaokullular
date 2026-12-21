@@ -1,0 +1,302 @@
+{
+ "no": 6,
+ "ad": "Celebrations",
+ "saat": 12,
+ "ciktilar": [
+  "E7.6.L1",
+  "E7.6.SI1",
+  "E7.6.SP1",
+  "E7.6.R1",
+  "E7.6.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Offers, accepting and refusing",
+   "ciktilar": [
+    "E7.6.SP1 Öneride bulunur, kabul eder ve reddeder",
+    "E7.6.L1 Öneri, ihtiyaç ve miktarla ilgili sözleri tanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Would you like …?",
+     "h": "<table class='t'><tr><th>İkram/teklif</th><th>Kabul</th><th>Ret</th></tr><tr><td>Would you like some cake?</td><td>Yes, please. Just a little.</td><td>No, thanks. I am full.</td></tr><tr><td>Would you like a sandwich?</td><td>Yes, I'd love one.</td><td>No, thank you. I'm not hungry.</td></tr><tr><td>I'll get a juice. Would you like one?</td><td>Sure, thanks!</td><td>No, I'm fine, thanks.</td></tr></table>"
+    },
+    {
+     "b": "Kutlama kelimeleri",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>guest / guest list</td><td>misafir / davetli listesi</td></tr><tr><td>decorate</td><td>süslemek</td></tr><tr><td>balloon</td><td>balon</td></tr><tr><td>candle</td><td>mum</td></tr><tr><td>invitation card</td><td>davetiye</td></tr><tr><td>surprise party</td><td>sürpriz parti</td></tr><tr><td>host</td><td>ev sahibi</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Misafirinize çay ikram ediniz.",
+     "adim": [
+      "Kibar ikram: Would you like …?"
+     ],
+     "cevap": "Would you like some tea?"
+    },
+    {
+     "s": "\"Would you like some pizza?\" Tok olduğunuz için reddediniz.",
+     "adim": [
+      "No, thanks + sebep",
+      "I'm full"
+     ],
+     "cevap": "No, thanks. I'm full."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Would you like some lemonade?\" — \"___\"",
+     "o": [
+      "Yes, please.",
+      "Yes, I would like it is.",
+      "I am lemonade.",
+      "No, I am."
+     ],
+     "d": 0,
+     "c": "Kabul."
+    },
+    {
+     "s": "We put ___ on the birthday cake.",
+     "o": [
+      "candles",
+      "guests",
+      "invitations",
+      "hosts"
+     ],
+     "d": 0,
+     "c": "Mum."
+    },
+    {
+     "s": "Which one is a refusal?",
+     "o": [
+      "Yes, please.",
+      "No, thanks. I'm full.",
+      "Sure!",
+      "I'd love one."
+     ],
+     "d": 1,
+     "c": "Ret."
+    },
+    {
+     "s": "\"Decorate\" süslemek demektir.",
+     "dy": true,
+     "c": "Decorate."
+    },
+    {
+     "s": "\"Host\" partideki misafir demektir.",
+     "dy": false,
+     "c": "Ev sahibi."
+    },
+    {
+     "s": "\"Davetiye\" İngilizcede: invitation ___",
+     "d": [
+      "card",
+      "invitation card"
+     ],
+     "c": "Card."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Arrangements, needs and quantity",
+   "ciktilar": [
+    "E7.6.SI1 Hazırlık ve işlem sırası hakkında konuşur",
+    "E7.6.SP2 İhtiyaç ve miktar bildirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Sıralama",
+     "h": "<p>Bir partiyi hazırlamayı sıralı anlatırız: <i><b>First</b>, you should prepare a guest list. <b>Then</b>, you should decorate your place. <b>After that</b>, send the invitation cards. <b>Finally</b>, prepare lots of food.</i></p>"
+    },
+    {
+     "b": "İhtiyaç ve miktar",
+     "h": "<table class='t'><tr><th>Sayılabilen</th><th>Sayılamayan</th><th>Her ikisi</th></tr><tr><td>How many balloons do we need?</td><td>How much juice do we need?</td><td>some (olumlu), any (olumsuz/soru)</td></tr><tr><td>a few / many</td><td>a little / much</td><td>a lot of / lots of</td></tr></table><p><i>We need <b>some</b> paper plates. We don't need <b>any</b> candles. How <b>many</b> guests are there? How <b>much</b> cake do you want? — Just a little.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"How ___ sugar do we need?\" boşluğa ne gelir?",
+     "adim": [
+      "sugar sayılamaz",
+      "How much"
+     ],
+     "cevap": "much"
+    },
+    {
+     "s": "Parti hazırlığını sıralayınız: (a) decorate (b) make a guest list (c) prepare food",
+     "adim": [
+      "İlk olarak misafir listesi",
+      "Sonra süsleme",
+      "En son yemek"
+     ],
+     "cevap": "b – a – c (First, … Then, … Finally, …)"
+    }
+   ],
+   "test": [
+    {
+     "s": "We don't have ___ balloons.",
+     "o": [
+      "some",
+      "any",
+      "much",
+      "a little"
+     ],
+     "d": 1,
+     "c": "Olumsuz → any."
+    },
+    {
+     "s": "How ___ guests are coming?",
+     "o": [
+      "much",
+      "many",
+      "any",
+      "little"
+     ],
+     "d": 1,
+     "c": "Sayılabilir."
+    },
+    {
+     "s": "___, buy a cake. Then, invite your friends.",
+     "o": [
+      "Finally",
+      "First",
+      "After",
+      "Last"
+     ],
+     "d": 1,
+     "c": "İlk adım."
+    },
+    {
+     "s": "\"A little\" sayılamayan isimlerle kullanılır.",
+     "dy": true,
+     "c": "a little juice."
+    },
+    {
+     "s": "\"How many milk?\" doğrudur.",
+     "dy": false,
+     "c": "How much milk."
+    },
+    {
+     "s": "Sıralamada son adım için hangi kelime kullanılır? (F ile başlar)",
+     "d": [
+      "finally",
+      "lastly"
+     ],
+     "c": "Finally."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"To organize a birthday party, first, you should make a guest list. Then, buy some balloons and decorate the room. After that, order a big cake. Finally, don't forget the candles!\" Odayı süslemeden önce ne yapılmalı?",
+   "adim": [
+    "Sıra: guest list → balloons & decorate",
+    "Süslemeden önce davetli listesi"
+   ],
+   "cevap": "Davetli listesi hazırlanmalı (ve balon alınmalı)."
+  },
+  {
+   "s": "\"Would you like some more rice?\" Biraz almak istiyorsunuz; cevap veriniz.",
+   "adim": [
+    "Yes, please + just a little"
+   ],
+   "cevap": "Yes, please. Just a little."
+  }
+ ],
+ "test": [
+  {
+   "s": "Would you like ___ coffee?",
+   "o": [
+    "some",
+    "many",
+    "a few",
+    "any"
+   ],
+   "d": 0,
+   "c": "Teklifte some."
+  },
+  {
+   "s": "We need ___ chairs for the guests.",
+   "o": [
+    "a lot of",
+    "much",
+    "a little",
+    "any"
+   ],
+   "d": 0,
+   "c": "Çok sayıda."
+  },
+  {
+   "s": "\"Is there ___ cake left?\" — \"No, there isn't.\"",
+   "o": [
+    "any",
+    "some",
+    "many",
+    "a few"
+   ],
+   "d": 0,
+   "c": "Soru → any."
+  },
+  {
+   "s": "Which is NOT a sequence word?",
+   "o": [
+    "first",
+    "then",
+    "finally",
+    "because"
+   ],
+   "d": 3,
+   "c": "Because sebep."
+  },
+  {
+   "s": "\"I'm full.\" ne demektir?",
+   "o": [
+    "Doydum.",
+    "Acıktım.",
+    "Yoruldum.",
+    "Hazırım."
+   ],
+   "d": 0,
+   "c": "Tokum."
+  },
+  {
+   "s": "How ___ lemonade do we need? — Two litres.",
+   "o": [
+    "much",
+    "many",
+    "few",
+    "any"
+   ],
+   "d": 0,
+   "c": "Sayılamaz."
+  },
+  {
+   "s": "\"Surprise party\" sürpriz parti demektir.",
+   "dy": true,
+   "c": "Surprise party."
+  },
+  {
+   "s": "\"Would you like …?\" ifadesi bir şey ikram ederken kullanılır.",
+   "dy": true,
+   "c": "İkram."
+  },
+  {
+   "s": "\"Misafir\" İngilizcede nedir?",
+   "d": [
+    "guest",
+    "a guest"
+   ],
+   "c": "Guest."
+  },
+  {
+   "s": "\"How ___ balloons do we need?\"",
+   "d": [
+    "many"
+   ],
+   "c": "Many."
+  }
+ ]
+}

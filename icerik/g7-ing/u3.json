@@ -1,0 +1,299 @@
+{
+ "no": 3,
+ "ad": "Biographies",
+ "saat": 16,
+ "ciktilar": [
+  "E7.3.L1",
+  "E7.3.SI1",
+  "E7.3.SP1",
+  "E7.3.R1",
+  "E7.3.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Past events: was/were and regular verbs",
+   "ciktilar": [
+    "E7.3.L1 Geçmiş olay ve tarihleri içeren konuşmalarda bilgileri tanır",
+    "E7.3.SI1 Belirli zamanlı geçmiş olaylar hakkında konuşur"
+   ],
+   "anlatim": [
+    {
+     "b": "Simple Past",
+     "h": "<p><b>was/were:</b> <i>She <b>was</b> a hardworking person.</i> <b>Düzenli fiiller -ed:</b> <i>move → moved, die → died, graduate → graduated, marry → married</i>.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>He moved to Manchester.</td><td>He didn't move …</td><td>Did he move …?</td></tr><tr><td>She was born in 1970.</td><td>She wasn't born …</td><td>Where was she born?</td></tr></table>"
+    },
+    {
+     "b": "Hayat olayları",
+     "h": "<table class='t'><tr><th>İfade</th><th>Türkçe</th></tr><tr><td>be born</td><td>doğmak</td></tr><tr><td>grow up</td><td>büyümek</td></tr><tr><td>graduate (from)</td><td>mezun olmak</td></tr><tr><td>get married / engaged</td><td>evlenmek / nişanlanmak</td></tr><tr><td>win an award</td><td>ödül kazanmak</td></tr><tr><td>die</td><td>ölmek</td></tr></table><p>Tarih: <i><b>in</b> 1970, <b>on</b> 5 May 1970, <b>at</b> the age of 20</i>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Aziz Sancar ___ (born) in Mardin in 1946.\" boşluğunu doldurunuz.",
+     "adim": [
+      "Doğum → be born",
+      "Geçmiş, tekil: was born"
+     ],
+     "cevap": "was born"
+    },
+    {
+     "s": "\"When did she graduate?\" — 1995'te. Cevabı yazınız.",
+     "adim": [
+      "Yıl → in",
+      "graduated"
+     ],
+     "cevap": "She graduated in 1995."
+    }
+   ],
+   "test": [
+    {
+     "s": "Mozart ___ born in 1756.",
+     "o": [
+      "is",
+      "was",
+      "were",
+      "did"
+     ],
+     "d": 1,
+     "c": "was born."
+    },
+    {
+     "s": "They ___ married in 2010.",
+     "o": [
+      "get",
+      "got",
+      "gets",
+      "getting"
+     ],
+     "d": 1,
+     "c": "got married."
+    },
+    {
+     "s": "Where ___ Atatürk born?",
+     "o": [
+      "did",
+      "was",
+      "were",
+      "is"
+     ],
+     "d": 1,
+     "c": "Where was … born?"
+    },
+    {
+     "s": "\"Graduate\" mezun olmak demektir.",
+     "dy": true,
+     "c": "Graduate."
+    },
+    {
+     "s": "\"on 1990\" doğru kullanımdır.",
+     "dy": false,
+     "c": "in 1990."
+    },
+    {
+     "s": "\"die\" fiilinin geçmiş hali nedir?",
+     "d": [
+      "died"
+     ],
+     "c": "Died."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Irregular verbs and life stories",
+   "ciktilar": [
+    "E7.3.SP1 Geçmiş olayları ve deneyimleri anlatır",
+    "E7.3.R1 Biyografilerde isim ve tarih gibi bilgileri bulur"
+   ],
+   "anlatim": [
+    {
+     "b": "Düzensiz fiiller",
+     "h": "<table class='t'><tr><th>Fiil</th><th>Geçmiş</th><th>Fiil</th><th>Geçmiş</th></tr><tr><td>go</td><td>went</td><td>become</td><td>became</td></tr><tr><td>write</td><td>wrote</td><td>begin</td><td>began</td></tr><tr><td>grow up</td><td>grew up</td><td>win</td><td>won</td></tr><tr><td>leave</td><td>left</td><td>build</td><td>built</td></tr><tr><td>find</td><td>found</td><td>teach</td><td>taught</td></tr></table>"
+    },
+    {
+     "b": "Biyografi okuma",
+     "h": "<p>Biyografide olaylar <b>kronolojik</b> sırayla verilir: doğum → eğitim → kariyer → başarılar → ölüm.</p><p><i>Why did s/he move to Manchester? — S/he moved to Manchester <b>to study</b> physics.</i> (amaç: to + fiil)</p><p>Sıralama: <i>first, then, after that, finally</i>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"She ___ (write) many novels.\" boşluğunu doldurunuz.",
+     "adim": [
+      "write düzensiz",
+      "wrote"
+     ],
+     "cevap": "wrote"
+    },
+    {
+     "s": "\"Why did he go to Paris?\" — Resim okumak için.",
+     "adim": [
+      "Amaç: to + fiil",
+      "to study painting"
+     ],
+     "cevap": "He went to Paris to study painting."
+    }
+   ],
+   "test": [
+    {
+     "s": "Mimar Sinan ___ many mosques.",
+     "o": [
+      "builded",
+      "built",
+      "build",
+      "builds"
+     ],
+     "d": 1,
+     "c": "build → built."
+    },
+    {
+     "s": "He ___ the Nobel Prize in 2015.",
+     "o": [
+      "win",
+      "won",
+      "wins",
+      "winned"
+     ],
+     "d": 1,
+     "c": "win → won."
+    },
+    {
+     "s": "\"Did she become a doctor?\" — \"Yes, she ___.\"",
+     "o": [
+      "did",
+      "was",
+      "does",
+      "became"
+     ],
+     "d": 0,
+     "c": "Yes, she did."
+    },
+    {
+     "s": "\"teach\" fiilinin geçmiş hali \"taught\"tır.",
+     "dy": true,
+     "c": "Taught."
+    },
+    {
+     "s": "Biyografiler genellikle şimdiki zamanla yazılır.",
+     "dy": false,
+     "c": "Geçmiş zamanla."
+    },
+    {
+     "s": "\"begin\" fiilinin geçmiş hali nedir?",
+     "d": [
+      "began"
+     ],
+     "c": "Began."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Biyografi: \"Aziz Sancar was born in Savur, Mardin in 1946. He graduated from İstanbul University. He went to the USA to study. In 2015, he won the Nobel Prize in Chemistry.\" Aziz Sancar Nobel Ödülü'nü ne zaman kazandı?",
+   "adim": [
+    "\"In 2015, he won the Nobel Prize\""
+   ],
+   "cevap": "In 2015."
+  },
+  {
+   "s": "\"He left school at the age of 16.\" cümlesini olumsuz yapınız.",
+   "adim": [
+    "didn't + yalın fiil",
+    "left → leave"
+   ],
+   "cevap": "He didn't leave school at the age of 16."
+  }
+ ],
+ "test": [
+  {
+   "s": "She ___ up in a small village.",
+   "o": [
+    "grow",
+    "grew",
+    "growed",
+    "grown"
+   ],
+   "d": 1,
+   "c": "grew up."
+  },
+  {
+   "s": "When ___ he die?",
+   "o": [
+    "did",
+    "was",
+    "does",
+    "is"
+   ],
+   "d": 0,
+   "c": "When did he die?"
+  },
+  {
+   "s": "Neşet Ertaş ___ a famous folk musician.",
+   "o": [
+    "is",
+    "was",
+    "were",
+    "be"
+   ],
+   "d": 1,
+   "c": "Geçmiş."
+  },
+  {
+   "s": "They moved to İzmir ___ 1998.",
+   "o": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "d": 2,
+   "c": "Yıl → in."
+  },
+  {
+   "s": "Which word is NOT about life events?",
+   "o": [
+    "born",
+    "graduate",
+    "marry",
+    "jogging"
+   ],
+   "d": 3,
+   "c": "Jogging."
+  },
+  {
+   "s": "\"He went to London to learn English.\" \"to learn\" ne bildirir?",
+   "o": [
+    "amaç",
+    "zaman",
+    "yer",
+    "zıtlık"
+   ],
+   "d": 0,
+   "c": "Amaç."
+  },
+  {
+   "s": "\"Award\" ödül demektir.",
+   "dy": true,
+   "c": "Award."
+  },
+  {
+   "s": "\"She didn't went\" doğrudur.",
+   "dy": false,
+   "c": "didn't go."
+  },
+  {
+   "s": "\"find\" fiilinin geçmiş hali nedir?",
+   "d": [
+    "found"
+   ],
+   "c": "Found."
+  },
+  {
+   "s": "\"She ___ born in Ankara.\" (to be, geçmiş)",
+   "d": [
+    "was"
+   ],
+   "c": "Was."
+  }
+ ]
+}

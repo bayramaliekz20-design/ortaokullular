@@ -1,0 +1,299 @@
+{
+ "no": 4,
+ "ad": "Wild Animals",
+ "saat": 12,
+ "ciktilar": [
+  "E7.4.L1",
+  "E7.4.SI1",
+  "E7.4.SP1",
+  "E7.4.R1",
+  "E7.4.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Wild animals and their habitats",
+   "ciktilar": [
+    "E7.4.L2 Basit sözlü metinlerde vahşi hayvan adlarını tanır",
+    "E7.4.SI1 Vahşi hayvanların özellikleri hakkında sorular sorar"
+   ],
+   "anlatim": [
+    {
+     "b": "Hayvanlar ve özellikleri",
+     "h": "<table class='t'><tr><th>Hayvan</th><th>Yaşam alanı</th><th>Beslenme</th></tr><tr><td>tiger</td><td>Asian forests</td><td>meat (carnivore)</td></tr><tr><td>panda</td><td>bamboo forests (China)</td><td>bamboo (herbivore)</td></tr><tr><td>polar bear</td><td>the Arctic</td><td>fish, seals</td></tr><tr><td>cheetah</td><td>savanna (Africa)</td><td>meat</td></tr><tr><td>koala</td><td>Australia</td><td>eucalyptus leaves</td></tr><tr><td>kangaroo</td><td>Australia</td><td>grass</td></tr></table><p><i>Where do tigers live? — They live in Asia. What do pandas eat? — They eat bamboo.</i></p>"
+    },
+    {
+     "b": "Nesli tükenen hayvanlar",
+     "h": "<p><b>extinct</b> (nesli tükenmiş), <b>endangered</b> (nesli tehlikede), <i>hunt (avlamak), habitat (yaşam alanı), wildlife (yaban hayatı), poacher (kaçak avcı)</i>.</p><p><i>Dinosaurs are extinct. Pandas are endangered.</i></p><p>Hayvanların alışkanlıkları geniş zamanla anlatılır: <i>Tigers usually hunt during the day.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Which animals are extinct?\" sorusuna örnek veriniz.",
+     "adim": [
+      "Nesli tamamen tükenmiş: dinozor, dodo kuşu"
+     ],
+     "cevap": "Dinosaurs and dodos are extinct."
+    },
+    {
+     "s": "\"Where do koalas live?\" sorusunu cevaplayınız.",
+     "adim": [
+      "Koalalar Avustralya'da yaşar"
+     ],
+     "cevap": "They live in Australia."
+    }
+   ],
+   "test": [
+    {
+     "s": "Polar bears live in ___.",
+     "o": [
+      "the Arctic",
+      "the desert",
+      "the jungle",
+      "the savanna"
+     ],
+     "d": 0,
+     "c": "Kutup."
+    },
+    {
+     "s": "Pandas eat ___.",
+     "o": [
+      "meat",
+      "bamboo",
+      "fish",
+      "insects"
+     ],
+     "d": 1,
+     "c": "Bambu."
+    },
+    {
+     "s": "An animal which no longer exists is ___.",
+     "o": [
+      "endangered",
+      "extinct",
+      "wild",
+      "huge"
+     ],
+     "d": 1,
+     "c": "Extinct."
+    },
+    {
+     "s": "\"Endangered\" nesli tehlikede demektir.",
+     "dy": true,
+     "c": "Endangered."
+    },
+    {
+     "s": "Kangaroos live in the Arctic.",
+     "dy": false,
+     "c": "Avustralya."
+    },
+    {
+     "s": "\"Yaşam alanı\" İngilizcede nedir?",
+     "d": [
+      "habitat",
+      "a habitat"
+     ],
+     "c": "Habitat."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Suggestions to protect wildlife",
+   "ciktilar": [
+    "E7.4.SP1 Basit öneriler yapar",
+    "E7.4.R1 Hayvanlarla ilgili metinlerde geçmiş ve şimdiki olayları anlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Should / shouldn't",
+     "h": "<table class='t'><tr><th>Yapı</th><th>Örnek</th></tr><tr><td>should + fiil</td><td>We should protect wild animals.</td></tr><tr><td>shouldn't + fiil</td><td>We shouldn't hunt them.</td></tr><tr><td>Soru</td><td>What should we do to protect wildlife?</td></tr></table>"
+    },
+    {
+     "b": "Geçmişte ne oldu? (sebep)",
+     "h": "<p><i>Some animals <b>became</b> extinct <b>because</b> people <b>hunted</b> them. People <b>destroyed</b> their habitats.</i></p><p>Önlemler: <i>build national parks, stop hunting, plant trees, don't buy animal products like ivory (fildişi)</i>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Yaban hayatını korumak için bir öneri yazınız (should).",
+     "adim": [
+      "should + yalın fiil",
+      "örn. protect their habitats"
+     ],
+     "cevap": "We should protect their habitats."
+    },
+    {
+     "s": "\"Why did the dodo become extinct?\" — İnsanlar onları avladı.",
+     "adim": [
+      "Sebep: because",
+      "hunted"
+     ],
+     "cevap": "Because people hunted them."
+    }
+   ],
+   "test": [
+    {
+     "s": "We ___ cut down the forests.",
+     "o": [
+      "shouldn't",
+      "should",
+      "must to",
+      "can"
+     ],
+     "d": 0,
+     "c": "Öneri (olumsuz)."
+    },
+    {
+     "s": "People ___ tigers for their fur in the past.",
+     "o": [
+      "hunt",
+      "hunted",
+      "hunts",
+      "hunting"
+     ],
+     "d": 1,
+     "c": "Geçmiş."
+    },
+    {
+     "s": "What should we do to save pandas?",
+     "o": [
+      "We should hunt them.",
+      "We should protect bamboo forests.",
+      "We should buy their fur.",
+      "We shouldn't care."
+     ],
+     "d": 1,
+     "c": "Koruma."
+    },
+    {
+     "s": "\"Should\" tavsiye/öneri bildirir.",
+     "dy": true,
+     "c": "Should."
+    },
+    {
+     "s": "\"We should to protect animals.\" doğrudur.",
+     "dy": false,
+     "c": "should + yalın fiil."
+    },
+    {
+     "s": "\"Kaçak avcı\" İngilizcede nedir?",
+     "d": [
+      "poacher",
+      "a poacher"
+     ],
+     "c": "Poacher."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Cheetahs are the fastest land animals. They live in Africa. They usually hunt in the morning. Their number decreased because people destroyed their habitats. We should build more national parks.\" Çitaların sayısı neden azaldı?",
+   "adim": [
+    "\"because people destroyed their habitats\""
+   ],
+   "cevap": "İnsanlar yaşam alanlarını yok ettiği için."
+  },
+  {
+   "s": "\"Tigers ___ (hunt) at night.\" boşluğunu doldurunuz.",
+   "adim": [
+    "Genel alışkanlık → Simple Present",
+    "Tigers çoğul → hunt"
+   ],
+   "cevap": "hunt"
+  }
+ ],
+ "test": [
+  {
+   "s": "Which animal is carnivore?",
+   "o": [
+    "panda",
+    "koala",
+    "tiger",
+    "kangaroo"
+   ],
+   "d": 2,
+   "c": "Kaplan et yer."
+  },
+  {
+   "s": "Dinosaurs ___ millions of years ago.",
+   "o": [
+    "live",
+    "lived",
+    "lives",
+    "are living"
+   ],
+   "d": 1,
+   "c": "Geçmiş."
+  },
+  {
+   "s": "You ___ feed wild animals in the park.",
+   "o": [
+    "shouldn't",
+    "should",
+    "can",
+    "are"
+   ],
+   "d": 0,
+   "c": "Tavsiye: yapmamalısın."
+  },
+  {
+   "s": "Where do cheetahs live?",
+   "o": [
+    "in Africa",
+    "in the Arctic",
+    "in Australia",
+    "in Antarctica"
+   ],
+   "d": 0,
+   "c": "Afrika."
+  },
+  {
+   "s": "\"Wildlife\" ne demektir?",
+   "o": [
+    "yaban hayatı",
+    "evcil hayvan",
+    "hayvanat bahçesi",
+    "çiftlik"
+   ],
+   "d": 0,
+   "c": "Yaban hayatı."
+  },
+  {
+   "s": "Elephants are endangered ___ people hunt them for ivory.",
+   "o": [
+    "because",
+    "but",
+    "so",
+    "or"
+   ],
+   "d": 0,
+   "c": "Sebep."
+  },
+  {
+   "s": "Koalas eat eucalyptus leaves.",
+   "dy": true,
+   "c": "Okaliptüs."
+  },
+  {
+   "s": "\"Extinct\" bir hayvanın bugün yaşamaya devam ettiğini gösterir.",
+   "dy": false,
+   "c": "Nesli tükenmiş."
+  },
+  {
+   "s": "\"Fildişi\" İngilizcede nedir?",
+   "d": [
+    "ivory"
+   ],
+   "c": "Ivory."
+  },
+  {
+   "s": "\"What ___ we do to protect wildlife?\" (öneri sorusu)",
+   "d": [
+    "should"
+   ],
+   "c": "Should."
+  }
+ ]
+}

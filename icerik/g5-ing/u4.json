@@ -1,0 +1,304 @@
+{
+ "no": 4,
+ "ad": "Family Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.5.4.L3",
+  "ENG.5.4.R3",
+  "ENG.5.4.V1",
+  "ENG.5.4.G1",
+  "ENG.5.4.S4",
+  "ENG.5.4.W4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Family routines and Present Progressive",
+   "ciktilar": [
+    "ENG.5.4.V1 Aile üyelerinin rutin ve görevleriyle ilgili kelimeleri kullanır",
+    "ENG.5.4.G1 Şimdiki zamanı (Present Progressive) kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Şimdiki zaman",
+     "h": "<p>Şu anda yapılan eylemleri <b>am/is/are + fiil-ing</b> ile anlatırız.</p><table class='t'><tr><th>Özne</th><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I</td><td>I am cooking.</td><td>I'm not cooking.</td><td>Am I cooking?</td></tr><tr><td>He/She/It</td><td>She is brushing her teeth.</td><td>She isn't brushing …</td><td>Is she brushing …?</td></tr><tr><td>We/You/They</td><td>They are tidying the room.</td><td>They aren't tidying …</td><td>Are they tidying …?</td></tr></table><p>Yazım: <i>make → making, swim → swimming, play → playing</i>.</p>"
+    },
+    {
+     "b": "Evdeki görevler ve iyelik zamirleri",
+     "h": "<table class='t'><tr><th>Görev</th><th>Türkçe</th></tr><tr><td>tidy the room</td><td>odayı toplamak</td></tr><tr><td>take care of the pet</td><td>evcil hayvana bakmak</td></tr><tr><td>do the shopping</td><td>alışveriş yapmak</td></tr><tr><td>water the plants</td><td>çiçekleri sulamak</td></tr><tr><td>brush teeth</td><td>dişleri fırçalamak</td></tr></table><p>İyelik zamirleri: <b>mine, yours, his, hers</b>. <i>This bike is <b>mine</b>. That task is <b>hers</b>.</i> (İsimden sonra değil, ismin yerine kullanılır.)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Resimde annesi yemek pişiren Selin'i anlatınız: \"Look! Selin's mother ___ (cook) dinner.\"",
+     "adim": [
+      "\"Look!\" şu an olduğunu gösterir",
+      "Özne tekil (she) → is",
+      "cook + ing"
+     ],
+     "cevap": "is cooking"
+    },
+    {
+     "s": "\"This is my pen.\" cümlesini iyelik zamiriyle yeniden yazınız.",
+     "adim": [
+      "my pen = mine",
+      "This pen is mine."
+     ],
+     "cevap": "This pen is mine."
+    }
+   ],
+   "test": [
+    {
+     "s": "My brother ___ his homework now.",
+     "o": [
+      "do",
+      "does",
+      "is doing",
+      "are doing"
+     ],
+     "d": 2,
+     "c": "now → şimdiki zaman."
+    },
+    {
+     "s": "They ___ the plants at the moment.",
+     "o": [
+      "are watering",
+      "is watering",
+      "waters",
+      "water"
+     ],
+     "d": 0,
+     "c": "They are + -ing."
+    },
+    {
+     "s": "\"swim\" fiilinin -ing hali nedir?",
+     "o": [
+      "swiming",
+      "swimming",
+      "swimeing",
+      "swimmming"
+     ],
+     "d": 1,
+     "c": "Çift m."
+    },
+    {
+     "s": "\"That bag is hers.\" cümlesinde \"hers\" iyelik zamiridir.",
+     "dy": true,
+     "c": "Onunki."
+    },
+    {
+     "s": "\"She are brushing her teeth.\" doğrudur.",
+     "dy": false,
+     "c": "She is brushing."
+    },
+    {
+     "s": "\"Evcil hayvana bakmak\": take ___ of the pet",
+     "d": [
+      "care"
+     ],
+     "c": "take care of."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Hobbies and Present Simple vs Progressive",
+   "ciktilar": [
+    "ENG.5.4.S4 Aile üyelerinin hobi ve etkinliklerini anlatır",
+    "ENG.5.4.G1 Geniş zaman ile şimdiki zamanı ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Hobiler ve aile etkinlikleri",
+     "h": "<table class='t'><tr><th>Hobi / etkinlik</th><th>Türkçe</th></tr><tr><td>camping</td><td>kamp yapmak</td></tr><tr><td>cycling</td><td>bisiklet sürmek</td></tr><tr><td>fishing</td><td>balık tutmak</td></tr><tr><td>playing board games</td><td>masa oyunu oynamak</td></tr><tr><td>having a picnic</td><td>piknik yapmak</td></tr><tr><td>playing the guitar / piano</td><td>gitar / piyano çalmak</td></tr></table><p><i>My grandfather likes fishing. We usually have a picnic on Sundays.</i></p>"
+    },
+    {
+     "b": "Simple Present mi, Present Progressive mi?",
+     "h": "<table class='t'><tr><th>Simple Present</th><th>Present Progressive</th></tr><tr><td>Alışkanlık, rutin</td><td>Şu an / bu aralar</td></tr><tr><td>every day, usually, normally, on Sundays</td><td>now, at the moment, today, this weekend, Look!</td></tr><tr><td>We normally stay at home.</td><td>We are camping in the forest this weekend.</td></tr></table><p><b>Question tags:</b> <i>She is brushing her teeth, <b>isn't she</b>? They aren't sleeping, <b>are they</b>?</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Dad usually ___ (play) the guitar, but now he ___ (play) the piano.\" boşlukları doldurunuz.",
+     "adim": [
+      "usually → Simple Present: plays",
+      "now → Present Progressive: is playing"
+     ],
+     "cevap": "plays / is playing"
+    },
+    {
+     "s": "\"You are reading a book, ___?\" soru ekini yazınız.",
+     "adim": [
+      "Cümle olumlu, yardımcı fiil are",
+      "Olumsuz tag: aren't you"
+     ],
+     "cevap": "aren't you"
+    }
+   ],
+   "test": [
+    {
+     "s": "My mother ___ a cake at the moment.",
+     "o": [
+      "makes",
+      "is making",
+      "make",
+      "making"
+     ],
+     "d": 1,
+     "c": "At the moment → şimdiki zaman."
+    },
+    {
+     "s": "We ___ chess every Saturday.",
+     "o": [
+      "play",
+      "are playing",
+      "plays",
+      "is playing"
+     ],
+     "d": 0,
+     "c": "Her cumartesi → geniş zaman."
+    },
+    {
+     "s": "He is fishing, ___?",
+     "o": [
+      "isn't he",
+      "doesn't he",
+      "is he",
+      "aren't he"
+     ],
+     "d": 0,
+     "c": "Olumlu → isn't he."
+    },
+    {
+     "s": "\"camping\" kamp yapmak demektir.",
+     "dy": true,
+     "c": "Camping."
+    },
+    {
+     "s": "\"now\" kelimesi geniş zamanın işaretidir.",
+     "dy": false,
+     "c": "Şimdiki zaman."
+    },
+    {
+     "s": "\"Piknik yapmak\": have a ___",
+     "d": [
+      "picnic"
+     ],
+     "c": "Picnic."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"It is Sunday. My family is at the beach. My dad is fishing and my mum is reading a magazine. We normally stay at home on Sundays, but today is special.\" Aile pazar günleri normalde ne yapar?",
+   "adim": [
+    "\"We normally stay at home on Sundays\"",
+    "normally → geniş zaman, alışkanlık"
+   ],
+   "cevap": "They normally stay at home."
+  },
+  {
+   "s": "\"Grandma isn't cooking, ___?\" soru ekini yazınız.",
+   "adim": [
+    "Cümle olumsuz (isn't)",
+    "Olumlu tag: is she"
+   ],
+   "cevap": "is she"
+  }
+ ],
+ "test": [
+  {
+   "s": "Look! The children ___ in the garden.",
+   "o": [
+    "play",
+    "plays",
+    "are playing",
+    "is playing"
+   ],
+   "d": 2,
+   "c": "Look! → şimdi."
+  },
+  {
+   "s": "My sister ___ her room every day.",
+   "o": [
+    "tidies",
+    "is tidying",
+    "tidy",
+    "are tidying"
+   ],
+   "d": 0,
+   "c": "Her gün."
+  },
+  {
+   "s": "\"This guitar is ___. (benim)\"",
+   "o": [
+    "my",
+    "mine",
+    "me",
+    "I"
+   ],
+   "d": 1,
+   "c": "Benimki."
+  },
+  {
+   "s": "Which one is a hobby?",
+   "o": [
+    "a fridge",
+    "cycling",
+    "a couple",
+    "a task"
+   ],
+   "d": 1,
+   "c": "Bisiklet sürmek."
+  },
+  {
+   "s": "Are they having a barbecue now? — Yes, they ___.",
+   "o": [
+    "do",
+    "are",
+    "is",
+    "have"
+   ],
+   "d": 1,
+   "c": "Yes, they are."
+  },
+  {
+   "s": "\"Where is Dad?\" — \"He ___ the car in the garage.\"",
+   "o": [
+    "is washing",
+    "washes",
+    "wash",
+    "washing"
+   ],
+   "d": 0,
+   "c": "Şu an."
+  },
+  {
+   "s": "\"She doesn't usually cook.\" cümlesi geniş zamandadır.",
+   "dy": true,
+   "c": "usually."
+  },
+  {
+   "s": "\"make\" fiilinin -ing hali \"makeing\"dir.",
+   "dy": false,
+   "c": "making."
+  },
+  {
+   "s": "\"Masa oyunu\" İngilizcede: ___ game",
+   "d": [
+    "board",
+    "board game"
+   ],
+   "c": "Board game."
+  },
+  {
+   "s": "\"I am reading, ___ I?\" (Olumlu cümlede \"I am\" için kullanılan özel tag)",
+   "d": [
+    "aren't",
+    "aren't i"
+   ],
+   "c": "aren't I."
+  }
+ ]
+}

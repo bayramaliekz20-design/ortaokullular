@@ -1,0 +1,300 @@
+{
+ "no": 5,
+ "ad": "Life in the Neighbourhood and City",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.6.5.L3",
+  "ENG.6.5.R3",
+  "ENG.6.5.V1",
+  "ENG.6.5.G1",
+  "ENG.6.5.S5",
+  "ENG.6.5.W5"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Festivals and events: was/were",
+   "ciktilar": [
+    "ENG.6.5.V1 Şehirdeki festival ve etkinliklerle ilgili kelimeleri kullanır",
+    "ENG.6.5.G1 Geçmiş zamanda was/were ve gerund/infinitive yapılarını kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Festivaller ve etkinlikler",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>festival</td><td>festival</td></tr><tr><td>audience</td><td>seyirci</td></tr><tr><td>musician</td><td>müzisyen</td></tr><tr><td>perform</td><td>sahne almak</td></tr><tr><td>raise money</td><td>para toplamak (bağış)</td></tr><tr><td>wedding</td><td>düğün</td></tr><tr><td>stage / platform</td><td>sahne</td></tr></table>"
+    },
+    {
+     "b": "Was / were ve gerund-infinitive",
+     "h": "<table class='t'><tr><th>Özne</th><th>Olumlu</th><th>Olumsuz</th></tr><tr><td>I / he / she / it</td><td>was</td><td>wasn't</td></tr><tr><td>you / we / they</td><td>were</td><td>weren't</td></tr></table><p><i>The festival <b>was</b> amazing, <b>wasn't it</b>? There <b>weren't</b> many people at the wedding, <b>were there</b>?</i></p><p><b>enjoy / like / love + -ing</b>: <i>I enjoy <b>listening</b> to rock music.</i> <b>plan / want / decide + to</b>: <i>We planned <b>to raise</b> money.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"The concert ___ great yesterday.\" boşluğa was mı were mi?",
+     "adim": [
+      "The concert tekil",
+      "Geçmiş: was"
+     ],
+     "cevap": "was"
+    },
+    {
+     "s": "\"I enjoy ___ (dance) at festivals.\" boşluğunu doldurunuz.",
+     "adim": [
+      "enjoy'dan sonra -ing gelir"
+     ],
+     "cevap": "dancing"
+    }
+   ],
+   "test": [
+    {
+     "s": "The musicians ___ on the stage last night.",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "are"
+     ],
+     "d": 1,
+     "c": "Çoğul geçmiş."
+    },
+    {
+     "s": "We decided ___ money for the animals.",
+     "o": [
+      "raising",
+      "to raise",
+      "raise",
+      "raised"
+     ],
+     "d": 1,
+     "c": "decide + to."
+    },
+    {
+     "s": "The festival was fun, ___?",
+     "o": [
+      "wasn't it",
+      "isn't it",
+      "weren't it",
+      "was it"
+     ],
+     "d": 0,
+     "c": "Olumlu → wasn't it."
+    },
+    {
+     "s": "\"Audience\" seyirci demektir.",
+     "dy": true,
+     "c": "Audience."
+    },
+    {
+     "s": "\"They was at the wedding.\" doğrudur.",
+     "dy": false,
+     "c": "They were."
+    },
+    {
+     "s": "\"Müzisyen\" İngilizcede nedir?",
+     "d": [
+      "musician",
+      "a musician"
+     ],
+     "c": "Musician."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Transportation and prepositions",
+   "ciktilar": [
+    "ENG.6.5.S5 Şehirdeki ulaşımı ve yolları anlatır",
+    "ENG.6.5.G1 Yer ve zaman edatlarını, why/when sorularını kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Ulaşım araçları",
+     "h": "<table class='t'><tr><th>Araç</th><th>Türkçe</th></tr><tr><td>underground / tube (subway)</td><td>metro</td></tr><tr><td>tram</td><td>tramvay</td></tr><tr><td>lorry (truck)</td><td>kamyon</td></tr><tr><td>ship / ferry</td><td>gemi / vapur</td></tr><tr><td>motorcycle</td><td>motosiklet</td></tr><tr><td>van</td><td>minibüs/kamyonet</td></tr></table><p><b>by</b> + araç: <i>by bus, by car, by tram</i>; ama <b>on foot</b> (yürüyerek). <i>overpass</i> (üst geçit), <i>underpass</i> (alt geçit), <i>public transport</i> (toplu taşıma).</p>"
+    },
+    {
+     "b": "Edatlar ve sorular",
+     "h": "<table class='t'><tr><th>Edat</th><th>Anlam</th><th>Örnek</th></tr><tr><td>in front of / behind</td><td>önünde / arkasında</td><td>The bus stop is in front of the bank.</td></tr><tr><td>between</td><td>arasında</td><td>The café is between the bank and the school.</td></tr><tr><td>next to / near</td><td>yanında / yakınında</td><td>The truck stopped near the railway.</td></tr><tr><td>across / through</td><td>karşıya / içinden</td><td>She walked across the road.</td></tr><tr><td>on / in / at (zaman)</td><td>gün / ay-yıl / saat</td><td>on Monday, in May, at 7 p.m.</td></tr></table><p><b>Why</b> (neden) ve <b>When</b> (ne zaman): <i>Why was the train late? — Because of the rain. When did the concert start? — At 7 p.m.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Okula yürüyerek giderim.\" İngilizce yazınız.",
+     "adim": [
+      "Yürüyerek → on foot"
+     ],
+     "cevap": "I go to school on foot."
+    },
+    {
+     "s": "\"Why were you late?\" — \"Trafik yüzünden.\" Cevabı yazınız.",
+     "adim": [
+      "Sebep: Because of …",
+      "traffic"
+     ],
+     "cevap": "Because of the traffic."
+    }
+   ],
+   "test": [
+    {
+     "s": "I go to work ___ tram.",
+     "o": [
+      "on",
+      "by",
+      "in",
+      "at"
+     ],
+     "d": 1,
+     "c": "by tram."
+    },
+    {
+     "s": "The concert started ___ 8 p.m.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "d": 2,
+     "c": "Saat → at."
+    },
+    {
+     "s": "___ did you go to the festival? — Last Sunday.",
+     "o": [
+      "Why",
+      "When",
+      "Where",
+      "Who"
+     ],
+     "d": 1,
+     "c": "Zaman → When."
+    },
+    {
+     "s": "\"Underpass\" alt geçit demektir.",
+     "dy": true,
+     "c": "Underpass."
+    },
+    {
+     "s": "\"by foot\" doğru kullanımdır.",
+     "dy": false,
+     "c": "on foot."
+    },
+    {
+     "s": "\"Kamyon\" İngiliz İngilizcesinde nedir?",
+     "d": [
+      "lorry",
+      "a lorry"
+     ],
+     "c": "Lorry (AmE: truck)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"Last Saturday, there was a music festival in our neighbourhood. I went there by tram with my friends. The musicians were great and the audience was very happy. We planned to raise money for a library.\" Konuşan kişi festivale nasıl gitti?",
+   "adim": [
+    "\"I went there by tram\""
+   ],
+   "cevap": "Tramvayla."
+  },
+  {
+   "s": "\"The bank is between the café and the park.\" Banka nerededir?",
+   "adim": [
+    "between = arasında"
+   ],
+   "cevap": "Kafe ile parkın arasında."
+  }
+ ],
+ "test": [
+  {
+   "s": "There ___ a lot of people at the festival.",
+   "o": [
+    "was",
+    "were",
+    "is",
+    "be"
+   ],
+   "d": 1,
+   "c": "Çoğul geçmiş."
+  },
+  {
+   "s": "She loves ___ her bike in the park.",
+   "o": [
+    "ride",
+    "riding",
+    "to riding",
+    "rides"
+   ],
+   "d": 1,
+   "c": "love + -ing."
+  },
+  {
+   "s": "The museum is ___ the school. (arkasında)",
+   "o": [
+    "behind",
+    "in front of",
+    "between",
+    "on"
+   ],
+   "d": 0,
+   "c": "Behind."
+  },
+  {
+   "s": "We go to Kadıköy ___ ferry.",
+   "o": [
+    "by",
+    "on",
+    "with",
+    "in"
+   ],
+   "d": 0,
+   "c": "by ferry."
+  },
+  {
+   "s": "Why was the train late?",
+   "o": [
+    "At 9 o'clock.",
+    "Because of the snow.",
+    "By train.",
+    "In the station."
+   ],
+   "d": 1,
+   "c": "Sebep."
+  },
+  {
+   "s": "The wedding wasn't crowded, ___?",
+   "o": [
+    "was it",
+    "wasn't it",
+    "were it",
+    "is it"
+   ],
+   "d": 0,
+   "c": "Olumsuz → was it."
+  },
+  {
+   "s": "\"Public transport\" toplu taşıma demektir.",
+   "dy": true,
+   "c": "Public transport."
+  },
+  {
+   "s": "\"in Monday\" doğru kullanımdır.",
+   "dy": false,
+   "c": "on Monday."
+  },
+  {
+   "s": "\"Metro\" İngiliz İngilizcesinde (tube dışında) nedir?",
+   "d": [
+    "underground",
+    "the underground"
+   ],
+   "c": "Underground."
+  },
+  {
+   "s": "Boşluğu doldurunuz: \"I ___ at the concert yesterday.\" (to be)",
+   "d": [
+    "was"
+   ],
+   "c": "Was."
+  }
+ ]
+}

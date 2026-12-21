@@ -1,0 +1,302 @@
+{
+ "no": 3,
+ "ad": "Zararlı Alışkanlıklar",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.6.3.1",
+  "DKAB.6.3.2",
+  "DKAB.6.3.3",
+  "DKAB.6.3.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "İslam'ın yasakladığı zararlı alışkanlıklar",
+   "ciktilar": [
+    "DKAB.6.3.1 İslam'ın sağlığı korumaya verdiği önemi açıklar",
+    "DKAB.6.3.2 Sigara, alkol, uyuşturucu ve kumarın zararlarını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "İslam ve sağlık",
+     "h": "<p>İslam'ın korumayı amaçladığı beş temel değer: <b>can, akıl, din, nesil ve mal</b>. Bu değerlere zarar veren her şey yasaklanmıştır.</p><p class='not'>\"Kendi ellerinizle kendinizi tehlikeye atmayın.\" (Bakara suresi, 195)</p>"
+    },
+    {
+     "b": "Zararlı alışkanlıklar",
+     "h": "<table class='t'><tr><th>Alışkanlık</th><th>Zararı</th></tr><tr><td>Sigara</td><td>Akciğer ve kalp hastalıkları, bağımlılık, israf</td></tr><tr><td>Alkol</td><td>Aklı ve iradeyi zayıflatır, kazalara ve şiddete yol açar</td></tr><tr><td>Uyuşturucu</td><td>Beyne zarar verir, ölüme yol açabilir</td></tr><tr><td>Kumar</td><td>Malı yok eder, aile bağlarını koparır, düşmanlık doğurur</td></tr></table><p>Kur'an'da içki ve kumar \"şeytan işi pislikler\" olarak nitelenmiştir (Mâide suresi, 90).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kumar, İslam'ın korumayı amaçladığı hangi temel değere doğrudan zarar verir?",
+     "adim": [
+      "Kumar malı yok eder",
+      "Mal"
+     ],
+     "cevap": "Mal (ve aile/nesil)."
+    },
+    {
+     "s": "Alkol neden \"aklı korumak\" ilkesiyle çelişir?",
+     "adim": [
+      "Alkol aklı ve iradeyi zayıflatır",
+      "Akıl korunması gereken temel değerdir"
+     ],
+     "cevap": "Alkol aklı ve iradeyi zayıflattığı için."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi İslam'ın korumayı amaçladığı beş temel değerden biri değildir?",
+     "o": [
+      "Can",
+      "Akıl",
+      "Mal",
+      "Şöhret"
+     ],
+     "d": 3,
+     "c": "Şöhret."
+    },
+    {
+     "s": "Akciğer hastalıklarına en çok yol açan alışkanlık hangisidir?",
+     "o": [
+      "Sigara",
+      "Spor",
+      "Kitap okumak",
+      "Uyumak"
+     ],
+     "d": 0,
+     "c": "Sigara."
+    },
+    {
+     "s": "Kur'an'da \"şeytan işi pislik\" olarak nitelenenler hangileridir?",
+     "o": [
+      "İçki ve kumar",
+      "Oruç ve namaz",
+      "Ticaret ve tarım",
+      "Spor ve sanat"
+     ],
+     "d": 0,
+     "c": "Mâide 90."
+    },
+    {
+     "s": "İslam, insanın kendine zarar vermesini yasaklar.",
+     "dy": true,
+     "c": "Bakara 195."
+    },
+    {
+     "s": "Kumar aile bağlarını güçlendirir.",
+     "dy": false,
+     "c": "Koparır."
+    },
+    {
+     "s": "Bir maddeye veya davranışa karşı konulamaz istek duymaya ne denir?",
+     "d": [
+      "bağımlılık",
+      "bagimlilik"
+     ],
+     "c": "Bağımlılık."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kötü alışkanlıklardan korunma",
+   "ciktilar": [
+    "DKAB.6.3.3 Zararlı alışkanlıklardan korunma yollarını açıklar",
+    "DKAB.6.3.4 Teknoloji bağımlılığı, israf ve kötü söz gibi alışkanlıklara karşı tutum geliştirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Korunma yolları",
+     "h": "<table class='t'><tr><th>Yol</th><th>Açıklama</th></tr><tr><td>\"Hayır\" diyebilmek</td><td>Arkadaş baskısına karşı kararlı olmak</td></tr><tr><td>İyi arkadaş seçmek</td><td>Doğru yolda olan arkadaşlarla birlikte olmak</td></tr><tr><td>Boş zamanı değerlendirmek</td><td>Spor, sanat, kitap okuma</td></tr><tr><td>Aileyle iletişim</td><td>Sorunları aileyle ve öğretmenlerle paylaşmak</td></tr><tr><td>Yardım istemek</td><td>ALO 191 Uyuşturucu Danışma Hattı gibi kurumlara başvurmak</td></tr></table>"
+    },
+    {
+     "b": "Diğer kötü alışkanlıklar",
+     "h": "<p><b>Teknoloji bağımlılığı</b> (aşırı oyun, sosyal medya), <b>israf</b>, <b>yalan</b>, <b>kötü söz ve küfür</b>, <b>gıybet</b> (birinin arkasından konuşmak) da insana ve topluma zarar verir.</p><p>Peygamberimiz: <i>\"İki nimet vardır ki insanların çoğu onların kıymetini bilmez: sağlık ve boş vakit.\"</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Arkadaşı Kerem'e sigara teklif ediyor. Kerem ne yapmalıdır?",
+     "adim": [
+      "Kararlı biçimde \"hayır\" demeli",
+      "Gerekirse ortamdan uzaklaşmalı, ailesine anlatmalı"
+     ],
+     "cevap": "Kararlı bir şekilde \"hayır\" demeli ve ortamdan uzaklaşmalıdır."
+    },
+    {
+     "s": "\"Sağlık ve boş vakit\" hadisi bize ne öğütler?",
+     "adim": [
+      "İki büyük nimet",
+      "Kıymetini bilip doğru kullanmak"
+     ],
+     "cevap": "Sağlığımızı ve boş zamanımızı iyi değerlendirmemizi."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi zararlı alışkanlıklardan korunma yolu değildir?",
+     "o": [
+      "Spor yapmak",
+      "İyi arkadaş seçmek",
+      "Merak edip denemek",
+      "Aileyle konuşmak"
+     ],
+     "d": 2,
+     "c": "Denemek risklidir."
+    },
+    {
+     "s": "Birinin arkasından hoşlanmayacağı şekilde konuşmaya ne denir?",
+     "o": [
+      "Gıybet",
+      "Şükür",
+      "Tevazu",
+      "Sabır"
+     ],
+     "d": 0,
+     "c": "Gıybet."
+    },
+    {
+     "s": "Gece geç saatlere kadar telefonla oyun oynamak hangi alışkanlığa örnektir?",
+     "o": [
+      "Teknoloji bağımlılığı",
+      "Cömertlik",
+      "Yardımseverlik",
+      "Tasarruf"
+     ],
+     "d": 0,
+     "c": "Teknoloji bağımlılığı."
+    },
+    {
+     "s": "Boş zamanı spor ve sanatla değerlendirmek kötü alışkanlıklardan korur.",
+     "dy": true,
+     "c": "Korunma."
+    },
+    {
+     "s": "Arkadaş baskısıyla yapılan zararlı davranış sorumluluk doğurmaz.",
+     "dy": false,
+     "c": "Kişi kendi davranışından sorumludur."
+    },
+    {
+     "s": "Uyuşturucu ile ilgili danışma hattının numarası nedir? (ALO ...)",
+     "d": [
+      "191"
+     ],
+     "c": "ALO 191.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci harçlığının çoğunu şans oyunlarına harcıyor. Bu durumu İslam'ın temel değerleri açısından değerlendiriniz.",
+   "adim": [
+    "Şans oyunu kumar türüdür",
+    "Malı korumak ilkesine aykırıdır"
+   ],
+   "cevap": "Kumar türü olduğundan yasaktır ve malı koruma ilkesine aykırıdır."
+  },
+  {
+   "s": "Sigara içmenin israfla ilişkisini açıklayınız.",
+   "adim": [
+    "Sigaraya para harcanır",
+    "Sağlık da kaybedilir"
+   ],
+   "cevap": "Hem para hem sağlık boşa harcanır; bu israftır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi canı korumaya yöneliktir?",
+   "o": [
+    "Emniyet kemeri takmak",
+    "Sigara içmek",
+    "Uyuşturucu kullanmak",
+    "Alkollü araç kullanmak"
+   ],
+   "d": 0,
+   "c": "Can güvenliği."
+  },
+  {
+   "s": "Bakara suresi 195. ayette ne yasaklanır?",
+   "o": [
+    "Kendini tehlikeye atmak",
+    "Ticaret",
+    "Yolculuk",
+    "Spor"
+   ],
+   "d": 0,
+   "c": "Tehlike."
+  },
+  {
+   "s": "İçki ve kumarın yasaklandığı sure hangisidir?",
+   "o": [
+    "Mâide",
+    "İhlas",
+    "Fatiha",
+    "Kevser"
+   ],
+   "d": 0,
+   "c": "Mâide 90."
+  },
+  {
+   "s": "Kötü alışkanlığı olan bir arkadaşa nasıl yardım edilir?",
+   "o": [
+    "Onu dışlayarak",
+    "Güvendiği bir büyüğe ulaşmasını sağlayarak",
+    "Alay ederek",
+    "Görmezden gelerek"
+   ],
+   "d": 1,
+   "c": "Destek."
+  },
+  {
+   "s": "Hangisi israfa örnektir?",
+   "o": [
+    "Yemeği bitirmek",
+    "Gereksiz yere ışık yakmak",
+    "Kıyafeti tamir etmek",
+    "Suyu kapatmak"
+   ],
+   "d": 1,
+   "c": "İsraf."
+  },
+  {
+   "s": "Kötü söz ve küfür hangi değere zarar verir?",
+   "o": [
+    "Toplumsal ilişkiler ve saygı",
+    "Hava durumu",
+    "Ticaret",
+    "Tarım"
+   ],
+   "d": 0,
+   "c": "İlişkiler."
+  },
+  {
+   "s": "Uyuşturucu beyne kalıcı zarar verebilir.",
+   "dy": true,
+   "c": "Zarar."
+  },
+  {
+   "s": "Sigara yalnızca içen kişiye zarar verir.",
+   "dy": false,
+   "c": "Pasif içicilere de zarar verir."
+  },
+  {
+   "s": "İslam'ın korumayı amaçladığı beş değerden biri olan \"düşünme yetisi\"ne ne denir?",
+   "d": [
+    "akıl",
+    "akil"
+   ],
+   "c": "Akıl."
+  },
+  {
+   "s": "Bir şeyi gereksiz yere harcamaya ne denir?",
+   "d": [
+    "israf"
+   ],
+   "c": "İsraf."
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "no": 3,
+ "ad": "Ahlaki Davranışlar",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.7.3.1",
+  "DKAB.7.3.2",
+  "DKAB.7.3.3",
+  "DKAB.7.3.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Güzel ahlak ve kötü davranışlar",
+   "ciktilar": [
+    "DKAB.7.3.1 Güzel ahlakın insan hayatındaki önemini açıklar",
+    "DKAB.7.3.2 Doğruluk, adalet, merhamet gibi güzel davranışları örneklendirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Ahlak nedir?",
+     "h": "<p><b>Ahlak</b>; insanın iyi ve kötü davranışlarının bütünüdür. Hz. Muhammed: <i>\"Ben güzel ahlakı tamamlamak için gönderildim.\"</i> buyurmuştur.</p><table class='t'><tr><th>Güzel davranış</th><th>Zıddı</th></tr><tr><td>Doğruluk</td><td>Yalan</td></tr><tr><td>Adalet</td><td>Zulüm</td></tr><tr><td>Tevazu (alçakgönüllülük)</td><td>Kibir</td></tr><tr><td>Cömertlik</td><td>Cimrilik</td></tr><tr><td>Merhamet</td><td>Acımasızlık</td></tr><tr><td>Sabır</td><td>Öfke, aceleci olmak</td></tr></table>"
+    },
+    {
+     "b": "Kaçınılması gereken davranışlar",
+     "h": "<table class='t'><tr><th>Davranış</th><th>Anlamı</th></tr><tr><td>Gıybet</td><td>Bir kimsenin arkasından hoşlanmayacağı şekilde konuşmak</td></tr><tr><td>Haset</td><td>Kıskançlık; başkasının nimetinin yok olmasını istemek</td></tr><tr><td>İftira</td><td>Birine yapmadığı bir şeyi yüklemek</td></tr><tr><td>Kibir</td><td>Kendini başkalarından üstün görmek</td></tr><tr><td>Alay etmek</td><td>Başkalarını küçümseyip eğlenmek</td></tr></table><p class='not'>\"Ey iman edenler! Bir topluluk diğerini alaya almasın…\" (Hucurât suresi, 11)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Ben güzel ahlakı tamamlamak için gönderildim.\" hadisi neyi gösterir?",
+     "adim": [
+      "Peygamberliğin temel amaçlarından biri ahlak",
+      "Ahlakın İslam'daki önemi"
+     ],
+     "cevap": "İslam'da ahlakın çok önemli olduğunu ve peygamberliğin amaçlarından biri olduğunu."
+    },
+    {
+     "s": "Arkadaşının yeni ayakkabısını kıskanıp onun ayakkabısının yırtılmasını isteyen bir kişi hangi kötü davranışı sergiliyor?",
+     "adim": [
+      "Başkasının nimetinin yok olmasını istemek",
+      "Haset"
+     ],
+     "cevap": "Haset (kıskançlık)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kendini başkalarından üstün görmeye ne denir?",
+     "o": [
+      "Tevazu",
+      "Kibir",
+      "Sabır",
+      "Adalet"
+     ],
+     "d": 1,
+     "c": "Kibir."
+    },
+    {
+     "s": "Tevazunun anlamı nedir?",
+     "o": [
+      "Alçakgönüllülük",
+      "Kıskançlık",
+      "Öfke",
+      "Cimrilik"
+     ],
+     "d": 0,
+     "c": "Tevazu."
+    },
+    {
+     "s": "Birine yapmadığı bir şeyi yüklemek hangisidir?",
+     "o": [
+      "Gıybet",
+      "İftira",
+      "Haset",
+      "İsraf"
+     ],
+     "d": 1,
+     "c": "İftira."
+    },
+    {
+     "s": "Adaletin zıddı zulümdür.",
+     "dy": true,
+     "c": "Zulüm."
+    },
+    {
+     "s": "Hucurât suresi 11. ayette başkalarıyla alay etmek yasaklanmıştır.",
+     "dy": true,
+     "c": "Alay."
+    },
+    {
+     "s": "Birinin arkasından hoşlanmayacağı şekilde konuşmaya ne denir?",
+     "d": [
+      "gıybet",
+      "giybet"
+     ],
+     "c": "Gıybet."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Toplumsal ilişkilerde ahlak",
+   "ciktilar": [
+    "DKAB.7.3.3 Kardeşlik, yardımlaşma, sözünde durma gibi değerleri açıklar",
+    "DKAB.7.3.4 Kötü davranışlardan korunma yollarını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Toplumsal değerler",
+     "h": "<table class='t'><tr><th>Değer</th><th>Örnek</th></tr><tr><td>Sözünde durmak</td><td>Verilen sözü yerine getirmek; \"Münafığın alameti: söz verince durmamak\" (Hadis)</td></tr><tr><td>Emanete riayet</td><td>Bize bırakılanı korumak</td></tr><tr><td>Kardeşlik</td><td>\"Müminler ancak kardeştir.\" (Hucurât, 10)</td></tr><tr><td>Hoşgörü</td><td>Farklı düşünceye saygı</td></tr><tr><td>Güler yüz</td><td>\"Kardeşini güler yüzle karşılaman sadakadır.\" (Hadis)</td></tr></table>"
+    },
+    {
+     "b": "Kötü davranışlardan korunma",
+     "h": "<p>Kötü davranışlardan korunmak için öfke anında sakin kalmak, empati kurmak (kendini başkasının yerine koymak), iyi arkadaş seçmek, hatayı fark edince özür dilemek ve <b>tövbe</b> etmek önemlidir.</p><p>Peygamberimiz: <i>\"Güçlü kimse, öfkelendiğinde kendine hâkim olandır.\"</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Kardeşini güler yüzle karşılaman sadakadır.\" hadisinden ne anlıyoruz?",
+     "adim": [
+      "Sadaka yalnızca maddi değildir",
+      "Güler yüz de bir iyiliktir"
+     ],
+     "cevap": "Sadakanın sadece para olmadığını; güler yüzün de bir iyilik ve sadaka olduğunu."
+    },
+    {
+     "s": "Peygamberimize göre gerçek güçlü kimdir?",
+     "adim": [
+      "Hadis: öfkelendiğinde kendine hâkim olan"
+     ],
+     "cevap": "Öfkelendiğinde kendine hâkim olan kişi."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Müminler ancak kardeştir.\" ayeti hangi suredendir?",
+     "o": [
+      "Hucurât",
+      "İhlas",
+      "Fatiha",
+      "Kevser"
+     ],
+     "d": 0,
+     "c": "Hucurât 10."
+    },
+    {
+     "s": "Hangisi sözünde durmaya örnektir?",
+     "o": [
+      "Randevuya zamanında gitmek",
+      "Ödünç kitabı geri vermemek",
+      "Yalan söylemek",
+      "Sırrı yaymak"
+     ],
+     "d": 0,
+     "c": "Söz."
+    },
+    {
+     "s": "Kendini başkasının yerine koymaya ne denir?",
+     "o": [
+      "Empati",
+      "Kibir",
+      "Haset",
+      "Gıybet"
+     ],
+     "d": 0,
+     "c": "Empati."
+    },
+    {
+     "s": "Güler yüz bir sadaka olarak nitelenmiştir.",
+     "dy": true,
+     "c": "Hadis."
+    },
+    {
+     "s": "Öfkeye kapılıp kavga eden kişi Peygamberimize göre en güçlü kişidir.",
+     "dy": false,
+     "c": "Kendine hâkim olan güçlüdür."
+    },
+    {
+     "s": "Hatadan pişman olup Allah'tan af dilemeye ne denir?",
+     "d": [
+      "tövbe",
+      "tevbe"
+     ],
+     "c": "Tövbe."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Sınıfta bir arkadaşı hata yapınca onunla alay etmeyip yardım eden bir öğrenci hangi ayetin öğüdüne uymuştur?",
+   "adim": [
+    "Alay etmeme: Hucurât 11",
+    "Kardeşlik: Hucurât 10"
+   ],
+   "cevap": "Hucurât suresindeki alay etmeme (ve kardeşlik) öğüdüne."
+  },
+  {
+   "s": "Haset ile gıpta arasındaki fark nedir?",
+   "adim": [
+    "Haset: başkasının nimetinin yok olmasını istemek",
+    "Gıpta: o nimetin kendisinde de olmasını istemek, başkasına zarar dilemeden"
+   ],
+   "cevap": "Haset başkasının nimetinin yok olmasını ister; gıpta ise kimseye zarar dilemeden aynısını kendisi için ister."
+  }
+ ],
+ "test": [
+  {
+   "s": "Cömertliğin zıddı hangisidir?",
+   "o": [
+    "Cimrilik",
+    "Tevazu",
+    "Sabır",
+    "Adalet"
+   ],
+   "d": 0,
+   "c": "Cimrilik."
+  },
+  {
+   "s": "Hangisi güzel ahlak örneğidir?",
+   "o": [
+    "Emanete sahip çıkmak",
+    "İftira atmak",
+    "Gıybet etmek",
+    "Alay etmek"
+   ],
+   "d": 0,
+   "c": "Emanet."
+  },
+  {
+   "s": "Kıskançlık anlamındaki kavram hangisidir?",
+   "o": [
+    "Haset",
+    "Tevazu",
+    "Merhamet",
+    "Hoşgörü"
+   ],
+   "d": 0,
+   "c": "Haset."
+  },
+  {
+   "s": "Farklı düşüncelere saygı duymaya ne denir?",
+   "o": [
+    "Hoşgörü",
+    "Kibir",
+    "Öfke",
+    "Haset"
+   ],
+   "d": 0,
+   "c": "Hoşgörü."
+  },
+  {
+   "s": "\"Söz verince durmamak\" hangi kişinin alametlerinden sayılmıştır?",
+   "o": [
+    "Münafık",
+    "Mümin",
+    "Sabırlı",
+    "Cömert"
+   ],
+   "d": 0,
+   "c": "Münafık."
+  },
+  {
+   "s": "Hangisi kötü davranışlardan korunma yolu değildir?",
+   "o": [
+    "Empati kurmak",
+    "Özür dilemek",
+    "Öfkeyle hareket etmek",
+    "İyi arkadaş seçmek"
+   ],
+   "d": 2,
+   "c": "Öfke."
+  },
+  {
+   "s": "Ahlak, insanın iyi ve kötü davranışlarının bütünüdür.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "Gıybet, kişinin yüzüne karşı söylenen övgüdür.",
+   "dy": false,
+   "c": "Arkasından konuşmaktır."
+  },
+  {
+   "s": "Alçakgönüllülük anlamına gelen kavram nedir?",
+   "d": [
+    "tevazu",
+    "tevazû"
+   ],
+   "c": "Tevazu."
+  },
+  {
+   "s": "Haksızlık ve adaletsizlik anlamına gelen kavram nedir?",
+   "d": [
+    "zulüm",
+    "zulum"
+   ],
+   "c": "Zulüm."
+  }
+ ]
+}

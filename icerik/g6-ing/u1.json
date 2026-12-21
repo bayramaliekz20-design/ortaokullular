@@ -1,0 +1,302 @@
+{
+ "no": 1,
+ "ad": "School Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.6.1.L3",
+  "ENG.6.1.R3",
+  "ENG.6.1.V1",
+  "ENG.6.1.G1",
+  "ENG.6.1.S1",
+  "ENG.6.1.W1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Roles and responsibilities at school",
+   "ciktilar": [
+    "ENG.6.1.V1 Okuldaki görev ve sorumluluklarla ilgili kelimeleri kullanır",
+    "ENG.6.1.G1 Geniş zaman ve sıklık zarflarını kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Okulda görevler",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th><th>Örnek</th></tr><tr><td>leader</td><td>lider</td><td>The class leader cares for the team.</td></tr><tr><td>volunteer</td><td>gönüllü olmak</td><td>I volunteer for the school clean-up.</td></tr><tr><td>support</td><td>desteklemek</td><td>Teachers support students.</td></tr><tr><td>helpful</td><td>yardımsever</td><td>Our monitor is very helpful.</td></tr><tr><td>responsible</td><td>sorumlu</td><td>She is responsible for the plants.</td></tr><tr><td>willingly / cheerfully</td><td>isteyerek / neşeyle</td><td>He helps willingly.</td></tr></table>"
+    },
+    {
+     "b": "Simple Present ve sıklık zarfları",
+     "h": "<p>Görevler ve rutinler geniş zamanla anlatılır. He/she/it ile fiil <b>-s</b> alır: <i>A leader always <b>cares</b> for the team.</i></p><table class='t'><tr><th>Zarf</th><th>Anlam</th></tr><tr><td>always</td><td>her zaman</td></tr><tr><td>usually</td><td>genellikle</td></tr><tr><td>often</td><td>sık sık</td></tr><tr><td>sometimes</td><td>bazen</td></tr><tr><td>seldom / rarely</td><td>nadiren</td></tr><tr><td>never</td><td>asla</td></tr></table><p>Zarf fiilden önce gelir: <i>Students <b>often</b> greet their teachers.</i> To be'den sonra gelir: <i>He <b>is always</b> on time.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Our class leader ___ (help) the teacher every day.\" boşluğunu doldurunuz.",
+     "adim": [
+      "Özne tekil (he/she)",
+      "Fiile -s eklenir"
+     ],
+     "cevap": "helps"
+    },
+    {
+     "s": "\"She is late.\" cümlesine \"never\" ekleyiniz.",
+     "adim": [
+      "Fiil to be",
+      "Sıklık zarfı to be'den sonra gelir"
+     ],
+     "cevap": "She is never late."
+    }
+   ],
+   "test": [
+    {
+     "s": "A ___ is a person who leads a group.",
+     "o": [
+      "listener",
+      "leader",
+      "guide",
+      "term"
+     ],
+     "d": 1,
+     "c": "Lider."
+    },
+    {
+     "s": "Ali ___ his friends with their homework.",
+     "o": [
+      "help",
+      "helps",
+      "helping",
+      "are help"
+     ],
+     "d": 1,
+     "c": "Ali → helps."
+    },
+    {
+     "s": "Which sentence is correct?",
+     "o": [
+      "He always is helpful.",
+      "He is always helpful.",
+      "Always he is helpful.",
+      "He is helpful always is."
+     ],
+     "d": 1,
+     "c": "to be + zarf."
+    },
+    {
+     "s": "\"Volunteer\" gönüllü olmak demektir.",
+     "dy": true,
+     "c": "Volunteer."
+    },
+    {
+     "s": "\"Seldom\" her zaman demektir.",
+     "dy": false,
+     "c": "Nadiren."
+    },
+    {
+     "s": "\"Yardımsever\" İngilizcede hangi sıfattır?",
+     "d": [
+      "helpful"
+     ],
+     "c": "Helpful."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "School routines and ceremonies",
+   "ciktilar": [
+    "ENG.6.1.S1 Okul rutinlerini ve törenleri anlatır",
+    "ENG.6.1.G1 Nesne zamirlerini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Okul rutinleri ve törenler",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>ceremony</td><td>tören</td></tr><tr><td>national anthem</td><td>İstiklal Marşı (millî marş)</td></tr><tr><td>flag</td><td>bayrak</td></tr><tr><td>parade</td><td>geçit töreni</td></tr><tr><td>assembly</td><td>toplanma (okul toplantısı)</td></tr><tr><td>speech</td><td>konuşma</td></tr><tr><td>term</td><td>dönem</td></tr><tr><td>pass / fail</td><td>geçmek / kalmak (sınıfta)</td></tr></table><p><i>Every Monday, we sing the national anthem in the school yard. On 29 October, there is a parade.</i></p>"
+    },
+    {
+     "b": "Nesne zamirleri",
+     "h": "<table class='t'><tr><th>Özne</th><th>Nesne</th><th>Örnek</th></tr><tr><td>I</td><td>me</td><td>The teacher helps me.</td></tr><tr><td>you</td><td>you</td><td>I can see you.</td></tr><tr><td>he</td><td>him</td><td>We greet him.</td></tr><tr><td>she</td><td>her</td><td>They support her.</td></tr><tr><td>it</td><td>it</td><td>Hold it carefully.</td></tr><tr><td>we</td><td>us</td><td>She guides us.</td></tr><tr><td>they</td><td>them</td><td>The teacher supports them in their work.</td></tr></table><p>Nesne zamiri fiilden veya edattan (with, for, to) sonra gelir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"The headmaster gives a speech to the students. Students listen to ___.\" (o – müdür, erkek)",
+     "adim": [
+      "Müdür erkek → he",
+      "Edattan sonra nesne zamiri: him"
+     ],
+     "cevap": "him"
+    },
+    {
+     "s": "\"We always sing the national anthem on Mondays.\" Bu cümle hangi rutini anlatır?",
+     "adim": [
+      "Pazartesi okul töreni",
+      "İstiklal Marşı okunur"
+     ],
+     "cevap": "Pazartesi bayrak töreninde İstiklal Marşı'nı söylemek."
+    }
+   ],
+   "test": [
+    {
+     "s": "We have a ___ on 23 April.",
+     "o": [
+      "ceremony",
+      "term",
+      "listener",
+      "fail"
+     ],
+     "d": 0,
+     "c": "Tören."
+    },
+    {
+     "s": "Can you help ___? We need it.",
+     "o": [
+      "we",
+      "us",
+      "our",
+      "ours"
+     ],
+     "d": 1,
+     "c": "Nesne → us."
+    },
+    {
+     "s": "Our teacher is kind. We love ___.",
+     "o": [
+      "she",
+      "her",
+      "hers",
+      "he"
+     ],
+     "d": 1,
+     "c": "Nesne → her."
+    },
+    {
+     "s": "\"Fail\" sınıfta kalmak / başarısız olmak demektir.",
+     "dy": true,
+     "c": "Fail."
+    },
+    {
+     "s": "\"They\" zamirinin nesne hali \"their\"dir.",
+     "dy": false,
+     "c": "them."
+    },
+    {
+     "s": "\"Bayrak\" İngilizcede nedir?",
+     "d": [
+      "flag",
+      "a flag"
+     ],
+     "c": "Flag."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"I'm Mert. I am the class leader. I usually open the windows in the morning and I always greet our teachers. On national days, we have ceremonies. Our headmaster gives a speech and we listen to him carefully.\" Mert sabahları genellikle ne yapar?",
+   "adim": [
+    "\"I usually open the windows in the morning\""
+   ],
+   "cevap": "Pencereleri açar."
+  },
+  {
+   "s": "\"Students often visit the library.\" cümlesini olumsuz yapınız.",
+   "adim": [
+    "Geniş zaman olumsuzu: don't + fiil",
+    "Zarf korunur"
+   ],
+   "cevap": "Students don't often visit the library."
+  }
+ ],
+ "test": [
+  {
+   "s": "Every Monday, we sing the ___.",
+   "o": [
+    "national anthem",
+    "parade",
+    "term",
+    "speech"
+   ],
+   "d": 0,
+   "c": "İstiklal Marşı."
+  },
+  {
+   "s": "Our teacher ___ us in our projects.",
+   "o": [
+    "support",
+    "supports",
+    "supporting",
+    "is support"
+   ],
+   "d": 1,
+   "c": "Tekil özne."
+  },
+  {
+   "s": "Please give ___ the book. (ben)",
+   "o": [
+    "I",
+    "me",
+    "my",
+    "mine"
+   ],
+   "d": 1,
+   "c": "Nesne → me."
+  },
+  {
+   "s": "\"He is ___ on time. He is never late.\"",
+   "o": [
+    "never",
+    "always",
+    "rarely",
+    "seldom"
+   ],
+   "d": 1,
+   "c": "Her zaman."
+  },
+  {
+   "s": "A person who listens is a ___.",
+   "o": [
+    "leader",
+    "listener",
+    "guide",
+    "speaker"
+   ],
+   "d": 1,
+   "c": "Dinleyici."
+  },
+  {
+   "s": "Which one is about a national day?",
+   "o": [
+    "a parade on 29 October",
+    "a maths exam",
+    "a canteen",
+    "a timetable"
+   ],
+   "d": 0,
+   "c": "Geçit töreni."
+  },
+  {
+   "s": "\"Students greet their teachers\" öğrenciler öğretmenlerini selamlar demektir.",
+   "dy": true,
+   "c": "Greet."
+  },
+  {
+   "s": "Sıklık zarfları \"to be\" fiilinden önce gelir.",
+   "dy": false,
+   "c": "Sonra gelir."
+  },
+  {
+   "s": "\"Dönem\" (okul dönemi) İngilizcede nedir?",
+   "d": [
+    "term",
+    "a term"
+   ],
+   "c": "Term."
+  },
+  {
+   "s": "\"I can't find my keys. Can you see ___?\" (onları)",
+   "d": [
+    "them"
+   ],
+   "c": "Them."
+  }
+ ]
+}

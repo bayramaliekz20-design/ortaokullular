@@ -1,0 +1,298 @@
+{
+ "no": 3,
+ "ad": "Personal Life",
+ "saat": 12,
+ "ciktilar": [
+  "ENG.6.3.L3",
+  "ENG.6.3.R3",
+  "ENG.6.3.V1",
+  "ENG.6.3.G1",
+  "ENG.6.3.S3",
+  "ENG.6.3.W3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Appearance, clothes and possessions",
+   "ciktilar": [
+    "ENG.6.3.V1 Dış görünüş, kıyafet ve aksesuarları tanımlar",
+    "ENG.6.3.G1 Have/has got ve whose ile sahiplik bildirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Görünüş ve aksesuarlar",
+     "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>bracelet</td><td>bilezik</td></tr><tr><td>necklace</td><td>kolye</td></tr><tr><td>wallet / purse</td><td>cüzdan</td></tr><tr><td>trainers</td><td>spor ayakkabı</td></tr><tr><td>swimsuit</td><td>mayo</td></tr><tr><td>pocket</td><td>cep</td></tr><tr><td>ankle / knee</td><td>ayak bileği / diz</td></tr><tr><td>attractive / lovely</td><td>çekici / sevimli</td></tr></table><p><i>He seems tired. She looks lovely in that dress.</i> (seem/look = görünmek)</p>"
+    },
+    {
+     "b": "Have got ve Whose",
+     "h": "<table class='t'><tr><th>Yapı</th><th>Örnek</th></tr><tr><td>I/you/we/they have got</td><td>I have got a new swimsuit.</td></tr><tr><td>he/she/it has got</td><td>She has got a lovely necklace.</td></tr><tr><td>Olumsuz</td><td>He hasn't got a wallet.</td></tr><tr><td>Soru</td><td>Have you got trainers? — Yes, I have.</td></tr></table><p><b>Whose</b> = kimin: <i>Whose wallet is this? — It's Can's. / It's mine.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Whose bracelet is this?\" — Bu Elif'in. Cevabı yazınız.",
+     "adim": [
+      "Sahiplik: Elif's",
+      "It's Elif's."
+     ],
+     "cevap": "It's Elif's."
+    },
+    {
+     "s": "\"My brother ___ got a black wallet.\" boşluğa ne gelir?",
+     "adim": [
+      "Özne tekil (he)",
+      "has got"
+     ],
+     "cevap": "has"
+    }
+   ],
+   "test": [
+    {
+     "s": "___ trainers are these? — They are Murat's.",
+     "o": [
+      "Who",
+      "Whose",
+      "What",
+      "Where"
+     ],
+     "d": 1,
+     "c": "Kimin → Whose."
+    },
+    {
+     "s": "They ___ got colourful swimsuits.",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "are"
+     ],
+     "d": 1,
+     "c": "They have got."
+    },
+    {
+     "s": "You wear a ___ around your wrist.",
+     "o": [
+      "bracelet",
+      "necklace",
+      "swimsuit",
+      "pocket"
+     ],
+     "d": 0,
+     "c": "Bilezik."
+    },
+    {
+     "s": "\"Has she got a purse?\" — \"Yes, she has.\" doğru bir cevaptır.",
+     "dy": true,
+     "c": "Kısa cevap."
+    },
+    {
+     "s": "\"knee\" dirsek demektir.",
+     "dy": false,
+     "c": "Diz."
+    },
+    {
+     "s": "\"Spor ayakkabı\" İngiliz İngilizcesinde nedir?",
+     "d": [
+      "trainers"
+     ],
+     "c": "Trainers."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Personality and comparisons",
+   "ciktilar": [
+    "ENG.6.3.S3 Kişilik özelliklerini anlatır ve karşılaştırır",
+    "ENG.6.3.G1 Karşılaştırma ve üstünlük derecelerini kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Kişilik sıfatları",
+     "h": "<table class='t'><tr><th>Sıfat</th><th>Türkçe</th><th>Sıfat</th><th>Türkçe</th></tr><tr><td>clever</td><td>zeki</td><td>lazy</td><td>tembel</td></tr><tr><td>polite</td><td>kibar</td><td>rude</td><td>kaba</td></tr><tr><td>patient</td><td>sabırlı</td><td>caring</td><td>şefkatli</td></tr><tr><td>tidy</td><td>düzenli</td><td>serious</td><td>ciddi</td></tr><tr><td>independent</td><td>bağımsız</td><td>organised</td><td>düzenli/planlı</td></tr><tr><td>social</td><td>sosyal</td><td>focused</td><td>odaklı</td></tr></table>"
+    },
+    {
+     "b": "Comparative ve superlative (düzenli/düzensiz)",
+     "h": "<table class='t'><tr><th>Sıfat</th><th>Comparative</th><th>Superlative</th></tr><tr><td>tall</td><td>taller than</td><td>the tallest</td></tr><tr><td>lazy</td><td>lazier than</td><td>the laziest</td></tr><tr><td>patient</td><td>more patient than</td><td>the most patient</td></tr><tr><td>good</td><td>better than</td><td>the best</td></tr><tr><td>bad</td><td>worse than</td><td>the worst</td></tr><tr><td>far</td><td>farther/further</td><td>the farthest</td></tr></table><p><i>She is taller than her sister. She is the tallest person in the room. My grandmother is the most patient person in our family.</i></p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Ece always says please and thank you.\" Ece nasıl biridir?",
+     "adim": [
+      "Lütfen ve teşekkürler diyen biri kibardır"
+     ],
+     "cevap": "polite"
+    },
+    {
+     "s": "\"Bora is ___ (organised) than his brother.\" boşluğunu doldurunuz.",
+     "adim": [
+      "organised uzun sıfat",
+      "more … than"
+     ],
+     "cevap": "more organised"
+    }
+   ],
+   "test": [
+    {
+     "s": "He never helps at home and sleeps all day. He is ___.",
+     "o": [
+      "lazy",
+      "clever",
+      "polite",
+      "tidy"
+     ],
+     "d": 0,
+     "c": "Tembel."
+    },
+    {
+     "s": "My dad is ___ person in our family.",
+     "o": [
+      "taller",
+      "the tallest",
+      "tallest",
+      "more tall"
+     ],
+     "d": 1,
+     "c": "Superlative."
+    },
+    {
+     "s": "This is ___ film of the year.",
+     "o": [
+      "the worst",
+      "the baddest",
+      "worse",
+      "the most bad"
+     ],
+     "d": 0,
+     "c": "bad → the worst."
+    },
+    {
+     "s": "\"Rude\" kaba demektir.",
+     "dy": true,
+     "c": "Rude."
+    },
+    {
+     "s": "\"lazy\" sıfatının comparative hali \"more lazy\"dir.",
+     "dy": false,
+     "c": "lazier."
+    },
+    {
+     "s": "\"Sabırlı\" İngilizcede nedir?",
+     "d": [
+      "patient"
+     ],
+     "c": "Patient."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Metin: \"This is my cousin Deniz. He has got short, wavy hair. He is the cleverest student in his class, but he is a bit lazy. He has got a new bracelet.\" Deniz'in olumsuz özelliği nedir?",
+   "adim": [
+    "\"but he is a bit lazy\""
+   ],
+   "cevap": "Biraz tembel."
+  },
+  {
+   "s": "\"Whose glasses are these?\" — Onlar benim. Cevabı yazınız.",
+   "adim": [
+    "benim (iyelik zamiri) → mine"
+   ],
+   "cevap": "They're mine."
+  }
+ ],
+ "test": [
+  {
+   "s": "Which word describes personality?",
+   "o": [
+    "caring",
+    "tall",
+    "wavy",
+    "short"
+   ],
+   "d": 0,
+   "c": "Şefkatli."
+  },
+  {
+   "s": "Have you got a wallet? — No, I ___.",
+   "o": [
+    "haven't",
+    "hasn't",
+    "don't",
+    "am not"
+   ],
+   "d": 0,
+   "c": "No, I haven't."
+  },
+  {
+   "s": "My sister is ___ than me.",
+   "o": [
+    "tidyer",
+    "tidier",
+    "more tidy",
+    "tidiest"
+   ],
+   "d": 1,
+   "c": "tidy → tidier."
+  },
+  {
+   "s": "___ necklace is it? — It's my mum's.",
+   "o": [
+    "Who",
+    "Whose",
+    "Which",
+    "What"
+   ],
+   "d": 1,
+   "c": "Whose."
+  },
+  {
+   "s": "Ayşe is ___ girl in the team.",
+   "o": [
+    "the most independent",
+    "more independent",
+    "independenter",
+    "most independent than"
+   ],
+   "d": 0,
+   "c": "Superlative."
+  },
+  {
+   "s": "\"He seems happy.\" Seem ne demektir?",
+   "o": [
+    "görünmek",
+    "giymek",
+    "sahip olmak",
+    "koşmak"
+   ],
+   "d": 0,
+   "c": "Görünmek."
+  },
+  {
+   "s": "\"She has got a swimsuit\" ifadesinde sahiplik vardır.",
+   "dy": true,
+   "c": "Have got."
+  },
+  {
+   "s": "\"better\" sözcüğü \"good\" sıfatının üstünlük (superlative) halidir.",
+   "dy": false,
+   "c": "Comparative halidir; superlative the best."
+  },
+  {
+   "s": "\"Kibar\" İngilizcede hangi sıfattır?",
+   "d": [
+    "polite"
+   ],
+   "c": "Polite."
+  },
+  {
+   "s": "Boşluğu doldurunuz: \"He is the ___ (funny) boy in our class.\"",
+   "d": [
+    "funniest"
+   ],
+   "c": "Funniest."
+  }
+ ]
+}

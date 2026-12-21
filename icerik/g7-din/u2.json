@@ -1,0 +1,301 @@
+{
+ "no": 2,
+ "ad": "Hac ve Kurban",
+ "saat": 14,
+ "ciktilar": [
+  "DKAB.7.2.1",
+  "DKAB.7.2.2",
+  "DKAB.7.2.3",
+  "DKAB.7.2.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Hac ve umre",
+   "ciktilar": [
+    "DKAB.7.2.1 Haccın anlamını, şartlarını ve yapılışını açıklar",
+    "DKAB.7.2.2 Hac ve umre arasındaki farkları ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Hac nedir?",
+     "h": "<p><b>Hac</b>; gücü yeten Müslümanın ömründe bir kez, belirli günlerde (Zilhicce ayı) Kâbe'yi ve çevresindeki kutsal yerleri ziyaret etmesidir. İslam'ın beş şartından biridir.</p><table class='t'><tr><th>Haccın farzları</th><th>Açıklama</th></tr><tr><td>İhram</td><td>Hacca niyet edip belirli kıyafete bürünmek</td></tr><tr><td>Arafat vakfesi</td><td>Arefe günü Arafat'ta bulunmak</td></tr><tr><td>Ziyaret tavafı</td><td>Kâbe'nin etrafında yedi kez dönmek</td></tr></table>"
+    },
+    {
+     "b": "Hac terimleri ve umre",
+     "h": "<table class='t'><tr><th>Terim</th><th>Anlamı</th></tr><tr><td>Sa'y</td><td>Safa ile Merve tepeleri arasında yedi kez gidip gelmek</td></tr><tr><td>Şeytan taşlama</td><td>Mina'da cemrelere taş atmak</td></tr><tr><td>Telbiye</td><td>\"Lebbeyk Allahümme lebbeyk…\" diye dua etmek</td></tr><tr><td>Umre</td><td>Belirli günlerle sınırlı olmadan yapılan Kâbe ziyareti; ihram, tavaf ve sa'y ile yapılır</td></tr><tr><td>Mikat</td><td>Hacıların ihrama girdiği sınır noktaları</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hac ile umre arasındaki en önemli fark nedir?",
+     "adim": [
+      "Hac belirli günlerde yapılır, farzdır",
+      "Umre yılın her zamanı yapılabilir, Arafat vakfesi yoktur"
+     ],
+     "cevap": "Hac belirli günlerde yapılır ve Arafat vakfesi vardır; umre her zaman yapılabilir."
+    },
+    {
+     "s": "Safa ile Merve arasında gidip gelmek neyi hatırlatır?",
+     "adim": [
+      "Hz. Hacer oğlu İsmail için su aramıştı",
+      "Sa'y bu olayı anar"
+     ],
+     "cevap": "Hz. Hacer'in oğlu İsmail için su aramasını."
+    }
+   ],
+   "test": [
+    {
+     "s": "Haccın farzlarından biri hangisidir?",
+     "o": [
+      "Arafat vakfesi",
+      "Kurban kesmek",
+      "Şeytan taşlamak",
+      "Zemzem içmek"
+     ],
+     "d": 0,
+     "c": "Arafat."
+    },
+    {
+     "s": "Kâbe'nin etrafında yedi kez dönmeye ne denir?",
+     "o": [
+      "Sa'y",
+      "Tavaf",
+      "Vakfe",
+      "Telbiye"
+     ],
+     "d": 1,
+     "c": "Tavaf."
+    },
+    {
+     "s": "Hac hangi ayda yapılır?",
+     "o": [
+      "Ramazan",
+      "Zilhicce",
+      "Muharrem",
+      "Recep"
+     ],
+     "d": 1,
+     "c": "Zilhicce."
+    },
+    {
+     "s": "Hac, gücü yeten Müslümana ömründe bir kez farzdır.",
+     "dy": true,
+     "c": "Farz."
+    },
+    {
+     "s": "Umrede Arafat vakfesi yapılır.",
+     "dy": false,
+     "c": "Yapılmaz."
+    },
+    {
+     "s": "Hacıların ihrama girdiği sınır noktalarına ne denir?",
+     "d": [
+      "mikat",
+      "mîkat"
+     ],
+     "c": "Mikat."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kurban ibadeti",
+   "ciktilar": [
+    "DKAB.7.2.3 Kurbanın anlamını ve kimlere vacip olduğunu açıklar",
+    "DKAB.7.2.4 Kurbanın bireysel ve toplumsal faydalarını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Kurban",
+     "h": "<p><b>Kurban</b>; Allah'a yaklaşmak amacıyla, Kurban Bayramı günlerinde belirli hayvanları kesmektir. Hanefi mezhebine göre dinen zengin sayılan Müslümana <b>vaciptir</b>. Kurbanın tarihi <b>Hz. İbrahim ve Hz. İsmail</b>'e dayanır.</p><table class='t'><tr><th>Hayvan</th><th>Kaç kişi adına?</th></tr><tr><td>Koyun, keçi</td><td>1 kişi</td></tr><tr><td>Sığır, deve</td><td>7 kişiye kadar ortak</td></tr></table>"
+    },
+    {
+     "b": "Kurbanın faydaları",
+     "h": "<p>Kurban; Allah'a <b>şükür</b> ve <b>teslimiyet</b> bilinci, <b>paylaşma ve yardımlaşma</b>, yoksulların sevindirilmesi gibi faydalar sağlar. Etin üçte biri ailede bırakılır, üçte biri akraba ve komşulara, üçte biri yoksullara dağıtılması tavsiye edilir.</p><p class='not'>\"Onların ne etleri ne de kanları Allah'a ulaşır; fakat O'na sizin takvanız ulaşır.\" (Hac suresi, 37)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir sığır en fazla kaç kişi adına kurban edilebilir?",
+     "adim": [
+      "Büyükbaş (sığır, deve)",
+      "Yedi kişiye kadar ortak"
+     ],
+     "cevap": "7"
+    },
+    {
+     "s": "Hac suresi 37. ayete göre kurbanda asıl önemli olan nedir?",
+     "adim": [
+      "Et ve kan Allah'a ulaşmaz",
+      "Takva (Allah'a saygı, samimiyet) ulaşır"
+     ],
+     "cevap": "Takva, yani samimiyet ve Allah'a saygı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kurban ibadeti hangi peygamberle ilişkilendirilir?",
+     "o": [
+      "Hz. İbrahim",
+      "Hz. Nuh",
+      "Hz. Musa",
+      "Hz. Yunus"
+     ],
+     "d": 0,
+     "c": "Hz. İbrahim ve İsmail."
+    },
+    {
+     "s": "Koyun kaç kişi adına kurban edilir?",
+     "o": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ],
+     "d": 0,
+     "c": "1."
+    },
+    {
+     "s": "Kurban etinin dağıtımında tavsiye edilen yaklaşım nedir?",
+     "o": [
+      "Tamamını satmak",
+      "Üçe bölüp aile, akraba-komşu ve yoksullarla paylaşmak",
+      "Hiç dağıtmamak",
+      "Yalnız zenginlere vermek"
+     ],
+     "d": 1,
+     "c": "Paylaşma."
+    },
+    {
+     "s": "Kurban paylaşma ve yardımlaşma bilinci kazandırır.",
+     "dy": true,
+     "c": "Paylaşma."
+    },
+    {
+     "s": "Kurban yılın her günü kesilebilir.",
+     "dy": false,
+     "c": "Kurban Bayramı günlerinde."
+    },
+    {
+     "s": "Bir deve en fazla kaç kişi adına kurban edilebilir?",
+     "d": [
+      "7"
+     ],
+     "c": "7.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Hac ibadeti insanlara eşitlik bilincini nasıl kazandırır?",
+   "adim": [
+    "Herkes aynı sade ihram kıyafetini giyer",
+    "Zengin-fakir, ırk farkı ortadan kalkar"
+   ],
+   "cevap": "Herkes aynı ihram kıyafetini giydiği için zengin-fakir, ırk farkı görünmez; eşitlik bilinci gelişir."
+  },
+  {
+   "s": "Kurban Bayramı'nda kesilen kurbanın etinden komşularına dağıtan bir aile hangi değerleri yaşatmaktadır?",
+   "adim": [
+    "Paylaşma",
+    "Komşuluk, yardımlaşma"
+   ],
+   "cevap": "Paylaşma, yardımlaşma ve komşuluk."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Lebbeyk Allahümme lebbeyk\" diye dua etmeye ne denir?",
+   "o": [
+    "Telbiye",
+    "Tekbir",
+    "Tesbih",
+    "Tahmid"
+   ],
+   "d": 0,
+   "c": "Telbiye."
+  },
+  {
+   "s": "Şeytan taşlama nerede yapılır?",
+   "o": [
+    "Mina",
+    "Arafat",
+    "Medine",
+    "Kudüs"
+   ],
+   "d": 0,
+   "c": "Mina."
+  },
+  {
+   "s": "Kurban kimlere vaciptir? (Hanefi mezhebine göre)",
+   "o": [
+    "Dinen zengin sayılanlara",
+    "Herkese",
+    "Yalnız hacılara",
+    "Çocuklara"
+   ],
+   "d": 0,
+   "c": "Zengin."
+  },
+  {
+   "s": "Arafat vakfesi hangi gün yapılır?",
+   "o": [
+    "Arefe günü",
+    "Bayramın 3. günü",
+    "Cuma günü",
+    "Ramazan'ın ilk günü"
+   ],
+   "d": 0,
+   "c": "Arefe."
+  },
+  {
+   "s": "Hangisi haccın farzlarından değildir?",
+   "o": [
+    "İhram",
+    "Arafat vakfesi",
+    "Ziyaret tavafı",
+    "Medine ziyareti"
+   ],
+   "d": 3,
+   "c": "Medine ziyareti farz değildir."
+  },
+  {
+   "s": "Sa'y hangi iki tepe arasında yapılır?",
+   "o": [
+    "Safa – Merve",
+    "Arafat – Mina",
+    "Uhud – Sevr",
+    "Hira – Nur"
+   ],
+   "d": 0,
+   "c": "Safa-Merve."
+  },
+  {
+   "s": "Hac, İslam'ın beş şartından biridir.",
+   "dy": true,
+   "c": "İslam'ın şartı."
+  },
+  {
+   "s": "Hac suresi 37. ayete göre Allah'a kurbanın eti ve kanı ulaşır.",
+   "dy": false,
+   "c": "Takva ulaşır."
+  },
+  {
+   "s": "Hacca niyet edip belirli kıyafete bürünmeye ne denir?",
+   "d": [
+    "ihram"
+   ],
+   "c": "İhram."
+  },
+  {
+   "s": "Belirli günlerle sınırlı olmayan Kâbe ziyaretine ne denir?",
+   "d": [
+    "umre"
+   ],
+   "c": "Umre."
+  }
+ ]
+}
