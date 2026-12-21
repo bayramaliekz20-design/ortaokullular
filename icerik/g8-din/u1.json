@@ -1,22 +1,22 @@
 {
  "no": 1,
  "ad": "Kader İnancı",
- "saat": 7,
+ "saat": 14,
  "ciktilar": [
-  "DKAB.8.1.1",
-  "DKAB.8.1.2",
-  "DKAB.8.1.3",
-  "DKAB.8.1.4",
-  "DKAB.8.1.5",
-  "DKAB.8.1.6"
+  "DKAB.8.1.1 Allah'ın (cc) her şeyi bir ölçü ve düzene göre yarattığını kader ve kaza inancı bağlamında özetleyebilme",
+  "DKAB.8.1.2 Kaderle ilgili kavramları açıklayabilme",
+  "DKAB.8.1.3 Kader inancının insan davranışına etkisi hakkında düşünebilme",
+  "DKAB.8.1.4 Tebbet suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
    "ad": "Kader, kaza ve evrendeki yasalar",
    "ciktilar": [
-    "DKAB.8.1.1 Kader ve kaza kavramlarını açıklar",
-    "DKAB.8.1.2 Evrendeki yasalar ile kader arasında ilişki kurar"
+    "DKAB.8.1.1 Allah'ın (cc) her şeyi bir ölçü ve düzene göre yarattığını kader ve kaza inancı bağlamında özetleyebilme",
+    "DKAB.8.1.2 Kaderle ilgili kavramları açıklayabilme",
+    "DKAB.8.1.3 Kader inancının insan davranışına etkisi hakkında düşünebilme",
+    "DKAB.8.1.4 Tebbet suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
@@ -104,8 +104,10 @@
    "no": 2,
    "ad": "İnsan iradesi ve kaderle ilgili kavramlar",
    "ciktilar": [
-    "DKAB.8.1.3 İnsanın ihtiyari davranışları ile kader arasında ilişki kurar",
-    "DKAB.8.1.4 Kaderle ilgili kavramları açıklar"
+    "DKAB.8.1.1 Allah'ın (cc) her şeyi bir ölçü ve düzene göre yarattığını kader ve kaza inancı bağlamında özetleyebilme",
+    "DKAB.8.1.2 Kaderle ilgili kavramları açıklayabilme",
+    "DKAB.8.1.3 Kader inancının insan davranışına etkisi hakkında düşünebilme",
+    "DKAB.8.1.4 Tebbet suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
@@ -115,6 +117,10 @@
     {
      "b": "Kaderle ilgili kavramlar",
      "h": "<table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Ecel</td><td>Canlının hayatının sona ermesi, ölüm vakti</td></tr><tr><td>Ömür</td><td>Doğumla ölüm arasındaki süre</td></tr><tr><td>Rızık</td><td>Allah'ın canlılara verdiği her türlü nimet (yiyecek, bilgi, sağlık…)</td></tr><tr><td>Tevekkül</td><td>Gereken bütün çabayı gösterdikten sonra sonucu Allah'a bırakmak</td></tr><tr><td>Hayır / Şer</td><td>İyilik / kötülük</td></tr><tr><td>Afet</td><td>Deprem, sel gibi büyük zararlara yol açan olaylar</td></tr></table><p class='not'>Tevekkül, çalışmadan beklemek değildir. Önce <b>çaba</b>, sonra <b>dua ve tevekkül</b> gelir. \"Deveni bağla, sonra tevekkül et.\" (Hadis)</p>"
+    },
+    {
+     "b": "Bir sure öğreniyorum: Tebbet suresi",
+     "h": "<p><b>Tebbet suresi</b> Kur'an-ı Kerim'in 111. suresidir; 5 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Ebu Leheb'in elleri kurusun, kurudu da. Malı ve kazandıkları ona fayda vermedi. O alevli bir ateşe girecek; karısı da odun taşıyıcı olarak. Boynunda hurma lifinden bir ip olacak.</p><p><b>Bize öğrettikleri:</b> İnsanın sonucunun malına değil, inanç ve davranışlarına bağlı olduğunu; hakka karşı çıkanın kendi yaptıklarının sonucunu göreceğini.</p>"
     }
    ],
    "ornekler": [
@@ -185,100 +191,17 @@
       "ecel"
      ],
      "c": "Ecel = ölüm vakti."
-    }
-   ]
-  },
-  {
-   "no": 3,
-   "ad": "Hz. Musa (a.s.) ve Ayetel Kürsi",
-   "ciktilar": [
-    "DKAB.8.1.5 Hz. Musa'nın hayatını ana hatlarıyla tanır",
-    "DKAB.8.1.6 Ayetel Kürsi'yi okur, anlamını yorumlar"
-   ],
-   "anlatim": [
-    {
-     "b": "Hz. Musa (a.s.)",
-     "h": "<ul><li>Mısır'da doğdu. Firavun'un İsrailoğullarına zulmettiği bir dönemde yaşadı.</li><li>Allah ona <b>Tur Dağı</b>'nda peygamberlik verdi; kardeşi <b>Hz. Harun</b> da ona yardımcı oldu.</li><li>Kendisine <b>Tevrat</b> indirildi.</li><li>Firavun'u tek Allah'a imana çağırdı; asasının yılana dönüşmesi gibi mucizeler gösterdi.</li><li>İsrailoğullarını Mısır'dan çıkardı; deniz yarıldı, Firavun ve ordusu boğuldu.</li></ul><p>Kıssadan çıkan dersler: zulme karşı sabır, Allah'a güven (tevekkül), hakkı korkmadan söylemek.</p>"
     },
     {
-     "b": "Ayetel Kürsi (Bakara suresi, 255. ayet)",
-     "h": "<p>Ayetel Kürsi, Allah'ın sıfatlarını anlatan önemli bir ayettir. Anlamından bazı bölümler:</p><ul><li>Allah, O'ndan başka ilah yoktur. Diridir (<b>Hay</b>), her şeyi ayakta tutandır (<b>Kayyum</b>).</li><li>O'nu ne uyuklama ne de uyku tutar.</li><li>Göklerde ve yerde ne varsa O'nundur.</li><li>O, kullarının önündekileri ve arkalarındakileri bilir.</li><li>O'nun kürsüsü gökleri ve yeri kaplar; onları korumak O'na ağır gelmez.</li></ul><p>Ana fikir: Allah'ın bilgisi, gücü ve hükümranlığı sınırsızdır; bu durum kader inancıyla ilişkilidir.</p>"
-    }
-   ],
-   "ornekler": [
-    {
-     "s": "Ayetel Kürsi hangi surede ve kaçıncı ayettir?",
-     "adim": [
-      "Kur'an'ın en uzun suresi Bakara'dadır",
-      "255. ayet"
-     ],
-     "cevap": "Bakara suresi, 255. ayet"
-    },
-    {
-     "s": "Hz. Musa'nın kıssasından çıkarılabilecek bir değer yazınız.",
-     "adim": [
-      "Firavun'un zulmüne karşı hakkı savundu",
-      "Allah'a güvendi ve sabretti"
-     ],
-     "cevap": "Zulme karşı sabretmek ve Allah'a güvenmek (tevekkül)."
-    }
-   ],
-   "test": [
-    {
-     "s": "Hz. Musa'ya indirilen kutsal kitap hangisidir?",
+     "s": "Tebbet suresinde kimin malının kendisine fayda vermediği bildirilir?",
      "o": [
-      "Zebur",
-      "İncil",
-      "Tevrat",
-      "Kur'an-ı Kerim"
-     ],
-     "d": 2,
-     "c": "Hz. Musa'ya Tevrat indirilmiştir."
-    },
-    {
-     "s": "Hz. Musa'nın peygamberlik görevinde ona yardımcı olan kardeşi kimdir?",
-     "o": [
-      "Hz. Harun",
-      "Hz. Yusuf",
-      "Hz. Şuayb",
-      "Hz. Yakup"
+      "Ebu Leheb",
+      "Ebu Talip",
+      "Ebrehe",
+      "Firavun"
      ],
      "d": 0,
-     "c": "Kardeşi Hz. Harun'dur."
-    },
-    {
-     "s": "Ayetel Kürsi'de Allah'ın \"her şeyi ayakta tutan\" anlamındaki ismi hangisidir?",
-     "o": [
-      "Hay",
-      "Kayyum",
-      "Rahman",
-      "Kerim"
-     ],
-     "d": 1,
-     "c": "Kayyum: her şeyi ayakta tutan, yöneten."
-    },
-    {
-     "s": "Ayetel Kürsi'de Allah'ı uyuklama ve uykunun tutmadığı bildirilir.",
-     "dy": true,
-     "c": "Ayetin anlamında geçer."
-    },
-    {
-     "s": "Hz. Musa'nın mücadele ettiği zalim hükümdar kimdir?",
-     "o": [
-      "Nemrut",
-      "Firavun",
-      "Ebu Cehil",
-      "Karun"
-     ],
-     "d": 1,
-     "c": "Hz. Musa Firavun'a karşı mücadele etti."
-    },
-    {
-     "s": "Ayetel Kürsi Bakara suresinin kaçıncı ayetidir? (rakamla)",
-     "d": [
-      "255"
-     ],
-     "c": "Bakara 255."
+     "c": "Ebu Leheb."
     }
    ]
   }
@@ -354,17 +277,6 @@
    "c": "Tedbir almak İslam'ın öğüdüdür; sağlam bina yapmak bir sorumluluktur."
   },
   {
-   "s": "Hz. Musa'ya peygamberlik hangi dağda verilmiştir?",
-   "o": [
-    "Hira",
-    "Sevr",
-    "Tur",
-    "Uhud"
-   ],
-   "d": 2,
-   "c": "Tur Dağı."
-  },
-  {
    "s": "Hangisi rızık kapsamına <b>girmez</b>?",
    "o": [
     "Sağlık",
@@ -374,17 +286,6 @@
    ],
    "d": 3,
    "c": "Haksız yere alınan başkasının hakkı helal rızık değildir."
-  },
-  {
-   "s": "Ayetel Kürsi'nin ana konusu nedir?",
-   "o": [
-    "Allah'ın sıfatları ve hükümranlığı",
-    "Namazın kılınışı",
-    "Peygamber kıssaları",
-    "Zekâtın verileceği yerler"
-   ],
-   "d": 0,
-   "c": "Ayet, Allah'ın sıfatlarını anlatır."
   },
   {
    "s": "Allah'ın sınırsız iradesine ne ad verilir? (iki kelime)",
@@ -398,6 +299,22 @@
    "s": "İnsanın iyi veya kötü davranışı seçme özgürlüğü vardır.",
    "dy": true,
    "c": "Allah insana cüz'i irade vermiştir."
+  },
+  {
+   "s": "Tebbet suresinin ana mesajı hangisidir?",
+   "o": [
+    "İnsanı malı değil inanç ve davranışları kurtarır",
+    "Zenginlik her şeyi çözer",
+    "Kader insanı sorumluluktan kurtarır",
+    "Çalışmak gereksizdir"
+   ],
+   "d": 0,
+   "c": "Mal fayda vermez; yapılanlar önemlidir."
+  },
+  {
+   "s": "Kader inancı, insanı tembelliğe değil çalışıp sonra Allah'a güvenmeye (tevekkül) yöneltir.",
+   "dy": true,
+   "c": "Önce emek, sonra tevekkül."
   }
  ]
 }

@@ -1,303 +1,303 @@
 {
  "no": 5,
- "ad": "Temel Değerlerimiz",
- "saat": 15,
+ "ad": "Kültürümüzdeki Dinî Motifler",
+ "saat": 12,
  "ciktilar": [
-  "DKAB.6.5.1",
-  "DKAB.6.5.2",
-  "DKAB.6.5.3",
-  "DKAB.6.5.4"
+  "DKAB.6.5.1 Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Din ve temel değerler",
+   "ad": "Dinin gündelik hayata ve kültüre yansımaları",
    "ciktilar": [
-    "DKAB.6.5.1 Dinin temel değerlerle ilişkisini açıklar",
-    "DKAB.6.5.2 Vatan sevgisi, bayrak ve istiklal değerlerinin önemini açıklar"
+    "DKAB.6.5.1 Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme"
    ],
    "anlatim": [
     {
-     "b": "Değer nedir?",
-     "h": "<p><b>Değer</b>, bir topluluğun doğru ve önemli kabul ettiği ilke ve inançlardır. İslam; <b>adalet, dürüstlük, merhamet, saygı, sevgi, sorumluluk, yardımlaşma</b> gibi değerleri öğütler.</p><table class='t'><tr><th>Değer</th><th>Ayet / hadisten örnek</th></tr><tr><td>Adalet</td><td>\"Adaletli olun; bu takvaya daha yakındır.\" (Mâide, 8)</td></tr><tr><td>Dürüstlük</td><td>\"Doğruluk iyiliğe götürür.\" (Hadis)</td></tr><tr><td>Merhamet</td><td>\"Merhamet etmeyene merhamet edilmez.\" (Hadis)</td></tr></table>"
+     "b": "Dildeki ve geleneklerdeki izler",
+     "h": "<table class='t'><tr><th>Söz / gelenek</th><th>Ne zaman söylenir/yapılır?</th></tr><tr><td>Bismillah</td><td>Bir işe başlarken</td></tr><tr><td>Elhamdülillah</td><td>Şükrederken</td></tr><tr><td>İnşallah</td><td>Gelecekte yapılacak bir iş için</td></tr><tr><td>Maşallah</td><td>Beğenilen bir şey karşısında</td></tr><tr><td>Allah kabul etsin</td><td>İbadet yapan birine</td></tr><tr><td>Hayırlı olsun</td><td>Yeni bir işte</td></tr></table><p>Doğumda kulağa ezan okunması, düğünde dua, vefatta mevlit, bayramlarda ziyaret dinin hayata yansımalarıdır.</p>"
     },
     {
-     "b": "Vatan, bayrak, istiklal",
-     "h": "<p><b>Vatan</b>; üzerinde yaşadığımız, bağımsızlığımızı koruduğumuz topraklardır. <b>Bayrak</b> bağımsızlığın, <b>ezan</b> ise İslam'ın sembolüdür. İstiklal Marşı'nda bayrak, ezan ve vatan sevgisi birlikte işlenir.</p><p class='not'>\"Şehit\": Allah yolunda, vatanı ve milleti için canını feda eden kişi. \"Gazi\": Bu uğurda savaşıp hayatta kalan kişi.</p>"
+     "b": "Vakıf ve yardım kurumları",
+     "h": "<p><b>Vakıf</b>; bir malın gelirinin sürekli olarak bir hayır işine ayrılmasıdır. Osmanlı'da <b>imaret</b> (aşevi), <b>kervansaray</b>, <b>çeşme</b>, <b>sebil</b>, <b>darüşşifa</b> (hastane) ve <b>medrese</b>ler vakıflarla yaşatıldı.</p><p>Günümüzde Türkiye Diyanet Vakfı, Kızılay gibi kurumlar yardımlaşma kültürünü sürdürür.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Bir öğrencinin bulduğu cüzdanı sahibine teslim etmesi hangi değere örnektir?",
+     "s": "Bir arkadaşınız yeni bisikletini gösterdi. Beğeninizi dinî bir ifadeyle nasıl dile getirirsiniz?",
      "adim": [
-      "Başkasının hakkına saygı",
-      "Dürüstlük ve emanete riayet"
+      "Beğenilen şey karşısında",
+      "\"Maşallah\""
      ],
-     "cevap": "Dürüstlük (emanete riayet)."
+     "cevap": "Maşallah."
     },
     {
-     "s": "\"Şehit\" ile \"gazi\" arasındaki farkı açıklayınız.",
+     "s": "Osmanlı'da imaretlerin işlevi neydi?",
      "adim": [
-      "Şehit: vatan için canını feda eden",
-      "Gazi: savaşıp hayatta kalan"
+      "İmaret = aşevi",
+      "Yoksullara, yolculara ücretsiz yemek"
      ],
-     "cevap": "Şehit vatan için canını veren, gazi ise bu uğurda savaşıp hayatta kalan kişidir."
+     "cevap": "Yoksullara ve yolculara ücretsiz yemek vermek."
     }
    ],
    "test": [
     {
-     "s": "Mâide suresi 8. ayette hangi değer öğütlenir?",
+     "s": "Bir işe başlarken hangi söz söylenir?",
      "o": [
-      "Adalet",
-      "Cömertlik",
-      "Sabır",
-      "Temizlik"
+      "Bismillah",
+      "Maşallah",
+      "Allah kabul etsin",
+      "Başınız sağ olsun"
      ],
      "d": 0,
-     "c": "Adalet."
+     "c": "Besmele."
     },
     {
-     "s": "Bağımsızlığımızın sembolü hangisidir?",
+     "s": "Bir malın gelirinin sürekli bir hayır işine ayrılmasına ne denir?",
      "o": [
-      "Bayrak",
-      "Saat",
-      "Kalem",
-      "Kitap"
+      "Vakıf",
+      "Vergi",
+      "Ticaret",
+      "Kervan"
      ],
      "d": 0,
-     "c": "Bayrak."
+     "c": "Vakıf."
     },
     {
-     "s": "\"Merhamet etmeyene merhamet edilmez\" hadisi hangi değerle ilgilidir?",
+     "s": "Osmanlı'da hastanelere ne ad verilirdi?",
      "o": [
-      "Merhamet",
-      "Temizlik",
-      "Tasarruf",
-      "Çalışkanlık"
+      "Darüşşifa",
+      "İmaret",
+      "Kervansaray",
+      "Sebil"
      ],
      "d": 0,
-     "c": "Merhamet."
+     "c": "Darüşşifa."
     },
     {
-     "s": "Vatan sevgisi temel değerlerimizdendir.",
+     "s": "\"İnşallah\" gelecekte yapılacak bir iş için söylenir.",
      "dy": true,
-     "c": "Vatan sevgisi."
+     "c": "İnşallah."
     },
     {
-     "s": "Gazi, savaşta canını feda eden kişidir.",
-     "dy": false,
-     "c": "Bu şehittir."
+     "s": "Kervansaraylar yolcuların konakladığı yapılardır.",
+     "dy": true,
+     "c": "Kervansaray."
     },
     {
-     "s": "Allah yolunda vatanı için canını feda eden kişiye ne denir?",
+     "s": "Osmanlı'da yoksullara yemek verilen aşevine ne denirdi?",
      "d": [
-      "şehit",
-      "sehit",
-      "şehid"
+      "imaret"
      ],
-     "c": "Şehit."
+     "c": "İmaret."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Aile, yardımlaşma ve sorumluluk",
-   "ciktilar": [
-    "DKAB.6.5.3 Aile ve akraba ilişkilerinin önemini açıklar",
-    "DKAB.6.5.4 Yardımlaşma, sorumluluk ve hak kavramlarını örneklerle açıklar"
-   ],
+   "ad": "Edebiyatımızda ve musikimizde dinin izleri",
+   "ciktilar": [],
    "anlatim": [
     {
-     "b": "Aile ve akraba",
-     "h": "<p>İslam anne-babaya iyiliği Allah'a ibadetten hemen sonra anar: <i>\"Rabbin, yalnız kendisine ibadet etmenizi ve anne-babaya iyilik etmenizi emretti.\"</i> (İsrâ, 23). Akrabayı ziyaret etmeye ve gözetmeye <b>sıla-i rahim</b> denir.</p>"
+     "b": "Edebiyatımızda",
+     "h": "<table class='t'><tr><th>Tür / eser</th><th>Açıklama</th></tr><tr><td>İlahi</td><td>Allah sevgisini anlatan, ezgiyle okunan şiir; Yunus Emre'nin ilahileri çok sevilir</td></tr><tr><td>Mevlit</td><td>Peygamberimizin doğumunu anlatan eser; en ünlüsü Süleyman Çelebi'nin Vesîletü'n-Necât'ıdır</td></tr><tr><td>Naat</td><td>Peygamberimizi övmek için yazılan şiir</td></tr><tr><td>Münacat</td><td>Allah'a yalvarma ve dua şiiri</td></tr><tr><td>Tevhit</td><td>Allah'ın birliğini anlatan şiir</td></tr></table>"
     },
     {
-     "b": "Yardımlaşma ve hak",
-     "h": "<table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Yardımlaşma</td><td>İhtiyaç sahiplerine maddi ve manevi destek olmak</td></tr><tr><td>Sorumluluk</td><td>Üstlendiği görevi yerine getirmek</td></tr><tr><td>Kul hakkı</td><td>Başkalarının hakları; sahibi helal etmedikçe affedilmez</td></tr><tr><td>Komşu hakkı</td><td>\"Komşusu açken tok yatan bizden değildir.\" (Hadis)</td></tr></table>"
+     "b": "Musikimizde ve şehir hayatında",
+     "h": "<p><b>Ezan</b> günde beş kez farklı makamlarla okunur; namaz vaktini bildirir. Cuma günü ve cenazelerden önce minareden <b>sala</b> verilir. Peygamberimize dua etmeye ve onu saygıyla anmaya <b>salavat</b> denir.</p><p>Ramazan'da iki minare arasına gerilen ışıklı yazılara <b>mahya</b> denir; bu gelenek bizim kültürümüze özgüdür.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Bayramda akrabaları ziyaret etmek hangi kavramla ifade edilir?",
+     "s": "Bir arkadaşınız \"Vesîletü'n-Necât\" adını duyuyor. Ona bu eseri iki bilgiyle tanıtınız.",
      "adim": [
-      "Akrabayı ziyaret etmek, gözetmek",
-      "Sıla-i rahim"
+      "Süleyman Çelebi yazmıştır",
+      "Peygamberimizin doğumunu anlatan mevlittir"
      ],
-     "cevap": "Sıla-i rahim"
+     "cevap": "Süleyman Çelebi'nin yazdığı, Peygamberimizin doğumunu anlatan mevlit."
     },
     {
-     "s": "Okul kantininden aldığı ürünün parasını eksik ödeyen biri hangi hakkı çiğnemiş olur?",
+     "s": "Mahya nedir, ne zaman asılır?",
      "adim": [
-      "Başkasının hakkı",
-      "Kul hakkı"
+      "İki minare arasına gerilen ışıklı yazı",
+      "Ramazan ayında"
      ],
-     "cevap": "Kul hakkını."
+     "cevap": "Ramazan'da minareler arasına gerilen ışıklı yazı."
     }
    ],
    "test": [
     {
-     "s": "Akraba ziyaretine ne denir?",
+     "s": "Peygamberimizi öven şiire ne denir?",
      "o": [
-      "Sıla-i rahim",
-      "Zekât",
-      "Sadaka",
-      "İtikâf"
+      "Naat",
+      "Münacat",
+      "Tevhit",
+      "Mersiye"
      ],
      "d": 0,
-     "c": "Sıla-i rahim."
+     "c": "Naat."
     },
     {
-     "s": "İsrâ suresi 23. ayette Allah'a ibadetten sonra ne emredilir?",
+     "s": "Allah'a yalvarma ve dua şiirine ne denir?",
      "o": [
-      "Anne-babaya iyilik",
-      "Ticaret",
-      "Yolculuk",
-      "Spor"
+      "Münacat",
+      "Naat",
+      "Mevlit",
+      "Destan"
      ],
      "d": 0,
-     "c": "Anne-baba."
+     "c": "Münacat."
     },
     {
-     "s": "Hangisi kul hakkına örnektir?",
+     "s": "Ramazan'da minareler arasına gerilen ışıklı yazıya ne denir?",
      "o": [
-      "Sıra bekleyenlerin önüne geçmek",
-      "Namaz kılmak",
-      "Oruç tutmak",
-      "Kitap okumak"
+      "Mahya",
+      "Hat",
+      "Ebru",
+      "Tezhip"
      ],
      "d": 0,
-     "c": "Başkalarının hakkı."
+     "c": "Mahya."
     },
     {
-     "s": "Komşu hakkı İslam'da önemlidir.",
+     "s": "İlahileriyle tanınan Anadolu şairi kimdir?",
+     "o": [
+      "Yunus Emre",
+      "Mimar Sinan",
+      "Piri Reis",
+      "Evliya Çelebi"
+     ],
+     "d": 0,
+     "c": "Yunus Emre."
+    },
+    {
+     "s": "Ezan namaz vaktini bildirmek için okunur.",
      "dy": true,
-     "c": "Komşu."
+     "c": "Ezan."
     },
     {
-     "s": "Kul hakkı, hak sahibi helal etmese de kendiliğinden affedilir.",
-     "dy": false,
-     "c": "Hak sahibinin helal etmesi gerekir."
-    },
-    {
-     "s": "Başkalarının hakkına ne ad verilir? (... hakkı)",
+     "s": "Peygamberimizi saygıyla anıp ona dua etmeye ne denir?",
      "d": [
-      "kul hakkı",
-      "kul"
+      "salavat",
+      "salâvat",
+      "salavat getirmek"
      ],
-     "c": "Kul hakkı."
+     "c": "Salavat."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "İstiklal Marşı'nda \"Şüheda fışkıracak toprağı sıksan, şüheda!\" dizesinde hangi değer vurgulanır?",
+   "s": "\"Bayramlaşma, kandil simidi, ilahiler, mahya\" örneklerini gelenek, edebiyat ve musiki başlıklarına ayırınız.",
    "adim": [
-    "Şüheda: şehitler",
-    "Vatan toprağı şehit kanıyla korunmuştur"
+    "Gelenek: bayramlaşma, kandil simidi, mahya",
+    "Edebiyat ve musiki: ilahiler"
    ],
-   "cevap": "Vatan sevgisi ve şehitlik."
+   "cevap": "Gelenek: bayramlaşma, kandil simidi, mahya; edebiyat/musiki: ilahiler."
   },
   {
-   "s": "Sınıf başkanı olan Ayşe görevlerini aksatmadan yapıyor. Hangi değeri gösteriyor?",
+   "s": "Ezan ve sala arasındaki farkı yazınız.",
    "adim": [
-    "Üstlendiği görevi yerine getirmek"
+    "Ezan: beş vakit namaza çağrı",
+    "Sala: cuma ve cenazelerden önce verilen duyuru"
    ],
-   "cevap": "Sorumluluk."
+   "cevap": "Ezan namaza çağırır; sala cuma ve cenazeleri duyurur."
   }
  ],
  "test": [
   {
-   "s": "Hangisi yardımlaşmaya örnektir?",
+   "s": "Süleyman Çelebi'nin ünlü eseri hangisidir?",
    "o": [
-    "Depremzedelere bağış yapmak",
-    "Sırayı bozmak",
-    "Yalan söylemek",
-    "Alay etmek"
+    "Vesîletü'n-Necât",
+    "Divan",
+    "Seyahatname",
+    "Mesnevi"
    ],
    "d": 0,
-   "c": "Yardımlaşma."
+   "c": "Vesîletü'n-Necât."
   },
   {
-   "s": "\"Komşusu açken tok yatan bizden değildir.\" hadisi neyi vurgular?",
+   "s": "Allah'ın birliğini anlatan şiire ne denir?",
    "o": [
-    "Komşu hakkı ve yardımlaşma",
-    "Ticaret",
-    "Temizlik",
-    "Bilim"
+    "Tevhit",
+    "Naat",
+    "Mersiye",
+    "Koşma"
    ],
    "d": 0,
-   "c": "Komşu."
+   "c": "Tevhit."
   },
   {
-   "s": "Hangisi İslam'ın öğütlediği bir değer değildir?",
+   "s": "Cuma ve cenazelerden önce minareden yapılan duyuruya ne denir?",
    "o": [
-    "Adalet",
-    "Kibir",
-    "Merhamet",
-    "Dürüstlük"
-   ],
-   "d": 1,
-   "c": "Kibir."
-  },
-  {
-   "s": "İstiklal Marşı'nın şairi kimdir?",
-   "o": [
-    "Mehmet Âkif Ersoy",
-    "Yunus Emre",
-    "Namık Kemal",
-    "Ziya Gökalp"
+    "Sala",
+    "Ezan",
+    "Kamet",
+    "Mahya"
    ],
    "d": 0,
-   "c": "Mehmet Âkif."
+   "c": "Sala."
   },
   {
-   "s": "Üstlendiği görevi yerine getirmek hangi değerdir?",
+   "s": "Hangisi dinin dilimize yansımasına örnektir?",
    "o": [
-    "Sorumluluk",
-    "Cömertlik",
-    "Sabır",
-    "Tevazu"
+    "\"Maşallah\" demek",
+    "Futbol oynamak",
+    "Bilgisayar kullanmak",
+    "Bisiklet sürmek"
    ],
    "d": 0,
-   "c": "Sorumluluk."
+   "c": "Maşallah."
   },
   {
-   "s": "Anne-babaya iyilik ile ilgili ayet hangi suredendir?",
+   "s": "Mevlit hangi konuyu anlatır?",
    "o": [
-    "İsrâ",
-    "Fatiha",
-    "Kevser",
-    "Nas"
+    "Peygamberimizin doğumunu",
+    "Kurban'ı",
+    "Haccı",
+    "Fil olayını"
    ],
    "d": 0,
-   "c": "İsrâ 23."
+   "c": "Doğum."
   },
   {
-   "s": "Ezan, İslam'ın sembollerindendir.",
+   "s": "Hangisi vakıf eserine örnektir?",
+   "o": [
+    "Çeşme",
+    "Alışveriş merkezi",
+    "Otopark",
+    "Fabrika"
+   ],
+   "d": 0,
+   "c": "Çeşme."
+  },
+  {
+   "s": "Mahya geleneği bizim kültürümüze özgüdür.",
    "dy": true,
-   "c": "Ezan."
+   "c": "Mahya."
   },
   {
-   "s": "Değerler toplumun önemli ve doğru kabul ettiği ilkelerdir.",
-   "dy": true,
-   "c": "Değer."
+   "s": "İlahiler yalnızca düz yazı olarak okunur.",
+   "dy": false,
+   "c": "Ezgiyle okunur."
   },
   {
-   "s": "Vatanı için savaşıp hayatta kalan kişiye ne denir?",
+   "s": "Allah sevgisini anlatan, ezgiyle okunan dinî şiire ne denir?",
    "d": [
-    "gazi"
+    "ilahi",
+    "ilâhi",
+    "ilahî"
    ],
-   "c": "Gazi."
+   "c": "İlahi."
   },
   {
-   "s": "Bir topluluğun doğru ve önemli kabul ettiği ilkelere ne denir?",
+   "s": "Peygamberimizi öven şiire ne denir?",
    "d": [
-    "değer",
-    "değerler",
-    "deger"
+    "naat",
+    "na't"
    ],
-   "c": "Değer."
+   "c": "Naat."
   }
  ]
 }

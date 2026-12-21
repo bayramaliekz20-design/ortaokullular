@@ -1,0 +1,555 @@
+{
+ "5": [
+  {
+   "ad": "Allah İnancı",
+   "saat": 14,
+   "konular": [
+    "Evrendeki Mükemmel Düzen",
+    "Allah'ın Varlığı ve Birliği",
+    "Allah'ın Güzel İsimleri",
+    "Bir Sure Öğreniyorum: İhlas Suresi"
+   ],
+   "kavram": "esmayıhüsna, ihlas, tevhit",
+   "ciktilar": [
+    [
+     "DKAB.5.1.1",
+     "Evrendeki mükemmel düzene ilişkin akıl yürütebilme"
+    ],
+    [
+     "DKAB.5.1.2",
+     "Evrendeki mükemmel düzeni gözlem yoluyla fark edip Allah'ın (cc) varlığı ve birliğini gözleme dayalı tahmin edebilme"
+    ],
+    [
+     "DKAB.5.1.3",
+     "Allah'ın (cc) güzel isimleri hakkında bilgi toplayabilme"
+    ],
+    [
+     "DKAB.5.1.4",
+     "İhlas suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Namaz",
+   "saat": 18,
+   "konular": [
+    "Allah'ın Huzurunda Olmak: Namaz",
+    "Namazın Kılınışı",
+    "Namazın İnsana Kazandırdıkları",
+    "Bir Dua Öğreniyorum: Tahiyyat Duası"
+   ],
+   "kavram": "abdest, farz, gusül, nafile, teyemmüm, vacip",
+   "ciktilar": [
+    [
+     "DKAB.5.2.1",
+     "Namaz ibadetini özetleyebilme"
+    ],
+    [
+     "DKAB.5.2.2",
+     "Namazın kılınışını gözlemleyebilme"
+    ],
+    [
+     "DKAB.5.2.3",
+     "Namazın insan hayatına etkileri hakkında düşünebilme"
+    ],
+    [
+     "DKAB.5.2.4",
+     "Tahiyyat duasını ve bu duanın anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Kur'an-ı Kerim",
+   "saat": 14,
+   "konular": [
+    "Kur'an-ı Kerim'in İç Düzeni",
+    "Kur'an-ı Kerim'in Temel Özellikleri",
+    "Kur'an-ı Kerim'in Ana Konuları",
+    "Bir Sure Öğreniyorum: Kevser Suresi"
+   ],
+   "kavram": "ayet, cüz, kıssa, sure",
+   "ciktilar": [
+    [
+     "DKAB.5.3.1",
+     "Kur'an-ı Kerim'in iç düzenini çözümleyebilme"
+    ],
+    [
+     "DKAB.5.3.2",
+     "Kur'an-ı Kerim'in temel özellikleri hakkında bilgi toplayabilme"
+    ],
+    [
+     "DKAB.5.3.3",
+     "Kuran-ı Kerim'in ana konularını sınıflandırabilme"
+    ],
+    [
+     "DKAB.5.3.4",
+     "Kevser suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Peygamber Kıssaları",
+   "saat": 12,
+   "konular": [
+    "Allah'ın Elçileri: Peygamberler",
+    "Kur'an-ı Kerim'den Öğütler: Peygamber Kıssaları",
+    "Bir Sure Öğreniyorum: Kureyş Suresi"
+   ],
+   "kavram": "davet, ülülazm",
+   "ciktilar": [
+    [
+     "DKAB.5.4.1",
+     "Peygamberlik hakkında akıl yürütebilme"
+    ],
+    [
+     "DKAB.5.4.2",
+     "Peygamber kıssalarında verilen öğütleri sentezleyebilme"
+    ],
+    [
+     "DKAB.5.4.3",
+     "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Mimarimizde Dinî Motifler",
+   "saat": 10,
+   "konular": [
+    "Dinin Mimarimize Etkisi",
+    "Camileri Tanıyalım",
+    "Kültürümüzden Cami Örnekleri"
+   ],
+   "kavram": "cami, mescit, mimari",
+   "ciktilar": [
+    [
+     "DKAB.5.5.1",
+     "Dinin mimarimize etkisini çözümleyebilme"
+    ],
+    [
+     "DKAB.5.5.2",
+     "Camilerin bölümlerini tanıyabilme"
+    ],
+    [
+     "DKAB.5.5.3",
+     "Kültürümüzde yer alan cami örneklerini karşılaştırabilme"
+    ]
+   ]
+  }
+ ],
+ "6": [
+  {
+   "ad": "Peygamber ve İlahi Kitap İnancı",
+   "saat": 16,
+   "konular": [
+    "İnsanlara Rehber: Peygamber",
+    "Peygamberlerin İlettiği Mesaj: Vahiy",
+    "İlahi Kitaplar",
+    "Bir Sure Öğreniyorum: Felak Suresi"
+   ],
+   "kavram": "nübüvvet, risalet, tebliğ, vahiy",
+   "ciktilar": [
+    [
+     "DKAB.6.1.1",
+     "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme"
+    ],
+    [
+     "DKAB.6.1.2",
+     "Vahiylerin insanlara ilettiği mesajları yapılandırabilme"
+    ],
+    [
+     "DKAB.6.1.3",
+     "İlahi kitaplarla ilgili bilgileri çözümleyebilme"
+    ],
+    [
+     "DKAB.6.1.4",
+     "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Ramazan ve Oruç",
+   "saat": 14,
+   "konular": [
+    "Oruç ve Kur'an Ayı Ramazan",
+    "Oruç İbadeti",
+    "Oruç İbadetinin İnsana Kazandırdıkları",
+    "Bir Dua Öğreniyorum: İftar Duası"
+   ],
+   "kavram": "fitre, iftar, imsak, mukabele, oruç, ramazan, sahur, teravih",
+   "ciktilar": [
+    [
+     "DKAB.6.2.1",
+     "Ramazan ayının oruç ve Kur'an ayı olduğunu çözümleyebilme"
+    ],
+    [
+     "DKAB.6.2.2",
+     "Oruç ibadeti hakkında bilgi toplayabilme"
+    ],
+    [
+     "DKAB.6.2.3",
+     "Oruç ibadetinin insana kazandırdıklarını yapılandırabilme"
+    ],
+    [
+     "DKAB.6.2.4",
+     "İftar duasını ve bu duanın anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Ahlaki Davranışlar",
+   "saat": 12,
+   "konular": [
+    "Doğru Sözlü Olmak",
+    "Merhametli Olmak",
+    "Adap ve Nezaket Kurallarına Uymak",
+    "Vatanımızı Sevmek",
+    "Bir Dua Öğreniyorum: Kunut Duaları"
+   ],
+   "kavram": "adap, dürüstlük, gazi, merhamet, şehit, vatan",
+   "ciktilar": [
+    [
+     "DKAB.6.3.1",
+     "Doğru sözlü olmayı kendi hayatına yansıtabilme"
+    ],
+    [
+     "DKAB.6.3.2",
+     "Merhametli olmayı yorumlayabilme"
+    ],
+    [
+     "DKAB.6.3.3",
+     "Adap ve nezaket kurallarını özetleyebilme"
+    ],
+    [
+     "DKAB.6.3.4",
+     "Vatanını sevmenin önemi hakkında çıkarım yapabilme"
+    ],
+    [
+     "DKAB.6.3.5",
+     "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Peygamberliğinden Önce Hz. Muhammed",
+   "saat": 14,
+   "konular": [
+    "Hz. Muhammed'in (sav) Doğduğu Çevre",
+    "Hz. Muhammed'in (sav) Ailesi ve Çocukluğu",
+    "Hz. Muhammed'in (sav) Gençlik Yılları",
+    "Bir Sure Öğreniyorum: Fil Suresi"
+   ],
+   "kavram": "Cahiliye Dönemi, emin, Kâbe, Hilfülfudul",
+   "ciktilar": [
+    [
+     "DKAB.6.4.1",
+     "Hz. Muhammed'in (sav) doğduğu çevreyi tarihsel bağlamda değerlendirebilme"
+    ],
+    [
+     "DKAB.6.4.2",
+     "Hz. Muhammed'in (sav) çocukluk yılları hakkında verilen bilgileri yorumlayabilme"
+    ],
+    [
+     "DKAB.6.4.3",
+     "Hz. Muhammed'in (sav) gençlik yılları hakkında verilen bilgileri yapılandırabilme"
+    ],
+    [
+     "DKAB.6.4.4",
+     "Fil suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Kültürümüzdeki Dinî Motifler",
+   "saat": 12,
+   "konular": [
+    "Geleneğimizde Dinin İzleri",
+    "Edebiyatımızda Dinin İzleri",
+    "Musikimizde Dinin İzleri"
+   ],
+   "kavram": "ezan, ilahi, kültür, mahya, mevlit, salavat",
+   "ciktilar": [
+    [
+     "DKAB.6.5.1",
+     "Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme"
+    ]
+   ]
+  }
+ ],
+ "7": [
+  {
+   "ad": "Melek ve Ahiret İnancı",
+   "saat": 16,
+   "konular": [
+    "Varlıklar Âlemi",
+    "Dünya ve Ahiret Hayatı",
+    "Melek ve Ahiret İnancının İnsan Davranışına Etkileri",
+    "Bir Sure Öğreniyorum: Nâs Suresi"
+   ],
+   "kavram": "ahiret, âlem, gayb, kıyamet, melek",
+   "ciktilar": [
+    [
+     "DKAB.7.1.1",
+     "Melekleri sınıflandırabilme"
+    ],
+    [
+     "DKAB.7.1.2",
+     "Ahiret hayatının aşamalarını çözümleyebilme"
+    ],
+    [
+     "DKAB.7.1.3",
+     "Melek ve ahiret inancının insan davranışına etkisi hakkında düşünebilme"
+    ],
+    [
+     "DKAB.7.1.4",
+     "Nâs suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Hac, Umre ve Kurban",
+   "saat": 14,
+   "konular": [
+    "Hac ve Umre İbadeti",
+    "Kurban İbadeti",
+    "Hac ve Kurban İbadetinin Kültürümüze Yansımaları",
+    "Bir Sure Öğreniyorum: Kâfirun Suresi"
+   ],
+   "kavram": "hac, ihram, kurban, say, tavaf, umre",
+   "ciktilar": [
+    [
+     "DKAB.7.2.1",
+     "Hac ve umre ibadetlerini inceleyebilme"
+    ],
+    [
+     "DKAB.7.2.2",
+     "Kurban ibadetini yapılandırabilme"
+    ],
+    [
+     "DKAB.7.2.3",
+     "Hac ve kurban ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme"
+    ],
+    [
+     "DKAB.7.2.4",
+     "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "İslam Düşüncesinde Yorumlar",
+   "saat": 14,
+   "konular": [
+    "Din Anlayışındaki Yorum Farklılıkları",
+    "İslam Düşüncesinde Yorum Biçimleri",
+    "Kültürümüzdeki Tasavvufi Yorumlar",
+    "Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları"
+   ],
+   "kavram": "erkân, itikat, mezhep, tasavvuf",
+   "ciktilar": [
+    [
+     "DKAB.7.3.1",
+     "Din anlayışındaki yorum farklılıklarının sebeplerini sorgulayabilme"
+    ],
+    [
+     "DKAB.7.3.2",
+     "İslam düşüncesindeki yorum biçimlerini sınıflandırabilme"
+    ],
+    [
+     "DKAB.7.3.3",
+     "Kültürümüzdeki tasavvufi yorumları çözümleyebilme"
+    ],
+    [
+     "DKAB.7.3.4",
+     "Alevilik Bektaşilik ile ilgili temel kavramlar ve cem erkânları hakkında bilgi toplayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Peygamber Olarak Hz. Muhammed",
+   "saat": 16,
+   "konular": [
+    "Hz. Muhammed'in Daveti: Mekke Dönemi",
+    "Hicret",
+    "Hz. Muhammed'in Daveti: Medine Dönemi",
+    "Bir Sure Öğreniyorum: Nasr Suresi"
+   ],
+   "kavram": "Ehlibeyt, ensar, Hicret, muhacir",
+   "ciktilar": [
+    [
+     "DKAB.7.4.1",
+     "Hz. Muhammed'in (sav) Mekke'de yaşadıklarını yorumlayabilme"
+    ],
+    [
+     "DKAB.7.4.2",
+     "Hicret konusunu tarihsel bağlamda değerlendirebilme"
+    ],
+    [
+     "DKAB.7.4.3",
+     "Hz. Muhammed'in (sav) Medine Dönemi konusunu yapılandırabilme"
+    ],
+    [
+     "DKAB.7.4.4",
+     "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Yaşayan Dünya Dinleri",
+   "saat": 10,
+   "konular": [
+    "Yahudilik",
+    "Hristiyanlık",
+    "Hinduizm",
+    "Budizm"
+   ],
+   "kavram": "Budizm, Hinduizm, Hristiyanlık, Yahudilik",
+   "ciktilar": [
+    [
+     "DKAB.7.5.1",
+     "Yahudilik, Hristiyanlık, Hinduizm ve Budizm dinleri hakkında bilgi toplayabilme"
+    ]
+   ]
+  }
+ ],
+ "8": [
+  {
+   "ad": "Kader İnancı",
+   "saat": 14,
+   "konular": [
+    "Allah'ın Ölçüsü: Kader ve Kaza",
+    "Kaderle İlgili Kavramlar",
+    "Kader İnancının İnsan Davranışına Etkisi",
+    "Bir Sure Öğreniyorum: Tebbet Suresi"
+   ],
+   "kavram": "emek, kader, kaza, rızık, sünnetullah, tevekkül",
+   "ciktilar": [
+    [
+     "DKAB.8.1.1",
+     "Allah'ın (cc) her şeyi bir ölçü ve düzene göre yarattığını kader ve kaza inancı bağlamında özetleyebilme"
+    ],
+    [
+     "DKAB.8.1.2",
+     "Kaderle ilgili kavramları açıklayabilme"
+    ],
+    [
+     "DKAB.8.1.3",
+     "Kader inancının insan davranışına etkisi hakkında düşünebilme"
+    ],
+    [
+     "DKAB.8.1.4",
+     "Tebbet suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Zekât ve Sadaka",
+   "saat": 14,
+   "konular": [
+    "Paylaşma ve Yardımlaşma İbadeti: Zekât",
+    "Allah'ın Sevgisini ve Hoşnutluğunu Kazanmanın Yolu: Sadaka",
+    "Zekât ve Sadaka İbadetinin Kültürümüze Yansımaları",
+    "Bir Sure Öğreniyorum: Maun Suresi"
+   ],
+   "kavram": "nisap, sadaka, zekât",
+   "ciktilar": [
+    [
+     "DKAB.8.2.1",
+     "Zekât ibadetini gözlemleyebilme"
+    ],
+    [
+     "DKAB.8.2.2",
+     "Sadaka kapsamında değerlendirilen davranışları kendi hayatına yansıtabilme"
+    ],
+    [
+     "DKAB.8.2.3",
+     "Zekât ve sadaka ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme"
+    ],
+    [
+     "DKAB.8.2.4",
+     "Maun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Din ve Sosyal Hayat",
+   "saat": 12,
+   "konular": [
+    "Dinin Temel Gayesi",
+    "Dinin Sosyal Hayattaki İşlevi",
+    "Bir Sure Öğreniyorum: Asr Suresi"
+   ],
+   "kavram": "hak, zaruratıdiniye",
+   "ciktilar": [
+    [
+     "DKAB.8.3.1",
+     "Dinin temel gayesi konusunu sentezleyebilme"
+    ],
+    [
+     "DKAB.8.3.2",
+     "Dinin sosyal hayattaki işlevini yapılandırabilme"
+    ],
+    [
+     "DKAB.8.3.3",
+     "Asr suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Kur'an ve İnsan",
+   "saat": 14,
+   "konular": [
+    "Kur'an-ı Kerim'de İnsanın Özellikleri",
+    "Kur'an-ı Kerim'in Rehberliği",
+    "Kur'an'ın Örnek Gösterdiği İnsan: Hz. Muhammed (sav)",
+    "Hz. Lokman'dan Öğütler",
+    "Bir Ayet Öğreniyorum: Ayetelkürsi"
+   ],
+   "kavram": "hidayet, muamelat, sünnet, üsveihasene",
+   "ciktilar": [
+    [
+     "DKAB.8.4.1",
+     "İnsanın Kur'an-ı Kerim'de anlatılan özelliklerini sentezleyebilme"
+    ],
+    [
+     "DKAB.8.4.2",
+     "Kur'an-ı Kerim'in rehberliğini özetleyebilme"
+    ],
+    [
+     "DKAB.8.4.3",
+     "Kur'an-ı Kerim'e göre Hz. Muhammed'in (sav) örnekliğini çözümleyebilme"
+    ],
+    [
+     "DKAB.8.4.4",
+     "Hz. Lokman'ın öğütlerini kendi hayatına yansıtabilme"
+    ],
+    [
+     "DKAB.8.4.5",
+     "Ayetelkürsi'yi ve bu ayetin anlamını okuyarak yorumlayabilme"
+    ]
+   ]
+  },
+  {
+   "ad": "Müslümanların Bilim ve Kültüre Katkısı",
+   "saat": 12,
+   "konular": [
+    "İslam Kültür ve Medeniyetinin Esasları",
+    "İslam'da Bilimin Önemi",
+    "Müslüman Bilim İnsanları"
+   ],
+   "kavram": "bilim, kültür, medeniyet",
+   "ciktilar": [
+    [
+     "DKAB.8.5.1",
+     "İslam kültür ve medeniyetinin esasları konusunu sentezleyebilme"
+    ],
+    [
+     "DKAB.8.5.2",
+     "İslam'ın bilime verdiği önemi ve katkıyı sorgulayabilme"
+    ],
+    [
+     "DKAB.8.5.3",
+     "Müslüman bilim insanlarının bilim ve kültüre katkısını tarihsel bağlamda değerlendirebilme"
+    ]
+   ]
+  }
+ ]
+}

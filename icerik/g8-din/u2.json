@@ -1,22 +1,22 @@
 {
  "no": 2,
  "ad": "Zekât ve Sadaka",
- "saat": 7,
+ "saat": 14,
  "ciktilar": [
-  "DKAB.8.2.1",
-  "DKAB.8.2.2",
-  "DKAB.8.2.3",
-  "DKAB.8.2.4",
-  "DKAB.8.2.5",
-  "DKAB.8.2.6"
+  "DKAB.8.2.1 Zekât ibadetini gözlemleyebilme",
+  "DKAB.8.2.2 Sadaka kapsamında değerlendirilen davranışları kendi hayatına yansıtabilme",
+  "DKAB.8.2.3 Zekât ve sadaka ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme",
+  "DKAB.8.2.4 Maun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
    "ad": "İslam'ın paylaşma ve yardımlaşmaya verdiği önem; zekât",
    "ciktilar": [
-    "DKAB.8.2.1 İslam'ın paylaşma ve yardımlaşmaya önem verdiğini fark eder",
-    "DKAB.8.2.2 Zekâtın kimlere farz olduğunu ve şartlarını açıklar"
+    "DKAB.8.2.1 Zekât ibadetini gözlemleyebilme",
+    "DKAB.8.2.2 Sadaka kapsamında değerlendirilen davranışları kendi hayatına yansıtabilme",
+    "DKAB.8.2.3 Zekât ve sadaka ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme",
+    "DKAB.8.2.4 Maun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
@@ -109,8 +109,10 @@
    "no": 2,
    "ad": "Zekât verilecek yerler, sadaka ve fitre",
    "ciktilar": [
-    "DKAB.8.2.3 Zekâtın verileceği yerleri açıklar",
-    "DKAB.8.2.4 Sadakanın önemini ve çeşitlerini fark eder"
+    "DKAB.8.2.1 Zekât ibadetini gözlemleyebilme",
+    "DKAB.8.2.2 Sadaka kapsamında değerlendirilen davranışları kendi hayatına yansıtabilme",
+    "DKAB.8.2.3 Zekât ve sadaka ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme",
+    "DKAB.8.2.4 Maun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
@@ -203,8 +205,10 @@
    "no": 3,
    "ad": "Hz. Şuayb (a.s.) ve Mâûn suresi",
    "ciktilar": [
-    "DKAB.8.2.5 Hz. Şuayb'ın hayatını ana hatlarıyla tanır",
-    "DKAB.8.2.6 Mâûn suresini okur, anlamını yorumlar"
+    "DKAB.8.2.1 Zekât ibadetini gözlemleyebilme",
+    "DKAB.8.2.2 Sadaka kapsamında değerlendirilen davranışları kendi hayatına yansıtabilme",
+    "DKAB.8.2.3 Zekât ve sadaka ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme",
+    "DKAB.8.2.4 Maun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {

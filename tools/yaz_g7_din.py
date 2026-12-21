@@ -1,4 +1,5 @@
-"""7. sınıf Din Kültürü ve Ahlak Bilgisi ünite kaynaklarını üretir: icerik/g7-din/uN.json
+"""ESKİ: Ünite yapısı artık tools/yaz_din_maarif.py ile Maarif programına göre düzenlenir; bu dosyayı yeniden çalıştırmayın.
+7. sınıf Din Kültürü ve Ahlak Bilgisi ünite kaynaklarını üretir: icerik/g7-din/uN.json
 Resmî taslak plan bulunamadığından 2018 öğretim programının ünite yapısı kullanılmıştır.
 DKAB.7.x.y kodları uygulamanın kendi sıra numaralarıdır."""
 import sys, os

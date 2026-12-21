@@ -1,302 +1,306 @@
 {
  "no": 3,
- "ad": "Ahlaki Davranışlar",
+ "ad": "İslam Düşüncesinde Yorumlar",
  "saat": 14,
  "ciktilar": [
-  "DKAB.7.3.1",
-  "DKAB.7.3.2",
-  "DKAB.7.3.3",
-  "DKAB.7.3.4"
+  "DKAB.7.3.1 Din anlayışındaki yorum farklılıklarının sebeplerini sorgulayabilme",
+  "DKAB.7.3.2 İslam düşüncesindeki yorum biçimlerini sınıflandırabilme",
+  "DKAB.7.3.3 Kültürümüzdeki tasavvufi yorumları çözümleyebilme",
+  "DKAB.7.3.4 Alevilik Bektaşilik ile ilgili temel kavramlar ve cem erkânları hakkında bilgi toplayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Güzel ahlak ve kötü davranışlar",
+   "ad": "Din anlayışındaki farklılıklar ve sebepleri",
    "ciktilar": [
-    "DKAB.7.3.1 Güzel ahlakın insan hayatındaki önemini açıklar",
-    "DKAB.7.3.2 Doğruluk, adalet, merhamet gibi güzel davranışları örneklendirir"
+    "DKAB.7.3.1 Din anlayışındaki yorum farklılıklarının sebeplerini sorgulayabilme",
+    "DKAB.7.3.2 İslam düşüncesindeki yorum biçimlerini sınıflandırabilme"
    ],
    "anlatim": [
     {
-     "b": "Ahlak nedir?",
-     "h": "<p><b>Ahlak</b>; insanın iyi ve kötü davranışlarının bütünüdür. Hz. Muhammed: <i>\"Ben güzel ahlakı tamamlamak için gönderildim.\"</i> buyurmuştur.</p><table class='t'><tr><th>Güzel davranış</th><th>Zıddı</th></tr><tr><td>Doğruluk</td><td>Yalan</td></tr><tr><td>Adalet</td><td>Zulüm</td></tr><tr><td>Tevazu (alçakgönüllülük)</td><td>Kibir</td></tr><tr><td>Cömertlik</td><td>Cimrilik</td></tr><tr><td>Merhamet</td><td>Acımasızlık</td></tr><tr><td>Sabır</td><td>Öfke, aceleci olmak</td></tr></table>"
+     "b": "Din ve din anlayışı",
+     "h": "<p><b>Din</b>, Allah'ın gönderdiği ilahi kurallardır; değişmez. <b>Din anlayışı</b> ise insanların dini anlama ve yorumlama biçimidir; farklılık gösterebilir.</p><table class='t'><tr><th>Farklılığın sebebi</th><th>Açıklama</th></tr><tr><td>Kur'an ayetlerinin farklı anlaşılması</td><td>Bazı kelimelerin birden çok anlamı olması</td></tr><tr><td>Hadislere ulaşma farklılığı</td><td>Bazı âlimlere ulaşan hadislerin diğerlerine ulaşmaması</td></tr><tr><td>Bölge ve kültür farkı</td><td>Farklı coğrafya ve geleneklerin etkisi</td></tr><tr><td>İnsanın anlama kapasitesi</td><td>Bilgi, yetenek ve bakış açısı farkları</td></tr></table>"
     },
     {
-     "b": "Kaçınılması gereken davranışlar",
-     "h": "<table class='t'><tr><th>Davranış</th><th>Anlamı</th></tr><tr><td>Gıybet</td><td>Bir kimsenin arkasından hoşlanmayacağı şekilde konuşmak</td></tr><tr><td>Haset</td><td>Kıskançlık; başkasının nimetinin yok olmasını istemek</td></tr><tr><td>İftira</td><td>Birine yapmadığı bir şeyi yüklemek</td></tr><tr><td>Kibir</td><td>Kendini başkalarından üstün görmek</td></tr><tr><td>Alay etmek</td><td>Başkalarını küçümseyip eğlenmek</td></tr></table><p class='not'>\"Ey iman edenler! Bir topluluk diğerini alaya almasın…\" (Hucurât suresi, 11)</p>"
+     "b": "Yorum farklılıkları zenginliktir",
+     "h": "<p>Temel inanç ve ibadetlerde (Allah'ın birliği, namaz, oruç, hac, zekât) farklılık yoktur; farklılıklar <b>ayrıntılarda</b>dır. Bu farklılıklar bir <b>zenginlik</b> ve <b>kolaylık</b> olarak görülmüştür. Önemli olan farklılıkların ayrılığa değil, <b>hoşgörü ve kardeşliğe</b> dönüşmesidir.</p><p class='not'>\"Hep birlikte Allah'ın ipine sımsıkı sarılın; parçalanıp bölünmeyin.\" (Âl-i İmrân, 103)</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "\"Ben güzel ahlakı tamamlamak için gönderildim.\" hadisi neyi gösterir?",
+     "s": "\"Din\" ile \"din anlayışı\" arasındaki fark nedir?",
      "adim": [
-      "Peygamberliğin temel amaçlarından biri ahlak",
-      "Ahlakın İslam'daki önemi"
+      "Din: ilahi, değişmez",
+      "Din anlayışı: insanların yorumu, farklılaşabilir"
      ],
-     "cevap": "İslam'da ahlakın çok önemli olduğunu ve peygamberliğin amaçlarından biri olduğunu."
+     "cevap": "Din Allah'ın gönderdiği değişmez kurallardır; din anlayışı insanların bu kuralları yorumlama biçimidir."
     },
     {
-     "s": "Arkadaşının yeni ayakkabısını kıskanıp onun ayakkabısının yırtılmasını isteyen bir kişi hangi kötü davranışı sergiliyor?",
+     "s": "Âl-i İmrân 103. ayet yorum farklılıklarına bakışta neyi öğütler?",
      "adim": [
-      "Başkasının nimetinin yok olmasını istemek",
-      "Haset"
+      "Allah'ın ipine sarılmak",
+      "Bölünmemek, birlik içinde olmak"
      ],
-     "cevap": "Haset (kıskançlık)."
+     "cevap": "Farklılıklara rağmen birlik içinde olmayı ve bölünmemeyi."
     }
    ],
    "test": [
     {
-     "s": "Kendini başkalarından üstün görmeye ne denir?",
+     "s": "Hangisi yorum farklılıklarının sebeplerinden değildir?",
      "o": [
-      "Tevazu",
-      "Kibir",
-      "Sabır",
-      "Adalet"
+      "Kelimelerin farklı anlamları",
+      "Bölge ve kültür farkı",
+      "Allah'ın birliğinde şüphe",
+      "Hadislere ulaşma farkı"
      ],
-     "d": 1,
-     "c": "Kibir."
+     "d": 2,
+     "c": "Temel inançta farklılık yoktur."
     },
     {
-     "s": "Tevazunun anlamı nedir?",
+     "s": "Yorum farklılıkları en çok hangi alanda görülür?",
      "o": [
-      "Alçakgönüllülük",
-      "Kıskançlık",
-      "Öfke",
-      "Cimrilik"
+      "Ayrıntılarda",
+      "Allah'ın birliğinde",
+      "Namazın farz oluşunda",
+      "Peygamberin kim olduğunda"
      ],
      "d": 0,
-     "c": "Tevazu."
+     "c": "Ayrıntılar."
     },
     {
-     "s": "Birine yapmadığı bir şeyi yüklemek hangisidir?",
+     "s": "Yorum farklılıklarına nasıl bakılmalıdır?",
      "o": [
-      "Gıybet",
-      "İftira",
-      "Haset",
-      "İsraf"
+      "Zenginlik ve hoşgörüyle",
+      "Düşmanlıkla",
+      "Küçümseyerek",
+      "Yok sayarak"
      ],
-     "d": 1,
-     "c": "İftira."
+     "d": 0,
+     "c": "Zenginlik."
     },
     {
-     "s": "Adaletin zıddı zulümdür.",
+     "s": "Din anlayışı farklılık gösterebilir.",
      "dy": true,
-     "c": "Zulüm."
+     "c": "Yorum."
     },
     {
-     "s": "Hucurât suresi 11. ayette başkalarıyla alay etmek yasaklanmıştır.",
-     "dy": true,
-     "c": "Alay."
+     "s": "Namazın farz oluşu konusunda mezhepler arasında görüş ayrılığı vardır.",
+     "dy": false,
+     "c": "Temel ibadetlerde ayrılık yoktur."
     },
     {
-     "s": "Birinin arkasından hoşlanmayacağı şekilde konuşmaya ne denir?",
+     "s": "Farklı düşüncelere saygıyla yaklaşmaya ne denir?",
      "d": [
-      "gıybet",
-      "giybet"
+      "hoşgörü",
+      "hosgoru"
      ],
-     "c": "Gıybet."
+     "c": "Hoşgörü."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Toplumsal ilişkilerde ahlak",
+   "ad": "İtikadi, fıkhi mezhepler ve tasavvufi yorumlar",
    "ciktilar": [
-    "DKAB.7.3.3 Kardeşlik, yardımlaşma, sözünde durma gibi değerleri açıklar",
-    "DKAB.7.3.4 Kötü davranışlardan korunma yollarını açıklar"
+    "DKAB.7.3.3 Kültürümüzdeki tasavvufi yorumları çözümleyebilme",
+    "DKAB.7.3.4 Alevilik Bektaşilik ile ilgili temel kavramlar ve cem erkânları hakkında bilgi toplayabilme"
    ],
    "anlatim": [
     {
-     "b": "Toplumsal değerler",
-     "h": "<table class='t'><tr><th>Değer</th><th>Örnek</th></tr><tr><td>Sözünde durmak</td><td>Verilen sözü yerine getirmek; \"Münafığın alameti: söz verince durmamak\" (Hadis)</td></tr><tr><td>Emanete riayet</td><td>Bize bırakılanı korumak</td></tr><tr><td>Kardeşlik</td><td>\"Müminler ancak kardeştir.\" (Hucurât, 10)</td></tr><tr><td>Hoşgörü</td><td>Farklı düşünceye saygı</td></tr><tr><td>Güler yüz</td><td>\"Kardeşini güler yüzle karşılaman sadakadır.\" (Hadis)</td></tr></table>"
+     "b": "Mezhepler",
+     "h": "<table class='t'><tr><th>Tür</th><th>Konusu</th><th>Örnekler</th></tr><tr><td>İtikadi (inançla ilgili)</td><td>İnanç esaslarının yorumu</td><td>Maturidilik (İmam Maturidi), Eş'arilik (İmam Eş'ari)</td></tr><tr><td>Fıkhi (ibadet ve uygulamayla ilgili)</td><td>İbadet ve günlük hayatla ilgili hükümler</td><td>Hanefilik (İmam-ı Azam Ebû Hanife), Şafiilik (İmam Şafii), Malikilik (İmam Malik), Hanbelilik (Ahmed b. Hanbel), Caferilik (Cafer es-Sadık)</td></tr></table><p>Türkiye'de Müslümanların çoğunluğu itikatta <b>Maturidi</b>, fıkıhta <b>Hanefi</b>'dir; Doğu ve Güneydoğu Anadolu'da Şafii mezhebi de yaygındır.</p>"
     },
     {
-     "b": "Kötü davranışlardan korunma",
-     "h": "<p>Kötü davranışlardan korunmak için öfke anında sakin kalmak, empati kurmak (kendini başkasının yerine koymak), iyi arkadaş seçmek, hatayı fark edince özür dilemek ve <b>tövbe</b> etmek önemlidir.</p><p>Peygamberimiz: <i>\"Güçlü kimse, öfkelendiğinde kendine hâkim olandır.\"</i></p>"
+     "b": "Tasavvufi yorumlar",
+     "h": "<p><b>Tasavvuf</b>, İslam'ın manevi ve ahlaki boyutunu öne çıkaran yorumdur. Sevgi, hoşgörü ve güzel ahlakı esas alır. Tasavvufi yoldaki gruplara <b>tarikat</b> denir.</p><table class='t'><tr><th>Temsilci</th><th>Bilgi</th></tr><tr><td>Ahmed Yesevi</td><td>Yesevilik; \"Divan-ı Hikmet\"</td></tr><tr><td>Mevlana Celaleddin-i Rumi</td><td>Mevlevilik; \"Mesnevi\"</td></tr><tr><td>Hacı Bektaş-ı Veli</td><td>Bektaşilik; \"Makâlât\"</td></tr><tr><td>Yunus Emre</td><td>İlahileri ve sevgi dolu şiirleri</td></tr><tr><td>Alevilik</td><td>Hz. Ali sevgisi ve Ehl-i beyt muhabbeti; cem, semah, musahiplik</td></tr></table>"
     }
    ],
    "ornekler": [
     {
-     "s": "\"Kardeşini güler yüzle karşılaman sadakadır.\" hadisinden ne anlıyoruz?",
+     "s": "Hanefi mezhebinin kurucusu kimdir ve bu mezhep hangi türdendir?",
      "adim": [
-      "Sadaka yalnızca maddi değildir",
-      "Güler yüz de bir iyiliktir"
+      "İmam-ı Azam Ebû Hanife",
+      "İbadet ve uygulama → fıkhi mezhep"
      ],
-     "cevap": "Sadakanın sadece para olmadığını; güler yüzün de bir iyilik ve sadaka olduğunu."
+     "cevap": "Ebû Hanife; fıkhi mezheptir."
     },
     {
-     "s": "Peygamberimize göre gerçek güçlü kimdir?",
+     "s": "Mevlana'nın ünlü eseri hangisidir?",
      "adim": [
-      "Hadis: öfkelendiğinde kendine hâkim olan"
+      "Mevlana: Mevlevilik",
+      "Eseri: Mesnevi"
      ],
-     "cevap": "Öfkelendiğinde kendine hâkim olan kişi."
+     "cevap": "Mesnevi"
     }
    ],
    "test": [
     {
-     "s": "\"Müminler ancak kardeştir.\" ayeti hangi suredendir?",
+     "s": "Hangisi itikadi mezheptir?",
      "o": [
-      "Hucurât",
-      "İhlas",
-      "Fatiha",
-      "Kevser"
+      "Hanefilik",
+      "Maturidilik",
+      "Şafiilik",
+      "Malikilik"
      ],
-     "d": 0,
-     "c": "Hucurât 10."
+     "d": 1,
+     "c": "Maturidilik."
     },
     {
-     "s": "Hangisi sözünde durmaya örnektir?",
+     "s": "\"Divan-ı Hikmet\" kimin eseridir?",
      "o": [
-      "Randevuya zamanında gitmek",
-      "Ödünç kitabı geri vermemek",
-      "Yalan söylemek",
-      "Sırrı yaymak"
+      "Ahmed Yesevi",
+      "Mevlana",
+      "Yunus Emre",
+      "Hacı Bektaş-ı Veli"
      ],
      "d": 0,
-     "c": "Söz."
+     "c": "Ahmed Yesevi."
     },
     {
-     "s": "Kendini başkasının yerine koymaya ne denir?",
+     "s": "Türkiye'de çoğunluğun fıkıhta bağlı olduğu mezhep hangisidir?",
      "o": [
-      "Empati",
-      "Kibir",
-      "Haset",
-      "Gıybet"
+      "Hanefi",
+      "Maliki",
+      "Hanbeli",
+      "Caferi"
      ],
      "d": 0,
-     "c": "Empati."
+     "c": "Hanefi."
     },
     {
-     "s": "Güler yüz bir sadaka olarak nitelenmiştir.",
+     "s": "Tasavvuf İslam'ın manevi ve ahlaki boyutunu öne çıkarır.",
      "dy": true,
-     "c": "Hadis."
+     "c": "Tasavvuf."
     },
     {
-     "s": "Öfkeye kapılıp kavga eden kişi Peygamberimize göre en güçlü kişidir.",
+     "s": "Fıkhi mezhepler yalnızca inanç esaslarıyla ilgilenir.",
      "dy": false,
-     "c": "Kendine hâkim olan güçlüdür."
+     "c": "İbadet ve uygulamayla ilgilenir."
     },
     {
-     "s": "Hatadan pişman olup Allah'tan af dilemeye ne denir?",
+     "s": "Hacı Bektaş-ı Veli'nin eserinin adı nedir?",
      "d": [
-      "tövbe",
-      "tevbe"
+      "makâlât",
+      "makalat"
      ],
-     "c": "Tövbe."
+     "c": "Makâlât."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Sınıfta bir arkadaşı hata yapınca onunla alay etmeyip yardım eden bir öğrenci hangi ayetin öğüdüne uymuştur?",
+   "s": "Bir Hanefi ile bir Şafii aynı camide yan yana namaz kılabilir mi? Gerekçesini yazınız.",
    "adim": [
-    "Alay etmeme: Hucurât 11",
-    "Kardeşlik: Hucurât 10"
+    "Temel ibadette (namaz) birlik var",
+    "Ayrıntılardaki farklar birliğe engel değil"
    ],
-   "cevap": "Hucurât suresindeki alay etmeme (ve kardeşlik) öğüdüne."
+   "cevap": "Evet; temel ibadetlerde birlik vardır, farklılıklar ayrıntılardadır ve zenginlik kabul edilir."
   },
   {
-   "s": "Haset ile gıpta arasındaki fark nedir?",
+   "s": "Yunus Emre'nin \"Yaratılanı severiz Yaratandan ötürü\" sözü tasavvufun hangi yönünü yansıtır?",
    "adim": [
-    "Haset: başkasının nimetinin yok olmasını istemek",
-    "Gıpta: o nimetin kendisinde de olmasını istemek, başkasına zarar dilemeden"
+    "Tasavvuf sevgi ve hoşgörüyü esas alır"
    ],
-   "cevap": "Haset başkasının nimetinin yok olmasını ister; gıpta ise kimseye zarar dilemeden aynısını kendisi için ister."
+   "cevap": "Sevgi ve hoşgörü yönünü."
   }
  ],
  "test": [
   {
-   "s": "Cömertliğin zıddı hangisidir?",
+   "s": "Eş'ariliğin kurucusu kimdir?",
    "o": [
-    "Cimrilik",
-    "Tevazu",
-    "Sabır",
-    "Adalet"
+    "İmam Eş'ari",
+    "İmam Maturidi",
+    "Ebû Hanife",
+    "İmam Malik"
    ],
    "d": 0,
-   "c": "Cimrilik."
+   "c": "Eş'ari."
   },
   {
-   "s": "Hangisi güzel ahlak örneğidir?",
+   "s": "Tasavvufi yoldaki gruplara ne denir?",
    "o": [
-    "Emanete sahip çıkmak",
-    "İftira atmak",
-    "Gıybet etmek",
-    "Alay etmek"
+    "Tarikat",
+    "Mezhep",
+    "Medrese",
+    "Vakıf"
    ],
    "d": 0,
-   "c": "Emanet."
+   "c": "Tarikat."
   },
   {
-   "s": "Kıskançlık anlamındaki kavram hangisidir?",
+   "s": "Cem, semah ve musahiplik hangi yorumla ilişkilidir?",
    "o": [
-    "Haset",
-    "Tevazu",
-    "Merhamet",
+    "Alevilik",
+    "Hanbelilik",
+    "Malikilik",
+    "Eş'arilik"
+   ],
+   "d": 0,
+   "c": "Alevilik."
+  },
+  {
+   "s": "Hangisi fıkhi mezhep değildir?",
+   "o": [
+    "Hanefilik",
+    "Şafiilik",
+    "Maturidilik",
+    "Hanbelilik"
+   ],
+   "d": 2,
+   "c": "Maturidilik itikadi."
+  },
+  {
+   "s": "\"Mesnevi\" hangi tarikat geleneğiyle ilişkilidir?",
+   "o": [
+    "Mevlevilik",
+    "Bektaşilik",
+    "Yesevilik",
+    "Nakşibendilik"
+   ],
+   "d": 0,
+   "c": "Mevlevilik."
+  },
+  {
+   "s": "Yorum farklılıkları hangi sonuca yol açmamalıdır?",
+   "o": [
+    "Ayrılık ve düşmanlık",
+    "Zenginlik",
+    "Kolaylık",
     "Hoşgörü"
    ],
    "d": 0,
-   "c": "Haset."
+   "c": "Ayrılık."
   },
   {
-   "s": "Farklı düşüncelere saygı duymaya ne denir?",
-   "o": [
-    "Hoşgörü",
-    "Kibir",
-    "Öfke",
-    "Haset"
-   ],
-   "d": 0,
-   "c": "Hoşgörü."
-  },
-  {
-   "s": "\"Söz verince durmamak\" hangi kişinin alametlerinden sayılmıştır?",
-   "o": [
-    "Münafık",
-    "Mümin",
-    "Sabırlı",
-    "Cömert"
-   ],
-   "d": 0,
-   "c": "Münafık."
-  },
-  {
-   "s": "Hangisi kötü davranışlardan korunma yolu değildir?",
-   "o": [
-    "Empati kurmak",
-    "Özür dilemek",
-    "Öfkeyle hareket etmek",
-    "İyi arkadaş seçmek"
-   ],
-   "d": 2,
-   "c": "Öfke."
-  },
-  {
-   "s": "Ahlak, insanın iyi ve kötü davranışlarının bütünüdür.",
+   "s": "Mezhepler dinin kendisi değil, dinin yorumlarıdır.",
    "dy": true,
-   "c": "Tanım."
+   "c": "Yorum."
   },
   {
-   "s": "Gıybet, kişinin yüzüne karşı söylenen övgüdür.",
+   "s": "Ahmed Yesevi'nin eseri Mesnevi'dir.",
    "dy": false,
-   "c": "Arkasından konuşmaktır."
+   "c": "Divan-ı Hikmet."
   },
   {
-   "s": "Alçakgönüllülük anlamına gelen kavram nedir?",
+   "s": "İmam-ı Azam olarak bilinen fıkıh âliminin adı nedir?",
    "d": [
-    "tevazu",
-    "tevazû"
+    "ebû hanife",
+    "ebu hanife",
+    "ebuhanife",
+    "imam-ı azam ebu hanife"
    ],
-   "c": "Tevazu."
+   "c": "Ebû Hanife."
   },
   {
-   "s": "Haksızlık ve adaletsizlik anlamına gelen kavram nedir?",
+   "s": "Türkiye'de çoğunluğun itikatta bağlı olduğu mezhep hangisidir?",
    "d": [
-    "zulüm",
-    "zulum"
+    "maturidilik",
+    "maturidi",
+    "mâtürîdîlik",
+    "maturidiyye"
    ],
-   "c": "Zulüm."
+   "c": "Maturidilik."
   }
  ]
 }

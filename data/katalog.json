@@ -101,10 +101,10 @@
     "din": {
      "uniteler": [
       "Allah İnancı",
-      "Ramazan ve Oruç",
-      "Adap ve Nezaket",
-      "Hz. Muhammed ve Aile Hayatı",
-      "Çevremizde Dinin İzleri"
+      "Namaz",
+      "Kur'an-ı Kerim",
+      "Peygamber Kıssaları",
+      "Mimarimizde Dinî Motifler"
      ],
      "hazir": true,
      "dosya": "g5-din.json"
@@ -180,11 +180,11 @@
     },
     "din": {
      "uniteler": [
-      "Peygamber ve İlahi Kitaplara İman",
-      "Namaz",
-      "Zararlı Alışkanlıklar",
-      "Hz. Muhammed'in Hayatı",
-      "Temel Değerlerimiz"
+      "Peygamber ve İlahi Kitap İnancı",
+      "Ramazan ve Oruç",
+      "Ahlaki Davranışlar",
+      "Peygamberliğinden Önce Hz. Muhammed",
+      "Kültürümüzdeki Dinî Motifler"
      ],
      "hazir": true,
      "dosya": "g6-din.json"
@@ -265,10 +265,10 @@
     "din": {
      "uniteler": [
       "Melek ve Ahiret İnancı",
-      "Hac ve Kurban",
-      "Ahlaki Davranışlar",
-      "Allah'ın Kulu ve Elçisi: Hz. Muhammed",
-      "İslam Düşüncesinde Yorumlar"
+      "Hac, Umre ve Kurban",
+      "İslam Düşüncesinde Yorumlar",
+      "Peygamber Olarak Hz. Muhammed",
+      "Yaşayan Dünya Dinleri"
      ],
      "hazir": true,
      "dosya": "g7-din.json"
@@ -356,9 +356,9 @@
      "uniteler": [
       "Kader İnancı",
       "Zekât ve Sadaka",
-      "Din ve Hayat",
-      "Hz. Muhammed'in Örnekliği",
-      "Kur'an-ı Kerim ve Özellikleri"
+      "Din ve Sosyal Hayat",
+      "Kur'an ve İnsan",
+      "Müslümanların Bilim ve Kültüre Katkısı"
      ],
      "hazir": true,
      "dosya": "g8-din.json"

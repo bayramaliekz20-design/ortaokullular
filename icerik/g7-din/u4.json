@@ -1,301 +1,322 @@
 {
  "no": 4,
- "ad": "Allah'ın Kulu ve Elçisi: Hz. Muhammed",
- "saat": 15,
+ "ad": "Peygamber Olarak Hz. Muhammed",
+ "saat": 16,
  "ciktilar": [
-  "DKAB.7.4.1",
-  "DKAB.7.4.2",
-  "DKAB.7.4.3",
-  "DKAB.7.4.4"
+  "DKAB.7.4.1 Hz. Muhammed'in (sav) Mekke'de yaşadıklarını yorumlayabilme",
+  "DKAB.7.4.2 Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "DKAB.7.4.3 Hz. Muhammed'in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "DKAB.7.4.4 Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Hz. Muhammed'in insani yönü ve peygamberlik görevleri",
+   "ad": "Peygamberlik ve Mekke dönemi",
    "ciktilar": [
-    "DKAB.7.4.1 Hz. Muhammed'in bir insan ve Allah'ın kulu olduğunu açıklar",
-    "DKAB.7.4.2 Peygamberlik görevlerini açıklar"
+    "DKAB.7.4.1 Hz. Muhammed'in (sav) Mekke'de yaşadıklarını yorumlayabilme",
+    "DKAB.7.4.2 Hicret konusunu tarihsel bağlamda değerlendirebilme"
    ],
    "anlatim": [
     {
-     "b": "Allah'ın kulu",
-     "h": "<p>Hz. Muhammed de diğer insanlar gibi yemek yer, uyur, hastalanır, sevinir ve üzülürdü. Kur'an'da: <i>\"De ki: Ben de sizin gibi bir insanım; ancak bana vahyolunuyor.\"</i> (Kehf, 110) buyrulur. Peygamberimiz kendisinin aşırı övülmesini istemezdi; <b>Allah'ın kulu ve elçisi</b> olarak anılmayı tercih ederdi.</p>"
+     "b": "Peygamberlik",
+     "h": "<p>Hz. Muhammed <b>40 yaşında</b> (610), Hira mağarasında tefekkür ederken Cebrail'in getirdiği ilk vahyi aldı. İlk ayetler <b>Alak suresinin ilk beş ayeti</b>dir; ilk emir <b>\"Oku!\"</b>dur.</p><table class='t'><tr><th>İlk Müslümanlar</th><th></th></tr><tr><td>Hz. Hatice</td><td>İlk iman eden kadın</td></tr><tr><td>Hz. Ebû Bekir</td><td>İlk iman eden yetişkin erkek</td></tr><tr><td>Hz. Ali</td><td>İlk iman eden çocuk</td></tr><tr><td>Zeyd b. Hârise</td><td>İlk iman eden azatlı köle</td></tr></table>"
     },
     {
-     "b": "Peygamberlik görevleri",
-     "h": "<table class='t'><tr><th>Görev</th><th>Açıklama</th></tr><tr><td>Tebliğ</td><td>Vahyi insanlara eksiksiz ulaştırmak</td></tr><tr><td>Tebyin</td><td>Kur'an'ı açıklamak, yorumlamak (Kur'an'da namazın emredilmesi, kılınışını Peygamberimizin göstermesi)</td></tr><tr><td>Teşri</td><td>Dinî konularda hüküm koymak (Allah'ın izniyle)</td></tr><tr><td>Örneklik (üsve-i hasene)</td><td>Davranışlarıyla en güzel örnek olmak</td></tr></table>"
+     "b": "Mekke dönemi",
+     "h": "<p>İlk üç yıl davet gizli yapıldı; sonra açık davete geçildi. Müşrikler Müslümanlara baskı yaptı. Bazı Müslümanlar <b>Habeşistan</b>'a hicret etti. <b>Boykot</b> yılları ve ardından Hz. Hatice ile Ebû Tâlib'in vefat ettiği <b>Hüzün Yılı</b> yaşandı. Peygamberimiz Taif'e gitti, burada taşlandı ama beddua etmedi. <b>İsra ve Miraç</b> olayı yaşandı; beş vakit namaz farz kılındı.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Namazın Kur'an'da emredilip kılınışının Peygamberimiz tarafından gösterilmesi hangi görevine örnektir?",
+     "s": "İlk vahiy nerede ve hangi sureden gelmiştir?",
      "adim": [
-      "Kur'an'daki emri açıkladı, uyguladı",
-      "Tebyin (açıklama)"
+      "Hira mağarası",
+      "Alak suresinin ilk beş ayeti"
      ],
-     "cevap": "Tebyin."
+     "cevap": "Hira mağarasında, Alak suresinin ilk beş ayeti."
     },
     {
-     "s": "Kehf suresi 110. ayetten Hz. Muhammed'le ilgili hangi sonuç çıkar?",
+     "s": "Hz. Hatice ve Ebû Tâlib'in vefat ettiği yıla neden \"Hüzün Yılı\" denmiştir?",
      "adim": [
-      "\"Ben de sizin gibi bir insanım\"",
-      "Ancak vahiy alır"
+      "Peygamberimiz en büyük iki destekçisini kaybetti",
+      "Bu yüzden çok üzüldü"
      ],
-     "cevap": "Onun bir insan olduğu, ancak Allah'tan vahiy aldığı."
+     "cevap": "Peygamberimiz en büyük destekçilerini kaybettiği için."
     }
    ],
    "test": [
     {
-     "s": "Vahyi insanlara eksiksiz ulaştırma görevi hangisidir?",
+     "s": "Hz. Muhammed'e ilk vahiy kaç yaşında geldi?",
      "o": [
-      "Tebliğ",
-      "Tebyin",
-      "Teşri",
-      "Tefekkür"
+      "25",
+      "40",
+      "53",
+      "63"
      ],
-     "d": 0,
-     "c": "Tebliğ."
+     "d": 1,
+     "c": "40."
     },
     {
-     "s": "\"En güzel örnek\" anlamındaki kavram hangisidir?",
+     "s": "İlk iman eden çocuk kimdir?",
      "o": [
-      "Üsve-i hasene",
-      "Esmaü'l-hüsna",
-      "Hulefa-i Raşidin",
-      "Ehl-i beyt"
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Zeyd"
      ],
      "d": 0,
-     "c": "Üsve-i hasene."
+     "c": "Hz. Ali."
     },
     {
-     "s": "Peygamberimizin dinî konularda hüküm koyma görevine ne denir?",
+     "s": "İlk inen ayetlerde verilen ilk emir hangisidir?",
      "o": [
-      "Teşri",
-      "Tebliğ",
-      "Tebyin",
-      "Tevhid"
+      "Oku",
+      "Yaz",
+      "Git",
+      "Bekle"
      ],
      "d": 0,
-     "c": "Teşri."
+     "c": "Oku."
     },
     {
-     "s": "Hz. Muhammed de hastalanır, üzülür ve sevinirdi.",
+     "s": "Beş vakit namaz Miraç'ta farz kılınmıştır.",
      "dy": true,
-     "c": "İnsani yön."
+     "c": "Miraç."
     },
     {
-     "s": "Peygamberimiz kendisinin aşırı övülmesinden hoşlanırdı.",
+     "s": "Peygamberimiz Taif'te kendisini taşlayanlara beddua etmiştir.",
      "dy": false,
-     "c": "Hoşlanmazdı."
+     "c": "Beddua etmedi."
     },
     {
-     "s": "Kur'an'ı açıklama ve yorumlama görevine ne denir?",
+     "s": "Müslümanların ilk hicret ettiği ülke hangisidir?",
      "d": [
-      "tebyin"
+      "habeşistan",
+      "habesistan",
+      "etiyopya"
      ],
-     "c": "Tebyin."
+     "c": "Habeşistan."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Hz. Muhammed'in örnek ahlakı",
+   "ad": "Medine dönemi",
    "ciktilar": [
-    "DKAB.7.4.3 Hz. Muhammed'in örnek ahlakını olaylarla açıklar",
-    "DKAB.7.4.4 Peygamberimizin insanlara ve tüm canlılara merhametini açıklar"
+    "DKAB.7.4.3 Hz. Muhammed'in (sav) Medine Dönemi konusunu yapılandırabilme",
+    "DKAB.7.4.4 Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
-     "b": "Örnek ahlak",
-     "h": "<table class='t'><tr><th>Özellik</th><th>Olay</th></tr><tr><td>Tevazu</td><td>Ashabıyla birlikte oturur, kendisi için ayağa kalkılmasını istemezdi</td></tr><tr><td>Adalet</td><td>\"Kızım Fatıma bile hırsızlık yapsa cezasını verirdim\" diyerek adalette ayrım gözetmedi</td></tr><tr><td>Affedicilik</td><td>Mekke'nin fethinde kendisine eziyet edenleri affetti</td></tr><tr><td>İstişare</td><td>Hendek Savaşı'nda Selman-ı Farisi'nin hendek kazma önerisini kabul etti</td></tr></table>"
+     "b": "Hicret ve Medine",
+     "h": "<p><b>622</b>'de Mekke'den Medine'ye yapılan göçe <b>hicret</b> denir; hicri takvim bu olayla başlar. Medine'de <b>Mescid-i Nebevi</b> yapıldı. Mekkeli göçmenlere <b>muhacir</b>, onlara kucak açan Medinelilere <b>ensar</b> denir; aralarında <b>kardeşlik</b> kuruldu. Eğitim için <b>Suffa</b> kuruldu.</p>"
     },
     {
-     "b": "Merhamet",
-     "h": "<p>Peygamberimiz çocuklara, yaşlılara, yetimlere ve hayvanlara merhametliydi. Bir kediyi uyandırmamak için üzerinde uyuduğu elbisesinin eteğini kestiği rivayet edilir. Susuz bir köpeğe su veren kişinin bağışlandığını bildirmiştir.</p><p class='not'>\"Biz seni ancak âlemlere rahmet olarak gönderdik.\" (Enbiyâ suresi, 107)</p>"
+     "b": "Önemli olaylar",
+     "h": "<table class='t'><tr><th>Yıl</th><th>Olay</th></tr><tr><td>624</td><td>Bedir Savaşı</td></tr><tr><td>625</td><td>Uhud Savaşı</td></tr><tr><td>627</td><td>Hendek Savaşı</td></tr><tr><td>628</td><td>Hudeybiye Antlaşması</td></tr><tr><td>630</td><td>Mekke'nin fethi</td></tr><tr><td>632</td><td>Veda Haccı, Veda Hutbesi ve Peygamberimizin vefatı</td></tr></table><p>Veda Hutbesi'nde can, mal ve namus dokunulmazlığı, kadın haklarına saygı, insanların eşitliği vurgulandı.</p>"
+    },
+    {
+     "b": "Bir sure öğreniyorum: Nasr suresi",
+     "h": "<p><b>Nasr suresi</b> Kur'an-ı Kerim'in 110. suresidir; 3 ayettir ve Medine'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Allah'ın yardımı ve zafer gelip insanların akın akın Allah'ın dinine girdiğini gördüğünde Rabbini överek tesbih et ve O'ndan bağışlanma dile. O, tövbeleri çok kabul edendir.</p><p><b>Bize öğrettikleri:</b> Başarı ve zaferin Allah'ın yardımıyla geldiğini bilmek; başarıda kibre kapılmayıp şükretmek ve tövbe etmek.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Mekke'nin fethinde Peygamberimizin Mekkelilere tavrı hangi ahlaki özelliğini gösterir?",
+     "s": "Hicri takvim hangi olayı başlangıç kabul eder?",
      "adim": [
-      "Yıllarca eziyet edenler vardı",
-      "Hepsini affetti"
+      "Mekke'den Medine'ye göç",
+      "622 yılı"
      ],
-     "cevap": "Affediciliğini."
+     "cevap": "Hicreti (622)."
     },
     {
-     "s": "Hendek Savaşı'nda Selman-ı Farisi'nin önerisini kabul etmesi hangi özelliğini gösterir?",
+     "s": "Ensar ve muhacir arasında kurulan kardeşlik neyi gösterir?",
      "adim": [
-      "Danışarak karar verdi"
+      "Medineliler malını paylaştı",
+      "Yardımlaşma ve dayanışma"
      ],
-     "cevap": "İstişareye önem vermesini."
+     "cevap": "Yardımlaşma ve dayanışmayı."
     }
    ],
    "test": [
     {
-     "s": "\"Âlemlere rahmet\" ifadesi hangi surede geçer?",
+     "s": "Mekke'den Medine'ye göç eden Müslümanlara ne denir?",
      "o": [
-      "Enbiyâ",
-      "İhlas",
-      "Nas",
-      "Kevser"
+      "Ensar",
+      "Muhacir",
+      "Ashab-ı Suffa",
+      "Müşrik"
      ],
-     "d": 0,
-     "c": "Enbiyâ 107."
+     "d": 1,
+     "c": "Muhacir."
     },
     {
-     "s": "Hendek kazma önerisini yapan sahabi kimdir?",
+     "s": "Mekke hangi yıl fethedildi?",
      "o": [
-      "Selman-ı Farisi",
-      "Bilal-i Habeşi",
-      "Hz. Ömer",
-      "Hz. Hamza"
+      "622",
+      "624",
+      "630",
+      "632"
      ],
-     "d": 0,
-     "c": "Selman-ı Farisi."
+     "d": 2,
+     "c": "630."
     },
     {
-     "s": "\"Kızım Fatıma bile hırsızlık yapsa…\" sözü hangi değeri vurgular?",
+     "s": "Veda Hutbesi hangi olay sırasında okundu?",
      "o": [
-      "Adalet",
-      "Cömertlik",
-      "Tevazu",
-      "Sabır"
+      "Veda Haccı",
+      "Bedir Savaşı",
+      "Hicret",
+      "Miraç"
      ],
      "d": 0,
-     "c": "Adalet."
+     "c": "Veda Haccı."
     },
     {
-     "s": "Peygamberimiz hayvanlara karşı da merhametliydi.",
+     "s": "Suffa, Medine'de kurulan ilk eğitim yeridir.",
      "dy": true,
-     "c": "Merhamet."
+     "c": "Suffa."
     },
     {
-     "s": "Peygamberimiz Mekke'nin fethinde düşmanlarından intikam aldı.",
+     "s": "Peygamberimiz 622 yılında vefat etmiştir.",
      "dy": false,
-     "c": "Affetti."
+     "c": "632."
     },
     {
-     "s": "Peygamberimizin örnek ahlakı için kullanılan \"en güzel örnek\" ifadesinin Arapça karşılığı nedir? (üsve-i ...)",
+     "s": "Muhacirlere kucak açan Medineli Müslümanlara ne denir?",
      "d": [
-      "hasene",
-      "üsve-i hasene",
-      "usve-i hasene"
+      "ensar",
+      "ensâr"
      ],
-     "c": "Üsve-i hasene."
+     "c": "Ensar."
+    },
+    {
+     "s": "Nasr suresine göre zafer kazanıldığında ne yapılmalıdır?",
+     "o": [
+      "Allah'ı övüp bağışlanma dilemek",
+      "Övünmek",
+      "Ganimeti saklamak",
+      "İntikam almak"
+     ],
+     "d": 0,
+     "c": "Tesbih ve istiğfar."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Peygamberimizin namazı nasıl kıldığını göstermesi ile \"Benim namaz kıldığımı gördüğünüz gibi namaz kılın.\" sözü arasındaki ilişki nedir?",
+   "s": "Peygamberimizin hayatını sırayla yazınız: Hicret – İlk vahiy – Mekke'nin fethi – Doğum",
    "adim": [
-    "Kur'an namazı emreder ama kılınışı ayrıntılı anlatmaz",
-    "Peygamberimiz uygulayarak açıklamıştır (tebyin) ve örnek olmuştur"
+    "Doğum 571",
+    "İlk vahiy 610",
+    "Hicret 622",
+    "Fetih 630"
    ],
-   "cevap": "Peygamberimiz Kur'an'daki namaz emrini uygulamasıyla açıklamış (tebyin) ve örnek olmuştur."
+   "cevap": "Doğum (571) – İlk vahiy (610) – Hicret (622) – Mekke'nin fethi (630)"
   },
   {
-   "s": "Peygamberimizin hayvanlara merhametine bir örnek veriniz.",
+   "s": "Veda Hutbesi'nde \"Hiçbir Arap'ın Arap olmayana üstünlüğü yoktur\" ifadesi hangi ilkeyi vurgular?",
    "adim": [
-    "Kedi ve elbise rivayeti",
-    "Susuz köpeğe su veren kişinin bağışlanması"
+    "Irk ve soy üstünlük sebebi değildir",
+    "İnsanların eşitliği"
    ],
-   "cevap": "Susuz köpeğe su veren kişinin bağışlandığını bildirmesi (veya kedi rivayeti)."
+   "cevap": "İnsanların eşitliği ilkesini."
   }
  ],
  "test": [
   {
-   "s": "Hangisi Peygamberimizin görevlerinden değildir?",
+   "s": "İlk iman eden yetişkin erkek kimdir?",
    "o": [
-    "Tebliğ",
-    "Tebyin",
-    "Teşri",
-    "Ticaret"
-   ],
-   "d": 3,
-   "c": "Ticaret görev değildir."
-  },
-  {
-   "s": "\"Ben de sizin gibi bir insanım\" ifadesi hangi surededir?",
-   "o": [
-    "Kehf",
-    "Fatiha",
-    "Yasin",
-    "Mülk"
+    "Hz. Ebû Bekir",
+    "Hz. Ali",
+    "Hz. Ömer",
+    "Hz. Hamza"
    ],
    "d": 0,
-   "c": "Kehf 110."
+   "c": "Hz. Ebû Bekir."
   },
   {
-   "s": "Peygamberimiz ashabıyla birlikte otururken onlardan ayırt edilmezdi. Bu durum hangi özelliğini gösterir?",
+   "s": "Medine'de yapılan ilk mescit hangisidir?",
    "o": [
-    "Tevazu",
-    "Kibir",
-    "Öfke",
-    "Cimrilik"
+    "Mescid-i Haram",
+    "Mescid-i Nebevi",
+    "Mescid-i Aksa",
+    "Kubbetü's-Sahra"
    ],
-   "d": 0,
-   "c": "Tevazu."
+   "d": 1,
+   "c": "Mescid-i Nebevi."
   },
   {
-   "s": "Mekke'nin fethi hangi yıl gerçekleşti?",
+   "s": "Bedir Savaşı hangi yıl yapıldı?",
    "o": [
-    "622",
     "624",
-    "630",
-    "632"
-   ],
-   "d": 2,
-   "c": "630."
-  },
-  {
-   "s": "\"Örnek davranışlarıyla model olma\" hangi görevi ifade eder?",
-   "o": [
-    "Örneklik",
-    "Teşri",
-    "Tebliğ",
-    "Hicret"
+    "625",
+    "627",
+    "630"
    ],
    "d": 0,
-   "c": "Örneklik."
+   "c": "624."
   },
   {
-   "s": "Peygamberimizin merhameti kimleri kapsar?",
+   "s": "Peygamberimiz kaç yaşında vefat etti?",
    "o": [
-    "Yalnız Müslümanları",
-    "Yalnız akrabalarını",
-    "Tüm insanları ve canlıları",
-    "Yalnız çocukları"
+    "40",
+    "53",
+    "63",
+    "70"
    ],
    "d": 2,
-   "c": "Âlemlere rahmet."
+   "c": "63."
   },
   {
-   "s": "Tebliğ, vahyi insanlara ulaştırma görevidir.",
+   "s": "Hangisi Mekke döneminde yaşanmıştır?",
+   "o": [
+    "Hendek Savaşı",
+    "Taif yolculuğu",
+    "Mekke'nin fethi",
+    "Hudeybiye"
+   ],
+   "d": 1,
+   "c": "Taif."
+  },
+  {
+   "s": "İlk vahiy hangi mağarada geldi?",
+   "o": [
+    "Sevr",
+    "Hira",
+    "Uhud",
+    "Kâbe"
+   ],
+   "d": 1,
+   "c": "Hira."
+  },
+  {
+   "s": "Hudeybiye bir barış antlaşmasıdır.",
    "dy": true,
-   "c": "Tebliğ."
+   "c": "Antlaşma."
   },
   {
-   "s": "Peygamberimiz hiçbir zaman ashabına danışmazdı.",
-   "dy": false,
-   "c": "İstişare ederdi."
+   "s": "Veda Hutbesi kadın haklarına saygıyı öğütler.",
+   "dy": true,
+   "c": "Kadın hakları."
   },
   {
-   "s": "Peygamberimizin vahyi insanlara ulaştırma görevine ne denir?",
+   "s": "Peygamberimizin bir gecede Mekke'den Kudüs'e, oradan göklere yükseltilmesine ne denir? (İsra ve ...)",
    "d": [
-    "tebliğ",
-    "teblig"
+    "miraç",
+    "mirac",
+    "isra ve miraç"
    ],
-   "c": "Tebliğ."
+   "c": "Miraç."
   },
   {
-   "s": "Danışarak karar vermeye ne denir?",
+   "s": "Hicret hangi yıl gerçekleşti?",
    "d": [
-    "istişare"
+    "622"
    ],
-   "c": "İstişare."
+   "c": "622.",
+   "num": true
   }
  ]
 }

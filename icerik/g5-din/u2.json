@@ -1,302 +1,317 @@
 {
  "no": 2,
- "ad": "Ramazan ve Oruç",
- "saat": 14,
+ "ad": "Namaz",
+ "saat": 18,
  "ciktilar": [
-  "DKAB.5.2.1",
-  "DKAB.5.2.2",
-  "DKAB.5.2.3",
-  "DKAB.5.2.4"
+  "DKAB.5.2.1 Namaz ibadetini özetleyebilme",
+  "DKAB.5.2.2 Namazın kılınışını gözlemleyebilme",
+  "DKAB.5.2.3 Namazın insan hayatına etkileri hakkında düşünebilme",
+  "DKAB.5.2.4 Tahiyyat duasını ve bu duanın anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Oruç ibadeti",
+   "ad": "Namazın önemi ve hazırlık",
    "ciktilar": [
-    "DKAB.5.2.1 Orucun anlamını, farz oluşunu ve hikmetlerini açıklar",
-    "DKAB.5.2.2 Orucu bozan ve bozmayan durumları ayırt eder"
+    "DKAB.5.2.1 Namaz ibadetini özetleyebilme",
+    "DKAB.5.2.2 Namazın kılınışını gözlemleyebilme"
    ],
    "anlatim": [
     {
-     "b": "Oruç nedir?",
-     "h": "<p><b>Oruç</b>; imsak vaktinden iftar vaktine kadar yemeden, içmeden ve orucu bozan şeylerden uzak durmaktır. Ramazan orucu, İslam'ın beş şartından biridir ve <b>farz</b>dır.</p><table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Sahur</td><td>İmsaktan önce yenen yemek</td></tr><tr><td>İmsak</td><td>Orucun başladığı vakit (tan yeri ağarması)</td></tr><tr><td>İftar</td><td>Güneş batınca orucun açılması</td></tr><tr><td>Fidye</td><td>Oruç tutamayacak durumdaki yaşlı/hastanın bir yoksulu doyurması</td></tr><tr><td>Kaza</td><td>Tutulamayan orucun sonra tutulması</td></tr></table>"
+     "b": "Namaz",
+     "h": "<p><b>Namaz</b>; belirli vakitlerde, belirli hareket ve sözlerle Allah'a yapılan ibadettir. Günde <b>beş vakit</b> kılınır ve İslam'ın beş şartından biridir. Peygamberimiz namazı \"dinin direği\" olarak nitelemiştir.</p><table class='t'><tr><th>Vakit</th><th>Farz rekât</th></tr><tr><td>Sabah</td><td>2</td></tr><tr><td>Öğle</td><td>4</td></tr><tr><td>İkindi</td><td>4</td></tr><tr><td>Akşam</td><td>3</td></tr><tr><td>Yatsı</td><td>4</td></tr></table>"
     },
     {
-     "b": "Orucun hikmetleri",
-     "h": "<p>Oruç; <b>sabrı ve iradeyi</b> güçlendirir, açların hâlini anlamayı sağlar, <b>yardımlaşmayı</b> artırır, nimetlerin değerini hatırlatır ve sağlığa katkı sunar.</p><p class='not'>Hasta, yolcu, hamile kişiler oruç tutmayabilir; tutamadıkları günleri daha sonra <b>kaza</b> ederler. Unutarak yiyip içmek orucu bozmaz.</p>"
+     "b": "Namazın şartları",
+     "h": "<table class='t'><tr><th>Dış şartlar (namazdan önce)</th><th>İç şartlar (namazın içinde)</th></tr><tr><td>Hadesten taharet (abdest)</td><td>İftitah tekbiri</td></tr><tr><td>Necasetten taharet (temizlik)</td><td>Kıyam (ayakta durmak)</td></tr><tr><td>Setr-i avret (örtünme)</td><td>Kıraat (Kur'an okumak)</td></tr><tr><td>İstikbal-i kıble (kıbleye yönelme)</td><td>Rükû</td></tr><tr><td>Vakit</td><td>Secde</td></tr><tr><td>Niyet</td><td>Ka'de-i ahîre (son oturuş)</td></tr></table>"
     }
    ],
    "ornekler": [
     {
-     "s": "Oruçlu biri unutarak su içerse orucu bozulur mu?",
+     "s": "Günde kılınan beş vakit namazın farz rekâtları toplamı kaçtır?",
      "adim": [
-      "Unutarak yiyip içmek orucu bozmaz",
-      "Hatırlayınca hemen bırakır ve oruca devam eder"
+      "2+4+4+3+4",
+      "17"
      ],
-     "cevap": "Hayır, bozulmaz; hatırlayınca bırakıp oruca devam eder."
+     "cevap": "17"
     },
     {
-     "s": "Hastalığı nedeniyle Ramazan'da 3 gün oruç tutamayan biri ne yapmalıdır?",
+     "s": "Kıbleye yönelmek namazın dış şartı mıdır, iç şartı mı?",
      "adim": [
-      "Hasta oruç tutmayabilir",
-      "İyileşince 3 günü kaza eder"
+      "Namaza başlamadan önce sağlanır",
+      "Dış şart (istikbal-i kıble)"
      ],
-     "cevap": "İyileşince 3 günü kaza etmelidir."
+     "cevap": "Dış şartıdır."
     }
    ],
    "test": [
     {
-     "s": "İmsaktan önce yenen yemeğe ne denir?",
+     "s": "Akşam namazının farzı kaç rekâttır?",
      "o": [
-      "İftar",
-      "Sahur",
-      "Fidye",
-      "Kaza"
+      "2",
+      "3",
+      "4",
+      "5"
      ],
      "d": 1,
-     "c": "Sahur."
+     "c": "3."
     },
     {
-     "s": "Orucun açıldığı vakte ne ad verilir?",
+     "s": "Hangisi namazın iç şartlarındandır?",
      "o": [
-      "İmsak",
-      "İftar",
-      "Teravih",
-      "Kadir"
+      "Abdest",
+      "Rükû",
+      "Vakit",
+      "Niyet"
      ],
      "d": 1,
-     "c": "İftar."
+     "c": "Rükû."
     },
     {
-     "s": "Hangisi orucun hikmetlerinden biri değildir?",
+     "s": "Peygamberimiz namazı neye benzetmiştir?",
      "o": [
-      "Sabrı artırmak",
-      "Açların hâlini anlamak",
-      "İsrafı artırmak",
-      "İradeyi güçlendirmek"
+      "Dinin direği",
+      "Kalbin ışığı",
+      "Hayatın tuzu",
+      "Yolun sonu"
      ],
-     "d": 2,
-     "c": "Oruç israfı azaltır."
+     "d": 0,
+     "c": "Dinin direği."
     },
     {
-     "s": "Ramazan orucu farzdır.",
+     "s": "Namaz günde beş vakit kılınır.",
      "dy": true,
-     "c": "Farz."
+     "c": "Beş vakit."
     },
     {
-     "s": "Unutarak yemek yemek orucu bozar.",
+     "s": "Sabah namazının farzı 4 rekâttır.",
      "dy": false,
-     "c": "Bozmaz."
+     "c": "2 rekât."
     },
     {
-     "s": "Tutulamayan orucun sonradan tutulmasına ne denir?",
+     "s": "Öğle namazının farzı kaç rekâttır?",
      "d": [
-      "kaza"
+      "4"
      ],
-     "c": "Kaza."
+     "c": "4.",
+     "num": true
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Ramazan ayı ve bayram",
+   "ad": "Namaz çeşitleri ve namazın kazandırdıkları",
    "ciktilar": [
-    "DKAB.5.2.3 Ramazan ayının önemini ve Kadir Gecesi'ni açıklar",
-    "DKAB.5.2.4 Fıtır sadakası ve Ramazan Bayramı'nın anlamını kavrar"
+    "DKAB.5.2.3 Namazın insan hayatına etkileri hakkında düşünebilme",
+    "DKAB.5.2.4 Tahiyyat duasını ve bu duanın anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
-     "b": "Ramazan ayı",
-     "h": "<p>Ramazan, <b>Kur'an-ı Kerim'in indirilmeye başlandığı</b> aydır. Bu ayda <b>teravih namazı</b> kılınır, <b>mukabele</b> okunur (Kur'an'ın baştan sona okunup takip edilmesi).</p><p><b>Kadir Gecesi</b>: Kur'an'ın indirilmeye başlandığı gecedir. Kadir suresinde \"bin aydan daha hayırlı\" olduğu bildirilir.</p>"
+     "b": "Namaz çeşitleri",
+     "h": "<table class='t'><tr><th>Namaz</th><th>Hükmü / Özelliği</th></tr><tr><td>Beş vakit namaz</td><td>Farz</td></tr><tr><td>Cuma namazı</td><td>Erkeklere farz; cemaatle kılınır, hutbe okunur</td></tr><tr><td>Cenaze namazı</td><td>Farz-ı kifâye; rükû ve secdesi yoktur</td></tr><tr><td>Bayram namazları</td><td>Vacip; Ramazan ve Kurban bayramlarında kılınır</td></tr><tr><td>Vitir namazı</td><td>Vacip; yatsıdan sonra 3 rekât</td></tr><tr><td>Teravih</td><td>Sünnet; Ramazan'da kılınır</td></tr></table>"
     },
     {
-     "b": "Fıtır sadakası ve bayram",
-     "h": "<table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Fıtır sadakası (fitre)</td><td>Ramazan Bayramı namazından önce ihtiyaç sahiplerine verilen sadaka</td></tr><tr><td>Ramazan Bayramı</td><td>Oruç ibadetinin tamamlanmasının sevinciyle kutlanan bayram; 3 gün sürer</td></tr><tr><td>Bayramlaşma</td><td>Büyükleri ziyaret, küslerin barışması, çocukların sevindirilmesi</td></tr></table>"
+     "b": "Namazın kazandırdıkları",
+     "h": "<p>Namaz; Allah'a yakınlık, <b>zaman bilinci</b> ve <b>düzen</b>, beden ve ruh <b>temizliği</b>, kötülüklerden uzaklaşma, cemaatle kılındığında <b>birlik ve kardeşlik</b> duygusu kazandırır.</p><p class='not'>\"Namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.\" (Ankebût suresi, 45)</p>"
+    },
+    {
+     "b": "Bir dua öğreniyorum: Tahiyyat duası",
+     "h": "<p>Tahiyyat (Ettehiyyâtü) duası namazda her oturuşta okunur.</p><p class='not'><i>Ettehiyyâtü lillâhi vessalevâtü vettayyibât. Esselâmü aleyke eyyühen-nebiyyü ve rahmetullâhi ve berakâtüh. Esselâmü aleynâ ve alâ ibâdillâhis-sâlihîn. Eşhedü en lâ ilâhe illallâh ve eşhedü enne Muhammeden abdühû ve rasûlüh.</i></p><p><b>Anlamı (özet):</b> Bütün saygılar, dualar ve güzel sözler Allah'a aittir. Ey Peygamber, Allah'ın selamı, rahmeti ve bereketi senin üzerine olsun. Selam bizim ve Allah'ın iyi kullarının üzerine olsun. Allah'tan başka ilah olmadığına ve Muhammed'in O'nun kulu ve elçisi olduğuna şahitlik ederim.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Kadir Gecesi neden önemlidir?",
+     "s": "Cenaze namazının diğer namazlardan farkı nedir?",
      "adim": [
-      "Kur'an bu gecede indirilmeye başlanmıştır",
-      "Kadir suresine göre bin aydan hayırlıdır"
+      "Ayakta kılınır",
+      "Rükû ve secde yoktur"
      ],
-     "cevap": "Kur'an'ın indirilmeye başlandığı ve bin aydan hayırlı olan gece olduğu için."
+     "cevap": "Rükû ve secdesi yoktur; ayakta kılınır."
     },
     {
-     "s": "Fitre ne zaman verilmelidir?",
+     "s": "Cemaatle namaz kılmanın topluma katkısı nedir?",
      "adim": [
-      "Ramazan içinde",
-      "En geç bayram namazından önce"
+      "İnsanlar bir araya gelir",
+      "Birlik, beraberlik, kardeşlik"
      ],
-     "cevap": "Ramazan Bayramı namazından önce."
+     "cevap": "Birlik ve kardeşlik duygusunu güçlendirir."
     }
    ],
    "test": [
     {
-     "s": "Kur'an'ın indirilmeye başlandığı gece hangisidir?",
+     "s": "Rükû ve secdesi olmayan namaz hangisidir?",
      "o": [
-      "Kandil",
-      "Kadir Gecesi",
-      "Arefe",
-      "Miraç"
+      "Cuma",
+      "Cenaze",
+      "Bayram",
+      "Teravih"
      ],
      "d": 1,
-     "c": "Kadir."
+     "c": "Cenaze."
     },
     {
-     "s": "Ramazan'da yatsıdan sonra kılınan namaz hangisidir?",
+     "s": "Hutbe okunan namaz hangisidir?",
      "o": [
-      "Teravih",
-      "Bayram",
+      "Vitir",
       "Cuma",
-      "Cenaze"
+      "Teravih",
+      "Sabah"
      ],
-     "d": 0,
+     "d": 1,
+     "c": "Cuma."
+    },
+    {
+     "s": "Vitir namazı kaç rekâttır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "8"
+     ],
+     "d": 1,
+     "c": "3."
+    },
+    {
+     "s": "Namaz zamanı iyi kullanma alışkanlığı kazandırır.",
+     "dy": true,
+     "c": "Zaman bilinci."
+    },
+    {
+     "s": "Teravih namazı Kurban Bayramı'nda kılınır.",
+     "dy": false,
+     "c": "Ramazan'da."
+    },
+    {
+     "s": "Ramazan ayında yatsıdan sonra kılınan namaz hangisidir?",
+     "d": [
+      "teravih",
+      "teravih namazı"
+     ],
      "c": "Teravih."
     },
     {
-     "s": "Kur'an'ın baştan sona okunup dinleyenlerce takip edilmesine ne denir?",
+     "s": "Tahiyyat duası namazın hangi bölümünde okunur?",
      "o": [
-      "Mukabele",
-      "Hatim duası",
-      "Ezan",
-      "Kamet"
+      "Kıyamda",
+      "Rükûda",
+      "Oturuşlarda (ka'de)",
+      "Secdede"
      ],
-     "d": 0,
-     "c": "Mukabele."
-    },
-    {
-     "s": "Ramazan Bayramı'nda küslerin barışması tavsiye edilir.",
-     "dy": true,
-     "c": "Bayramlaşma."
-    },
-    {
-     "s": "Fıtır sadakası bayram namazından sonra verilmelidir.",
-     "dy": false,
-     "c": "Önce verilir."
-    },
-    {
-     "s": "Ramazan Bayramı'ndan önce verilen sadakanın kısa adı nedir?",
-     "d": [
-      "fitre",
-      "fıtır sadakası",
-      "fitır sadakası"
-     ],
-     "c": "Fitre."
+     "d": 2,
+     "c": "Her oturuşta okunur."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Elif, Ramazan'da komşusundaki yaşlı teyzeye iftarlık götürüyor ve bayramda büyüklerinin elini öpüyor. Bu davranışlar Ramazan'ın hangi yönlerini gösterir?",
+   "s": "Bir öğrenci her gün beş vakit namazını kılmak için gününü planlıyor. Namaz ona hangi alışkanlığı kazandırmaktadır?",
    "adim": [
-    "İftarlık götürmek: yardımlaşma ve paylaşma",
-    "El öpmek: bayramlaşma, büyüklere saygı"
+    "Belirli vakitlere göre plan",
+    "Zaman bilinci, düzen"
    ],
-   "cevap": "Yardımlaşma-paylaşma ve bayramlaşma (saygı, sevgi)."
+   "cevap": "Zamanı planlama ve düzenli olma alışkanlığı."
   },
   {
-   "s": "İmsak 04.30, iftar 19.45 ise oruç süresi ne kadardır?",
+   "s": "Ankebût suresi 45. ayete göre namazın insana etkisi nedir?",
    "adim": [
-    "19.45 − 04.30",
-    "15 saat 15 dakika"
+    "\"Hayâsızlıktan ve kötülükten alıkoyar\""
    ],
-   "cevap": "15 saat 15 dakika"
+   "cevap": "Namaz insanı kötülükten alıkoyar."
   }
  ],
  "test": [
   {
-   "s": "Orucun başladığı vakit hangisidir?",
+   "s": "Yatsı namazının farzı kaç rekâttır?",
    "o": [
-    "İmsak",
-    "İftar",
-    "Öğle",
-    "Akşam"
-   ],
-   "d": 0,
-   "c": "İmsak."
-  },
-  {
-   "s": "Hangisi orucu bozar?",
-   "o": [
-    "Unutarak su içmek",
-    "Bilerek yemek yemek",
-    "Diş fırçalarken su yutmadan ağzı çalkalamak",
-    "Kitap okumak"
-   ],
-   "d": 1,
-   "c": "Bilerek yemek."
-  },
-  {
-   "s": "Ramazan Bayramı kaç gündür?",
-   "o": [
-    "1",
     "2",
     "3",
-    "4"
+    "4",
+    "6"
    ],
    "d": 2,
-   "c": "3 gün."
+   "c": "4."
   },
   {
-   "s": "Kadir suresine göre Kadir Gecesi kaç aydan hayırlıdır?",
+   "s": "Hangisi namazın dış şartıdır?",
    "o": [
-    "Yüz",
-    "Bin",
-    "On",
-    "Elli"
+    "Kıyam",
+    "Secde",
+    "Abdest (hadesten taharet)",
+    "Kıraat"
+   ],
+   "d": 2,
+   "c": "Abdest."
+  },
+  {
+   "s": "Bayram namazının hükmü nedir?",
+   "o": [
+    "Farz",
+    "Vacip",
+    "Sünnet",
+    "Mubah"
    ],
    "d": 1,
-   "c": "Bin ay."
+   "c": "Vacip."
   },
   {
-   "s": "Oruç tutamayacak kadar yaşlı biri ne yapar?",
+   "s": "Namazda Kur'an okumaya ne denir?",
    "o": [
-    "Fidye verir",
-    "Hiçbir şey yapmaz",
-    "Kurban keser",
-    "Hacca gider"
+    "Kıraat",
+    "Kıyam",
+    "Rükû",
+    "Tekbir"
    ],
    "d": 0,
-   "c": "Fidye."
+   "c": "Kıraat."
   },
   {
-   "s": "Oruç hangi duygu ve özelliği özellikle geliştirir?",
+   "s": "Namaza \"Allahu Ekber\" diyerek başlamaya ne denir?",
    "o": [
-    "Sabır",
-    "Kıskançlık",
-    "Bencillik",
-    "Öfke"
+    "İftitah tekbiri",
+    "Selam",
+    "Kamet",
+    "Tesbih"
    ],
    "d": 0,
-   "c": "Sabır."
+   "c": "İftitah."
   },
   {
-   "s": "Ramazan ayı Kur'an'ın indirilmeye başlandığı aydır.",
+   "s": "Hangisi namazın kazandırdıklarından biri değildir?",
+   "o": [
+    "Temizlik",
+    "Düzen",
+    "Tembellik",
+    "Kardeşlik"
+   ],
+   "d": 2,
+   "c": "Tembellik."
+  },
+  {
+   "s": "Cuma namazı cemaatle kılınır.",
    "dy": true,
-   "c": "Ramazan."
+   "c": "Cemaat."
   },
   {
-   "s": "Yolcular Ramazan'da oruç tutmazsa kaza etmez.",
-   "dy": false,
-   "c": "Kaza eder."
+   "s": "Necasetten taharet, beden, elbise ve namaz yerinin temiz olmasıdır.",
+   "dy": true,
+   "c": "Temizlik."
   },
   {
-   "s": "Oruç İslam'ın kaç şartından biridir? (rakamla)",
+   "s": "Namazda ayakta durmaya ne denir?",
    "d": [
-    "5",
-    "beş"
+    "kıyam",
+    "kiyam"
    ],
-   "c": "5."
+   "c": "Kıyam."
   },
   {
-   "s": "Güneş batınca orucun açılmasına ne denir?",
+   "s": "Beş vakit namazın farz rekâtları toplamı kaçtır?",
    "d": [
-    "iftar"
+    "17"
    ],
-   "c": "İftar."
+   "c": "17.",
+   "num": true
   }
  ]
 }

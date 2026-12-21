@@ -1,20 +1,109 @@
 {
  "no": 4,
- "ad": "Hz. Muhammed'in Örnekliği",
- "saat": 7,
+ "ad": "Kur'an ve İnsan",
+ "saat": 14,
  "ciktilar": [
-  "DKAB.8.4.1",
-  "DKAB.8.4.2",
-  "DKAB.8.4.3",
-  "DKAB.8.4.4"
+  "DKAB.8.4.1 İnsanın Kur'an-ı Kerim'de anlatılan özelliklerini sentezleyebilme",
+  "DKAB.8.4.2 Kur'an-ı Kerim'in rehberliğini özetleyebilme",
+  "DKAB.8.4.3 Kur'an-ı Kerim'e göre Hz. Muhammed'in (sav) örnekliğini çözümleyebilme",
+  "DKAB.8.4.4 Hz. Lokman'ın öğütlerini kendi hayatına yansıtabilme",
+  "DKAB.8.4.5 Ayetelkürsi'yi ve bu ayetin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
+   "ad": "Kur'an-ı Kerim'de insan ve Kur'an'ın rehberliği",
+   "ciktilar": [
+    "DKAB.8.4.1 İnsanın Kur'an-ı Kerim'de anlatılan özelliklerini sentezleyebilme",
+    "DKAB.8.4.2 Kur'an-ı Kerim'in rehberliğini özetleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kur'an'da insanın özellikleri",
+     "h": "<p>Kur'an'a göre insan, en güzel biçimde yaratılmış, <b>akıl ve irade</b> verilmiş, yaptıklarından <b>sorumlu</b> bir varlıktır. İnsan hem iyiliğe hem kötülüğe yönelebilir; seçimini kendisi yapar.</p><table class='t'><tr><th>Özellik</th><th>Açıklama</th></tr><tr><td>Akıl</td><td>Doğruyu yanlıştan ayırma gücü</td></tr><tr><td>İrade</td><td>Seçme ve karar verme özgürlüğü</td></tr><tr><td>Sorumluluk</td><td>Yaptıklarının hesabını verecek olmak</td></tr><tr><td>Uyarılan zaaflar</td><td>Acelecilik, nankörlük, cimrilik gibi eğilimler</td></tr></table>"
+    },
+    {
+     "b": "Kur'an'ın rehberliği",
+     "h": "<p>Kur'an-ı Kerim insanı doğru yola iletir; buna <b>hidayet</b> denir. Kur'an inanç, ibadet ve ahlakın yanında insanlar arası ilişkilere (<b>muamelat</b>) de yön verir: alışverişte dürüstlük, borcun yazılması, komşu hakkı, aile içi sevgi ve saygı gibi.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kur'an'a göre insanın sorumlu olmasının iki temel şartı nedir?",
+     "adim": [
+      "Akıl: doğruyu yanlıştan ayırır",
+      "İrade: seçme özgürlüğü"
+     ],
+     "cevap": "Akıl ve irade."
+    },
+    {
+     "s": "\"Borç verdiğinizde bunu yazın.\" anlamındaki bir ayet Kur'an'ın hangi alandaki rehberliğine örnektir?",
+     "adim": [
+      "Borç ilişkisi insanlar arası ilişkidir"
+     ],
+     "cevap": "Muamelat (insan ilişkileri)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kur'an'ın insanı doğru yola iletmesine ne denir?",
+     "o": [
+      "Hidayet",
+      "Kader",
+      "Hicret",
+      "Tevekkül"
+     ],
+     "d": 0,
+     "c": "Hidayet."
+    },
+    {
+     "s": "Kur'an'a göre insanı sorumlu kılan özellikler hangileridir?",
+     "o": [
+      "Akıl ve irade",
+      "Boy ve kilo",
+      "Zenginlik ve şöhret",
+      "Yaş ve meslek"
+     ],
+     "d": 0,
+     "c": "Akıl ve irade."
+    },
+    {
+     "s": "Hangisi muamelat alanına örnektir?",
+     "o": [
+      "Alışverişte dürüstlük",
+      "Namaz",
+      "Oruç",
+      "Melek inancı"
+     ],
+     "d": 0,
+     "c": "Alışveriş."
+    },
+    {
+     "s": "Kur'an'a göre insan yalnızca kötülüğe yatkın yaratılmıştır.",
+     "dy": false,
+     "c": "Hem iyiliğe hem kötülüğe yönelebilir."
+    },
+    {
+     "s": "İnsan seçimlerinden sorumludur.",
+     "dy": true,
+     "c": "Sorumluluk."
+    },
+    {
+     "s": "İnsanın seçme ve karar verme özgürlüğüne ne denir?",
+     "d": [
+      "irade",
+      "cüzi irade",
+      "cüzî irade"
+     ],
+     "c": "İrade."
+    }
+   ]
+  },
+  {
+   "no": 2,
    "ad": "Hz. Muhammed (s.a.v.): Allah'ın kulu ve elçisi; güvenilirliği ve merhameti",
    "ciktilar": [
-    "DKAB.8.4.1 Hz. Muhammed'in örnek kişiliğini fark eder",
-    "DKAB.8.4.2 Hz. Muhammed'in güvenilirliğine ve merhametine örnekler verir"
+    "DKAB.8.4.3 Kur'an-ı Kerim'e göre Hz. Muhammed'in (sav) örnekliğini çözümleyebilme"
    ],
    "anlatim": [
     {
@@ -109,216 +198,211 @@
    ]
   },
   {
-   "no": 2,
-   "ad": "Adaleti, istişareye önemi ve Kâfirûn suresi",
+   "no": 3,
+   "ad": "Hz. Lokman'dan öğütler; Ayetelkürsi",
    "ciktilar": [
-    "DKAB.8.4.3 Hz. Muhammed'in adaletine ve istişareye verdiği öneme örnekler verir",
-    "DKAB.8.4.4 Kâfirûn suresini okur, anlamını yorumlar"
+    "DKAB.8.4.4 Hz. Lokman'ın öğütlerini kendi hayatına yansıtabilme",
+    "DKAB.8.4.5 Ayetelkürsi'yi ve bu ayetin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
-     "b": "Adalet ve hakkaniyet",
-     "h": "<ul><li>Peygamberlikten önce haksızlığa uğrayanları korumak için kurulan <b>Hilfü'l-Fudûl</b> (Erdemliler Topluluğu) cemiyetinde yer aldı.</li><li>Zengin-yoksul, güçlü-zayıf ayrımı yapmadan herkese eşit davrandı.</li><li>\"Kızım Fatıma bile hırsızlık yapsa cezasını verirdim\" diyerek adaletin herkese eşit uygulanması gerektiğini vurguladı.</li></ul>"
+     "b": "Hz. Lokman'ın oğluna öğütleri",
+     "h": "<p>Lokman suresinde (12-19. ayetler) bilge bir kişi olan Hz. Lokman'ın oğluna verdiği öğütler anlatılır:</p><table class='t'><tr><th>Öğüt</th><th>Alan</th></tr><tr><td>Allah'a ortak koşma</td><td>İnanç</td></tr><tr><td>Anne babana iyilik et, onlara teşekkür et</td><td>Aile</td></tr><tr><td>Namazı kıl</td><td>İbadet</td></tr><tr><td>İyiliği öğütle, kötülükten sakındır</td><td>Toplum</td></tr><tr><td>Başına gelenlere sabret</td><td>Ahlak</td></tr><tr><td>İnsanları küçümseme, kibirlenerek yürüme</td><td>Ahlak</td></tr><tr><td>Yürüyüşünde ölçülü ol, sesini alçalt</td><td>Görgü</td></tr></table>"
     },
     {
-     "b": "İstişare (danışma)",
-     "h": "<p>Hz. Muhammed önemli kararları arkadaşlarına danışarak alırdı.</p><ul><li><b>Uhud</b> Savaşı öncesinde savaşın şehir dışında mı içinde mi yapılacağını danıştı; çoğunluğun görüşüne uydu.</li><li><b>Hendek</b> Savaşı'nda <b>Selman-ı Farisi</b>'nin önerisiyle Medine'nin çevresine hendek kazıldı.</li></ul><p>Kur'an: \"…İş hakkında onlarla <b>istişare</b> et…\" (Âl-i İmrân, 159)</p>"
-    },
-    {
-     "b": "Kâfirûn suresi (109. sure, 6 ayet)",
-     "h": "<p>Anlamı: \"De ki: Ey kâfirler! Ben sizin tapmakta olduklarınıza tapmam. Siz de benim ibadet ettiğime ibadet edecek değilsiniz… <b>Sizin dininiz size, benim dinim bana.</b>\"</p><p>Ana fikir: İnançta taviz verilmez; aynı zamanda din ve vicdan özgürlüğüne saygı gösterilir, kimse inancından dolayı zorlanmaz.</p>"
+     "b": "Ayetel Kürsi (Bakara suresi, 255. ayet)",
+     "h": "<p>Ayetel Kürsi, Allah'ın sıfatlarını anlatan önemli bir ayettir. Anlamından bazı bölümler:</p><ul><li>Allah, O'ndan başka ilah yoktur. Diridir (<b>Hay</b>), her şeyi ayakta tutandır (<b>Kayyum</b>).</li><li>O'nu ne uyuklama ne de uyku tutar.</li><li>Göklerde ve yerde ne varsa O'nundur.</li><li>O, kullarının önündekileri ve arkalarındakileri bilir.</li><li>O'nun kürsüsü gökleri ve yeri kaplar; onları korumak O'na ağır gelmez.</li></ul><p>Ana fikir: Allah'ın bilgisi, gücü ve hükümranlığı sınırsızdır; bu durum kader inancıyla ilişkilidir.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Hendek Savaşı'nda hendek kazma fikri kime aittir ve bu olay hangi ilkeyi gösterir?",
+     "s": "Hz. Lokman'ın öğütlerinden ikisini günümüz okul hayatına uyarlayınız.",
      "adim": [
-      "Öneriyi yapan: Selman-ı Farisi",
-      "Peygamberimiz öneriyi dinleyip uyguladı"
+      "Sesini alçalt: sınıfta bağırmadan konuşmak",
+      "İnsanları küçümseme: arkadaşlarıyla alay etmemek"
      ],
-     "cevap": "Selman-ı Farisi; istişare ilkesini gösterir."
+     "cevap": "Sınıfta sakin konuşmak ve kimseyi küçümsememek."
     },
     {
-     "s": "\"Sizin dininiz size, benim dinim bana.\" ayeti hangi surededir ve ne anlatır?",
+     "s": "Ayetelkürsi'de Allah'ın hangi özellikleri anlatılır? İki tanesini yazınız.",
      "adim": [
-      "Kâfirûn suresinin son ayeti",
-      "İnançta zorlama olmadığını anlatır"
+      "Diridir, her şeyi ayakta tutar",
+      "Uyuklamaz ve uyumaz; bilgisi her şeyi kuşatır"
      ],
-     "cevap": "Kâfirûn suresi; din ve vicdan özgürlüğünü anlatır."
+     "cevap": "Diri olması, uyumaması, bilgisinin her şeyi kuşatması."
     }
    ],
    "test": [
     {
-     "s": "Haksızlığa uğrayanları korumak için kurulan ve Hz. Muhammed'in de katıldığı topluluk hangisidir?",
+     "s": "Hz. Lokman'ın öğütleri hangi surededir?",
      "o": [
-      "Hilfü'l-Fudûl",
-      "Ensar",
-      "Muhacir",
-      "Ehl-i Suffe"
+      "Lokman",
+      "Yasin",
+      "Bakara",
+      "Kevser"
      ],
      "d": 0,
-     "c": "Erdemliler Topluluğu."
+     "c": "Lokman suresi."
     },
     {
-     "s": "Hendek kazılması önerisi kime aittir?",
+     "s": "Hangisi Hz. Lokman'ın öğütlerinden biri değildir?",
      "o": [
-      "Selman-ı Farisi",
-      "Hz. Hamza",
-      "Hz. Bilal",
-      "Hz. Ömer"
+      "Anne babaya iyilik etmek",
+      "Sesini alçaltmak",
+      "İnsanları küçümsemek",
+      "Sabretmek"
+     ],
+     "d": 2,
+     "c": "Küçümsememeyi öğütler."
+    },
+    {
+     "s": "Ayetelkürsi hangi surenin ayetidir?",
+     "o": [
+      "Bakara",
+      "Fâtiha",
+      "Yasin",
+      "Mülk"
      ],
      "d": 0,
-     "c": "Selman-ı Farisi."
+     "c": "Bakara 255."
     },
     {
-     "s": "Kâfirûn suresinin ana fikri hangisidir?",
+     "s": "\"Kibirlenerek yürüme\" öğüdü hangi alanla ilgilidir?",
      "o": [
-      "Din ve vicdan özgürlüğü",
-      "Zekâtın önemi",
-      "Ahiret günü",
-      "Peygamber kıssaları"
+      "Ahlak",
+      "Ticaret",
+      "Sağlık",
+      "Spor"
      ],
      "d": 0,
-     "c": "\"Sizin dininiz size, benim dinim bana.\""
+     "c": "Ahlak."
     },
     {
-     "s": "Hz. Muhammed Uhud Savaşı öncesinde arkadaşlarıyla istişare etmiştir.",
+     "s": "Ayetelkürsi'ye göre Allah uyuklamaz ve uyumaz.",
      "dy": true,
-     "c": "Çoğunluğun görüşüne uydu."
+     "c": "Bakara 255."
     },
     {
-     "s": "İstişare ne demektir?",
-     "o": [
-      "Danışarak karar vermek",
-      "Tek başına karar vermek",
-      "Yardım etmek",
-      "Oruç tutmak"
-     ],
-     "d": 0,
-     "c": "İstişare = danışma."
-    },
-    {
-     "s": "Kâfirûn suresi kaç ayettir? (rakamla)",
+     "s": "Ayetelkürsi Bakara suresinin kaçıncı ayetidir? (rakamla)",
      "d": [
-      "6"
+      "255"
      ],
-     "c": "6 ayet."
+     "c": "255."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Sınıf başkanı Elif, sınıf gezisinin yerine kendisi karar vermek yerine arkadaşlarının fikrini alıyor. Bu davranış Peygamberimizin hangi örnekliğine uygundur?",
+   "s": "\"Kur'an hem Hz. Muhammed'i örnek gösterir hem Hz. Lokman'ın öğütlerini aktarır.\" Bu iki örneğin ortak amacı nedir?",
    "adim": [
-    "Fikir almak = danışmak",
-    "Peygamberimiz Uhud ve Hendek'te danıştı"
+    "Güzel ahlakı somut örneklerle öğretmek"
    ],
-   "cevap": "İstişare (danışma) örnekliğine."
+   "cevap": "İnsana güzel ahlakı örneklerle öğretmek ve yol göstermek."
   },
   {
-   "s": "Hz. Muhammed'in güvenilirliğini gösteren iki olay yazınız.",
+   "s": "Akıl ve iradesi olan insanın Kur'an'ın rehberliğine neden ihtiyaç duyduğunu açıklayınız.",
    "adim": [
-    "Peygamberlikten önce \"Muhammedü'l-Emin\" denmesi",
-    "Hicrette düşmanlarının emanetlerini iade ettirmesi"
+    "Akıl her zaman doğruyu tek başına bulamaz",
+    "Zaaflar (acelecilik, cimrilik) insanı yanıltabilir",
+    "Kur'an yol gösterir (hidayet)"
    ],
-   "cevap": "Muhammedü'l-Emin lakabı; hicrette emanetleri iade ettirmesi."
+   "cevap": "Zaaflarına rağmen doğru yolu bulması için."
   }
  ],
  "test": [
   {
-   "s": "Hz. Muhammed'in Hacerü'l-Esved olayında gösterdiği tutum hangisidir?",
+   "s": "Peygamberimizin \"güzel örnek\" olduğunu anlatan kavram hangisidir?",
    "o": [
-    "Anlaşmazlığı adil ve barışçı bir yolla çözmek",
-    "Taşı tek başına yerleştirmek",
-    "Kabileleri cezalandırmak",
-    "Olayı ertelemek"
+    "Üsve-i hasene",
+    "Muamelat",
+    "Hidayet",
+    "Kader"
    ],
    "d": 0,
-   "c": "Herkesi memnun eden bir çözüm buldu."
+   "c": "Üsve-i hasene."
   },
   {
-   "s": "Hangisi Peygamberimizin <b>merhametine</b> örnektir?",
+   "s": "Hz. Lokman oğluna ilk olarak neyi öğütler?",
    "o": [
-    "Taif halkına beddua etmemesi",
-    "Hendek kazdırması",
-    "Hilfü'l-Fudûl'e katılması",
-    "Ticaret yapması"
+    "Allah'a ortak koşmamayı",
+    "Ticaret yapmayı",
+    "Yolculuğa çıkmayı",
+    "Ev yapmayı"
    ],
    "d": 0,
-   "c": "Kendisini taşlayanlara bile beddua etmedi."
+   "c": "Şirk koşmamak."
   },
   {
-   "s": "\"İş hakkında onlarla istişare et.\" ayeti hangi surededir?",
+   "s": "Hangisi Kur'an'da insanın uyarıldığı zaaflardan biridir?",
    "o": [
-    "Âl-i İmrân",
-    "Bakara",
-    "Tevbe",
-    "Asr"
+    "Acelecilik",
+    "Sabır",
+    "Şükür",
+    "Merhamet"
    ],
    "d": 0,
-   "c": "Âl-i İmrân 159."
+   "c": "Acelecilik."
   },
   {
-   "s": "Hz. Muhammed adaleti uygularken yakınlarına ayrıcalık tanımıştır.",
-   "dy": false,
-   "c": "\"Kızım Fatıma bile hırsızlık yapsa…\" sözü bunun tersini gösterir."
-  },
-  {
-   "s": "Kâfirûn suresi Kur'an'ın kaçıncı suresidir?",
+   "s": "Peygamberimizin sözleri, davranışları ve onayladıklarının bütününe ne denir?",
    "o": [
-    "103",
-    "107",
-    "109",
-    "112"
-   ],
-   "d": 2,
-   "c": "Kâfirûn 109. suredir."
-  },
-  {
-   "s": "\"Hz. Muhammed hem Allah'ın kulu hem de elçisidir.\" Bu ifade neyi vurgular?",
-   "o": [
-    "Onun bir insan olduğunu ve vahiy aldığını",
-    "Onun melek olduğunu",
-    "Onun ölümsüz olduğunu",
-    "Onun hiç hata yapmadığını"
+    "Sünnet",
+    "Ayet",
+    "Cüz",
+    "Sure"
    ],
    "d": 0,
-   "c": "İnsan ve peygamber yönü."
+   "c": "Sünnet."
   },
   {
-   "s": "Hangisi istişarenin faydalarından biri <b>değildir</b>?",
+   "s": "Ayetelkürsi'ye göre göklerde ve yerde olanlar kime aittir?",
    "o": [
-    "Doğru karara ulaşmayı kolaylaştırır",
-    "Sorumluluğu paylaştırır",
-    "Bencilliği artırır",
-    "Birlik duygusunu güçlendirir"
-   ],
-   "d": 2,
-   "c": "İstişare bencilliği azaltır."
-  },
-  {
-   "s": "Peygamberimizin çocuklara selam vermesi hangi özelliğini gösterir?",
-   "o": [
-    "Sevgi ve merhameti",
-    "Ticaretteki başarısını",
-    "Savaş stratejisini",
-    "Hitabetini"
+    "Allah'a",
+    "Meleklere",
+    "Peygamberlere",
+    "Krallara"
    ],
    "d": 0,
-   "c": "Çocuklara sevgi ve merhamet."
+   "c": "Allah'a."
   },
   {
-   "s": "Peygamberimizin \"güzel örnek\" olduğunu bildiren ayet Ahzâb suresinin kaçıncı ayetidir? (rakamla)",
-   "d": [
-    "21"
+   "s": "Hidayet ne demektir?",
+   "o": [
+    "Doğru yola iletilmek",
+    "Göç etmek",
+    "Yardımlaşmak",
+    "Oruç tutmak"
    ],
-   "c": "Ahzâb 21."
+   "d": 0,
+   "c": "Doğru yol."
   },
   {
-   "s": "Kâfirûn suresinde inanç konusunda zorlama yapılmaması gerektiği vurgulanır.",
+   "s": "Hz. Lokman oğluna anne babasına iyilik etmesini öğütler.",
    "dy": true,
-   "c": "Din ve vicdan özgürlüğü."
+   "c": "Lokman 14."
+  },
+  {
+   "s": "Kur'an yalnızca ibadetlerle ilgili hükümler içerir.",
+   "dy": false,
+   "c": "Ahlak ve muamelat da."
+  },
+  {
+   "s": "Kur'an'ın insanı doğru yola iletmesine ne denir?",
+   "d": [
+    "hidayet"
+   ],
+   "c": "Hidayet."
+  },
+  {
+   "s": "\"En güzel örnek\" anlamına gelen kavram nedir?",
+   "d": [
+    "üsve-i hasene",
+    "üsvetün hasene",
+    "usve-i hasene",
+    "üsveihasene"
+   ],
+   "c": "Üsve-i hasene."
   }
  ]
 }

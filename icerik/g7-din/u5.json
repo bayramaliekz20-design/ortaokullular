@@ -1,306 +1,310 @@
 {
  "no": 5,
- "ad": "İslam Düşüncesinde Yorumlar",
- "saat": 15,
+ "ad": "Yaşayan Dünya Dinleri",
+ "saat": 10,
  "ciktilar": [
-  "DKAB.7.5.1",
-  "DKAB.7.5.2",
-  "DKAB.7.5.3",
-  "DKAB.7.5.4"
+  "DKAB.7.5.1 Yahudilik, Hristiyanlık, Hinduizm ve Budizm dinleri hakkında bilgi toplayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Din anlayışındaki farklılıklar ve sebepleri",
+   "ad": "Yahudilik ve Hristiyanlık",
    "ciktilar": [
-    "DKAB.7.5.1 İslam düşüncesinde yorum farklılıklarının sebeplerini açıklar",
-    "DKAB.7.5.2 Yorum farklılıklarını bir zenginlik olarak değerlendirir"
+    "DKAB.7.5.1 Yahudilik, Hristiyanlık, Hinduizm ve Budizm dinleri hakkında bilgi toplayabilme"
    ],
    "anlatim": [
     {
-     "b": "Din ve din anlayışı",
-     "h": "<p><b>Din</b>, Allah'ın gönderdiği ilahi kurallardır; değişmez. <b>Din anlayışı</b> ise insanların dini anlama ve yorumlama biçimidir; farklılık gösterebilir.</p><table class='t'><tr><th>Farklılığın sebebi</th><th>Açıklama</th></tr><tr><td>Kur'an ayetlerinin farklı anlaşılması</td><td>Bazı kelimelerin birden çok anlamı olması</td></tr><tr><td>Hadislere ulaşma farklılığı</td><td>Bazı âlimlere ulaşan hadislerin diğerlerine ulaşmaması</td></tr><tr><td>Bölge ve kültür farkı</td><td>Farklı coğrafya ve geleneklerin etkisi</td></tr><tr><td>İnsanın anlama kapasitesi</td><td>Bilgi, yetenek ve bakış açısı farkları</td></tr></table>"
+     "b": "Yahudilik",
+     "h": "<table class='t'><tr><th>Konu</th><th>Bilgi</th></tr><tr><td>Peygamber</td><td>Hz. Musa</td></tr><tr><td>Kutsal kitap</td><td>Tevrat (Tanah'ın ilk bölümü)</td></tr><tr><td>İbadet yeri</td><td>Sinagog (havra)</td></tr><tr><td>Din adamı</td><td>Haham</td></tr><tr><td>Kutsal gün</td><td>Şabat (cuma akşamından cumartesi akşamına)</td></tr><tr><td>Bazı bayramlar</td><td>Pesah (Hamursuz), Yom Kippur (Kefaret günü)</td></tr></table><p>Yahudilik tek Tanrı inancına dayanır. Yahudiler, Hz. Musa'ya verilen On Emir'i önemli sayar.</p>"
     },
     {
-     "b": "Yorum farklılıkları zenginliktir",
-     "h": "<p>Temel inanç ve ibadetlerde (Allah'ın birliği, namaz, oruç, hac, zekât) farklılık yoktur; farklılıklar <b>ayrıntılarda</b>dır. Bu farklılıklar bir <b>zenginlik</b> ve <b>kolaylık</b> olarak görülmüştür. Önemli olan farklılıkların ayrılığa değil, <b>hoşgörü ve kardeşliğe</b> dönüşmesidir.</p><p class='not'>\"Hep birlikte Allah'ın ipine sımsıkı sarılın; parçalanıp bölünmeyin.\" (Âl-i İmrân, 103)</p>"
+     "b": "Hristiyanlık",
+     "h": "<table class='t'><tr><th>Konu</th><th>Bilgi</th></tr><tr><td>Peygamber</td><td>Hz. İsa</td></tr><tr><td>Kutsal kitap</td><td>Kitab-ı Mukaddes (Eski Ahit ve Yeni Ahit; dört İncil Yeni Ahit'tedir)</td></tr><tr><td>İbadet yeri</td><td>Kilise</td></tr><tr><td>Din adamı</td><td>Papaz, rahip</td></tr><tr><td>Kutsal gün</td><td>Pazar</td></tr><tr><td>Bazı bayramlar</td><td>Noel, Paskalya</td></tr><tr><td>Başlıca mezhepler</td><td>Katolik, Ortodoks, Protestan</td></tr></table><p>Hristiyanlar Tanrı'yı Baba, Oğul ve Kutsal Ruh olarak üçlü bir birlik içinde düşünür; buna <b>teslis</b> denir. İslam ise Hz. İsa'yı Allah'ın peygamberi olarak kabul eder.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "\"Din\" ile \"din anlayışı\" arasındaki fark nedir?",
+     "s": "Bir turist rehberi \"Bu yapı bir sinagogdur.\" diyor. Bu bilgiden yapının hangi dine ait olduğunu ve orada kimin görev yaptığını çıkarınız.",
      "adim": [
-      "Din: ilahi, değişmez",
-      "Din anlayışı: insanların yorumu, farklılaşabilir"
+      "Sinagog: Yahudilerin ibadet yeri",
+      "Din adamı: haham"
      ],
-     "cevap": "Din Allah'ın gönderdiği değişmez kurallardır; din anlayışı insanların bu kuralları yorumlama biçimidir."
+     "cevap": "Yahudilik; haham."
     },
     {
-     "s": "Âl-i İmrân 103. ayet yorum farklılıklarına bakışta neyi öğütler?",
+     "s": "Yahudilik ve Hristiyanlığın kutsal günlerini karşılaştırınız.",
      "adim": [
-      "Allah'ın ipine sarılmak",
-      "Bölünmemek, birlik içinde olmak"
+      "Yahudilik: Şabat (cumartesi)",
+      "Hristiyanlık: pazar"
      ],
-     "cevap": "Farklılıklara rağmen birlik içinde olmayı ve bölünmemeyi."
+     "cevap": "Yahudilikte cumartesi (Şabat), Hristiyanlıkta pazar."
     }
    ],
    "test": [
     {
-     "s": "Hangisi yorum farklılıklarının sebeplerinden değildir?",
+     "s": "Yahudilerin ibadet yerine ne denir?",
      "o": [
-      "Kelimelerin farklı anlamları",
-      "Bölge ve kültür farkı",
-      "Allah'ın birliğinde şüphe",
-      "Hadislere ulaşma farkı"
+      "Kilise",
+      "Sinagog",
+      "Tapınak",
+      "Pagoda"
+     ],
+     "d": 1,
+     "c": "Sinagog."
+    },
+    {
+     "s": "Hristiyanlığın kutsal günü hangisidir?",
+     "o": [
+      "Cuma",
+      "Cumartesi",
+      "Pazar",
+      "Pazartesi"
      ],
      "d": 2,
-     "c": "Temel inançta farklılık yoktur."
+     "c": "Pazar."
     },
     {
-     "s": "Yorum farklılıkları en çok hangi alanda görülür?",
+     "s": "Hangisi Hristiyanlığın mezheplerinden biri değildir?",
      "o": [
-      "Ayrıntılarda",
-      "Allah'ın birliğinde",
-      "Namazın farz oluşunda",
-      "Peygamberin kim olduğunda"
+      "Katolik",
+      "Ortodoks",
+      "Protestan",
+      "Şabat"
+     ],
+     "d": 3,
+     "c": "Şabat, Yahudilikte kutsal gündür."
+    },
+    {
+     "s": "Yahudilikte din adamına ne denir?",
+     "o": [
+      "Haham",
+      "Papaz",
+      "Keşiş",
+      "Brahman"
      ],
      "d": 0,
-     "c": "Ayrıntılar."
+     "c": "Haham."
     },
     {
-     "s": "Yorum farklılıklarına nasıl bakılmalıdır?",
-     "o": [
-      "Zenginlik ve hoşgörüyle",
-      "Düşmanlıkla",
-      "Küçümseyerek",
-      "Yok sayarak"
-     ],
-     "d": 0,
-     "c": "Zenginlik."
-    },
-    {
-     "s": "Din anlayışı farklılık gösterebilir.",
+     "s": "Noel ve Paskalya Hristiyanların bayramlarıdır.",
      "dy": true,
-     "c": "Yorum."
+     "c": "Bayramlar."
     },
     {
-     "s": "Namazın farz oluşu konusunda mezhepler arasında görüş ayrılığı vardır.",
-     "dy": false,
-     "c": "Temel ibadetlerde ayrılık yoktur."
-    },
-    {
-     "s": "Farklı düşüncelere saygıyla yaklaşmaya ne denir?",
+     "s": "Yahudilerin kutsal kitabının adı nedir?",
      "d": [
-      "hoşgörü",
-      "hosgoru"
+      "tevrat",
+      "tora",
+      "tanah"
      ],
-     "c": "Hoşgörü."
+     "c": "Tevrat."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "İtikadi, fıkhi mezhepler ve tasavvufi yorumlar",
-   "ciktilar": [
-    "DKAB.7.5.3 İtikadi ve fıkhi mezhepleri tanır",
-    "DKAB.7.5.4 Tasavvufi yorumları ve Anadolu'daki temsilcilerini tanır"
-   ],
+   "ad": "Hinduizm ve Budizm",
+   "ciktilar": [],
    "anlatim": [
     {
-     "b": "Mezhepler",
-     "h": "<table class='t'><tr><th>Tür</th><th>Konusu</th><th>Örnekler</th></tr><tr><td>İtikadi (inançla ilgili)</td><td>İnanç esaslarının yorumu</td><td>Maturidilik (İmam Maturidi), Eş'arilik (İmam Eş'ari)</td></tr><tr><td>Fıkhi (ibadet ve uygulamayla ilgili)</td><td>İbadet ve günlük hayatla ilgili hükümler</td><td>Hanefilik (İmam-ı Azam Ebû Hanife), Şafiilik (İmam Şafii), Malikilik (İmam Malik), Hanbelilik (Ahmed b. Hanbel), Caferilik (Cafer es-Sadık)</td></tr></table><p>Türkiye'de Müslümanların çoğunluğu itikatta <b>Maturidi</b>, fıkıhta <b>Hanefi</b>'dir; Doğu ve Güneydoğu Anadolu'da Şafii mezhebi de yaygındır.</p>"
+     "b": "Hinduizm",
+     "h": "<p>Hinduizm Hindistan'da ortaya çıkmıştır; belirli bir kurucusu yoktur. Kutsal metinleri <b>Vedalar</b>dır. Ganj Nehri kutsal sayılır.</p><table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Karma</td><td>Kişinin yaptıklarının sonucunu bu ya da sonraki hayatta göreceği inancı</td></tr><tr><td>Samsara (reenkarnasyon)</td><td>Ruhun ölümden sonra başka bir bedende yeniden doğduğu inancı</td></tr><tr><td>Kast sistemi</td><td>Toplumu doğuştan belirlenen sınıflara ayıran düzen</td></tr><tr><td>Diwali</td><td>Işık bayramı</td></tr></table>"
     },
     {
-     "b": "Tasavvufi yorumlar",
-     "h": "<p><b>Tasavvuf</b>, İslam'ın manevi ve ahlaki boyutunu öne çıkaran yorumdur. Sevgi, hoşgörü ve güzel ahlakı esas alır. Tasavvufi yoldaki gruplara <b>tarikat</b> denir.</p><table class='t'><tr><th>Temsilci</th><th>Bilgi</th></tr><tr><td>Ahmed Yesevi</td><td>Yesevilik; \"Divan-ı Hikmet\"</td></tr><tr><td>Mevlana Celaleddin-i Rumi</td><td>Mevlevilik; \"Mesnevi\"</td></tr><tr><td>Hacı Bektaş-ı Veli</td><td>Bektaşilik; \"Makâlât\"</td></tr><tr><td>Yunus Emre</td><td>İlahileri ve sevgi dolu şiirleri</td></tr><tr><td>Alevilik</td><td>Hz. Ali sevgisi ve Ehl-i beyt muhabbeti; cem, semah, musahiplik</td></tr></table>"
+     "b": "Budizm",
+     "h": "<p>Budizm, <b>Siddhartha Gautama</b> (Buda, \"aydınlanmış\") tarafından Hindistan'da kurulmuştur. Acıdan kurtulmayı amaçlar.</p><table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Dört Yüce Gerçek</td><td>Hayatta acı vardır; acının sebebi arzudur; acı sona erdirilebilir; bunun yolu Sekiz Dilimli Yol'dur</td></tr><tr><td>Sekiz Dilimli Yol</td><td>Doğru görüş, doğru söz, doğru davranış gibi sekiz ilke</td></tr><tr><td>Nirvana</td><td>Arzulardan ve acıdan kurtularak ulaşılan huzur hâli</td></tr><tr><td>Kutsal metin</td><td>Tripitaka (Üç Sepet)</td></tr><tr><td>İbadet yeri</td><td>Tapınak (pagoda); din adamı: keşiş</td></tr></table>"
     }
    ],
    "ornekler": [
     {
-     "s": "Hanefi mezhebinin kurucusu kimdir ve bu mezhep hangi türdendir?",
+     "s": "Karma ve samsara inançları arasında nasıl bir ilişki vardır?",
      "adim": [
-      "İmam-ı Azam Ebû Hanife",
-      "İbadet ve uygulama → fıkhi mezhep"
+      "Karma: yapılanların sonucu",
+      "Samsara: yeniden doğuş",
+      "Hinduizme göre kişinin yeni hayatı karmasına göre belirlenir"
      ],
-     "cevap": "Ebû Hanife; fıkhi mezheptir."
+     "cevap": "Hinduizme göre yeniden doğuşun nasıl olacağını karma belirler."
     },
     {
-     "s": "Mevlana'nın ünlü eseri hangisidir?",
+     "s": "Budizmin kurucusunun asıl adı nedir, \"Buda\" ne demektir?",
      "adim": [
-      "Mevlana: Mevlevilik",
-      "Eseri: Mesnevi"
+      "Siddhartha Gautama",
+      "Buda: aydınlanmış"
      ],
-     "cevap": "Mesnevi"
+     "cevap": "Siddhartha Gautama; aydınlanmış."
     }
    ],
    "test": [
     {
-     "s": "Hangisi itikadi mezheptir?",
+     "s": "Hinduizmin kutsal metinlerine ne denir?",
      "o": [
-      "Hanefilik",
-      "Maturidilik",
-      "Şafiilik",
-      "Malikilik"
+      "Vedalar",
+      "Tripitaka",
+      "İncil",
+      "Tevrat"
+     ],
+     "d": 0,
+     "c": "Vedalar."
+    },
+    {
+     "s": "Budizmde arzulardan ve acıdan kurtularak ulaşılan huzur hâline ne denir?",
+     "o": [
+      "Karma",
+      "Nirvana",
+      "Kast",
+      "Şabat"
      ],
      "d": 1,
-     "c": "Maturidilik."
+     "c": "Nirvana."
     },
     {
-     "s": "\"Divan-ı Hikmet\" kimin eseridir?",
+     "s": "Toplumu doğuştan sınıflara ayıran düzen hangi dinle ilişkilidir?",
      "o": [
-      "Ahmed Yesevi",
-      "Mevlana",
-      "Yunus Emre",
-      "Hacı Bektaş-ı Veli"
+      "Hinduizm",
+      "Budizm",
+      "Hristiyanlık",
+      "Yahudilik"
      ],
      "d": 0,
-     "c": "Ahmed Yesevi."
+     "c": "Kast sistemi, Hinduizm."
     },
     {
-     "s": "Türkiye'de çoğunluğun fıkıhta bağlı olduğu mezhep hangisidir?",
+     "s": "Hinduizmde kutsal sayılan nehir hangisidir?",
      "o": [
-      "Hanefi",
-      "Maliki",
-      "Hanbeli",
-      "Caferi"
+      "Nil",
+      "Ganj",
+      "Fırat",
+      "Tuna"
      ],
-     "d": 0,
-     "c": "Hanefi."
+     "d": 1,
+     "c": "Ganj."
     },
     {
-     "s": "Tasavvuf İslam'ın manevi ve ahlaki boyutunu öne çıkarır.",
+     "s": "Hinduizmin belirli bir kurucusu yoktur.",
      "dy": true,
-     "c": "Tasavvuf."
+     "c": "Kurucusu belli değil."
     },
     {
-     "s": "Fıkhi mezhepler yalnızca inanç esaslarıyla ilgilenir.",
-     "dy": false,
-     "c": "İbadet ve uygulamayla ilgilenir."
-    },
-    {
-     "s": "Hacı Bektaş-ı Veli'nin eserinin adı nedir?",
+     "s": "Budizmin kutsal metninin adı nedir?",
      "d": [
-      "makâlât",
-      "makalat"
+      "tripitaka",
+      "üç sepet"
      ],
-     "c": "Makâlât."
+     "c": "Tripitaka."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Bir Hanefi ile bir Şafii aynı camide yan yana namaz kılabilir mi? Gerekçesini yazınız.",
+   "s": "Tabloyu tamamlayınız: Kilise – ? ; Sinagog – ? ; Pagoda – ?",
    "adim": [
-    "Temel ibadette (namaz) birlik var",
-    "Ayrıntılardaki farklar birliğe engel değil"
+    "Kilise: Hristiyanlık",
+    "Sinagog: Yahudilik",
+    "Pagoda: Budizm"
    ],
-   "cevap": "Evet; temel ibadetlerde birlik vardır, farklılıklar ayrıntılardadır ve zenginlik kabul edilir."
+   "cevap": "Hristiyanlık, Yahudilik, Budizm."
   },
   {
-   "s": "Yunus Emre'nin \"Yaratılanı severiz Yaratandan ötürü\" sözü tasavvufun hangi yönünü yansıtır?",
+   "s": "Farklı dinlere mensup insanlarla bir arada yaşarken nasıl davranmalıyız?",
    "adim": [
-    "Tasavvuf sevgi ve hoşgörüyü esas alır"
+    "İnançlara saygı",
+    "Kâfirûn suresi: inançta zorlama yoktur",
+    "Ortak değerler: dürüstlük, yardımlaşma"
    ],
-   "cevap": "Sevgi ve hoşgörü yönünü."
+   "cevap": "İnançlarına saygı göstererek, zorlamadan, ortak değerlerde birleşerek."
   }
  ],
  "test": [
   {
-   "s": "Eş'ariliğin kurucusu kimdir?",
+   "s": "Hz. Musa'nın getirdiği din hangisidir?",
    "o": [
-    "İmam Eş'ari",
-    "İmam Maturidi",
-    "Ebû Hanife",
-    "İmam Malik"
+    "Yahudilik",
+    "Hristiyanlık",
+    "Budizm",
+    "Hinduizm"
    ],
    "d": 0,
-   "c": "Eş'ari."
+   "c": "Yahudilik."
   },
   {
-   "s": "Tasavvufi yoldaki gruplara ne denir?",
+   "s": "Kitab-ı Mukaddes hangi dinin kutsal kitabıdır?",
    "o": [
-    "Tarikat",
-    "Mezhep",
-    "Medrese",
-    "Vakıf"
+    "Hristiyanlık",
+    "Hinduizm",
+    "Budizm",
+    "Şintoizm"
    ],
    "d": 0,
-   "c": "Tarikat."
+   "c": "Hristiyanlık."
   },
   {
-   "s": "Cem, semah ve musahiplik hangi yorumla ilişkilidir?",
+   "s": "Budizmin kurucusu kimdir?",
    "o": [
-    "Alevilik",
-    "Hanbelilik",
-    "Malikilik",
-    "Eş'arilik"
+    "Siddhartha Gautama",
+    "Konfüçyüs",
+    "Zerdüşt",
+    "Lao Tzu"
    ],
    "d": 0,
-   "c": "Alevilik."
+   "c": "Siddhartha Gautama."
   },
   {
-   "s": "Hangisi fıkhi mezhep değildir?",
+   "s": "Ruhun ölümden sonra başka bir bedende yeniden doğduğu inancına ne denir?",
    "o": [
-    "Hanefilik",
-    "Şafiilik",
-    "Maturidilik",
-    "Hanbelilik"
-   ],
-   "d": 2,
-   "c": "Maturidilik itikadi."
-  },
-  {
-   "s": "\"Mesnevi\" hangi tarikat geleneğiyle ilişkilidir?",
-   "o": [
-    "Mevlevilik",
-    "Bektaşilik",
-    "Yesevilik",
-    "Nakşibendilik"
+    "Samsara",
+    "Nirvana",
+    "Teslis",
+    "Şabat"
    ],
    "d": 0,
-   "c": "Mevlevilik."
+   "c": "Samsara."
   },
   {
-   "s": "Yorum farklılıkları hangi sonuca yol açmamalıdır?",
+   "s": "Hangisi Yahudilikte bir bayramdır?",
    "o": [
-    "Ayrılık ve düşmanlık",
-    "Zenginlik",
-    "Kolaylık",
-    "Hoşgörü"
+    "Pesah",
+    "Noel",
+    "Diwali",
+    "Paskalya"
    ],
    "d": 0,
-   "c": "Ayrılık."
+   "c": "Pesah."
   },
   {
-   "s": "Mezhepler dinin kendisi değil, dinin yorumlarıdır.",
+   "s": "Hristiyanlıkta din adamına ne denir?",
+   "o": [
+    "Papaz",
+    "Haham",
+    "Keşiş",
+    "Brahman"
+   ],
+   "d": 0,
+   "c": "Papaz (rahip)."
+  },
+  {
+   "s": "Diwali Hinduların ışık bayramıdır.",
    "dy": true,
-   "c": "Yorum."
+   "c": "Diwali."
   },
   {
-   "s": "Ahmed Yesevi'nin eseri Mesnevi'dir.",
+   "s": "Budizm acıdan kurtulmayı amaçlamaz.",
    "dy": false,
-   "c": "Divan-ı Hikmet."
+   "c": "Amaç acıdan kurtulmaktır."
   },
   {
-   "s": "İmam-ı Azam olarak bilinen fıkıh âliminin adı nedir?",
+   "s": "Hristiyanların ibadet yerine ne denir?",
    "d": [
-    "ebû hanife",
-    "ebu hanife",
-    "ebuhanife",
-    "imam-ı azam ebu hanife"
+    "kilise"
    ],
-   "c": "Ebû Hanife."
+   "c": "Kilise."
   },
   {
-   "s": "Türkiye'de çoğunluğun itikatta bağlı olduğu mezhep hangisidir?",
+   "s": "Kişinin yaptıklarının sonucunu göreceği Hindu inancına ne denir?",
    "d": [
-    "maturidilik",
-    "maturidi",
-    "mâtürîdîlik",
-    "maturidiyye"
+    "karma"
    ],
-   "c": "Maturidilik."
+   "c": "Karma."
   }
  ]
 }

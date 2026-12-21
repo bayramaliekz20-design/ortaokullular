@@ -1,20 +1,20 @@
 {
  "no": 1,
  "ad": "Melek ve Ahiret İnancı",
- "saat": 14,
+ "saat": 16,
  "ciktilar": [
-  "DKAB.7.1.1",
-  "DKAB.7.1.2",
-  "DKAB.7.1.3",
-  "DKAB.7.1.4"
+  "DKAB.7.1.1 Melekleri sınıflandırabilme",
+  "DKAB.7.1.2 Ahiret hayatının aşamalarını çözümleyebilme",
+  "DKAB.7.1.3 Melek ve ahiret inancının insan davranışına etkisi hakkında düşünebilme",
+  "DKAB.7.1.4 Nâs suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
    "ad": "Görünen ve görünmeyen varlıklar; melekler",
    "ciktilar": [
-    "DKAB.7.1.1 Görünen ve görünmeyen varlıkları ayırt eder",
-    "DKAB.7.1.2 Meleklerin özelliklerini ve görevlerini açıklar"
+    "DKAB.7.1.1 Melekleri sınıflandırabilme",
+    "DKAB.7.1.2 Ahiret hayatının aşamalarını çözümleyebilme"
    ],
    "anlatim": [
     {
@@ -103,8 +103,8 @@
    "no": 2,
    "ad": "Ahiret inancı",
    "ciktilar": [
-    "DKAB.7.1.3 Ahiret hayatının aşamalarını açıklar",
-    "DKAB.7.1.4 Ahiret inancının insan davranışlarına etkisini yorumlar"
+    "DKAB.7.1.3 Melek ve ahiret inancının insan davranışına etkisi hakkında düşünebilme",
+    "DKAB.7.1.4 Nâs suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
@@ -114,6 +114,10 @@
     {
      "b": "Ahiret inancı ve davranışlarımız",
      "h": "<p>Ahirete inanan kişi yaptıklarından hesap vereceğini bilir; bu yüzden <b>sorumluluk bilinci</b> gelişir, haksızlıktan kaçınır, iyilik yapmaya yönelir. Ahiret inancı, dünyada cezasız kalan haksızlıkların karşılık bulacağı güvencesini verir ve insana <b>umut</b> aşılar.</p><p class='not'>\"Kim zerre ağırlığınca bir hayır işlerse onu görür. Kim de zerre ağırlığınca bir kötülük işlerse onu görür.\" (Zilzâl suresi, 7-8)</p>"
+    },
+    {
+     "b": "Bir sure öğreniyorum: Nâs suresi",
+     "h": "<p><b>Nâs suresi</b> Kur'an-ı Kerim'in 114. suresidir; 6 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> De ki: İnsanların Rabbine, insanların hükümdarına, insanların ilahına sığınırım; sinsi vesvesecinin, insanların kalplerine kötü düşünceler fısıldayanın kötülüğünden. O vesveseci cinlerden de olabilir, insanlardan da.</p><p><b>Bize öğrettikleri:</b> Kötü düşüncelerden ve kötü telkinlerden Allah'a sığınmak; çevremizdeki kötü yönlendirmelere karşı dikkatli olmak.</p>"
     }
    ],
    "ornekler": [
@@ -189,6 +193,17 @@
       "diriliş"
      ],
      "c": "Ba's."
+    },
+    {
+     "s": "Nâs suresi Kur'an'ın kaçıncı suresidir?",
+     "o": [
+      "1",
+      "108",
+      "112",
+      "114"
+     ],
+     "d": 3,
+     "c": "Son sure, 114."
     }
    ]
   }

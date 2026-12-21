@@ -1,20 +1,19 @@
 {
  "no": 3,
- "ad": "Din ve Hayat",
- "saat": 7,
+ "ad": "Din ve Sosyal Hayat",
+ "saat": 12,
  "ciktilar": [
-  "DKAB.8.3.1",
-  "DKAB.8.3.2",
-  "DKAB.8.3.3",
-  "DKAB.8.3.4"
+  "DKAB.8.3.1 Dinin temel gayesi konusunu sentezleyebilme",
+  "DKAB.8.3.2 Dinin sosyal hayattaki işlevini yapılandırabilme",
+  "DKAB.8.3.3 Asr suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
    "ad": "Din, birey ve toplum; dinin korunmasını istediği temel değerler",
    "ciktilar": [
-    "DKAB.8.3.1 Dinin bireysel ve toplumsal etkilerini fark eder",
-    "DKAB.8.3.2 Dinin korunmasını emrettiği temel değerleri açıklar"
+    "DKAB.8.3.1 Dinin temel gayesi konusunu sentezleyebilme",
+    "DKAB.8.3.2 Dinin sosyal hayattaki işlevini yapılandırabilme"
    ],
    "anlatim": [
     {
@@ -107,8 +106,7 @@
    "no": 2,
    "ad": "Hz. Yusuf (a.s.) ve Asr suresi",
    "ciktilar": [
-    "DKAB.8.3.3 Hz. Yusuf'un hayatını ana hatlarıyla tanır",
-    "DKAB.8.3.4 Asr suresini okur, anlamını yorumlar"
+    "DKAB.8.3.3 Asr suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {

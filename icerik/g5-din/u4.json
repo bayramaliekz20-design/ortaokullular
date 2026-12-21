@@ -1,306 +1,311 @@
 {
  "no": 4,
- "ad": "Hz. Muhammed ve Aile Hayatı",
- "saat": 15,
+ "ad": "Peygamber Kıssaları",
+ "saat": 12,
  "ciktilar": [
-  "DKAB.5.4.1",
-  "DKAB.5.4.2",
-  "DKAB.5.4.3",
-  "DKAB.5.4.4"
+  "DKAB.5.4.1 Peygamberlik hakkında akıl yürütebilme",
+  "DKAB.5.4.2 Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "DKAB.5.4.3 Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Hz. Muhammed'in çocukluğu ve gençliği",
+   "ad": "Allah'ın elçileri: peygamberler",
    "ciktilar": [
-    "DKAB.5.4.1 Hz. Muhammed'in çocukluk ve gençlik yıllarını özetler",
-    "DKAB.5.4.2 Hz. Muhammed'in güvenilir kişiliğini örneklerle açıklar"
+    "DKAB.5.4.1 Peygamberlik hakkında akıl yürütebilme",
+    "DKAB.5.4.2 Peygamber kıssalarında verilen öğütleri sentezleyebilme"
    ],
    "anlatim": [
     {
-     "b": "Çocukluk yılları",
-     "h": "<table class='t'><tr><th>Olay</th><th>Bilgi</th></tr><tr><td>Doğum</td><td>571 yılında Mekke'de doğdu.</td></tr><tr><td>Babası</td><td>Abdullah; Peygamberimiz doğmadan vefat etti.</td></tr><tr><td>Annesi</td><td>Âmine; Peygamberimiz 6 yaşındayken vefat etti.</td></tr><tr><td>Süt annesi</td><td>Halime; çölde, Benî Sa'd yurdunda büyüdü.</td></tr><tr><td>Dedesi</td><td>Abdülmuttalip; 8 yaşına kadar ona baktı.</td></tr><tr><td>Amcası</td><td>Ebû Tâlib; dedesinin vefatından sonra yanında büyüdü.</td></tr></table>"
+     "b": "Peygamber kimdir?",
+     "h": "<p><b>Peygamber</b>, Allah'ın mesajını insanlara ileten seçilmiş kişidir. Peygamberler bu mesajı insanlara iletir (<b>tebliğ</b>) ve yaşayışlarıyla örnek olur.</p><table class='t'><tr><th>Özellik</th><th>Anlamı</th></tr><tr><td>Sıdk</td><td>Doğru sözlü olmak</td></tr><tr><td>Emanet</td><td>Güvenilir olmak</td></tr><tr><td>Fetanet</td><td>Akıllı ve zeki olmak</td></tr><tr><td>İsmet</td><td>Günahtan korunmuş olmak</td></tr><tr><td>Tebliğ</td><td>Allah'ın mesajını eksiksiz iletmek</td></tr></table>"
     },
     {
-     "b": "Gençlik yılları ve el-Emîn",
-     "h": "<p>Gençliğinde çobanlık ve ticaret yaptı. Dürüstlüğü sebebiyle halk ona <b>\"el-Emîn\"</b> (güvenilir kişi) dedi. Haksızlığa uğrayanları korumak için kurulan <b>Hilfu'l-Fudûl</b> (Erdemliler Topluluğu) cemiyetinde yer aldı.</p><p>Kâbe onarımında <b>Hacerü'l-Esved</b>'in yerine konması konusundaki anlaşmazlığı, taşı bir örtünün ortasına koyup kabile temsilcilerine taşıtarak barışla çözdü.</p>"
+     "b": "Kur'an'da adı geçen peygamberler",
+     "h": "<p>Kur'an'da 25 peygamberin adı geçer; ilki <b>Hz. Âdem</b>, sonuncusu <b>Hz. Muhammed</b>'dir (sav). Zorluklar karşısında büyük sabır gösteren beş peygambere <b>ülülazm</b> denir: Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed.</p><p>Peygamberler insanları Allah'a kulluğa ve güzel ahlaka çağırmıştır; bu çağrıya <b>davet</b> denir.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Peygamberimize \"el-Emîn\" denmesinin sebebi nedir?",
+     "s": "Bir peygamberin hem sıdk hem emanet özelliği taşıması insanlara güven vermesini nasıl sağlar?",
      "adim": [
-      "el-Emîn = güvenilir",
-      "Doğruluğu ve dürüstlüğü herkesçe bilinirdi"
+      "Sıdk: söyledikleri doğrudur",
+      "Emanet: güvenilir, sözünde durur"
      ],
-     "cevap": "Dürüst ve güvenilir olduğu için."
+     "cevap": "Doğru sözlü ve güvenilir olduğu için insanlar ona inanır ve güvenir."
     },
     {
-     "s": "Hacerü'l-Esved olayında Hz. Muhammed'in davranışı hangi özelliğini gösterir?",
+     "s": "Ülülazm peygamberleri sayınız.",
      "adim": [
-      "Anlaşmazlığı herkesi memnun edecek şekilde çözdü",
-      "Adalet ve barışçı kişilik"
+      "Hz. Nuh, Hz. İbrahim",
+      "Hz. Musa, Hz. İsa, Hz. Muhammed"
      ],
-     "cevap": "Adaletli, barışçı ve problem çözen kişiliğini."
+     "cevap": "Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa, Hz. Muhammed."
     }
    ],
    "test": [
     {
-     "s": "Hz. Muhammed hangi yıl doğmuştur?",
+     "s": "Allah'ın mesajını insanlara iletmeye ne denir?",
      "o": [
-      "571",
-      "610",
-      "622",
-      "632"
+      "Tebliğ",
+      "İsmet",
+      "Fetanet",
+      "Hicret"
      ],
      "d": 0,
-     "c": "571."
+     "c": "Tebliğ."
     },
     {
-     "s": "Peygamberimizin süt annesi kimdir?",
+     "s": "Peygamberlerin günahtan korunmuş olmasına ne denir?",
      "o": [
-      "Âmine",
-      "Halime",
-      "Hatice",
-      "Fatıma"
+      "Sıdk",
+      "Emanet",
+      "İsmet",
+      "Fetanet"
+     ],
+     "d": 2,
+     "c": "İsmet."
+    },
+    {
+     "s": "Kur'an'da adı geçen ilk peygamber kimdir?",
+     "o": [
+      "Hz. Nuh",
+      "Hz. Âdem",
+      "Hz. İbrahim",
+      "Hz. Musa"
      ],
      "d": 1,
-     "c": "Halime."
+     "c": "Hz. Âdem."
     },
     {
-     "s": "Dedesinin vefatından sonra Peygamberimizi kim yanına aldı?",
+     "s": "Hangisi ülülazm peygamberlerden biri değildir?",
      "o": [
-      "Ebû Tâlib",
-      "Abdullah",
-      "Ebû Leheb",
-      "Hz. Ebû Bekir"
+      "Hz. Nuh",
+      "Hz. Musa",
+      "Hz. Yunus",
+      "Hz. İsa"
      ],
-     "d": 0,
-     "c": "Amcası."
+     "d": 2,
+     "c": "Hz. Yunus."
     },
     {
-     "s": "Hz. Muhammed gençliğinde ticaretle uğraşmıştır.",
+     "s": "Kur'an'da adı geçen peygamber sayısı 25'tir.",
      "dy": true,
-     "c": "Ticaret."
+     "c": "25."
     },
     {
-     "s": "Peygamberimizin annesi o 20 yaşındayken vefat etmiştir.",
-     "dy": false,
-     "c": "6 yaşındayken."
-    },
-    {
-     "s": "\"Güvenilir kişi\" anlamına gelen ve Peygamberimize verilen lakap nedir?",
+     "s": "Peygamberlerin akıllı ve zeki olması hangi kavramla ifade edilir?",
      "d": [
-      "el-emin",
-      "emin",
-      "el-emîn",
-      "muhammedülemin"
+      "fetanet",
+      "fetânet"
      ],
-     "c": "el-Emîn."
+     "c": "Fetanet."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Hz. Muhammed'in aile hayatı",
+   "ad": "Kur'an'dan öğütler: peygamber kıssaları ve Kureyş suresi",
    "ciktilar": [
-    "DKAB.5.4.3 Hz. Muhammed'in eşleri ve çocuklarıyla ilişkilerini örneklerle açıklar",
-    "DKAB.5.4.4 Aile içinde sevgi, saygı ve yardımlaşmanın önemini fark eder"
+    "DKAB.5.4.3 Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
-     "b": "Aile hayatı",
-     "h": "<p>Peygamberimiz 25 yaşında <b>Hz. Hatice</b> ile evlendi. Çocukları: <b>Kasım, Zeynep, Rukiye, Ümmü Gülsüm, Fatıma, Abdullah ve İbrahim</b>. Erkek çocukları küçük yaşta vefat etti.</p><p>Evde ev işlerine yardım eder, söküğünü diker, ayakkabısını tamir ederdi. Kızı Fatıma geldiğinde ayağa kalkar, onu sevgiyle karşılardı.</p>"
+     "b": "Kıssalardan dersler",
+     "h": "<p>Kur'an'daki peygamber hikâyelerine <b>kıssa</b> denir. Kıssalar tarih anlatmak için değil, <b>ibret ve öğüt</b> vermek için anlatılır.</p><table class='t'><tr><th>Peygamber</th><th>Kıssadan bir olay</th><th>Öğüt</th></tr><tr><td>Hz. Nuh</td><td>Tufandan önce gemi yapması</td><td>Sabır ve kararlılık</td></tr><tr><td>Hz. İbrahim</td><td>Putlara tapılmasına karşı çıkması</td><td>Tek Allah'a inanmak, cesaret</td></tr><tr><td>Hz. Yunus</td><td>Balığın karnında Allah'a dua etmesi</td><td>Hatayı kabul edip tövbe etmek, ümit</td></tr><tr><td>Hz. Musa</td><td>Firavunun zulmüne karşı durması</td><td>Haksızlığa karşı cesaret</td></tr><tr><td>Hz. Yusuf</td><td>Kardeşlerini affetmesi</td><td>Affedicilik, iffet</td></tr></table>"
     },
     {
-     "b": "Aile içi ilişkiler",
-     "h": "<table class='t'><tr><th>Değer</th><th>Peygamberimizden örnek</th></tr><tr><td>Sevgi</td><td>Torunları Hz. Hasan ve Hz. Hüseyin'i sevip öperdi.</td></tr><tr><td>Saygı</td><td>Eşlerine ve çocuklarına nazik davranırdı.</td></tr><tr><td>Yardımlaşma</td><td>Ev işlerinde aile bireylerine yardım ederdi.</td></tr><tr><td>İstişare</td><td>Önemli konularda eşlerine danışırdı.</td></tr></table><p class='not'>Hadis: \"Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır.\"</p>"
+     "b": "Bir sure öğreniyorum: Kureyş suresi",
+     "h": "<p><b>Kureyş suresi</b> Kur'an-ı Kerim'in 106. suresidir; 4 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Kureyş kabilesine kış ve yaz yolculuklarını kolaylaştıran, onları açlıktan doyuran ve korkudan emin kılan bu evin (Kâbe'nin) Rabbine kulluk etsinler.</p><p><b>Bize öğrettikleri:</b> Nimetlerin Allah'tan geldiğini bilmek; güven ve bolluk içinde yaşamanın şükrünü kulluk ederek göstermek.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "\"Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır.\" hadisinden nasıl bir sonuç çıkarılabilir?",
+     "s": "Bir arkadaşı Selin'e haksızlık etmiş, sonra özür dilemiştir. Selin'in davranışına hangi peygamber kıssası örnek olabilir?",
      "adim": [
-      "İyilik önce aileden başlar",
-      "Aile içi davranışlar insanın değerini gösterir"
+      "Hz. Yusuf kardeşlerinin kötülüğüne rağmen onları affetti"
      ],
-     "cevap": "İyi insan olmanın aile bireylerine iyi davranmakla başladığı sonucu."
+     "cevap": "Hz. Yusuf kıssası: affedicilik."
     },
     {
-     "s": "Evde bulaşık yıkamaya yardım eden bir öğrenci, Peygamberimizin hangi örnek davranışını uygulamıştır?",
+     "s": "Kureyş suresinde sayılan iki nimeti yazınız.",
      "adim": [
-      "Peygamberimiz ev işlerine yardım ederdi"
+      "Açlıktan doyurulmak",
+      "Korkudan emin kılınmak (güven)"
      ],
-     "cevap": "Aile içinde yardımlaşma."
+     "cevap": "Doyurulmak ve güven içinde olmak."
     }
    ],
    "test": [
     {
-     "s": "Peygamberimizin ilk eşi kimdir?",
+     "s": "Kur'an'daki peygamber hikâyelerinin asıl amacı nedir?",
      "o": [
-      "Hz. Hatice",
-      "Hz. Fatıma",
-      "Hz. Âmine",
-      "Hz. Halime"
+      "Eğlendirmek",
+      "İbret ve öğüt vermek",
+      "Tarih sınavına hazırlamak",
+      "Masal anlatmak"
+     ],
+     "d": 1,
+     "c": "İbret ve öğüt."
+    },
+    {
+     "s": "Balığın karnında dua eden peygamber kimdir?",
+     "o": [
+      "Hz. Nuh",
+      "Hz. Yunus",
+      "Hz. Musa",
+      "Hz. İbrahim"
+     ],
+     "d": 1,
+     "c": "Hz. Yunus."
+    },
+    {
+     "s": "Tufandan önce gemi yapan peygamber kimdir?",
+     "o": [
+      "Hz. Nuh",
+      "Hz. Yusuf",
+      "Hz. İsa",
+      "Hz. Âdem"
      ],
      "d": 0,
-     "c": "Hz. Hatice."
+     "c": "Hz. Nuh."
     },
     {
-     "s": "Hangisi Peygamberimizin kızlarından biri değildir?",
+     "s": "Kureyş suresi kaç ayettir?",
      "o": [
-      "Zeynep",
-      "Fatıma",
-      "Rukiye",
-      "Halime"
+      "3",
+      "4",
+      "5",
+      "6"
      ],
-     "d": 3,
-     "c": "Halime süt annesidir."
+     "d": 1,
+     "c": "4."
     },
     {
-     "s": "Peygamberimizin torunları kimlerdir?",
-     "o": [
-      "Hasan ve Hüseyin",
-      "Kasım ve İbrahim",
-      "Ali ve Ömer",
-      "Ebû Bekir ve Osman"
-     ],
-     "d": 0,
-     "c": "Hasan ve Hüseyin."
-    },
-    {
-     "s": "Peygamberimiz ev işlerine yardım ederdi.",
+     "s": "Hz. İbrahim putlara tapılmasına karşı çıkmıştır.",
      "dy": true,
-     "c": "Yardımlaşma."
+     "c": "Tevhid."
     },
     {
-     "s": "Peygamberimiz önemli kararlarda kimseye danışmazdı.",
-     "dy": false,
-     "c": "İstişare ederdi."
-    },
-    {
-     "s": "Peygamberimizin Hz. Ali ile evlenen ve Hasan ile Hüseyin'in annesi olan kızı kimdir?",
+     "s": "Kureyş suresinde sözü edilen \"ev\" hangisidir?",
      "d": [
-      "fatıma",
-      "fatima",
-      "hz. fatıma",
-      "hz fatıma"
+      "kabe",
+      "kâbe"
      ],
-     "c": "Fatıma."
+     "c": "Kâbe."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Peygamberimizin çocukluğunda annesini, babasını ve dedesini kaybetmesi; onun yetimlere karşı tutumunu nasıl etkilemiş olabilir?",
+   "s": "Hz. Musa ve Hz. İbrahim kıssalarında ortak olan değer nedir?",
    "adim": [
-    "Yetim büyüdü, yalnızlığı yaşadı",
-    "Bu yüzden yetimlere özel ilgi gösterdi, onları korumayı tavsiye etti"
+    "İkisi de haksızlığa ve yanlış inanca karşı durdu"
    ],
-   "cevap": "Yetimlere karşı çok merhametli olmasında etkili olmuştur."
+   "cevap": "Doğru bildiğini cesaretle savunmak."
   },
   {
-   "s": "Danışarak karar vermeye ne denir? Peygamberimiz ailesinde bunu uygular mıydı?",
+   "s": "Peygamberlerin beş özelliğinden hangisi \"Söylediği her şey doğrudur.\" cümlesiyle anlatılır?",
    "adim": [
-    "Danışma = istişare",
-    "Eşlerine danışırdı"
+    "Doğru sözlülük"
    ],
-   "cevap": "İstişare; evet, eşlerine danışırdı."
+   "cevap": "Sıdk."
   }
  ],
  "test": [
   {
-   "s": "Peygamberimiz kaç yaşında Hz. Hatice ile evlendi?",
+   "s": "Hangisi peygamberlerin özelliklerinden değildir?",
    "o": [
-    "20",
-    "25",
-    "40",
-    "53"
-   ],
-   "d": 1,
-   "c": "25."
-  },
-  {
-   "s": "Peygamberimizin babasının adı nedir?",
-   "o": [
-    "Abdullah",
-    "Abdülmuttalip",
-    "Ebû Tâlib",
-    "Hamza"
-   ],
-   "d": 0,
-   "c": "Abdullah."
-  },
-  {
-   "s": "Haksızlığa uğrayanları korumak için kurulan topluluk hangisidir?",
-   "o": [
-    "Hilfu'l-Fudûl",
-    "Dâru'n-Nedve",
-    "Suffa",
-    "Ensar"
-   ],
-   "d": 0,
-   "c": "Erdemliler topluluğu."
-  },
-  {
-   "s": "Peygamberimizin aile hayatında öne çıkan değer hangisi değildir?",
-   "o": [
-    "Sevgi",
-    "Saygı",
+    "Sıdk",
+    "Emanet",
     "Kibir",
-    "Yardımlaşma"
+    "Tebliğ"
    ],
    "d": 2,
    "c": "Kibir."
   },
   {
-   "s": "Peygamberimiz hangi şehirde doğmuştur?",
+   "s": "Kardeşlerini affeden peygamber kimdir?",
    "o": [
-    "Medine",
-    "Mekke",
-    "Taif",
-    "Kudüs"
+    "Hz. Yusuf",
+    "Hz. Nuh",
+    "Hz. Yunus",
+    "Hz. Musa"
+   ],
+   "d": 0,
+   "c": "Hz. Yusuf."
+  },
+  {
+   "s": "Firavunun zulmüne karşı duran peygamber kimdir?",
+   "o": [
+    "Hz. Musa",
+    "Hz. Âdem",
+    "Hz. Yunus",
+    "Hz. Nuh"
+   ],
+   "d": 0,
+   "c": "Hz. Musa."
+  },
+  {
+   "s": "Son peygamber kimdir?",
+   "o": [
+    "Hz. İsa",
+    "Hz. Muhammed",
+    "Hz. Musa",
+    "Hz. İbrahim"
    ],
    "d": 1,
+   "c": "Hz. Muhammed (sav)."
+  },
+  {
+   "s": "Hz. Yunus kıssasından çıkarılabilecek ders hangisidir?",
+   "o": [
+    "Ümitsizliğe düşmemek",
+    "Hatayı gizlemek",
+    "Öfkelenmek",
+    "Kimseye güvenmemek"
+   ],
+   "d": 0,
+   "c": "Tövbe ve ümit."
+  },
+  {
+   "s": "Kureyş suresi hangi şehirde inmiştir?",
+   "o": [
+    "Mekke",
+    "Medine",
+    "Kudüs",
+    "Taif"
+   ],
+   "d": 0,
    "c": "Mekke."
   },
   {
-   "s": "Kızı Fatıma geldiğinde Peygamberimiz ne yapardı?",
-   "o": [
-    "Ayağa kalkıp sevgiyle karşılardı",
-    "İlgilenmezdi",
-    "Kızardı",
-    "Odadan çıkardı"
-   ],
-   "d": 0,
-   "c": "Sevgi."
-  },
-  {
-   "s": "Peygamberimiz Kâbe onarımındaki anlaşmazlığı barışla çözmüştür.",
+   "s": "Peygamberler yalnızca sözle değil yaşayışlarıyla da örnek olmuştur.",
    "dy": true,
-   "c": "Hacerü'l-Esved."
+   "c": "Örneklik."
   },
   {
-   "s": "Peygamberimiz gençliğinde hiç çalışmamıştır.",
+   "s": "Kıssalar yalnızca geçmişi anlatır, bugüne ders vermez.",
    "dy": false,
-   "c": "Çobanlık ve ticaret yaptı."
+   "c": "İbret ve öğüt verir."
   },
   {
-   "s": "Peygamberimizin annesinin adı nedir?",
+   "s": "Zorluklar karşısında büyük sabır gösteren beş peygambere ne denir?",
    "d": [
-    "âmine",
-    "amine",
-    "hz. amine"
+    "ülülazm",
+    "ululazm",
+    "ülü'l-azm"
    ],
-   "c": "Âmine."
+   "c": "Ülülazm."
   },
   {
-   "s": "Danışarak karar vermeye ne denir?",
+   "s": "İnsanları Allah'a kulluğa ve güzel ahlaka çağırmaya ne denir?",
    "d": [
-    "istişare"
+    "davet",
+    "dâvet"
    ],
-   "c": "İstişare."
+   "c": "Davet."
   }
  ]
 }

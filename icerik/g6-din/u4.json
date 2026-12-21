@@ -1,307 +1,313 @@
 {
  "no": 4,
- "ad": "Hz. Muhammed'in Hayatı",
- "saat": 15,
+ "ad": "Peygamberliğinden Önce Hz. Muhammed",
+ "saat": 14,
  "ciktilar": [
-  "DKAB.6.4.1",
-  "DKAB.6.4.2",
-  "DKAB.6.4.3",
-  "DKAB.6.4.4"
+  "DKAB.6.4.1 Hz. Muhammed'in (sav) doğduğu çevreyi tarihsel bağlamda değerlendirebilme",
+  "DKAB.6.4.2 Hz. Muhammed'in (sav) çocukluk yılları hakkında verilen bilgileri yorumlayabilme",
+  "DKAB.6.4.3 Hz. Muhammed'in (sav) gençlik yılları hakkında verilen bilgileri yapılandırabilme",
+  "DKAB.6.4.4 Fil suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Peygamberlik ve Mekke dönemi",
+   "ad": "Hz. Muhammed'in (sav) doğduğu çevre ve Fil suresi",
    "ciktilar": [
-    "DKAB.6.4.1 Hz. Muhammed'e peygamberliğin gelişini açıklar",
-    "DKAB.6.4.2 Mekke döneminde yaşanan olayları özetler"
+    "DKAB.6.4.1 Hz. Muhammed'in (sav) doğduğu çevreyi tarihsel bağlamda değerlendirebilme"
    ],
    "anlatim": [
     {
-     "b": "Peygamberlik",
-     "h": "<p>Hz. Muhammed <b>40 yaşında</b> (610), Hira mağarasında tefekkür ederken Cebrail'in getirdiği ilk vahyi aldı. İlk ayetler <b>Alak suresinin ilk beş ayeti</b>dir; ilk emir <b>\"Oku!\"</b>dur.</p><table class='t'><tr><th>İlk Müslümanlar</th><th></th></tr><tr><td>Hz. Hatice</td><td>İlk iman eden kadın</td></tr><tr><td>Hz. Ebû Bekir</td><td>İlk iman eden yetişkin erkek</td></tr><tr><td>Hz. Ali</td><td>İlk iman eden çocuk</td></tr><tr><td>Zeyd b. Hârise</td><td>İlk iman eden azatlı köle</td></tr></table>"
+     "b": "Cahiliye Dönemi",
+     "h": "<p>Hz. Muhammed'in (sav) doğduğu dönemde Arap Yarımadası'nda yaşanan inanç ve ahlak bozulmasına <b>Cahiliye Dönemi</b> denir.</p><table class='t'><tr><th>Alan</th><th>Durum</th></tr><tr><td>İnanç</td><td>Kâbe'nin çevresine putlar konmuştu; çoğu kişi putlara tapıyordu</td></tr><tr><td>Toplum</td><td>Kabileler arasında kan davaları ve savaşlar vardı</td></tr><tr><td>Kadın ve çocuk</td><td>Kız çocuklarına ve kadınlara değer verilmiyordu</td></tr><tr><td>Ekonomi</td><td>Ticaret önemliydi; panayırlarda alışveriş ve şiir yarışmaları yapılırdı</td></tr></table>"
     },
     {
-     "b": "Mekke dönemi",
-     "h": "<p>İlk üç yıl davet gizli yapıldı; sonra açık davete geçildi. Müşrikler Müslümanlara baskı yaptı. Bazı Müslümanlar <b>Habeşistan</b>'a hicret etti. <b>Boykot</b> yılları ve ardından Hz. Hatice ile Ebû Tâlib'in vefat ettiği <b>Hüzün Yılı</b> yaşandı. Peygamberimiz Taif'e gitti, burada taşlandı ama beddua etmedi. <b>İsra ve Miraç</b> olayı yaşandı; beş vakit namaz farz kılındı.</p>"
+     "b": "Kâbe ve Fil olayı",
+     "h": "<p><b>Kâbe</b>, Hz. İbrahim ve oğlu Hz. İsmail tarafından tek Allah'a ibadet için inşa edilmiştir. Peygamberimizin doğduğu yıl (571) Ebrehe adlı komutan Kâbe'yi yıkmak için fillerle Mekke'ye gelmiş, ancak Allah onları ebabil kuşlarıyla durdurmuştur. Bu yüzden o yıla <b>Fil Yılı</b> denir.</p><p><b>Fil suresi</b> Kur'an-ı Kerim'in 105. suresidir; 5 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Rabbin fil sahiplerine ne yaptı, görmedin mi? Onların tuzaklarını boşa çıkarmadı mı? Üzerlerine sürü sürü kuşlar gönderdi; kuşlar onlara pişmiş çamurdan taşlar attı ve onları yenmiş ekin yaprağı gibi yaptı.</p><p><b>Bize öğrettikleri:</b> Allah'ın Kâbe'yi koruduğunu; güce ve kibre güvenen zalimlerin sonunun iyi olmadığını.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "İlk vahiy nerede ve hangi sureden gelmiştir?",
+     "s": "Peygamberimizin doğduğu yıla neden \"Fil Yılı\" denmiştir?",
      "adim": [
-      "Hira mağarası",
-      "Alak suresinin ilk beş ayeti"
+      "Ebrehe fillerle Kâbe'yi yıkmaya geldi",
+      "Allah ebabil kuşlarıyla onları durdurdu",
+      "Aynı yıl Peygamberimiz doğdu"
      ],
-     "cevap": "Hira mağarasında, Alak suresinin ilk beş ayeti."
+     "cevap": "Ebrehe'nin fil ordusunun Kâbe'ye saldırdığı yıl olduğu için."
     },
     {
-     "s": "Hz. Hatice ve Ebû Tâlib'in vefat ettiği yıla neden \"Hüzün Yılı\" denmiştir?",
+     "s": "Cahiliye Dönemi'nin iki özelliğini yazınız.",
      "adim": [
-      "Peygamberimiz en büyük iki destekçisini kaybetti",
-      "Bu yüzden çok üzüldü"
+      "Putperestlik",
+      "Kabile kavgaları, kız çocuklarına değer verilmemesi"
      ],
-     "cevap": "Peygamberimiz en büyük destekçilerini kaybettiği için."
+     "cevap": "Putlara tapılması ve kabile kavgaları."
     }
    ],
    "test": [
     {
-     "s": "Hz. Muhammed'e ilk vahiy kaç yaşında geldi?",
+     "s": "Kâbe'yi kim inşa etmiştir?",
      "o": [
-      "25",
-      "40",
-      "53",
-      "63"
+      "Hz. Nuh ve Hz. Sam",
+      "Hz. İbrahim ve Hz. İsmail",
+      "Hz. Musa ve Hz. Harun",
+      "Ebrehe"
      ],
      "d": 1,
-     "c": "40."
+     "c": "Hz. İbrahim ve Hz. İsmail."
     },
     {
-     "s": "İlk iman eden çocuk kimdir?",
+     "s": "Kâbe'yi yıkmak için fillerle gelen komutan kimdir?",
      "o": [
-      "Hz. Ali",
-      "Hz. Ömer",
-      "Hz. Osman",
-      "Zeyd"
+      "Ebrehe",
+      "Ebu Cehil",
+      "Ebu Talip",
+      "Abdulmuttalib"
      ],
      "d": 0,
-     "c": "Hz. Ali."
+     "c": "Ebrehe."
     },
     {
-     "s": "İlk inen ayetlerde verilen ilk emir hangisidir?",
+     "s": "Fil suresi kaç ayettir?",
      "o": [
-      "Oku",
-      "Yaz",
-      "Git",
-      "Bekle"
+      "3",
+      "4",
+      "5",
+      "6"
      ],
-     "d": 0,
-     "c": "Oku."
+     "d": 2,
+     "c": "5."
     },
     {
-     "s": "Beş vakit namaz Miraç'ta farz kılınmıştır.",
+     "s": "Hangisi Cahiliye Dönemi'nin özelliklerinden biri değildir?",
+     "o": [
+      "Putperestlik",
+      "Kabile kavgaları",
+      "Kadınlara değer verilmesi",
+      "Kan davaları"
+     ],
+     "d": 2,
+     "c": "Kadınlara değer verilmiyordu."
+    },
+    {
+     "s": "Peygamberimiz 571 yılında doğmuştur.",
      "dy": true,
-     "c": "Miraç."
+     "c": "Fil Yılı."
     },
     {
-     "s": "Peygamberimiz Taif'te kendisini taşlayanlara beddua etmiştir.",
-     "dy": false,
-     "c": "Beddua etmedi."
-    },
-    {
-     "s": "Müslümanların ilk hicret ettiği ülke hangisidir?",
+     "s": "Peygamberimizin doğduğu yıla ne ad verilir?",
      "d": [
-      "habeşistan",
-      "habesistan",
-      "etiyopya"
+      "fil yılı",
+      "fil yili"
      ],
-     "c": "Habeşistan."
+     "c": "Fil Yılı."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Medine dönemi",
+   "ad": "Hz. Muhammed'in çocukluğu ve gençliği",
    "ciktilar": [
-    "DKAB.6.4.3 Hicretin ve Medine döneminin önemini açıklar",
-    "DKAB.6.4.4 Peygamberimizin vefatını ve Veda Hutbesi'ni özetler"
+    "DKAB.6.4.2 Hz. Muhammed'in (sav) çocukluk yılları hakkında verilen bilgileri yorumlayabilme",
+    "DKAB.6.4.3 Hz. Muhammed'in (sav) gençlik yılları hakkında verilen bilgileri yapılandırabilme"
    ],
    "anlatim": [
     {
-     "b": "Hicret ve Medine",
-     "h": "<p><b>622</b>'de Mekke'den Medine'ye yapılan göçe <b>hicret</b> denir; hicri takvim bu olayla başlar. Medine'de <b>Mescid-i Nebevi</b> yapıldı. Mekkeli göçmenlere <b>muhacir</b>, onlara kucak açan Medinelilere <b>ensar</b> denir; aralarında <b>kardeşlik</b> kuruldu. Eğitim için <b>Suffa</b> kuruldu.</p>"
+     "b": "Çocukluk yılları",
+     "h": "<table class='t'><tr><th>Olay</th><th>Bilgi</th></tr><tr><td>Doğum</td><td>571 yılında Mekke'de doğdu.</td></tr><tr><td>Babası</td><td>Abdullah; Peygamberimiz doğmadan vefat etti.</td></tr><tr><td>Annesi</td><td>Âmine; Peygamberimiz 6 yaşındayken vefat etti.</td></tr><tr><td>Süt annesi</td><td>Halime; çölde, Benî Sa'd yurdunda büyüdü.</td></tr><tr><td>Dedesi</td><td>Abdülmuttalip; 8 yaşına kadar ona baktı.</td></tr><tr><td>Amcası</td><td>Ebû Tâlib; dedesinin vefatından sonra yanında büyüdü.</td></tr></table>"
     },
     {
-     "b": "Önemli olaylar",
-     "h": "<table class='t'><tr><th>Yıl</th><th>Olay</th></tr><tr><td>624</td><td>Bedir Savaşı</td></tr><tr><td>625</td><td>Uhud Savaşı</td></tr><tr><td>627</td><td>Hendek Savaşı</td></tr><tr><td>628</td><td>Hudeybiye Antlaşması</td></tr><tr><td>630</td><td>Mekke'nin fethi</td></tr><tr><td>632</td><td>Veda Haccı, Veda Hutbesi ve Peygamberimizin vefatı</td></tr></table><p>Veda Hutbesi'nde can, mal ve namus dokunulmazlığı, kadın haklarına saygı, insanların eşitliği vurgulandı.</p>"
+     "b": "Gençlik yılları ve el-Emîn",
+     "h": "<p>Gençliğinde çobanlık ve ticaret yaptı. Dürüstlüğü sebebiyle halk ona <b>\"el-Emîn\"</b> (güvenilir kişi) dedi. Haksızlığa uğrayanları korumak için kurulan <b>Hilfu'l-Fudûl</b> (Erdemliler Topluluğu) cemiyetinde yer aldı.</p><p>Kâbe onarımında <b>Hacerü'l-Esved</b>'in yerine konması konusundaki anlaşmazlığı, taşı bir örtünün ortasına koyup kabile temsilcilerine taşıtarak barışla çözdü.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Hicri takvim hangi olayı başlangıç kabul eder?",
+     "s": "Peygamberimize \"el-Emîn\" denmesinin sebebi nedir?",
      "adim": [
-      "Mekke'den Medine'ye göç",
-      "622 yılı"
+      "el-Emîn = güvenilir",
+      "Doğruluğu ve dürüstlüğü herkesçe bilinirdi"
      ],
-     "cevap": "Hicreti (622)."
+     "cevap": "Dürüst ve güvenilir olduğu için."
     },
     {
-     "s": "Ensar ve muhacir arasında kurulan kardeşlik neyi gösterir?",
+     "s": "Hacerü'l-Esved olayında Hz. Muhammed'in davranışı hangi özelliğini gösterir?",
      "adim": [
-      "Medineliler malını paylaştı",
-      "Yardımlaşma ve dayanışma"
+      "Anlaşmazlığı herkesi memnun edecek şekilde çözdü",
+      "Adalet ve barışçı kişilik"
      ],
-     "cevap": "Yardımlaşma ve dayanışmayı."
+     "cevap": "Adaletli, barışçı ve problem çözen kişiliğini."
     }
    ],
    "test": [
     {
-     "s": "Mekke'den Medine'ye göç eden Müslümanlara ne denir?",
+     "s": "Hz. Muhammed hangi yıl doğmuştur?",
      "o": [
-      "Ensar",
-      "Muhacir",
-      "Ashab-ı Suffa",
-      "Müşrik"
-     ],
-     "d": 1,
-     "c": "Muhacir."
-    },
-    {
-     "s": "Mekke hangi yıl fethedildi?",
-     "o": [
+      "571",
+      "610",
       "622",
-      "624",
-      "630",
       "632"
      ],
-     "d": 2,
-     "c": "630."
+     "d": 0,
+     "c": "571."
     },
     {
-     "s": "Veda Hutbesi hangi olay sırasında okundu?",
+     "s": "Peygamberimizin süt annesi kimdir?",
      "o": [
-      "Veda Haccı",
-      "Bedir Savaşı",
-      "Hicret",
-      "Miraç"
+      "Âmine",
+      "Halime",
+      "Hatice",
+      "Fatıma"
+     ],
+     "d": 1,
+     "c": "Halime."
+    },
+    {
+     "s": "Dedesinin vefatından sonra Peygamberimizi kim yanına aldı?",
+     "o": [
+      "Ebû Tâlib",
+      "Abdullah",
+      "Ebû Leheb",
+      "Hz. Ebû Bekir"
      ],
      "d": 0,
-     "c": "Veda Haccı."
+     "c": "Amcası."
     },
     {
-     "s": "Suffa, Medine'de kurulan ilk eğitim yeridir.",
+     "s": "Hz. Muhammed gençliğinde ticaretle uğraşmıştır.",
      "dy": true,
-     "c": "Suffa."
+     "c": "Ticaret."
     },
     {
-     "s": "Peygamberimiz 622 yılında vefat etmiştir.",
+     "s": "Peygamberimizin annesi o 20 yaşındayken vefat etmiştir.",
      "dy": false,
-     "c": "632."
+     "c": "6 yaşındayken."
     },
     {
-     "s": "Muhacirlere kucak açan Medineli Müslümanlara ne denir?",
+     "s": "\"Güvenilir kişi\" anlamına gelen ve Peygamberimize verilen lakap nedir?",
      "d": [
-      "ensar",
-      "ensâr"
+      "el-emin",
+      "emin",
+      "el-emîn",
+      "muhammedülemin"
      ],
-     "c": "Ensar."
+     "c": "el-Emîn."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Peygamberimizin hayatını sırayla yazınız: Hicret – İlk vahiy – Mekke'nin fethi – Doğum",
+   "s": "Hz. Muhammed'in gençliğinde Hilfulfudul'a katılması, Cahiliye Dönemi'nin hangi sorununa karşı bir tutumdur?",
    "adim": [
-    "Doğum 571",
-    "İlk vahiy 610",
-    "Hicret 622",
-    "Fetih 630"
+    "Hilfulfudul: haksızlığa uğrayanları koruma topluluğu",
+    "Cahiliye'de güçlüler zayıflara haksızlık ediyordu"
    ],
-   "cevap": "Doğum (571) – İlk vahiy (610) – Hicret (622) – Mekke'nin fethi (630)"
+   "cevap": "Haksızlık ve zulme karşı."
   },
   {
-   "s": "Veda Hutbesi'nde \"Hiçbir Arap'ın Arap olmayana üstünlüğü yoktur\" ifadesi hangi ilkeyi vurgular?",
+   "s": "Peygamberimiz annesini kaç yaşında kaybetmiş, sonra kimin yanında büyümüştür?",
    "adim": [
-    "Irk ve soy üstünlük sebebi değildir",
-    "İnsanların eşitliği"
+    "6 yaşında annesi Hz. Amine'yi kaybetti",
+    "Önce dedesi Abdulmuttalib, sonra amcası Ebu Talip baktı"
    ],
-   "cevap": "İnsanların eşitliği ilkesini."
+   "cevap": "6 yaşında; dedesi Abdulmuttalib ve amcası Ebu Talip."
   }
  ],
  "test": [
   {
-   "s": "İlk iman eden yetişkin erkek kimdir?",
+   "s": "Peygamberimiz hangi şehirde doğmuştur?",
    "o": [
-    "Hz. Ebû Bekir",
-    "Hz. Ali",
-    "Hz. Ömer",
-    "Hz. Hamza"
+    "Medine",
+    "Mekke",
+    "Taif",
+    "Kudüs"
+   ],
+   "d": 1,
+   "c": "Mekke."
+  },
+  {
+   "s": "Peygamberimizin annesinin adı nedir?",
+   "o": [
+    "Hz. Hatice",
+    "Hz. Amine",
+    "Hz. Halime",
+    "Hz. Fatıma"
+   ],
+   "d": 1,
+   "c": "Hz. Amine."
+  },
+  {
+   "s": "Haksızlığa uğrayanları korumak için kurulan topluluk hangisidir?",
+   "o": [
+    "Hilfulfudul",
+    "Ensar",
+    "Muhacir",
+    "Ashab-ı Suffa"
    ],
    "d": 0,
-   "c": "Hz. Ebû Bekir."
+   "c": "Hilfulfudul."
   },
   {
-   "s": "Medine'de yapılan ilk mescit hangisidir?",
+   "s": "Kâbe hakemliği olayında Peygamberimiz Hacerü'l-Esved'i nasıl yerine koydu?",
    "o": [
-    "Mescid-i Haram",
-    "Mescid-i Nebevi",
-    "Mescid-i Aksa",
-    "Kubbetü's-Sahra"
+    "Kendisi tek başına taşıdı",
+    "Örtünün üzerine koyup kabile temsilcileriyle birlikte taşıdı",
+    "Taşı bıraktı",
+    "Kura çekti"
    ],
    "d": 1,
-   "c": "Mescid-i Nebevi."
+   "c": "Herkesin katılımıyla barış sağladı."
   },
   {
-   "s": "Bedir Savaşı hangi yıl yapıldı?",
+   "s": "Fil suresinde Ebrehe'nin ordusunu durduran nedir?",
    "o": [
-    "624",
-    "625",
-    "627",
-    "630"
+    "Sel",
+    "Ebabil kuşları",
+    "Fırtına",
+    "Deprem"
+   ],
+   "d": 1,
+   "c": "Ebabil kuşları."
+  },
+  {
+   "s": "Peygamberimiz gençliğinde hangi işle geçimini sağlamıştır?",
+   "o": [
+    "Çobanlık ve ticaret",
+    "Denizcilik",
+    "Demircilik",
+    "Çiftçilik yapmamıştır"
    ],
    "d": 0,
-   "c": "624."
+   "c": "Çobanlık ve ticaret."
   },
   {
-   "s": "Peygamberimiz kaç yaşında vefat etti?",
-   "o": [
-    "40",
-    "53",
-    "63",
-    "70"
-   ],
-   "d": 2,
-   "c": "63."
-  },
-  {
-   "s": "Hangisi Mekke döneminde yaşanmıştır?",
-   "o": [
-    "Hendek Savaşı",
-    "Taif yolculuğu",
-    "Mekke'nin fethi",
-    "Hudeybiye"
-   ],
-   "d": 1,
-   "c": "Taif."
-  },
-  {
-   "s": "İlk vahiy hangi mağarada geldi?",
-   "o": [
-    "Sevr",
-    "Hira",
-    "Uhud",
-    "Kâbe"
-   ],
-   "d": 1,
-   "c": "Hira."
-  },
-  {
-   "s": "Hudeybiye bir barış antlaşmasıdır.",
+   "s": "Peygamberimiz gençliğinde dürüstlüğü nedeniyle el-Emîn olarak anılmıştır.",
    "dy": true,
-   "c": "Antlaşma."
+   "c": "el-Emîn."
   },
   {
-   "s": "Veda Hutbesi kadın haklarına saygıyı öğütler.",
-   "dy": true,
-   "c": "Kadın hakları."
+   "s": "Cahiliye Dönemi'nde Kâbe'nin çevresinde putlar yoktu.",
+   "dy": false,
+   "c": "Putlar vardı."
   },
   {
-   "s": "Peygamberimizin bir gecede Mekke'den Kudüs'e, oradan göklere yükseltilmesine ne denir? (İsra ve ...)",
+   "s": "Peygamberimizin sütannesinin adı nedir?",
    "d": [
-    "miraç",
-    "mirac",
-    "isra ve miraç"
+    "halime",
+    "hz. halime",
+    "halime hatun"
    ],
-   "c": "Miraç."
+   "c": "Hz. Halime."
   },
   {
-   "s": "Hicret hangi yıl gerçekleşti?",
+   "s": "Peygamberimizin doğduğu dönemde Arap toplumundaki inanç ve ahlak bozulmasına ne ad verilir?",
    "d": [
-    "622"
+    "cahiliye",
+    "cahiliye dönemi",
+    "câhiliye"
    ],
-   "c": "622.",
-   "num": true
+   "c": "Cahiliye."
   }
  ]
 }

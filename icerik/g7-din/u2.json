@@ -1,20 +1,20 @@
 {
  "no": 2,
- "ad": "Hac ve Kurban",
+ "ad": "Hac, Umre ve Kurban",
  "saat": 14,
  "ciktilar": [
-  "DKAB.7.2.1",
-  "DKAB.7.2.2",
-  "DKAB.7.2.3",
-  "DKAB.7.2.4"
+  "DKAB.7.2.1 Hac ve umre ibadetlerini inceleyebilme",
+  "DKAB.7.2.2 Kurban ibadetini yapılandırabilme",
+  "DKAB.7.2.3 Hac ve kurban ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme",
+  "DKAB.7.2.4 Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
    "ad": "Hac ve umre",
    "ciktilar": [
-    "DKAB.7.2.1 Haccın anlamını, şartlarını ve yapılışını açıklar",
-    "DKAB.7.2.2 Hac ve umre arasındaki farkları ayırt eder"
+    "DKAB.7.2.1 Hac ve umre ibadetlerini inceleyebilme",
+    "DKAB.7.2.2 Kurban ibadetini yapılandırabilme"
    ],
    "anlatim": [
     {
@@ -102,8 +102,8 @@
    "no": 2,
    "ad": "Kurban ibadeti",
    "ciktilar": [
-    "DKAB.7.2.3 Kurbanın anlamını ve kimlere vacip olduğunu açıklar",
-    "DKAB.7.2.4 Kurbanın bireysel ve toplumsal faydalarını açıklar"
+    "DKAB.7.2.3 Hac ve kurban ibadetinin kültürümüze yansımalarını gözleme dayalı tahmin edebilme",
+    "DKAB.7.2.4 Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
@@ -113,6 +113,10 @@
     {
      "b": "Kurbanın faydaları",
      "h": "<p>Kurban; Allah'a <b>şükür</b> ve <b>teslimiyet</b> bilinci, <b>paylaşma ve yardımlaşma</b>, yoksulların sevindirilmesi gibi faydalar sağlar. Etin üçte biri ailede bırakılır, üçte biri akraba ve komşulara, üçte biri yoksullara dağıtılması tavsiye edilir.</p><p class='not'>\"Onların ne etleri ne de kanları Allah'a ulaşır; fakat O'na sizin takvanız ulaşır.\" (Hac suresi, 37)</p>"
+    },
+    {
+     "b": "Bir sure öğreniyorum: Kâfirûn suresi",
+     "h": "<p><b>Kâfirûn suresi</b> Kur'an-ı Kerim'in 109. suresidir; 6 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> De ki: Ey inkâr edenler! Ben sizin taptıklarınıza tapmam; siz de benim kulluk ettiğime kulluk etmiyorsunuz. Sizin dininiz size, benim dinim banadır.</p><p><b>Bize öğrettikleri:</b> İnançta zorlama olmaması; kendi inancına bağlı kalırken başkalarıyla saygı içinde yaşamak.</p>"
     }
    ],
    "ornekler": [
@@ -184,6 +188,17 @@
      ],
      "c": "7.",
      "num": true
+    },
+    {
+     "s": "\"Sizin dininiz size, benim dinim banadır.\" ifadesi hangi surededir?",
+     "o": [
+      "Kâfirûn",
+      "Kevser",
+      "Fil",
+      "Asr"
+     ],
+     "d": 0,
+     "c": "Kâfirûn."
     }
    ]
   }

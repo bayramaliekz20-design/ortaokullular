@@ -1,321 +1,311 @@
 {
  "no": 5,
- "ad": "Kur'an-ı Kerim ve Özellikleri",
- "saat": 7,
+ "ad": "Müslümanların Bilim ve Kültüre Katkısı",
+ "saat": 12,
  "ciktilar": [
-  "DKAB.8.5.1",
-  "DKAB.8.5.2",
-  "DKAB.8.5.3",
-  "DKAB.8.5.4"
+  "DKAB.8.5.1 İslam kültür ve medeniyetinin esasları konusunu sentezleyebilme",
+  "DKAB.8.5.2 İslam'ın bilime verdiği önemi ve katkıyı sorgulayabilme",
+  "DKAB.8.5.3 Müslüman bilim insanlarının bilim ve kültüre katkısını tarihsel bağlamda değerlendirebilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Kur'an-ı Kerim'in inişi, korunması ve temel özellikleri",
+   "ad": "İslam kültür ve medeniyetinin esasları; İslam'da bilimin önemi",
    "ciktilar": [
-    "DKAB.8.5.1 Kur'an-ı Kerim'in temel özelliklerini açıklar",
-    "DKAB.8.5.2 Kur'an-ı Kerim'in korunmuşluğunu fark eder"
+    "DKAB.8.5.1 İslam kültür ve medeniyetinin esasları konusunu sentezleyebilme",
+    "DKAB.8.5.2 İslam'ın bilime verdiği önemi ve katkıyı sorgulayabilme"
    ],
    "anlatim": [
     {
-     "b": "Temel bilgiler",
-     "h": "<table class='t'><tr><th>Bilgi</th><th>Açıklama</th></tr><tr><td>İlk inen ayetler</td><td>Alak suresinin ilk 5 ayeti (\"Oku…\")</td></tr><tr><td>İlk indiği yer ve zaman</td><td>Hira mağarası, 610 yılı, Ramazan ayı, Kadir gecesi</td></tr><tr><td>İniş süresi</td><td>Yaklaşık 23 yıl</td></tr><tr><td>Sure sayısı</td><td>114</td></tr><tr><td>Cüz sayısı</td><td>30</td></tr><tr><td>İlk sure / son sure (sıralamada)</td><td>Fâtiha / Nâs</td></tr><tr><td>Vahiy meleği</td><td>Cebrail (a.s.)</td></tr></table>"
+     "b": "Bilime verilen önem",
+     "h": "<p>Kur'an'ın ilk inen ayeti <b>\"Oku!\"</b> emriyle başlar. Kur'an insanı evreni gözlemlemeye ve düşünmeye çağırır. Peygamberimiz ilim öğrenmeyi her Müslümana görev saymıştır. Bu anlayış Müslümanları bilim yapmaya yöneltmiştir.</p>"
     },
     {
-     "b": "Kur'an'ın korunması",
-     "h": "<ul><li>Peygamberimiz döneminde ayetler hem <b>ezberlendi</b> hem de <b>vahiy kâtipleri</b> tarafından yazıldı.</li><li><b>Hz. Ebubekir</b> döneminde Kur'an tek bir kitap (mushaf) hâlinde <b>toplandı</b>.</li><li><b>Hz. Osman</b> döneminde <b>çoğaltılarak</b> İslam şehirlerine gönderildi.</li><li>Allah, Kur'an'ı koruyacağını bildirmiştir (Hicr, 9).</li></ul>"
-    },
-    {
-     "b": "Temel özellikleri",
-     "h": "<ul><li>Son ilahi kitaptır; bütün insanlığa gönderilmiştir (<b>evrensel</b>).</li><li>Aslı korunmuştur, değiştirilmemiştir.</li><li>Ana konuları: <b>inanç</b> (iman esasları), <b>ibadet</b>, <b>ahlak</b> ve <b>kıssalar</b> (geçmiş toplumların hikâyeleri).</li><li>İnsanı düşünmeye, akletmeye ve evreni incelemeye çağırır.</li></ul>"
+     "b": "Bilim ve kültür kurumları",
+     "h": "<table class='t'><tr><th>Kurum</th><th>Yer ve özellik</th></tr><tr><td>Beytü'l-Hikme</td><td>Bağdat (Abbasiler): çeviri, araştırma ve kütüphane merkezi</td></tr><tr><td>Nizamiye Medreseleri</td><td>Selçuklular döneminde kurulan düzenli eğitim kurumları</td></tr><tr><td>Endülüs (Kurtuba)</td><td>Büyük kütüphaneleri ve üniversiteleriyle Avrupa'yı etkileyen merkez</td></tr><tr><td>Rasathaneler</td><td>Merağa, Semerkand (Uluğ Bey), İstanbul (Takiyüddin) gözlemevleri</td></tr><tr><td>Vakıflar</td><td>Medrese, kütüphane, şifahane gibi kurumları ayakta tutan yardım kuruluşları</td></tr></table>"
     }
    ],
    "ornekler": [
     {
-     "s": "Kur'an-ı Kerim'in kitap hâlinde toplanması ve çoğaltılması hangi halifeler döneminde gerçekleşmiştir?",
+     "s": "Beytü'l-Hikme'de Yunanca, Farsça ve Hintçe eserlerin Arapçaya çevrilmesi bilimin gelişmesine nasıl katkı sağlamıştır?",
      "adim": [
-      "Toplama (cem): Hz. Ebubekir",
-      "Çoğaltma (istinsah): Hz. Osman"
+      "Farklı medeniyetlerin bilgisi bir araya geldi",
+      "Müslüman bilginler bu bilgileri geliştirip yeni buluşlar yaptı"
      ],
-     "cevap": "Toplanma Hz. Ebubekir, çoğaltılma Hz. Osman döneminde."
+     "cevap": "Bilgiler bir araya getirilip geliştirildi."
     },
     {
-     "s": "Kur'an'ın ana konularından dördünü yazınız.",
+     "s": "Vakıfların bilim hayatına katkısını açıklayınız.",
      "adim": [
-      "İnanç esasları",
-      "İbadetler",
-      "Ahlak",
-      "Kıssalar"
+      "Medrese ve kütüphaneleri finanse ettiler",
+      "Öğrencilerin ve hocaların ihtiyaçlarını karşıladılar"
      ],
-     "cevap": "İnanç, ibadet, ahlak, kıssalar"
+     "cevap": "Eğitim kurumlarının sürekli çalışmasını sağladılar."
     }
    ],
    "test": [
     {
-     "s": "Kur'an-ı Kerim'in ilk inen ayetleri hangi surededir?",
+     "s": "Kur'an'ın ilk inen ayeti hangi emirle başlar?",
      "o": [
-      "Fâtiha",
-      "Alak",
-      "Bakara",
-      "Nâs"
-     ],
-     "d": 1,
-     "c": "Alak suresinin ilk 5 ayeti."
-    },
-    {
-     "s": "Kur'an-ı Kerim kaç sureden oluşur?",
-     "o": [
-      "30",
-      "99",
-      "114",
-      "120"
-     ],
-     "d": 2,
-     "c": "114 sure."
-    },
-    {
-     "s": "Kur'an-ı Kerim hangi halife döneminde çoğaltılmıştır?",
-     "o": [
-      "Hz. Ebubekir",
-      "Hz. Ömer",
-      "Hz. Osman",
-      "Hz. Ali"
-     ],
-     "d": 2,
-     "c": "İstinsah Hz. Osman döneminde."
-    },
-    {
-     "s": "Kur'an-ı Kerim yaklaşık 23 yılda indirilmiştir.",
-     "dy": true,
-     "c": "610-632 yılları arasında."
-    },
-    {
-     "s": "Kur'an'ın ilk inmeye başladığı gece hangisidir?",
-     "o": [
-      "Kadir gecesi",
-      "Miraç gecesi",
-      "Berat gecesi",
-      "Regaip gecesi"
+      "Oku",
+      "Yaz",
+      "Koş",
+      "Bekle"
      ],
      "d": 0,
-     "c": "Kadir gecesi."
+     "c": "Oku."
     },
     {
-     "s": "Kur'an-ı Kerim kaç cüzdür? (rakamla)",
-     "d": [
-      "30"
+     "s": "Abbasiler döneminde Bağdat'ta kurulan çeviri ve araştırma merkezi hangisidir?",
+     "o": [
+      "Beytü'l-Hikme",
+      "Nizamiye",
+      "Darüşşifa",
+      "Ahilik"
      ],
-     "c": "30 cüz."
+     "d": 0,
+     "c": "Beytü'l-Hikme."
+    },
+    {
+     "s": "Nizamiye Medreseleri hangi devlet döneminde kurulmuştur?",
+     "o": [
+      "Selçuklu",
+      "Emevi",
+      "Osmanlı",
+      "Endülüs"
+     ],
+     "d": 0,
+     "c": "Büyük Selçuklu."
+    },
+    {
+     "s": "Semerkand'da rasathane kurduran hükümdar-bilgin kimdir?",
+     "o": [
+      "Uluğ Bey",
+      "Harezmî",
+      "Farabi",
+      "Piri Reis"
+     ],
+     "d": 0,
+     "c": "Uluğ Bey."
+    },
+    {
+     "s": "Vakıflar medrese ve kütüphanelerin yaşamasına katkı sağlamıştır.",
+     "dy": true,
+     "c": "Vakıf."
+    },
+    {
+     "s": "Gök cisimlerinin gözlendiği yapıya ne denir?",
+     "d": [
+      "rasathane",
+      "gözlemevi"
+     ],
+     "c": "Rasathane."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Yasin suresi 78-83. ayetler",
+   "ad": "Müslüman bilim insanları",
    "ciktilar": [
-    "DKAB.8.5.3 Yasin suresinin 78-83. ayetlerini okur, anlamını yorumlar",
-    "DKAB.8.5.4 Ahiret inancı ile ilgili çıkarımlarda bulunur"
+    "DKAB.8.5.3 Müslüman bilim insanlarının bilim ve kültüre katkısını tarihsel bağlamda değerlendirebilme"
    ],
    "anlatim": [
     {
-     "b": "Ayetlerin anlamı (özet)",
-     "h": "<p>İnkârcı biri çürümüş bir kemiği ufalayarak \"<b>Çürümüş kemikleri kim diriltecek?</b>\" diye sorar. Ayetlerde şöyle cevap verilir:</p><ul><li>\"De ki: Onları ilk defa yaratan diriltecektir. O, her yaratılanı hakkıyla bilir.\"</li><li>\"O, size yeşil ağaçtan ateş çıkarandır.\"</li><li>\"Gökleri ve yeri yaratan, onların benzerini yaratmaya kadir değil midir?\"</li><li>\"Bir şeyi dilediğinde O'nun emri sadece \"<b>Ol!</b>\" demektir; o da hemen oluverir.\"</li><li>\"Her şeyin hükümranlığı elinde olan Allah'ın şanı yücedir. Siz O'na döndürüleceksiniz.\"</li></ul>"
-    },
-    {
-     "b": "Çıkarımlar",
-     "h": "<ul><li>Ölümden sonra <b>diriliş</b> (ahiret) gerçektir.</li><li>İlk kez yaratan, tekrar yaratmaya da güç yetirir.</li><li>Evrendeki düzen ve canlılık, Allah'ın kudretinin delilidir.</li><li>İnsan sonunda Allah'a dönecektir; bu yüzden sorumluluk bilinciyle yaşamalıdır.</li></ul>"
+     "b": "Bilim insanları ve katkıları",
+     "h": "<table class='t'><tr><th>Bilim insanı</th><th>Alan</th><th>Katkısı</th></tr><tr><td>Harezmî</td><td>Matematik</td><td>Cebirin kurucusu; \"algoritma\" kelimesi onun adından gelir</td></tr><tr><td>İbn Sina</td><td>Tıp, felsefe</td><td>El-Kanun fi't-Tıb yüzyıllarca tıp kitabı olarak okutuldu</td></tr><tr><td>Biruni</td><td>Astronomi, coğrafya</td><td>Dünya'nın çevresini hesapladı</td></tr><tr><td>Farabi</td><td>Felsefe, musiki</td><td>\"Muallim-i Sani\" (İkinci Öğretmen) olarak anılır</td></tr><tr><td>İbn Heysem</td><td>Fizik (optik)</td><td>Görmenin ışıkla nasıl oluştuğunu açıkladı</td></tr><tr><td>Cezerî</td><td>Mekanik</td><td>Otomatik çalışan makineler tasarladı; sibernetiğin öncülerinden</td></tr><tr><td>Piri Reis</td><td>Denizcilik, harita</td><td>1513 tarihli dünya haritası ve Kitab-ı Bahriye</td></tr><tr><td>Akşemseddin</td><td>Tıp</td><td>Hastalıklara gözle görülmeyen canlıların yol açtığını ileri sürdü</td></tr><tr><td>Ali Kuşçu</td><td>Astronomi, matematik</td><td>İstanbul'da astronomi ve matematik dersleri verdi</td></tr><tr><td>İbn Haldun</td><td>Tarih, toplum bilimi</td><td>Mukaddime adlı eseriyle sosyolojinin öncüsü sayılır</td></tr></table>"
     }
    ],
    "ornekler": [
     {
-     "s": "\"Çürümüş kemikleri kim diriltecek?\" sorusuna ayetlerde verilen cevap nedir?",
+     "s": "Bilgisayar programlarının temelinde \"algoritma\" vardır. Bu kelimenin Müslüman bilim tarihindeki kökeni nedir?",
      "adim": [
-      "Cevap: Onları ilk defa yaratan"
+      "Harezmî'nin adı Latincede \"Algoritmi\" diye yazıldı"
      ],
-     "cevap": "Onları ilk defa yaratan Allah diriltecektir."
+     "cevap": "Harezmî'nin adından gelir."
     },
     {
-     "s": "Yasin suresinin bu ayetleri hangi iman esasıyla ilgilidir?",
+     "s": "Piri Reis'in iki eserini yazınız.",
      "adim": [
-      "Ölümden sonra diriliş anlatılıyor"
+      "1513 dünya haritası",
+      "Kitab-ı Bahriye"
      ],
-     "cevap": "Ahirete iman"
+     "cevap": "Dünya haritası ve Kitab-ı Bahriye."
     }
    ],
    "test": [
     {
-     "s": "Yasin suresinin 78-83. ayetlerinin ana konusu hangisidir?",
+     "s": "Cebirin kurucusu sayılan bilgin kimdir?",
      "o": [
-      "Ölümden sonra diriliş",
-      "Zekât",
-      "Ticaret ahlakı",
-      "Hz. Yusuf kıssası"
+      "Harezmî",
+      "İbn Sina",
+      "Farabi",
+      "Cezerî"
      ],
      "d": 0,
-     "c": "Ahiret ve diriliş."
+     "c": "Harezmî."
     },
     {
-     "s": "Ayetlere göre insanları tekrar diriltecek olan kimdir?",
+     "s": "El-Kanun fi't-Tıb adlı eserin yazarı kimdir?",
      "o": [
-      "Onları ilk defa yaratan Allah",
-      "Melekler",
-      "Peygamberler",
-      "Doğa"
+      "İbn Sina",
+      "Biruni",
+      "İbn Haldun",
+      "Ali Kuşçu"
      ],
      "d": 0,
-     "c": "İlk defa yaratan."
+     "c": "İbn Sina."
     },
     {
-     "s": "\"Bir şeyi dilediğinde O'nun emri sadece 'Ol!' demektir.\" ifadesi neyi vurgular?",
+     "s": "Otomatik makineler tasarlayan bilgin kimdir?",
      "o": [
-      "Allah'ın sınırsız gücünü",
-      "İnsanın gücünü",
-      "Doğanın kendiliğinden oluştuğunu",
-      "Zamanın önemini"
+      "Cezerî",
+      "Piri Reis",
+      "Farabi",
+      "Akşemseddin"
      ],
      "d": 0,
-     "c": "Allah'ın kudreti."
+     "c": "Cezerî."
     },
     {
-     "s": "Bu ayetlerde yeşil ağaçtan ateş çıkarılmasından söz edilir.",
+     "s": "\"Muallim-i Sani\" olarak anılan bilgin kimdir?",
+     "o": [
+      "Farabi",
+      "Harezmî",
+      "İbn Heysem",
+      "Biruni"
+     ],
+     "d": 0,
+     "c": "Farabi."
+    },
+    {
+     "s": "İbn Haldun, Mukaddime adlı eseriyle tanınır.",
      "dy": true,
-     "c": "Ayet 80."
+     "c": "Mukaddime."
     },
     {
-     "s": "Bu ayetlerden çıkarılabilecek bir sonuç hangisidir?",
-     "o": [
-      "İnsan yaptıklarından sorumlu olarak Allah'a dönecektir",
-      "Ölümle her şey biter",
-      "Kemikler kendiliğinden dirilir",
-      "Ahiret yoktur"
-     ],
-     "d": 0,
-     "c": "İnsan Allah'a döndürülecektir."
-    },
-    {
-     "s": "Kur'an-ı Kerim'i Peygamberimize getiren melek kimdir?",
+     "s": "1513 tarihli dünya haritasını çizen denizci kimdir?",
      "d": [
-      "cebrail",
-      "cebrâil",
-      "hz. cebrail"
+      "piri reis"
      ],
-     "c": "Cebrail (a.s.)."
+     "c": "Piri Reis."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Kur'an'ın günümüze kadar değişmeden gelmesini sağlayan iki etkeni yazınız.",
+   "s": "Tabloyu eşleştiriniz: Optik – ? ; Tıp – ? ; Coğrafya – ?",
    "adim": [
-    "Ayetlerin hem ezberlenmesi hem yazılması",
-    "Hz. Ebubekir döneminde toplanması, Hz. Osman döneminde çoğaltılması"
+    "Optik: İbn Heysem",
+    "Tıp: İbn Sina / Akşemseddin",
+    "Coğrafya: Biruni"
    ],
-   "cevap": "Ezberlenip yazılması; mushaf hâlinde toplanıp çoğaltılması."
+   "cevap": "İbn Heysem, İbn Sina, Biruni."
   },
   {
-   "s": "\"Kur'an evrenseldir.\" ifadesini açıklayınız.",
+   "s": "\"Oku!\" emri ile Müslümanların bilim alanındaki başarıları arasında nasıl bir ilişki kurulabilir?",
    "adim": [
-    "Belli bir topluma değil bütün insanlığa gönderilmiştir",
-    "Her çağa hitap eder"
+    "Dinin ilme önem vermesi",
+    "Kurumlar (Beytü'l-Hikme, medreseler) ve bilginler"
    ],
-   "cevap": "Kur'an bütün insanlığa ve her çağa hitap eden son ilahi kitaptır."
+   "cevap": "İlme verilen önem bilim kurumlarını ve bilginleri ortaya çıkardı."
   }
  ],
  "test": [
   {
-   "s": "Kur'an-ı Kerim'in ilk sırasındaki sure hangisidir?",
+   "s": "Görmenin ışıkla nasıl gerçekleştiğini açıklayan bilgin kimdir?",
    "o": [
-    "Fâtiha",
-    "Bakara",
-    "Alak",
-    "Nâs"
+    "İbn Heysem",
+    "Harezmî",
+    "Uluğ Bey",
+    "Piri Reis"
    ],
    "d": 0,
-   "c": "Mushafta ilk sure Fâtiha'dır."
+   "c": "İbn Heysem."
   },
   {
-   "s": "Hz. Ebubekir döneminde Kur'an ile ilgili yapılan çalışma hangisidir?",
+   "s": "Dünya'nın çevresini hesaplayan bilgin kimdir?",
    "o": [
-    "Tek bir mushaf hâlinde toplanması",
-    "Çoğaltılıp şehirlere gönderilmesi",
-    "Harekelenmesi",
-    "Türkçeye çevrilmesi"
+    "Biruni",
+    "Farabi",
+    "Cezerî",
+    "İbn Haldun"
    ],
    "d": 0,
-   "c": "Cem (toplama) Hz. Ebubekir döneminde."
+   "c": "Biruni."
   },
   {
-   "s": "Hangisi Kur'an'ın ana konularından <b>biri değildir</b>?",
+   "s": "Hastalıklara gözle görülmeyen canlıların yol açtığını ileri süren bilgin kimdir?",
    "o": [
-    "İnanç",
-    "İbadet",
-    "Ahlak",
-    "Spor müsabakaları"
-   ],
-   "d": 3,
-   "c": "Spor müsabakaları Kur'an'ın ana konusu değildir."
-  },
-  {
-   "s": "Kur'an-ı Kerim ilk olarak nerede inmeye başlamıştır?",
-   "o": [
-    "Hira mağarası",
-    "Sevr mağarası",
-    "Kâbe",
-    "Mescid-i Nebevi"
+    "Akşemseddin",
+    "Ali Kuşçu",
+    "Harezmî",
+    "Farabi"
    ],
    "d": 0,
-   "c": "Hira mağarası."
+   "c": "Akşemseddin."
   },
   {
-   "s": "Kur'an-ı Kerim'in son suresi Nâs suresidir.",
-   "dy": true,
-   "c": "Mushaftaki sıralamada son sure Nâs'tır."
-  },
-  {
-   "s": "Peygamberimiz döneminde vahyi yazan kişilere ne ad verilir?",
+   "s": "Kitab-ı Bahriye hangi alanla ilgilidir?",
    "o": [
-    "Vahiy kâtipleri",
-    "Hafızlar",
-    "Müezzinler",
-    "Muhacirler"
+    "Denizcilik",
+    "Tıp",
+    "Musiki",
+    "Fıkıh"
    ],
    "d": 0,
-   "c": "Vahiy kâtipleri."
+   "c": "Denizcilik."
   },
   {
-   "s": "Yasin suresi 78-83. ayetlerde inkârcının sorusu nedir?",
+   "s": "Endülüs'ün önemli bilim merkezi hangi şehirdir?",
    "o": [
-    "Çürümüş kemikleri kim diriltecek?",
-    "Zekât kime verilir?",
-    "Namaz kaç vakittir?",
-    "Kâbe'yi kim yaptı?"
+    "Kurtuba",
+    "Bağdat",
+    "Semerkand",
+    "Konya"
    ],
    "d": 0,
-   "c": "Diriliş hakkında soru."
+   "c": "Kurtuba."
   },
   {
-   "s": "\"Gökleri ve yeri yaratan, onların benzerini yaratmaya kadir değil midir?\" ayetinde hangi akıl yürütme vardır?",
+   "s": "Sosyolojinin öncüsü sayılan bilgin kimdir?",
    "o": [
-    "Büyüğü yaratan, benzerini yaratmaya da güç yetirir",
-    "Evren kendiliğinden oluşmuştur",
-    "Diriliş imkânsızdır",
-    "İnsan evreni yaratmıştır"
+    "İbn Haldun",
+    "İbn Sina",
+    "Cezerî",
+    "Biruni"
    ],
    "d": 0,
-   "c": "Kudret delili."
+   "c": "İbn Haldun."
   },
   {
-   "s": "Kur'an-ı Kerim kaç sureden oluşur? (rakamla)",
-   "d": [
-    "114"
-   ],
-   "c": "114 sure."
-  },
-  {
-   "s": "Kur'an-ı Kerim yalnızca Arap toplumuna gönderilmiştir.",
+   "s": "Beytü'l-Hikme İstanbul'da kurulmuştur.",
    "dy": false,
-   "c": "Kur'an evrenseldir, bütün insanlığa gönderilmiştir."
+   "c": "Bağdat."
+  },
+  {
+   "s": "\"Algoritma\" kelimesi Harezmî'nin adından gelir.",
+   "dy": true,
+   "c": "Harezmî."
+  },
+  {
+   "s": "İstanbul'da rasathane kuran Osmanlı astronomu kimdir?",
+   "d": [
+    "takiyüddin",
+    "takiyuddin",
+    "takiyyüddin"
+   ],
+   "c": "Takiyüddin."
+  },
+  {
+   "s": "Abbasiler döneminde Bağdat'taki çeviri ve bilim merkezinin adı nedir?",
+   "d": [
+    "beytü'l-hikme",
+    "beytülhikme",
+    "beyt-ül hikme",
+    "beytül hikme"
+   ],
+   "c": "Beytü'l-Hikme."
   }
  ]
 }

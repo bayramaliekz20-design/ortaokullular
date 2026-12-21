@@ -1,304 +1,315 @@
 {
  "no": 3,
- "ad": "Adap ve Nezaket",
+ "ad": "Kur'an-ı Kerim",
  "saat": 14,
  "ciktilar": [
-  "DKAB.5.3.1",
-  "DKAB.5.3.2",
-  "DKAB.5.3.3",
-  "DKAB.5.3.4"
+  "DKAB.5.3.1 Kur'an-ı Kerim'in iç düzenini çözümleyebilme",
+  "DKAB.5.3.2 Kur'an-ı Kerim'in temel özellikleri hakkında bilgi toplayabilme",
+  "DKAB.5.3.3 Kuran-ı Kerim'in ana konularını sınıflandırabilme",
+  "DKAB.5.3.4 Kevser suresini ve bu surenin anlamını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Selamlaşma, konuşma ve yeme-içme adabı",
+   "ad": "Kur'an-ı Kerim'in iç düzeni ve temel özellikleri",
    "ciktilar": [
-    "DKAB.5.3.1 Selamlaşma ve konuşma adabına uygun davranır",
-    "DKAB.5.3.2 Yeme-içme adabını açıklar"
+    "DKAB.5.3.1 Kur'an-ı Kerim'in iç düzenini çözümleyebilme",
+    "DKAB.5.3.2 Kur'an-ı Kerim'in temel özellikleri hakkında bilgi toplayabilme"
    ],
    "anlatim": [
     {
-     "b": "Selamlaşma ve konuşma adabı",
-     "h": "<p><b>Adap</b>, bir işi yaparken uyulması gereken güzel davranış kurallarıdır; <b>nezaket</b> ise incelik ve kibarlıktır.</p><table class='t'><tr><th>Adap</th><th>Örnek davranış</th></tr><tr><td>Selamlaşma</td><td>\"Esselamü aleyküm\" – \"Ve aleyküm selam\"; tanıdık-tanımadık herkese selam vermek</td></tr><tr><td>Konuşma</td><td>Sözü kesmemek, yüksek sesle konuşmamak, doğru ve güzel söz söylemek</td></tr><tr><td>Dinleme</td><td>Karşıdakinin yüzüne bakmak, dikkatle dinlemek</td></tr></table><p>Hz. Muhammed: <i>\"Selamı aranızda yayınız.\"</i></p>"
+     "b": "İç düzen: ayet, sure, cüz",
+     "h": "<p>Kur'an-ı Kerim'in en küçük bölümüne <b>ayet</b>, ayetlerden oluşan bölümlere <b>sure</b> denir. Mushaf, okumayı kolaylaştırmak için yaklaşık 20 sayfalık 30 eşit parçaya ayrılmıştır; her parçaya <b>cüz</b> denir.</p><table class='t'><tr><th>Bilgi</th><th>Açıklama</th></tr><tr><td>Sure sayısı</td><td>114</td></tr><tr><td>Cüz sayısı</td><td>30</td></tr><tr><td>İlk sure</td><td>Fâtiha suresi</td></tr><tr><td>Son sure</td><td>Nâs suresi</td></tr><tr><td>En uzun sure</td><td>Bakara suresi (286 ayet)</td></tr><tr><td>En kısa sure</td><td>Kevser suresi (3 ayet)</td></tr></table><p>Hicretten önce inen surelere <b>Mekki</b>, hicretten sonra inenlere <b>Medeni</b> sureler denir.</p>"
     },
     {
-     "b": "Yeme-içme adabı",
-     "h": "<p>Yemeğe <b>besmele</b> ile başlanır, sağ elle yenir, önümüzden yenir, israf edilmez, yemek sonunda <b>şükredilir</b> (\"Elhamdülillah\"). Yemeğin aşırısından kaçınılır; Peygamberimiz midenin üçte birini yemeğe, üçte birini suya, üçte birini nefese ayırmayı tavsiye etmiştir.</p>"
+     "b": "Temel özellikleri",
+     "h": "<p>Kur'an-ı Kerim; Allah tarafından Cebrail aracılığıyla Hz. Muhammed'e (sav) indirilmiş son ilahi kitaptır.</p><table class='t'><tr><th>Özellik</th><th>Açıklama</th></tr><tr><td>İnişi</td><td>610 yılında Ramazan ayında, Kadir gecesinde Hira mağarasında başladı; yaklaşık 23 yılda tamamlandı</td></tr><tr><td>İlk inen ayetler</td><td>Alak suresinin ilk 5 ayeti (\"Oku!\")</td></tr><tr><td>Dili</td><td>Arapça</td></tr><tr><td>Korunması</td><td>Ezberlenmiş, vahiy kâtiplerince yazılmış, Hz. Ebubekir döneminde kitap hâlinde toplanmıştır</td></tr><tr><td>Evrenselliği</td><td>Bütün insanlara ve her döneme seslenir</td></tr></table>"
     }
    ],
    "ornekler": [
     {
-     "s": "Bir arkadaşınız \"Esselamü aleyküm\" dediğinde nasıl karşılık verirsiniz?",
+     "s": "Kur'an-ı Kerim'de 114 sure ve 30 cüz olduğuna göre bir cüzde ortalama kaç sure düşer? Bu hesap neden yalnızca yaklaşıktır?",
      "adim": [
-      "Selama karşılık vermek bir görevdir",
-      "\"Ve aleyküm selam\""
+      "114 ÷ 30 ≈ 3,8",
+      "Cüzler sayfa sayısına göre ayrılır; sureler farklı uzunluktadır"
      ],
-     "cevap": "Ve aleyküm selam."
+     "cevap": "Yaklaşık 4 sure; sureler eşit uzunlukta olmadığı için bu sadece ortalamadır."
     },
     {
-     "s": "Tabağına yiyebileceğinden fazla yemek alan bir öğrenci hangi adaba uymamıştır?",
+     "s": "Bir öğrenci \"Kur'an'ın ilk inen ayetleri, Mushaf'taki ilk suredir.\" diyor. Bu ifade doğru mu?",
      "adim": [
-      "Fazla alınan yemek israf olur",
-      "Yeme-içme adabı israfı yasaklar"
+      "İlk inen ayetler: Alak 1-5",
+      "Mushaf'taki ilk sure: Fâtiha"
      ],
-     "cevap": "Yeme-içme adabına (israf etmemek)."
+     "cevap": "Yanlış; ilk inen ayetler Alak suresindedir, Mushaf Fâtiha ile başlar."
     }
    ],
    "test": [
     {
-     "s": "Hangisi konuşma adabına uygundur?",
+     "s": "Kur'an-ı Kerim'in en küçük bölümüne ne denir?",
      "o": [
-      "Sözü kesmek",
-      "Bağırarak konuşmak",
-      "Karşıdakini dikkatle dinlemek",
-      "Alay etmek"
+      "Sure",
+      "Ayet",
+      "Cüz",
+      "Sayfa"
+     ],
+     "d": 1,
+     "c": "Ayet."
+    },
+    {
+     "s": "Kur'an-ı Kerim kaç cüzden oluşur?",
+     "o": [
+      "20",
+      "30",
+      "40",
+      "114"
+     ],
+     "d": 1,
+     "c": "30 cüz."
+    },
+    {
+     "s": "Kur'an-ı Kerim'in ilk inen ayetleri hangi suredendir?",
+     "o": [
+      "Fâtiha",
+      "Alak",
+      "Bakara",
+      "Nâs"
+     ],
+     "d": 1,
+     "c": "Alak suresi 1-5."
+    },
+    {
+     "s": "Kur'an'ın vahyedilmesine aracılık eden melek hangisidir?",
+     "o": [
+      "Mikail",
+      "İsrafil",
+      "Cebrail",
+      "Azrail"
      ],
      "d": 2,
-     "c": "Dinlemek."
+     "c": "Cebrail."
     },
     {
-     "s": "Yemeğe nasıl başlanır?",
-     "o": [
-      "Besmele ile",
-      "Şikâyetle",
-      "Telefonla oynayarak",
-      "Ayakta"
-     ],
-     "d": 0,
-     "c": "Besmele."
-    },
-    {
-     "s": "\"Adap\" kavramının anlamı nedir?",
-     "o": [
-      "Güzel davranış kuralları",
-      "Yasaklar listesi",
-      "İbadet türü",
-      "Bayram"
-     ],
-     "d": 0,
-     "c": "Adap."
-    },
-    {
-     "s": "Yemek sonunda şükretmek yeme-içme adabındandır.",
+     "s": "Hicretten sonra inen surelere Medeni sureler denir.",
      "dy": true,
-     "c": "Şükür."
+     "c": "Medeni."
     },
     {
-     "s": "Selam yalnızca tanıdıklara verilir.",
-     "dy": false,
-     "c": "Tanıdık-tanımadık herkese."
-    },
-    {
-     "s": "Selama verilen karşılık nedir? (Ve aleyküm ...)",
+     "s": "Kur'an-ı Kerim kaç sureden oluşur? (rakamla)",
      "d": [
-      "selam",
-      "ve aleyküm selam"
+      "114"
      ],
-     "c": "Ve aleyküm selam."
+     "c": "114."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Misafirlik, ziyaret ve camide adap",
+   "ad": "Kur'an-ı Kerim'in ana konuları ve Kevser suresi",
    "ciktilar": [
-    "DKAB.5.3.3 Misafirlik ve ziyaret adabını açıklar",
-    "DKAB.5.3.4 Mescit ve camide uyulması gereken kuralları açıklar"
+    "DKAB.5.3.3 Kuran-ı Kerim'in ana konularını sınıflandırabilme",
+    "DKAB.5.3.4 Kevser suresini ve bu surenin anlamını okuyarak yorumlayabilme"
    ],
    "anlatim": [
     {
-     "b": "Misafirlik ve ziyaret",
-     "h": "<table class='t'><tr><th>Misafir olarak</th><th>Ev sahibi olarak</th></tr><tr><td>Ziyaretten önce haber vermek</td><td>Misafiri güler yüzle karşılamak</td></tr><tr><td>Uygun saatte gitmek, ziyareti uzatmamak</td><td>İkramda bulunmak</td></tr><tr><td>Kapıyı çalıp izin istemek</td><td>Misafire saygı göstermek</td></tr></table><p>Hasta ziyareti, bayram ziyareti ve taziye ziyareti toplumsal bağları güçlendirir.</p>"
+     "b": "Ana konular",
+     "h": "<p>Kur'an-ı Kerim hayatı bütün yönleriyle ele alır. Ana konularını şöyle gruplayabiliriz:</p><table class='t'><tr><th>Ana konu</th><th>Örnek</th></tr><tr><td>İnanç (iman)</td><td>Allah'ın birliği, melekler, ahiret</td></tr><tr><td>İbadet</td><td>Namaz, oruç, zekât, hac</td></tr><tr><td>Ahlak</td><td>Doğruluk, merhamet, adalet</td></tr><tr><td>Kıssalar</td><td>Peygamberlerin ve geçmiş toplumların ibretli hikâyeleri</td></tr><tr><td>İnsan ilişkileri (muamelat)</td><td>Ticarette dürüstlük, aile, komşuluk</td></tr><tr><td>Evren ve doğa</td><td>Gökler, yer, canlılar; düşünmeye davet</td></tr></table>"
     },
     {
-     "b": "Cami ve mescit adabı",
-     "h": "<p>Camiye <b>temiz</b> ve <b>abdestli</b> gidilir, ayakkabılar çıkarılır, içeri sağ ayakla girilir, yüksek sesle konuşulmaz, cep telefonu kapatılır, namaz kılanın önünden geçilmez.</p><p class='not'>Cami: Cuma namazı kılınan büyük ibadet yeri. Mescit: Cuma namazı kılınmayan küçük ibadet yeri.</p>"
+     "b": "Bir sure öğreniyorum: Kevser suresi",
+     "h": "<p><b>Kevser suresi</b> Kur'an-ı Kerim'in 108. suresidir; 3 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Şüphesiz biz sana pek çok iyilik ve nimet (kevser) verdik. Öyleyse Rabbin için namaz kıl ve kurban kes. Asıl soyu kesik olan, seni kötüleyendir.</p><p><b>Bize öğrettikleri:</b> Nimetlere şükretmek; şükrün namaz ve kurban gibi ibadetlerle gösterilmesi; kötü sözlere üzülmeyip doğru yolda devam etmek.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Camide namaz kılan birinin önünden geçmek neden doğru değildir?",
+     "s": "\"Ticarette ölçü ve tartıyı tam yapın.\" anlamındaki bir ayet hangi ana konuya girer?",
      "adim": [
-      "Namaz kılanın dikkatini dağıtır",
-      "Cami adabına aykırıdır"
+      "Ticaret insanlar arası ilişkidir",
+      "Dürüstlük ahlakla da ilgilidir"
      ],
-     "cevap": "Namaz kılanın dikkatini dağıttığı ve cami adabına aykırı olduğu için."
+     "cevap": "İnsan ilişkileri (muamelat); aynı zamanda ahlak."
     },
     {
-     "s": "Hasta bir arkadaşınızı ziyaret ederken nelere dikkat edersiniz? İki örnek veriniz.",
+     "s": "Kevser suresine göre nimetlere şükür nasıl gösterilir?",
      "adim": [
-      "Kısa tutmak",
-      "Moral vermek, sessiz olmak"
+      "Namaz kılmak",
+      "Kurban kesmek"
      ],
-     "cevap": "Ziyareti kısa tutmak ve moral verici konuşmak."
+     "cevap": "Namaz kılarak ve kurban keserek."
     }
    ],
    "test": [
     {
-     "s": "Camiye girerken hangisi yapılmaz?",
+     "s": "Peygamberlerin ve geçmiş toplumların ibretli hikâyelerine ne denir?",
      "o": [
-      "Ayakkabıları çıkarmak",
-      "Telefonu kapatmak",
-      "Yüksek sesle konuşmak",
-      "Abdest almak"
+      "Kıssa",
+      "Hadis",
+      "Dua",
+      "Tefsir"
      ],
-     "d": 2,
-     "c": "Sessiz olunur."
+     "d": 0,
+     "c": "Kıssa."
     },
     {
-     "s": "Misafirliğe giderken hangisi adaba uygundur?",
+     "s": "Hangisi Kur'an'ın ana konularından biri değildir?",
      "o": [
-      "Habersiz ve gece yarısı gitmek",
-      "Önceden haber vermek",
-      "Ziyareti çok uzatmak",
-      "Kapıyı çalmadan girmek"
+      "İnanç",
+      "İbadet",
+      "Ahlak",
+      "Futbol kuralları"
+     ],
+     "d": 3,
+     "c": "Futbol kuralları."
+    },
+    {
+     "s": "Kevser suresi kaç ayettir?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "d": 0,
+     "c": "3 ayet."
+    },
+    {
+     "s": "Kevser suresinde hangi iki ibadet emredilir?",
+     "o": [
+      "Oruç ve hac",
+      "Namaz ve kurban",
+      "Zekât ve oruç",
+      "Hac ve umre"
      ],
      "d": 1,
-     "c": "Haber vermek."
+     "c": "Namaz ve kurban."
     },
     {
-     "s": "Cuma namazı kılınmayan küçük ibadet yerine ne denir?",
-     "o": [
-      "Cami",
-      "Mescit",
-      "Medrese",
-      "Türbe"
-     ],
-     "d": 1,
-     "c": "Mescit."
-    },
-    {
-     "s": "Camiye temiz ve abdestli gidilmelidir.",
+     "s": "Kevser suresi Kur'an'ın en kısa suresidir.",
      "dy": true,
-     "c": "Temizlik."
+     "c": "3 ayet."
     },
     {
-     "s": "Ev sahibi misafire ikramda bulunmamalıdır.",
-     "dy": false,
-     "c": "İkram güzel davranıştır."
-    },
-    {
-     "s": "Cuma namazı kılınan büyük ibadet yerine ne denir?",
+     "s": "Kur'an'da ibadetler, inanç ve ahlak dışında insanlar arası ilişkileri düzenleyen konulara ne ad verilir?",
      "d": [
-      "cami",
-      "camii"
+      "muamelat",
+      "muâmelât"
      ],
-     "c": "Cami."
+     "c": "Muamelat."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Ahmet bayram sabahı camiden çıkınca cemaatle selamlaştı, sonra dedesini ziyaret etti; masada sağ eliyle yedi ve sonunda \"Elhamdülillah\" dedi. Ahmet hangi adaplara uymuştur?",
+   "s": "Mushaf'ta Fâtiha ile başlayıp Nâs ile biten 114 sure var. Kevser 108., Nâs 114. sure ise Kevser'den sonra kaç sure gelir?",
    "adim": [
-    "Selamlaşma adabı",
-    "Ziyaret adabı",
-    "Yeme-içme adabı (sağ el, şükür)"
+    "114 − 108 = 6"
    ],
-   "cevap": "Selamlaşma, ziyaret ve yeme-içme adabına."
+   "cevap": "6 sure."
   },
   {
-   "s": "\"Nezaket\" kavramını bir örnekle açıklayınız.",
+   "s": "Kur'an-ı Kerim'in \"hayatı tüm yönleriyle ele alan bir rehber\" olduğunu iki ana konu örneğiyle açıklayınız.",
    "adim": [
-    "Nezaket: incelik, kibarlık",
-    "Örn. otobüste yaşlılara yer vermek"
+    "İbadet: kulluk",
+    "Muamelat: insan ilişkileri"
    ],
-   "cevap": "İnce ve kibar davranmak; örneğin otobüste yaşlıya yer vermek."
+   "cevap": "Hem ibadetleri hem insan ilişkilerini ve ahlakı düzenler."
   }
  ],
  "test": [
   {
-   "s": "Hangisi nezaket örneğidir?",
+   "s": "Mushaf'ın ilk suresi hangisidir?",
    "o": [
-    "Teşekkür etmek",
-    "Sıraya girmemek",
-    "Bağırmak",
-    "Söz kesmek"
-   ],
-   "d": 0,
-   "c": "Teşekkür."
-  },
-  {
-   "s": "Yemek hangi elle yenir?",
-   "o": [
-    "Sağ",
-    "Sol",
-    "İki elle",
-    "Fark etmez"
-   ],
-   "d": 0,
-   "c": "Sağ el."
-  },
-  {
-   "s": "Camiye hangi ayakla girilmesi tavsiye edilir?",
-   "o": [
-    "Sağ",
-    "Sol",
-    "İkisi birden",
-    "Fark etmez"
-   ],
-   "d": 0,
-   "c": "Sağ ayak."
-  },
-  {
-   "s": "Hangisi israfa örnektir?",
-   "o": [
-    "Tabaktaki yemeği bitirmek",
-    "Musluğu açık bırakmak",
-    "Ekmeği değerlendirmek",
-    "Işığı söndürmek"
+    "Bakara",
+    "Fâtiha",
+    "Alak",
+    "İhlas"
    ],
    "d": 1,
-   "c": "Su israfı."
+   "c": "Fâtiha."
   },
   {
-   "s": "Taziye ziyareti hangi durumda yapılır?",
+   "s": "Kur'an-ı Kerim ilk olarak nerede inmeye başlamıştır?",
    "o": [
-    "Düğünde",
-    "Vefat durumunda",
-    "Bayramda",
-    "Doğum gününde"
+    "Sevr mağarası",
+    "Hira mağarası",
+    "Medine",
+    "Taif"
    ],
    "d": 1,
-   "c": "Vefat."
+   "c": "Hira."
   },
   {
-   "s": "Konuşma adabına aykırı olan hangisidir?",
+   "s": "Kur'an'ın kitap hâlinde ilk kez toplanması kimin döneminde olmuştur?",
    "o": [
-    "Doğru söylemek",
-    "Gıybet etmek",
-    "Güzel söz söylemek",
-    "Dinlemek"
+    "Hz. Ebubekir",
+    "Hz. Ali",
+    "Hz. Ömer",
+    "Hz. Hamza"
    ],
-   "d": 1,
-   "c": "Gıybet."
+   "d": 0,
+   "c": "Hz. Ebubekir."
   },
   {
-   "s": "Selamı yaymak Peygamberimizin tavsiyelerindendir.",
+   "s": "Kur'an-ı Kerim'in en uzun suresi hangisidir?",
+   "o": [
+    "Bakara",
+    "Yasin",
+    "Kevser",
+    "Fâtiha"
+   ],
+   "d": 0,
+   "c": "Bakara."
+  },
+  {
+   "s": "\"Kur'an bütün insanlara ve her döneme seslenir.\" ifadesi hangi özelliği anlatır?",
+   "o": [
+    "Evrensellik",
+    "Kısalık",
+    "Yerellik",
+    "Değişkenlik"
+   ],
+   "d": 0,
+   "c": "Evrensellik."
+  },
+  {
+   "s": "\"Allah'ın birliği\" hangi ana konuya örnektir?",
+   "o": [
+    "İnanç",
+    "Kıssa",
+    "Muamelat",
+    "Ticaret"
+   ],
+   "d": 0,
+   "c": "İnanç."
+  },
+  {
+   "s": "Kur'an-ı Kerim yaklaşık 23 yılda indirilmiştir.",
    "dy": true,
-   "c": "Hadis."
+   "c": "610-632."
   },
   {
-   "s": "Ziyaretlerin uzun tutulması her zaman tavsiye edilir.",
+   "s": "Kevser suresi Medine'de inmiştir.",
    "dy": false,
-   "c": "Uzatmamak tavsiye edilir."
+   "c": "Mekke."
   },
   {
-   "s": "İncelik ve kibarlık anlamına gelen kavram nedir?",
+   "s": "Kur'an'ın 30 eşit parçasından her birine ne denir?",
    "d": [
-    "nezaket"
+    "cüz",
+    "cuz"
    ],
-   "c": "Nezaket."
+   "c": "Cüz."
   },
   {
-   "s": "Bir işi yaparken uyulması gereken güzel davranış kurallarına ne denir?",
+   "s": "Hicretten önce inen surelere ne denir?",
    "d": [
-    "adap",
-    "âdâp",
-    "adab"
+    "mekki",
+    "mekkî",
+    "mekki sure",
+    "mekki sureler"
    ],
-   "c": "Adap."
+   "c": "Mekki."
   }
  ]
 }

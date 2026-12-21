@@ -1,4 +1,5 @@
-"""8. sınıf Din Kültürü ve Ahlak Bilgisi (2018 programı) ünite kaynaklarını üretir: icerik/g8-din/uN.json"""
+"""ESKİ: Ünite yapısı artık tools/yaz_din_maarif.py ile Maarif programına göre düzenlenir; bu dosyayı yeniden çalıştırmayın.
+8. sınıf Din Kültürü ve Ahlak Bilgisi (2018 programı) ünite kaynaklarını üretir: icerik/g8-din/uN.json"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from yaz_g8_ing_ortak import tablo, mc, dy, ka, ex

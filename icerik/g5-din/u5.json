@@ -1,25 +1,23 @@
 {
  "no": 5,
- "ad": "Çevremizde Dinin İzleri",
- "saat": 15,
+ "ad": "Mimarimizde Dinî Motifler",
+ "saat": 10,
  "ciktilar": [
-  "DKAB.5.5.1",
-  "DKAB.5.5.2",
-  "DKAB.5.5.3",
-  "DKAB.5.5.4"
+  "DKAB.5.5.1 Dinin mimarimize etkisini çözümleyebilme",
+  "DKAB.5.5.2 Camilerin bölümlerini tanıyabilme",
+  "DKAB.5.5.3 Kültürümüzde yer alan cami örneklerini karşılaştırabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "Dinin mimari ve sanata yansımaları",
+   "ad": "Dinin mimarimize etkisi",
    "ciktilar": [
-    "DKAB.5.5.1 Dinin mimariye ve sanata etkilerini örneklerle açıklar",
-    "DKAB.5.5.2 Cami, minare ve diğer dinî yapıları tanır"
+    "DKAB.5.5.1 Dinin mimarimize etkisini çözümleyebilme"
    ],
    "anlatim": [
     {
-     "b": "Dinî mimari",
-     "h": "<table class='t'><tr><th>Yapı</th><th>Açıklama</th></tr><tr><td>Cami</td><td>Müslümanların toplu ibadet yeri</td></tr><tr><td>Minare</td><td>Ezanın okunduğu yüksek kule</td></tr><tr><td>Mihrap</td><td>İmamın namaz kıldırdığı, kıbleyi gösteren bölüm</td></tr><tr><td>Minber</td><td>Cuma ve bayramda hutbe okunan merdivenli kürsü</td></tr><tr><td>Kürsü</td><td>Vaaz verilen yer</td></tr><tr><td>Şadırvan</td><td>Abdest alınan çeşme</td></tr></table><p>Ünlü eserler: <b>Selimiye Camii</b> (Edirne, Mimar Sinan), <b>Süleymaniye Camii</b> (İstanbul), <b>Divriği Ulu Camii</b> (Sivas, UNESCO listesinde).</p>"
+     "b": "İbadet yerleri ve külliyeler",
+     "h": "<p>İslam'da ibadet için yapılan binalar mimarimizin en güzel örnekleridir. Cuma ve bayram namazlarının kılındığı büyük ibadet yerine <b>cami</b>, daha küçük ve genellikle cuma namazı kılınmayan ibadet yerine <b>mescit</b> denir.</p><p>Caminin çevresinde medrese, kütüphane, aşevi (imaret), hamam ve şifahane gibi yapılarla kurulan yapı topluluğuna <b>külliye</b> denir. Külliyeler ibadetin yanında eğitim, sağlık ve yardımlaşma merkezleriydi.</p>"
     },
     {
      "b": "Dinin sanata etkisi",
@@ -28,276 +26,285 @@
    ],
    "ornekler": [
     {
-     "s": "Camide imamın namaz kıldırdığı ve kıble yönünü gösteren bölüme ne denir?",
+     "s": "Süleymaniye Külliyesi'nde cami, medrese, imaret ve şifahane bulunur. Bu yapılar dinin hangi alanlara etkisini gösterir?",
      "adim": [
-      "Kıble yönündeki niş",
-      "Mihrap"
+      "Cami: ibadet",
+      "Medrese: eğitim",
+      "İmaret: yardımlaşma",
+      "Şifahane: sağlık"
      ],
-     "cevap": "Mihrap"
+     "cevap": "İbadet, eğitim, yardımlaşma ve sağlık."
     },
     {
-     "s": "Hat sanatı ile tezhip sanatı arasındaki farkı açıklayınız.",
+     "s": "Cami ile mescit arasındaki fark nedir?",
      "adim": [
-      "Hat: harflerle güzel yazı",
-      "Tezhip: altın ve boyalarla süsleme"
+      "Cami: cuma ve bayram namazı kılınır, büyüktür",
+      "Mescit: küçük, genellikle cuma kılınmaz"
      ],
-     "cevap": "Hat güzel yazı sanatı; tezhip ise yazı ve sayfaları süsleme sanatıdır."
+     "cevap": "Cuma ve bayram namazının kılınıp kılınmaması ve büyüklük."
+    }
+   ],
+   "test": [
+    {
+     "s": "Cami çevresindeki medrese, imaret, hamam gibi yapı topluluğuna ne denir?",
+     "o": [
+      "Külliye",
+      "Kervansaray",
+      "Saray",
+      "Kale"
+     ],
+     "d": 0,
+     "c": "Külliye."
+    },
+    {
+     "s": "Genellikle cuma namazı kılınmayan küçük ibadet yerine ne denir?",
+     "o": [
+      "Cami",
+      "Mescit",
+      "Medrese",
+      "Türbe"
+     ],
+     "d": 1,
+     "c": "Mescit."
+    },
+    {
+     "s": "Külliyelerde yoksullara yemek dağıtılan bölüm hangisidir?",
+     "o": [
+      "İmaret",
+      "Medrese",
+      "Minare",
+      "Mihrap"
+     ],
+     "d": 0,
+     "c": "İmaret."
+    },
+    {
+     "s": "Külliyeler yalnızca ibadet için kullanılırdı.",
+     "dy": false,
+     "c": "Eğitim, sağlık ve yardımlaşma da."
+    },
+    {
+     "s": "Mimar Sinan, Osmanlı döneminin ünlü mimarıdır.",
+     "dy": true,
+     "c": "Mimar Sinan."
+    },
+    {
+     "s": "Külliyelerde hastaların tedavi edildiği bölüme ne denir?",
+     "d": [
+      "şifahane",
+      "darüşşifa",
+      "dârüşşifa"
+     ],
+     "c": "Şifahane (darüşşifa)."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Camileri tanıyalım; kültürümüzden cami örnekleri",
+   "ciktilar": [
+    "DKAB.5.5.2 Camilerin bölümlerini tanıyabilme",
+    "DKAB.5.5.3 Kültürümüzde yer alan cami örneklerini karşılaştırabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Caminin bölümleri",
+     "h": "<table class='t'><tr><th>Bölüm</th><th>Ne işe yarar?</th></tr><tr><td>Mihrap</td><td>Kıble yönünü gösteren, imamın namaz kıldırdığı oyuk</td></tr><tr><td>Minber</td><td>Cuma ve bayramlarda hutbe okunan merdivenli yer</td></tr><tr><td>Kürsü</td><td>Vaaz verilen yükseltilmiş yer</td></tr><tr><td>Minare</td><td>Ezanın okunduğu yüksek kule; şerefe denen balkonları vardır</td></tr><tr><td>Kubbe</td><td>Ana mekânı örten yarım küre biçimli çatı</td></tr><tr><td>Şadırvan</td><td>Avluda abdest alınan musluklu yapı</td></tr><tr><td>Son cemaat yeri</td><td>Caminin girişindeki, namaza geç kalanların da kullandığı bölüm</td></tr><tr><td>Müezzin mahfili</td><td>Müezzinin bulunduğu yüksek bölüm</td></tr></table>"
+    },
+    {
+     "b": "Cami örnekleri",
+     "h": "<table class='t'><tr><th>Cami</th><th>Şehir</th><th>Öne çıkan özellik</th></tr><tr><td>Selimiye Camii</td><td>Edirne</td><td>Mimar Sinan'ın \"ustalık eserim\" dediği cami; UNESCO Dünya Mirası</td></tr><tr><td>Süleymaniye Camii</td><td>İstanbul</td><td>Mimar Sinan'ın \"kalfalık eserim\" dediği külliye</td></tr><tr><td>Sultanahmet Camii</td><td>İstanbul</td><td>Altı minaresi ve mavi çinileri</td></tr><tr><td>Divriği Ulu Camii ve Darüşşifası</td><td>Sivas</td><td>Taş işçiliği; UNESCO Dünya Mirası</td></tr><tr><td>Bursa Ulu Camii</td><td>Bursa</td><td>20 kubbesi ve hat yazıları</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir öğrenci camide imamın namaz kıldırdığı bölümle hutbe okunan bölümü karıştırıyor. Doğrusunu yazınız.",
+     "adim": [
+      "İmamın namaz kıldırdığı oyuk: mihrap",
+      "Hutbe okunan merdivenli yer: minber"
+     ],
+     "cevap": "Mihrap: namaz kıldırılan yer; minber: hutbe okunan yer."
+    },
+    {
+     "s": "Mimar Sinan'ın çıraklık, kalfalık ve ustalık eserleri hangileridir?",
+     "adim": [
+      "Çıraklık: Şehzade Camii",
+      "Kalfalık: Süleymaniye",
+      "Ustalık: Selimiye"
+     ],
+     "cevap": "Şehzade, Süleymaniye, Selimiye."
     }
    ],
    "test": [
     {
      "s": "Ezanın okunduğu yüksek kuleye ne denir?",
      "o": [
-      "Minber",
+      "Kubbe",
       "Minare",
       "Mihrap",
-      "Kubbe"
+      "Şadırvan"
      ],
      "d": 1,
      "c": "Minare."
     },
     {
+     "s": "Kıble yönünü gösteren bölüm hangisidir?",
+     "o": [
+      "Minber",
+      "Mihrap",
+      "Kürsü",
+      "Avlu"
+     ],
+     "d": 1,
+     "c": "Mihrap."
+    },
+    {
      "s": "Selimiye Camii hangi şehirdedir?",
      "o": [
-      "İstanbul",
-      "Edirne",
       "Bursa",
-      "Konya"
+      "Edirne",
+      "Konya",
+      "Sivas"
      ],
      "d": 1,
      "c": "Edirne."
     },
     {
-     "s": "Peygamberimizi öven şiirlere ne ad verilir?",
+     "s": "Abdest alınan musluklu yapıya ne denir?",
      "o": [
-      "Naat",
-      "Münacat",
-      "Tevhid",
-      "Mevlid"
+      "Şadırvan",
+      "Minber",
+      "Mahfil",
+      "Şerefe"
      ],
      "d": 0,
-     "c": "Naat."
-    },
-    {
-     "s": "Hat sanatı güzel yazı sanatıdır.",
-     "dy": true,
-     "c": "Hat."
-    },
-    {
-     "s": "Minber, abdest alınan çeşmedir.",
-     "dy": false,
-     "c": "Şadırvandır."
-    },
-    {
-     "s": "Abdest alınan çeşmeye ne denir?",
-     "d": [
-      "şadırvan",
-      "sadirvan"
-     ],
      "c": "Şadırvan."
-    }
-   ]
-  },
-  {
-   "no": 2,
-   "ad": "Dinin gündelik hayata ve kültüre yansımaları",
-   "ciktilar": [
-    "DKAB.5.5.3 Günlük dilde ve geleneklerde dinin izlerini fark eder",
-    "DKAB.5.5.4 Dinî motifli sosyal yardım kurumlarını tanır"
-   ],
-   "anlatim": [
-    {
-     "b": "Dildeki ve geleneklerdeki izler",
-     "h": "<table class='t'><tr><th>Söz / gelenek</th><th>Ne zaman söylenir/yapılır?</th></tr><tr><td>Bismillah</td><td>Bir işe başlarken</td></tr><tr><td>Elhamdülillah</td><td>Şükrederken</td></tr><tr><td>İnşallah</td><td>Gelecekte yapılacak bir iş için</td></tr><tr><td>Maşallah</td><td>Beğenilen bir şey karşısında</td></tr><tr><td>Allah kabul etsin</td><td>İbadet yapan birine</td></tr><tr><td>Hayırlı olsun</td><td>Yeni bir işte</td></tr></table><p>Doğumda kulağa ezan okunması, düğünde dua, vefatta mevlit, bayramlarda ziyaret dinin hayata yansımalarıdır.</p>"
     },
     {
-     "b": "Vakıf ve yardım kurumları",
-     "h": "<p><b>Vakıf</b>; bir malın gelirinin sürekli olarak bir hayır işine ayrılmasıdır. Osmanlı'da <b>imaret</b> (aşevi), <b>kervansaray</b>, <b>çeşme</b>, <b>sebil</b>, <b>darüşşifa</b> (hastane) ve <b>medrese</b>ler vakıflarla yaşatıldı.</p><p>Günümüzde Türkiye Diyanet Vakfı, Kızılay gibi kurumlar yardımlaşma kültürünü sürdürür.</p>"
-    }
-   ],
-   "ornekler": [
-    {
-     "s": "Bir arkadaşınız yeni bisikletini gösterdi. Beğeninizi dinî bir ifadeyle nasıl dile getirirsiniz?",
-     "adim": [
-      "Beğenilen şey karşısında",
-      "\"Maşallah\""
-     ],
-     "cevap": "Maşallah."
-    },
-    {
-     "s": "Osmanlı'da imaretlerin işlevi neydi?",
-     "adim": [
-      "İmaret = aşevi",
-      "Yoksullara, yolculara ücretsiz yemek"
-     ],
-     "cevap": "Yoksullara ve yolculara ücretsiz yemek vermek."
-    }
-   ],
-   "test": [
-    {
-     "s": "Bir işe başlarken hangi söz söylenir?",
-     "o": [
-      "Bismillah",
-      "Maşallah",
-      "Allah kabul etsin",
-      "Başınız sağ olsun"
-     ],
-     "d": 0,
-     "c": "Besmele."
-    },
-    {
-     "s": "Bir malın gelirinin sürekli bir hayır işine ayrılmasına ne denir?",
-     "o": [
-      "Vakıf",
-      "Vergi",
-      "Ticaret",
-      "Kervan"
-     ],
-     "d": 0,
-     "c": "Vakıf."
-    },
-    {
-     "s": "Osmanlı'da hastanelere ne ad verilirdi?",
-     "o": [
-      "Darüşşifa",
-      "İmaret",
-      "Kervansaray",
-      "Sebil"
-     ],
-     "d": 0,
-     "c": "Darüşşifa."
-    },
-    {
-     "s": "\"İnşallah\" gelecekte yapılacak bir iş için söylenir.",
+     "s": "Divriği Ulu Camii UNESCO Dünya Mirası listesindedir.",
      "dy": true,
-     "c": "İnşallah."
+     "c": "Sivas."
     },
     {
-     "s": "Kervansaraylar yolcuların konakladığı yapılardır.",
-     "dy": true,
-     "c": "Kervansaray."
-    },
-    {
-     "s": "Osmanlı'da yoksullara yemek verilen aşevine ne denirdi?",
+     "s": "Cuma ve bayramlarda hutbe okunan merdivenli yere ne denir?",
      "d": [
-      "imaret"
+      "minber"
      ],
-     "c": "İmaret."
+     "c": "Minber."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Mimar Sinan'ın \"ustalık eserim\" dediği cami hangisidir ve hangi şehirdedir?",
+   "s": "Bir camiyi gezen öğrenci \"kubbe, minare, mihrap, şadırvan\" gördüğünü yazıyor. Bunlardan hangisi caminin dışında, avluda bulunur?",
    "adim": [
-    "Mimar Sinan: Şehzade çıraklık, Süleymaniye kalfalık, Selimiye ustalık",
-    "Selimiye Edirne'dedir"
+    "Kubbe ve mihrap ana mekândadır",
+    "Minare dışarıdadır ama bina ile bağlıdır",
+    "Şadırvan avludadır"
    ],
-   "cevap": "Selimiye Camii, Edirne."
+   "cevap": "Şadırvan."
   },
   {
-   "s": "Bir mahallede bulunan çeşme, cami ve aşevi; dinin hangi alanlara yansıdığını gösterir?",
+   "s": "Külliyelerin toplum hayatına iki katkısını yazınız.",
    "adim": [
-    "Çeşme ve aşevi: sosyal yardım",
-    "Cami: ibadet ve mimari"
+    "Eğitim (medrese)",
+    "Yardımlaşma (imaret) ve sağlık (şifahane)"
    ],
-   "cevap": "Mimariye, ibadete ve sosyal yardımlaşmaya."
+   "cevap": "Eğitim ve yardımlaşma (ayrıca sağlık)."
   }
  ],
  "test": [
   {
-   "s": "Cuma hutbesi nerede okunur?",
+   "s": "Sultanahmet Camii'nin kaç minaresi vardır?",
    "o": [
-    "Mihrap",
-    "Minber",
-    "Minare",
-    "Şadırvan"
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "d": 2,
+   "c": "6."
+  },
+  {
+   "s": "Mimar Sinan'ın \"kalfalık eserim\" dediği cami hangisidir?",
+   "o": [
+    "Selimiye",
+    "Süleymaniye",
+    "Şehzade",
+    "Sultanahmet"
    ],
    "d": 1,
-   "c": "Minber."
+   "c": "Süleymaniye."
   },
   {
-   "s": "Kâğıdı su üzerine boyalarla desen yaparak süsleme sanatı hangisidir?",
+   "s": "Vaaz verilen yükseltilmiş yere ne denir?",
    "o": [
-    "Ebru",
-    "Hat",
-    "Çini",
-    "Minyatür"
+    "Kürsü",
+    "Mihrap",
+    "Şerefe",
+    "Kubbe"
    ],
    "d": 0,
-   "c": "Ebru."
+   "c": "Kürsü."
   },
   {
-   "s": "Süleyman Çelebi'nin ünlü eseri hangisidir?",
+   "s": "Minarenin balkonuna ne denir?",
    "o": [
-    "Mevlid",
-    "Divan",
-    "Mesnevi",
-    "Risale"
+    "Şerefe",
+    "Mahfil",
+    "Avlu",
+    "Revak"
    ],
    "d": 0,
-   "c": "Mevlid."
+   "c": "Şerefe."
   },
   {
-   "s": "Namaz kılan birine ne denir?",
+   "s": "20 kubbesiyle bilinen cami hangisidir?",
    "o": [
-    "Allah kabul etsin",
-    "Maşallah",
-    "Geçmiş olsun",
-    "Kolay gelsin"
+    "Bursa Ulu Camii",
+    "Selimiye",
+    "Divriği Ulu Camii",
+    "Kocatepe"
    ],
    "d": 0,
-   "c": "Kabul."
+   "c": "Bursa Ulu Camii."
   },
   {
-   "s": "Hangisi vakıf eseri değildir?",
+   "s": "Külliyede öğrencilerin eğitim gördüğü bölüm hangisidir?",
    "o": [
-    "Çeşme",
-    "Kervansaray",
+    "Medrese",
     "İmaret",
-    "Fabrika bacası"
-   ],
-   "d": 3,
-   "c": "Fabrika."
-  },
-  {
-   "s": "UNESCO Dünya Mirası listesindeki Divriği Ulu Camii hangi ildedir?",
-   "o": [
-    "Sivas",
-    "Konya",
-    "Bursa",
-    "Erzurum"
+    "Hamam",
+    "Şadırvan"
    ],
    "d": 0,
-   "c": "Sivas."
+   "c": "Medrese."
   },
   {
-   "s": "Yunus Emre ilahileriyle tanınan bir şairdir.",
-   "dy": true,
-   "c": "Yunus Emre."
-  },
-  {
-   "s": "Çini sanatı dinî yapılarda hiç kullanılmamıştır.",
+   "s": "Cami ile mescit aynı büyüklükte olmak zorundadır.",
    "dy": false,
-   "c": "Camilerde yaygındır."
+   "c": "Mescit daha küçüktür."
   },
   {
-   "s": "Güzel yazı sanatına ne denir?",
-   "d": [
-    "hat",
-    "hat sanatı",
-    "hüsnühat"
-   ],
-   "c": "Hat."
+   "s": "Son cemaat yeri caminin giriş bölümündedir.",
+   "dy": true,
+   "c": "Giriş."
   },
   {
-   "s": "Beğenilen bir şey karşısında söylenen dinî ifade nedir?",
+   "s": "Mimar Sinan'ın \"ustalık eserim\" dediği cami hangisidir?",
    "d": [
-    "maşallah",
-    "masallah"
+    "selimiye",
+    "selimiye camii"
    ],
-   "c": "Maşallah."
+   "c": "Selimiye."
+  },
+  {
+   "s": "Ana mekânı örten yarım küre biçimli çatıya ne denir?",
+   "d": [
+    "kubbe"
+   ],
+   "c": "Kubbe."
   }
  ]
 }

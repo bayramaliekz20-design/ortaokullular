@@ -17,7 +17,7 @@ Kullanılan resmî kaynaklar (hepsi indirildi, `arastirma/` klasöründe):
 
 Önemli bulgu: 2024 programı PDF'i ile sitedeki güncel program farklı. Örneğin 5. sınıf matematikte 2024 PDF'inde 8 tema ve 27 öğrenme çıktısı varken güncel sitede 7 tema ve 23 öğrenme çıktısı var (çarpanlar, bölünebilme ve asal sayılar 5. sınıftan çıkmış). Uygulama **güncel siteyi** esas alıyor.
 
-Henüz eksik: **Din Kültürü ve Ahlak Bilgisi** yıllık planı MEB'in TYMM plan sayfasında yer almıyor; başka bir resmî kaynaktan alınması gerekiyor. Ayrıca İngilizce 7. sınıf planı eski programın ünite adlarını kullanıyor; MEB'in yayımladığı hâliyle aktarıldı.
+**Din Kültürü ve Ahlak Bilgisi** (Aralık 2026): Maarif programı TYMM sitesinde ayrı bir adreste bulundu (tymm.meb.gov.tr/ogretim-programlari/din-kulturu-ve-ahlak-bilgisi-dersi-temel-egitim/6-9). Önceki sürüm 2018 programının ünite yapısını kullanıyordu; 20 ünitenin ancak bir kısmı örtüşüyordu. `tools/yaz_din_maarif.py` ile üniteler resmî ad, ders saati ve öğrenme çıktısı kodlarıyla yeniden kuruldu: örtüşen içerik doğru sınıfa taşındı (ör. Namaz 6→5, Ramazan ve Oruç 5→6, Mekke-Medine dönemi 6→7), eksik üniteler yazıldı (5: Kur'an-ı Kerim, Peygamber Kıssaları, Mimarimizde Dinî Motifler; 6: Peygamberliğinden Önce Hz. Muhammed, Kültürümüzdeki Dinî Motifler, Ahlaki Davranışlar; 7: Yaşayan Dünya Dinleri; 8: Kur'an ve İnsan, Müslümanların Bilim ve Kültüre Katkısı) ve programdaki "Bir sure/dua öğreniyorum" bölümleri eklendi (sure anlamları kendi cümlelerimizle özet). Ayrıca İngilizce 7. sınıf planı eski programın ünite adlarını kullanıyor; MEB'in yayımladığı hâliyle aktarıldı.
 
 ## 2. Açık kaynaklar ve telif
 

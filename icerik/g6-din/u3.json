@@ -1,302 +1,392 @@
 {
  "no": 3,
- "ad": "Zararlı Alışkanlıklar",
- "saat": 14,
+ "ad": "Ahlaki Davranışlar",
+ "saat": 12,
  "ciktilar": [
-  "DKAB.6.3.1",
-  "DKAB.6.3.2",
-  "DKAB.6.3.3",
-  "DKAB.6.3.4"
+  "DKAB.6.3.1 Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "DKAB.6.3.2 Merhametli olmayı yorumlayabilme",
+  "DKAB.6.3.3 Adap ve nezaket kurallarını özetleyebilme",
+  "DKAB.6.3.4 Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+  "DKAB.6.3.5 Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme"
  ],
  "konular": [
   {
    "no": 1,
-   "ad": "İslam'ın yasakladığı zararlı alışkanlıklar",
+   "ad": "Doğru sözlü ve merhametli olmak",
    "ciktilar": [
-    "DKAB.6.3.1 İslam'ın sağlığı korumaya verdiği önemi açıklar",
-    "DKAB.6.3.2 Sigara, alkol, uyuşturucu ve kumarın zararlarını açıklar"
+    "DKAB.6.3.1 Doğru sözlü olmayı kendi hayatına yansıtabilme",
+    "DKAB.6.3.2 Merhametli olmayı yorumlayabilme"
    ],
    "anlatim": [
     {
-     "b": "İslam ve sağlık",
-     "h": "<p>İslam'ın korumayı amaçladığı beş temel değer: <b>can, akıl, din, nesil ve mal</b>. Bu değerlere zarar veren her şey yasaklanmıştır.</p><p class='not'>\"Kendi ellerinizle kendinizi tehlikeye atmayın.\" (Bakara suresi, 195)</p>"
+     "b": "Doğru sözlülük",
+     "h": "<p><b>Doğruluk</b>; sözde, davranışta ve işte dürüst olmaktır. Peygamberimiz gençliğinde bile <b>el-Emîn</b> (güvenilir) diye anılmıştır. Yalan, güveni yok eder; doğruluk ise insanlar arasında güveni ve huzuru artırır.</p><table class='t'><tr><th>Doğruluk örneği</th><th>Doğruluğa aykırı</th></tr><tr><td>Hatasını kabul etmek</td><td>Suçu başkasına atmak</td></tr><tr><td>Sınavda kendi bilgisiyle cevap vermek</td><td>Kopya çekmek</td></tr><tr><td>Verdiği sözü tutmak</td><td>Sözünden dönmek</td></tr></table>"
     },
     {
-     "b": "Zararlı alışkanlıklar",
-     "h": "<table class='t'><tr><th>Alışkanlık</th><th>Zararı</th></tr><tr><td>Sigara</td><td>Akciğer ve kalp hastalıkları, bağımlılık, israf</td></tr><tr><td>Alkol</td><td>Aklı ve iradeyi zayıflatır, kazalara ve şiddete yol açar</td></tr><tr><td>Uyuşturucu</td><td>Beyne zarar verir, ölüme yol açabilir</td></tr><tr><td>Kumar</td><td>Malı yok eder, aile bağlarını koparır, düşmanlık doğurur</td></tr></table><p>Kur'an'da içki ve kumar \"şeytan işi pislikler\" olarak nitelenmiştir (Mâide suresi, 90).</p>"
+     "b": "Merhamet",
+     "h": "<p><b>Merhamet</b>; başkalarının acısını hissetmek ve onlara iyilik yapmaktır. Merhamet yalnız insanlara değil hayvanlara ve doğaya da gösterilir. Peygamberimiz, susuz kalan bir köpeğe su veren kişinin bu iyiliği sayesinde bağışlandığını anlatmıştır.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Kumar, İslam'ın korumayı amaçladığı hangi temel değere doğrudan zarar verir?",
+     "s": "Ali top oynarken komşunun camını kırıyor ve kimse görmüyor. Doğru sözlü biri olarak ne yapmalıdır?",
      "adim": [
-      "Kumar malı yok eder",
-      "Mal"
+      "Olanı komşusuna anlatır",
+      "Özür diler, zararı karşılamaya çalışır"
      ],
-     "cevap": "Mal (ve aile/nesil)."
+     "cevap": "Hatasını kabul edip özür dilemeli ve zararı telafi etmeli."
     },
     {
-     "s": "Alkol neden \"aklı korumak\" ilkesiyle çelişir?",
+     "s": "Merhametin hayvanlara yönelik iki örneğini yazınız.",
      "adim": [
-      "Alkol aklı ve iradeyi zayıflatır",
-      "Akıl korunması gereken temel değerdir"
+      "Sokak hayvanlarına su ve mama bırakmak",
+      "Hayvanlara eziyet etmemek"
      ],
-     "cevap": "Alkol aklı ve iradeyi zayıflattığı için."
+     "cevap": "Su-mama bırakmak, eziyet etmemek."
     }
    ],
    "test": [
     {
-     "s": "Hangisi İslam'ın korumayı amaçladığı beş temel değerden biri değildir?",
+     "s": "Peygamberimizin gençliğinde \"güvenilir\" anlamında aldığı ad nedir?",
      "o": [
-      "Can",
-      "Akıl",
-      "Mal",
-      "Şöhret"
-     ],
-     "d": 3,
-     "c": "Şöhret."
-    },
-    {
-     "s": "Akciğer hastalıklarına en çok yol açan alışkanlık hangisidir?",
-     "o": [
-      "Sigara",
-      "Spor",
-      "Kitap okumak",
-      "Uyumak"
+      "el-Emîn",
+      "Halil",
+      "Kelim",
+      "Sıddık"
      ],
      "d": 0,
-     "c": "Sigara."
+     "c": "el-Emîn."
     },
     {
-     "s": "Kur'an'da \"şeytan işi pislik\" olarak nitelenenler hangileridir?",
+     "s": "Hangisi doğruluğa aykırıdır?",
      "o": [
-      "İçki ve kumar",
-      "Oruç ve namaz",
-      "Ticaret ve tarım",
-      "Spor ve sanat"
+      "Kopya çekmek",
+      "Sözünü tutmak",
+      "Hatasını kabul etmek",
+      "Emaneti korumak"
      ],
      "d": 0,
-     "c": "Mâide 90."
+     "c": "Kopya."
     },
     {
-     "s": "İslam, insanın kendine zarar vermesini yasaklar.",
-     "dy": true,
-     "c": "Bakara 195."
+     "s": "Başkalarının acısını hissedip iyilik yapmaya ne denir?",
+     "o": [
+      "Merhamet",
+      "Kibir",
+      "Haset",
+      "İsraf"
+     ],
+     "d": 0,
+     "c": "Merhamet."
     },
     {
-     "s": "Kumar aile bağlarını güçlendirir.",
+     "s": "Merhamet yalnızca insanlara gösterilir.",
      "dy": false,
-     "c": "Koparır."
+     "c": "Hayvanlara ve doğaya da."
     },
     {
-     "s": "Bir maddeye veya davranışa karşı konulamaz istek duymaya ne denir?",
+     "s": "Yalan insanlar arasındaki güveni azaltır.",
+     "dy": true,
+     "c": "Güven."
+    },
+    {
+     "s": "Sözde, davranışta ve işte dürüst olmaya ne denir?",
      "d": [
-      "bağımlılık",
-      "bagimlilik"
+      "doğruluk",
+      "dürüstlük",
+      "sıdk"
      ],
-     "c": "Bağımlılık."
+     "c": "Doğruluk."
     }
    ]
   },
   {
    "no": 2,
-   "ad": "Kötü alışkanlıklardan korunma",
+   "ad": "Selamlaşma, konuşma ve yeme-içme adabı",
    "ciktilar": [
-    "DKAB.6.3.3 Zararlı alışkanlıklardan korunma yollarını açıklar",
-    "DKAB.6.3.4 Teknoloji bağımlılığı, israf ve kötü söz gibi alışkanlıklara karşı tutum geliştirir"
+    "DKAB.6.3.3 Adap ve nezaket kurallarını özetleyebilme"
    ],
    "anlatim": [
     {
-     "b": "Korunma yolları",
-     "h": "<table class='t'><tr><th>Yol</th><th>Açıklama</th></tr><tr><td>\"Hayır\" diyebilmek</td><td>Arkadaş baskısına karşı kararlı olmak</td></tr><tr><td>İyi arkadaş seçmek</td><td>Doğru yolda olan arkadaşlarla birlikte olmak</td></tr><tr><td>Boş zamanı değerlendirmek</td><td>Spor, sanat, kitap okuma</td></tr><tr><td>Aileyle iletişim</td><td>Sorunları aileyle ve öğretmenlerle paylaşmak</td></tr><tr><td>Yardım istemek</td><td>ALO 191 Uyuşturucu Danışma Hattı gibi kurumlara başvurmak</td></tr></table>"
+     "b": "Selamlaşma ve konuşma adabı",
+     "h": "<p><b>Adap</b>, bir işi yaparken uyulması gereken güzel davranış kurallarıdır; <b>nezaket</b> ise incelik ve kibarlıktır.</p><table class='t'><tr><th>Adap</th><th>Örnek davranış</th></tr><tr><td>Selamlaşma</td><td>\"Esselamü aleyküm\" – \"Ve aleyküm selam\"; tanıdık-tanımadık herkese selam vermek</td></tr><tr><td>Konuşma</td><td>Sözü kesmemek, yüksek sesle konuşmamak, doğru ve güzel söz söylemek</td></tr><tr><td>Dinleme</td><td>Karşıdakinin yüzüne bakmak, dikkatle dinlemek</td></tr></table><p>Hz. Muhammed: <i>\"Selamı aranızda yayınız.\"</i></p>"
     },
     {
-     "b": "Diğer kötü alışkanlıklar",
-     "h": "<p><b>Teknoloji bağımlılığı</b> (aşırı oyun, sosyal medya), <b>israf</b>, <b>yalan</b>, <b>kötü söz ve küfür</b>, <b>gıybet</b> (birinin arkasından konuşmak) da insana ve topluma zarar verir.</p><p>Peygamberimiz: <i>\"İki nimet vardır ki insanların çoğu onların kıymetini bilmez: sağlık ve boş vakit.\"</i></p>"
+     "b": "Yeme-içme adabı",
+     "h": "<p>Yemeğe <b>besmele</b> ile başlanır, sağ elle yenir, önümüzden yenir, israf edilmez, yemek sonunda <b>şükredilir</b> (\"Elhamdülillah\"). Yemeğin aşırısından kaçınılır; Peygamberimiz midenin üçte birini yemeğe, üçte birini suya, üçte birini nefese ayırmayı tavsiye etmiştir.</p>"
     }
    ],
    "ornekler": [
     {
-     "s": "Arkadaşı Kerem'e sigara teklif ediyor. Kerem ne yapmalıdır?",
+     "s": "Bir arkadaşınız \"Esselamü aleyküm\" dediğinde nasıl karşılık verirsiniz?",
      "adim": [
-      "Kararlı biçimde \"hayır\" demeli",
-      "Gerekirse ortamdan uzaklaşmalı, ailesine anlatmalı"
+      "Selama karşılık vermek bir görevdir",
+      "\"Ve aleyküm selam\""
      ],
-     "cevap": "Kararlı bir şekilde \"hayır\" demeli ve ortamdan uzaklaşmalıdır."
+     "cevap": "Ve aleyküm selam."
     },
     {
-     "s": "\"Sağlık ve boş vakit\" hadisi bize ne öğütler?",
+     "s": "Tabağına yiyebileceğinden fazla yemek alan bir öğrenci hangi adaba uymamıştır?",
      "adim": [
-      "İki büyük nimet",
-      "Kıymetini bilip doğru kullanmak"
+      "Fazla alınan yemek israf olur",
+      "Yeme-içme adabı israfı yasaklar"
      ],
-     "cevap": "Sağlığımızı ve boş zamanımızı iyi değerlendirmemizi."
+     "cevap": "Yeme-içme adabına (israf etmemek)."
     }
    ],
    "test": [
     {
-     "s": "Hangisi zararlı alışkanlıklardan korunma yolu değildir?",
+     "s": "Hangisi konuşma adabına uygundur?",
      "o": [
-      "Spor yapmak",
-      "İyi arkadaş seçmek",
-      "Merak edip denemek",
-      "Aileyle konuşmak"
+      "Sözü kesmek",
+      "Bağırarak konuşmak",
+      "Karşıdakini dikkatle dinlemek",
+      "Alay etmek"
      ],
      "d": 2,
-     "c": "Denemek risklidir."
+     "c": "Dinlemek."
     },
     {
-     "s": "Birinin arkasından hoşlanmayacağı şekilde konuşmaya ne denir?",
+     "s": "Yemeğe nasıl başlanır?",
      "o": [
-      "Gıybet",
-      "Şükür",
-      "Tevazu",
-      "Sabır"
+      "Besmele ile",
+      "Şikâyetle",
+      "Telefonla oynayarak",
+      "Ayakta"
      ],
      "d": 0,
-     "c": "Gıybet."
+     "c": "Besmele."
     },
     {
-     "s": "Gece geç saatlere kadar telefonla oyun oynamak hangi alışkanlığa örnektir?",
+     "s": "\"Adap\" kavramının anlamı nedir?",
      "o": [
-      "Teknoloji bağımlılığı",
-      "Cömertlik",
-      "Yardımseverlik",
-      "Tasarruf"
+      "Güzel davranış kuralları",
+      "Yasaklar listesi",
+      "İbadet türü",
+      "Bayram"
      ],
      "d": 0,
-     "c": "Teknoloji bağımlılığı."
+     "c": "Adap."
     },
     {
-     "s": "Boş zamanı spor ve sanatla değerlendirmek kötü alışkanlıklardan korur.",
+     "s": "Yemek sonunda şükretmek yeme-içme adabındandır.",
      "dy": true,
-     "c": "Korunma."
+     "c": "Şükür."
     },
     {
-     "s": "Arkadaş baskısıyla yapılan zararlı davranış sorumluluk doğurmaz.",
+     "s": "Selam yalnızca tanıdıklara verilir.",
      "dy": false,
-     "c": "Kişi kendi davranışından sorumludur."
+     "c": "Tanıdık-tanımadık herkese."
     },
     {
-     "s": "Uyuşturucu ile ilgili danışma hattının numarası nedir? (ALO ...)",
+     "s": "Selama verilen karşılık nedir? (Ve aleyküm ...)",
      "d": [
-      "191"
+      "selam",
+      "ve aleyküm selam"
      ],
-     "c": "ALO 191.",
-     "num": true
+     "c": "Ve aleyküm selam."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Vatanımızı sevmek; Kunut duaları",
+   "ciktilar": [
+    "DKAB.6.3.4 Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+    "DKAB.6.3.5 Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Vatan sevgisi",
+     "h": "<p><b>Vatan</b>, üzerinde özgürce yaşadığımız, ibadet ettiğimiz topraklardır. Vatanı sevmek; onu korumak, temiz tutmak, kurallara uymak ve ülkemize faydalı olmakla gösterilir. Vatan uğruna canını verene <b>şehit</b>, savaşa katılıp sağ dönene <b>gazi</b> denir. Şehitlerimizi rahmetle anar, gazilerimize saygı duyarız.</p>"
+    },
+    {
+     "b": "Bir dua öğreniyorum: Kunut duaları",
+     "h": "<p>Kunut duaları <b>vitir namazının</b> üçüncü rekâtında okunur. İki duadan oluşur; birincisi <i>\"Allâhümme innâ nesteînüke…\"</i> diye başlar.</p><p class='not'><b>Anlamı (özet):</b> Allah'ım! Senden yardım ister, bağışlanma diler, sana inanır ve güveniriz. Bize verdiğin nimetler için sana şükreder, nankörlük etmeyiz. Yalnız sana kulluk eder, rahmetini umar ve azabından korkarız.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Vatan sevgisini gösteren iki günlük davranış yazınız.",
+     "adim": [
+      "Parkı, okulu temiz tutmak",
+      "Kurallara uymak, kamu malını korumak"
+     ],
+     "cevap": "Çevreyi temiz tutmak ve kamu malını korumak."
+    },
+    {
+     "s": "Şehit ile gazi arasındaki fark nedir?",
+     "adim": [
+      "Şehit: vatan uğruna hayatını kaybeden",
+      "Gazi: savaşa katılıp sağ dönen"
+     ],
+     "cevap": "Şehit can verir, gazi sağ döner."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kunut duaları hangi namazda okunur?",
+     "o": [
+      "Vitir",
+      "Sabah",
+      "Cuma",
+      "Bayram"
+     ],
+     "d": 0,
+     "c": "Vitir namazı."
+    },
+    {
+     "s": "Vatan uğruna savaşa katılıp sağ dönen kişiye ne denir?",
+     "o": [
+      "Şehit",
+      "Gazi",
+      "Muhacir",
+      "Ensar"
+     ],
+     "d": 1,
+     "c": "Gazi."
+    },
+    {
+     "s": "Hangisi vatan sevgisinin göstergesi değildir?",
+     "o": [
+      "Kamu malına zarar vermek",
+      "Çevreyi korumak",
+      "Kurallara uymak",
+      "Ülkesine faydalı olmak"
+     ],
+     "d": 0,
+     "c": "Zarar vermek."
+    },
+    {
+     "s": "Kunut duaları iki duadan oluşur.",
+     "dy": true,
+     "c": "İki dua."
+    },
+    {
+     "s": "Vatan, yalnızca haritadaki bir çizgidir; duygusal değeri yoktur.",
+     "dy": false,
+     "c": "Vatan değerlidir."
+    },
+    {
+     "s": "Vatan uğruna hayatını kaybeden kişiye ne denir?",
+     "d": [
+      "şehit",
+      "şehid"
+     ],
+     "c": "Şehit."
     }
    ]
   }
  ],
  "ornekler": [
   {
-   "s": "Bir öğrenci harçlığının çoğunu şans oyunlarına harcıyor. Bu durumu İslam'ın temel değerleri açısından değerlendiriniz.",
+   "s": "Sınıfta kaybolan bir kalemi bulan Zeynep, kalemi sahibine veriyor; teneffüste de yaşlı bir bekçiye yardım ediyor. Zeynep hangi iki ahlaki davranışı gösteriyor?",
    "adim": [
-    "Şans oyunu kumar türüdür",
-    "Malı korumak ilkesine aykırıdır"
+    "Kalemi vermek: dürüstlük, emanete saygı",
+    "Bekçiye yardım: merhamet"
    ],
-   "cevap": "Kumar türü olduğundan yasaktır ve malı koruma ilkesine aykırıdır."
+   "cevap": "Doğruluk ve merhamet."
   },
   {
-   "s": "Sigara içmenin israfla ilişkisini açıklayınız.",
+   "s": "\"Selam vermek, teşekkür etmek, izin istemek\" hangi kavramın örnekleridir?",
    "adim": [
-    "Sigaraya para harcanır",
-    "Sağlık da kaybedilir"
+    "Bunlar görgü kurallarıdır"
    ],
-   "cevap": "Hem para hem sağlık boşa harcanır; bu israftır."
+   "cevap": "Adap ve nezaket."
   }
  ],
  "test": [
   {
-   "s": "Hangisi canı korumaya yöneliktir?",
+   "s": "Hangisi merhamete örnektir?",
    "o": [
-    "Emniyet kemeri takmak",
-    "Sigara içmek",
-    "Uyuşturucu kullanmak",
-    "Alkollü araç kullanmak"
+    "Yaralı bir kuşu veterinere götürmek",
+    "Hayvanlara taş atmak",
+    "Arkadaşıyla alay etmek",
+    "Sıra kavgası yapmak"
    ],
    "d": 0,
-   "c": "Can güvenliği."
+   "c": "Merhamet."
   },
   {
-   "s": "Bakara suresi 195. ayette ne yasaklanır?",
+   "s": "Vitir namazının kaçıncı rekâtında kunut duaları okunur?",
    "o": [
-    "Kendini tehlikeye atmak",
-    "Ticaret",
-    "Yolculuk",
-    "Spor"
+    "Birinci",
+    "İkinci",
+    "Üçüncü",
+    "Dördüncü"
    ],
-   "d": 0,
-   "c": "Tehlike."
+   "d": 2,
+   "c": "Üçüncü."
   },
   {
-   "s": "İçki ve kumarın yasaklandığı sure hangisidir?",
+   "s": "Hangisi nezaket kurallarından biridir?",
    "o": [
-    "Mâide",
-    "İhlas",
-    "Fatiha",
-    "Kevser"
-   ],
-   "d": 0,
-   "c": "Mâide 90."
-  },
-  {
-   "s": "Kötü alışkanlığı olan bir arkadaşa nasıl yardım edilir?",
-   "o": [
-    "Onu dışlayarak",
-    "Güvendiği bir büyüğe ulaşmasını sağlayarak",
-    "Alay ederek",
-    "Görmezden gelerek"
+    "Konuşanın sözünü kesmek",
+    "İzin isteyerek odaya girmek",
+    "Yüksek sesle bağırmak",
+    "Teşekkür etmemek"
    ],
    "d": 1,
-   "c": "Destek."
+   "c": "İzin istemek."
   },
   {
-   "s": "Hangisi israfa örnektir?",
+   "s": "\"Sözünde durmak\" hangi değerle ilgilidir?",
    "o": [
-    "Yemeği bitirmek",
-    "Gereksiz yere ışık yakmak",
-    "Kıyafeti tamir etmek",
-    "Suyu kapatmak"
-   ],
-   "d": 1,
-   "c": "İsraf."
-  },
-  {
-   "s": "Kötü söz ve küfür hangi değere zarar verir?",
-   "o": [
-    "Toplumsal ilişkiler ve saygı",
-    "Hava durumu",
-    "Ticaret",
-    "Tarım"
+    "Doğruluk",
+    "Cimrilik",
+    "Kibir",
+    "İsraf"
    ],
    "d": 0,
-   "c": "İlişkiler."
+   "c": "Doğruluk."
   },
   {
-   "s": "Uyuşturucu beyne kalıcı zarar verebilir.",
+   "s": "Kunut dualarında Allah'a karşı hangi tutumdan uzak durulacağı söylenir?",
+   "o": [
+    "Nankörlük",
+    "Şükür",
+    "Güven",
+    "Umut"
+   ],
+   "d": 0,
+   "c": "Nankörlük."
+  },
+  {
+   "s": "Şehitleri anmak hangi değeri gösterir?",
+   "o": [
+    "Vefa",
+    "Bencillik",
+    "İsraf",
+    "Haset"
+   ],
+   "d": 0,
+   "c": "Vefa."
+  },
+  {
+   "s": "Kopya çekmek doğruluk ilkesine aykırıdır.",
    "dy": true,
-   "c": "Zarar."
+   "c": "Dürüstlük."
   },
   {
-   "s": "Sigara yalnızca içen kişiye zarar verir.",
-   "dy": false,
-   "c": "Pasif içicilere de zarar verir."
+   "s": "Gazi, vatan için savaşa katılıp sağ dönen kişidir.",
+   "dy": true,
+   "c": "Gazi."
   },
   {
-   "s": "İslam'ın korumayı amaçladığı beş değerden biri olan \"düşünme yetisi\"ne ne denir?",
+   "s": "Görgü, incelik ve güzel davranış kurallarına ne denir?",
    "d": [
-    "akıl",
-    "akil"
+    "adap",
+    "âdap",
+    "adab"
    ],
-   "c": "Akıl."
+   "c": "Adap."
   },
   {
-   "s": "Bir şeyi gereksiz yere harcamaya ne denir?",
+   "s": "Başkalarının acısını hissedip iyilik yapma duygusuna ne denir?",
    "d": [
-    "israf"
+    "merhamet"
    ],
-   "c": "İsraf."
+   "c": "Merhamet."
   }
  ]
 }
