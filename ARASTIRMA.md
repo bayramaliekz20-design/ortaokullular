@@ -185,6 +185,12 @@ Matematik.ai süzgeci (`tools/acik_havuz.py`): 24.160 kayıttan 5-8. sınıf ço
 
 LGS ortalamaları (`tools/odsgm_ortalama.py` → `data/ortalama.json`): 2019-2022 için rapordaki doğru cevap ortalaması, 2025-2026 için güçlük × soru sayısı (yaklaşık). 2023 ve 2024 raporlarında test ortalaması yok.
 
+### Özgün soru havuzu: 7. ve 8. sınıf matematik
+
+Açık kaynakta 7-8. sınıf görselsiz matematik sorusu az olduğu için (6 ve 17) `tools/yaz_ozgun_mat.py` yazıldı: her konu için 1-3 soru kalıbı, sayılar her soruda değişir; doğru cevap ve çeldiriciler (tipik öğrenci hataları: işlem önceliği, üs kuralı, işaret, iki kare farkı vb.) programla hesaplanır. 7. sınıf 22 konu 440 soru, 8. sınıf 27 konu 540 soru (`data/ozgun/`). Her kalıptan örnekler tek tek okundu; sayılara gelen ekler (20'ye, 5'in, 9'dan) Türkçe ses uyumuyla üretilir. Uygulamada ders sayfasında "Özgün soru havuzu".
+
+Instagram ve benzeri sosyal medya sayfalarındaki sorular alınmadı: telif sayfa sahibine ya da yayınevine ait ve Instagram otomatik içerik toplamayı yasaklıyor. Sahibi yazılı izin verirse kaynak gösterilerek eklenebilir.
+
 ### Telif
 
 MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya bakın). Yayınevi, dershane ve özel sitelerin soru bankaları kopyalanmaz; onların yerine aynı soru tiplerinde özgün sorular yazılır.

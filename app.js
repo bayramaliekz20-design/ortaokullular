@@ -587,45 +587,54 @@ async function startYeni(sinav, g, d) {
 }
 
 
-/* ----- açık lisanslı ek soru havuzu (Matematik.ai, CC BY 4.0) ----- */
-let havIdx = null;
-async function havuzIdx() { return havIdx ||= await load('acik/index.json').catch(() => ({ dersler: [] })); }
+/* ----- ek soru havuzları: açık lisanslı (Matematik.ai, CC BY 4.0) ve Ortaokullular özgün ----- */
 const HAV_NOT = `Kaynak: <a href="https://matematik.ai/" target="_blank" rel="noopener">Matematik.ai</a> (ZONTROY Yazılım A.Ş.) açık veri setleri, <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" target="_blank" rel="noopener">CC BY 4.0</a>. Görselsiz, çözümlü sorular seçildi; biçim dönüştürüldü. Bu sorular Ortaokullular tarafından yazılmadı; içerik yapay zekâ destekli üretilmiş olabilir, hata görürsen kitabınla karşılaştır.`;
-function havHead(g, d, alt) {
+const HAV = {
+  h: { dir: 'acik', ad: 'Ek soru havuzu', alt: 'açık kaynak', not: HAV_NOT, ic: '+' },
+  o: { dir: 'ozgun', ad: 'Özgün soru havuzu', alt: 'Ortaokullular', ic: '∞',
+    not: 'Bu sorular Ortaokullular için yazıldı. Sayılar her denemede değişir; doğru cevaplar ve çözümler program tarafından hesaplanır.' }
+};
+const havIdx = {};
+async function havuzIdx(src) { return havIdx[src] ||= await load(`${HAV[src].dir}/index.json`).catch(() => ({ dersler: [] })); }
+function havHead(src, g, d, alt) {
   const m = katalog.dersler[d];
-  return `<section class="shead"><div class="wrap"><div class="crumb"><a href="#g${g}-${d}">${esc(m.ad)}</a> · ${g}. sınıf</div><h1>Ek soru havuzu</h1><div>${esc(alt)}</div></div></section>`;
+  return `<section class="shead"><div class="wrap"><div class="crumb"><a href="#g${g}-${d}">${esc(m.ad)}</a> · ${g}. sınıf</div><h1>${HAV[src].ad}</h1><div>${esc(alt)}</div></div></section>`;
 }
 async function havuzLink(g, d) {
-  const x = (await havuzIdx()).dersler.find(e => e.sinif === g && e.ders === d);
-  return x ? `<div class="unit"><ul class="klist"><li class="end"><a href="#h-${g}-${d}"><span class="ic">+</span><span>Ek soru havuzu (açık kaynak, ${x.soru} soru)</span><span class="st">${x.konular.length} konu</span></a></li></ul></div>` : '';
+  let li = '';
+  for (const src of ['o', 'h']) {
+    const x = (await havuzIdx(src)).dersler.find(e => e.sinif === g && e.ders === d);
+    if (x) li += `<li class="end"><a href="#${src}-${g}-${d}"><span class="ic">${HAV[src].ic}</span><span>${HAV[src].ad} (${HAV[src].alt}, ${x.soru} soru)</span><span class="st">${x.konular.length} konu</span></a></li>`;
+  }
+  return li ? `<div class="unit"><ul class="klist">${li}</ul></div>` : '';
 }
-async function viewHavuz(g, d) {
+async function viewHavuz(src, g, d) {
   navOn('ana');
-  const x = (await havuzIdx()).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];
+  const x = (await havuzIdx(src)).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];
   if (!x || !m) return notFound();
   setColor(m.renk);
-  $app.innerHTML = havHead(g, d, `${m.ad} · ${x.soru} çözümlü soru · açık kaynak`) + `<div class="wrap"><div class="units">
+  const k_ = S.exams[`${src}-${g}-${d}-k`];
+  $app.innerHTML = havHead(src, g, d, `${m.ad} · ${x.soru} çözümlü soru · ${HAV[src].alt}`) + `<div class="wrap"><div class="units">
     <div class="box key">Konu anlatımı ve testlerden sonra fazladan pratik için. Her seferinde konudan rastgele 10 soru gelir; yanlışların Yanlışlarım sayfasına eklenir.</div>
     <div class="unit"><ul class="klist">
-      <li class="end"><a href="#h-${g}-${d}-k"><span class="ic">★</span><span>Karışık 10 soru (tüm konular)</span><span class="st">${S.exams[`h-${g}-${d}-k`] ? 'Net: ' + S.exams[`h-${g}-${d}-k`].net : ''}</span></a></li>
-      ${x.konular.map(([ad, n], i) => { const r = S.exams[`h-${g}-${d}-${i}`];
-        return `<li><a href="#h-${g}-${d}-${i}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : i + 1}</span><span>${esc(ad)}</span><span class="st ${r ? 'done' : ''}">${r ? 'Net: ' + r.net : n + ' soru'}</span></a></li>`; }).join('')}
+      <li class="end"><a href="#${src}-${g}-${d}-k"><span class="ic">★</span><span>Karışık 10 soru (tüm konular)</span><span class="st">${k_ ? 'Net: ' + k_.net : ''}</span></a></li>
+      ${x.konular.map(([ad, n], i) => { const r = S.exams[`${src}-${g}-${d}-${i}`];
+        return `<li><a href="#${src}-${g}-${d}-${i}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : i + 1}</span><span>${esc(ad)}</span><span class="st ${r ? 'done' : ''}">${r ? 'Net: ' + r.net : n + ' soru'}</span></a></li>`; }).join('')}
     </ul></div>
-    <p class="prog-note">${HAV_NOT}</p></div></div>`;
+    <p class="prog-note">${HAV[src].not}</p></div></div>`;
 }
-async function startHavuz(g, d, ki) {
-  const x = (await havuzIdx()).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];
+async function startHavuz(src, g, d, ki) {
+  const x = (await havuzIdx(src)).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];
   if (!x || !m || (ki !== 'k' && !x.konular[+ki])) return notFound();
-  const data = await load(`acik/g${g}-${d}.json`);
+  const data = await load(`${HAV[src].dir}/g${g}-${d}.json`);
   const hepsi = data.konular.flatMap((k, i) => k.qs.map((q, j) => ({ ...q, _k: i, _j: j })));
   const havuz = ki === 'k' ? hepsi : hepsi.filter(q => q._k === +ki);
-  const r = rng(Date.now());
-  const qs = shuffle(havuz, r).slice(0, 10).map(({ u, _k, _j, ...q }) => ({ ...q, _t: 0, _wid: `h:${g}-${d}-${_k}-${_j}` }));
+  const qs = shuffle(havuz, rng(Date.now())).slice(0, 10).map(({ u, _k, _j, ...q }) => ({ ...q, _t: 0, _wid: `${src}:${g}-${d}-${_k}-${_j}` }));
   const ad = ki === 'k' ? 'Karışık' : data.konular[+ki].ad;
-  const o = { id: 'h', ad, sure: qs.length * 2 };
-  run = { key: `h-${g}-${d}-${ki}`, sv: { id: 'h', ad: 'Ek soru havuzu', renk: m.renk, ceza: 3 }, g, no: 0, o, tests: [{ ders: d, ad: m.ad, qs }], qs,
-    ans: Array(qs.length).fill(null), i: 0, end: Date.now() + o.sure * 60000, start: Date.now(), done: false, title: `Ek sorular · ${ad}`,
-    again: () => startHavuz(g, d, ki), back: `#h-${g}-${d}`, not: HAV_NOT, head: alt => havHead(g, d, alt) };
+  const o = { id: src, ad, sure: qs.length * 2 };
+  run = { key: `${src}-${g}-${d}-${ki}`, sv: { id: src, ad: HAV[src].ad, renk: m.renk, ceza: 3 }, g, no: 0, o, tests: [{ ders: d, ad: m.ad, qs }], qs,
+    ans: Array(qs.length).fill(null), i: 0, end: Date.now() + o.sure * 60000, start: Date.now(), done: false, title: `${src === 'o' ? 'Özgün' : 'Ek'} sorular · ${ad}`,
+    again: () => startHavuz(src, g, d, ki), back: `#${src}-${g}-${d}`, not: HAV[src].not, head: alt => havHead(src, g, d, alt) };
   drawRun();
 }
 
@@ -856,8 +865,8 @@ async function route() {
     x = h.match(/^s-oyss-([5-8])-y-([a-z]+)-(\d-\d)$/);
     if (x) return viewYazili(x[1], x[2], x[3]);
     if (/^c-[a-z]+-\d{4}-[5-8]-[a-z]+$/.test(h)) return viewCikmis(h.slice(2));
-    x = h.match(/^h-([5-8])-([a-z]+)(?:-(k|\d+))?$/);
-    if (x) return x[3] ? startHavuz(x[1], x[2], x[3]) : viewHavuz(x[1], x[2]);
+    x = h.match(/^([ho])-([5-8])-([a-z]+)(?:-(k|\d+))?$/);
+    if (x) return x[4] ? startHavuz(x[1], x[2], x[3], x[4]) : viewHavuz(x[1], x[2], x[3]);
     x = h.match(/^y-([a-z]+)-([5-8])-([a-z]+)$/);
     if (x) return startYeni(x[1], x[2], x[3]);
     const m = h.match(/^g([5-8])-([a-z]+)(?:-u(\d+))?(?:-k(\d+))?(-ornek|-test)?$/);

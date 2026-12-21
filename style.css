@@ -195,3 +195,4 @@ table.t{margin:12px 0}
 .bub[disabled] { cursor: default; }
 @media (max-width:480px){table.t{font-size:14px}table.t td,table.t th{padding:6px 6px}}
 @media (max-width:480px){.runbar .wrap{padding:8px 16px;gap:8px}.runbar b{font-size:14px;min-width:0;flex-basis:100%}}
+.ovl{text-decoration:overline}

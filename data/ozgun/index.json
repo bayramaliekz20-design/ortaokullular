@@ -1,0 +1,215 @@
+{
+"kaynak": "Ortaokullular",
+"dersler": [
+{
+"sinif": "7",
+"ders": "mat",
+"soru": 440,
+"konular": [
+[
+"Tam sayılar ve rasyonel sayılar",
+20
+],
+[
+"Rasyonel sayıların ondalık gösterimi",
+20
+],
+[
+"Rasyonel sayıları karşılaştırma ve sıralama",
+20
+],
+[
+"Rasyonel sayılarla işlemler",
+20
+],
+[
+"Eş küplerle yapılar ve görünümleri",
+20
+],
+[
+"Dikdörtgenler prizmasının yüzey alanı",
+20
+],
+[
+"Dikdörtgenler prizmasının hacmi ve hacim birimleri",
+20
+],
+[
+"Yüzey alanı ve hacim problemleri",
+20
+],
+[
+"Sürekli veri, gösterimler ve merkezî eğilim",
+20
+],
+[
+"İstatistiksel sonuçları tartışma",
+20
+],
+[
+"Yansıma dönüşümü",
+20
+],
+[
+"Orta dikme ve açıortay inşası",
+20
+],
+[
+"Üçgende kenarortay, açıortay ve yükseklik",
+20
+],
+[
+"Oran",
+20
+],
+[
+"Orantı ve doğru orantı",
+20
+],
+[
+"Olay, tümleyen ve eş olasılık",
+20
+],
+[
+"Ayrık olan ve olmayan olaylar",
+20
+],
+[
+"Cebirsel ifadelerle işlemler",
+20
+],
+[
+"Denklemler ve eşitsizlikler",
+20
+],
+[
+"Sayı özellikleri, ispat ve algoritmalar",
+20
+],
+[
+"Dairenin ve daire diliminin alanı",
+20
+],
+[
+"Eşkenar dörtgen ve yamuğun alanı",
+20
+]
+]
+},
+{
+"sinif": "8",
+"ders": "mat",
+"soru": 540,
+"konular": [
+[
+"Çarpanlar ve asal çarpanlara ayırma",
+20
+],
+[
+"EBOB, EKOK ve aralarında asal sayılar",
+20
+],
+[
+"Tam sayıların kuvvetleri",
+20
+],
+[
+"Üslü ifadelerle işlemler",
+20
+],
+[
+"Ondalık gösterimler ve bilimsel gösterim",
+20
+],
+[
+"Tam kare sayılar ve karekök",
+20
+],
+[
+"Kareköklü ifadelerle işlemler",
+20
+],
+[
+"Ondalık ifadelerin karekökü ve gerçek sayılar",
+20
+],
+[
+"Çizgi ve sütun grafikleri",
+20
+],
+[
+"Grafikler arası dönüşümler",
+20
+],
+[
+"Olası durumlar ve eşit şans",
+20
+],
+[
+"Basit bir olayın olasılığını hesaplama",
+20
+],
+[
+"Cebirsel ifadelerle çarpma",
+20
+],
+[
+"Özdeşlikler ve çarpanlara ayırma",
+20
+],
+[
+"Birinci dereceden bir bilinmeyenli denklemler",
+20
+],
+[
+"Koordinat sistemi ve doğrusal ilişkiler",
+20
+],
+[
+"Doğrunun eğimi",
+20
+],
+[
+"Eşitsizlikleri ifade etme ve sayı doğrusunda gösterme",
+20
+],
+[
+"Eşitsizlikleri çözme",
+20
+],
+[
+"Yardımcı elemanlar, kenar ve açı ilişkileri",
+20
+],
+[
+"Üçgen inşası ve Pisagor bağıntısı",
+20
+],
+[
+"Eş ve benzer şekiller",
+20
+],
+[
+"Öteleme ve yansıma",
+20
+],
+[
+"Ardışık dönüşümler",
+20
+],
+[
+"Prizmalar",
+20
+],
+[
+"Silindir: yüzey alanı ve hacim",
+20
+],
+[
+"Piramit ve koni",
+20
+]
+]
+}
+]
+}
