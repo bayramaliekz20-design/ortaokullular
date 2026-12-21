@@ -42,7 +42,9 @@
       "Geleneklerimiz",
       "İletişim ve Sosyal İlişkiler",
       "Sağlıklı Yaşıyorum"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g5-tr.json"
     },
     "mat": {
      "hazir": true,
@@ -78,7 +80,9 @@
       "Yaşayan Demokrasimiz",
       "Hayatımızdaki Ekonomi",
       "Teknoloji ve Sosyal Bilimler"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g5-sos.json"
     },
     "ing": {
      "uniteler": [
@@ -108,7 +112,9 @@
       "İletişim ve Sosyal İlişkiler",
       "Bilim ve Teknoloji",
       "Lider Ruhlar"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g6-tr.json"
     },
     "mat": {
      "uniteler": [
@@ -144,7 +150,9 @@
       "Yaşayan Demokrasimiz",
       "Hayatımızdaki Ekonomi",
       "Teknoloji ve Sosyal Bilimler"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g6-sos.json"
     },
     "ing": {
      "uniteler": [
@@ -174,7 +182,9 @@
       "Türk Sanatı",
       "Okuma Kültürü",
       "Hak ve Sorumluluklar"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g7-tr.json"
     },
     "mat": {
      "uniteler": [
@@ -212,7 +222,9 @@
       "Yaşayan Demokrasimiz",
       "Hayatımızdaki Ekonomi",
       "Teknoloji ve Sosyal Bilimler"
-     ]
+     ],
+     "hazir": true,
+     "dosya": "g7-sos.json"
     },
     "ing": {
      "uniteler": [

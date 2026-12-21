@@ -1,0 +1,299 @@
+{
+ "no": 4,
+ "ad": "İletişim ve Sosyal İlişkiler",
+ "saat": 31,
+ "ciktilar": [
+  "TR.6.4.1",
+  "TR.6.4.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Metin türleri",
+   "ciktilar": [
+    "TR.6.4.1 Metin türlerini ayırt eder ve özelliklerine uygun yazar"
+   ],
+   "anlatim": [
+    {
+     "b": "Öyküleyici türler",
+     "h": "<table class='t'><tr><th>Tür</th><th>Özellik</th></tr><tr><td>Hikâye</td><td>Gerçek ya da gerçeğe uygun olayları anlatır; olay, kişi, yer, zaman</td></tr><tr><td>Masal</td><td>Olağanüstü olaylar, belirsiz yer ve zaman; \"Bir varmış bir yokmuş\" tekerlemesi</td></tr><tr><td>Fabl</td><td>Hayvanların konuşturulduğu, sonunda ders veren kısa hikâye</td></tr><tr><td>Anı (hatıra)</td><td>Yazarın kendi yaşadığı, geçmişte kalmış olayları anlatması; 1. kişi</td></tr></table>"
+    },
+    {
+     "b": "Kişisel ve bilgilendirici türler",
+     "h": "<table class='t'><tr><th>Tür</th><th>Özellik</th></tr><tr><td>Günlük</td><td>Günü gününe tutulan, tarih atılan kişisel yazı</td></tr><tr><td>Mektup</td><td>Uzaktaki birine yazılan; tarih, hitap, selamlama, imza bölümleri</td></tr><tr><td>Kılavuz (rehber) metin</td><td>Bir işin nasıl yapılacağını adım adım anlatır</td></tr><tr><td>Haber</td><td>Güncel bir olayı 5N1K sorularına cevap vererek nesnel anlatır</td></tr></table><p class='not'>Anı ile günlük karıştırılmamalıdır: Günlük o günün olaylarını anlatır ve tarih atılır; anı ise yıllar sonra geçmişi hatırlayarak yazılır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"12 Mart 2026, Perşembe. Bugün yeni mahallemizdeki ilk günümdü. Komşu çocukları beni oyuna çağırdı...\" Bu metin hangi türdedir?",
+     "adim": [
+      "Tarih atılmış",
+      "O günün olayları anlatılıyor",
+      "1. kişi"
+     ],
+     "cevap": "Günlük"
+    },
+    {
+     "s": "Bir tilki ile karganın konuştuğu ve sonunda \"Dalkavuklara inanmamalı\" dersi verilen metin hangi türdedir?",
+     "adim": [
+      "Hayvanlar konuşturulmuş",
+      "Sonunda ders veriliyor"
+     ],
+     "cevap": "Fabl"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Bir varmış bir yokmuş\" tekerlemesi hangi türün özelliğidir?",
+     "o": [
+      "Hikâye",
+      "Masal",
+      "Anı",
+      "Haber"
+     ],
+     "d": 1,
+     "c": "Masal."
+    },
+    {
+     "s": "Yazarın geçmişte kendi yaşadıklarını anlattığı tür hangisidir?",
+     "o": [
+      "Fabl",
+      "Anı",
+      "Masal",
+      "Kılavuz"
+     ],
+     "d": 1,
+     "c": "Anı."
+    },
+    {
+     "s": "Bir işin nasıl yapılacağını adım adım anlatan metin türü hangisidir?",
+     "o": [
+      "Kılavuz metin",
+      "Masal",
+      "Şiir",
+      "Anı"
+     ],
+     "d": 0,
+     "c": "Kılavuz."
+    },
+    {
+     "s": "Mektupta tarih, hitap ve imza bölümleri bulunur.",
+     "dy": true,
+     "c": "Yapı."
+    },
+    {
+     "s": "Haber metinleri öznel bir dille yazılır.",
+     "dy": false,
+     "c": "Nesnel yazılır."
+    },
+    {
+     "s": "Haber metinlerinde cevaplanan altı soru kısaca nasıl ifade edilir?",
+     "d": [
+      "5N1K",
+      "5n1k"
+     ],
+     "c": "5N1K."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İsim ve sıfat tamlamaları",
+   "ciktilar": [
+    "TR.6.4.2 İsim ve sıfat tamlamalarını ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "İsim tamlamaları",
+     "h": "<p>İki ismin anlamca birbirini tamamlamasıyla oluşan söz grubudur. İlk isim <b>tamlayan</b>, ikinci isim <b>tamlanan</b>dır.</p><table class='t'><tr><th>Tür</th><th>Yapı</th><th>Örnek</th></tr><tr><td>Belirtili</td><td>Tamlayan -ın, tamlanan -ı alır</td><td>mahalle<b>nin</b> park<b>ı</b>, kapı<b>nın</b> kol<b>u</b></td></tr><tr><td>Belirtisiz</td><td>Yalnız tamlanan -ı alır</td><td>mahalle park<b>ı</b>, kapı kol<b>u</b></td></tr><tr><td>Takısız</td><td>İkisi de ek almaz; ilk isim ikincinin neyden yapıldığını bildirir</td><td>tahta kaşık, demir kapı, altın yüzük</td></tr></table>"
+    },
+    {
+     "b": "Sıfat tamlaması",
+     "h": "<p>Sıfat + isimden oluşan söz grubudur: <b>güzel</b> mahalle, <b>üç</b> komşu, <b>bu</b> sokak.</p><p class='not'>Takısız isim tamlaması ile sıfat tamlamasını karıştırma: \"tahta kaşık\"ta \"tahta\" bir isimdir (malzeme), \"eski kaşık\"ta \"eski\" bir sıfattır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Komşumuzun bahçesindeki yaşlı ağaç\" söz grubundaki tamlamaları belirleyiniz.",
+     "adim": [
+      "\"komşumuzun bahçesi\": belirtili isim tamlaması",
+      "\"yaşlı ağaç\": sıfat tamlaması"
+     ],
+     "cevap": "Belirtili isim tamlaması ve sıfat tamlaması"
+    },
+    {
+     "s": "\"Okul kütüphanesi\" ile \"okulun kütüphanesi\" arasındaki farkı açıklayınız.",
+     "adim": [
+      "\"okul kütüphanesi\": belirtisiz, genel bir tür bildirir",
+      "\"okulun kütüphanesi\": belirtili, belirli bir okulun kütüphanesi"
+     ],
+     "cevap": "Biri belirtisiz (genel), diğeri belirtili (belirli)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi belirtili isim tamlamasıdır?",
+     "o": [
+      "kapı kolu",
+      "evin kapısı",
+      "demir kapı",
+      "büyük kapı"
+     ],
+     "d": 1,
+     "c": "İki ek."
+    },
+    {
+     "s": "Hangisi takısız isim tamlamasıdır?",
+     "o": [
+      "ahşap masa",
+      "okul bahçesi",
+      "okulun bahçesi",
+      "güzel bahçe"
+     ],
+     "d": 0,
+     "c": "Malzeme bildirir."
+    },
+    {
+     "s": "\"Çocuk parkı\" hangi tamlamadır?",
+     "o": [
+      "Belirtili",
+      "Belirtisiz",
+      "Takısız",
+      "Sıfat"
+     ],
+     "d": 1,
+     "c": "Yalnız tamlanan ek almış."
+    },
+    {
+     "s": "Sıfat tamlamasında ilk sözcük bir sıfattır.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Belirtisiz isim tamlamasında tamlayan ek alır.",
+     "dy": false,
+     "c": "Yalnız tamlanan ek alır."
+    },
+    {
+     "s": "İsim tamlamasında ilk isme ne ad verilir?",
+     "d": [
+      "tamlayan"
+     ],
+     "c": "Tamlayan."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Yeni mahallesine taşınan bir arkadaşınıza mektup yazarken hangi bölümleri kullanırsınız? Bir belirtili isim tamlamasıyla örnek cümle yazınız.",
+   "adim": [
+    "Yer ve tarih, hitap, giriş, gelişme, sonuç, selam ve imza",
+    "Örnek: \"Mahallenin parkında seni bekliyoruz.\""
+   ],
+   "cevap": "Mektup bölümleri; örnek tamlama: \"mahallenin parkı\"."
+  },
+  {
+   "s": "\"Ekrana bakma bana bak!\" başlıklı bir yazı hangi türde olabilir ve hangi iletişim mesajını verir?",
+   "adim": [
+    "Bir deneme ya da kısa bilgilendirici yazı olabilir",
+    "Mesaj: yüz yüze iletişimde ekranı bırakıp karşımızdakine dikkat etmek"
+   ],
+   "cevap": "Yüz yüze iletişimin önemini vurgulayan bir yazı."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi masalın özelliği değildir?",
+   "o": [
+    "Olağanüstü olaylar",
+    "Belirsiz zaman",
+    "Tarih atılması",
+    "Tekerleme"
+   ],
+   "d": 2,
+   "c": "Günlüğe özgüdür."
+  },
+  {
+   "s": "\"Altın yüzük\" hangi tamlamadır?",
+   "o": [
+    "Takısız isim tamlaması",
+    "Sıfat tamlaması",
+    "Belirtili",
+    "Belirtisiz"
+   ],
+   "d": 0,
+   "c": "Malzeme."
+  },
+  {
+   "s": "\"Sıcak çorba\" hangi tamlamadır?",
+   "o": [
+    "Sıfat tamlaması",
+    "Belirtili",
+    "Belirtisiz",
+    "Takısız"
+   ],
+   "d": 0,
+   "c": "Sıcak: sıfat."
+  },
+  {
+   "s": "Haber metinlerinde hangi dil kullanılır?",
+   "o": [
+    "Nesnel",
+    "Şiirsel",
+    "Masalsı",
+    "Abartılı"
+   ],
+   "d": 0,
+   "c": "Nesnel."
+  },
+  {
+   "s": "Fabllarda genellikle hayvanlar konuşturulur.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "Anı türünde olaylar 3. kişi ağzından anlatılır.",
+   "dy": false,
+   "c": "Genellikle 1. kişi."
+  },
+  {
+   "s": "\"Ayşe'nin kitabı\" söz grubunda tamlanan hangisidir?",
+   "o": [
+    "Ayşe",
+    "kitabı",
+    "Ayşe'nin",
+    "Hiçbiri"
+   ],
+   "d": 1,
+   "c": "İkinci isim."
+  },
+  {
+   "s": "Hangisi günlük türünün özelliğidir?",
+   "o": [
+    "Günü gününe yazılır",
+    "Hayvanlar konuşur",
+    "Tekerleme vardır",
+    "Adım adım işlem anlatır"
+   ],
+   "d": 0,
+   "c": "Günlük."
+  },
+  {
+   "s": "Hayvanların konuşturulduğu ve sonunda ders veren kısa hikâyeye ne denir?",
+   "d": [
+    "fabl"
+   ],
+   "c": "Fabl."
+  },
+  {
+   "s": "İki ismin anlamca birbirini tamamlamasıyla oluşan söz grubuna ne denir?",
+   "d": [
+    "isim tamlaması",
+    "ad tamlaması",
+    "isim tamlamasi"
+   ],
+   "c": "İsim tamlaması."
+  }
+ ]
+}

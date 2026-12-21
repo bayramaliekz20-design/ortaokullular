@@ -1,0 +1,304 @@
+{
+ "no": 5,
+ "ad": "İletişim ve Sosyal İlişkiler",
+ "saat": 34,
+ "ciktilar": [
+  "TR.5.5.1",
+  "TR.5.5.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Cümlede anlam: öznel-nesnel, neden-sonuç, açık-örtük",
+   "ciktilar": [
+    "TR.5.5.1 Cümlelerde anlam ilişkilerini ve açık-örtük ifadeleri belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Öznel ve nesnel yargı",
+     "h": "<table class='t'><tr><th>Öznel yargı</th><th>Nesnel yargı</th></tr><tr><td>Kişisel görüş, duygu, beğeni içerir</td><td>Kanıtlanabilir, herkesçe kabul edilir</td></tr><tr><td>Kişiden kişiye değişir</td><td>Kişiden kişiye değişmez</td></tr><tr><td>\"Bu kitap çok sürükleyici.\"</td><td>\"Bu kitap 120 sayfadır.\"</td></tr><tr><td>\"Mahallemiz dünyanın en güzel yeridir.\"</td><td>\"Mahallemizde bir park vardır.\"</td></tr></table>"
+    },
+    {
+     "b": "Neden-sonuç, amaç-sonuç ve açık-örtük",
+     "h": "<ul><li><b>Neden-sonuç</b>: Bir yargı başka bir yargının nedenidir. \"Yağmur yağdığı <b>için</b> maç ertelendi.\" (çünkü, -den dolayı, -diği için)</li><li><b>Amaç-sonuç</b>: Eylem bir amaca ulaşmak için yapılır. \"Sınavı kazanmak <b>için</b> çalıştı.\" (için, diye, -mak üzere)</li><li><b>Açık ifade</b>: Doğrudan söylenen anlam. <b>Örtük ifade</b>: Söylenmeyen ama cümleden çıkarılan anlam. \"Bu sefer de geç kalmadın.\" → Örtük anlam: daha önce geç kalmıştı.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Komşumuz Nergis Teyze, çiçeklerini bütün mahalleyle paylaşır; o yüzden herkes onu çok sever.\" cümlesinde neden ve sonucu belirleyiniz.",
+     "adim": [
+      "Neden: çiçeklerini paylaşması",
+      "Sonuç: herkesin onu sevmesi",
+      "\"o yüzden\" neden-sonuç bildirir"
+     ],
+     "cevap": "Neden: paylaşması; sonuç: sevilmesi."
+    },
+    {
+     "s": "\"Bu yıl da sınıf başkanı seçildi.\" cümlesinin örtük anlamı nedir?",
+     "adim": [
+      "\"da\" bağlacı daha önce de olduğunu ima eder"
+     ],
+     "cevap": "Daha önce de sınıf başkanı seçilmişti."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümle nesneldir?",
+     "o": [
+      "Bu film çok sıkıcı.",
+      "Türkiye'nin başkenti Ankara'dır.",
+      "En güzel mevsim bahardır.",
+      "Bu yemek harika olmuş."
+     ],
+     "d": 1,
+     "c": "Kanıtlanabilir."
+    },
+    {
+     "s": "Hangi cümlede amaç-sonuç ilişkisi vardır?",
+     "o": [
+      "Hasta olduğu için gelmedi.",
+      "Kitap almak için kırtasiyeye gitti.",
+      "Kar yağınca okullar tatil oldu.",
+      "Yorgun olduğundan erken yattı."
+     ],
+     "d": 1,
+     "c": "Amaç: kitap almak."
+    },
+    {
+     "s": "\"Geç kaldığı için otobüsü kaçırdı.\" cümlesinde hangi ilişki vardır?",
+     "o": [
+      "Amaç-sonuç",
+      "Neden-sonuç",
+      "Karşılaştırma",
+      "Koşul"
+     ],
+     "d": 1,
+     "c": "Neden: geç kalmak."
+    },
+    {
+     "s": "Öznel yargılar kişiden kişiye değişebilir.",
+     "dy": true,
+     "c": "Kişisel görüş."
+    },
+    {
+     "s": "\"Ali bugün de ödevini yaptı.\" cümlesinden Ali'nin daha önce ödev yapmadığı anlaşılır.",
+     "dy": false,
+     "c": "Daha önce de yaptığı anlaşılır."
+    },
+    {
+     "s": "Doğrudan söylenmeyen ama cümleden çıkarılabilen anlama ne denir?",
+     "d": [
+      "örtük anlam",
+      "örtük ifade",
+      "ortuk anlam",
+      "örtük"
+     ],
+     "c": "Örtük anlam."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kök ve ekler",
+   "ciktilar": [
+    "TR.5.5.2 Sözcüğün kök ve eklerini ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Kök",
+     "h": "<p><b>Kök</b>: Sözcüğün anlamlı en küçük parçasıdır; daha fazla bölünemez.</p><ul><li><b>İsim kökü</b>: Varlık bildirir: göz, su, kitap, yol</li><li><b>Fiil kökü</b>: İş, oluş bildirir; sonuna -mak/-mek getirilebilir: gel(mek), oku(mak), yaz(mak)</li></ul>"
+    },
+    {
+     "b": "Yapım ve çekim ekleri",
+     "h": "<table class='t'><tr><th>Yapım eki</th><th>Çekim eki</th></tr><tr><td>Yeni anlamda sözcük türetir</td><td>Sözcüğün anlamını değiştirmez, cümledeki görevini belirler</td></tr><tr><td>göz → göz<b>lük</b>, göz<b>cü</b></td><td>göz → göz<b>ler</b>, göz<b>ün</b>, göz<b>e</b></td></tr><tr><td>yaz → yaz<b>ı</b>, yaz<b>ar</b></td><td>yaz → yaz<b>dı</b>, yaz<b>acak</b></td></tr><tr><td>Kökten hemen sonra gelir</td><td>Yapım eklerinden sonra gelir</td></tr></table><p>Kökün aldığı yapım ekleriyle oluşan yeni yapıya <b>gövde</b> denir: göz-lük (gövde) + -ler (çekim) = gözlükler.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Kitapçılar\" sözcüğünü kök ve eklerine ayırınız.",
+     "adim": [
+      "Kök: kitap (isim)",
+      "-çı: yapım eki (kitap satan kişi)",
+      "-lar: çekim eki (çoğul)"
+     ],
+     "cevap": "kitap (kök) + -çı (yapım) + -lar (çekim)"
+    },
+    {
+     "s": "\"Yazarlık\" sözcüğündeki eklerin türünü belirleyiniz.",
+     "adim": [
+      "Kök: yaz- (fiil)",
+      "-ar: yapım (yazar: kişi)",
+      "-lık: yapım (meslek)"
+     ],
+     "cevap": "İki yapım eki: -ar, -lık"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisinde yapım eki vardır?",
+     "o": [
+      "evler",
+      "kalemci",
+      "okula",
+      "gözün"
+     ],
+     "d": 1,
+     "c": "-ci yeni anlam."
+    },
+    {
+     "s": "\"Gelecekler\" sözcüğünün kökü hangisidir?",
+     "o": [
+      "gel",
+      "gele",
+      "gelecek",
+      "ler"
+     ],
+     "d": 0,
+     "c": "gel- fiil kökü."
+    },
+    {
+     "s": "Hangisi çekim ekidir?",
+     "o": [
+      "-lik",
+      "-ci",
+      "-ler",
+      "-li"
+     ],
+     "d": 2,
+     "c": "Çoğul eki."
+    },
+    {
+     "s": "Yapım ekleri sözcüğe yeni bir anlam kazandırır.",
+     "dy": true,
+     "c": "Türetme."
+    },
+    {
+     "s": "Çekim ekleri her zaman yapım eklerinden önce gelir.",
+     "dy": false,
+     "c": "Sonra gelir."
+    },
+    {
+     "s": "Sözcüğün anlamlı en küçük parçasına ne denir?",
+     "d": [
+      "kök",
+      "kok"
+     ],
+     "c": "Kök."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Mahallemizdeki yaşlılara yardım etmek için gönüllü olduk; bu çalışma hepimizi mutlu etti.\" cümlesinde amaç ve sonucu bulunuz, \"gönüllü\" sözcüğünü köküne ayırınız.",
+   "adim": [
+    "Amaç: yaşlılara yardım etmek",
+    "Sonuç: gönüllü olmak; hepimizin mutlu olması",
+    "\"gönül\" kök + \"-lü\" yapım eki"
+   ],
+   "cevap": "Amaç: yardım etmek; gönül + -lü"
+  },
+  {
+   "s": "\"Ekrana bakma, bana bak!\" sözü hangi iletişim sorununa dikkat çeker?",
+   "adim": [
+    "Teknoloji yüz yüze iletişimi azaltabilir",
+    "Karşımızdakini dinlerken göz teması önemlidir"
+   ],
+   "cevap": "Yüz yüze iletişimde dikkat ve göz temasının önemine."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangi cümle özneldir?",
+   "o": [
+    "Okulumuz iki katlıdır.",
+    "Bahçede üç ağaç var.",
+    "Bu resim çok etkileyici.",
+    "Sınıfımızda 28 öğrenci var."
+   ],
+   "d": 2,
+   "c": "Kişisel beğeni."
+  },
+  {
+   "s": "\"Arkadaşına yardım etmek için erken geldi.\" cümlesinde hangi ilişki vardır?",
+   "o": [
+    "Neden-sonuç",
+    "Amaç-sonuç",
+    "Koşul",
+    "Karşılaştırma"
+   ],
+   "d": 1,
+   "c": "Amaç."
+  },
+  {
+   "s": "Hangisinin kökü fiildir?",
+   "o": [
+    "yolcu",
+    "gözlük",
+    "okuma",
+    "tuzlu"
+   ],
+   "d": 2,
+   "c": "oku- fiil."
+  },
+  {
+   "s": "\"Kitaplık\" sözcüğündeki ek hangisidir?",
+   "o": [
+    "Çekim",
+    "Yapım",
+    "Kök",
+    "Gövde"
+   ],
+   "d": 1,
+   "c": "-lık yapım."
+  },
+  {
+   "s": "\"Hava soğuk olduğu için mont giydim.\" neden-sonuç cümlesidir.",
+   "dy": true,
+   "c": "Neden: soğuk."
+  },
+  {
+   "s": "Nesnel yargılar kanıtlanabilir.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "\"Bu kez sözünü tuttu.\" cümlesinin örtük anlamı nedir?",
+   "o": [
+    "Her zaman sözünü tutar.",
+    "Daha önce sözünü tutmamıştı.",
+    "Hiç söz vermedi.",
+    "Sözünü tutmadı."
+   ],
+   "d": 1,
+   "c": "\"Bu kez\" ima eder."
+  },
+  {
+   "s": "Kökün yapım ekleri almasıyla oluşan yapıya ne denir?",
+   "o": [
+    "Gövde",
+    "Çekim",
+    "Hece",
+    "Cümle"
+   ],
+   "d": 0,
+   "c": "Gövde."
+  },
+  {
+   "s": "\"Tuzluk\" sözcüğünün kökünü yazınız.",
+   "d": [
+    "tuz"
+   ],
+   "c": "tuz."
+  },
+  {
+   "s": "Kişisel görüş ve duygu içeren yargılara ne ad verilir?",
+   "d": [
+    "öznel",
+    "öznel yargı",
+    "oznel"
+   ],
+   "c": "Öznel yargı."
+  }
+ ]
+}

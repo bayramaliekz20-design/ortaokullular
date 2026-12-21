@@ -1,0 +1,303 @@
+{
+ "no": 6,
+ "ad": "Hak ve Sorumluluklar",
+ "saat": 25,
+ "ciktilar": [
+  "TR.7.6.1",
+  "TR.7.6.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Anlatım bozuklukları",
+   "ciktilar": [
+    "TR.7.6.1 Cümlelerdeki anlatım bozukluklarını belirler ve düzeltir"
+   ],
+   "anlatim": [
+    {
+     "b": "Anlamla ilgili bozukluklar",
+     "h": "<table class='t'><tr><th>Bozukluk</th><th>Bozuk cümle</th><th>Düzeltilmiş</th></tr><tr><td>Gereksiz sözcük</td><td>Okula <b>yaya olarak</b> yürüyerek gitti.</td><td>Okula yürüyerek gitti.</td></tr><tr><td>Yanlış anlamda sözcük</td><td>Bu konuda çok <b>bilgiç</b> bir öğretmendir.</td><td>Bu konuda çok bilgili bir öğretmendir.</td></tr><tr><td>Çelişen anlam</td><td><b>Kesinlikle belki</b> gelir.</td><td>Belki gelir. / Kesinlikle gelir.</td></tr><tr><td>Sözcüklerin yanlış sıralanması</td><td><b>Bir</b> güzel çocuk hakkı anlattı.</td><td>Güzel bir çocuk...</td></tr></table>"
+    },
+    {
+     "b": "Yapıyla ilgili bozukluklar",
+     "h": "<table class='t'><tr><th>Bozukluk</th><th>Bozuk cümle</th><th>Düzeltilmiş</th></tr><tr><td>Özne-yüklem uyumsuzluğu</td><td>Ben ve kardeşim parka <b>gitti</b>.</td><td>Ben ve kardeşim parka gittik.</td></tr><tr><td>Ek eksikliği / yanlışlığı</td><td>Çocuklar hakları <b>ve</b> sorumluluklarını bilmeli.</td><td>Çocuklar haklarını ve sorumluluklarını bilmeli.</td></tr><tr><td>Öge (yüklem) eksikliği</td><td>Bu kitabı hem beğendim hem de herkese.</td><td>Bu kitabı hem beğendim hem de herkese önerdim.</td></tr></table><p class='not'>Ortak kullanılan bir ögenin ekleri farklı olmalıysa, ortak kullanım bozukluk yaratır: \"Öğretmenine saygı ve sevgi duyar\" doğrudur; \"Öğretmenine güvenir ve sever\" bozuktur (öğretmenini sever).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Toplantıya katılan öğrencilerin hepsi de toplu olarak sınıfa döndü.\" cümlesindeki bozukluğu düzeltiniz.",
+     "adim": [
+      "\"Hepsi\" ile \"toplu olarak\" aynı anlamı veriyor",
+      "Gereksiz sözcük kullanımı"
+     ],
+     "cevap": "Toplantıya katılan öğrencilerin hepsi sınıfa döndü."
+    },
+    {
+     "s": "\"Çocuk hakları korunmalı ve saygı gösterilmelidir.\" cümlesindeki bozukluğu açıklayınız.",
+     "adim": [
+      "Birinci yüklem: \"çocuk hakları korunmalı\" (yalın)",
+      "İkinci yüklem \"-e saygı gösterilmeli\" yönelme ister",
+      "Ortak öge farklı ek gerektiriyor → ek eksikliği"
+     ],
+     "cevap": "Çocuk hakları korunmalı ve bu haklara saygı gösterilmelidir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede gereksiz sözcük kullanılmıştır?",
+     "o": [
+      "Sabah erkenden kalktı.",
+      "Geri iade etti.",
+      "Kitabı okudu.",
+      "Yarın gelecek."
+     ],
+     "d": 1,
+     "c": "İade zaten geri vermek."
+    },
+    {
+     "s": "Hangi cümlede özne-yüklem uyumsuzluğu vardır?",
+     "o": [
+      "Biz pikniğe gittik.",
+      "Sen ve ben bu işi başardık.",
+      "Ali ile ben sinemaya gitti.",
+      "Onlar geldiler."
+     ],
+     "d": 2,
+     "c": "\"gittik\" olmalı."
+    },
+    {
+     "s": "\"Mutlaka belki yarın gelir.\" cümlesindeki bozukluğun nedeni nedir?",
+     "o": [
+      "Çelişen sözcükler",
+      "Ek eksikliği",
+      "Özne eksikliği",
+      "Yazım yanlışı"
+     ],
+     "d": 0,
+     "c": "Kesinlik-olasılık."
+    },
+    {
+     "s": "\"Yaklaşık 20 kadar kişi geldi.\" cümlesinde gereksiz sözcük vardır.",
+     "dy": true,
+     "c": "Yaklaşık = kadar."
+    },
+    {
+     "s": "Anlatım bozukluğu yalnızca yazım yanlışlarından kaynaklanır.",
+     "dy": false,
+     "c": "Anlam ve yapıdan kaynaklanır."
+    },
+    {
+     "s": "\"Ben ve arkadaşım kütüphaneye gitti.\" cümlesindeki yüklemi doğru biçimde yazınız.",
+     "d": [
+      "gittik"
+     ],
+     "c": "Gittik."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Geçiş ve bağlantı ifadeleri; metinleri karşılaştırma",
+   "ciktilar": [
+    "TR.7.6.2 Metinlerde geçiş ve bağlantı ifadelerini işlevlerine göre kullanır; metinleri karşılaştırır"
+   ],
+   "anlatim": [
+    {
+     "b": "Geçiş ve bağlantı ifadeleri",
+     "h": "<table class='t'><tr><th>İşlev</th><th>İfadeler</th></tr><tr><td>Ekleme</td><td>ve, ayrıca, bunun yanı sıra, üstelik</td></tr><tr><td>Karşıtlık</td><td>ama, fakat, ancak, buna karşın, oysa, öte yandan</td></tr><tr><td>Neden-sonuç</td><td>çünkü, bu nedenle, bu yüzden, dolayısıyla</td></tr><tr><td>Örnekleme</td><td>örneğin, mesela, söz gelimi</td></tr><tr><td>Özetleme / sonuç</td><td>kısacası, sonuç olarak, özetle</td></tr><tr><td>Sıralama</td><td>ilk olarak, ardından, son olarak</td></tr><tr><td>Açıklama</td><td>yani, başka bir deyişle</td></tr></table>"
+    },
+    {
+     "b": "Metinleri karşılaştırma",
+     "h": "<p>Aynı konuyu işleyen iki metni karşılaştırırken: <b>konu, ana düşünce, tür, anlatım biçimi, dil ve üslup, hedef kitle, kullanılan kanıtlar</b> incelenir.</p><p><i>Örnek:</i> \"Çocuk Haklarına Dair Sözleşme\" bir resmî belgedir; nesnel, maddeler hâlinde ve kurallı bir dil kullanır. Aynı konudaki bir öykü ise bir çocuğun yaşadıklarını duygusal ve öznel bir dille anlatır. Konuları ortak, amaçları ve anlatımları farklıdır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Her çocuğun eğitim hakkı vardır. ___ birçok çocuk hâlâ okula gidemiyor.\" boşluğa uygun ifadeyi ve işlevini yazınız.",
+     "adim": [
+      "İki cümle arasında karşıtlık var",
+      "Uygun ifade: ancak / buna karşın"
+     ],
+     "cevap": "\"Ancak\" (karşıtlık)"
+    },
+    {
+     "s": "Kutadgu Bilig'den bir öğüt ile günümüzden bir haber metnini \"adalet\" konusu açısından nasıl karşılaştırırsınız?",
+     "adim": [
+      "Ortak konu: adalet",
+      "Kutadgu Bilig: öğretici, manzum, tarihî dil",
+      "Haber: nesnel, güncel, 5N1K"
+     ],
+     "cevap": "Konu ortak; tür, dil ve amaç bakımından farklıdır."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Kısacası\" ifadesi hangi işlevi görür?",
+     "o": [
+      "Örnekleme",
+      "Özetleme",
+      "Karşıtlık",
+      "Ekleme"
+     ],
+     "d": 1,
+     "c": "Özet."
+    },
+    {
+     "s": "\"Hakları bilmek önemlidir; ___ sorumlulukları yerine getirmek de gerekir.\" boşluğa hangisi gelir?",
+     "o": [
+      "bunun yanı sıra",
+      "örneğin",
+      "kısacası",
+      "oysa"
+     ],
+     "d": 0,
+     "c": "Ekleme."
+    },
+    {
+     "s": "Metinleri karşılaştırırken hangisi incelenmez?",
+     "o": [
+      "Konu",
+      "Dil ve üslup",
+      "Kâğıdın rengi",
+      "Ana düşünce"
+     ],
+     "d": 2,
+     "c": "İlgisiz."
+    },
+    {
+     "s": "\"Dolayısıyla\" neden-sonuç bildiren bir bağlantı ifadesidir.",
+     "dy": true,
+     "c": "Sonuç."
+    },
+    {
+     "s": "Aynı konuyu işleyen metinlerin anlatımı her zaman aynıdır.",
+     "dy": false,
+     "c": "Farklı olabilir."
+    },
+    {
+     "s": "\"Yani, başka bir deyişle\" ifadeleri hangi işlevi görür?",
+     "d": [
+      "açıklama",
+      "aciklama"
+     ],
+     "c": "Açıklama."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Şu paragraftaki anlatım bozukluğunu ve bağlantı ifadesi hatasını bulunuz: \"Her insan özgürdür. Örneğin özgürlük, başkalarının haklarına saygı gösterilerek kullanılmalıdır.\"",
+   "adim": [
+    "\"Örneğin\" örnek vermiyor, karşıtlık/sınırlama bildirmeli",
+    "Uygun ifade: \"Ancak\""
+   ],
+   "cevap": "\"Ancak özgürlük, başkalarının haklarına saygı gösterilerek kullanılmalıdır.\""
+  },
+  {
+   "s": "\"Siyah İnci\" adlı bir hayvan hakları öyküsünü okuyan biri, hayvan hakları bildirgesiyle karşılaştırma yapıyor. İki metnin farklarını yazınız.",
+   "adim": [
+    "Öykü: kurmaca, duygusal, olay anlatır",
+    "Bildirge: resmî, maddeler hâlinde, nesnel",
+    "Ortak nokta: hayvanlara saygı ve haklar"
+   ],
+   "cevap": "Öykü duygusal ve kurmaca; bildirge resmî ve nesneldir; ikisi de hayvan haklarını savunur."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangi cümlede anlatım bozukluğu yoktur?",
+   "o": [
+    "Herkes haklarını bilmeli.",
+    "Geri dönüp tekrar baktı.",
+    "En son en son o geldi.",
+    "Ben ve sen geldi."
+   ],
+   "d": 0,
+   "c": "Doğru cümle."
+  },
+  {
+   "s": "\"Arkadaşlarına güvenir ve çok sever.\" cümlesindeki sorun nedir?",
+   "o": [
+    "Ortak öge farklı ek istiyor (arkadaşlarını sever)",
+    "Gereksiz sözcük",
+    "Çelişen sözcükler",
+    "Yazım yanlışı"
+   ],
+   "d": 0,
+   "c": "Güvenmek -e, sevmek -i ister."
+  },
+  {
+   "s": "Hangisi karşıtlık bildirir?",
+   "o": [
+    "üstelik",
+    "oysa",
+    "örneğin",
+    "sonuç olarak"
+   ],
+   "d": 1,
+   "c": "Oysa."
+  },
+  {
+   "s": "\"Sonuç olarak\" ifadesi paragrafın genellikle neresinde kullanılır?",
+   "o": [
+    "Sonunda",
+    "Başında",
+    "Ortasında örnekten önce",
+    "Hiçbir yerde"
+   ],
+   "d": 0,
+   "c": "Sonuç."
+  },
+  {
+   "s": "\"Eski antika vazo\" ifadesinde gereksiz sözcük vardır.",
+   "dy": true,
+   "c": "Antika zaten eski."
+  },
+  {
+   "s": "\"Ali ile Veli derse geldiler.\" cümlesinde özne-yüklem uyumu doğrudur.",
+   "dy": true,
+   "c": "Çoğul yüklem uygundur."
+  },
+  {
+   "s": "\"Yanlış anlamda sözcük kullanımı\" hangisinde vardır?",
+   "o": [
+    "Bu haberi duyunca çok şaşırdım.",
+    "Toplantıda fikirlerini savundu.",
+    "Yağmur yağınca yollar ıslanmıştı.",
+    "Bu konuda çok bilgiç biriyle konuştum, her şeyi bildiği için ona danıştık."
+   ],
+   "d": 3,
+   "c": "\"Bilgiç\" olumsuz anlamlı; \"bilgili\" olmalı."
+  },
+  {
+   "s": "Hangisi örnekleme ifadesidir?",
+   "o": [
+    "söz gelimi",
+    "ancak",
+    "dolayısıyla",
+    "kısacası"
+   ],
+   "d": 0,
+   "c": "Örnek."
+  },
+  {
+   "s": "\"Sabahleyin erkenden kalktım.\" cümlesini gereksiz sözcüğü atarak yeniden yazınız.",
+   "d": [
+    "erkenden kalktım",
+    "sabah erkenden kalktım",
+    "sabahleyin kalktım",
+    "Sabah erkenden kalktım."
+   ],
+   "c": "Gereksiz tekrar atılır."
+  },
+  {
+   "s": "Cümlede anlam veya yapı bakımından yapılan yanlışlıklara ne ad verilir?",
+   "d": [
+    "anlatım bozukluğu",
+    "anlatim bozuklugu"
+   ],
+   "c": "Anlatım bozukluğu."
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "no": 6,
+ "ad": "Teknoloji ve Sosyal Bilimler",
+ "saat": 17,
+ "ciktilar": [
+  "SB.7.6.1",
+  "SB.7.6.2",
+  "SB.7.6.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Bilim, teknoloji ve gelecek",
+   "ciktilar": [
+    "SB.7.6.1 Bilimsel ve teknolojik gelişmelerin gelecekteki toplum hayatına etkilerine ilişkin öngörüde bulunabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Geleceği şekillendiren teknolojiler",
+     "h": "<table class='t'><tr><th>Teknoloji</th><th>Olası etkiler</th></tr><tr><td>Yapay zekâ</td><td>Sağlıkta teşhis, kişiye özel eğitim; bazı mesleklerin değişmesi, etik sorunlar</td></tr><tr><td>Robotik ve otomasyon</td><td>Fabrikalarda verim artışı; insan gücüne ihtiyacın azalması</td></tr><tr><td>Uzay teknolojileri</td><td>Uydu iletişimi, uzay turizmi; Türkiye'nin ilk astronotu Alper Gezeravcı (2024)</td></tr><tr><td>Yenilenebilir enerji</td><td>Temiz enerji, iklim değişikliğiyle mücadele</td></tr><tr><td>Biyoteknoloji</td><td>Yeni ilaçlar, aşı ve tarımda verim</td></tr><tr><td>Akıllı şehirler</td><td>Trafik ve enerji yönetimi</td></tr></table>"
+    },
+    {
+     "b": "Öngörüde bulunmak",
+     "h": "<p><b>Öngörü</b>, mevcut verilere ve eğilimlere dayanarak geleceğe yönelik tahminde bulunmaktır. Öngörü yaparken:</p><ul><li>Güvenilir verilere ve uzman görüşlerine dayanılır,</li><li>Olumlu ve olumsuz senaryolar birlikte düşünülür,</li><li>Etik boyutlar (mahremiyet, eşitlik, iş kaybı) göz ardı edilmez.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Yapay zekânın gelecekte eğitimi nasıl etkileyebileceğine dair bir öngörüde bulununuz.",
+     "adim": [
+      "Olumlu: Her öğrenciye kendi hızında kişiye özel öğrenme",
+      "Olumsuz: Ödevleri kopyalama, düşünme becerisinin zayıflaması riski",
+      "Öngörü: Öğretmenin rehber rolü artar"
+     ],
+     "cevap": "Kişiselleştirilmiş öğrenme artar; etik kullanım ve eleştirel düşünme daha önemli hâle gelir."
+    },
+    {
+     "s": "Elektrikli ve sürücüsüz araçların yaygınlaşmasının şehir hayatına etkilerini öngörünüz.",
+     "adim": [
+      "Hava ve gürültü kirliliği azalabilir",
+      "Şarj istasyonu ağı gerekir",
+      "Şoförlük gibi mesleklerde değişim olabilir"
+     ],
+     "cevap": "Kirlilik azalır; altyapı ve meslekler değişir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Türkiye'nin ilk astronotu kimdir?",
+     "o": [
+      "Alper Gezeravcı",
+      "Aziz Sancar",
+      "Cahit Arf",
+      "Piri Reis"
+     ],
+     "d": 0,
+     "c": "2024."
+    },
+    {
+     "s": "Hangisi yenilenebilir enerji teknolojisidir?",
+     "o": [
+      "Kömür santrali",
+      "Güneş paneli",
+      "Doğal gaz santrali",
+      "Petrol rafinerisi"
+     ],
+     "d": 1,
+     "c": "Güneş."
+    },
+    {
+     "s": "Mevcut verilere dayanarak geleceğe yönelik tahmin yapmaya ne denir?",
+     "o": [
+      "Öngörü",
+      "Hatıra",
+      "Gözlem",
+      "Masal"
+     ],
+     "d": 0,
+     "c": "Öngörü."
+    },
+    {
+     "s": "Robotik ve otomasyon bazı mesleklerin değişmesine yol açabilir.",
+     "dy": true,
+     "c": "İş gücü değişir."
+    },
+    {
+     "s": "Teknolojik gelişmelerin etik sorunları yoktur.",
+     "dy": false,
+     "c": "Mahremiyet, iş kaybı gibi sorunlar vardır."
+    },
+    {
+     "s": "İnsan zekâsını taklit eden bilgisayar sistemlerine ne ad verilir?",
+     "d": [
+      "yapay zeka",
+      "yapay zekâ"
+     ],
+     "c": "Yapay zekâ."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Sosyal bilimler ve bilimsel sorgulama",
+   "ciktilar": [
+    "SB.7.6.2 Örnek metinler üzerinden sosyal bilimlerin çalışma alanlarına dair genelleme yapabilme",
+    "SB.7.6.3 Toplumsal hayatta karşılaşabileceği bir probleme yönelik bilimsel sorgulama yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Sosyal bilimler",
+     "h": "<table class='t'><tr><th>Bilim</th><th>İnceler</th></tr><tr><td>Tarih</td><td>Geçmişteki olayları, yer ve zaman göstererek, belgelere dayanarak</td></tr><tr><td>Coğrafya</td><td>İnsan ile doğal çevre arasındaki etkileşimi</td></tr><tr><td>Sosyoloji</td><td>Toplumu, toplumsal ilişkileri ve kurumları</td></tr><tr><td>Psikoloji</td><td>İnsan davranışlarını ve zihinsel süreçleri</td></tr><tr><td>Ekonomi</td><td>Kaynakların üretim, dağıtım ve tüketimini</td></tr><tr><td>Antropoloji</td><td>İnsanı ve kültürlerini</td></tr><tr><td>Arkeoloji</td><td>Kazılarla geçmiş toplumların kalıntılarını</td></tr><tr><td>Siyaset bilimi</td><td>Devleti, yönetimi ve iktidarı</td></tr><tr><td>Hukuk</td><td>Toplumu düzenleyen kuralları</td></tr></table>"
+    },
+    {
+     "b": "Bilimsel sorgulama",
+     "h": "<p>Toplumsal bir problem bilimsel yöntemle şöyle araştırılır:</p><ol><li><b>Problemi belirleme</b>: \"Okulumuzda öğrenciler neden kitap okumuyor?\"</li><li><b>Hipotez kurma</b>: \"Ekran süresi arttıkça okuma süresi azalıyor.\"</li><li><b>Veri toplama</b>: anket, görüşme, gözlem, belge inceleme</li><li><b>Verileri analiz etme</b>: tablo ve grafiklerle</li><li><b>Sonuca ulaşma ve paylaşma</b>: hipotez doğrulandı mı? Öneriler.</li></ol>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "'Göbeklitepe'deki kazılar insanlık tarihinin yeniden yazılmasına neden oldu.' cümlesi hangi sosyal bilimlerle ilgilidir?",
+     "adim": [
+      "Kazı → arkeoloji",
+      "Geçmiş ve insanlık tarihi → tarih"
+     ],
+     "cevap": "Arkeoloji ve tarih"
+    },
+    {
+     "s": "'Okulumuzda öğrenciler kahvaltı yapmadan geliyor.' problemi için bir hipotez ve veri toplama yöntemi öneriniz.",
+     "adim": [
+      "Hipotez: Sabah geç kalkan öğrenciler kahvaltı yapmıyor",
+      "Veri: Öğrencilere uyanma saati ve kahvaltı alışkanlığı anketi",
+      "Analiz: Sonuçlar grafikle karşılaştırılır"
+     ],
+     "cevap": "Hipotez: geç kalkanlar kahvaltı yapmıyor; veri: anket."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kazılarla geçmiş toplumların kalıntılarını inceleyen bilim hangisidir?",
+     "o": [
+      "Psikoloji",
+      "Arkeoloji",
+      "Ekonomi",
+      "Sosyoloji"
+     ],
+     "d": 1,
+     "c": "Arkeoloji."
+    },
+    {
+     "s": "İnsan davranışlarını ve zihinsel süreçleri inceleyen bilim hangisidir?",
+     "o": [
+      "Psikoloji",
+      "Coğrafya",
+      "Hukuk",
+      "Tarih"
+     ],
+     "d": 0,
+     "c": "Psikoloji."
+    },
+    {
+     "s": "Bilimsel sorgulamada problemi belirledikten sonra hangi adım gelir?",
+     "o": [
+      "Sonuç",
+      "Hipotez kurma",
+      "Paylaşma",
+      "Analiz"
+     ],
+     "d": 1,
+     "c": "Hipotez."
+    },
+    {
+     "s": "Anket bir veri toplama yöntemidir.",
+     "dy": true,
+     "c": "Veri toplama aracı."
+    },
+    {
+     "s": "Sosyoloji yalnızca doğal olayları inceler.",
+     "dy": false,
+     "c": "Toplumu inceler."
+    },
+    {
+     "s": "Araştırmada test edilmek üzere ileri sürülen geçici çözüm önerisine ne denir?",
+     "d": [
+      "hipotez",
+      "denence"
+     ],
+     "c": "Hipotez."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "'Şehirlerde nüfus artınca trafik sorunu büyüdü, insanlar stresli hâle geldi.' metni hangi sosyal bilimlerin alanına girer?",
+   "adim": [
+    "Nüfus ve şehir → coğrafya",
+    "Toplumsal sorun → sosyoloji",
+    "Stres → psikoloji"
+   ],
+   "cevap": "Coğrafya, sosyoloji ve psikoloji"
+  },
+  {
+   "s": "Akıllı şehir uygulamalarının trafik sorununa etkisini öngörünüz.",
+   "adim": [
+    "Akıllı trafik ışıkları yoğunluğa göre çalışır",
+    "Toplu taşıma uygulamaları anlık bilgi verir",
+    "Bekleme süresi ve egzoz kirliliği azalır"
+   ],
+   "cevap": "Trafik akışı düzenlenir, zaman kaybı ve kirlilik azalır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Kaynakların üretim, dağıtım ve tüketimini inceleyen bilim hangisidir?",
+   "o": [
+    "Ekonomi",
+    "Antropoloji",
+    "Arkeoloji",
+    "Psikoloji"
+   ],
+   "d": 0,
+   "c": "Ekonomi."
+  },
+  {
+   "s": "Devleti ve yönetimi inceleyen bilim hangisidir?",
+   "o": [
+    "Siyaset bilimi",
+    "Coğrafya",
+    "Psikoloji",
+    "Arkeoloji"
+   ],
+   "d": 0,
+   "c": "Siyaset bilimi."
+  },
+  {
+   "s": "Hangisi gelecekteki uzay çalışmalarıyla ilgili bir gelişmedir?",
+   "o": [
+    "Uzay turizmi",
+    "Tımar sistemi",
+    "Ahilik",
+    "Posta güvercini"
+   ],
+   "d": 0,
+   "c": "Uzay."
+  },
+  {
+   "s": "Bilimsel sorgulamanın son adımı hangisidir?",
+   "o": [
+    "Problemi belirlemek",
+    "Hipotez kurmak",
+    "Sonuca ulaşıp paylaşmak",
+    "Veri toplamak"
+   ],
+   "d": 2,
+   "c": "Son adım."
+  },
+  {
+   "s": "Tarih bilimi olayları yer ve zaman göstererek inceler.",
+   "dy": true,
+   "c": "Belgelere dayanır."
+  },
+  {
+   "s": "Öngörüde yalnızca olumlu senaryolar düşünülmelidir.",
+   "dy": false,
+   "c": "Olumsuzlar da düşünülmelidir."
+  },
+  {
+   "s": "İnsanı ve kültürlerini inceleyen bilim dalı hangisidir?",
+   "o": [
+    "Antropoloji",
+    "Ekonomi",
+    "Hukuk",
+    "Jeoloji"
+   ],
+   "d": 0,
+   "c": "Antropoloji."
+  },
+  {
+   "s": "Hangisi bir veri toplama yöntemi değildir?",
+   "o": [
+    "Anket",
+    "Görüşme",
+    "Gözlem",
+    "Tahmin yürütmek"
+   ],
+   "d": 3,
+   "c": "Veri değildir."
+  },
+  {
+   "s": "İnsan ile doğal çevre arasındaki etkileşimi inceleyen bilim hangisidir?",
+   "d": [
+    "coğrafya",
+    "cografya"
+   ],
+   "c": "Coğrafya."
+  },
+  {
+   "s": "Toplumu ve toplumsal ilişkileri inceleyen bilim hangisidir?",
+   "d": [
+    "sosyoloji"
+   ],
+   "c": "Sosyoloji."
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "no": 1,
+ "ad": "Dilimizin Zenginliği",
+ "saat": 35,
+ "ciktilar": [
+  "T.O.6.5",
+  "TR.6.1.1",
+  "TR.6.1.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Çok anlamlılık, ikilemeler ve yansımalar",
+   "ciktilar": [
+    "T.O.6.5 Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+    "TR.6.1.1 Sözcüklerin farklı anlamlarını ve Türkçenin söz varlığı zenginliğini fark eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Çok anlamlılık",
+     "h": "<p>Bir sözcüğün gerçek anlamının yanı sıra yan ve mecaz anlamlar kazanmasına <b>çok anlamlılık</b> denir. Bu, Türkçenin anlatım gücünü gösterir.</p><table class='t'><tr><th>Sözcük</th><th>Anlamlar</th></tr><tr><td>göz</td><td>görme organı · masanın gözü (çekmece) · iğnenin gözü (delik) · göz kulak olmak</td></tr><tr><td>ağız</td><td>ağzını aç · şişenin ağzı · Karadeniz ağzı (yöresel konuşma)</td></tr><tr><td>tutmak</td><td>elini tutmak · yağmur tuttu · sözünü tutmak · bu ilaç beni tuttu</td></tr></table>"
+    },
+    {
+     "b": "İkileme ve yansıma",
+     "h": "<p><b>İkileme</b>: Anlamı güçlendirmek için aynı, eş, zıt ya da yakın anlamlı sözcüklerin yan yana kullanılmasıdır. Ayrı yazılır, araya virgül konmaz.</p><ul><li>Aynı sözcük: yavaş yavaş, güle güle</li><li>Eş anlamlı: eğri büğrü, yorgun argın</li><li>Zıt anlamlı: az çok, aşağı yukarı, er geç</li><li>Biri anlamsız: kitap mitap, çoluk çocuk</li><li>Yansıma ikileme: şırıl şırıl, hışır hışır</li></ul><p><b>Yansıma sözcükler</b>: Doğadaki seslerin taklidiyle oluşan sözcüklerdir: miyav, hav, çıtırtı, gürültü, şırıltı, vızıldamak.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Yaşlı adam, torununun elinden tuttu; ikisi yavaş yavaş parka yürüdü.\" cümlesindeki ikilemeyi ve \"tutmak\" sözcüğünün anlamını belirleyiniz.",
+     "adim": [
+      "İkileme: \"yavaş yavaş\" (aynı sözcüğün tekrarı)",
+      "\"Elinden tutmak\": gerçek anlam (elle kavramak)"
+     ],
+     "cevap": "İkileme: yavaş yavaş; \"tutmak\" gerçek anlamda."
+    },
+    {
+     "s": "\"Derenin şırıltısı ve yaprakların hışırtısı içimi huzurla doldurdu.\" cümlesindeki yansıma sözcükleri bulunuz.",
+     "adim": [
+      "Su sesi taklidi: şırıltı",
+      "Yaprak sesi taklidi: hışırtı"
+     ],
+     "cevap": "şırıltı, hışırtı"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi ikilemedir?",
+     "o": [
+      "yavaş yavaş",
+      "güzel bahçe",
+      "büyük ev",
+      "hızlı tren"
+     ],
+     "d": 0,
+     "c": "Tekrar."
+    },
+    {
+     "s": "Hangisi yansıma sözcüktür?",
+     "o": [
+      "kalem",
+      "miyav",
+      "masa",
+      "okul"
+     ],
+     "d": 1,
+     "c": "Ses taklidi."
+    },
+    {
+     "s": "\"Masanın gözünde defterlerim var.\" cümlesinde \"göz\" hangi anlamdadır?",
+     "o": [
+      "Görme organı",
+      "Çekmece",
+      "Delik",
+      "Bakış"
+     ],
+     "d": 1,
+     "c": "Çekmece."
+    },
+    {
+     "s": "İkilemelerin arasına virgül konmaz.",
+     "dy": true,
+     "c": "Ayrı ama virgülsüz."
+    },
+    {
+     "s": "\"Er geç\" zıt anlamlı sözcüklerle kurulmuş bir ikilemedir.",
+     "dy": true,
+     "c": "Erken-geç."
+    },
+    {
+     "s": "Doğadaki seslerin taklidiyle oluşan sözcüklere ne ad verilir?",
+     "d": [
+      "yansıma",
+      "yansıma sözcük",
+      "yansima"
+     ],
+     "c": "Yansıma sözcük."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İsimler (adlar)",
+   "ciktilar": [
+    "TR.6.1.2 İsimleri türlerine göre ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Varlıklara verilişine göre",
+     "h": "<table class='t'><tr><th>Tür</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Özel isim</td><td>Tek olan varlıklara verilen ad; büyük harfle başlar</td><td>Türkçe, Ankara, Kızılırmak, Yunus Emre</td></tr><tr><td>Cins (tür) isim</td><td>Aynı türden varlıkların ortak adı</td><td>dil, şehir, ırmak, şair</td></tr></table><p class='not'>Dil, din, millet, ırk adları özel isimdir: Türkçe, Türk.</p>"
+    },
+    {
+     "b": "Sayı ve varlık bakımından",
+     "h": "<table class='t'><tr><th>Tür</th><th>Örnek</th></tr><tr><td>Tekil</td><td>kitap, ağaç</td></tr><tr><td>Çoğul (-ler/-lar)</td><td>kitaplar, ağaçlar</td></tr><tr><td>Topluluk</td><td>ordu, sürü, orman, millet, takım (tekil hâlde birden çok varlık)</td></tr><tr><td>Somut</td><td>Beş duyu ile algılanır: su, rüzgâr, ses, koku</td></tr><tr><td>Soyut</td><td>Duyularla algılanamaz: sevgi, umut, cesaret, düşünce</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Takım, sevinçle sahaya çıktı.\" cümlesindeki isimleri türlerine göre inceleyiniz.",
+     "adim": [
+      "\"takım\": topluluk ismi, somut, cins",
+      "\"sevinç\": soyut, cins",
+      "\"saha\": somut, cins, tekil"
+     ],
+     "cevap": "takım: topluluk/somut; sevinç: soyut; saha: somut tekil"
+    },
+    {
+     "s": "\"Türkçe\" sözcüğü neden büyük harfle yazılır?",
+     "adim": [
+      "Dil adları tek olan varlıklardır",
+      "Özel isimdir"
+     ],
+     "cevap": "Dil adı olduğu için özel isimdir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi soyut isimdir?",
+     "o": [
+      "rüzgâr",
+      "umut",
+      "ses",
+      "koku"
+     ],
+     "d": 1,
+     "c": "Duyularla algılanmaz."
+    },
+    {
+     "s": "Hangisi topluluk ismidir?",
+     "o": [
+      "kuş",
+      "sürü",
+      "kuşlar",
+      "ağaç"
+     ],
+     "d": 1,
+     "c": "Sürü."
+    },
+    {
+     "s": "Hangisi özel isimdir?",
+     "o": [
+      "dağ",
+      "Erciyes",
+      "şehir",
+      "göl"
+     ],
+     "d": 1,
+     "c": "Tek varlık."
+    },
+    {
+     "s": "\"Ses\" sözcüğü somut bir isimdir.",
+     "dy": true,
+     "c": "Kulakla algılanır."
+    },
+    {
+     "s": "Cins isimler büyük harfle başlar.",
+     "dy": false,
+     "c": "Küçük harfle başlar."
+    },
+    {
+     "s": "Beş duyu ile algılanamayan varlıkları karşılayan isimlere ne denir?",
+     "d": [
+      "soyut isim",
+      "soyut"
+     ],
+     "c": "Soyut isim."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Aşağıdaki metni inceleyiniz: \"Türkçe; deyimleri, atasözleri, ikilemeleri ve yansımalarıyla zengin bir dildir. Kaşgarlı Mahmud, Divanü Lügati't-Türk'te bu zenginliği göstermiştir.\" Metindeki özel isimleri ve dilin zenginliğine kanıt olarak gösterilenleri yazınız.",
+   "adim": [
+    "Özel isimler: Türkçe, Kaşgarlı Mahmud, Divanü Lügati't-Türk",
+    "Kanıtlar: deyimler, atasözleri, ikilemeler, yansımalar"
+   ],
+   "cevap": "Özel isimler: Türkçe, Kaşgarlı Mahmud, Divanü Lügati't-Türk."
+  },
+  {
+   "s": "\"Çocuklar bahçede şamata yaparak koşturuyordu.\" cümlesinde \"çocuklar\" isminin sayı bakımından türünü ve \"şamata\" sözcüğünün özelliğini belirtiniz.",
+   "adim": [
+    "\"çocuklar\": -lar eki → çoğul",
+    "\"şamata\": gürültü-patırtı, ses çağrışımı olan sözcük"
+   ],
+   "cevap": "Çocuklar: çoğul isim; şamata: gürültü anlatan sözcük."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisinde ikilemenin yazımı yanlıştır?",
+   "o": [
+    "yavaş yavaş",
+    "güle güle",
+    "koşa, koşa",
+    "eğri büğrü"
+   ],
+   "d": 2,
+   "c": "Virgül konmaz."
+  },
+  {
+   "s": "Hangi cümlede \"ağız\" sözcüğü \"yöresel konuşma\" anlamındadır?",
+   "o": [
+    "Ağzını kapat.",
+    "Şişenin ağzını aç.",
+    "Ege ağzıyla konuştu.",
+    "Ağzı kulaklarına vardı."
+   ],
+   "d": 2,
+   "c": "Yöresel söyleyiş."
+  },
+  {
+   "s": "Hangisi tekil isimdir?",
+   "o": [
+    "ağaçlar",
+    "kitap",
+    "evler",
+    "kuşlar"
+   ],
+   "d": 1,
+   "c": "Tekil."
+  },
+  {
+   "s": "Hangisi somut isimdir?",
+   "o": [
+    "korku",
+    "özlem",
+    "duman",
+    "sevgi"
+   ],
+   "d": 2,
+   "c": "Gözle görülür."
+  },
+  {
+   "s": "Yansıma sözcükler doğadaki seslerin taklidiyle oluşur.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "\"Ordu\" bir topluluk ismidir.",
+   "dy": true,
+   "c": "Çok asker."
+  },
+  {
+   "s": "\"Çoluk çocuk\" ikilemesi nasıl oluşmuştur?",
+   "o": [
+    "Aynı sözcük tekrarı",
+    "Zıt anlamlılar",
+    "Biri anlamsız sözcükle",
+    "Yansımayla"
+   ],
+   "d": 2,
+   "c": "\"Çoluk\" tek başına kullanılmaz."
+  },
+  {
+   "s": "Hangisi bir dil adıdır ve özel isimdir?",
+   "o": [
+    "Türkçe",
+    "dil",
+    "kelime",
+    "cümle"
+   ],
+   "d": 0,
+   "c": "Türkçe."
+  },
+  {
+   "s": "Anlamı güçlendirmek için sözcüklerin yan yana tekrarlanmasıyla oluşan yapıya ne denir?",
+   "d": [
+    "ikileme",
+    "ikilemeler"
+   ],
+   "c": "İkileme."
+  },
+  {
+   "s": "Aynı türden varlıkların ortak adına ne denir?",
+   "d": [
+    "cins isim",
+    "tür ismi",
+    "cins ad",
+    "cins"
+   ],
+   "c": "Cins isim."
+  }
+ ]
+}

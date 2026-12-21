@@ -1,0 +1,306 @@
+{
+ "no": 4,
+ "ad": "Yaşayan Demokrasimiz",
+ "saat": 21,
+ "ciktilar": [
+  "SB.5.4.1",
+  "SB.5.4.2",
+  "SB.5.4.3",
+  "SB.5.4.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Demokrasi, cumhuriyet ve etkin vatandaş",
+   "ciktilar": [
+    "SB.5.4.1 Demokrasi ve cumhuriyet kavramları arasındaki ilişkiyi çözümleyebilme",
+    "SB.5.4.2 Toplum düzenine etkisi bakımından etkin vatandaş olmanın önemine yönelik çıkarımda bulunabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Demokrasi ve cumhuriyet",
+     "h": "<p><b>Demokrasi</b>: Halkın kendi kendini yönettiği, egemenliğin halka ait olduğu yönetim biçimidir. Temel ilkeleri: eşitlik, özgürlük, seçme ve seçilme hakkı, çoğulculuk, hukukun üstünlüğü.</p><p><b>Cumhuriyet</b>: Halkın kendini yönetecek kişileri belirli süreler için <b>seçtiği</b> yönetim şeklidir. Türkiye Cumhuriyeti <b>29 Ekim 1923</b>'te ilan edildi. Cumhuriyet, demokrasinin en iyi uygulanabildiği yönetim şeklidir.</p><p>Okulda <b>sınıf başkanlığı seçimleri</b> ve <b>okul meclisi</b> demokrasi örnekleridir.</p>"
+    },
+    {
+     "b": "Etkin vatandaş",
+     "h": "<p><b>Etkin vatandaş</b>; haklarını bilen ve kullanan, sorumluluklarını yerine getiren, toplumsal sorunlara duyarlı olan ve çözüm için harekete geçen kişidir.</p><ul><li>Seçimlerde oy kullanır (18 yaş).</li><li>Vergisini öder, kanunlara uyar.</li><li>Çevreye, kamu mallarına sahip çıkar.</li><li>Gönüllü çalışmalara katılır, sorunları ilgili kurumlara bildirir.</li></ul><p>Etkin vatandaşlar toplumun düzenli, huzurlu ve gelişmiş olmasını sağlar.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Sınıf başkanlığı seçimi demokrasinin hangi ilkeleriyle ilgilidir?",
+     "adim": [
+      "Herkes aday olabilir: seçilme hakkı",
+      "Herkes oy verir: seçme hakkı",
+      "Her oy eşittir: eşitlik"
+     ],
+     "cevap": "Seçme-seçilme hakkı ve eşitlik."
+    },
+    {
+     "s": "Parkta kırık bir salıncak gören etkin vatandaş ne yapar?",
+     "adim": [
+      "Sorunu görmezden gelmez",
+      "Belediyeye bildirir (Alo 153 vb.)",
+      "Başkalarını uyarır"
+     ],
+     "cevap": "Durumu belediyeye bildirir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Türkiye Cumhuriyeti ne zaman ilan edilmiştir?",
+     "o": [
+      "23 Nisan 1920",
+      "29 Ekim 1923",
+      "30 Ağustos 1922",
+      "19 Mayıs 1919"
+     ],
+     "d": 1,
+     "c": "29 Ekim 1923."
+    },
+    {
+     "s": "Halkın yöneticilerini belirli süreler için seçtiği yönetim şekline ne denir?",
+     "o": [
+      "Monarşi",
+      "Cumhuriyet",
+      "Oligarşi",
+      "Teokrasi"
+     ],
+     "d": 1,
+     "c": "Cumhuriyet."
+    },
+    {
+     "s": "Hangisi etkin vatandaş davranışı değildir?",
+     "o": [
+      "Oy kullanmak",
+      "Vergisini ödemek",
+      "Kamu malına zarar vermek",
+      "Gönüllü çalışmalara katılmak"
+     ],
+     "d": 2,
+     "c": "Zararlı davranış."
+    },
+    {
+     "s": "Okul meclisi seçimleri demokrasi kültürünün bir örneğidir.",
+     "dy": true,
+     "c": "Seçme-seçilme."
+    },
+    {
+     "s": "Demokraside egemenlik bir kişiye aittir.",
+     "dy": false,
+     "c": "Halka aittir."
+    },
+    {
+     "s": "Türkiye'de seçimlerde oy kullanma yaşı kaçtır?",
+     "d": [
+      "18"
+     ],
+     "c": "18 yaş.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Haklar, sorumluluklar ve başvurulacak kurumlar",
+   "ciktilar": [
+    "SB.5.4.3 Temel insan hak ve sorumluluklarının önemini sorgulayabilme",
+    "SB.5.4.4 Bir ihtiyaç hâlinde veya sorun karşısında başvuru yapılabilecek kurumlar hakkında bilgi toplayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Temel haklar",
+     "h": "<p><b>Temel haklar</b>, insanın doğuştan sahip olduğu, devredilemez ve vazgeçilemez haklardır: yaşama hakkı, eğitim hakkı, sağlık hakkı, düşünce ve ifade özgürlüğü, kişi dokunulmazlığı, mülkiyet hakkı, dinlenme ve oyun hakkı.</p><p><b>Çocuk Haklarına Dair Sözleşme</b> (1989), çocukların haklarını korur. Her hakkın bir <b>sorumluluğu</b> vardır: Eğitim hakkımız varsa derslere katılmak, ifade özgürlüğümüz varsa başkalarının haklarına saygı göstermek sorumluluğumuzdur. Haklarımız <b>başkalarının hakkının başladığı yerde</b> sona erer.</p>"
+    },
+    {
+     "b": "Başvurulacak kurumlar",
+     "h": "<table class='t'><tr><th>İhtiyaç / sorun</th><th>Kurum</th></tr><tr><td>Mahalle sorunları, ikametgâh belgesi</td><td>Muhtarlık</td></tr><tr><td>Su, park, çöp, yol, otobüs</td><td>Belediye</td></tr><tr><td>Hastalık</td><td>Hastane, aile sağlığı merkezi</td></tr><tr><td>Güvenlik, kayıp eşya</td><td>Emniyet (polis), jandarma</td></tr><tr><td>Acil durum</td><td>112 Acil Çağrı Merkezi</td></tr><tr><td>Kimlik, pasaport</td><td>Nüfus Müdürlüğü</td></tr><tr><td>Kamu hizmetiyle ilgili şikâyet</td><td>CİMER, Kamu Denetçiliği Kurumu (Ombudsman)</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mahallenizdeki sokak lambası yanmıyor. Hangi kuruma başvurursunuz?",
+     "adim": [
+      "Aydınlatma bir yerel hizmettir",
+      "Belediyeye (veya elektrik dağıtım şirketine) bildirilir"
+     ],
+     "cevap": "Belediye"
+    },
+    {
+     "s": "'Benim ifade özgürlüğüm var' diyerek arkadaşına hakaret eden birinin davranışını değerlendiriniz.",
+     "adim": [
+      "İfade özgürlüğü bir haktır",
+      "Haklar başkalarının hakkının başladığı yerde biter",
+      "Hakaret başkasının onurunu zedeler"
+     ],
+     "cevap": "Yanlıştır; hakkını kullanırken başkalarının haklarına saygı göstermelidir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi temel bir haktır?",
+     "o": [
+      "Telefon sahibi olmak",
+      "Eğitim hakkı",
+      "Tatile çıkmak",
+      "Araba kullanmak"
+     ],
+     "d": 1,
+     "c": "Temel hak."
+    },
+    {
+     "s": "İkametgâh belgesi almak için hangi kuruma başvurulur?",
+     "o": [
+      "Muhtarlık",
+      "Hastane",
+      "Okul",
+      "Kızılay"
+     ],
+     "d": 0,
+     "c": "Muhtarlık (e-Devlet de olur)."
+    },
+    {
+     "s": "Kamu hizmetleriyle ilgili şikâyetleri inceleyen kurum hangisidir?",
+     "o": [
+      "Kamu Denetçiliği Kurumu",
+      "TEMA",
+      "TRT",
+      "Diyanet"
+     ],
+     "d": 0,
+     "c": "Ombudsman."
+    },
+    {
+     "s": "Temel haklar devredilemez ve vazgeçilemez.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Her hakkın beraberinde bir sorumluluğu vardır.",
+     "dy": true,
+     "c": "Hak-sorumluluk dengesi."
+    },
+    {
+     "s": "Çocukların haklarını korumak için 1989'da kabul edilen sözleşmenin adı nedir?",
+     "d": [
+      "çocuk haklarına dair sözleşme",
+      "çocuk hakları sözleşmesi",
+      "cocuk haklari sozlesmesi"
+     ],
+     "c": "Çocuk Haklarına Dair Sözleşme."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Sınıfta bir öğrenci sürekli konuşarak dersin işlenmesini engelliyor. Hangi hak ihlal edilmektedir ve öğrencinin sorumluluğu nedir?",
+   "adim": [
+    "Diğer öğrencilerin eğitim hakkı engelleniyor",
+    "Öğrencinin sorumluluğu derse saygı ve kurallara uymak"
+   ],
+   "cevap": "Eğitim hakkı; sorumluluk kurallara uymak."
+  },
+  {
+   "s": "Cumhuriyet ile demokrasi arasındaki ilişkiyi bir cümleyle açıklayınız.",
+   "adim": [
+    "Cumhuriyette halk yöneticilerini seçer",
+    "Demokrasi halkın egemenliğine dayanır"
+   ],
+   "cevap": "Cumhuriyet, halk egemenliğine dayanan demokrasinin en iyi uygulandığı yönetim şeklidir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi demokrasinin temel ilkelerinden biri değildir?",
+   "o": [
+    "Eşitlik",
+    "Özgürlük",
+    "Hukukun üstünlüğü",
+    "Tek kişinin yönetimi"
+   ],
+   "d": 3,
+   "c": "Demokrasiye aykırıdır."
+  },
+  {
+   "s": "Çöplerin toplanmaması sorununu hangi kuruma bildirirsiniz?",
+   "o": [
+    "Belediye",
+    "Nüfus Müdürlüğü",
+    "Hastane",
+    "Kızılay"
+   ],
+   "d": 0,
+   "c": "Belediye."
+  },
+  {
+   "s": "Kayıp bir cüzdan bulan kişi nereye teslim etmelidir?",
+   "o": [
+    "Emniyet/jandarma",
+    "Muhtarlığa değil, kendisine",
+    "Okula",
+    "Markete"
+   ],
+   "d": 0,
+   "c": "Kolluk kuvvetleri."
+  },
+  {
+   "s": "Hangisi bir sorumluluktur?",
+   "o": [
+    "Yaşama hakkı",
+    "Vergi ödemek",
+    "Mülkiyet hakkı",
+    "Seyahat özgürlüğü"
+   ],
+   "d": 1,
+   "c": "Vatandaşlık görevi."
+  },
+  {
+   "s": "Etkin vatandaş toplumsal sorunlara karşı duyarsızdır.",
+   "dy": false,
+   "c": "Duyarlıdır, harekete geçer."
+  },
+  {
+   "s": "Pasaport almak için Nüfus Müdürlüğüne başvurulur.",
+   "dy": true,
+   "c": "Nüfus ve Vatandaşlık İşleri."
+  },
+  {
+   "s": "Cumhuriyetin ilanından önce 23 Nisan 1920'de açılan meclis hangisidir?",
+   "o": [
+    "TBMM",
+    "Mebusan Meclisi",
+    "Divan",
+    "Ayan Meclisi"
+   ],
+   "d": 0,
+   "c": "Türkiye Büyük Millet Meclisi."
+  },
+  {
+   "s": "Haklarımız nerede sona erer?",
+   "o": [
+    "Hiçbir zaman",
+    "Başkalarının hakkının başladığı yerde",
+    "Okulda",
+    "Evde"
+   ],
+   "d": 1,
+   "c": "Başkalarının hakkı sınırdır."
+  },
+  {
+   "s": "Egemenliğin halka ait olduğu yönetim biçimine ne denir?",
+   "d": [
+    "demokrasi"
+   ],
+   "c": "Demokrasi."
+  },
+  {
+   "s": "Acil durumlarda aranan tek numara kaçtır?",
+   "d": [
+    "112"
+   ],
+   "c": "112.",
+   "num": true
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "no": 6,
+ "ad": "Teknoloji ve Sosyal Bilimler",
+ "saat": 10,
+ "ciktilar": [
+  "SB.6.6.1",
+  "SB.6.6.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Ulaşım, iletişim ve fikrî haklar",
+   "ciktilar": [
+    "SB.6.6.1 Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme",
+    "SB.6.6.2 Bir ürün veya fikrin patent ve telif haklarıyla ilgili bilgi toplayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Ulaşım, iletişim ve kültürel etkileşim",
+     "h": "<p><b>Kültürel etkileşim</b>, farklı toplumların birbirinden dil, yemek, giyim, sanat ve bilgi alışverişi yapmasıdır.</p><ul><li><b>Geçmişte</b>: <b>İpek Yolu</b> (Çin'den Avrupa'ya) ve <b>Baharat Yolu</b> ile mallar yanında kâğıt, matbaa, pusula ve fikirler yayıldı. Posta güvercinleri, ulaklar, menziller kullanıldı.</li><li><b>Sanayi Devrimi</b>: Buharlı gemi ve tren, telgraf ve telefon mesafeleri kısalttı.</li><li><b>Günümüz</b>: Uçak, hızlı tren, internet, uydu, sosyal medya ile dünya bir <b>küresel köy</b>e dönüştü.</li></ul>"
+    },
+    {
+     "b": "Patent ve telif hakları",
+     "h": "<table class='t'><tr><th>Hak</th><th>Neyi korur?</th><th>Örnek</th></tr><tr><td>Patent</td><td>Bir buluşu (icadı)</td><td>Yeni bir makine, ilaç</td></tr><tr><td>Telif hakkı</td><td>Fikir ve sanat eserlerini</td><td>Kitap, şarkı, film, yazılım, resim</td></tr><tr><td>Marka</td><td>Ürün veya hizmetin adı ve logosunu</td><td>Firma logosu</td></tr><tr><td>Endüstriyel tasarım</td><td>Ürünün dış görünüşünü</td><td>Bir şişenin özgün şekli</td></tr></table><p>Türkiye'de patent ve marka başvuruları <b>Türk Patent ve Marka Kurumu</b>'na yapılır. Korsan kitap, film veya yazılım kullanmak telif hakkını ihlal eder; emeğe saygı göstermek gerekir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "İpek Yolu'nun kültürel etkileşimdeki rolünü açıklayınız.",
+     "adim": [
+      "İpek, porselen, baharat taşındı",
+      "Kâğıt, pusula gibi buluşlar batıya ulaştı",
+      "Dinler, diller, yemekler yayıldı"
+     ],
+     "cevap": "Mallarla birlikte bilgi, buluş ve kültür de taşındı."
+    },
+    {
+     "s": "Bir öğrencinin yazdığı şarkıyı izinsiz kullanan kişi hangi hakkı ihlal eder?",
+     "adim": [
+      "Şarkı bir sanat eseridir",
+      "Sanat eserleri telif hakkıyla korunur"
+     ],
+     "cevap": "Telif hakkını"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir icadı koruma altına alan hak hangisidir?",
+     "o": [
+      "Telif",
+      "Patent",
+      "Marka",
+      "Kira"
+     ],
+     "d": 1,
+     "c": "Patent."
+    },
+    {
+     "s": "Çin'den Avrupa'ya uzanan tarihî ticaret yolu hangisidir?",
+     "o": [
+      "İpek Yolu",
+      "Kral Yolu",
+      "Bağdat Yolu",
+      "Hicaz Demiryolu"
+     ],
+     "d": 0,
+     "c": "İpek Yolu."
+    },
+    {
+     "s": "Korsan kitap satın almak hangi hakkı ihlal eder?",
+     "o": [
+      "Telif hakkı",
+      "Seçme hakkı",
+      "Yaşama hakkı",
+      "Eğitim hakkı"
+     ],
+     "d": 0,
+     "c": "Telif."
+    },
+    {
+     "s": "İnternet farklı kültürlerin etkileşimini hızlandırmıştır.",
+     "dy": true,
+     "c": "Küresel köy."
+    },
+    {
+     "s": "Patent başvuruları Türk Patent ve Marka Kurumuna yapılır.",
+     "dy": true,
+     "c": "Yetkili kurum."
+    },
+    {
+     "s": "Gelişen iletişim teknolojileriyle dünyanın küçülmesini anlatan kavram nedir?",
+     "d": [
+      "küresel köy",
+      "kuresel koy"
+     ],
+     "c": "Küresel köy."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Tarihte matbaanın yayılması ile günümüzde internetin yayılmasını karşılaştırınız.",
+   "adim": [
+    "Matbaa: kitap çoğaldı, bilgi daha çok kişiye ulaştı",
+    "İnternet: bilgi anında tüm dünyaya ulaşıyor",
+    "İkisi de bilginin yayılmasında devrim yaptı"
+   ],
+   "cevap": "İkisi de bilgiye erişimi kolaylaştırdı; internet çok daha hızlıdır."
+  },
+  {
+   "s": "Bir öğrenci yeni bir çöp ayrıştırma makinesi icat etti. Hangi hakkı almalıdır ve nereye başvurmalıdır?",
+   "adim": [
+    "Yeni bir buluş → patent",
+    "Başvuru: Türk Patent ve Marka Kurumu"
+   ],
+   "cevap": "Patent; Türk Patent ve Marka Kurumu"
+  }
+ ],
+ "test": [
+  {
+   "s": "Telif hakkı neyi korur?",
+   "o": [
+    "Fikir ve sanat eserlerini",
+    "Tarım arazilerini",
+    "Binaları",
+    "Ormanları"
+   ],
+   "d": 0,
+   "c": "Eserleri."
+  },
+  {
+   "s": "Hangisi bir marka hakkı örneğidir?",
+   "o": [
+    "Firma logosu",
+    "Bir roman",
+    "Bir icat",
+    "Bir şarkı"
+   ],
+   "d": 0,
+   "c": "Marka."
+  },
+  {
+   "s": "Sanayi Devrimi ile hangi ulaşım aracı yaygınlaştı?",
+   "o": [
+    "Buharlı tren",
+    "Uçak",
+    "Elektrikli araba",
+    "Drone"
+   ],
+   "d": 0,
+   "c": "Buhar gücü."
+  },
+  {
+   "s": "Hangisi kültürel etkileşime örnektir?",
+   "o": [
+    "Başka ülkelerin yemeklerinin ülkemizde yaygınlaşması",
+    "Depremlerin olması",
+    "Mevsimlerin değişmesi",
+    "Dağların yükselmesi"
+   ],
+   "d": 0,
+   "c": "Kültür alışverişi."
+  },
+  {
+   "s": "Yazılımlar telif hakkıyla korunabilir.",
+   "dy": true,
+   "c": "Eser sayılır."
+  },
+  {
+   "s": "Başkasının fotoğrafını kaynak göstermeden kendi eseri gibi paylaşmak doğrudur.",
+   "dy": false,
+   "c": "Telif ihlali."
+  },
+  {
+   "s": "Baharat Yolu hangi bölgeler arasında ticareti sağlamıştır?",
+   "o": [
+    "Hindistan ile Akdeniz/Avrupa",
+    "Kuzey Kutbu ile Afrika",
+    "Amerika ile Avustralya",
+    "Antarktika ile Asya"
+   ],
+   "d": 0,
+   "c": "Hindistan-Avrupa."
+  },
+  {
+   "s": "Hangisi günümüz iletişim teknolojisidir?",
+   "o": [
+    "Posta güvercini",
+    "Ulak",
+    "Uydu ve internet",
+    "Duman işareti"
+   ],
+   "d": 2,
+   "c": "Modern."
+  },
+  {
+   "s": "Bir buluşun sahibine belirli süre kullanım hakkı veren belgeye ne denir?",
+   "d": [
+    "patent"
+   ],
+   "c": "Patent."
+  },
+  {
+   "s": "Kâğıt ve pusulanın Avrupa'ya ulaşmasında etkili olan tarihî ticaret yolu hangisidir?",
+   "d": [
+    "ipek yolu"
+   ],
+   "c": "İpek Yolu."
+  }
+ ]
+}

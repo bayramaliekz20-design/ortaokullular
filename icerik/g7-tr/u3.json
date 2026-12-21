@@ -1,0 +1,305 @@
+{
+ "no": 3,
+ "ad": "İletişim ve Sosyal İlişkiler",
+ "saat": 25,
+ "ciktilar": [
+  "TR.7.3.1",
+  "TR.7.3.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Kipte anlam kayması",
+   "ciktilar": [
+    "TR.7.3.1 Kiplerin anlam kaymasını fark eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Anlam kayması nedir?",
+     "h": "<p>Bir kip ekinin, kendi anlamı dışında başka bir kipin anlamında kullanılmasına <b>kipte anlam kayması</b> denir.</p><table class='t'><tr><th>Cümle</th><th>Kullanılan kip</th><th>Taşıdığı anlam</th></tr><tr><td>Yarın sinemaya <b>gidiyoruz</b>.</td><td>Şimdiki zaman</td><td>Gelecek zaman</td></tr><tr><td>Her sabah erkenden <b>kalkıyorum</b>.</td><td>Şimdiki zaman</td><td>Geniş zaman</td></tr><tr><td>Ödevini hemen <b>yapacaksın</b>!</td><td>Gelecek zaman</td><td>Emir</td></tr><tr><td>Atatürk 1881'de Selanik'te <b>doğar</b>.</td><td>Geniş zaman</td><td>Geçmiş zaman</td></tr><tr><td>Burada çöp <b>atılmaz</b>.</td><td>Geniş zaman</td><td>Emir/yasak</td></tr></table>"
+    },
+    {
+     "b": "Nasıl bulunur?",
+     "h": "<p>Önce fiildeki eki bul, sonra cümlenin <b>zaman ifadesine</b> ve <b>anlamına</b> bak. \"Yarın, gelecek hafta\" gibi sözcükler gelecek; \"her gün, her sabah\" geniş zaman; emir tonu emir anlamı verir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Haftaya Ankara'ya taşınıyoruz.\" cümlesinde anlam kayması var mıdır?",
+     "adim": [
+      "Ek: -yor (şimdiki zaman)",
+      "\"Haftaya\" gelecek zaman bildirir",
+      "Şimdiki zaman eki gelecek anlamında"
+     ],
+     "cevap": "Evet; şimdiki zaman gelecek zaman yerine kullanılmış."
+    },
+    {
+     "s": "\"Kantinde sırayı bozmayacaksınız!\" cümlesindeki anlam kaymasını açıklayınız.",
+     "adim": [
+      "Ek: -acak (gelecek zaman)",
+      "Cümle uyarı ve buyruk bildiriyor"
+     ],
+     "cevap": "Gelecek zaman eki emir anlamında kullanılmış."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede anlam kayması vardır?",
+     "o": [
+      "Dün okula gittim.",
+      "Yarın okula gidiyorum.",
+      "Şimdi kitap okuyorum.",
+      "Yarın sinemaya gideceğim."
+     ],
+     "d": 1,
+     "c": "Şimdiki → gelecek."
+    },
+    {
+     "s": "\"Kütüphanede yüksek sesle konuşulmaz.\" cümlesinde geniş zaman hangi anlamda kullanılmıştır?",
+     "o": [
+      "Gelecek",
+      "Emir/yasak",
+      "Şart",
+      "İstek"
+     ],
+     "d": 1,
+     "c": "Yasak."
+    },
+    {
+     "s": "\"Her pazar dedemi ziyaret ediyoruz.\" cümlesinde şimdiki zaman hangi anlamdadır?",
+     "o": [
+      "Geniş zaman",
+      "Geçmiş zaman",
+      "Gelecek zaman",
+      "Emir"
+     ],
+     "d": 0,
+     "c": "Alışkanlık."
+    },
+    {
+     "s": "Kipte anlam kaymasında ek değişmez, anlam değişir.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "\"Şu an ders çalışıyorum.\" cümlesinde anlam kayması vardır.",
+     "dy": false,
+     "c": "Şimdiki zaman kendi anlamında."
+    },
+    {
+     "s": "Bir kip ekinin başka bir kipin anlamında kullanılmasına ne denir?",
+     "d": [
+      "kipte anlam kayması",
+      "anlam kayması",
+      "kip kayması"
+     ],
+     "c": "Kipte anlam kayması."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ek fiil",
+   "ciktilar": [
+    "TR.7.3.2 Ek fiilin işlevlerini kavrar"
+   ],
+   "anlatim": [
+    {
+     "b": "Ek fiilin birinci görevi",
+     "h": "<p><b>Ek fiil</b> (i- fiili): İsim soylu sözcükleri (isim, sıfat, zamir) cümlede <b>yüklem</b> yapar.</p><table class='t'><tr><th>Ek</th><th>Örnek</th></tr><tr><td>Geniş zaman (-dır)</td><td>Komşumuz çok nazik<b>tir</b>.</td></tr><tr><td>Görülen geçmiş (-dı)</td><td>Eskici iyi bir insan<b>dı</b>.</td></tr><tr><td>Öğrenilen geçmiş (-mış)</td><td>Mahalle eskiden sessiz<b>miş</b>.</td></tr><tr><td>Şart (-sa)</td><td>Hava güzel<b>se</b> pikniğe gideriz.</td></tr></table>"
+    },
+    {
+     "b": "Ek fiilin ikinci görevi: birleşik zaman",
+     "h": "<p>Ek fiil, çekimli fiillere gelerek <b>birleşik zamanlı fiil</b> oluşturur:</p><table class='t'><tr><th>Birleşik zaman</th><th>Ek</th><th>Örnek</th></tr><tr><td>Hikâye</td><td>-dı</td><td>gel<b>iyor</b><b>du</b>, gel<b>ecek</b><b>ti</b></td></tr><tr><td>Rivayet</td><td>-mış</td><td>gel<b>ir</b><b>miş</b>, gel<b>ecek</b><b>miş</b></td></tr><tr><td>Şart</td><td>-sa</td><td>gel<b>iyor</b><b>sa</b>, gel<b>di</b><b>yse</b></td></tr></table><p class='not'>\"gelmişti\": -miş (öğrenilen geçmiş) + -ti (hikâye) → öğrenilen geçmiş zamanın hikâyesi.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Eskici her sabah mahalleye gelirdi; sesi çok güzeldi.\" cümlesindeki ek fiilleri ve görevlerini belirleyiniz.",
+     "adim": [
+      "\"gelirdi\": gel-ir (geniş) + -di (ek fiil) → geniş zamanın hikâyesi (birleşik zaman)",
+      "\"güzeldi\": güzel (sıfat) + -di → isim soylu sözcüğü yüklem yapmış"
+     ],
+     "cevap": "gelirdi: birleşik zaman; güzeldi: ismi yüklem yapma."
+    },
+    {
+     "s": "\"Ödevini bitirdiysen dışarı çıkabilirsin.\" cümlesindeki birleşik zamanı açıklayınız.",
+     "adim": [
+      "bitir-di (görülen geçmiş) + -yse (ek fiil şart)",
+      "Görülen geçmiş zamanın şartı"
+     ],
+     "cevap": "Görülen geçmiş zamanın şartı"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede ek fiil isim soylu sözcüğü yüklem yapmıştır?",
+     "o": [
+      "Çok yorgundum.",
+      "Koşuyordum.",
+      "Gelecekti.",
+      "Okumuştu."
+     ],
+     "d": 0,
+     "c": "Yorgun + du."
+    },
+    {
+     "s": "\"Yazıyordu\" sözcüğü hangi birleşik zamandır?",
+     "o": [
+      "Şimdiki zamanın hikâyesi",
+      "Geniş zamanın rivayeti",
+      "Gelecek zamanın şartı",
+      "Geçmiş zamanın hikâyesi"
+     ],
+     "d": 0,
+     "c": "-yor + -du."
+    },
+    {
+     "s": "\"Gelecekmiş\" sözcüğünde hangi birleşik zaman vardır?",
+     "o": [
+      "Gelecek zamanın rivayeti",
+      "Gelecek zamanın hikâyesi",
+      "Gelecek zamanın şartı",
+      "Geniş zamanın rivayeti"
+     ],
+     "d": 0,
+     "c": "-ecek + -miş."
+    },
+    {
+     "s": "Ek fiil isim soylu sözcükleri yüklem yapabilir.",
+     "dy": true,
+     "c": "Birinci görev."
+    },
+    {
+     "s": "\"Öğretmendir\" sözcüğündeki -dir eki bir yapım ekidir.",
+     "dy": false,
+     "c": "Ek fiildir."
+    },
+    {
+     "s": "Ek fiilin çekimli fiillere gelerek oluşturduğu yapıya ne denir?",
+     "d": [
+      "birleşik zamanlı fiil",
+      "birleşik zaman",
+      "birlesik zaman"
+     ],
+     "c": "Birleşik zamanlı fiil."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Nezaket kurallarıyla ilgili şu cümleleri inceleyiniz: \"Toplu taşımada yaşlılara yer verilir. Annem 'Büyüklerin sözü kesilmez.' derdi.\" Anlam kayması ve ek fiil kullanımını belirleyiniz.",
+   "adim": [
+    "\"verilir\": geniş zaman, kural/gereklilik anlamında (anlam kayması)",
+    "\"kesilmez\": geniş zaman, yasak anlamında",
+    "\"derdi\": de-r + -di → geniş zamanın hikâyesi"
+   ],
+   "cevap": "Geniş zaman kural/yasak anlamında; \"derdi\" birleşik zaman."
+  },
+  {
+   "s": "\"Ya hayır söyle..\" metnine uygun olarak, arkadaşının uygunsuz isteğine nazikçe \"hayır\" diyen bir cümle kurunuz.",
+   "adim": [
+    "Ben dili kullanmak",
+    "Nazik ama net olmak",
+    "Gerekçe belirtmek"
+   ],
+   "cevap": "\"Bunu yapmak beni rahatsız eder, o yüzden katılmayacağım.\""
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Gelecek ay sınavlar başlıyor.\" cümlesinde hangi anlam kayması vardır?",
+   "o": [
+    "Şimdiki → gelecek",
+    "Geniş → emir",
+    "Gelecek → emir",
+    "Geçmiş → şimdiki"
+   ],
+   "d": 0,
+   "c": "Gelecek ay."
+  },
+  {
+   "s": "\"Hasta imiş\" ifadesinde ek fiil hangi kipte çekimlenmiştir?",
+   "o": [
+    "Öğrenilen geçmiş",
+    "Görülen geçmiş",
+    "Şart",
+    "Geniş"
+   ],
+   "d": 0,
+   "c": "-miş."
+  },
+  {
+   "s": "Hangisi şartın hikâyesi değil, görülen geçmiş zamanın şartıdır?",
+   "o": [
+    "geldiyse",
+    "gelseydi",
+    "gelirse",
+    "gelseymiş"
+   ],
+   "d": 0,
+   "c": "-di + -yse."
+  },
+  {
+   "s": "\"Bu bina eski bir okuldu.\" cümlesindeki yüklem nasıl oluşmuştur?",
+   "o": [
+    "İsim + ek fiil",
+    "Fiil + kip",
+    "Sıfat + yapım eki",
+    "Zarf + çekim"
+   ],
+   "d": 0,
+   "c": "okul + du."
+  },
+  {
+   "s": "\"Okurdu\" geniş zamanın hikâyesidir.",
+   "dy": true,
+   "c": "oku-r-du."
+  },
+  {
+   "s": "\"Yarın gidiyoruz.\" cümlesinde anlam kayması yoktur.",
+   "dy": false,
+   "c": "Şimdiki zaman gelecek anlamında."
+  },
+  {
+   "s": "\"Sözünü tutacaksın!\" cümlesinde gelecek zaman eki hangi anlamdadır?",
+   "o": [
+    "Emir",
+    "Şart",
+    "Geçmiş",
+    "İstek"
+   ],
+   "d": 0,
+   "c": "Buyruk."
+  },
+  {
+   "s": "Ek fiilin şart çekimi hangisidir?",
+   "o": [
+    "-sa/-se",
+    "-dı/-di",
+    "-mış/-miş",
+    "-dır/-dir"
+   ],
+   "d": 0,
+   "c": "Şart."
+  },
+  {
+   "s": "\"Okuyormuş\" sözcüğündeki birleşik zaman hangisidir?",
+   "d": [
+    "şimdiki zamanın rivayeti",
+    "simdiki zamanin rivayeti"
+   ],
+   "c": "Şimdiki zamanın rivayeti."
+  },
+  {
+   "s": "İsim soylu sözcükleri yüklem yapan ve birleşik zaman kuran fiile ne ad verilir?",
+   "d": [
+    "ek fiil",
+    "ek eylem",
+    "i- fiili"
+   ],
+   "c": "Ek fiil."
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "no": 2,
+ "ad": "Bağımsızlık Yolu",
+ "saat": 31,
+ "ciktilar": [
+  "TR.6.2.1",
+  "TR.6.2.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Söz sanatları",
+   "ciktilar": [
+    "TR.6.2.1 Metinlerdeki söz sanatlarını belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Söz sanatları",
+     "h": "<table class='t'><tr><th>Sanat</th><th>Tanım</th><th>Örnek (özgün)</th></tr><tr><td>Benzetme</td><td>Bir varlığı bir yönüyle daha güçlü bir varlığa benzetme</td><td>Askerler aslan gibi atıldı.</td></tr><tr><td>Kişileştirme</td><td>İnsan dışındaki varlıklara insan özelliği verme</td><td>Bayrak gururla göğe baktı.</td></tr><tr><td>Konuşturma</td><td>İnsan dışındaki varlıkları konuşturma</td><td>Toprak fısıldadı: \"Bu yurt sizin.\"</td></tr><tr><td>Abartma</td><td>Bir şeyi olduğundan çok büyük veya küçük gösterme</td><td>Siperlerde kan gövdeyi götürdü.</td></tr><tr><td>Zıtlık (tezat)</td><td>Zıt kavramları bir arada kullanma</td><td>Gecenin karanlığında bir umut ışığı yandı.</td></tr></table>"
+    },
+    {
+     "b": "Şiirde anlam ve duygu",
+     "h": "<p>Millî Mücadele şiirlerinde <b>vatan sevgisi, fedakârlık, kahramanlık, umut</b> duyguları işlenir. Şiiri anlamak için:</p><ul><li>Şiirin konusunu ve ana duygusunu bul.</li><li>Söz sanatlarını belirle; şairin neden kullandığını düşün.</li><li>Dizelerin mecaz anlamlarını yorumla.</li></ul><p><i>Örnek (özgün):</i> \"Kağnılar inledi dağ yolunda / Dağlar taşıdı yükünü omzunda / Analar dua etti sabah sabah / Bir millet doğdu bu destanda\"</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek şiirde \"Dağlar taşıdı yükünü omzunda\" dizesindeki söz sanatı nedir?",
+     "adim": [
+      "Omuzla yük taşımak insana özgü",
+      "Bu özellik dağlara verilmiş"
+     ],
+     "cevap": "Kişileştirme"
+    },
+    {
+     "s": "\"Mehmetçik bir dev gibi düşmanın karşısına dikildi; o an zaman durdu sanki.\" cümlesindeki söz sanatlarını bulunuz.",
+     "adim": [
+      "\"Bir dev gibi\": benzetme",
+      "\"Zaman durdu\": abartma"
+     ],
+     "cevap": "Benzetme ve abartma"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Dağlar bize seslendi: Burada durun!\" cümlesindeki söz sanatı hangisidir?",
+     "o": [
+      "Benzetme",
+      "Konuşturma",
+      "Abartma",
+      "Zıtlık"
+     ],
+     "d": 1,
+     "c": "Dağ konuşuyor."
+    },
+    {
+     "s": "Hangisinde abartma vardır?",
+     "o": [
+      "Gözyaşları sel oldu.",
+      "Kitap okudu.",
+      "Okula gitti.",
+      "Hava güzel."
+     ],
+     "d": 0,
+     "c": "Abartılı."
+    },
+    {
+     "s": "\"Ağlarken güldü.\" cümlesinde hangi söz sanatı vardır?",
+     "o": [
+      "Zıtlık",
+      "Benzetme",
+      "Konuşturma",
+      "Kişileştirme"
+     ],
+     "d": 0,
+     "c": "Ağlamak-gülmek."
+    },
+    {
+     "s": "Konuşturma sanatında insan dışındaki varlıklar konuşturulur.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Benzetmede her zaman \"gibi\" sözcüğü kullanılmak zorundadır.",
+     "dy": false,
+     "c": "Kullanılmayabilir: \"Aslan asker\"."
+    },
+    {
+     "s": "Bir şeyi olduğundan çok büyük veya küçük gösterme sanatına ne denir?",
+     "d": [
+      "abartma",
+      "mübalağa"
+     ],
+     "c": "Abartma."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Sıfatlar (ön adlar)",
+   "ciktilar": [
+    "TR.6.2.2 Sıfatları türlerine göre ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Niteleme ve belirtme sıfatları",
+     "h": "<p><b>Sıfat</b>, isimlerin önüne gelerek onları niteleyen veya belirten sözcüktür. \"Nasıl? Hangi? Kaç? Kaçıncı?\" sorularına cevap verir.</p><table class='t'><tr><th>Tür</th><th>Soru</th><th>Örnek</th></tr><tr><td>Niteleme sıfatı</td><td>Nasıl?</td><td><b>cesur</b> asker, <b>eski</b> bayrak</td></tr><tr><td>İşaret sıfatı</td><td>Hangi?</td><td><b>bu</b> topraklar, <b>şu</b> tepe</td></tr><tr><td>Sayı sıfatı</td><td>Kaç? Kaçıncı?</td><td><b>üç</b> gün, <b>birinci</b> sıra, <b>yarım</b> ekmek, <b>beşer</b> kişi</td></tr><tr><td>Belgisiz sıfat</td><td>Sayıyı kesin belirtmez</td><td><b>bazı</b> insanlar, <b>birkaç</b> kitap, <b>her</b> gün</td></tr><tr><td>Soru sıfatı</td><td>İsmi soru yoluyla belirtir</td><td><b>hangi</b> yol, <b>kaç</b> kişi?</td></tr></table>"
+    },
+    {
+     "b": "Adlaşmış sıfat",
+     "h": "<p>Nitelediği isim düşen sıfat, ismin görevini üstlenir: \"<b>Gençler</b> cepheye koştu.\" (genç insanlar → gençler)</p><p class='not'>Sıfat isimden önce gelir ve ismi niteler. \"Bu güzel.\" cümlesinde \"bu\" bir ismi belirtmediği için sıfat değil, zamirdir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"O yorgun askerler, üç gün boyunca bazı dağ yollarında yürüdü.\" cümlesindeki sıfatları türleriyle belirtiniz.",
+     "adim": [
+      "o: işaret sıfatı",
+      "yorgun: niteleme sıfatı",
+      "üç: sayı sıfatı",
+      "bazı: belgisiz sıfat",
+      "dağ yolu: isim tamlaması (sıfat değil)"
+     ],
+     "cevap": "o (işaret), yorgun (niteleme), üç (sayı), bazı (belgisiz)"
+    },
+    {
+     "s": "\"Yaşlılar hikâyeler anlattı.\" cümlesinde adlaşmış sıfat var mıdır?",
+     "adim": [
+      "\"Yaşlı\" niteleme sıfatıdır",
+      "Nitelediği \"insanlar\" düşmüş",
+      "Çoğul eki almış ve isim görevinde"
+     ],
+     "cevap": "Evet, \"yaşlılar\" adlaşmış sıfattır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi niteleme sıfatıdır?",
+     "o": [
+      "bu kitap",
+      "beş kalem",
+      "kırmızı elma",
+      "bazı günler"
+     ],
+     "d": 2,
+     "c": "Nasıl?"
+    },
+    {
+     "s": "\"Her öğrenci bayrak töreninde hazır bulundu.\" cümlesindeki sıfat türü nedir?",
+     "o": [
+      "Sayı",
+      "Belgisiz",
+      "İşaret",
+      "Niteleme"
+     ],
+     "d": 1,
+     "c": "Her: belgisiz."
+    },
+    {
+     "s": "Hangisinde sıra sayı sıfatı vardır?",
+     "o": [
+      "iki ağaç",
+      "ikinci kat",
+      "ikişer elma",
+      "yarım saat"
+     ],
+     "d": 1,
+     "c": "Kaçıncı?"
+    },
+    {
+     "s": "Sıfatlar isimlerden önce gelir.",
+     "dy": true,
+     "c": "Ön ad."
+    },
+    {
+     "s": "\"Şu güzel.\" cümlesinde \"şu\" işaret sıfatıdır.",
+     "dy": false,
+     "c": "İsim belirtmiyor; zamirdir."
+    },
+    {
+     "s": "Nitelediği ismi düşerek isim görevi üstlenen sıfata ne denir?",
+     "d": [
+      "adlaşmış sıfat",
+      "adlasmis sifat"
+     ],
+     "c": "Adlaşmış sıfat."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Bu kahraman millet, yokluk içinde büyük bir zafer kazandı; zafer, karanlık bir gecenin ardından doğan güneş gibiydi.\" cümlesindeki sıfatları ve söz sanatlarını belirleyiniz.",
+   "adim": [
+    "Sıfatlar: bu (işaret), kahraman (niteleme), büyük (niteleme), karanlık (niteleme)",
+    "\"Güneş gibi\": benzetme",
+    "\"Karanlık-doğan güneş\": zıtlık"
+   ],
+   "cevap": "Sıfatlar: bu, kahraman, büyük, karanlık; benzetme ve zıtlık."
+  },
+  {
+   "s": "Bağımsızlık temalı bir şiire hangi ana duygu uygun düşer? Bir dize yazınız.",
+   "adim": [
+    "Ana duygu: vatan sevgisi, özgürlük",
+    "Söz sanatı kullanılabilir"
+   ],
+   "cevap": "Örnek: \"Hür bir sabaha uyandı vatan, kuşlar şarkı söyledi.\" (kişileştirme)"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Birkaç asker tepeye çıktı.\" cümlesinde \"birkaç\" hangi sıfattır?",
+   "o": [
+    "Sayı",
+    "Belgisiz",
+    "Soru",
+    "İşaret"
+   ],
+   "d": 1,
+   "c": "Belgisiz."
+  },
+  {
+   "s": "\"Hangi yoldan gidelim?\" cümlesindeki sıfat türü nedir?",
+   "o": [
+    "Soru",
+    "İşaret",
+    "Niteleme",
+    "Sayı"
+   ],
+   "d": 0,
+   "c": "Soru sıfatı."
+  },
+  {
+   "s": "Hangisinde kişileştirme vardır?",
+   "o": [
+    "Ağaçlar başını eğdi.",
+    "Ağaçlar yeşildi.",
+    "Ağaç dikildi.",
+    "Ağaç büyüdü."
+   ],
+   "d": 0,
+   "c": "Başını eğmek insana özgü."
+  },
+  {
+   "s": "\"Yarım ekmek\" ifadesindeki sıfat türü nedir?",
+   "o": [
+    "Kesir sayı sıfatı",
+    "Belgisiz",
+    "Niteleme",
+    "İşaret"
+   ],
+   "d": 0,
+   "c": "Kesir."
+  },
+  {
+   "s": "\"Gençler maç izledi.\" cümlesinde adlaşmış sıfat vardır.",
+   "dy": true,
+   "c": "Genç insanlar."
+  },
+  {
+   "s": "Zıtlık sanatında birbirine benzeyen kavramlar kullanılır.",
+   "dy": false,
+   "c": "Zıt kavramlar kullanılır."
+  },
+  {
+   "s": "Hangi cümlede benzetme vardır?",
+   "o": [
+    "Asker kartal gibi süzüldü.",
+    "Asker nöbet tuttu.",
+    "Asker yürüdü.",
+    "Asker uyudu."
+   ],
+   "d": 0,
+   "c": "gibi."
+  },
+  {
+   "s": "\"Üçer kalem aldılar.\" cümlesindeki sıfat hangi türdendir?",
+   "o": [
+    "Üleştirme sayı sıfatı",
+    "Sıra sayı sıfatı",
+    "Belgisiz",
+    "Niteleme"
+   ],
+   "d": 0,
+   "c": "Üleştirme."
+  },
+  {
+   "s": "\"Nasıl?\" sorusuna cevap veren sıfat türü hangisidir?",
+   "d": [
+    "niteleme sıfatı",
+    "niteleme"
+   ],
+   "c": "Niteleme sıfatı."
+  },
+  {
+   "s": "Zıt kavramları bir arada kullanma sanatına ne denir?",
+   "d": [
+    "zıtlık",
+    "tezat",
+    "zitlik"
+   ],
+   "c": "Zıtlık (tezat)."
+  }
+ ]
+}

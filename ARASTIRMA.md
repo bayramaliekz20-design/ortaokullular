@@ -81,9 +81,26 @@ TYMM programı; kazanım kodları ve ünite saatleri MEB 2026-2027 taslak yıll�
 - Tarayıcı testi: Tüm sınıfların 2.442 sorusu cevap anahtarıyla çözüldü; hata yok, yanlış değerlendirilen soru yok.
 - **Şık karıştırma**: `tools/derle.py` artık seçenekleri soru metnine bağlı sabit bir tohumla karıştırıyor. Doğru cevaplar A-B-C-D'ye yaklaşık eşit dağılıyor. Sayısal sıralı şıklar ve "hepsi/hiçbiri" gibi şıklar yerinde kalıyor.
 
-## 8. Onay bekleyen adımlar
+## 8. 4. parti: 5-7. sınıf Türkçe ve Sosyal Bilgiler (tamamlandı)
 
-1. **Sonraki parti** (öneri): 5-7. sınıf Türkçe ve Sosyal Bilgiler (TYMM).
-2. **Yayın yeri**: herkese açık, ücretsiz yayın için alan adı/barındırma seçimi (ör. GitHub Pages veya Netlify, ücretsiz).
+| Ders | Ünite | Konu | Çözümlü örnek | Değerlendirme sorusu |
+|---|---|---|---|---|
+| 5 Türkçe | 6 | 12 | 36 | 132 |
+| 6 Türkçe | 6 | 12 | 36 | 132 |
+| 7 Türkçe | 6 | 12 | 36 | 132 |
+| 5 Sosyal Bilgiler | 6 | 12 | 36 | 132 |
+| 6 Sosyal Bilgiler | 6 | 12 | 36 | 132 |
+| 7 Sosyal Bilgiler | 6 | 12 | 36 | 132 |
+| **Toplam** | 36 | 72 | 216 | 792 |
+
+- Sosyal Bilgiler: Ünite ve kazanımlar (SB.x.y.z) ile ders saatleri MEB 2026-2027 taslak yıllık planından alınmıştır.
+- Türkçe: Ünite (tema) adları ve saatleri MEB planından alınmıştır. Ders kitabındaki okuma metinleri telifli olduğu için kullanılmamıştır. Her ünitede temaya uygun özgün örnek metinler, okuma becerileri ve dil bilgisi konuları vardır. TYMM Türkçe kazanımları dinleme, okuma, konuşma ve yazma becerileri için genel ifadelerdir (T.O.5.5 gibi). Dil bilgisi konularındaki **TR.g.u.k** kodları uygulamaya özel numaralardır.
+- Tarayıcı testi: 792 sorunun hepsi cevap anahtarıyla çözüldü; hata ve yanlış değerlendirme yok.
+- Yayın: https://bayramaliekz20-design.github.io/ortaokullular/ (GitHub Pages, `main` dalına her gönderimde kendiliğinden güncellenir).
+
+## 9. Onay bekleyen adımlar
+
+1. **Sonraki parti** (öneri): 5-7. sınıf İngilizce ve Din Kültürü (son parti).
+2. **Yayın yeri**: GitHub Pages (tamamlandı).
 3. **Uygulama adı**: "Ortaokullular" (şimdilik). Eski çalışma adı "Ders Atlası" idi.
 4. **Din Kültürü kazanım kodları**: MEB 2026-2027 planı yayımlanınca resmî kodlarla değiştirilecek.

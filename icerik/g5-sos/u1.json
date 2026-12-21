@@ -1,0 +1,306 @@
+{
+ "no": 1,
+ "ad": "Birlikte Yaşamak",
+ "saat": 16,
+ "ciktilar": [
+  "SB.5.1.1",
+  "SB.5.1.2",
+  "SB.5.1.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Gruplar, roller ve kültürel özelliklere saygı",
+   "ciktilar": [
+    "SB.5.1.1 Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme",
+    "SB.5.1.2 Kültürel özelliklere saygı duymanın birlikte yaşamaya etkisini yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Gruplar ve roller",
+     "h": "<p>İnsan yaşamı boyunca pek çok <b>gruba</b> dâhil olur: aile, sınıf, okul, arkadaş grubu, spor takımı, mahalle. Her grupta bir <b>rolümüz</b> vardır ve her rol beraberinde <b>hak ve sorumluluklar</b> getirir.</p><table class='t'><tr><th>Grup</th><th>Rol</th><th>Sorumluluk örneği</th></tr><tr><td>Aile</td><td>Çocuk, kardeş</td><td>Ev işlerine yardım etmek</td></tr><tr><td>Sınıf</td><td>Öğrenci, sınıf başkanı</td><td>Kurallara uymak, sınıfı temsil etmek</td></tr><tr><td>Takım</td><td>Oyuncu, kaptan</td><td>Antrenmanlara katılmak</td></tr><tr><td>Mahalle</td><td>Komşu</td><td>Çevreyi temiz tutmak</td></tr></table><p>Bir kişi aynı anda birden fazla rol üstlenebilir. Rollerimizi yerine getirmemek grubun düzenini etkiler.</p>"
+    },
+    {
+     "b": "Kültürel özelliklere saygı",
+     "h": "<p><b>Kültür</b>; bir toplumun dili, inançları, gelenekleri, yemekleri, giyimi, müziği ve sanatı gibi maddi ve manevi değerlerinin bütünüdür. Ülkemizin farklı yörelerinde farklı yemekler, oyunlar, ağızlar ve düğün gelenekleri vardır.</p><p>Farklılıklara <b>saygı</b> göstermek; hoşgörüyü, dostluğu ve <b>birlikte yaşamayı</b> güçlendirir. Ortak değerlerimiz (bayramlar, millî günler, Türkçe, misafirperverlik) ise toplumu birbirine bağlar.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Elif evde abla, okulda sınıf başkanı, voleybol takımında kaptandır. Elif'in rolleri ile ilgili ne söylenebilir?",
+     "adim": [
+      "Elif üç farklı gruba dâhildir: aile, sınıf, takım",
+      "Her grupta farklı bir rolü vardır",
+      "Her rolün farklı sorumlulukları vardır"
+     ],
+     "cevap": "Bir kişi aynı anda birden fazla grupta farklı roller üstlenebilir."
+    },
+    {
+     "s": "Sınıfa Karadeniz'den yeni gelen bir öğrencinin konuşma şekli farklıdır. Arkadaşları nasıl davranmalıdır?",
+     "adim": [
+      "Konuşma farkı (ağız) kültürel bir özelliktir",
+      "Alay etmek kırıcıdır, birlikte yaşamaya zarar verir",
+      "Saygı ve merakla yaklaşmak dostluğu güçlendirir"
+     ],
+     "cevap": "Farklılığa saygı göstermeli, onu gruba katmalıdır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir kişinin sınıf grubundaki rolüdür?",
+     "o": [
+      "Kardeş",
+      "Sınıf başkanı",
+      "Komşu",
+      "Torun"
+     ],
+     "d": 1,
+     "c": "Sınıfla ilgilidir."
+    },
+    {
+     "s": "Her rol beraberinde neyi getirir?",
+     "o": [
+      "Yalnızca hakları",
+      "Yalnızca sorumlulukları",
+      "Hak ve sorumlulukları",
+      "Hiçbir şeyi"
+     ],
+     "d": 2,
+     "c": "İkisi birlikte."
+    },
+    {
+     "s": "Bir kişi aynı anda birden fazla grupta yer alabilir.",
+     "dy": true,
+     "c": "Aile, okul, takım..."
+    },
+    {
+     "s": "Farklı kültürel özelliklere sahip insanlar birlikte yaşayamaz.",
+     "dy": false,
+     "c": "Saygı ile birlikte yaşanır."
+    },
+    {
+     "s": "Hangisi kültürün maddi ögelerinden biridir?",
+     "o": [
+      "İnanç",
+      "Gelenek",
+      "Halı ve kilim",
+      "Değer"
+     ],
+     "d": 2,
+     "c": "Elle tutulur bir eşya."
+    },
+    {
+     "s": "Bir toplumun dil, gelenek, inanç ve sanat gibi değerlerinin bütününe ne ad verilir?",
+     "d": [
+      "kültür",
+      "kultur"
+     ],
+     "c": "Kültür."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yardımlaşma ve dayanışma",
+   "ciktilar": [
+    "SB.5.1.3 Toplumsal birliği sürdürmeye yönelik yardımlaşma ve dayanışma faaliyetlerine katkı sağlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Yardımlaşma geleneğimiz",
+     "h": "<p>Türk toplumunda yardımlaşma ve dayanışma köklü bir gelenektir:</p><ul><li><b>İmece</b>: Köyde bir işin (ev yapımı, hasat) herkesçe birlikte yapılması.</li><li><b>Ahilik</b>: Esnafın dürüstlük ve yardımlaşma ilkeleriyle örgütlenmesi.</li><li><b>Vakıflar</b>: Hayır amacıyla kurulan; çeşme, aşevi, kervansaray, okul işleten kurumlar.</li><li><b>Askıda ekmek</b>, kermes, kurban ve ramazan yardımları.</li></ul>"
+    },
+    {
+     "b": "Günümüzde dayanışma kurumları",
+     "h": "<table class='t'><tr><th>Kurum</th><th>Görevi</th></tr><tr><td>Türk Kızılay</td><td>Afet ve savaşlarda insani yardım, kan bağışı</td></tr><tr><td>AFAD</td><td>Afet ve acil durum yönetimi</td></tr><tr><td>Türkiye Diyanet Vakfı, Darüşşafaka vb.</td><td>Eğitim ve sosyal yardım</td></tr><tr><td>TEMA Vakfı</td><td>Erozyonla mücadele, ağaçlandırma</td></tr><tr><td>LÖSEV, TOG vb.</td><td>Hasta çocuklara ve gençlere destek</td></tr></table><p>Öğrenciler de kitap bağışı, okul kermesi, hayvanlara mama bırakma ve gönüllülük çalışmalarıyla katkı sağlayabilir. Yardımlaşma toplumsal <b>birlik ve beraberliği</b> güçlendirir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "6 Şubat 2023 depremlerinden sonra yurdun her yerinden yardım gönderilmesi neyin göstergesidir?",
+     "adim": [
+      "Afetzedelere gıda, giysi, çadır ulaştırıldı",
+      "Gönüllüler arama-kurtarmaya katıldı",
+      "Toplum zor zamanda birlik oldu"
+     ],
+     "cevap": "Toplumsal yardımlaşma ve dayanışmanın."
+    },
+    {
+     "s": "Okulunuzda yardımlaşma için yapılabilecek iki etkinlik yazınız.",
+     "adim": [
+      "Kitap ve kırtasiye bağışı",
+      "Gelirini ihtiyaç sahiplerine verecek kermes"
+     ],
+     "cevap": "Kitap bağışı, kermes (başka uygun örnekler de olabilir)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Köyde bir işin herkesçe birlikte yapılmasına ne denir?",
+     "o": [
+      "Ahilik",
+      "İmece",
+      "Lonca",
+      "Vakıf"
+     ],
+     "d": 1,
+     "c": "İmece."
+    },
+    {
+     "s": "Erozyonla mücadele eden ve ağaçlandırma yapan vakıf hangisidir?",
+     "o": [
+      "TEMA",
+      "AFAD",
+      "Kızılay",
+      "TÜBİTAK"
+     ],
+     "d": 0,
+     "c": "TEMA."
+    },
+    {
+     "s": "Afet ve acil durum yönetiminden sorumlu kurum hangisidir?",
+     "o": [
+      "AFAD",
+      "TRT",
+      "TÜİK",
+      "MEB"
+     ],
+     "d": 0,
+     "c": "AFAD."
+    },
+    {
+     "s": "Vakıflar tarih boyunca çeşme, aşevi ve okul gibi hayır kurumları işletmiştir.",
+     "dy": true,
+     "c": "Vakıf geleneği."
+    },
+    {
+     "s": "Yardımlaşma yalnızca büyük kurumların görevidir; öğrenciler katkı sağlayamaz.",
+     "dy": false,
+     "c": "Herkes katkı sağlayabilir."
+    },
+    {
+     "s": "Esnafın dürüstlük ve yardımlaşma ilkeleriyle örgütlendiği Türk-İslam kurumunun adı nedir?",
+     "d": [
+      "ahilik",
+      "ahilik teşkilatı"
+     ],
+     "c": "Ahilik."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci okulda 'Kütüphane gönüllüsü', evde 'abi', mahallede 'futbol takımı oyuncusu'dur. Kütüphane görevini aksatırsa ne olur?",
+   "adim": [
+    "Her rolün sorumluluğu vardır",
+    "Görev aksarsa kütüphane düzeni bozulur",
+    "Diğer öğrenciler hizmet alamaz"
+   ],
+   "cevap": "Grubun düzeni bozulur; rolün sorumluluğu yerine getirilmemiş olur."
+  },
+  {
+   "s": "Kültürel farklılıklara saygı ile yardımlaşma arasında nasıl bir ilişki vardır?",
+   "adim": [
+    "Saygı güven ve dostluk oluşturur",
+    "Güvenen insanlar birbirine yardım eder",
+    "İkisi de birlikte yaşamayı güçlendirir"
+   ],
+   "cevap": "Saygı, yardımlaşma ve dayanışmanın temelini oluşturur."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi aile grubundaki bir sorumluluktur?",
+   "o": [
+    "Ödev yapmak",
+    "Ev işlerine yardım etmek",
+    "Antrenmana gitmek",
+    "Seçimde oy vermek"
+   ],
+   "d": 1,
+   "c": "Ailedeki sorumluluk."
+  },
+  {
+   "s": "Hangisi kültürel bir özellik değildir?",
+   "o": [
+    "Yöresel yemekler",
+    "Halk oyunları",
+    "Düğün gelenekleri",
+    "Dünyanın şekli"
+   ],
+   "d": 3,
+   "c": "Doğal bir özelliktir."
+  },
+  {
+   "s": "Kan bağışı hangi kuruma yapılır?",
+   "o": [
+    "TEMA",
+    "Türk Kızılay",
+    "Belediye",
+    "Muhtarlık"
+   ],
+   "d": 1,
+   "c": "Kızılay."
+  },
+  {
+   "s": "Hangisi toplumsal birliği güçlendirmez?",
+   "o": [
+    "Bayramlarda ziyaretleşmek",
+    "Komşuya yardım etmek",
+    "Farklılıklarla alay etmek",
+    "Kermese katılmak"
+   ],
+   "d": 2,
+   "c": "Alay etmek bölücüdür."
+  },
+  {
+   "s": "Rollerimizi yerine getirmemek dâhil olduğumuz grubun düzenini etkiler.",
+   "dy": true,
+   "c": "Sorumluluk."
+  },
+  {
+   "s": "Askıda ekmek bir yardımlaşma geleneğidir.",
+   "dy": true,
+   "c": "İhtiyaç sahibine ekmek bırakılır."
+  },
+  {
+   "s": "Hangisi ortak değerlerimizden biri değildir?",
+   "o": [
+    "Türkçe",
+    "Millî bayramlar",
+    "Misafirperverlik",
+    "Belirli bir takımı tutmak"
+   ],
+   "d": 3,
+   "c": "Kişisel tercihtir."
+  },
+  {
+   "s": "Gruplarda kurallara uymak neyi sağlar?",
+   "o": [
+    "Düzeni ve huzuru",
+    "Kargaşayı",
+    "Haksızlığı",
+    "Yalnızlığı"
+   ],
+   "d": 0,
+   "c": "Düzen."
+  },
+  {
+   "s": "Bir grupta üstlendiğimiz göreve ne ad verilir?",
+   "d": [
+    "rol"
+   ],
+   "c": "Rol."
+  },
+  {
+   "s": "Hayır amacıyla mal veya parayla kurulan, sosyal hizmet veren kuruluşlara ne denir?",
+   "d": [
+    "vakıf",
+    "vakif",
+    "vakıflar"
+   ],
+   "c": "Vakıf."
+  }
+ ]
+}

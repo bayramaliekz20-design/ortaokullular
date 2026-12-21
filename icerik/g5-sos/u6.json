@@ -1,0 +1,216 @@
+{
+ "no": 6,
+ "ad": "Teknoloji ve Sosyal Bilimler",
+ "saat": 6,
+ "ciktilar": [
+  "SB.5.6.1",
+  "SB.5.6.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Teknoloji ve bilinçli kullanım",
+   "ciktilar": [
+    "SB.5.6.1 Teknolojik gelişmelerin toplum hayatına etkilerini tartışabilme",
+    "SB.5.6.2 Teknolojik ürünlerin bilinçli kullanımının önemine ilişkin oluşturduğu ürünü paylaşabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Teknolojinin etkileri",
+     "h": "<table class='t'><tr><th>Alan</th><th>Olumlu etki</th><th>Olumsuz etki</th></tr><tr><td>İletişim</td><td>Uzaktakilerle hızlı iletişim</td><td>Yüz yüze iletişimin azalması</td></tr><tr><td>Sağlık</td><td>Teşhis ve tedavide gelişme</td><td>Hareketsizlik, göz ve duruş bozukluğu</td></tr><tr><td>Eğitim</td><td>Bilgiye kolay erişim, uzaktan eğitim</td><td>Yanlış bilgi, dikkat dağınıklığı</td></tr><tr><td>Ulaşım</td><td>Hızlı ve konforlu seyahat</td><td>Hava kirliliği, trafik kazaları</td></tr><tr><td>Ekonomi</td><td>Üretim artar, e-ticaret</td><td>Bazı mesleklerin kaybolması</td></tr></table>"
+    },
+    {
+     "b": "Bilinçli kullanım ve dijital güvenlik",
+     "h": "<ul><li>Ekran süresini sınırlamak, mola vermek, uyumadan önce cihaz kullanmamak.</li><li>Kişisel bilgileri (adres, şifre, okul) paylaşmamak; güçlü şifre kullanmak.</li><li>Tanımadığı kişilerle görüşmemek; rahatsız edici durumu ailesine ve öğretmenine söylemek.</li><li>Bilginin doğruluğunu farklı kaynaklardan kontrol etmek.</li><li><b>Siber zorbalık</b> yapmamak; başkalarının fotoğrafını izinsiz paylaşmamak.</li><li>Elektronik atıkları (pil, eski telefon) atık toplama noktalarına götürmek.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "İnternette 'Bu ilacı içen hiç hastalanmaz!' başlıklı bir haber gördünüz. Ne yaparsınız?",
+     "adim": [
+      "Bilginin kaynağına bakarım",
+      "Resmî ve güvenilir kaynaklardan (Sağlık Bakanlığı) kontrol ederim",
+      "Doğrulanmamış bilgiyi paylaşmam"
+     ],
+     "cevap": "Doğruluğunu güvenilir kaynaklardan kontrol eder, paylaşmam."
+    },
+    {
+     "s": "Akıllı telefonların aile içi iletişime etkisini tartışınız.",
+     "adim": [
+      "Olumlu: uzaktaki akrabalarla görüntülü konuşma",
+      "Olumsuz: aynı evde herkesin ekrana bakması, sohbetin azalması"
+     ],
+     "cevap": "Hem olumlu hem olumsuz etkileri vardır; bilinçli kullanım gerekir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi teknolojinin olumsuz bir etkisidir?",
+     "o": [
+      "Bilgiye kolay ulaşım",
+      "Hareketsiz yaşam",
+      "Uzaktan eğitim",
+      "Hızlı iletişim"
+     ],
+     "d": 1,
+     "c": "Sağlık sorunu."
+    },
+    {
+     "s": "İnternette hangisi paylaşılmamalıdır?",
+     "o": [
+      "En sevdiği kitabın adı",
+      "Ev adresi ve şifresi",
+      "Bir resim çalışması",
+      "Hava durumu"
+     ],
+     "d": 1,
+     "c": "Kişisel bilgi."
+    },
+    {
+     "s": "Eski piller nereye atılmalıdır?",
+     "o": [
+      "Çöp kutusuna",
+      "Atık pil toplama kutusuna",
+      "Toprağa",
+      "Denize"
+     ],
+     "d": 1,
+     "c": "Doğayı korumak için."
+    },
+    {
+     "s": "Başkalarının fotoğrafını izinsiz paylaşmak yanlıştır.",
+     "dy": true,
+     "c": "Kişilik haklarına aykırı."
+    },
+    {
+     "s": "İnternetteki her bilgi doğrudur.",
+     "dy": false,
+     "c": "Kontrol edilmelidir."
+    },
+    {
+     "s": "İnternet ve dijital araçlarla başkalarını rahatsız etme, tehdit etme veya aşağılamaya ne ad verilir?",
+     "d": [
+      "siber zorbalık",
+      "siber zorbalik"
+     ],
+     "c": "Siber zorbalık."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci her gün 6 saat oyun oynuyor, ödevlerini yapamıyor ve gözleri yoruluyor. Ona ne önerirsiniz?",
+   "adim": [
+    "Ekran süresini sınırlamak (ör. günde 1 saat)",
+    "Spor ve kitap okuma gibi etkinliklere yönelmek",
+    "Ailesiyle birlikte kurallar belirlemek"
+   ],
+   "cevap": "Ekran süresini sınırlamalı, farklı etkinliklere zaman ayırmalıdır."
+  },
+  {
+   "s": "Teknolojik gelişmelerin bir mesleği nasıl değiştirdiğine örnek veriniz.",
+   "adim": [
+    "Eskiden mektuplar postacılarla taşınırdı",
+    "Şimdi e-posta ve mesajlaşma uygulamaları var",
+    "Postacılık daha çok kargo dağıtımına yöneldi"
+   ],
+   "cevap": "İletişim teknolojileri postacılığı değiştirmiştir (başka örnekler de olabilir)."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi teknolojinin sağlık alanındaki olumlu etkisidir?",
+   "o": [
+    "MR cihazıyla teşhis",
+    "Hareketsizlik",
+    "Göz yorgunluğu",
+    "Uykusuzluk"
+   ],
+   "d": 0,
+   "c": "Teşhis kolaylığı."
+  },
+  {
+   "s": "Güçlü bir şifre hangisidir?",
+   "o": [
+    "123456",
+    "adim",
+    "Kd7!mR2x",
+    "111111"
+   ],
+   "d": 2,
+   "c": "Harf, rakam, sembol karışık."
+  },
+  {
+   "s": "Rahatsız edici bir mesaj alan öğrenci ne yapmalıdır?",
+   "o": [
+    "Cevap verip tartışmak",
+    "Ailesine ve öğretmenine söylemek",
+    "Gizlemek",
+    "Arkadaşlarına iletmek"
+   ],
+   "d": 1,
+   "c": "Güvendiği büyüklerine söyler."
+  },
+  {
+   "s": "Ulaşım teknolojisinin olumsuz etkisi hangisidir?",
+   "o": [
+    "Hızlı seyahat",
+    "Hava kirliliği",
+    "Konforlu yolculuk",
+    "Uzak yerlere ulaşım"
+   ],
+   "d": 1,
+   "c": "Egzoz gazları."
+  },
+  {
+   "s": "Uyumadan önce uzun süre ekrana bakmak uykuyu olumsuz etkiler.",
+   "dy": true,
+   "c": "Ekran ışığı."
+  },
+  {
+   "s": "Teknolojik ürünlerin yalnızca olumlu etkileri vardır.",
+   "dy": false,
+   "c": "Olumsuz etkileri de vardır."
+  },
+  {
+   "s": "Hangisi bilinçli teknoloji kullanımıdır?",
+   "o": [
+    "Bilgiyi kontrol etmeden paylaşmak",
+    "Ekran süresini sınırlamak",
+    "Tanımadığı kişiyle buluşmak",
+    "Şifresini arkadaşına vermek"
+   ],
+   "d": 1,
+   "c": "Bilinçli kullanım."
+  },
+  {
+   "s": "E-ticaret teknolojinin hangi alandaki etkisidir?",
+   "o": [
+    "Sağlık",
+    "Ekonomi",
+    "Spor",
+    "Sanat"
+   ],
+   "d": 1,
+   "c": "Alım-satım."
+  },
+  {
+   "s": "Bozuk telefon, bilgisayar gibi elektronik atıklara kısaca ne denir?",
+   "d": [
+    "e-atık",
+    "elektronik atık",
+    "e atık"
+   ],
+   "c": "E-atık."
+  },
+  {
+   "s": "Bir cihaz başında geçirilen toplam süreye ne ad verilir?",
+   "d": [
+    "ekran süresi",
+    "ekran suresi"
+   ],
+   "c": "Ekran süresi."
+  }
+ ]
+}

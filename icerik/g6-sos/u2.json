@@ -1,0 +1,306 @@
+{
+ "no": 2,
+ "ad": "Evimiz Dünya",
+ "saat": 16,
+ "ciktilar": [
+  "SB.6.2.1",
+  "SB.6.2.2",
+  "SB.6.2.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Türkiye, kıtalar ve okyanuslar",
+   "ciktilar": [
+    "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Paralel ve meridyenler",
+     "h": "<p><b>Paraleller</b>: Ekvator'a paralel çizilen dairelerdir; Ekvator 0°'dir, kutuplara doğru 90°'ye kadar numaralanır (Kuzey ve Güney Yarım Küre). <b>Meridyenler</b>: Kutuplardan geçen yarım çemberlerdir; başlangıç meridyeni 0° (Greenwich), doğuda ve batıda 180°'ye kadar numaralanır.</p><p>Bir yerin paralel ve meridyenlerle belirtilen konumuna <b>mutlak konum</b> denir. <b>Türkiye</b>: 36°-42° kuzey paralelleri ile 26°-45° doğu meridyenleri arasındadır; Kuzey ve Doğu Yarım Küre'dedir.</p>"
+    },
+    {
+     "b": "Kıtalar ve okyanuslar",
+     "h": "<table class='t'><tr><th>Kıtalar (büyükten küçüğe)</th><th>Okyanuslar (büyükten küçüğe)</th></tr><tr><td>Asya</td><td>Büyük Okyanus (Pasifik)</td></tr><tr><td>Afrika</td><td>Atlas Okyanusu</td></tr><tr><td>Kuzey Amerika</td><td>Hint Okyanusu</td></tr><tr><td>Güney Amerika</td><td>Güney Okyanusu</td></tr><tr><td>Antarktika</td><td>Kuzey Buz Denizi (Arktik)</td></tr><tr><td>Avrupa</td><td></td></tr><tr><td>Okyanusya (Avustralya)</td><td></td></tr></table><p>Türkiye; <b>Asya</b> ve <b>Avrupa</b> kıtalarında yer alır, Afrika'ya yakındır. Üç tarafı denizlerle çevrili bir <b>yarımadadır</b>: kuzeyde Karadeniz, batıda Ege Denizi, güneyde Akdeniz; iç denizimiz Marmara. İstanbul ve Çanakkale boğazları Karadeniz'i Akdeniz'e bağlar.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Türkiye'nin üç tarafının denizlerle çevrili olmasının ekonomiye etkileri nelerdir?",
+     "adim": [
+      "Deniz ticareti ve limanlar gelişir",
+      "Kıyı turizmi gelişir",
+      "Balıkçılık yapılır"
+     ],
+     "cevap": "Deniz ticareti, turizm ve balıkçılık gelişir."
+    },
+    {
+     "s": "Ekvator'a en yakın kıtalardan ikisini ve Türkiye'nin hangi yarım kürelerde olduğunu yazınız.",
+     "adim": [
+      "Ekvator Afrika ve Güney Amerika'dan geçer",
+      "Türkiye Ekvator'un kuzeyinde → Kuzey Yarım Küre",
+      "Başlangıç meridyeninin doğusunda → Doğu Yarım Küre"
+     ],
+     "cevap": "Afrika ve Güney Amerika; Türkiye Kuzey ve Doğu Yarım Küre'de"
+    }
+   ],
+   "test": [
+    {
+     "s": "En büyük kıta hangisidir?",
+     "o": [
+      "Afrika",
+      "Asya",
+      "Avrupa",
+      "Antarktika"
+     ],
+     "d": 1,
+     "c": "Asya."
+    },
+    {
+     "s": "En büyük okyanus hangisidir?",
+     "o": [
+      "Atlas",
+      "Hint",
+      "Büyük Okyanus",
+      "Kuzey Buz Denizi"
+     ],
+     "d": 2,
+     "c": "Pasifik."
+    },
+    {
+     "s": "Türkiye hangi paraleller arasındadır?",
+     "o": [
+      "26°-45° kuzey",
+      "36°-42° kuzey",
+      "0°-36° kuzey",
+      "36°-42° güney"
+     ],
+     "d": 1,
+     "c": "36-42 K."
+    },
+    {
+     "s": "Türkiye toprakları Asya ve Avrupa kıtalarında yer alır.",
+     "dy": true,
+     "c": "Anadolu ve Trakya."
+    },
+    {
+     "s": "Başlangıç meridyeni 90°'dir.",
+     "dy": false,
+     "c": "0°."
+    },
+    {
+     "s": "Türkiye'nin tamamen kendi sınırları içindeki iç denizi hangisidir?",
+     "d": [
+      "marmara",
+      "marmara denizi"
+     ],
+     "c": "Marmara Denizi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Doğal ve beşerî çevre ilişkisi; Türk dünyası",
+   "ciktilar": [
+    "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
+    "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Doğa ve insan ilişkisi",
+     "h": "<ul><li><b>Yer şekilleri</b>: Ovalarda nüfus ve tarım yoğun; dağlık yerlerde nüfus seyrek, hayvancılık yaygın.</li><li><b>İklim</b>: Akdeniz ikliminde turizm ve turunçgil; Karadeniz ikliminde çay, fındık, dağınık yerleşme; karasal iklimde tahıl ve büyükbaş hayvancılık. Evlerin yapı malzemesi ve çatı şekli de iklime göre değişir (Karadeniz'de ahşap ve eğimli çatı).</li><li><b>Su kaynakları</b>: Akarsu kenarlarında yerleşim, baraj ve sulu tarım.</li></ul><p>Türkiye'de nüfus kıyılarda ve sanayinin geliştiği yerlerde (İstanbul, İzmir, Bursa, Kocaeli) yoğun; Doğu Anadolu'nun dağlık kesimlerinde seyrektir.</p>"
+    },
+    {
+     "b": "Türk dünyası ile iş birliği",
+     "h": "<p>Azerbaycan, Kazakistan, Kırgızistan, Özbekistan ve Türkmenistan gibi Türk devletleriyle ortak dil, tarih ve kültürü paylaşırız.</p><table class='t'><tr><th>Kuruluş</th><th>Görevi</th></tr><tr><td>Türk Devletleri Teşkilatı</td><td>Türk devletleri arasında siyasi, ekonomik iş birliği</td></tr><tr><td>TÜRKSOY</td><td>Türk kültür ve sanatının korunması ve tanıtılması</td></tr><tr><td>TİKA</td><td>Kalkınma ve yardım projeleri</td></tr><tr><td>Yunus Emre Enstitüsü</td><td>Türkçenin ve Türk kültürünün tanıtılması</td></tr></table><p>Nevruz kutlamaları, Dede Korkut ve Manas destanları, ortak alfabe çalışmaları ve öğrenci değişim programları kültürel iş birliği örnekleridir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Karadeniz kıyısında evlerin dağınık, çatıların eğimli olmasının nedenleri nelerdir?",
+     "adim": [
+      "Arazi engebeli → toplu yerleşime uygun düz alan az",
+      "Çok yağış → yağmur suyu kolay aksın diye eğimli çatı"
+     ],
+     "cevap": "Engebeli arazi ve bol yağış."
+    },
+    {
+     "s": "TÜRKSOY'un düzenlediği bir sanat festivalinin Türk dünyasına katkısı nedir?",
+     "adim": [
+      "Sanatçılar bir araya gelir",
+      "Ortak kültür tanıtılır ve yaşatılır",
+      "Halklar arasındaki bağlar güçlenir"
+     ],
+     "cevap": "Ortak kültürü yaşatır, kardeşlik bağlarını güçlendirir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Türkiye'de nüfusun seyrek olduğu yer hangisidir?",
+     "o": [
+      "İstanbul",
+      "Kocaeli",
+      "Doğu Anadolu'nun dağlık kesimleri",
+      "İzmir"
+     ],
+     "d": 2,
+     "c": "Engebeli ve sert iklim."
+    },
+    {
+     "s": "Türk kültür ve sanatının korunmasını amaçlayan kuruluş hangisidir?",
+     "o": [
+      "TÜRKSOY",
+      "NATO",
+      "TEMA",
+      "AFAD"
+     ],
+     "d": 0,
+     "c": "TÜRKSOY."
+    },
+    {
+     "s": "Hangisi Türk devleti değildir?",
+     "o": [
+      "Kazakistan",
+      "Özbekistan",
+      "Kırgızistan",
+      "Gürcistan"
+     ],
+     "d": 3,
+     "c": "Gürcistan Türk devleti değildir."
+    },
+    {
+     "s": "Yer şekilleri nüfusun dağılışını etkiler.",
+     "dy": true,
+     "c": "Ovalarda yoğun."
+    },
+    {
+     "s": "Yunus Emre Enstitüsü Türkçenin yurt dışında tanıtılması için çalışır.",
+     "dy": true,
+     "c": "Kültür diplomasisi."
+    },
+    {
+     "s": "Türk dünyasında baharın gelişi olarak kutlanan bayram hangisidir?",
+     "d": [
+      "nevruz",
+      "nevruz bayramı"
+     ],
+     "c": "Nevruz."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Antalya'nın hem turizmde hem seracılıkta gelişmesini doğal çevreyle ilişkilendiriniz.",
+   "adim": [
+    "Akdeniz iklimi: sıcak ve güneşli",
+    "Deniz kıyısı → turizm",
+    "Kışın ılık → seracılık"
+   ],
+   "cevap": "Akdeniz iklimi ve kıyı konumu."
+  },
+  {
+   "s": "Türkiye'nin konumunun Türk dünyası ile ilişkilerine etkisi nedir?",
+   "adim": [
+    "Asya ile Avrupa arasında köprü",
+    "Orta Asya'ya Kafkasya üzerinden bağlanır",
+    "Ticaret ve ulaşım hatları (Orta Koridor)"
+   ],
+   "cevap": "Köprü konumu Türk dünyası ile ticaret ve kültür ilişkilerini kolaylaştırır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Türkiye hangi meridyenler arasındadır?",
+   "o": [
+    "26°-45° doğu",
+    "36°-42° doğu",
+    "26°-45° batı",
+    "0°-26° doğu"
+   ],
+   "d": 0,
+   "c": "26-45 D."
+  },
+  {
+   "s": "Karadeniz'i Marmara Denizi'ne bağlayan boğaz hangisidir?",
+   "o": [
+    "Çanakkale",
+    "İstanbul",
+    "Cebelitarık",
+    "Süveyş"
+   ],
+   "d": 1,
+   "c": "İstanbul Boğazı."
+  },
+  {
+   "s": "En küçük kıta hangisidir?",
+   "o": [
+    "Avrupa",
+    "Okyanusya",
+    "Antarktika",
+    "Güney Amerika"
+   ],
+   "d": 1,
+   "c": "Okyanusya (Avustralya)."
+  },
+  {
+   "s": "Hangisi iklimin insan yaşamına etkisine örnektir?",
+   "o": [
+    "Karadeniz'de evlerin ahşap ve eğimli çatılı olması",
+    "Bir şehrin adının değişmesi",
+    "Okulların açılması",
+    "Yeni bir yol yapılması"
+   ],
+   "d": 0,
+   "c": "Doğal çevrenin etkisi."
+  },
+  {
+   "s": "Ekvator 0° paralelidir.",
+   "dy": true,
+   "c": "Başlangıç paraleli."
+  },
+  {
+   "s": "Türkiye Güney Yarım Küre'dedir.",
+   "dy": false,
+   "c": "Kuzey Yarım Küre."
+  },
+  {
+   "s": "TİKA'nın görevi nedir?",
+   "o": [
+    "Kalkınma ve yardım projeleri yürütmek",
+    "Futbol maçları düzenlemek",
+    "Hava tahmini yapmak",
+    "Para basmak"
+   ],
+   "d": 0,
+   "c": "Türk İşbirliği ve Koordinasyon Ajansı."
+  },
+  {
+   "s": "Hangi destan Kırgız Türklerine aittir?",
+   "o": [
+    "Manas",
+    "Oğuz Kağan",
+    "Ergenekon",
+    "Dede Korkut"
+   ],
+   "d": 0,
+   "c": "Manas."
+  },
+  {
+   "s": "Üç tarafı denizlerle çevrili kara parçasına ne denir?",
+   "d": [
+    "yarımada",
+    "yarimada"
+   ],
+   "c": "Yarımada."
+  },
+  {
+   "s": "Bir yerin paralel ve meridyenlerle belirtilen konumuna ne ad verilir?",
+   "d": [
+    "mutlak konum",
+    "matematik konum"
+   ],
+   "c": "Mutlak (matematik) konum."
+  }
+ ]
+}

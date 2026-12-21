@@ -1,0 +1,398 @@
+{
+ "no": 3,
+ "ad": "Ortak Mirasımız",
+ "saat": 23,
+ "ciktilar": [
+  "SB.7.3.1",
+  "SB.7.3.2",
+  "SB.7.3.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Osmanlı'nın cihan devleti olması",
+   "ciktilar": [
+    "SB.7.3.1 Osmanlı Devleti'nin cihan devleti hâline gelmesini sağlayan politikaları sorgulayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kuruluş ve politikalar",
+     "h": "<p>Osmanlı Beyliği 1299'da Söğüt-Domaniç çevresinde <b>Osman Bey</b> tarafından kuruldu. Bir beylikten <b>cihan devletine</b> (dünya devleti) dönüşmesini sağlayan politikalar:</p><table class='t'><tr><th>Politika</th><th>Açıklama</th></tr><tr><td>İstimalet</td><td>Fethedilen yerlerde halka hoşgörü ve adaletli davranarak gönlünü kazanmak</td></tr><tr><td>İskân</td><td>Fethedilen yerlere Türkmen nüfusu yerleştirmek</td></tr><tr><td>Tımar sistemi</td><td>Toprak gelirini askerlere vererek atlı asker (tımarlı sipahi) yetiştirmek</td></tr><tr><td>Devşirme</td><td>Hristiyan ailelerin çocuklarını eğitip asker ve devlet adamı yetiştirmek (yeniçeri)</td></tr><tr><td>Merkezî ve güçlü yönetim</td><td>Divan-ı Hümayun, kanunnameler, liyakat</td></tr></table>"
+    },
+    {
+     "b": "Önemli fetihler",
+     "h": "<table class='t'><tr><th>Olay</th><th>Yıl</th><th>Padişah</th><th>Sonuç</th></tr><tr><td>İstanbul'un fethi</td><td>1453</td><td>Fatih Sultan Mehmet</td><td>Bizans yıkıldı; Orta Çağ kapandı, Yeni Çağ başladı</td></tr><tr><td>Mercidabık ve Ridaniye</td><td>1516-1517</td><td>Yavuz Sultan Selim</td><td>Memlükler yıkıldı; halifelik Osmanlıya geçti; kutsal yerler</td></tr><tr><td>Mohaç</td><td>1526</td><td>Kanuni Sultan Süleyman</td><td>Macaristan alındı</td></tr><tr><td>Preveze Deniz Savaşı</td><td>1538</td><td>Kanuni (Barbaros Hayreddin Paşa)</td><td>Akdeniz bir Türk gölü hâline geldi</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "İstimalet politikası fethedilen yerlerin Osmanlı'ya bağlılığını nasıl etkilemiştir?",
+     "adim": [
+      "Halkın dinine, diline, geleneklerine karışılmadı",
+      "Adaletli vergi uygulandı",
+      "Halk Osmanlı yönetimini benimsedi ve isyanlar azaldı"
+     ],
+     "cevap": "Halkın gönlü kazanıldı; fethedilen yerlerde kalıcılık sağlandı."
+    },
+    {
+     "s": "İstanbul'un fethi neden bir çağ değişimi kabul edilir?",
+     "adim": [
+      "Bizans (Doğu Roma) İmparatorluğu sona erdi",
+      "Topların kullanılması kalelerin önemini azalttı, feodalite zayıfladı",
+      "Dünya tarihinde yeni bir dönem başladı"
+     ],
+     "cevap": "Bizans yıkıldı; Orta Çağ kapanıp Yeni Çağ başladı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Osmanlı Devleti'nin kurucusu kimdir?",
+     "o": [
+      "Orhan Bey",
+      "Osman Bey",
+      "Ertuğrul Gazi",
+      "Murat Hüdavendigâr"
+     ],
+     "d": 1,
+     "c": "Osman Bey."
+    },
+    {
+     "s": "İstanbul hangi yıl fethedildi?",
+     "o": [
+      "1071",
+      "1299",
+      "1453",
+      "1517"
+     ],
+     "d": 2,
+     "c": "1453."
+    },
+    {
+     "s": "Fethedilen yerlere Türkmen nüfusu yerleştirme politikasına ne denir?",
+     "o": [
+      "İstimalet",
+      "İskân",
+      "Devşirme",
+      "Tımar"
+     ],
+     "d": 1,
+     "c": "İskân."
+    },
+    {
+     "s": "Preveze Deniz Savaşı ile Akdeniz bir Türk gölü hâline geldi.",
+     "dy": true,
+     "c": "1538."
+    },
+    {
+     "s": "Halifelik Osmanlıya Kanuni Sultan Süleyman döneminde geçti.",
+     "dy": false,
+     "c": "Yavuz Sultan Selim döneminde (1517)."
+    },
+    {
+     "s": "Toprak gelirini askerlere vererek atlı asker yetiştiren sistemin adı nedir?",
+     "d": [
+      "tımar",
+      "timar",
+      "tımar sistemi"
+     ],
+     "c": "Tımar sistemi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Değişen dünya ve Osmanlı yenilikleri",
+   "ciktilar": [
+    "SB.7.3.2 Değişen dünya dengeleri karşısında Osmanlı Devleti'nin uyguladığı yenilikleri neden ve sonuçlarıyla yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Avrupa'daki gelişmeler",
+     "h": "<p>Avrupa'da <b>Coğrafi Keşifler</b> (sömürgecilik, ticaret yollarının değişmesi), <b>Rönesans</b> ve <b>Reform</b>, <b>Sanayi Devrimi</b> ve <b>Fransız İhtilali</b> (milliyetçilik) dünya dengelerini değiştirdi. Osmanlı ekonomik ve askerî açıdan geri kalmaya başladı; yenilik yapma ihtiyacı doğdu.</p>"
+    },
+    {
+     "b": "Osmanlı'da yenilikler",
+     "h": "<table class='t'><tr><th>Dönem</th><th>Yenilik</th></tr><tr><td>Lale Devri (1718-1730)</td><td>İbrahim Müteferrika ilk Türk matbaasını kurdu; Avrupa'ya geçici elçiler gönderildi</td></tr><tr><td>III. Selim</td><td>Nizam-ı Cedit ordusu; Avrupa başkentlerinde daimi elçilikler</td></tr><tr><td>II. Mahmut</td><td>Yeniçeri Ocağı kaldırıldı (1826); ilk resmî gazete Takvim-i Vekayi; nüfus sayımı; Sened-i İttifak (1808)</td></tr><tr><td>Tanzimat Fermanı (1839)</td><td>Can, mal, namus güvenliği; kanun önünde eşitlik</td></tr><tr><td>Islahat Fermanı (1856)</td><td>Gayrimüslimlere yeni haklar</td></tr><tr><td>I. Meşrutiyet (1876)</td><td>İlk anayasa Kanun-ı Esasi; ilk meclis (Meclis-i Mebusan)</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Osmanlı Devleti'nin 18. yüzyılda Avrupa'yı örnek alarak yenilik yapmasının nedenleri nelerdir?",
+     "adim": [
+      "Savaşlarda yenilgiler alındı",
+      "Avrupa bilim ve teknolojide ilerledi",
+      "Ordu ve devlet düzeni yeniden güçlendirilmek istendi"
+     ],
+     "cevap": "Askerî yenilgiler ve Avrupa'nın ilerlemesi karşısında devleti güçlendirmek."
+    },
+    {
+     "s": "İlk Türk matbaasının kurulmasının kültürel etkileri nelerdir?",
+     "adim": [
+      "Kitaplar daha hızlı ve ucuz basıldı",
+      "Bilgi daha çok kişiye ulaştı",
+      "Okuryazarlık ve bilim gelişti"
+     ],
+     "cevap": "Bilginin yayılması ve kültürel gelişme hızlandı."
+    }
+   ],
+   "test": [
+    {
+     "s": "İlk Türk matbaasını kim kurmuştur?",
+     "o": [
+      "İbrahim Müteferrika",
+      "Katip Çelebi",
+      "Evliya Çelebi",
+      "Piri Reis"
+     ],
+     "d": 0,
+     "c": "Lale Devri."
+    },
+    {
+     "s": "Yeniçeri Ocağı'nı kaldıran padişah kimdir?",
+     "o": [
+      "III. Selim",
+      "II. Mahmut",
+      "Kanuni",
+      "Abdülmecit"
+     ],
+     "d": 1,
+     "c": "1826."
+    },
+    {
+     "s": "Osmanlı'nın ilk anayasası hangisidir?",
+     "o": [
+      "Sened-i İttifak",
+      "Kanun-ı Esasi",
+      "Tanzimat Fermanı",
+      "Islahat Fermanı"
+     ],
+     "d": 1,
+     "c": "1876."
+    },
+    {
+     "s": "Tanzimat Fermanı ile kanun önünde eşitlik ilkesi kabul edildi.",
+     "dy": true,
+     "c": "1839."
+    },
+    {
+     "s": "Nizam-ı Cedit ordusu II. Abdülhamit döneminde kuruldu.",
+     "dy": false,
+     "c": "III. Selim döneminde."
+    },
+    {
+     "s": "Osmanlı'nın ilk resmî gazetesinin adı nedir?",
+     "d": [
+      "takvim-i vekayi",
+      "takvimi vekayi",
+      "takvim-i vekâyi"
+     ],
+     "c": "Takvim-i Vekayi."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Osmanlı kültür ve medeniyeti",
+   "ciktilar": [
+    "SB.7.3.3 Osmanlı kültür ve medeniyet unsurlarına ilişkin oluşturduğu ürünü paylaşabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Mimari ve sanat",
+     "h": "<p><b>Mimar Sinan</b>, Osmanlı'nın en büyük mimarıdır. Eserleri: <b>Şehzade Camii</b> (çıraklık), <b>Süleymaniye Camii</b> (kalfalık), <b>Selimiye Camii</b> (ustalık; Edirne).</p><p><b>Geleneksel sanatlar</b>: hat (güzel yazı), tezhip (süsleme), ebru (kâğıt süsleme), minyatür (küçük resim), çini (İznik, Kütahya), halı-kilim. <b>Külliye</b>: cami etrafında medrese, imaret (aşevi), darüşşifa, hamam, kütüphaneden oluşan yapı topluluğu.</p>"
+    },
+    {
+     "b": "Bilim ve sosyal hayat",
+     "h": "<table class='t'><tr><th>Kişi</th><th>Alan</th><th>Eser/katkı</th></tr><tr><td>Piri Reis</td><td>Denizcilik, harita</td><td>Kitab-ı Bahriye; Amerika'yı gösteren dünya haritası (1513)</td></tr><tr><td>Evliya Çelebi</td><td>Gezi</td><td>Seyahatname</td></tr><tr><td>Katip Çelebi</td><td>Bilim, bibliyografya</td><td>Keşfü'z-Zunun, Cihannüma</td></tr><tr><td>Ali Kuşçu</td><td>Astronomi, matematik</td><td>Fatih döneminde İstanbul'da dersler</td></tr><tr><td>Takiyüddin</td><td>Astronomi</td><td>İstanbul Rasathanesi</td></tr></table><p><b>Vakıflar</b> eğitim ve sosyal yardım hizmetleri verdi; <b>loncalar</b> esnafın üretim ve ticaret düzenini sağladı. Kahvehaneler, Karagöz-Hacivat ve meddah kültürel yaşamın parçasıydı.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mimar Sinan'ın eserlerini dönemlerine göre sıralayınız.",
+     "adim": [
+      "Çıraklık: Şehzade Camii",
+      "Kalfalık: Süleymaniye Camii",
+      "Ustalık: Selimiye Camii"
+     ],
+     "cevap": "Şehzade → Süleymaniye → Selimiye"
+    },
+    {
+     "s": "Külliyelerin toplum hayatındaki işlevini açıklayınız.",
+     "adim": [
+      "İbadet: cami",
+      "Eğitim: medrese, kütüphane",
+      "Sosyal yardım ve sağlık: imaret, darüşşifa"
+     ],
+     "cevap": "İbadet, eğitim, sağlık ve sosyal yardım hizmetlerini bir arada sunar."
+    }
+   ],
+   "test": [
+    {
+     "s": "Mimar Sinan'ın 'ustalık eserim' dediği yapı hangisidir?",
+     "o": [
+      "Süleymaniye Camii",
+      "Selimiye Camii",
+      "Şehzade Camii",
+      "Ayasofya"
+     ],
+     "d": 1,
+     "c": "Edirne."
+    },
+    {
+     "s": "Seyahatname'nin yazarı kimdir?",
+     "o": [
+      "Piri Reis",
+      "Evliya Çelebi",
+      "Katip Çelebi",
+      "Ali Kuşçu"
+     ],
+     "d": 1,
+     "c": "Gezi kitabı."
+    },
+    {
+     "s": "Su üzerine boyalarla desen oluşturup kâğıda aktarılan sanat hangisidir?",
+     "o": [
+      "Hat",
+      "Ebru",
+      "Minyatür",
+      "Tezhip"
+     ],
+     "d": 1,
+     "c": "Ebru."
+    },
+    {
+     "s": "Piri Reis'in dünya haritasında Amerika kıtası da yer alır.",
+     "dy": true,
+     "c": "1513."
+    },
+    {
+     "s": "Loncalar esnafın üretim ve ticaret düzenini sağlayan kuruluşlardır.",
+     "dy": true,
+     "c": "Esnaf örgütü."
+    },
+    {
+     "s": "Kitab-ı Bahriye adlı denizcilik kitabının yazarı kimdir?",
+     "d": [
+      "piri reis"
+     ],
+     "c": "Piri Reis."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Osmanlı'nın yükselme döneminde kullanılan devşirme ve tımar sistemleri zamanla bozulunca ne oldu?",
+   "adim": [
+    "Ordu zayıfladı",
+    "Savaşlarda yenilgiler başladı",
+    "Yenilik ihtiyacı doğdu (Nizam-ı Cedit vb.)"
+   ],
+   "cevap": "Ordu zayıfladı ve ıslahat ihtiyacı doğdu."
+  },
+  {
+   "s": "Bir Osmanlı eserini tanıtan afiş hazırlarken hangi bilgilere yer verirsiniz?",
+   "adim": [
+    "Eserin adı ve yeri",
+    "Yapan mimar ve dönemi",
+    "Mimari özellikleri ve işlevi",
+    "Görseli"
+   ],
+   "cevap": "Ad, yer, dönem, mimar, özellikler ve görsel."
+  }
+ ],
+ "test": [
+  {
+   "s": "Mohaç Meydan Muharebesi ile hangi ülke alınmıştır?",
+   "o": [
+    "Macaristan",
+    "Mısır",
+    "İran",
+    "Venedik"
+   ],
+   "d": 0,
+   "c": "1526."
+  },
+  {
+   "s": "Hangisi Sanayi Devrimi'nin Osmanlı'ya etkilerinden biridir?",
+   "o": [
+    "Osmanlı el sanatlarının (zanaat) gerilemesi",
+    "Matbaanın kurulması",
+    "İstanbul'un fethi",
+    "Halifeliğin alınması"
+   ],
+   "d": 0,
+   "c": "Fabrika ürünleri ile rekabet edemedi."
+  },
+  {
+   "s": "İstanbul Rasathanesi'ni kuran bilim insanı kimdir?",
+   "o": [
+    "Takiyüddin",
+    "Ali Kuşçu",
+    "Katip Çelebi",
+    "Uluğ Bey"
+   ],
+   "d": 0,
+   "c": "Takiyüddin."
+  },
+  {
+   "s": "Fransız İhtilali'nin yaydığı ve Osmanlı'yı en çok etkileyen fikir hangisidir?",
+   "o": [
+    "Milliyetçilik",
+    "Hümanizm",
+    "Feodalite",
+    "Merkantilizm"
+   ],
+   "d": 0,
+   "c": "Çok uluslu yapıyı etkiledi."
+  },
+  {
+   "s": "Sened-i İttifak II. Mahmut döneminde imzalanmıştır.",
+   "dy": true,
+   "c": "1808."
+  },
+  {
+   "s": "Osmanlı Devleti 1299'da Söğüt ve Domaniç çevresinde kurulmuştur.",
+   "dy": true,
+   "c": "Osman Bey."
+  },
+  {
+   "s": "Hangisi Osmanlı geleneksel sanatlarından değildir?",
+   "o": [
+    "Hat",
+    "Çini",
+    "Minyatür",
+    "Grafiti"
+   ],
+   "d": 3,
+   "c": "Modern sokak sanatı."
+  },
+  {
+   "s": "Coğrafi Keşiflerin Osmanlı'ya etkisi nedir?",
+   "o": [
+    "Ticaret yollarının önemini kaybetmesi ve gelirlerin azalması",
+    "Topraklarının genişlemesi",
+    "Matbaanın gelmesi",
+    "Akdeniz'in Türk gölü olması"
+   ],
+   "d": 0,
+   "c": "Ekonomik etki."
+  },
+  {
+   "s": "Cami çevresinde medrese, imaret, darüşşifa gibi yapılardan oluşan yapı topluluğuna ne denir?",
+   "d": [
+    "külliye",
+    "kulliye"
+   ],
+   "c": "Külliye."
+  },
+  {
+   "s": "Preveze Deniz Savaşı hangi yıl yapılmıştır?",
+   "d": [
+    "1538"
+   ],
+   "c": "1538.",
+   "num": true
+  }
+ ]
+}

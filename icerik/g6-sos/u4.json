@@ -1,0 +1,305 @@
+{
+ "no": 4,
+ "ad": "Yaşayan Demokrasimiz",
+ "saat": 16,
+ "ciktilar": [
+  "SB.6.4.1",
+  "SB.6.4.2",
+  "SB.6.4.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Yönetim ve karar alma",
+   "ciktilar": [
+    "SB.6.4.1 Yönetimin karar alma sürecini etkileyen unsurları çözümleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Yasama, yürütme, yargı",
+     "h": "<table class='t'><tr><th>Güç</th><th>Görevi</th><th>Kullanan</th></tr><tr><td>Yasama</td><td>Kanun yapmak, değiştirmek, kaldırmak</td><td>Türkiye Büyük Millet Meclisi (600 milletvekili)</td></tr><tr><td>Yürütme</td><td>Kanunları uygulamak, ülkeyi yönetmek</td><td>Cumhurbaşkanı (ve yardımcıları, bakanlar)</td></tr><tr><td>Yargı</td><td>Anlaşmazlıkları çözmek, adaleti sağlamak</td><td>Bağımsız mahkemeler</td></tr></table><p>Güçlerin farklı organlara ayrılması (<b>güçler ayrılığı</b>) demokrasinin temel şartıdır. Milletvekilleri ve Cumhurbaşkanı 5 yılda bir halk tarafından seçilir.</p>"
+    },
+    {
+     "b": "Kararları etkileyen unsurlar",
+     "h": "<ul><li><b>Seçimler</b>: Halk oyuyla yöneticileri belirler.</li><li><b>Kamuoyu</b>: Toplumun bir konudaki ortak görüşü.</li><li><b>Medya</b>: Haber ve bilgi yayarak kamuoyunu etkiler.</li><li><b>Sivil toplum kuruluşları (STK)</b>: Dernek, vakıf, sendikalar; görüş ve öneri sunar.</li><li><b>Siyasi partiler</b> ve <b>anayasa/hukuk</b>.</li></ul><p>Yerel yönetimde de belediye meclisi, muhtar ve kent konseyleri kararlara katılır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir kanunun yapılması ve uygulanması sürecini anlatınız.",
+     "adim": [
+      "TBMM kanunu görüşür ve kabul eder (yasama)",
+      "Cumhurbaşkanı yayımlar, hükümet uygular (yürütme)",
+      "Anlaşmazlıklarda mahkemeler karar verir (yargı)"
+     ],
+     "cevap": "Yasama yapar, yürütme uygular, yargı denetler."
+    },
+    {
+     "s": "Bir çevre derneğinin ormanlık alanın korunması için imza kampanyası başlatması karar alma sürecini nasıl etkiler?",
+     "adim": [
+      "STK kamuoyu oluşturur",
+      "Yöneticiler kamuoyunu dikkate alır",
+      "Karar değişebilir veya yeni düzenleme yapılabilir"
+     ],
+     "cevap": "STK ve kamuoyu yöneticilerin kararlarını etkileyebilir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kanun yapma yetkisi hangi organa aittir?",
+     "o": [
+      "Cumhurbaşkanı",
+      "TBMM",
+      "Mahkemeler",
+      "Belediyeler"
+     ],
+     "d": 1,
+     "c": "Yasama."
+    },
+    {
+     "s": "Yargı yetkisini kim kullanır?",
+     "o": [
+      "Bakanlar",
+      "Bağımsız mahkemeler",
+      "Valiler",
+      "Muhtarlar"
+     ],
+     "d": 1,
+     "c": "Mahkemeler."
+    },
+    {
+     "s": "Toplumun bir konudaki ortak görüşüne ne denir?",
+     "o": [
+      "Kamuoyu",
+      "Kanun",
+      "Yönetmelik",
+      "Seçim"
+     ],
+     "d": 0,
+     "c": "Kamuoyu."
+    },
+    {
+     "s": "Güçler ayrılığı demokrasinin temel şartlarındandır.",
+     "dy": true,
+     "c": "Denge ve denetim."
+    },
+    {
+     "s": "Sivil toplum kuruluşları devlet kurumlarıdır.",
+     "dy": false,
+     "c": "Gönüllü kuruluşlardır."
+    },
+    {
+     "s": "TBMM'de kaç milletvekili vardır?",
+     "d": [
+      "600"
+     ],
+     "c": "600.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Haklar, sorumluluklar ve dijital vatandaşlık",
+   "ciktilar": [
+    "SB.6.4.2 Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme",
+    "SB.6.4.3 Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Haklar ve toplumsal düzen",
+     "h": "<p><b>Anayasa</b>, temel hak ve özgürlükleri güvence altına alır. Haklar üç grupta incelenir:</p><table class='t'><tr><th>Grup</th><th>Örnek</th></tr><tr><td>Kişi hakları</td><td>Yaşama, kişi dokunulmazlığı, düşünce özgürlüğü, konut dokunulmazlığı</td></tr><tr><td>Sosyal ve ekonomik haklar</td><td>Eğitim, sağlık, çalışma, sosyal güvenlik</td></tr><tr><td>Siyasi haklar</td><td>Seçme-seçilme, dilekçe, siyasi parti kurma</td></tr></table><p>Vatandaşın sorumlulukları: kanunlara uymak, vergi vermek, askerlik görevi, seçimlere katılmak. Haklar ve sorumluluklar dengelenince <b>toplumsal düzen</b> sağlanır.</p>"
+    },
+    {
+     "b": "Dijitalleşme ve vatandaşlık",
+     "h": "<p>Devlet hizmetlerinin internet üzerinden sunulması (<b>e-Devlet</b>) vatandaşlık haklarının kullanımını kolaylaştırır:</p><ul><li>e-Devlet: belge alma, başvuru, sorgulama</li><li>e-Nabız: sağlık kayıtlarına erişim</li><li>MHRS: hastane randevusu</li><li>e-Okul: not ve devamsızlık takibi</li><li>CİMER: dilekçe ve şikâyet</li></ul><p><b>Riskler</b>: kişisel verilerin çalınması, sahte siteler, dijital eşitsizlik (internete erişemeyenler). Kişisel veriler <b>KVKK</b> (Kişisel Verilerin Korunması Kanunu) ile korunur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Dilekçe hakkının dijital ortamda kullanılmasına örnek veriniz.",
+     "adim": [
+      "Dilekçe hakkı siyasi bir haktır",
+      "CİMER üzerinden internetten başvuru yapılabilir"
+     ],
+     "cevap": "CİMER üzerinden şikâyet veya öneri göndermek."
+    },
+    {
+     "s": "e-Devlet'in olumlu ve olumsuz yönlerini yazınız.",
+     "adim": [
+      "Olumlu: zamandan tasarruf, kuyruk yok, 7/24 erişim",
+      "Olumsuz: internet erişimi olmayanlar yararlanamaz, şifre güvenliği riski"
+     ],
+     "cevap": "Kolaylık sağlar; ancak dijital eşitsizlik ve güvenlik riskleri vardır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi siyasi haktır?",
+     "o": [
+      "Eğitim hakkı",
+      "Seçme ve seçilme hakkı",
+      "Yaşama hakkı",
+      "Sağlık hakkı"
+     ],
+     "d": 1,
+     "c": "Siyasi."
+    },
+    {
+     "s": "Hastane randevusu almak için kullanılan sistem hangisidir?",
+     "o": [
+      "MHRS",
+      "e-Okul",
+      "CİMER",
+      "UYAP"
+     ],
+     "d": 0,
+     "c": "Merkezî Hekim Randevu Sistemi."
+    },
+    {
+     "s": "Kişisel verilerin korunmasını sağlayan kanunun kısaltması hangisidir?",
+     "o": [
+      "KVKK",
+      "TBMM",
+      "TÜİK",
+      "AFAD"
+     ],
+     "d": 0,
+     "c": "KVKK."
+    },
+    {
+     "s": "Vergi vermek bir vatandaşlık sorumluluğudur.",
+     "dy": true,
+     "c": "Anayasal ödev."
+    },
+    {
+     "s": "e-Devlet şifresini arkadaşlarla paylaşmakta sakınca yoktur.",
+     "dy": false,
+     "c": "Kişisel ve gizlidir."
+    },
+    {
+     "s": "Temel hak ve özgürlükleri güvence altına alan en üst hukuk kuralına ne denir?",
+     "d": [
+      "anayasa"
+     ],
+     "c": "Anayasa."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir belediyenin park yapma kararında halkın etkisi nasıl olabilir?",
+   "adim": [
+    "Kent konseyinde görüş bildirme",
+    "Muhtar aracılığıyla istek iletme",
+    "Anket ve imza kampanyası",
+    "Seçimlerde oy"
+   ],
+   "cevap": "Halk görüş bildirme, kamuoyu oluşturma ve seçimlerle kararı etkiler."
+  },
+  {
+   "s": "Konut dokunulmazlığı hakkı neyi güvence altına alır?",
+   "adim": [
+    "Kimse izinsiz başkasının evine giremez",
+    "Ancak hâkim kararı gibi kanuni durumlarda istisna vardır"
+   ],
+   "cevap": "Kişinin evine izinsiz girilmesini engeller."
+  }
+ ],
+ "test": [
+  {
+   "s": "Kanunları uygulayan güç hangisidir?",
+   "o": [
+    "Yasama",
+    "Yürütme",
+    "Yargı",
+    "Medya"
+   ],
+   "d": 1,
+   "c": "Yürütme."
+  },
+  {
+   "s": "Hangisi sivil toplum kuruluşudur?",
+   "o": [
+    "TEMA Vakfı",
+    "Valilik",
+    "Milli Eğitim Bakanlığı",
+    "TBMM"
+   ],
+   "d": 0,
+   "c": "Gönüllü kuruluş."
+  },
+  {
+   "s": "Hangisi sosyal ve ekonomik haklardandır?",
+   "o": [
+    "Dilekçe hakkı",
+    "Çalışma hakkı",
+    "Konut dokunulmazlığı",
+    "Seçilme hakkı"
+   ],
+   "d": 1,
+   "c": "Sosyal-ekonomik."
+  },
+  {
+   "s": "Dijitalleşmenin vatandaşlık hakları açısından bir riski hangisidir?",
+   "o": [
+    "Kuyrukların azalması",
+    "Kişisel verilerin çalınması",
+    "Zamandan tasarruf",
+    "Kolay başvuru"
+   ],
+   "d": 1,
+   "c": "Güvenlik riski."
+  },
+  {
+   "s": "Cumhurbaşkanı ve milletvekilleri 5 yılda bir seçilir.",
+   "dy": true,
+   "c": "Seçim dönemi."
+  },
+  {
+   "s": "Medya kamuoyunu etkileyemez.",
+   "dy": false,
+   "c": "Önemli bir etkendir."
+  },
+  {
+   "s": "Not ve devamsızlık bilgilerinin izlendiği sistem hangisidir?",
+   "o": [
+    "e-Okul",
+    "e-Nabız",
+    "MHRS",
+    "CİMER"
+   ],
+   "d": 0,
+   "c": "e-Okul."
+  },
+  {
+   "s": "Güçler ayrılığının amacı nedir?",
+   "o": [
+    "Gücün tek elde toplanmasını önlemek",
+    "Seçimleri kaldırmak",
+    "Mahkemeleri kapatmak",
+    "Kanun yapmamak"
+   ],
+   "d": 0,
+   "c": "Denge-denetim."
+  },
+  {
+   "s": "Devlet hizmetlerinin internet üzerinden sunulduğu sistemin adı nedir?",
+   "d": [
+    "e-devlet",
+    "e devlet",
+    "edevlet"
+   ],
+   "c": "e-Devlet."
+  },
+  {
+   "s": "Dernek, vakıf ve sendika gibi gönüllü kuruluşlara kısaca ne denir? (kısaltma)",
+   "d": [
+    "STK",
+    "sivil toplum kuruluşu"
+   ],
+   "c": "STK."
+  }
+ ]
+}

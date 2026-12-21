@@ -1,0 +1,303 @@
+{
+ "no": 1,
+ "ad": "Oyun Dünyası",
+ "saat": 34,
+ "ciktilar": [
+  "T.O.5.5",
+  "TR.5.1.1",
+  "TR.5.1.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Sözcükte anlam: gerçek, mecaz ve terim anlam",
+   "ciktilar": [
+    "T.O.5.5 Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+    "TR.5.1.1 Sözcüğün gerçek, mecaz ve terim anlamını ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Gerçek ve mecaz anlam",
+     "h": "<p><b>Gerçek (temel) anlam</b>: Sözcüğün akla gelen ilk anlamıdır. <b>Mecaz anlam</b>: Sözcüğün gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlamdır.</p><table class='t'><tr><th>Sözcük</th><th>Gerçek anlam</th><th>Mecaz anlam</th></tr><tr><td>ağır</td><td>Çantası çok <b>ağır</b>dı.</td><td>Bu sözler bana <b>ağır</b> geldi. (kırıcı)</td></tr><tr><td>soğuk</td><td><b>Soğuk</b> su içti.</td><td><b>Soğuk</b> bir bakış attı. (sevimsiz)</td></tr><tr><td>tatlı</td><td><b>Tatlı</b> bir kek yedik.</td><td><b>Tatlı</b> bir çocuk. (sevimli)</td></tr><tr><td>kırılmak</td><td>Bardak <b>kırıldı</b>.</td><td>Sözlerine çok <b>kırıldım</b>. (gücenmek)</td></tr></table>"
+    },
+    {
+     "b": "Terim anlam",
+     "h": "<p>Bir bilim, sanat, spor ya da meslek alanına özgü anlam taşıyan sözcüklere <b>terim</b> denir.</p><ul><li><b>Matematik</b>: açı, kesir, çarpan</li><li><b>Spor</b>: ofsayt, korner, smaç, pas</li><li><b>Fen</b>: hücre, kuvvet, mıknatıs</li><li><b>Müzik</b>: nota, ritim</li></ul><p class='not'>Bir sözcük farklı cümlelerde farklı anlamlar kazanabilir: \"Topu <b>kale</b>ye attı.\" (terim) / \"Eski <b>kale</b>yi gezdik.\" (gerçek)</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Oyunu kaybedince yüzü düştü.\" cümlesindeki \"düşmek\" sözcüğünün anlamını belirleyiniz.",
+     "adim": [
+      "Gerçek anlamı: yukarıdan aşağı inmek",
+      "Cümlede: üzülmek, morali bozulmak",
+      "Gerçek anlamdan uzaklaşmıştır"
+     ],
+     "cevap": "Mecaz anlam (üzülmek)"
+    },
+    {
+     "s": "\"Hakem ofsayt kararı verdi, oyuncular itiraz etti.\" cümlesinde terim anlamlı sözcük hangisidir?",
+     "adim": [
+      "Ofsayt futbola özgü bir kuraldır",
+      "Spor alanına ait özel bir kavram"
+     ],
+     "cevap": "ofsayt"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede büyük harfle yazılan sözcük mecaz anlamda kullanılmıştır?",
+     "o": [
+      "Kar yağınca hava SOĞUDU.",
+      "Arkadaşına karşı çok SOĞUK davrandı.",
+      "SOĞUK suyla elini yıkadı.",
+      "Dondurma çok SOĞUKTU."
+     ],
+     "d": 1,
+     "c": "Sevimsiz, ilgisiz anlamında."
+    },
+    {
+     "s": "Hangisi terim anlamlı bir sözcüktür?",
+     "o": [
+      "ev",
+      "smaç",
+      "kitap",
+      "mutlu"
+     ],
+     "d": 1,
+     "c": "Voleybol terimi."
+    },
+    {
+     "s": "\"Bu oyun çok TATLI geçti.\" cümlesinde büyük harfli sözcük hangi anlamdadır?",
+     "o": [
+      "Gerçek",
+      "Mecaz",
+      "Terim",
+      "Zıt"
+     ],
+     "d": 1,
+     "c": "Hoş, keyifli anlamında."
+    },
+    {
+     "s": "Sözcüğün akla gelen ilk anlamına gerçek anlam denir.",
+     "dy": true,
+     "c": "Temel anlam."
+    },
+    {
+     "s": "\"Kalem kırıldı.\" cümlesinde \"kırılmak\" mecaz anlamdadır.",
+     "dy": false,
+     "c": "Gerçek anlamdadır."
+    },
+    {
+     "s": "Bilim, sanat veya spor alanına özgü sözcüklere ne ad verilir?",
+     "d": [
+      "terim"
+     ],
+     "c": "Terim."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yazım kuralları: büyük harf, de/ki/mi",
+   "ciktilar": [
+    "TR.5.1.2 Yazım kurallarını uygular"
+   ],
+   "anlatim": [
+    {
+     "b": "Büyük harflerin kullanımı",
+     "h": "<ul><li>Cümleler büyük harfle başlar.</li><li>Kişi adları ve soyadları: Ali Yılmaz</li><li>Ülke, şehir, yer adları: Türkiye, Bursa, Ağrı Dağı</li><li>Kurum ve kuruluş adları: Türk Dil Kurumu, Atatürk Ortaokulu</li><li>Unvanlar ve saygı sözleri: Doktor Ayşe Hanım, Ahmet Bey</li><li>Gün ve ay adları <b>belirli bir tarih bildirirse</b> büyük: 29 Ekim 1923 Pazartesi; bildirmezse küçük: Her pazartesi kitap okurum.</li><li>Özel adlara gelen ekler kesme işaretiyle ayrılır: Ankara'da, Ayşe'nin</li></ul>"
+    },
+    {
+     "b": "de, ki ve mi'nin yazımı",
+     "h": "<table class='t'><tr><th></th><th>Ayrı yazılan</th><th>Bitişik yazılan</th></tr><tr><td>de / da</td><td>Bağlaç (\"bile, dahi\" anlamı): Ben <b>de</b> geldim.</td><td>Bulunma eki (yer bildirir): Ev<b>de</b> kaldım.</td></tr><tr><td>ki</td><td>Bağlaç: Duydum <b>ki</b> gelmişsin.</td><td>Aitlik/zaman bildiren -ki: ev<b>deki</b>, yarın<b>ki</b></td></tr><tr><td>mi / mu</td><td>Soru eki her zaman ayrı: Geldin <b>mi</b>?</td><td>—</td></tr></table><p class='not'>Pratik yol: \"de\" çıkarıldığında cümlenin anlamı bozulmuyorsa bağlaçtır ve ayrı yazılır.</p><p>Sayılar ayrı yazılır: on beş, yüz yirmi. Sıra sayıları: 5., 5'inci, beşinci.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Okuldada oyun oynadık.\" cümlesindeki yazım yanlışını düzeltiniz.",
+     "adim": [
+      "\"Okul\" + bulunma eki \"-da\" → okulda",
+      "Ardından gelen \"da\" bağlaçtır (dahi anlamı) → ayrı",
+      "Doğrusu: Okulda da oyun oynadık."
+     ],
+     "cevap": "Okulda da oyun oynadık."
+    },
+    {
+     "s": "\"Her Cuma kütüphaneye giderim.\" cümlesinde yazım yanlışı var mıdır?",
+     "adim": [
+      "\"Cuma\" belirli bir tarih bildirmiyor",
+      "Tarih bildirmeyen gün adları küçük harfle yazılır"
+     ],
+     "cevap": "Evet: \"Her cuma kütüphaneye giderim.\""
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede \"de\" bağlacının yazımı yanlıştır?",
+     "o": [
+      "Ben de oyuna katıldım.",
+      "Kardeşimde bizimle geldi.",
+      "Okulda yarışma vardı.",
+      "Sen de gel."
+     ],
+     "d": 1,
+     "c": "\"Kardeşim de\" olmalı."
+    },
+    {
+     "s": "Hangisinin yazımı doğrudur?",
+     "o": [
+      "ankara'ya gittik.",
+      "Ankaraya gittik.",
+      "Ankara'ya gittik.",
+      "ankaraya gittik."
+     ],
+     "d": 2,
+     "c": "Büyük harf ve kesme işareti."
+    },
+    {
+     "s": "Hangi cümlede soru eki doğru yazılmıştır?",
+     "o": [
+      "Geldinmi?",
+      "Gelecek misin?",
+      "Okudunmu?",
+      "Bitirdinmi?"
+     ],
+     "d": 1,
+     "c": "Mi ayrı yazılır."
+    },
+    {
+     "s": "\"Bahçedeki çiçekler açtı.\" cümlesinde \"-ki\" bitişik yazılmalıdır.",
+     "dy": true,
+     "c": "Aitlik bildiren -ki bitişik."
+    },
+    {
+     "s": "Kurum adları küçük harfle başlar.",
+     "dy": false,
+     "c": "Büyük harfle başlar."
+    },
+    {
+     "s": "\"Sende mi geliyorsun?\" cümlesini doğru yazınız.",
+     "d": [
+      "Sen de mi geliyorsun?",
+      "sen de mi geliyorsun?",
+      "Sen de mi geliyorsun"
+     ],
+     "c": "\"de\" bağlaçtır, ayrı yazılır."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Aşağıdaki metni okuyunuz: \"Teneffüste ip atlarken Zeynep'in ayağı takıldı. Arkadaşları hemen koştu. Zeynep gülümsedi: 'Oyun bitmedi, ben de devam ediyorum!'\" Metinde mecaz anlam var mıdır? Yazım açısından metni değerlendiriniz.",
+   "adim": [
+    "\"Ayağı takıldı\" gerçek anlamdadır",
+    "Mecaz anlamlı sözcük yoktur",
+    "Özel isim \"Zeynep'in\" kesmeyle ayrılmış, \"ben de\" bağlaç ayrı yazılmış"
+   ],
+   "cevap": "Mecaz anlam yoktur; yazım kurallarına uygundur."
+  },
+  {
+   "s": "\"Takımımız bugün çok parladı.\" cümlesinde \"parlamak\" hangi anlamda kullanılmıştır?",
+   "adim": [
+    "Gerçek anlamı: ışık saçmak",
+    "Cümlede: çok başarılı olmak"
+   ],
+   "cevap": "Mecaz anlam (başarılı olmak)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangi cümlede \"sıcak\" sözcüğü mecaz anlamda kullanılmıştır?",
+   "o": [
+    "Sıcak çorba içtik.",
+    "Bizi çok sıcak karşıladılar.",
+    "Hava bugün çok sıcak.",
+    "Sıcak sudan eli yandı."
+   ],
+   "d": 1,
+   "c": "Samimi anlamında."
+  },
+  {
+   "s": "Hangisi matematik terimidir?",
+   "o": [
+    "Kesir",
+    "Korner",
+    "Nota",
+    "Fırça"
+   ],
+   "d": 0,
+   "c": "Kesir."
+  },
+  {
+   "s": "Hangi cümlede yazım yanlışı vardır?",
+   "o": [
+    "Yarınki maçı izleyeceğim.",
+    "Biliyorum ki başaracaksın.",
+    "Oyuncakları kutudaki yerine koy.",
+    "Bende seninle geleceğim."
+   ],
+   "d": 3,
+   "c": "\"Ben de\" olmalı."
+  },
+  {
+   "s": "Hangisi büyük harfle yazılmalıdır?",
+   "o": [
+    "bir şehir adı",
+    "bir mevsim adı",
+    "bir meyve adı",
+    "bir renk adı"
+   ],
+   "d": 0,
+   "c": "Özel ad."
+  },
+  {
+   "s": "\"Ağır bir kutu taşıdı.\" cümlesinde \"ağır\" gerçek anlamdadır.",
+   "dy": true,
+   "c": "Kütlesi fazla."
+  },
+  {
+   "s": "Soru eki \"mi\" kendinden önceki sözcüğe bitişik yazılır.",
+   "dy": false,
+   "c": "Ayrı yazılır."
+  },
+  {
+   "s": "\"Oyun\" sözcüğü hangi cümlede terim anlamıyla kullanılmıştır?",
+   "o": [
+    "Tiyatroda yeni bir oyun sahnelendi.",
+    "Bahçede oyun oynadık.",
+    "Bana oyun oynama!",
+    "Kardeşim oyun istedi."
+   ],
+   "d": 0,
+   "c": "Tiyatro terimi: sahne eseri."
+  },
+  {
+   "s": "Hangi sayının yazımı doğrudur?",
+   "o": [
+    "onbeş",
+    "on beş",
+    "On-beş",
+    "onBeş"
+   ],
+   "d": 1,
+   "c": "Ayrı yazılır."
+  },
+  {
+   "s": "\"Okula her Pazartesi erken giderim.\" cümlesindeki yanlışı düzelterek yalnızca düzeltilmiş sözcüğü yazınız.",
+   "d": [
+    "pazartesi"
+   ],
+   "c": "Tarih bildirmediği için küçük harf."
+  },
+  {
+   "s": "Bir sözcüğün gerçek anlamından tamamen uzaklaşarak kazandığı anlama ne denir?",
+   "d": [
+    "mecaz anlam",
+    "mecaz"
+   ],
+   "c": "Mecaz anlam."
+  }
+ ]
+}

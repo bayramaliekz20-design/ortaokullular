@@ -1,0 +1,306 @@
+{
+ "no": 3,
+ "ad": "Duygularımı Tanıyorum",
+ "saat": 30,
+ "ciktilar": [
+  "TR.5.3.1",
+  "TR.5.3.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Hikâye unsurları ve metnin bölümleri",
+   "ciktilar": [
+    "TR.5.3.1 Öyküleyici metinlerde hikâye unsurlarını ve metnin bölümlerini belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Hikâye unsurları",
+     "h": "<table class='t'><tr><th>Unsur</th><th>Sorusu</th></tr><tr><td>Olay</td><td>Ne oldu?</td></tr><tr><td>Kişiler (karakterler)</td><td>Kimin başından geçti?</td></tr><tr><td>Yer (mekân)</td><td>Nerede oldu?</td></tr><tr><td>Zaman</td><td>Ne zaman oldu?</td></tr><tr><td>Anlatıcı</td><td>Kim anlatıyor? (1. kişi \"ben\" / 3. kişi \"o\")</td></tr></table><p><b>Ana karakter</b> olayların merkezindeki kişidir; <b>yardımcı karakterler</b> olayın gelişmesine katkı sağlar.</p>"
+    },
+    {
+     "b": "Metnin bölümleri ve örnek",
+     "h": "<p>Öyküleyici metinler üç bölümden oluşur: <b>Giriş</b> (kişiler, yer, zaman tanıtılır), <b>gelişme</b> (olay ve sorun ortaya çıkar), <b>sonuç</b> (sorun çözülür).</p><p><i>Örnek metin (özgün):</i> \"Yağmurlu bir kasım akşamı Deniz, penceresinin önünde oturmuş, ertesi günkü koşu yarışını düşünüyordu. İçi kıpır kıpırdı ama bir yandan da korkuyordu. Ya düşerse? Annesi yanına gelip elini tuttu: 'Önemli olan elinden geleni yapmak.' Deniz derin bir nefes aldı. Ertesi gün yarışı üçüncü bitirdi ve kendisiyle gurur duydu.\"</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek metindeki hikâye unsurlarını belirleyiniz.",
+     "adim": [
+      "Kişiler: Deniz (ana karakter), annesi",
+      "Yer: ev (pencere önü), yarış alanı",
+      "Zaman: kasım akşamı ve ertesi gün",
+      "Olay: yarış kaygısını yenmesi",
+      "Anlatıcı: 3. kişi"
+     ],
+     "cevap": "Deniz ve annesi; ev; kasım akşamı; yarış kaygısı; 3. kişi anlatıcı"
+    },
+    {
+     "s": "Örnek metinde Deniz'in yaşadığı duyguları sırasıyla yazınız.",
+     "adim": [
+      "Heyecan (içi kıpır kıpır)",
+      "Korku/kaygı (Ya düşerse?)",
+      "Rahatlama (derin nefes)",
+      "Gurur"
+     ],
+     "cevap": "Heyecan → kaygı → rahatlama → gurur"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hikâyede \"Nerede oldu?\" sorusunun cevabı hangi unsuru verir?",
+     "o": [
+      "Zaman",
+      "Yer",
+      "Kişi",
+      "Olay"
+     ],
+     "d": 1,
+     "c": "Mekân."
+    },
+    {
+     "s": "Olayların merkezindeki kişiye ne denir?",
+     "o": [
+      "Yardımcı karakter",
+      "Ana karakter",
+      "Anlatıcı",
+      "Okur"
+     ],
+     "d": 1,
+     "c": "Ana karakter."
+    },
+    {
+     "s": "Sorunun çözüldüğü bölüm hangisidir?",
+     "o": [
+      "Giriş",
+      "Gelişme",
+      "Sonuç",
+      "Başlık"
+     ],
+     "d": 2,
+     "c": "Sonuç."
+    },
+    {
+     "s": "\"Ben o gün çok korktum.\" diye başlayan bir hikâyede anlatıcı 1. kişidir.",
+     "dy": true,
+     "c": "Ben anlatıcı."
+    },
+    {
+     "s": "Giriş bölümünde olayın çözümü verilir.",
+     "dy": false,
+     "c": "Sonuçta verilir."
+    },
+    {
+     "s": "Hikâyede olayları anlatan kişiye ne ad verilir?",
+     "d": [
+      "anlatıcı",
+      "anlatici"
+     ],
+     "c": "Anlatıcı."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Eş, zıt ve eş sesli sözcükler",
+   "ciktilar": [
+    "TR.5.3.2 Sözcükler arasındaki anlam ilişkilerini belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Eş ve zıt anlamlı sözcükler",
+     "h": "<table class='t'><tr><th>Eş anlamlı (anlamdaş)</th><th>Zıt anlamlı (karşıt)</th></tr><tr><td>mutlu – sevinçli</td><td>mutlu – mutsuz</td></tr><tr><td>korku – endişe (yakın anlamlı)</td><td>cesur – korkak</td></tr><tr><td>öfke – kızgınlık</td><td>sevinç – keder</td></tr><tr><td>cevap – yanıt</td><td>kolay – zor</td></tr><tr><td>okul – mektep</td><td>açık – kapalı</td></tr></table><p>Zıt anlam için sözcük <b>aynı türden</b> olmalıdır: güzel – çirkin (ikisi de niteleme). \"Güzel değil\" bir zıt anlamlı sözcük değil, olumsuz anlatımdır.</p>"
+    },
+    {
+     "b": "Eş sesli (sesteş) sözcükler",
+     "h": "<p>Yazılışları ve okunuşları aynı, anlamları farklı sözcüklere <b>eş sesli</b> denir.</p><ul><li><b>yüz</b>: sayı (yüz kitap) / surat (yüzünü yıka) / yüzmek (denizde yüz)</li><li><b>dolu</b>: içi dolu / gökten yağan buz</li><li><b>gül</b>: çiçek / gülmek</li><li><b>yaz</b>: mevsim / yazmak</li><li><b>çay</b>: içecek / küçük akarsu</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Sevinç\" sözcüğünün eş ve zıt anlamlılarını yazınız.",
+     "adim": [
+      "Eş anlamlısı: mutluluk, neşe",
+      "Zıt anlamlısı: keder, üzüntü"
+     ],
+     "cevap": "Eş: neşe/mutluluk; zıt: keder/üzüntü"
+    },
+    {
+     "s": "\"Bahçedeki gülü koklayınca kardeşim gül dedi.\" cümlesindeki eş sesli sözcükleri açıklayınız.",
+     "adim": [
+      "İlk \"gül\": çiçek adı",
+      "İkinci \"gül\": gülmek fiilinin emri",
+      "Yazılış aynı, anlam farklı"
+     ],
+     "cevap": "Gül (çiçek) ve gül (gülmek) eş seslidir."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Cevap\" sözcüğünün eş anlamlısı hangisidir?",
+     "o": [
+      "Soru",
+      "Yanıt",
+      "Sınav",
+      "Ödev"
+     ],
+     "d": 1,
+     "c": "Yanıt."
+    },
+    {
+     "s": "\"Cesur\" sözcüğünün zıt anlamlısı hangisidir?",
+     "o": [
+      "Yiğit",
+      "Korkak",
+      "Güçlü",
+      "Akıllı"
+     ],
+     "d": 1,
+     "c": "Korkak."
+    },
+    {
+     "s": "Hangi cümlede \"yüz\" sözcüğü sayı anlamındadır?",
+     "o": [
+      "Yüzünü yıkadı.",
+      "Denizde yüz.",
+      "Yüz sayfa okudum.",
+      "Yüzü kızardı."
+     ],
+     "d": 2,
+     "c": "Sayı."
+    },
+    {
+     "s": "Eş sesli sözcüklerin yazılışları aynı, anlamları farklıdır.",
+     "dy": true,
+     "c": "Sesteş."
+    },
+    {
+     "s": "\"Kolay\" ile \"basit\" zıt anlamlıdır.",
+     "dy": false,
+     "c": "Eş/yakın anlamlıdır."
+    },
+    {
+     "s": "\"Mektep\" sözcüğünün eş anlamlısını yazınız.",
+     "d": [
+      "okul"
+     ],
+     "c": "Okul."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Ali sınavdan önce endişeliydi; sonucu görünce yüzü güldü.\" cümlesinde zıt anlamlı duyguları ve mecaz anlamı bulunuz.",
+   "adim": [
+    "Endişe ↔ sevinç (dolaylı olarak zıt duygular)",
+    "\"Yüzü güldü\": sevinmek anlamında mecaz/deyim"
+   ],
+   "cevap": "Endişe-sevinç zıt duygulardır; \"yüzü gülmek\" mecazlı söyleyiştir."
+  },
+  {
+   "s": "Duygularınızı anlatan kısa bir hikâye yazarken hangi unsurları planlamalısınız?",
+   "adim": [
+    "Kişiler, yer ve zaman",
+    "Olay ve sorun",
+    "Giriş-gelişme-sonuç",
+    "Anlatıcı (ben/o)"
+   ],
+   "cevap": "Hikâye unsurları ve giriş-gelişme-sonuç planı yapılmalıdır."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Ne zaman oldu?\" sorusu hangi hikâye unsurunu sorar?",
+   "o": [
+    "Yer",
+    "Zaman",
+    "Kişi",
+    "Olay"
+   ],
+   "d": 1,
+   "c": "Zaman."
+  },
+  {
+   "s": "Hangisi zıt anlamlı sözcük çiftidir?",
+   "o": [
+    "Kırmızı – al",
+    "Hızlı – yavaş",
+    "Siyah – kara",
+    "Ak – beyaz"
+   ],
+   "d": 1,
+   "c": "Zıt."
+  },
+  {
+   "s": "Hangi sözcük eş seslidir?",
+   "o": [
+    "kalem",
+    "yaz",
+    "masa",
+    "okul"
+   ],
+   "d": 1,
+   "c": "Mevsim/yazmak."
+  },
+  {
+   "s": "Hikâyede kişilerin, yerin ve zamanın tanıtıldığı bölüm hangisidir?",
+   "o": [
+    "Giriş",
+    "Gelişme",
+    "Sonuç",
+    "Özet"
+   ],
+   "d": 0,
+   "c": "Giriş."
+  },
+  {
+   "s": "\"Öfke\" ile \"kızgınlık\" eş anlamlıdır.",
+   "dy": true,
+   "c": "Anlamdaş."
+  },
+  {
+   "s": "3. kişili anlatımda anlatıcı \"ben\" diye konuşur.",
+   "dy": false,
+   "c": "\"O\" ile anlatır."
+  },
+  {
+   "s": "\"Hasta kardeşi için endişelendi.\" cümlesindeki duygu hangisidir?",
+   "o": [
+    "Sevinç",
+    "Kaygı",
+    "Öfke",
+    "Şaşkınlık"
+   ],
+   "d": 1,
+   "c": "Endişe."
+  },
+  {
+   "s": "Hangi cümlede \"çay\" akarsu anlamındadır?",
+   "o": [
+    "Kahvaltıda çay içtik.",
+    "Çayın kenarında piknik yaptık.",
+    "Çay demlendi.",
+    "Çay bardağı kırıldı."
+   ],
+   "d": 1,
+   "c": "Küçük akarsu."
+  },
+  {
+   "s": "\"Mutlu\" sözcüğünün zıt anlamlısını yazınız.",
+   "d": [
+    "mutsuz"
+   ],
+   "c": "Mutsuz."
+  },
+  {
+   "s": "Olayın geçtiği yere ne ad verilir?",
+   "d": [
+    "mekân",
+    "mekan",
+    "yer"
+   ],
+   "c": "Mekân (yer)."
+  }
+ ]
+}

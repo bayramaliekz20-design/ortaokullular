@@ -1,0 +1,307 @@
+{
+ "no": 1,
+ "ad": "Birlikte Yaşamak",
+ "saat": 16,
+ "ciktilar": [
+  "SB.7.1.1",
+  "SB.7.1.2",
+  "SB.7.1.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Etkili iletişim ve fırsat eşitliği",
+   "ciktilar": [
+    "SB.7.1.1 Dâhil olduğu gruplarda ve sosyal hayatta etkili iletişimin önemini sorgulayabilme",
+    "SB.7.1.2 Özel gereksinimli bireyler için fırsat eşitliğini sürdürmeye yönelik fikir üretebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Etkili iletişim",
+     "h": "<p><b>İletişim</b>; duygu, düşünce ve bilgilerin kaynaktan alıcıya aktarılmasıdır. Ögeleri: <b>gönderici (kaynak), alıcı, mesaj, kanal (araç), geri bildirim</b>.</p><ul><li><b>Etkili iletişimi kolaylaştıranlar</b>: etkin dinleme, empati, ben dili, göz teması, açık ve anlaşılır konuşma, nezaket.</li><li><b>Engeller</b>: önyargı, sözünü kesmek, suçlayıcı sen dili, alay etmek, emir vermek, dikkat dağınıklığı.</li></ul><p><b>Empati</b>: Kendini karşındakinin yerine koyarak onun duygu ve düşüncelerini anlamaktır.</p>"
+    },
+    {
+     "b": "Özel gereksinimli bireyler ve fırsat eşitliği",
+     "h": "<p><b>Fırsat eşitliği</b>: Herkesin eğitim, sağlık, ulaşım ve iş gibi imkânlardan eşit şekilde yararlanabilmesidir. Özel gereksinimli bireyler için bu ancak <b>erişilebilirlik</b> düzenlemeleriyle sağlanır:</p><ul><li>Rampa, asansör, hissedilebilir yüzey (sarı yollar), sesli trafik ışığı</li><li>Braille alfabeli kitaplar, işaret dili tercümesi, altyazı</li><li>Kaynaştırma eğitimi, özel eğitim ve rehabilitasyon merkezleri</li><li>Engelli park yerleri, ücretsiz toplu taşıma kartları</li></ul><p>Bizim sorumluluğumuz: Engelli park yerine park etmemek, sarı yolları kapatmamak, önyargısız ve saygılı davranmak.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "'Sen hiç beni anlamıyorsun!' diyen bir arkadaşınıza etkili iletişim için nasıl karşılık verirsiniz?",
+     "adim": [
+      "Sakin kalmak ve dinlemek",
+      "Empati: \"Kendini anlaşılmamış hissediyorsun, değil mi?\"",
+      "Ne yaşadığını sormak"
+     ],
+     "cevap": "Sakin bir şekilde dinleyip empati kurarak duygusunu anladığımı göstermek."
+    },
+    {
+     "s": "Okulunuzda görme engelli bir öğrenci için fırsat eşitliği nasıl sağlanabilir?",
+     "adim": [
+      "Hissedilebilir yüzeyler ve sesli yönlendirme",
+      "Braille kitaplar ve sesli materyaller",
+      "Arkadaşlarının destekleyici tutumu"
+     ],
+     "cevap": "Erişilebilir ortam, uygun materyaller ve destekleyici tutum."
+    }
+   ],
+   "test": [
+    {
+     "s": "Kendini karşındakinin yerine koyarak onu anlamaya ne denir?",
+     "o": [
+      "Önyargı",
+      "Empati",
+      "Sempati",
+      "Eleştiri"
+     ],
+     "d": 1,
+     "c": "Empati."
+    },
+    {
+     "s": "Hangisi etkili iletişimin engelidir?",
+     "o": [
+      "Etkin dinleme",
+      "Göz teması",
+      "Sözünü kesmek",
+      "Ben dili"
+     ],
+     "d": 2,
+     "c": "Engeldir."
+    },
+    {
+     "s": "Görme engellilerin okuyabildiği kabartma alfabeye ne denir?",
+     "o": [
+      "Braille",
+      "Mors",
+      "Latin",
+      "Kiril"
+     ],
+     "d": 0,
+     "c": "Braille."
+    },
+    {
+     "s": "Engelli park yerine park etmek fırsat eşitliğini engeller.",
+     "dy": true,
+     "c": "Erişimi engeller."
+    },
+    {
+     "s": "İletişimde geri bildirim gereksizdir.",
+     "dy": false,
+     "c": "Mesajın anlaşıldığını gösterir."
+    },
+    {
+     "s": "Herkesin imkânlardan eşit şekilde yararlanabilmesine ne ad verilir?",
+     "d": [
+      "fırsat eşitliği",
+      "firsat esitligi"
+     ],
+     "c": "Fırsat eşitliği."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Millî meseleler karşısında birlik",
+   "ciktilar": [
+    "SB.7.1.3 Türk toplumunun millî meseleler karşısında gösterdiği tutum ve davranışlara ilişkin çıkarım yapabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Tarihte millî birlik",
+     "h": "<p>Türk milleti varlığını tehdit eden durumlarda birlik içinde hareket etmiştir:</p><table class='t'><tr><th>Olay</th><th>Toplumun tutumu</th></tr><tr><td>Çanakkale Savaşı (1915)</td><td>Her yaştan ve her yöreden gençler cepheye koştu; \"Çanakkale geçilmez\"</td></tr><tr><td>Millî Mücadele (1919-1922)</td><td>Kadın, çocuk, yaşlı cepheye mühimmat taşıdı (Kara Fatma, Şerife Bacı); Tekâlif-i Milliye emirlerine destek</td></tr><tr><td>Kıbrıs Barış Harekâtı (1974)</td><td>Kıbrıs Türklerinin güvenliği için toplumsal destek</td></tr><tr><td>15 Temmuz 2016</td><td>Darbe girişimine karşı halk demokrasiye sahip çıktı</td></tr><tr><td>6 Şubat 2023 depremleri</td><td>Yurdun dört bir yanından yardım ve gönüllülük</td></tr></table>"
+    },
+    {
+     "b": "Millî bilinç",
+     "h": "<p><b>Millî mesele</b>: Bütün milleti ilgilendiren, devletin bağımsızlığı, toprak bütünlüğü ve vatandaşların güvenliği ile ilgili konulardır (terörle mücadele, Kıbrıs, dış Türkler, afetler).</p><p>Millî meseleler karşısında doğru bilgiye dayanmak, dezenformasyona (yanlış bilgi) karşı dikkatli olmak, birlik ve beraberliği korumak her vatandaşın görevidir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Millî Mücadele'de kadınların cepheye mühimmat taşımasından nasıl bir çıkarım yapabilirsiniz?",
+     "adim": [
+      "Savaş yalnızca askerlerin değil, tüm milletin mücadelesiydi",
+      "Kadınlar fedakârlık gösterdi",
+      "Millî birlik bağımsızlığı kazandırdı"
+     ],
+     "cevap": "Millî Mücadele tüm milletin katıldığı bir mücadeledir."
+    },
+    {
+     "s": "Afet sonrası sosyal medyada doğrulanmamış haber yaymanın zararları nelerdir?",
+     "adim": [
+      "Panik ve korku oluşur",
+      "Yardımlar yanlış yere yönlenebilir",
+      "Toplumsal birlik zarar görür"
+     ],
+     "cevap": "Panik yaratır, yardımları aksatır ve birliği zedeler."
+    }
+   ],
+   "test": [
+    {
+     "s": "'Çanakkale geçilmez' sözü hangi savaşla ilgilidir?",
+     "o": [
+      "Çanakkale Savaşı",
+      "Malazgirt",
+      "Sakarya",
+      "Kıbrıs Barış Harekâtı"
+     ],
+     "d": 0,
+     "c": "1915."
+    },
+    {
+     "s": "15 Temmuz 2016'da halk neye karşı demokrasiye sahip çıktı?",
+     "o": [
+      "Darbe girişimine",
+      "Depreme",
+      "Sele",
+      "Seçimlere"
+     ],
+     "d": 0,
+     "c": "Darbe girişimi."
+    },
+    {
+     "s": "Millî Mücadele'de ordunun ihtiyaçlarının halktan karşılanmasını sağlayan emirler hangisidir?",
+     "o": [
+      "Tekâlif-i Milliye",
+      "Kanun-ı Esasi",
+      "Tanzimat",
+      "Islahat"
+     ],
+     "d": 0,
+     "c": "Millî yükümlülükler."
+    },
+    {
+     "s": "Kıbrıs Barış Harekâtı 1974'te yapılmıştır.",
+     "dy": true,
+     "c": "20 Temmuz 1974."
+    },
+    {
+     "s": "Yanlış bilgi yaymak millî birliği güçlendirir.",
+     "dy": false,
+     "c": "Zarar verir."
+    },
+    {
+     "s": "Kasıtlı olarak yanlış bilgi yayılmasına ne ad verilir?",
+     "d": [
+      "dezenformasyon"
+     ],
+     "c": "Dezenformasyon."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir sınıf projesinde fikir ayrılığı yaşanıyor. Etkili iletişimle nasıl çözersiniz?",
+   "adim": [
+    "Herkesi sırayla dinlemek",
+    "Ben dili ile görüş bildirmek",
+    "Ortak noktalar bularak uzlaşmak"
+   ],
+   "cevap": "Etkin dinleme, ben dili ve uzlaşma."
+  },
+  {
+   "s": "Tekerlekli sandalye kullanan bir kişi için şehirde karşılaşılabilecek iki engeli ve çözümünü yazınız.",
+   "adim": [
+    "Yüksek kaldırım → rampa",
+    "Asansörsüz metro/bina → asansör"
+   ],
+   "cevap": "Kaldırım-rampa; merdiven-asansör."
+  }
+ ],
+ "test": [
+  {
+   "s": "İletişimin ögelerinden hangisi mesajın iletildiği araçtır?",
+   "o": [
+    "Gönderici",
+    "Alıcı",
+    "Kanal",
+    "Geri bildirim"
+   ],
+   "d": 2,
+   "c": "Kanal."
+  },
+  {
+   "s": "Hangisi erişilebilirlik düzenlemesidir?",
+   "o": [
+    "Rampa",
+    "Merdiven",
+    "Dar kapı",
+    "Yüksek kaldırım"
+   ],
+   "d": 0,
+   "c": "Rampa."
+  },
+  {
+   "s": "Hangisi bir millî meseledir?",
+   "o": [
+    "Bir mağazanın indirimi",
+    "Terörle mücadele",
+    "Bir dizinin final bölümü",
+    "Hava durumunun değişmesi"
+   ],
+   "d": 1,
+   "c": "Bütün milleti ilgilendirir."
+  },
+  {
+   "s": "İşitme engellilerle iletişim için hangisi kullanılır?",
+   "o": [
+    "İşaret dili",
+    "Braille",
+    "Mors",
+    "Sarı yol"
+   ],
+   "d": 0,
+   "c": "İşaret dili."
+  },
+  {
+   "s": "Önyargı etkili iletişimi engeller.",
+   "dy": true,
+   "c": "Engeldir."
+  },
+  {
+   "s": "Kaynaştırma eğitimi özel gereksinimli öğrencilerin diğer öğrencilerle birlikte eğitim almasıdır.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "Millî Mücadele'de cepheye mühimmat taşıyan kahraman kadınlardan biri kimdir?",
+   "o": [
+    "Şerife Bacı",
+    "Halide Nusret",
+    "Sabiha Gökçen",
+    "Afet İnan"
+   ],
+   "d": 0,
+   "c": "Şerife Bacı."
+  },
+  {
+   "s": "Hangisi ben dili örneğidir?",
+   "o": [
+    "Sen hep geç kalıyorsun!",
+    "Geç kaldığında endişeleniyorum.",
+    "Hep böyle yapıyorsun!",
+    "Sus!"
+   ],
+   "d": 1,
+   "c": "Duygu ifadesi."
+  },
+  {
+   "s": "Görme engellilerin yönünü bulmasını sağlayan kabartmalı sarı zeminlere ne ad verilir?",
+   "d": [
+    "hissedilebilir yüzey",
+    "sarı yol",
+    "kılavuz iz"
+   ],
+   "c": "Hissedilebilir yüzey (sarı yol)."
+  },
+  {
+   "s": "İletişimde alıcının göndericiye verdiği tepkiye ne denir?",
+   "d": [
+    "geri bildirim",
+    "geribildirim",
+    "dönüt"
+   ],
+   "c": "Geri bildirim."
+  }
+ ]
+}

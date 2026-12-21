@@ -1,0 +1,303 @@
+{
+ "no": 2,
+ "ad": "Atatürk'ü Tanımak",
+ "saat": 32,
+ "ciktilar": [
+  "TR.5.2.1",
+  "TR.5.2.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Şiir ve söz sanatları",
+   "ciktilar": [
+    "TR.5.2.1 Şiirin yapı unsurlarını ve benzetme, kişileştirme sanatlarını tanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Şiirin yapısı",
+     "h": "<ul><li><b>Dize (mısra)</b>: Şiirdeki her bir satır.</li><li><b>Kıta (dörtlük)</b>: Dört dizeden oluşan bölüm.</li><li><b>Uyak (kafiye)</b>: Dize sonlarındaki ses benzerliği.</li><li><b>Redif</b>: Dize sonlarında aynı görevdeki ek veya sözcüklerin tekrarı.</li><li><b>Ölçü</b>: Hece ölçüsünde dizelerdeki hece sayısının eşit olması.</li></ul><p>Örnek (özgün):<br><i>Bir sabah doğdu güneş Samsun'dan<br>Umut yürüdü yurda o andan<br>Bayrak dalgalandı her bir yanda<br>Özgürlük çiçek açtı bu candan</i></p>"
+    },
+    {
+     "b": "Benzetme ve kişileştirme",
+     "h": "<table class='t'><tr><th>Sanat</th><th>Tanım</th><th>Örnek</th></tr><tr><td>Benzetme (teşbih)</td><td>Bir varlığı bir özellik bakımından daha güçlü bir varlığa benzetmek; genellikle \"gibi, kadar, sanki\" kullanılır</td><td>Aslan <b>gibi</b> cesur bir komutandı.</td></tr><tr><td>Kişileştirme (teşhis)</td><td>İnsan dışındaki varlıklara insana özgü özellikler vermek</td><td>Rüzgâr bayrağı okşadı, ağaçlar sevinçle <b>güldü</b>.</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Atatürk'ün gözleri deniz gibi maviydi.\" cümlesindeki söz sanatını açıklayınız.",
+     "adim": [
+      "Gözler denize benzetilmiş",
+      "Ortak özellik: mavilik",
+      "\"gibi\" benzetme edatı kullanılmış"
+     ],
+     "cevap": "Benzetme sanatı"
+    },
+    {
+     "s": "\"Dağlar bu zafere sevindi, nehirler şarkı söyledi.\" dizesindeki söz sanatı nedir?",
+     "adim": [
+      "Sevinmek ve şarkı söylemek insana özgüdür",
+      "Bu özellikler dağlara ve nehirlere verilmiş"
+     ],
+     "cevap": "Kişileştirme"
+    }
+   ],
+   "test": [
+    {
+     "s": "Şiirdeki her bir satıra ne ad verilir?",
+     "o": [
+      "Kıta",
+      "Dize",
+      "Uyak",
+      "Paragraf"
+     ],
+     "d": 1,
+     "c": "Dize."
+    },
+    {
+     "s": "Hangi cümlede benzetme sanatı vardır?",
+     "o": [
+      "Kar gibi beyaz bir gömlek giydi.",
+      "Okula erken gittim.",
+      "Kitabı masaya koydu.",
+      "Hava bugün güzel."
+     ],
+     "d": 0,
+     "c": "\"gibi\" ile benzetme."
+    },
+    {
+     "s": "Hangi cümlede kişileştirme vardır?",
+     "o": [
+      "Kuşlar uçtu.",
+      "Güneş bize gülümsedi.",
+      "Yağmur yağdı.",
+      "Çiçekler açtı."
+     ],
+     "d": 1,
+     "c": "Gülümsemek insana özgü."
+    },
+    {
+     "s": "Dört dizeden oluşan bölüme kıta denir.",
+     "dy": true,
+     "c": "Dörtlük."
+    },
+    {
+     "s": "Uyak, dize başlarındaki ses benzerliğidir.",
+     "dy": false,
+     "c": "Dize sonlarında."
+    },
+    {
+     "s": "Şiirde dize sonlarındaki ses benzerliğine ne ad verilir?",
+     "d": [
+      "uyak",
+      "kafiye"
+     ],
+     "c": "Uyak (kafiye)."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Noktalama işaretleri",
+   "ciktilar": [
+    "TR.5.2.2 Noktalama işaretlerini kurallarına uygun kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Temel işaretler",
+     "h": "<table class='t'><tr><th>İşaret</th><th>Kullanıldığı yer</th><th>Örnek</th></tr><tr><td>Nokta (.)</td><td>Cümle sonu, kısaltmalar, sıra sayıları, tarih</td><td>19.05.1919 / 5. sınıf</td></tr><tr><td>Virgül (,)</td><td>Eş görevli sözcükleri ayırma, hitaptan sonra</td><td>Elma, armut, ayva aldık. / Arkadaşlar, toplanın!</td></tr><tr><td>Soru işareti (?)</td><td>Soru cümlesi sonu</td><td>Atatürk nerede doğdu?</td></tr><tr><td>Ünlem (!)</td><td>Sevinç, korku, şaşkınlık, seslenme</td><td>Yaşasın! / Dikkat et!</td></tr><tr><td>İki nokta (:)</td><td>Açıklama ve örnekten önce, konuşma çizgisinden önce</td><td>Üç renk vardı: kırmızı, beyaz, mavi.</td></tr><tr><td>Kesme (')</td><td>Özel adlara gelen ekleri ayırma</td><td>Selanik'te doğdu.</td></tr></table>"
+    },
+    {
+     "b": "Konuşma çizgisi ve tırnak",
+     "h": "<ul><li><b>Konuşma çizgisi (—)</b>: Diyaloglarda konuşanın sözlerinin başına konur.</li><li><b>Tırnak işareti (\" \")</b>: Başkasından aynen aktarılan sözler: Atatürk \"Yurtta sulh, cihanda sulh.\" demiştir.</li><li><b>Kısa çizgi (-)</b>: Satır sonunda bölünen sözcükler, arasında anlamı: Ankara-İstanbul yolu</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Mustafa Kemal 1881 yılında Selanikte doğdu\" cümlesindeki noktalama ve yazım eksiklerini tamamlayınız.",
+     "adim": [
+      "Özel ad \"Selanik\"e gelen ek kesme ile ayrılır: Selanik'te",
+      "Cümle sonuna nokta konur"
+     ],
+     "cevap": "Mustafa Kemal 1881 yılında Selanik'te doğdu."
+    },
+    {
+     "s": "\"Öğretmenimiz sordu Kim Atatürk'ün bir sözünü söyleyebilir\" cümlesini noktalayınız.",
+     "adim": [
+      "\"sordu\"dan sonra açıklama/aktarma: iki nokta",
+      "Soru cümlesi: soru işareti"
+     ],
+     "cevap": "Öğretmenimiz sordu: Kim Atatürk'ün bir sözünü söyleyebilir?"
+    }
+   ],
+   "test": [
+    {
+     "s": "Eş görevli sözcükleri ayırmak için hangi işaret kullanılır?",
+     "o": [
+      "Nokta",
+      "Virgül",
+      "Ünlem",
+      "Kesme"
+     ],
+     "d": 1,
+     "c": "Virgül."
+    },
+    {
+     "s": "\"Eyvah, otobüsü kaçırdık___\" cümlesinin sonuna hangi işaret gelir?",
+     "o": [
+      "?",
+      "!",
+      ":",
+      ","
+     ],
+     "d": 1,
+     "c": "Şaşkınlık, üzüntü."
+    },
+    {
+     "s": "Açıklama ve örneklerden önce hangi işaret kullanılır?",
+     "o": [
+      "Nokta",
+      "İki nokta",
+      "Kesme",
+      "Soru işareti"
+     ],
+     "d": 1,
+     "c": "İki nokta."
+    },
+    {
+     "s": "Sıra sayılarını belirtmek için rakamdan sonra nokta konur.",
+     "dy": true,
+     "c": "5. sınıf."
+    },
+    {
+     "s": "Başkasının sözü aynen aktarılırken tırnak işareti kullanılır.",
+     "dy": true,
+     "c": "Aynen aktarma."
+    },
+    {
+     "s": "Özel adlara gelen ekleri ayırmak için kullanılan işaret hangisidir?",
+     "d": [
+      "kesme işareti",
+      "kesme",
+      "apostrof"
+     ],
+     "c": "Kesme işareti."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Ata'm, senin izinde yürüyoruz; yolun ışık gibi önümüzde.\" cümlesini söz sanatı ve noktalama açısından inceleyiniz.",
+   "adim": [
+    "\"Ata'm\": özel ada gelen ek kesmeyle ayrılmış",
+    "Hitaptan sonra virgül konmuş",
+    "\"Yolun ışık gibi\": benzetme"
+   ],
+   "cevap": "Benzetme vardır; kesme ve virgül doğru kullanılmıştır."
+  },
+  {
+   "s": "Atatürk'ün çocukluğunu anlatan kısa bir paragraf yazarken hangi büyük harf kurallarına dikkat edersiniz?",
+   "adim": [
+    "Kişi adları: Mustafa, Zübeyde Hanım, Ali Rıza Efendi",
+    "Yer adları: Selanik",
+    "Cümle başları büyük harf"
+   ],
+   "cevap": "Kişi ve yer adları ile cümle başları büyük harfle yazılır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisinde noktalama yanlışı vardır?",
+   "o": [
+    "Kitap, defter ve kalem aldım.",
+    "Nereye gidiyorsun?",
+    "Atatürk Selanik'te doğdu.",
+    "Ne güzel bir gün?"
+   ],
+   "d": 3,
+   "c": "Ünlem olmalı."
+  },
+  {
+   "s": "\"Ağaçlar rüzgârla dans ediyordu.\" cümlesinde hangi söz sanatı vardır?",
+   "o": [
+    "Benzetme",
+    "Kişileştirme",
+    "Abartma",
+    "Zıtlık"
+   ],
+   "d": 1,
+   "c": "Dans etmek insana özgü."
+  },
+  {
+   "s": "Diyaloglarda konuşanın sözünden önce hangi işaret kullanılır?",
+   "o": [
+    "Konuşma çizgisi",
+    "Virgül",
+    "Kesme",
+    "Nokta"
+   ],
+   "d": 0,
+   "c": "Konuşma çizgisi."
+  },
+  {
+   "s": "Hangi cümlede benzetme yoktur?",
+   "o": [
+    "Yüzü ay gibi parlıyordu.",
+    "Kardeşim kuş gibi hafif.",
+    "Bugün markete gittik.",
+    "Sesi bülbül kadar güzel."
+   ],
+   "d": 2,
+   "c": "Benzetme yok."
+  },
+  {
+   "s": "Hitap sözlerinden sonra virgül konur.",
+   "dy": true,
+   "c": "\"Arkadaşlar,\""
+  },
+  {
+   "s": "Kıta, iki dizeden oluşur.",
+   "dy": false,
+   "c": "Dört dizeden oluşur; iki dizeli bölüm beyittir."
+  },
+  {
+   "s": "\"19 Mayıs 1919'da Samsun'a çıktı.\" cümlesinde kaç kesme işareti vardır?",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "d": 2,
+   "c": "1919'da ve Samsun'a."
+  },
+  {
+   "s": "Benzetme sanatında sık kullanılan sözcük hangisidir?",
+   "o": [
+    "ve",
+    "gibi",
+    "ama",
+    "çünkü"
+   ],
+   "d": 1,
+   "c": "gibi."
+  },
+  {
+   "s": "İnsan dışındaki varlıklara insan özelliği verme sanatına ne denir?",
+   "d": [
+    "kişileştirme",
+    "teşhis",
+    "kisilestirme"
+   ],
+   "c": "Kişileştirme."
+  },
+  {
+   "s": "Dize sonlarında aynı görevdeki eklerin veya sözcüklerin tekrarına ne ad verilir?",
+   "d": [
+    "redif"
+   ],
+   "c": "Redif."
+  }
+ ]
+}

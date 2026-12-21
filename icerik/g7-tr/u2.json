@@ -1,0 +1,304 @@
+{
+ "no": 2,
+ "ad": "Bir Hilal Uğruna",
+ "saat": 26,
+ "ciktilar": [
+  "TR.7.2.1",
+  "TR.7.2.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Dilek (tasarlama) kipleri",
+   "ciktilar": [
+    "TR.7.2.1 Dilek kiplerini ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Dilek kipleri",
+     "h": "<p>Dilek kipleri zaman bildirmez; istek, şart, gereklilik ve emir gibi <b>dilek</b> anlamları katar.</p><table class='t'><tr><th>Kip</th><th>Ek</th><th>Örnek</th></tr><tr><td>İstek</td><td>-a, -e</td><td>Vatanımız için çalış<b>a</b>lım.</td></tr><tr><td>Şart (dilek-koşul)</td><td>-sa, -se</td><td>Birlik olur<b>sa</b>k kazanırız. / Keşke cepheyi gör<b>se</b>m.</td></tr><tr><td>Gereklilik</td><td>-malı, -meli</td><td>Şehitlerimizi unutma<b>malı</b>yız.</td></tr><tr><td>Emir</td><td>Kişiye göre değişir (2. tekilde ek yok)</td><td>Bayrağı yere düşür<b>me</b>! / Dinle<b>yin</b>!</td></tr></table>"
+    },
+    {
+     "b": "Emir kipinin çekimi",
+     "h": "<table class='t'><tr><th>Kişi</th><th>Örnek</th></tr><tr><td>2. tekil (sen)</td><td>yaz</td></tr><tr><td>3. tekil (o)</td><td>yaz<b>sın</b></td></tr><tr><td>2. çoğul (siz)</td><td>yaz<b>ın</b> / yaz<b>ınız</b></td></tr><tr><td>3. çoğul (onlar)</td><td>yaz<b>sınlar</b></td></tr></table><p class='not'>Emir kipinin 1. kişisi yoktur; onun yerine istek kipi kullanılır: yaz<b>a</b>yım, yaz<b>a</b>lım.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Mustafa Kemal: 'Size taarruzu değil, ölmeyi emrediyorum!' dedi. Askerler de 'Ölelim ama geçit vermeyelim!' diye haykırdı.\" Cümlelerdeki dilek kiplerini bulunuz.",
+     "adim": [
+      "\"Ölelim\": -e istek kipi, 1. çoğul",
+      "\"vermeyelim\": -e istek kipi (olumsuz), 1. çoğul",
+      "\"emrediyorum\": şimdiki zaman (haber kipi)"
+     ],
+     "cevap": "Ölelim, vermeyelim: istek kipi."
+    },
+    {
+     "s": "\"Bu toprakları korumalıyız.\" cümlesindeki kip ve kişiyi belirleyiniz.",
+     "adim": [
+      "-malı gereklilik eki",
+      "-yız 1. çoğul"
+     ],
+     "cevap": "Gereklilik kipi, 1. çoğul kişi"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisinde gereklilik kipi vardır?",
+     "o": [
+      "Gidelim.",
+      "Gitmeliyiz.",
+      "Gitsek.",
+      "Gidin."
+     ],
+     "d": 1,
+     "c": "-meli."
+    },
+    {
+     "s": "\"Keşke Çanakkale'yi görsek.\" cümlesinde hangi kip vardır?",
+     "o": [
+      "İstek",
+      "Şart",
+      "Emir",
+      "Gelecek"
+     ],
+     "d": 1,
+     "c": "-se dilek-şart."
+    },
+    {
+     "s": "Hangisi emir kipindedir?",
+     "o": [
+      "Okusun.",
+      "Okumalı.",
+      "Okuyalım.",
+      "Okursa."
+     ],
+     "d": 0,
+     "c": "3. tekil emir."
+    },
+    {
+     "s": "Dilek kipleri zaman bildirmez.",
+     "dy": true,
+     "c": "Dilek anlamı."
+    },
+    {
+     "s": "Emir kipinin 1. tekil kişisi vardır.",
+     "dy": false,
+     "c": "Yoktur."
+    },
+    {
+     "s": "\"Gelelim\" sözcüğünde hangi kip vardır?",
+     "d": [
+      "istek kipi",
+      "istek"
+     ],
+     "c": "İstek kipi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İkna edici metin ve medya içerikleri",
+   "ciktilar": [
+    "TR.7.2.2 Metinlerde ve medya içeriklerinde ikna tekniklerini belirler, değerlendirir"
+   ],
+   "anlatim": [
+    {
+     "b": "İkna teknikleri",
+     "h": "<table class='t'><tr><th>Teknik</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Kanıt sunma</td><td>Belge, sayısal veri, araştırma sonucu</td><td>\"Belgelere göre o gün 30 bin kişi cepheye mühimmat taşıdı.\"</td></tr><tr><td>Tanık gösterme</td><td>Güvenilir bir kişinin sözü</td><td>\"Atatürk: Muhtaç olduğun kudret damarlarındaki asil kanda mevcuttur.\"</td></tr><tr><td>Duygulara seslenme</td><td>Okurun duygularını harekete geçirme</td><td>\"Annesine son mektubunu yazan genç askeri düşünün.\"</td></tr><tr><td>Örnekleme</td><td>Somut örnek verme</td><td>\"Kara Fatma gibi kahraman kadınlar...\"</td></tr><tr><td>Karşılaştırma</td><td>Durumları kıyaslama</td><td>\"Düşman ordusu sayıca üstündü ama inanç bizdeydi.\"</td></tr></table>"
+    },
+    {
+     "b": "Medya okuryazarlığı",
+     "h": "<p>Bir haber, video veya paylaşımı değerlendirirken:</p><ul><li>Kaynak kim? Güvenilir mi?</li><li>Bilgi başka kaynaklarla doğrulanıyor mu?</li><li>Başlık içerikle uyumlu mu, abartılı mı (tık tuzağı)?</li><li>Görsel gerçek mi, değiştirilmiş mi?</li><li>Amaç bilgilendirmek mi, ikna etmek mi, satış mı?</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Millî Mücadele sergisi\" için hazırlanan bir afişte \"Bu sergiyi gezmeyen tarihimizi hiç bilmiyor demektir!\" yazıyor. İkna tekniğini değerlendiriniz.",
+     "adim": [
+      "Kanıt yok, abartılı bir genelleme",
+      "Okuru suçluluk duygusuyla etkilemeye çalışıyor (duygulara seslenme)",
+      "Daha uygun: sergideki özgün belgelerden örnek vermek"
+     ],
+     "cevap": "Abartılı genelleme ve duygusal baskı; kanıt sunulmamış."
+    },
+    {
+     "s": "Bir paylaşımda \"Gizli kalmış belge ortaya çıktı!\" başlığı var ama kaynak belirtilmemiş. Ne yaparsınız?",
+     "adim": [
+      "Kaynağı sorgularım",
+      "Resmî arşiv veya güvenilir tarih kaynaklarından doğrularım",
+      "Doğrulanmadan paylaşmam"
+     ],
+     "cevap": "Kaynağı araştırır, doğrulanmadan paylaşmam."
+    }
+   ],
+   "test": [
+    {
+     "s": "Sayısal veri ve belge kullanmak hangi ikna tekniğidir?",
+     "o": [
+      "Kanıt sunma",
+      "Duygulara seslenme",
+      "Abartma",
+      "Tekrar"
+     ],
+     "d": 0,
+     "c": "Kanıt."
+    },
+    {
+     "s": "Medya içeriğini değerlendirirken ilk sorulması gereken nedir?",
+     "o": [
+      "Kaç kişi beğenmiş?",
+      "Kaynak kim, güvenilir mi?",
+      "Rengi ne?",
+      "Kaç saniye?"
+     ],
+     "d": 1,
+     "c": "Kaynak."
+    },
+    {
+     "s": "Abartılı başlıkla tıklanmayı amaçlayan içeriğe ne denir?",
+     "o": [
+      "Tık tuzağı",
+      "Belgesel",
+      "Ansiklopedi",
+      "Biyografi"
+     ],
+     "d": 0,
+     "c": "Tık tuzağı."
+    },
+    {
+     "s": "Güvenilir bir kişinin sözünü kullanmak tanık göstermedir.",
+     "dy": true,
+     "c": "Tanık."
+    },
+    {
+     "s": "Çok paylaşılan her haber doğrudur.",
+     "dy": false,
+     "c": "Doğrulanmalıdır."
+    },
+    {
+     "s": "Medya içeriklerini sorgulayarak doğru biçimde değerlendirebilme becerisine ne denir?",
+     "d": [
+      "medya okuryazarlığı",
+      "medya okuryazarligi"
+     ],
+     "c": "Medya okuryazarlığı."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir kahramanlık hikâyesinden alınan \"Kağnı gıcırdadı, sanki o da 'Yetişmeliyiz!' diyordu.\" cümlesini kip ve söz sanatı açısından inceleyiniz.",
+   "adim": [
+    "\"Yetişmeliyiz\": gereklilik kipi, 1. çoğul",
+    "Kağnı konuşturulmuş: konuşturma (kişileştirme)",
+    "\"gıcırdadı\": görülen geçmiş zaman"
+   ],
+   "cevap": "Gereklilik kipi ve konuşturma sanatı."
+  },
+  {
+   "s": "\"Bayrağımızın altında\" başlıklı bir konuşmada dinleyiciyi ikna etmek için iki teknik öneriniz.",
+   "adim": [
+    "Tanık gösterme: İstiklal Marşı'ndan dizeler",
+    "Kanıt: bayrakla ilgili kanun ve tarihî bilgiler"
+   ],
+   "cevap": "Tanık gösterme ve kanıt sunma."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Erken kalksam yetişirdim.\" cümlesindeki şart eki hangisidir?",
+   "o": [
+    "-sa",
+    "-ir",
+    "-dim",
+    "-k"
+   ],
+   "d": 0,
+   "c": "-sa."
+  },
+  {
+   "s": "Hangisi istek kipindedir?",
+   "o": [
+    "Okuyayım.",
+    "Okumalıyım.",
+    "Okusam.",
+    "Oku."
+   ],
+   "d": 0,
+   "c": "-a."
+  },
+  {
+   "s": "\"Sakın vazgeçmeyin!\" cümlesinde hangi kip vardır?",
+   "o": [
+    "Emir",
+    "İstek",
+    "Gereklilik",
+    "Şart"
+   ],
+   "d": 0,
+   "c": "Emir 2. çoğul."
+  },
+  {
+   "s": "Hangisi duygulara seslenme tekniğidir?",
+   "o": [
+    "\"Araştırmaya göre %40...\"",
+    "\"Bir anne düşünün ki oğlunu cepheye uğurluyor...\"",
+    "\"Belgelerde yazdığı gibi...\"",
+    "\"Tabloda görüldüğü üzere...\""
+   ],
+   "d": 1,
+   "c": "Duygusal."
+  },
+  {
+   "s": "\"Bilmeliyiz\" sözcüğünde gereklilik kipi vardır.",
+   "dy": true,
+   "c": "-meli."
+  },
+  {
+   "s": "Bir haberin doğruluğunu farklı güvenilir kaynaklardan kontrol etmek gerekir.",
+   "dy": true,
+   "c": "Doğrulama."
+  },
+  {
+   "s": "\"Yazsınlar\" sözcüğünün kişisi nedir?",
+   "o": [
+    "3. çoğul",
+    "2. çoğul",
+    "1. çoğul",
+    "3. tekil"
+   ],
+   "d": 0,
+   "c": "Onlar."
+  },
+  {
+   "s": "Hangisi bir medya içeriğinin güvenilirliğini azaltır?",
+   "o": [
+    "Kaynak belirtilmemesi",
+    "Resmî kurum açıklaması",
+    "Tarih ve yer bilgisi",
+    "Birden fazla kaynakla doğrulanması"
+   ],
+   "d": 0,
+   "c": "Kaynaksız."
+  },
+  {
+   "s": "\"Görmeliyim\" sözcüğündeki kip hangisidir?",
+   "d": [
+    "gereklilik",
+    "gereklilik kipi"
+   ],
+   "c": "Gereklilik kipi."
+  },
+  {
+   "s": "İstek, şart, gereklilik ve emir kiplerinin ortak adı nedir?",
+   "d": [
+    "dilek kipleri",
+    "tasarlama kipleri",
+    "dilek kipi"
+   ],
+   "c": "Dilek (tasarlama) kipleri."
+  }
+ ]
+}

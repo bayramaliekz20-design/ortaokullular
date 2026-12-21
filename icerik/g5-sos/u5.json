@@ -1,0 +1,303 @@
+{
+ "no": 5,
+ "ad": "Hayatımızdaki Ekonomi",
+ "saat": 17,
+ "ciktilar": [
+  "SB.5.5.1",
+  "SB.5.5.2",
+  "SB.5.5.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Kaynakların verimli kullanımı ve bütçe",
+   "ciktilar": [
+    "SB.5.5.1 Kaynakları verimli kullanmanın doğa ve insanlar üzerindeki etkisini yorumlayabilme",
+    "SB.5.5.2 İhtiyaç ve isteklerini karşılamak için gerekli bütçe kaynaklarını yönetebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kaynaklar ve verimlilik",
+     "h": "<p><b>Kaynaklar</b>: su, toprak, orman, maden, enerji, zaman ve para. Kaynaklar <b>sınırlı</b>, ihtiyaçlar ise <b>sınırsızdır</b>.</p><p><b>Verimli kullanım</b>: Su ve elektrik tasarrufu, israfı önlemek, geri dönüşüm, toplu taşıma kullanmak. Verimli kullanım doğayı korur, aile bütçesine katkı sağlar ve gelecek nesillere kaynak bırakır.</p>"
+    },
+    {
+     "b": "İhtiyaç, istek ve bütçe",
+     "h": "<table class='t'><tr><th>İhtiyaç</th><th>İstek</th></tr><tr><td>Yaşamak için zorunlu olanlar</td><td>Olmasa da yaşanabilecek olanlar</td></tr><tr><td>Beslenme, barınma, giyinme, sağlık, eğitim</td><td>Yeni oyun konsolu, markalı ayakkabı, oyuncak</td></tr></table><p><b>Bütçe</b>: Belirli bir süre içindeki <b>gelir</b> ve <b>giderlerin</b> planlanmasıdır.</p><ul><li>Gelir = gider → denk bütçe</li><li>Gelir > gider → fazla veren bütçe (tasarruf yapılır)</li><li>Gelir < gider → açık veren bütçe (borçlanma)</li></ul><p>Bütçe yaparken önce <b>ihtiyaçlar</b> karşılanır, sonra istekler; bir kısım para <b>birikim</b>e ayrılır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Haftalık harçlığı 200 TL olan Can, 120 TL yemek ve ulaşıma, 50 TL kitaba harcıyor. Bütçesi nasıldır ve ne kadar biriktirebilir?",
+     "adim": [
+      "Gider: 120 + 50 = 170 TL",
+      "Gelir 200 > gider 170",
+      "Fark: 200 − 170 = 30 TL"
+     ],
+     "cevap": "Fazla veren bütçe; 30 TL biriktirebilir."
+    },
+    {
+     "s": "Dişini fırçalarken musluğu kapatmanın etkileri nelerdir?",
+     "adim": [
+      "Su kaynağı korunur (doğaya etkisi)",
+      "Su faturası azalır (aile bütçesine etkisi)"
+     ],
+     "cevap": "Hem doğayı korur hem bütçeye katkı sağlar."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir ihtiyaçtır?",
+     "o": [
+      "Yeni model telefon",
+      "Beslenme",
+      "Oyun konsolu",
+      "İkinci bir bisiklet"
+     ],
+     "d": 1,
+     "c": "Zorunlu."
+    },
+    {
+     "s": "Geliri giderinden az olan bütçeye ne denir?",
+     "o": [
+      "Denk",
+      "Fazla veren",
+      "Açık veren",
+      "Dengeli"
+     ],
+     "d": 2,
+     "c": "Açık verir."
+    },
+    {
+     "s": "Hangisi kaynakların verimli kullanımına örnektir?",
+     "o": [
+      "Boş odada ışığı açık bırakmak",
+      "Kâğıdın iki yüzünü kullanmak",
+      "Yemeği israf etmek",
+      "Musluğu açık unutmak"
+     ],
+     "d": 1,
+     "c": "Tasarruf."
+    },
+    {
+     "s": "İhtiyaçlar sınırsız, kaynaklar sınırlıdır.",
+     "dy": true,
+     "c": "Temel ekonomik sorun."
+    },
+    {
+     "s": "Bütçe yaparken önce isteklerin karşılanması gerekir.",
+     "dy": false,
+     "c": "Önce ihtiyaçlar."
+    },
+    {
+     "s": "Aylık geliri 300 TL, gideri 250 TL olan bir öğrenci 4 ayda kaç TL biriktirir?",
+     "d": [
+      "200"
+     ],
+     "c": "(300−250)×4.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yaşadığımız ildeki ekonomik faaliyetler",
+   "ciktilar": [
+    "SB.5.5.3 Yaşadığı ildeki ekonomik faaliyetleri özetleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Ekonomik faaliyetler",
+     "h": "<table class='t'><tr><th>Faaliyet</th><th>Açıklama</th><th>Örnek il</th></tr><tr><td>Tarım</td><td>Bitki yetiştirme</td><td>Konya (buğday), Rize (çay), Giresun (fındık)</td></tr><tr><td>Hayvancılık</td><td>Hayvan yetiştirme, süt-et üretimi</td><td>Erzurum, Kars (büyükbaş)</td></tr><tr><td>Ormancılık</td><td>Kereste, mobilya</td><td>Bolu, Kastamonu</td></tr><tr><td>Madencilik</td><td>Maden çıkarma</td><td>Zonguldak (taş kömürü), Balıkesir (bor)</td></tr><tr><td>Sanayi</td><td>Hammaddeyi işleyip ürün üretme</td><td>Bursa (otomotiv), Kocaeli</td></tr><tr><td>Ticaret</td><td>Alım-satım</td><td>İstanbul, Gaziantep</td></tr><tr><td>Turizm</td><td>Gezi ve konaklama hizmetleri</td><td>Antalya, Muğla, Nevşehir</td></tr><tr><td>Balıkçılık</td><td>Deniz ve göl ürünleri</td><td>Trabzon, Sinop</td></tr></table>"
+    },
+    {
+     "b": "Ekonomik faaliyetleri belirleyen etkenler",
+     "h": "<p>Bir ildeki ekonomik faaliyetleri <b>doğal etkenler</b> (iklim, yer şekilleri, toprak, su kaynakları, madenler) ve <b>beşerî etkenler</b> (nüfus, ulaşım, sermaye, teknoloji, bilgi birikimi) belirler.</p><p>Örneğin Rize'de çay tarımının yapılması bol yağış ve ılıman iklimle; Antalya'da turizmin gelişmesi güneşli günler, deniz ve tarihî eserlerle ilgilidir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kapadokya'da (Nevşehir) turizmin gelişmesinin nedenleri nelerdir?",
+     "adim": [
+      "Peri bacaları gibi doğal güzellikler",
+      "Yeraltı şehirleri, kaya kiliseleri gibi tarihî eserler",
+      "Balon turu gibi etkinlikler"
+     ],
+     "cevap": "Doğal ve tarihî güzellikler."
+    },
+    {
+     "s": "Zonguldak'ta madenciliğin gelişmesini sağlayan etken doğal mı, beşerî midir?",
+     "adim": [
+      "Taş kömürü yatakları doğaldır",
+      "Maden varlığı doğal bir etkendir"
+     ],
+     "cevap": "Doğal etken (taş kömürü yatakları)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Çay tarımıyla tanınan il hangisidir?",
+     "o": [
+      "Konya",
+      "Rize",
+      "Antalya",
+      "Erzurum"
+     ],
+     "d": 1,
+     "c": "Rize."
+    },
+    {
+     "s": "Hangisi ekonomik faaliyetleri etkileyen beşerî etkendir?",
+     "o": [
+      "İklim",
+      "Toprak",
+      "Ulaşım",
+      "Yer şekilleri"
+     ],
+     "d": 2,
+     "c": "İnsan yapımı."
+    },
+    {
+     "s": "Hammaddeyi işleyerek ürün haline getirme faaliyetine ne denir?",
+     "o": [
+      "Tarım",
+      "Sanayi",
+      "Turizm",
+      "Ticaret"
+     ],
+     "d": 1,
+     "c": "Sanayi."
+    },
+    {
+     "s": "Antalya'da turizm önemli bir ekonomik faaliyettir.",
+     "dy": true,
+     "c": "Deniz, güneş, tarih."
+    },
+    {
+     "s": "Ekonomik faaliyetleri yalnızca doğal etkenler belirler.",
+     "dy": false,
+     "c": "Beşerî etkenler de etkiler."
+    },
+    {
+     "s": "Malların alım ve satımına dayanan ekonomik faaliyete ne denir?",
+     "d": [
+      "ticaret"
+     ],
+     "c": "Ticaret."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir ailenin aylık geliri 30.000 TL, giderleri 32.000 TL'dir. Bütçe türü nedir ve ne önerirsiniz?",
+   "adim": [
+    "Gelir < gider → açık veren bütçe",
+    "İsteklerden kısmak, tasarruf yapmak"
+   ],
+   "cevap": "Açık veren bütçe; istek harcamaları azaltılmalıdır."
+  },
+  {
+   "s": "Bir ilde hem fındık tarımı hem balıkçılık yapılıyorsa bu il hangi bölgede olabilir?",
+   "adim": [
+    "Fındık: Karadeniz kıyıları",
+    "Balıkçılık: deniz kıyısı",
+    "Örnek: Giresun, Ordu, Trabzon"
+   ],
+   "cevap": "Karadeniz Bölgesi (ör. Giresun)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi istek kapsamındadır?",
+   "o": [
+    "Kışlık mont",
+    "İlaç",
+    "Üçüncü bir oyuncak araba",
+    "Okul kitabı"
+   ],
+   "d": 2,
+   "c": "Zorunlu değil."
+  },
+  {
+   "s": "Bor madeni ile tanınan il hangisidir?",
+   "o": [
+    "Balıkesir",
+    "Rize",
+    "Muğla",
+    "Kars"
+   ],
+   "d": 0,
+   "c": "Balıkesir (Bigadiç)."
+  },
+  {
+   "s": "Geliri giderine eşit bütçe hangisidir?",
+   "o": [
+    "Açık veren",
+    "Denk",
+    "Fazla veren",
+    "Borçlu"
+   ],
+   "d": 1,
+   "c": "Denk bütçe."
+  },
+  {
+   "s": "Hangisi kaynak israfıdır?",
+   "o": [
+    "Toplu taşıma kullanmak",
+    "LED ampul kullanmak",
+    "Yemekleri çöpe atmak",
+    "Geri dönüşüm"
+   ],
+   "d": 2,
+   "c": "İsraf."
+  },
+  {
+   "s": "Büyükbaş hayvancılık Doğu Anadolu'daki illerde yaygındır.",
+   "dy": true,
+   "c": "Geniş çayırlar."
+  },
+  {
+   "s": "Birikim yapmak beklenmedik ihtiyaçlar için önemlidir.",
+   "dy": true,
+   "c": "Tasarruf."
+  },
+  {
+   "s": "Otomotiv sanayisiyle tanınan il hangisidir?",
+   "o": [
+    "Bursa",
+    "Nevşehir",
+    "Ardahan",
+    "Sinop"
+   ],
+   "d": 0,
+   "c": "Bursa."
+  },
+  {
+   "s": "Kaynakların verimli kullanımı gelecek nesilleri nasıl etkiler?",
+   "o": [
+    "Kaynak bırakılır",
+    "Kaynaklar tükenir",
+    "Etkilemez",
+    "Ekonomi durur"
+   ],
+   "d": 0,
+   "c": "Sürdürülebilirlik."
+  },
+  {
+   "s": "Ayda 150 TL biriktiren bir öğrenci 900 TL'lik bisiklet için kaç ay biriktirmelidir?",
+   "d": [
+    "6"
+   ],
+   "c": "900 ÷ 150.",
+   "num": true
+  },
+  {
+   "s": "Belirli bir süredeki gelir ve giderlerin planlanmasına ne ad verilir?",
+   "d": [
+    "bütçe",
+    "butce"
+   ],
+   "c": "Bütçe."
+  }
+ ]
+}

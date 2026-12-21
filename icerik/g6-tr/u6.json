@@ -1,0 +1,301 @@
+{
+ "no": 6,
+ "ad": "Lider Ruhlar",
+ "saat": 31,
+ "ciktilar": [
+  "TR.6.6.1",
+  "TR.6.6.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Biyografi ve otobiyografi",
+   "ciktilar": [
+    "TR.6.6.1 Biyografi ve otobiyografi türlerinin özelliklerini belirler; okuduğunu değerlendirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Biyografi ve otobiyografi",
+     "h": "<table class='t'><tr><th></th><th>Biyografi (yaşam öyküsü)</th><th>Otobiyografi (öz yaşam öyküsü)</th></tr><tr><td>Kimin hayatı?</td><td>Başka bir kişinin</td><td>Yazarın kendisinin</td></tr><tr><td>Anlatıcı</td><td>3. kişi (o)</td><td>1. kişi (ben)</td></tr><tr><td>Dayanak</td><td>Belgeler, mektuplar, tanıklıklar</td><td>Kendi anıları ve belgeleri</td></tr><tr><td>Örnek konu</td><td>Piri Reis'in hayatı</td><td>Bir sporcunun kendi hayatını yazması</td></tr></table>"
+    },
+    {
+     "b": "Örnek ve değerlendirme",
+     "h": "<p><i>Örnek (özgün):</i> \"Piri Reis 15. yüzyılın ikinci yarısında Gelibolu'da doğdu. Gençliğinde amcası Kemal Reis'in yanında denizciliği öğrendi. 1513'te çizdiği dünya haritasında Amerika kıyılarını da gösterdi. Kitab-ı Bahriye adlı eseri, denizcilere yol gösteren önemli bir kılavuzdur.\"</p><p><b>Değerlendirme</b>: Okuduğumuz metindeki kişinin <b>liderlik özelliklerini</b> (azim, cesaret, merak, iş birliği, sorumluluk) belirleyip örneklerle göstermek; metnin güvenilir kaynaklara dayanıp dayanmadığını sorgulamak.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek metin hangi türdedir? Gerekçesiyle yazınız.",
+     "adim": [
+      "Başka birinin (Piri Reis) hayatı anlatılıyor",
+      "3. kişili anlatım",
+      "Tarihler ve eserler belgelere dayanıyor"
+     ],
+     "cevap": "Biyografi"
+    },
+    {
+     "s": "Örnek metne göre Piri Reis'in hangi özellikleri onu öne çıkarır?",
+     "adim": [
+      "Gençken öğrenmeye açık (azim, merak)",
+      "Haritacılıkta öncü (yaratıcılık)",
+      "Bilgisini kitapla paylaşmış (paylaşımcılık)"
+     ],
+     "cevap": "Azim, merak, yaratıcılık ve bilgi paylaşımı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Yazarın kendi hayatını anlattığı tür hangisidir?",
+     "o": [
+      "Biyografi",
+      "Otobiyografi",
+      "Masal",
+      "Fabl"
+     ],
+     "d": 1,
+     "c": "Öz yaşam öyküsü."
+    },
+    {
+     "s": "Biyografide anlatıcı genellikle kimdir?",
+     "o": [
+      "1. kişi",
+      "3. kişi",
+      "Hayvanlar",
+      "Anlatıcı yoktur"
+     ],
+     "d": 1,
+     "c": "3. kişi."
+    },
+    {
+     "s": "Hangisi liderlik özelliği değildir?",
+     "o": [
+      "Azim",
+      "Sorumluluk",
+      "İş birliği",
+      "Bencillik"
+     ],
+     "d": 3,
+     "c": "Olumsuz özellik."
+    },
+    {
+     "s": "Biyografi yazarken belgelerden yararlanılır.",
+     "dy": true,
+     "c": "Güvenilirlik."
+    },
+    {
+     "s": "Otobiyografi 3. kişi ağzından yazılır.",
+     "dy": false,
+     "c": "1. kişi."
+    },
+    {
+     "s": "Başka bir kişinin hayatını anlatan metin türüne ne denir?",
+     "d": [
+      "biyografi",
+      "yaşam öyküsü"
+     ],
+     "c": "Biyografi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Noktalama ve yazım: noktalı virgül, üç nokta, ayraç, kısaltmalar",
+   "ciktilar": [
+    "TR.6.6.2 Noktalama işaretlerini ve yazım kurallarını uygular"
+   ],
+   "anlatim": [
+    {
+     "b": "Noktalama",
+     "h": "<table class='t'><tr><th>İşaret</th><th>Kullanımı</th><th>Örnek</th></tr><tr><td>Noktalı virgül (;)</td><td>Ögeleri virgülle ayrılmış cümleleri birbirinden ayırır; tür ayırır</td><td>Sporcular: Naim, Halil; bilim insanları: Aziz Sancar, Cahit Arf.</td></tr><tr><td>Üç nokta (...)</td><td>Tamamlanmamış cümle, sayılabilecek örneklerin devamı</td><td>Kitap, defter, kalem...</td></tr><tr><td>Yay ayraç ( )</td><td>Açıklama, doğum-ölüm tarihleri</td><td>Mimar Sinan (1490-1588)</td></tr><tr><td>Kısa çizgi (-)</td><td>Arasında anlamı, satır sonu bölme</td><td>Ankara-İstanbul seferi</td></tr></table>"
+    },
+    {
+     "b": "Kısaltmalar",
+     "h": "<ul><li>Kurum adları büyük harflerle: TBMM, TDK, TSE, MEB</li><li>Kısaltmalara gelen ekler <b>son harfin okunuşuna</b> göre ve kesmeyle: TBMM'ye (me), TDK'nin (ke), TSE'ye</li><li>Ölçü birimleri: km, cm, kg (nokta konmaz); km'den</li><li>Unvanlar: Dr., Prof., Av. (nokta konur)</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Takımda üç oyuncu vardı: Elif Ayşe ve Zehra antrenörleri de Murat Bey'di\" cümlesini noktalayınız.",
+     "adim": [
+      "Oyuncu adları virgülle: Elif, Ayşe ve Zehra",
+      "İki ayrı yargıyı ayırmak için noktalı virgül",
+      "Sonuna nokta"
+     ],
+     "cevap": "Takımda üç oyuncu vardı: Elif, Ayşe ve Zehra; antrenörleri de Murat Bey'di."
+    },
+    {
+     "s": "\"TDK\" kısaltmasına \"-ın\" eki nasıl getirilir?",
+     "adim": [
+      "Son harf \"K\" okunuşu \"ke\"",
+      "Ünlü uyumuna göre: ke + nin"
+     ],
+     "cevap": "TDK'nin"
+    }
+   ],
+   "test": [
+    {
+     "s": "Doğum ve ölüm tarihlerini göstermek için hangi işaret kullanılır?",
+     "o": [
+      "Ayraç",
+      "Üç nokta",
+      "Noktalı virgül",
+      "Ünlem"
+     ],
+     "d": 0,
+     "c": "Yay ayraç."
+    },
+    {
+     "s": "Hangisinin yazımı doğrudur?",
+     "o": [
+      "TBMM'ne",
+      "TBMM'ye",
+      "TBMMye",
+      "Tbmm'ye"
+     ],
+     "d": 1,
+     "c": "Son harf \"me\"."
+    },
+    {
+     "s": "Sayılabilecek örneklerin devamı olduğunu göstermek için hangisi kullanılır?",
+     "o": [
+      "Nokta",
+      "Üç nokta",
+      "Kesme",
+      "Virgül"
+     ],
+     "d": 1,
+     "c": "Üç nokta."
+    },
+    {
+     "s": "Ölçü birimlerinin kısaltmalarına nokta konmaz.",
+     "dy": true,
+     "c": "km, kg."
+    },
+    {
+     "s": "\"Ankara-İstanbul\" ifadesindeki işaret noktalı virgüldür.",
+     "dy": false,
+     "c": "Kısa çizgidir."
+    },
+    {
+     "s": "Ögeleri arasında virgül bulunan sıralı cümleleri ayırmak için hangi işaret kullanılır?",
+     "d": [
+      "noktalı virgül",
+      "noktali virgul"
+     ],
+     "c": "Noktalı virgül."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir sporcunun kendi ağzından anlattığı \"Ben ilk madalyamı 12 yaşında kazandım...\" diye başlayan metnin türünü ve liderlik mesajını belirleyiniz.",
+   "adim": [
+    "1. kişi, kendi hayatı → otobiyografi",
+    "Mesaj: erken yaşta başlayan azim ve çalışkanlık"
+   ],
+   "cevap": "Otobiyografi; azim ve çalışkanlık mesajı."
+  },
+  {
+   "s": "\"Jale İnan (1914-2001) Türkiye'nin ilk kadın arkeoloğudur.\" cümlesindeki ayracın işlevi nedir?",
+   "adim": [
+    "Ayraç içinde doğum ve ölüm yılları var",
+    "Açıklayıcı bilgi verir"
+   ],
+   "cevap": "Doğum-ölüm tarihlerini göstermek."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi biyografi değildir?",
+   "o": [
+    "Atatürk'ün hayatını anlatan kitap",
+    "Bir yazarın kendi çocukluğunu anlattığı kitap",
+    "Piri Reis'in hayatı",
+    "Mimar Sinan'ın yaşam öyküsü"
+   ],
+   "d": 1,
+   "c": "Otobiyografidir."
+  },
+  {
+   "s": "\"Dr. Ayşe Hanım\" ifadesinde \"Dr.\" nedir?",
+   "o": [
+    "Unvan kısaltması",
+    "Kurum kısaltması",
+    "Ölçü birimi",
+    "Ünlem"
+   ],
+   "d": 0,
+   "c": "Doktor."
+  },
+  {
+   "s": "\"TSE\" kısaltmasına \"-den\" eki hangi şekilde gelir?",
+   "o": [
+    "TSE'den",
+    "TSE'dan",
+    "TSEden",
+    "TSE'tan"
+   ],
+   "d": 0,
+   "c": "Son harf \"e\"."
+  },
+  {
+   "s": "Hangisi bir lideri tanıtan metinde yer almalıdır?",
+   "o": [
+    "Kanıta dayalı bilgiler",
+    "Uydurma olaylar",
+    "Yalnızca kişisel beğeniler",
+    "İlgisiz bilgiler"
+   ],
+   "d": 0,
+   "c": "Güvenilirlik."
+  },
+  {
+   "s": "Üç nokta tamamlanmamış cümlelerin sonunda kullanılabilir.",
+   "dy": true,
+   "c": "Yarım bırakma."
+  },
+  {
+   "s": "Otobiyografide yazar başkasının hayatını anlatır.",
+   "dy": false,
+   "c": "Kendi hayatını."
+  },
+  {
+   "s": "\"5 km'lik koşu\" ifadesinde kesmenin kullanılma nedeni nedir?",
+   "o": [
+    "Kısaltmaya gelen eki ayırmak",
+    "Özel isim",
+    "Tarih",
+    "Unvan"
+   ],
+   "d": 0,
+   "c": "Kısaltma."
+  },
+  {
+   "s": "Hangi cümlede noktalı virgül doğru kullanılmıştır?",
+   "o": [
+    "Elma, armut; ayva aldı.",
+    "Takımda Ali, Can; hakemlerde Ece, Efe vardı.",
+    "Ali; geldi.",
+    "Bugün; yarın."
+   ],
+   "d": 1,
+   "c": "Grupları ayırır."
+  },
+  {
+   "s": "Yazarın kendi hayatını anlattığı türe ne denir?",
+   "d": [
+    "otobiyografi",
+    "öz yaşam öyküsü"
+   ],
+   "c": "Otobiyografi."
+  },
+  {
+   "s": "\"Türk Dil Kurumu\"nun kısaltmasını yazınız.",
+   "d": [
+    "TDK"
+   ],
+   "c": "TDK."
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "no": 2,
+ "ad": "Evimiz Dünya",
+ "saat": 8,
+ "ciktilar": [
+  "SB.7.2.1",
+  "SB.7.2.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Küreselleşme ve Türkiye'nin rolü",
+   "ciktilar": [
+    "SB.7.2.1 Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme",
+    "SB.7.2.2 Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Küreselleşme",
+     "h": "<p><b>Küreselleşme</b>; ulaşım ve iletişim teknolojilerinin gelişmesiyle ülkeler arasında mal, para, bilgi, insan ve kültür alışverişinin artması, dünyanın birbirine bağlı hâle gelmesidir.</p><table class='t'><tr><th>Olumlu etkiler</th><th>Olumsuz etkiler</th></tr><tr><td>Bilgi ve teknolojiye hızlı erişim</td><td>Yerel kültürlerin ve dillerin zayıflaması</td></tr><tr><td>Ticaretin ve turizmin gelişmesi</td><td>Salgın hastalıkların hızla yayılması</td></tr><tr><td>Bilimsel iş birliği</td><td>Çevre sorunlarının artması</td></tr><tr><td>Ürün çeşitliliği</td><td>Ülkeler arası gelir farkının artması</td></tr></table>"
+    },
+    {
+     "b": "Küresel sorunlar ve Türkiye",
+     "h": "<p>Küresel sorunlar: iklim değişikliği, savaşlar, göç ve mülteciler, açlık ve kuraklık, salgın hastalıklar, terör.</p><p>Türkiye'nin rolü:</p><ul><li>Dünyada en çok mülteci barındıran ülkelerden biridir.</li><li><b>İnsani yardım</b>: AFAD, Kızılay, TİKA ile afet ve savaş bölgelerine yardım.</li><li><b>Arabuluculuk</b>: 2022 Karadeniz Tahıl Koridoru anlaşmasında arabuluculuk yaptı.</li><li>BM, NATO, G20, İslam İşbirliği Teşkilatı, Türk Devletleri Teşkilatı gibi kuruluşlara üyedir.</li><li>Sıfır Atık hareketi ile çevre sorunlarına katkı.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir salgın hastalığın kısa sürede tüm dünyaya yayılmasını küreselleşmeyle ilişkilendiriniz.",
+     "adim": [
+      "Uluslararası seyahat çok arttı",
+      "İnsanlar kısa sürede kıtalar arası yolculuk yapıyor",
+      "Hastalıklar da hızla taşınıyor"
+     ],
+     "cevap": "Ulaşımın gelişmesi ve yoğun seyahat salgınların hızla yayılmasına neden olur."
+    },
+    {
+     "s": "Türkiye'nin Tahıl Koridoru anlaşmasındaki rolü küresel bir soruna nasıl katkı sağladı?",
+     "adim": [
+      "Savaş nedeniyle tahıl sevkiyatı durmuştu",
+      "Türkiye arabulucu oldu, gemiler İstanbul Boğazı'ndan geçti",
+      "Dünyada gıda krizinin önlenmesine katkı"
+     ],
+     "cevap": "Küresel gıda krizinin azaltılmasına katkı sağladı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Ülkeler arasında mal, bilgi ve kültür alışverişinin artmasına ne denir?",
+     "o": [
+      "Küreselleşme",
+      "Yerelleşme",
+      "Kentleşme",
+      "Sanayileşme"
+     ],
+     "d": 0,
+     "c": "Küreselleşme."
+    },
+    {
+     "s": "Hangisi küreselleşmenin olumsuz etkisidir?",
+     "o": [
+      "Bilgiye hızlı erişim",
+      "Yerel kültürlerin zayıflaması",
+      "Bilimsel iş birliği",
+      "Turizmin gelişmesi"
+     ],
+     "d": 1,
+     "c": "Olumsuz."
+    },
+    {
+     "s": "Türkiye'nin üye olduğu uluslararası kuruluş hangisidir?",
+     "o": [
+      "Birleşmiş Milletler",
+      "Avrupa Birliği",
+      "OPEC",
+      "ASEAN"
+     ],
+     "d": 0,
+     "c": "BM."
+    },
+    {
+     "s": "Türkiye dünyada en çok mülteci barındıran ülkeler arasındadır.",
+     "dy": true,
+     "c": "Milyonlarca mülteci."
+    },
+    {
+     "s": "İklim değişikliği yalnızca bir ülkeyi ilgilendiren yerel bir sorundur.",
+     "dy": false,
+     "c": "Küreseldir."
+    },
+    {
+     "s": "2022'de Türkiye'nin arabuluculuk yaptığı tahıl sevkiyatı anlaşması hangi denizle ilgilidir?",
+     "d": [
+      "karadeniz"
+     ],
+     "c": "Karadeniz."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Küreselleşmenin yerel kültüre olumsuz etkisini azaltmak için ne yapılabilir?",
+   "adim": [
+    "Yerel yemek, müzik, el sanatlarını yaşatmak",
+    "Türkçeyi özenli kullanmak",
+    "Kültürel mirası dijital ortamda tanıtmak"
+   ],
+   "cevap": "Yerel kültürü yaşatmak ve tanıtmak."
+  },
+  {
+   "s": "Türkiye'nin coğrafi konumu küresel sorunlarda ona hangi rolü kazandırır?",
+   "adim": [
+    "Asya, Avrupa ve Afrika'ya yakın",
+    "Boğazlar stratejik geçiş noktası",
+    "Bölgesel sorunlarda arabulucu ve yardım merkezi olabilir"
+   ],
+   "cevap": "Köprü konumu arabuluculuk ve insani yardımda etkin rol sağlar."
+  }
+ ],
+ "test": [
+  {
+   "s": "Küreselleşmeyi hızlandıran en önemli etken hangisidir?",
+   "o": [
+    "Ulaşım ve iletişim teknolojileri",
+    "Dağların yükselmesi",
+    "Mevsimler",
+    "Depremler"
+   ],
+   "d": 0,
+   "c": "Teknoloji."
+  },
+  {
+   "s": "Hangisi küresel bir sorundur?",
+   "o": [
+    "Bir mahalledeki çukur",
+    "İklim değişikliği",
+    "Okul bahçesinin küçük olması",
+    "Bir sokağın aydınlatması"
+   ],
+   "d": 1,
+   "c": "Küresel."
+  },
+  {
+   "s": "Türkiye'nin yurt dışında kalkınma ve yardım projeleri yürüten kurumu hangisidir?",
+   "o": [
+    "TİKA",
+    "TÜİK",
+    "TRT",
+    "TCDD"
+   ],
+   "d": 0,
+   "c": "TİKA."
+  },
+  {
+   "s": "Hangisi küreselleşmenin olumlu etkisidir?",
+   "o": [
+    "Ürün çeşitliliğinin artması",
+    "Yerel dillerin kaybolması",
+    "Salgınların yayılması",
+    "Çevre kirliliği"
+   ],
+   "d": 0,
+   "c": "Olumlu."
+  },
+  {
+   "s": "Türkiye G20 üyesidir.",
+   "dy": true,
+   "c": "Dünyanın büyük ekonomileri."
+  },
+  {
+   "s": "Küreselleşme salgın hastalıkların yayılmasını yavaşlatır.",
+   "dy": false,
+   "c": "Hızlandırır."
+  },
+  {
+   "s": "Türkiye'nin başlattığı çevre hareketi hangisidir?",
+   "o": [
+    "Sıfır Atık",
+    "Yeşil Barış",
+    "Kızılay",
+    "TEMA"
+   ],
+   "d": 0,
+   "c": "Sıfır Atık."
+  },
+  {
+   "s": "Savaş nedeniyle yurdunu terk edip başka ülkeye sığınan kişiye ne denir?",
+   "o": [
+    "Turist",
+    "Mülteci",
+    "Diplomat",
+    "Göçebe"
+   ],
+   "d": 1,
+   "c": "Mülteci."
+  },
+  {
+   "s": "İki taraf arasında anlaşma sağlamak için aracılık yapmaya ne ad verilir?",
+   "d": [
+    "arabuluculuk",
+    "arabuluculuk yapmak"
+   ],
+   "c": "Arabuluculuk."
+  },
+  {
+   "s": "Türkiye'nin kurucu üyesi olduğu, dünya barışını korumayı amaçlayan kuruluşun kısaltması nedir?",
+   "d": [
+    "BM",
+    "birleşmiş milletler"
+   ],
+   "c": "BM."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "no": 5,
+ "ad": "Bilim ve Teknoloji",
+ "saat": 34,
+ "ciktilar": [
+  "TR.6.5.1",
+  "TR.6.5.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Cümlede anlam: öneri, eleştiri, varsayım, tahmin",
+   "ciktilar": [
+    "TR.6.5.1 Cümlelerdeki anlam özelliklerini belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Anlamına göre cümleler",
+     "h": "<table class='t'><tr><th>Anlam</th><th>Özellik</th><th>Örnek (özgün)</th></tr><tr><td>Öneri</td><td>Bir sorunun çözümü için yol gösterir</td><td>Ekran süreni azaltmak için telefonunu başka odada bırakabilirsin.</td></tr><tr><td>Eleştiri</td><td>Olumlu veya olumsuz değerlendirme yapar</td><td>Uygulamanın tasarımı güzel ama çok fazla reklam var.</td></tr><tr><td>Varsayım</td><td>Bir şeyi gerçekmiş gibi düşünür; \"diyelim ki, farz edelim\"</td><td>Diyelim ki internet bir gün tamamen kesildi...</td></tr><tr><td>Tahmin</td><td>Geleceğe yönelik kestirim yapar</td><td>Yakında sürücüsüz otomobiller yaygınlaşacak.</td></tr><tr><td>Koşul</td><td>Bir yargının gerçekleşmesi başka bir şarta bağlıdır</td><td>Şarjın biterse harita çalışmaz.</td></tr><tr><td>Karşılaştırma</td><td>İki varlığı bir yönüyle kıyaslar</td><td>Yeni telefon eskisinden daha hızlı.</td></tr></table>"
+    },
+    {
+     "b": "Açık ve örtük ifade, öznel ve nesnel yargı",
+     "h": "<p>Bilimsel metinlerde <b>nesnel</b> yargılar kullanılır: \"Su 100 °C'de kaynar.\" Bilim kurgu ve deneme türlerinde <b>öznel</b> yargılar da yer alır.</p><p><b>Örtük anlam</b>: \"Yapay zekâ <b>artık</b> resim de çizebiliyor.\" → Daha önce çizemiyordu.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Telefonu yatmadan bir saat önce kapatırsan daha iyi uyursun.\" cümlesinde hangi anlam ilişkileri vardır?",
+     "adim": [
+      "\"kapatırsan\": koşul",
+      "Bir sorun için çözüm yolu gösteriyor: öneri"
+     ],
+     "cevap": "Koşul ve öneri"
+    },
+    {
+     "s": "\"Farz edelim ki robotlar bütün ev işlerini yapıyor; insanlar o boş zamanı nasıl değerlendirir?\" cümlesindeki anlam nedir?",
+     "adim": [
+      "\"Farz edelim ki\" gerçek olmayan bir durumu gerçekmiş gibi kabul eder"
+     ],
+     "cevap": "Varsayım"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümle öneri bildirir?",
+     "o": [
+      "Bilgisayar çok pahalı.",
+      "Bilgisayarın havalandırmasını sık sık temizlemelisin.",
+      "Bilgisayar bozuldu.",
+      "Bilgisayarım yeni."
+     ],
+     "d": 1,
+     "c": "Yol gösterir."
+    },
+    {
+     "s": "Hangi cümle tahmin bildirir?",
+     "o": [
+      "Robotlar yakında evlerimize girecek.",
+      "Robot fabrikada çalışıyor.",
+      "Robot pahalı.",
+      "Robotu tamir ettim."
+     ],
+     "d": 0,
+     "c": "Geleceğe kestirim."
+    },
+    {
+     "s": "\"Kitabın konusu ilginç ama dili ağır.\" cümlesi neyi bildirir?",
+     "o": [
+      "Eleştiri",
+      "Varsayım",
+      "Koşul",
+      "Tahmin"
+     ],
+     "d": 0,
+     "c": "Değerlendirme."
+    },
+    {
+     "s": "\"Diyelim ki Mars'ta yaşıyoruz.\" cümlesi varsayım bildirir.",
+     "dy": true,
+     "c": "Diyelim ki."
+    },
+    {
+     "s": "Bilimsel yargılar genellikle özneldir.",
+     "dy": false,
+     "c": "Nesneldir."
+    },
+    {
+     "s": "Bir yargının gerçekleşmesinin başka bir şarta bağlı olduğu cümlelere ne denir?",
+     "d": [
+      "koşul",
+      "koşul cümlesi",
+      "şart",
+      "kosul"
+     ],
+     "c": "Koşul cümlesi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Edat, bağlaç ve ünlem",
+   "ciktilar": [
+    "TR.6.5.2 Edat, bağlaç ve ünlemleri cümledeki işlevlerine göre ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Edat (ilgeç)",
+     "h": "<p>Tek başına anlamı olmayan, kendinden önceki sözcükle birlikte anlam kazanan sözcüklerdir: <b>gibi, kadar, için, ile, göre, sanki, karşı, doğru, başka, beri, dolayı, rağmen</b>.</p><ul><li>Robot insan <b>gibi</b> konuşuyor.</li><li>Senin <b>için</b> bir uygulama yaptım.</li><li>Sabahtan <b>beri</b> kod yazıyor.</li></ul>"
+    },
+    {
+     "b": "Bağlaç ve ünlem",
+     "h": "<p><b>Bağlaç</b>: Eş görevli sözcükleri veya cümleleri bağlar: <b>ve, ile, ama, fakat, çünkü, ya da, veya, hem…hem, ne…ne, ki, de</b>.</p><p class='not'>\"ile\" yerine \"ve\" getirilebiliyorsa bağlaçtır (Ali ile Ayşe → Ali ve Ayşe); getirilemiyorsa edattır (Trenle geldi → \"ve\" olmaz).</p><p><b>Ünlem</b>: Sevinç, korku, şaşkınlık gibi duyguları ya da seslenmeyi anlatır: <b>ah, of, eyvah, yaşasın, hey, aferin, imdat</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Tablet ile telefonu şarja taktım, çünkü ikisinin de şarjı bitmişti.\" cümlesindeki bağlaçları bulunuz.",
+     "adim": [
+      "\"ile\": tablet ve telefon → \"ve\" konabiliyor → bağlaç",
+      "\"çünkü\": iki cümleyi bağlayan bağlaç",
+      "\"de\": bağlaç"
+     ],
+     "cevap": "ile, çünkü, de"
+    },
+    {
+     "s": "\"Mektubu kalemle yazdı.\" cümlesinde \"ile\" (-le) bağlaç mıdır?",
+     "adim": [
+      "\"kalem ve yazdı\" denemez",
+      "Araç bildiriyor",
+      "Edattır"
+     ],
+     "cevap": "Hayır, edattır (araç bildirir)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi edattır?",
+     "o": [
+      "ve",
+      "gibi",
+      "ama",
+      "eyvah"
+     ],
+     "d": 1,
+     "c": "Edat."
+    },
+    {
+     "s": "Hangi cümlede \"ile\" bağlaçtır?",
+     "o": [
+      "Uçakla gitti.",
+      "Kalemle yazdı.",
+      "Annemle babam geldi.",
+      "Sevgiyle baktı."
+     ],
+     "d": 2,
+     "c": "Annem ve babam."
+    },
+    {
+     "s": "\"Eyvah, dosyayı kaydetmeyi unuttum!\" cümlesindeki ünlem hangisidir?",
+     "o": [
+      "dosyayı",
+      "eyvah",
+      "unuttum",
+      "kaydetmeyi"
+     ],
+     "d": 1,
+     "c": "Eyvah."
+    },
+    {
+     "s": "Edatlar tek başına anlamı olmayan sözcüklerdir.",
+     "dy": true,
+     "c": "Görevli sözcük."
+    },
+    {
+     "s": "\"Çünkü\" bir edattır.",
+     "dy": false,
+     "c": "Bağlaçtır."
+    },
+    {
+     "s": "\"Yaşasın, aferin, of\" gibi duyguları anlatan sözcüklere ne ad verilir?",
+     "d": [
+      "ünlem",
+      "unlem"
+     ],
+     "c": "Ünlem."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Yapay zekâ ile ilgili şu cümleyi inceleyiniz: \"Yapay zekâ insanlar gibi düşünemez ama çok hızlı hesap yapar; ödevlerimizi ona yaptırırsak öğrenemeyiz.\" Edat, bağlaç ve koşul anlamını belirleyiniz.",
+   "adim": [
+    "\"gibi\": edat",
+    "\"ama\": bağlaç",
+    "\"yaptırırsak\": koşul"
+   ],
+   "cevap": "gibi (edat), ama (bağlaç), koşul anlamı var."
+  },
+  {
+   "s": "\"Teknoloji doğayı taklit ediyor\" konusunda nesnel bir cümle yazınız.",
+   "adim": [
+    "Kanıtlanabilir bir bilgi olmalı",
+    "Örnek: Hızlı trenlerin burnu, yalıçapkını kuşunun gagasından esinlenerek tasarlanmıştır."
+   ],
+   "cevap": "\"Bazı hızlı trenlerin burun tasarımı yalıçapkını kuşunun gagasından esinlenmiştir.\""
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Hem hızlı hem ucuz bir bilgisayar arıyorum.\" cümlesindeki bağlaç hangisidir?",
+   "o": [
+    "hem…hem",
+    "bir",
+    "arıyorum",
+    "hızlı"
+   ],
+   "d": 0,
+   "c": "Hem…hem."
+  },
+  {
+   "s": "Hangi cümle varsayım bildirir?",
+   "o": [
+    "Farz edelim ki elektrik hiç bulunmadı.",
+    "Elektrik pahalandı.",
+    "Elektrik kesildi.",
+    "Elektriği tasarruflu kullan."
+   ],
+   "d": 0,
+   "c": "Farz edelim."
+  },
+  {
+   "s": "\"Sınavdan dolayı erken kalktı.\" cümlesindeki edat hangisidir?",
+   "o": [
+    "dolayı",
+    "sınav",
+    "erken",
+    "kalktı"
+   ],
+   "d": 0,
+   "c": "dolayı."
+  },
+  {
+   "s": "Hangisi bağlaç değildir?",
+   "o": [
+    "fakat",
+    "veya",
+    "kadar",
+    "ya da"
+   ],
+   "d": 2,
+   "c": "Edat."
+  },
+  {
+   "s": "\"İmdat!\" bir ünlemdir.",
+   "dy": true,
+   "c": "Seslenme/korku."
+  },
+  {
+   "s": "Eleştiri cümleleri yalnızca olumsuz değerlendirme yapar.",
+   "dy": false,
+   "c": "Olumlu da olabilir."
+  },
+  {
+   "s": "\"Yeni uygulama eskisinden daha kullanışlı.\" cümlesi neyi bildirir?",
+   "o": [
+    "Karşılaştırma",
+    "Varsayım",
+    "Ünlem",
+    "Koşul"
+   ],
+   "d": 0,
+   "c": "Kıyaslama."
+  },
+  {
+   "s": "\"Bilgisayar başında saatlerce oturursan sırtın ağrır.\" cümlesinde hangi anlam vardır?",
+   "o": [
+    "Koşul",
+    "Tahmin",
+    "Varsayım",
+    "Ünlem"
+   ],
+   "d": 0,
+   "c": "-rsan."
+  },
+  {
+   "s": "Eş görevli sözcükleri veya cümleleri birbirine bağlayan sözcüklere ne denir?",
+   "d": [
+    "bağlaç",
+    "baglac"
+   ],
+   "c": "Bağlaç."
+  },
+  {
+   "s": "Kendinden önceki sözcükle birlikte anlam kazanan \"gibi, için, kadar\" gibi sözcüklere ne denir?",
+   "d": [
+    "edat",
+    "ilgeç",
+    "ilgec"
+   ],
+   "c": "Edat."
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "no": 6,
+ "ad": "Sağlıklı Yaşıyorum",
+ "saat": 30,
+ "ciktilar": [
+  "TR.5.6.1",
+  "TR.5.6.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Bilgilendirici metin ve görsel okuma",
+   "ciktilar": [
+    "TR.5.6.1 Bilgilendirici metinlerde önemli bilgileri belirler; tablo ve grafiklerden bilgi çıkarır"
+   ],
+   "anlatim": [
+    {
+     "b": "Bilgilendirici metin",
+     "h": "<p><b>Bilgilendirici metinler</b> bir konuda okuru bilgilendirmek amacıyla yazılır; açık, anlaşılır ve <b>nesnel</b> bir dil kullanılır. Ansiklopedi maddeleri, haber metinleri, makaleler, kullanım kılavuzları bu türdendir.</p><p><b>Önemli bilgiyi bulmak için</b>: başlık ve alt başlıklara bakmak, kalın yazılan sözcüklere dikkat etmek, her paragrafın ilk ve son cümlelerini okumak, sayısal verilere dikkat etmek.</p><p><i>Örnek metin (özgün):</i> \"Uzmanlar 10-14 yaş arasındaki çocukların günde en az <b>60 dakika</b> hareket etmesini önerir. Düzenli hareket kalbi güçlendirir, kemikleri sağlamlaştırır ve uykuyu düzenler. Uzun süre ekran başında kalmak ise hareketsizliğe yol açar.\"</p>"
+    },
+    {
+     "b": "Tablo ve grafik okuma",
+     "h": "<p>Bir sınıfın haftalık spor süreleri (dakika):</p><table class='t'><tr><th>Gün</th><th>Pzt</th><th>Salı</th><th>Çar</th><th>Per</th><th>Cuma</th></tr><tr><td>Süre</td><td>40</td><td>60</td><td>30</td><td>60</td><td>90</td></tr></table><p>Tablo okurken başlığa, satır ve sütun adlarına, birimlere bakılır. En çok/en az değerler, toplam ve karşılaştırmalar yapılabilir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek metindeki en önemli bilgi nedir?",
+     "adim": [
+      "Sayısal veri kalın yazılmış: 60 dakika",
+      "Metnin amacı hareketin önemini anlatmak"
+     ],
+     "cevap": "10-14 yaş arası çocuklar günde en az 60 dakika hareket etmelidir."
+    },
+    {
+     "s": "Tabloya göre sınıfın haftalık toplam spor süresi kaç dakikadır ve kaç gün öneriye ulaşılmıştır?",
+     "adim": [
+      "Toplam: 40 + 60 + 30 + 60 + 90 = 280",
+      "En az 60 dk olan günler: Salı, Perşembe, Cuma"
+     ],
+     "cevap": "280 dakika; 3 gün"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bilgilendirici metinlerin amacı nedir?",
+     "o": [
+      "Okuru eğlendirmek",
+      "Okuru bilgilendirmek",
+      "Hayal kurdurmak",
+      "Şiir okutmak"
+     ],
+     "d": 1,
+     "c": "Bilgi vermek."
+    },
+    {
+     "s": "Tabloya göre en çok spor hangi gün yapılmıştır?",
+     "o": [
+      "Pazartesi",
+      "Salı",
+      "Perşembe",
+      "Cuma"
+     ],
+     "d": 3,
+     "c": "90 dk."
+    },
+    {
+     "s": "Hangisi bilgilendirici metin türüdür?",
+     "o": [
+      "Masal",
+      "Ansiklopedi maddesi",
+      "Fıkra",
+      "Şiir"
+     ],
+     "d": 1,
+     "c": "Bilgi verir."
+    },
+    {
+     "s": "Bilgilendirici metinlerde genellikle nesnel bir dil kullanılır.",
+     "dy": true,
+     "c": "Kanıta dayalı."
+    },
+    {
+     "s": "Tablo okurken birimlere dikkat etmek gerekmez.",
+     "dy": false,
+     "c": "Birimler önemlidir."
+    },
+    {
+     "s": "Tabloya göre en çok ve en az spor yapılan günler arasındaki fark kaç dakikadır?",
+     "d": [
+      "60"
+     ],
+     "c": "90 − 30.",
+     "num": true
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Bağlantı ifadeleri ve tartışma",
+   "ciktilar": [
+    "TR.5.6.2 Konuşma ve yazmada bağlantı ifadelerini uygun kullanır; tartışmaya katılır"
+   ],
+   "anlatim": [
+    {
+     "b": "Bağlantı ifadeleri",
+     "h": "<table class='t'><tr><th>İşlev</th><th>İfadeler</th><th>Örnek</th></tr><tr><td>Ekleme</td><td>ve, ayrıca, bunun yanında, hem…hem</td><td>Spor kalbi güçlendirir; <b>ayrıca</b> uykuyu düzenler.</td></tr><tr><td>Karşıtlık</td><td>ama, fakat, ancak, oysa</td><td>Sebze sağlıklıdır <b>ama</b> kardeşim sevmez.</td></tr><tr><td>Neden-sonuç</td><td>çünkü, bu yüzden, bu nedenle</td><td>Su içmedi, <b>bu yüzden</b> başı ağrıdı.</td></tr><tr><td>Sıralama</td><td>önce, sonra, ilk olarak, son olarak</td><td><b>Önce</b> ısındık, <b>sonra</b> koştuk.</td></tr><tr><td>Örnekleme</td><td>örneğin, mesela</td><td>Meyveler, <b>örneğin</b> elma, lif içerir.</td></tr></table>"
+    },
+    {
+     "b": "Tartışma ve hazırlıklı konuşma",
+     "h": "<p><b>Tartışma</b>: Bir konuda farklı görüşlerin kanıtlarla savunulduğu konuşmadır. Kurallar: söz alarak konuşmak, karşı görüşe saygı, kanıt sunmak, kişileri değil fikirleri eleştirmek.</p><p><b>Hazırlıklı konuşma</b>: Konu belirlenir, bilgi toplanır, giriş-gelişme-sonuç planı yapılır, görsel ve örneklerle desteklenir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Fast food lezzetlidir. Sık tüketilmemelidir.\" cümlelerini uygun bir bağlantı ifadesiyle birleştiriniz.",
+     "adim": [
+      "İki yargı arasında karşıtlık var",
+      "Karşıtlık bağlacı: ama/fakat"
+     ],
+     "cevap": "Fast food lezzetlidir ama sık tüketilmemelidir."
+    },
+    {
+     "s": "\"Okul kantininde şekerli yiyecekler satılmamalı mı?\" tartışmasında görüşünüzü bir kanıtla savununuz.",
+     "adim": [
+      "Görüş: Şekerli yiyecekler azaltılmalı",
+      "Kanıt: Fazla şeker obezite ve diş çürüğüne yol açar (uzman önerileri)",
+      "Öneri: Meyve ve süt ürünleri satılabilir"
+     ],
+     "cevap": "Görüş bir kanıtla desteklenmelidir; ör. fazla şekerin sağlığa zararı."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi ifade karşıtlık bildirir?",
+     "o": [
+      "ayrıca",
+      "fakat",
+      "çünkü",
+      "önce"
+     ],
+     "d": 1,
+     "c": "Karşıtlık."
+    },
+    {
+     "s": "\"Kahvaltı yapmadım, ___ derste dikkatim dağıldı.\" boşluğa hangisi gelir?",
+     "o": [
+      "bu yüzden",
+      "ama",
+      "örneğin",
+      "ilk olarak"
+     ],
+     "d": 0,
+     "c": "Neden-sonuç."
+    },
+    {
+     "s": "Tartışmada hangisi yanlıştır?",
+     "o": [
+      "Kanıt sunmak",
+      "Söz alarak konuşmak",
+      "Karşı görüştekilerle alay etmek",
+      "Dinlemek"
+     ],
+     "d": 2,
+     "c": "Saygısızlık."
+    },
+    {
+     "s": "\"Örneğin\" ifadesi örnekleme işlevi görür.",
+     "dy": true,
+     "c": "Örnek verir."
+    },
+    {
+     "s": "Hazırlıklı konuşmada plan yapmaya gerek yoktur.",
+     "dy": false,
+     "c": "Plan yapılır."
+    },
+    {
+     "s": "\"Önce, sonra, son olarak\" ifadeleri hangi işlevi görür?",
+     "d": [
+      "sıralama",
+      "siralama"
+     ],
+     "c": "Sıralama."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Obezite ile ilgili kısa bir bilgilendirici paragraf yazarken hangi özelliklere dikkat edersiniz?",
+   "adim": [
+    "Nesnel ve açık dil",
+    "Güvenilir kaynaklardan bilgi ve sayısal veri",
+    "Bağlantı ifadeleri (ayrıca, bu nedenle)",
+    "Başlık"
+   ],
+   "cevap": "Nesnel dil, güvenilir veri, bağlantı ifadeleri ve uygun başlık."
+  },
+  {
+   "s": "\"Doğa yürüyüşü hem bedeni hem zihni dinlendirir.\" cümlesindeki bağlantı ifadesi hangi işlevdedir?",
+   "adim": [
+    "\"hem…hem\" iki yargıyı ekler"
+   ],
+   "cevap": "Ekleme"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangi metin türü bilgilendirici değildir?",
+   "o": [
+    "Haber",
+    "Kullanım kılavuzu",
+    "Masal",
+    "Ansiklopedi"
+   ],
+   "d": 2,
+   "c": "Masal kurmacadır."
+  },
+  {
+   "s": "\"Su içmek önemlidir ___ vücudun %60'ı sudur.\" boşluğa hangisi gelir?",
+   "o": [
+    "çünkü",
+    "ama",
+    "sonra",
+    "örneğin"
+   ],
+   "d": 0,
+   "c": "Neden."
+  },
+  {
+   "s": "Bir metindeki önemli bilgiyi bulmak için hangisi yapılmaz?",
+   "o": [
+    "Başlıklara bakmak",
+    "Kalın sözcüklere dikkat etmek",
+    "Sadece resimlere bakıp metni okumamak",
+    "Paragrafların ilk cümlesini okumak"
+   ],
+   "d": 2,
+   "c": "Metin okunmalı."
+  },
+  {
+   "s": "Hangisi ekleme bildiren bağlantı ifadesidir?",
+   "o": [
+    "ama",
+    "bunun yanında",
+    "bu yüzden",
+    "oysa"
+   ],
+   "d": 1,
+   "c": "Ekleme."
+  },
+  {
+   "s": "Tartışmada kişileri değil fikirleri eleştirmek gerekir.",
+   "dy": true,
+   "c": "Kural."
+  },
+  {
+   "s": "Grafikler sayısal bilgileri görsel olarak sunar.",
+   "dy": true,
+   "c": "Görsel okuma."
+  },
+  {
+   "s": "Hazırlıklı konuşmanın ilk adımı hangisidir?",
+   "o": [
+    "Konuyu belirlemek",
+    "Sunumu bitirmek",
+    "Soru almak",
+    "Alkış beklemek"
+   ],
+   "d": 0,
+   "c": "Konu."
+  },
+  {
+   "s": "\"Önce ısınma hareketleri yap, ___ koşuya başla.\" boşluğa hangisi gelir?",
+   "o": [
+    "sonra",
+    "ama",
+    "çünkü",
+    "oysa"
+   ],
+   "d": 0,
+   "c": "Sıralama."
+  },
+  {
+   "s": "Bir konuda farklı görüşlerin kanıtlarla savunulduğu konuşma türüne ne denir?",
+   "d": [
+    "tartışma",
+    "tartisma"
+   ],
+   "c": "Tartışma."
+  },
+  {
+   "s": "Okuru bir konuda bilgilendirmek amacıyla yazılan metinlere ne ad verilir?",
+   "d": [
+    "bilgilendirici metin",
+    "bilgilendirici"
+   ],
+   "c": "Bilgilendirici metin."
+  }
+ ]
+}

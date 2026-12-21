@@ -1,0 +1,304 @@
+{
+ "no": 4,
+ "ad": "Türk Sanatı",
+ "saat": 25,
+ "ciktilar": [
+  "T.O.7.6",
+  "TR.7.4.1"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Yapı bakımından fiiller",
+   "ciktilar": [
+    "TR.7.4.1 Fiilleri yapılarına göre ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Basit ve türemiş fiil",
+     "h": "<table class='t'><tr><th>Tür</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Basit fiil</td><td>Yapım eki almamış, kök hâlindeki fiil</td><td>yaz-, çiz-, boya-, ör-</td></tr><tr><td>Türemiş fiil</td><td>İsim veya fiil köküne yapım eki gelerek oluşan fiil</td><td>süs-le-, renk-len-, kurşun-la-, düşün-dür-</td></tr></table>"
+    },
+    {
+     "b": "Birleşik fiil",
+     "h": "<ul><li><b>Yardımcı fiille kurulan</b>: isim + etmek, olmak, eylemek, kılmak: yardım et-, kaybol-, hasta ol-, namaz kıl-. Ses olayı varsa bitişik yazılır: hissetmek, kaybolmak; yoksa ayrı: yardım etmek.</li><li><b>Kurallı birleşik fiil</b>: iki fiil -a, -e, -ı, -i ile birleşir. Yeterlilik (-ebil-): <b>yapabilmek</b>; tezlik (-ıver-): <b>yapıvermek</b>; sürerlik (-adur-, -agel-, -akal-): <b>bakakalmak</b>; yaklaşma (-ayaz-): <b>düşeyazmak</b>.</li><li><b>Anlamca kaynaşmış</b>: deyim niteliğinde, gerçek anlamından uzaklaşmış: göz atmak, kulak vermek, el uzatmak.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Usta, kilimi renklendirdi; ebru sanatçısı suya boyayı serpiverdi; ben de bu güzelliğe hayran oldum.\" cümlesindeki fiilleri yapılarına göre sınıflandırınız.",
+     "adim": [
+      "renk-len-dir-: isimden türemiş fiil",
+      "serp-iver-: kurallı birleşik (tezlik)",
+      "hayran ol-: yardımcı fiille kurulan birleşik"
+     ],
+     "cevap": "renklendirmek (türemiş), serpivermek (kurallı birleşik), hayran olmak (yardımcı fiille birleşik)"
+    },
+    {
+     "s": "\"Sergiye göz attık.\" cümlesindeki fiilin yapısını belirtiniz.",
+     "adim": [
+      "\"Göz atmak\" deyimdir",
+      "Gerçek anlamından uzaklaşmış (bakmak)",
+      "Anlamca kaynaşmış birleşik fiil"
+     ],
+     "cevap": "Anlamca kaynaşmış birleşik fiil"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi basit fiildir?",
+     "o": [
+      "süslemek",
+      "çizmek",
+      "renklenmek",
+      "yardım etmek"
+     ],
+     "d": 1,
+     "c": "Kök."
+    },
+    {
+     "s": "Hangisi türemiş fiildir?",
+     "o": [
+      "bakmak",
+      "boyamak",
+      "temizlemek",
+      "yazmak"
+     ],
+     "d": 2,
+     "c": "temiz + le."
+    },
+    {
+     "s": "\"Okuyabilmek\" hangi tür birleşik fiildir?",
+     "o": [
+      "Yeterlilik",
+      "Tezlik",
+      "Sürerlik",
+      "Yaklaşma"
+     ],
+     "d": 0,
+     "c": "-ebil."
+    },
+    {
+     "s": "\"Hissetmek\" ses olayı nedeniyle bitişik yazılır.",
+     "dy": true,
+     "c": "His + etmek → hissetmek."
+    },
+    {
+     "s": "\"Kulak vermek\" basit fiildir.",
+     "dy": false,
+     "c": "Anlamca kaynaşmış birleşik fiil."
+    },
+    {
+     "s": "\"Düşeyazmak\" kurallı birleşik fiili hangi anlamı verir?",
+     "d": [
+      "yaklaşma",
+      "yaklasma"
+     ],
+     "c": "Yaklaşma."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Görselle iletilen anlam ve sanat metinleri",
+   "ciktilar": [
+    "T.O.7.6 Görselle iletilen anlamı belirleyebilme",
+    "TR.7.4.2 Sanat konulu metinlerde açık ve örtük anlamı belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Görsel okuma",
+     "h": "<p>Afiş, fotoğraf, karikatür, minyatür, infografik gibi görsellerde anlam şu unsurlarla iletilir: <b>renkler, semboller, figürlerin yerleşimi, yazılar ve başlıklar, ışık-gölge</b>.</p><p>Bir görseli yorumlarken: <b>1)</b> Ne görüyorum? (betimle) <b>2)</b> Ne anlatıyor? (yorumla) <b>3)</b> Hangi duyguyu uyandırıyor? <b>4)</b> Hangi mesajı veriyor?</p><p class='not'>Minyatürlerde derinlik (perspektif) yoktur; önemli kişiler daha büyük çizilir. Bu, sanatçının dünyayı nasıl gördüğünü yansıtır.</p>"
+    },
+    {
+     "b": "Sanat metinlerinde açık ve örtük anlam",
+     "h": "<p><i>Örnek (özgün):</i> \"Kilimdeki her desen bir dilekti: koçboynuzu güç, elibelinde bereket, yıldız mutluluk. Dokuyan kadın konuşmazdı belki ama ilmekleri onun yerine konuşurdu.\"</p><p><b>Açık anlam</b>: Desenlerin anlamları. <b>Örtük anlam</b>: Kadınlar duygu ve dileklerini kilim aracılığıyla ifade ederdi; kilim sessiz bir dildir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek metindeki \"ilmekleri onun yerine konuşurdu\" ifadesinin söz sanatını ve örtük anlamını açıklayınız.",
+     "adim": [
+      "İlmeklerin konuşması: kişileştirme",
+      "Örtük anlam: Dokuyucu duygularını desenlerle anlatır"
+     ],
+     "cevap": "Kişileştirme; kilim, dokuyucunun duygularını anlatan bir dil gibidir."
+    },
+    {
+     "s": "Süleymaniye Camii'nin fotoğrafını içeren bir turizm afişinde koyu mavi gökyüzü ve altın renkli ışıklar kullanılmış. Görselin mesajını yorumlayınız.",
+     "adim": [
+      "Mavi: huzur, gökyüzü; altın: değer, ihtişam",
+      "Caminin merkezde olması önemini vurgular",
+      "Mesaj: tarihî mirasın görkemi ve ziyarete davet"
+     ],
+     "cevap": "Tarihî eserin görkemini ve huzurunu vurgulayarak ziyarete davet eder."
+    }
+   ],
+   "test": [
+    {
+     "s": "Görsel okumada ilk adım hangisidir?",
+     "o": [
+      "Ne gördüğünü betimlemek",
+      "Mesajı tahmin etmek",
+      "Görseli eleştirmek",
+      "Başka görsel aramak"
+     ],
+     "d": 0,
+     "c": "Betimleme."
+    },
+    {
+     "s": "Minyatür sanatının özelliği hangisidir?",
+     "o": [
+      "Derinlik (perspektif) yoktur",
+      "Fotoğraf gibidir",
+      "Sadece siyah-beyazdır",
+      "Heykel türüdür"
+     ],
+     "d": 0,
+     "c": "Düz, iki boyutlu."
+    },
+    {
+     "s": "Doğrudan söylenmeyip sezdirilen anlama ne denir?",
+     "o": [
+      "Açık anlam",
+      "Örtük anlam",
+      "Terim anlam",
+      "Gerçek anlam"
+     ],
+     "d": 1,
+     "c": "Örtük."
+    },
+    {
+     "s": "Renkler bir görselde duygu ve mesaj iletebilir.",
+     "dy": true,
+     "c": "Görsel unsur."
+    },
+    {
+     "s": "Karikatürler hiçbir zaman eleştiri içermez.",
+     "dy": false,
+     "c": "Sıklıkla eleştiri içerir."
+    },
+    {
+     "s": "Bilgileri görsel ve sayısal öğelerle özetleyen grafik tasarıma ne ad verilir?",
+     "d": [
+      "infografik",
+      "bilgi grafiği"
+     ],
+     "c": "İnfografik."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Geleneksel Türk tiyatrosu Karagöz ile ilgili şu cümleyi inceleyiniz: \"Perde açıldı, Hacivat söze başladı, Karagöz de onu hemen yanlış anlayıverdi.\" Fiilleri yapı bakımından inceleyiniz.",
+   "adim": [
+    "açıl-: aç- + -ıl (türemiş)",
+    "başla-: baş + -la (isimden türemiş)",
+    "anla-yıver-: kurallı birleşik (tezlik)"
+   ],
+   "cevap": "açılmak (türemiş), başlamak (türemiş), anlayıvermek (kurallı birleşik)."
+  },
+  {
+   "s": "Bir ebru eserini tanıtan kısa bir metinde hem açık hem örtük anlam içeren bir cümle yazınız.",
+   "adim": [
+    "Açık: ebrunun nasıl yapıldığı",
+    "Örtük: sabrı ve anı yakalamayı sezdirmek"
+   ],
+   "cevap": "Örnek: \"Su üstündeki her damla bir kez çizilir; ebru, ikinci şansın olmadığını öğretir.\""
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi yardımcı fiille kurulan birleşik fiildir?",
+   "o": [
+    "kaybolmak",
+    "yazıvermek",
+    "göz atmak",
+    "boyamak"
+   ],
+   "d": 0,
+   "c": "kayıp + olmak."
+  },
+  {
+   "s": "\"Bakakaldı\" hangi anlamı bildiren kurallı birleşik fiildir?",
+   "o": [
+    "Sürerlik",
+    "Yeterlilik",
+    "Tezlik",
+    "Yaklaşma"
+   ],
+   "d": 0,
+   "c": "-akal."
+  },
+  {
+   "s": "Hangisi isimden türemiş fiildir?",
+   "o": [
+    "tuzlamak",
+    "koşmak",
+    "gitmek",
+    "okumak"
+   ],
+   "d": 0,
+   "c": "tuz + la."
+  },
+  {
+   "s": "\"Yardım etmek\" neden ayrı yazılır?",
+   "o": [
+    "Ses olayı olmadığı için",
+    "Deyim olduğu için",
+    "Türemiş olduğu için",
+    "Kurallı olduğu için"
+   ],
+   "d": 0,
+   "c": "Kural."
+  },
+  {
+   "s": "Anlamca kaynaşmış birleşik fiiller genellikle deyimdir.",
+   "dy": true,
+   "c": "Mecaz."
+  },
+  {
+   "s": "\"Yapıverdi\" sözcüğünde yeterlilik anlamı vardır.",
+   "dy": false,
+   "c": "Tezlik."
+  },
+  {
+   "s": "Bir karikatürde abartılı çizilmiş büyük bir telefon ve küçük bir insan hangi mesajı verebilir?",
+   "o": [
+    "Teknolojinin insanı esir alması",
+    "Telefonların ucuzladığı",
+    "İnsanların uzadığı",
+    "Spor yapmanın önemi"
+   ],
+   "d": 0,
+   "c": "Örtük mesaj."
+  },
+  {
+   "s": "Hangisi basit fiildir?",
+   "o": [
+    "kırmak",
+    "temizlemek",
+    "yaşlanmak",
+    "sulamak"
+   ],
+   "d": 0,
+   "c": "Kök."
+  },
+  {
+   "s": "İki fiilin -a, -e, -ı, -i ekleriyle birleşmesinden oluşan fiillere ne denir?",
+   "d": [
+    "kurallı birleşik fiil",
+    "kuralli birlesik fiil"
+   ],
+   "c": "Kurallı birleşik fiil."
+  },
+  {
+   "s": "\"Yapabilmek\" fiilinde hangi anlam vardır?",
+   "d": [
+    "yeterlilik",
+    "yeterlik"
+   ],
+   "c": "Yeterlilik."
+  }
+ ]
+}

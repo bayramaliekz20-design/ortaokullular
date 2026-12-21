@@ -1,0 +1,299 @@
+{
+ "no": 4,
+ "ad": "Geleneklerimiz",
+ "saat": 26,
+ "ciktilar": [
+  "TR.5.4.1",
+  "TR.5.4.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Konu, ana fikir, başlık ve özetleme",
+   "ciktilar": [
+    "TR.5.4.1 Metnin konusunu, ana fikrini ve yardımcı fikirlerini belirler; metni özetler"
+   ],
+   "anlatim": [
+    {
+     "b": "Konu ve ana fikir",
+     "h": "<ul><li><b>Konu</b>: Metinde neyden söz edildiğidir. \"Bu metin neyi anlatıyor?\"</li><li><b>Ana fikir (ana düşünce)</b>: Yazarın okura vermek istediği temel mesajdır. \"Yazar bize ne söylemek istiyor?\"</li><li><b>Yardımcı fikirler</b>: Ana fikri destekleyen, açıklayan düşüncelerdir.</li><li><b>Başlık</b>: Metnin konusunu veya ana fikrini yansıtan kısa ve dikkat çekici söz.</li></ul>"
+    },
+    {
+     "b": "Örnek metin ve özetleme",
+     "h": "<p><i>Örnek metin (özgün):</i> \"Babaannemin evinde bayram sabahları başka güzeldir. Erkenden kalkılır, en güzel giysiler giyilir. Önce büyüklerin elleri öpülür, sonra komşulara gidilir. Küçükler şeker toplar, büyükler hal hatır sorar. Küs olanlar bayramda barışır. Bayramlar, insanları birbirine yaklaştıran en güzel geleneklerimizdendir.\"</p><p><b>Özetleme</b>: Metnin en önemli bilgilerini, kendi cümlelerimizle ve kısaca anlatmaktır. Ayrıntılar, örnekler ve tekrarlar atılır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek metnin konusu ve ana fikri nedir?",
+     "adim": [
+      "Konu: bayram gelenekleri",
+      "Ana fikir son cümlede: bayramlar insanları birbirine yaklaştırır"
+     ],
+     "cevap": "Konu: bayram gelenekleri; ana fikir: bayramlar insanları birbirine yaklaştıran güzel geleneklerdir."
+    },
+    {
+     "s": "Örnek metni bir cümleyle özetleyiniz.",
+     "adim": [
+      "Önemli bilgiler: bayram sabahı ziyaretler, el öpme, barışma",
+      "Ayrıntılar (şeker toplama) atılabilir"
+     ],
+     "cevap": "Bayramlarda büyükler ziyaret edilir, küsler barışır; bayram insanları birbirine yaklaştırır."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Yazar bize ne söylemek istiyor?\" sorusunun cevabı neyi verir?",
+     "o": [
+      "Konu",
+      "Ana fikir",
+      "Başlık",
+      "Yer"
+     ],
+     "d": 1,
+     "c": "Ana fikir."
+    },
+    {
+     "s": "Örnek metne en uygun başlık hangisidir?",
+     "o": [
+      "Okul Gezisi",
+      "Bayram Sabahı",
+      "Yaz Tatili",
+      "Kayıp Kedi"
+     ],
+     "d": 1,
+     "c": "Konuyu yansıtır."
+    },
+    {
+     "s": "Özetlemede hangisi yapılmaz?",
+     "o": [
+      "Önemli bilgileri seçmek",
+      "Kendi cümlelerimizle yazmak",
+      "Tüm ayrıntıları eksiksiz yazmak",
+      "Kısa tutmak"
+     ],
+     "d": 2,
+     "c": "Ayrıntılar atılır."
+    },
+    {
+     "s": "Yardımcı fikirler ana fikri destekler.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Konu ile ana fikir her zaman aynıdır.",
+     "dy": false,
+     "c": "Konu neyi anlattığı, ana fikir verilen mesajdır."
+    },
+    {
+     "s": "Metinde yazarın okura vermek istediği temel mesaja ne denir?",
+     "d": [
+      "ana fikir",
+      "ana düşünce"
+     ],
+     "c": "Ana fikir."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Deyimler ve atasözleri",
+   "ciktilar": [
+    "TR.5.4.2 Deyim ve atasözlerinin anlamını belirler ve yerinde kullanır"
+   ],
+   "anlatim": [
+    {
+     "b": "Deyim",
+     "h": "<p><b>Deyim</b>: Genellikle mecaz anlamlı, kalıplaşmış, ilgi çekici bir kavramı veya durumu anlatan söz grubudur. Cümle hâlinde değildir, bir kavramı karşılar.</p><table class='t'><tr><th>Deyim</th><th>Anlamı</th></tr><tr><td>göz atmak</td><td>şöyle bir bakmak</td></tr><tr><td>kulak vermek</td><td>dikkatle dinlemek</td></tr><tr><td>eli açık</td><td>cömert</td></tr><tr><td>ağzı kulaklarına varmak</td><td>çok sevinmek</td></tr><tr><td>dili tutulmak</td><td>şaşkınlıktan konuşamamak</td></tr><tr><td>etekleri zil çalmak</td><td>çok sevinmek</td></tr></table>"
+    },
+    {
+     "b": "Atasözü",
+     "h": "<p><b>Atasözü</b>: Atalarımızın uzun deneyimlerle elde ettiği, öğüt veren, genel bir kural bildiren kalıplaşmış <b>cümlelerdir</b>. Söyleyeni belli değildir.</p><table class='t'><tr><th>Atasözü</th><th>Anlamı</th></tr><tr><td>Damlaya damlaya göl olur.</td><td>Küçük birikimler zamanla büyük olur.</td></tr><tr><td>Sakla samanı, gelir zamanı.</td><td>Gereksiz görünen şeyler bir gün işe yarar.</td></tr><tr><td>Komşu komşunun külüne muhtaçtır.</td><td>Komşular birbirine ihtiyaç duyar.</td></tr><tr><td>Bir elin nesi var, iki elin sesi var.</td><td>Birlikte çalışmak başarı getirir.</td></tr><tr><td>Ağaç yaşken eğilir.</td><td>Eğitim küçük yaşta verilmelidir.</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Deyim ile atasözünü bir örnekle karşılaştırınız.",
+     "adim": [
+      "Deyim: \"kulak vermek\" → bir kavramı karşılar, cümle değildir, öğüt vermez",
+      "Atasözü: \"Damlaya damlaya göl olur.\" → cümledir, öğüt verir"
+     ],
+     "cevap": "Deyim kavram karşılar; atasözü öğüt veren tam bir cümledir."
+    },
+    {
+     "s": "İmece usulüyle ev yapan köylüleri anlatan bir metne hangi atasözü uygundur?",
+     "adim": [
+      "İmece: birlikte çalışma",
+      "Birlikte çalışmayı anlatan atasözü"
+     ],
+     "cevap": "Bir elin nesi var, iki elin sesi var."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir atasözüdür?",
+     "o": [
+      "Göz atmak",
+      "Ağaç yaşken eğilir.",
+      "Eli açık",
+      "Kulak vermek"
+     ],
+     "d": 1,
+     "c": "Öğüt veren cümle."
+    },
+    {
+     "s": "\"Eli açık\" deyiminin anlamı nedir?",
+     "o": [
+      "Cimri",
+      "Cömert",
+      "Tembel",
+      "Çalışkan"
+     ],
+     "d": 1,
+     "c": "Cömert."
+    },
+    {
+     "s": "\"Az az biriktirirsen büyük bir para olur.\" düşüncesini hangi atasözü anlatır?",
+     "o": [
+      "Damlaya damlaya göl olur.",
+      "Ağaç yaşken eğilir.",
+      "Sakla samanı gelir zamanı.",
+      "Komşu komşunun külüne muhtaçtır."
+     ],
+     "d": 0,
+     "c": "Birikim."
+    },
+    {
+     "s": "Deyimler genellikle mecaz anlamlıdır.",
+     "dy": true,
+     "c": "Kalıplaşmış söz grubu."
+    },
+    {
+     "s": "Atasözlerinin söyleyeni bellidir.",
+     "dy": false,
+     "c": "Anonimdir."
+    },
+    {
+     "s": "\"Çok sevinmek\" anlamına gelen ve kulakla ilgili deyimi yazınız.",
+     "d": [
+      "ağzı kulaklarına varmak",
+      "agzi kulaklarina varmak"
+     ],
+     "c": "Ağzı kulaklarına varmak."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Nasreddin Hoca fıkralarının günümüzde hâlâ anlatılmasının nedeni nedir? Bir ana fikir cümlesi kurunuz.",
+   "adim": [
+    "Fıkralar güldürürken düşündürür",
+    "Öğüt verir, toplumu eleştirir",
+    "Kuşaktan kuşağa aktarılan bir gelenektir"
+   ],
+   "cevap": "Nasreddin Hoca fıkraları güldürürken düşündüren, kuşaktan kuşağa aktarılan değerlerimizdir."
+  },
+  {
+   "s": "\"Misafir odası, evin en özenli köşesidir; gelen herkes orada ağırlanır.\" cümlesine uygun bir başlık öneriniz.",
+   "adim": [
+    "Konu: misafir ağırlama geleneği",
+    "Kısa ve dikkat çekici başlık"
+   ],
+   "cevap": "Misafir Odası (ya da \"Misafirperverliğimiz\")"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi deyimdir?",
+   "o": [
+    "Ağaç yaşken eğilir.",
+    "Göz atmak",
+    "Damlaya damlaya göl olur.",
+    "Bugün hava güzel."
+   ],
+   "d": 1,
+   "c": "Söz grubu."
+  },
+  {
+   "s": "\"Bir elin nesi var, iki elin sesi var.\" atasözü hangi değeri öne çıkarır?",
+   "o": [
+    "Yardımlaşma ve iş birliği",
+    "Sabır",
+    "Tasarruf",
+    "Dürüstlük"
+   ],
+   "d": 0,
+   "c": "Birlikte çalışma."
+  },
+  {
+   "s": "\"Dili tutulmak\" deyiminin anlamı nedir?",
+   "o": [
+    "Çok konuşmak",
+    "Şaşkınlıktan konuşamamak",
+    "Yalan söylemek",
+    "Şarkı söylemek"
+   ],
+   "d": 1,
+   "c": "Şaşkınlık."
+  },
+  {
+   "s": "Metnin konusunu bulmak için hangi soru sorulur?",
+   "o": [
+    "Metin neyi anlatıyor?",
+    "Yazar ne öğüt veriyor?",
+    "Kim anlatıyor?",
+    "Metin kaç paragraf?"
+   ],
+   "d": 0,
+   "c": "Konu."
+  },
+  {
+   "s": "Atasözleri genel bir kural ya da öğüt bildirir.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "Özette metindeki bütün örnekler eksiksiz yer almalıdır.",
+   "dy": false,
+   "c": "Ayrıntılar atılır."
+  },
+  {
+   "s": "\"Sakla samanı, gelir zamanı.\" atasözünün anlamı nedir?",
+   "o": [
+    "Her şeyi çöpe at.",
+    "Gereksiz görünen şey bir gün işe yarar.",
+    "Saman hayvan yemidir.",
+    "Zaman çabuk geçer."
+   ],
+   "d": 1,
+   "c": "Biriktirme."
+  },
+  {
+   "s": "Başlık neyi yansıtmalıdır?",
+   "o": [
+    "Metnin konusunu veya ana fikrini",
+    "Yazarın yaşını",
+    "Sayfa sayısını",
+    "Kitabın fiyatını"
+   ],
+   "d": 0,
+   "c": "Konu/ana fikir."
+  },
+  {
+   "s": "Kalıplaşmış, öğüt veren ve söyleyeni belli olmayan cümlelere ne ad verilir?",
+   "d": [
+    "atasözü",
+    "atasozu"
+   ],
+   "c": "Atasözü."
+  },
+  {
+   "s": "\"Dikkatle dinlemek\" anlamındaki deyimi yazınız.",
+   "d": [
+    "kulak vermek"
+   ],
+   "c": "Kulak vermek."
+  }
+ ]
+}

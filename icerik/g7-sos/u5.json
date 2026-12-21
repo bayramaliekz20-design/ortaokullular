@@ -1,0 +1,305 @@
+{
+ "no": 5,
+ "ad": "Hayatımızdaki Ekonomi",
+ "saat": 16,
+ "ciktilar": [
+  "SB.7.5.1",
+  "SB.7.5.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Millî kalkınma hamleleri",
+   "ciktilar": [
+    "SB.7.5.1 Millî kalkınma hamlelerini neden ve sonuçlarıyla yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Cumhuriyetin ilk yılları",
+     "h": "<p>Cumhuriyet kurulduğunda ülke uzun savaşlardan çıkmış, sanayi zayıf, nüfus az, ulaşım yetersizdi. Atatürk \"Siyasi ve askerî zaferler ne kadar büyük olursa olsun, ekonomik zaferlerle taçlandırılmazlarsa kalıcı olamaz.\" diyerek ekonomik kalkınmaya önem verdi.</p><table class='t'><tr><th>Yıl</th><th>Hamle</th></tr><tr><td>1923</td><td>İzmir İktisat Kongresi: millî ekonomi ilkeleri</td></tr><tr><td>1924</td><td>Türkiye İş Bankası</td></tr><tr><td>1925</td><td>Aşar vergisi kaldırıldı (köylü rahatladı)</td></tr><tr><td>1926</td><td>Kabotaj Kanunu: kıyılarda taşımacılık Türk gemilerine verildi</td></tr><tr><td>1930</td><td>Türkiye Cumhuriyet Merkez Bankası</td></tr><tr><td>1933-1934</td><td>Sümerbank; Birinci Beş Yıllık Sanayi Planı</td></tr><tr><td>1935</td><td>Etibank (madencilik)</td></tr></table>"
+    },
+    {
+     "b": "Günümüzde kalkınma",
+     "h": "<p>Günümüzde millî kalkınma; savunma sanayi (insansız hava araçları, millî tank, gemi), millî otomobil (TOGG), uzay çalışmaları (Türkiye Uzay Ajansı, uydular), enerji yatırımları (Akkuyu, doğal gaz keşifleri), ulaşım projeleri (Marmaray, Osmangazi Köprüsü, hızlı tren) ile sürmektedir.</p><p>Bu hamleler <b>dışa bağımlılığı azaltır</b>, istihdam sağlar, ihracatı artırır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Aşar vergisinin kaldırılmasının nedenleri ve sonuçları nelerdir?",
+     "adim": [
+      "Neden: Köylü ürününün onda birini vergi olarak veriyordu, ağır bir yüktü",
+      "Sonuç: Köylü rahatladı, tarımsal üretim arttı"
+     ],
+     "cevap": "Köylünün yükü hafifledi, tarım gelişti."
+    },
+    {
+     "s": "Kabotaj Kanunu'nun millî ekonomiye katkısı nedir?",
+     "adim": [
+      "Kapitülasyonlarla yabancılara verilen kıyı taşımacılığı hakkı kaldırıldı",
+      "Türk denizciliği gelişti",
+      "Gelir ülkede kaldı"
+     ],
+     "cevap": "Türk denizciliği gelişti, ekonomik bağımsızlık güçlendi."
+    }
+   ],
+   "test": [
+    {
+     "s": "Cumhuriyet'in ilk ekonomi kongresi hangisidir?",
+     "o": [
+      "İzmir İktisat Kongresi",
+      "Sivas Kongresi",
+      "Erzurum Kongresi",
+      "Lozan Konferansı"
+     ],
+     "d": 0,
+     "c": "1923."
+    },
+    {
+     "s": "Kıyılarda taşımacılık hakkını Türk gemilerine veren kanun hangisidir?",
+     "o": [
+      "Soyadı Kanunu",
+      "Kabotaj Kanunu",
+      "Medeni Kanun",
+      "Tevhid-i Tedrisat"
+     ],
+     "d": 1,
+     "c": "1926."
+    },
+    {
+     "s": "Madencilik alanında kurulan banka hangisidir?",
+     "o": [
+      "Sümerbank",
+      "Etibank",
+      "İş Bankası",
+      "Ziraat Bankası"
+     ],
+     "d": 1,
+     "c": "Etibank."
+    },
+    {
+     "s": "Birinci Beş Yıllık Sanayi Planı 1934'te uygulamaya konulmuştur.",
+     "dy": true,
+     "c": "Devletçilik dönemi."
+    },
+    {
+     "s": "Millî kalkınma hamleleri dışa bağımlılığı artırır.",
+     "dy": false,
+     "c": "Azaltır."
+    },
+    {
+     "s": "1925'te kaldırılan, köylünün ürününün onda birini alan vergi hangisidir?",
+     "d": [
+      "aşar",
+      "asar",
+      "aşar vergisi"
+     ],
+     "c": "Aşar."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Üretim, dağıtım, tüketim ve gelişmişlik",
+   "ciktilar": [
+    "SB.7.5.2 Ekonomik gelişmişlik ile üretim, dağıtım ve tüketim döngüsü arasındaki ilişkiyi çözümleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Ekonomik döngü",
+     "h": "<p><b>Üretim</b>: İhtiyaçları karşılamak için mal ve hizmet ortaya koymak. <b>Dağıtım</b>: Ürünlerin tüketiciye ulaştırılması (ulaşım, depolama, ticaret). <b>Tüketim</b>: Mal ve hizmetlerin kullanılması.</p><p>Bu üç aşama birbirine bağlıdır: Üretim olmadan tüketim olmaz; dağıtım aksarsa ürün tüketiciye ulaşmaz, fiyat artar. <b>Bilinçli tüketici</b>: ihtiyacı kadar alır, etiketi okur, fiş/fatura ister, haklarını bilir.</p>"
+    },
+    {
+     "b": "Gelişmişlik göstergeleri",
+     "h": "<table class='t'><tr><th>Gelişmiş ülke</th><th>Gelişmekte olan ülke</th></tr><tr><td>Kişi başına düşen gelir yüksek</td><td>Gelir daha düşük</td></tr><tr><td>Sanayi ve hizmet sektörü ağırlıklı</td><td>Tarım payı daha yüksek</td></tr><tr><td>Teknoloji ihraç eder</td><td>Hammadde ihraç eder</td></tr><tr><td>Eğitim seviyesi ve ortalama yaşam süresi yüksek</td><td>Eğitim ve sağlık imkânları sınırlı</td></tr><tr><td>Bebek ölüm oranı düşük</td><td>Bebek ölüm oranı yüksek</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kamyon şoförlerinin grevi nedeniyle market raflarının boşalması hangi aşamanın aksadığını gösterir?",
+     "adim": [
+      "Ürünler üretilmiş ama taşınamıyor",
+      "Taşıma dağıtım aşamasıdır"
+     ],
+     "cevap": "Dağıtım aşaması"
+    },
+    {
+     "s": "Bir ülkenin hammadde yerine işlenmiş ürün ihraç etmesi gelişmişliği nasıl etkiler?",
+     "adim": [
+      "İşlenmiş ürün daha yüksek fiyata satılır",
+      "Sanayi ve istihdam gelişir",
+      "Kişi başına gelir artar"
+     ],
+     "cevap": "Gelir ve istihdam artar; gelişmişlik yükselir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Ürünlerin tüketiciye ulaştırılmasına ne denir?",
+     "o": [
+      "Üretim",
+      "Dağıtım",
+      "Tüketim",
+      "Tasarruf"
+     ],
+     "d": 1,
+     "c": "Dağıtım."
+    },
+    {
+     "s": "Hangisi gelişmiş ülke özelliğidir?",
+     "o": [
+      "Yüksek bebek ölüm oranı",
+      "Hammadde ihracı",
+      "Yüksek kişi başına gelir",
+      "Tarımın ağırlıklı olması"
+     ],
+     "d": 2,
+     "c": "Gelişmişlik göstergesi."
+    },
+    {
+     "s": "Bilinçli tüketici hangisini yapar?",
+     "o": [
+      "Fiş almadan alışveriş",
+      "Etiketi okumadan ürün almak",
+      "İhtiyacı kadar almak",
+      "İndirim diye her şeyi almak"
+     ],
+     "d": 2,
+     "c": "Bilinçli."
+    },
+    {
+     "s": "Üretim, dağıtım ve tüketim birbirine bağlıdır.",
+     "dy": true,
+     "c": "Döngü."
+    },
+    {
+     "s": "Teknoloji ürünü ihraç eden ülkeler genellikle gelişmemiş ülkelerdir.",
+     "dy": false,
+     "c": "Gelişmiş ülkelerdir."
+    },
+    {
+     "s": "Mal ve hizmetlerin ihtiyaçları karşılamak için kullanılmasına ne denir?",
+     "d": [
+      "tüketim",
+      "tuketim"
+     ],
+     "c": "Tüketim."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "TOGG gibi millî bir otomobil üretiminin üretim-dağıtım-tüketim döngüsüne ve gelişmişliğe etkisini yazınız.",
+   "adim": [
+    "Üretim: yerli fabrika, istihdam, yan sanayi",
+    "Dağıtım: bayi ağı, ihracat",
+    "Tüketim: yerli ürün tercih edilir",
+    "İthalat azalır, teknoloji üretimi artar → gelişmişlik"
+   ],
+   "cevap": "Yerli üretim istihdam ve teknolojiyi artırır, dışa bağımlılığı azaltır."
+  },
+  {
+   "s": "Atatürk'ün 'Ekonomik zaferlerle taçlandırılmazlarsa kalıcı olamaz.' sözünü yorumlayınız.",
+   "adim": [
+    "Askerî zafer bağımsızlığı kazandırdı",
+    "Ekonomik bağımsızlık olmadan tam bağımsızlık olmaz",
+    "Bu nedenle kalkınma hamleleri başlatıldı"
+   ],
+   "cevap": "Tam bağımsızlık için ekonomik bağımsızlık şarttır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Türkiye Cumhuriyet Merkez Bankası hangi yıl kurulmuştur?",
+   "o": [
+    "1924",
+    "1930",
+    "1935",
+    "1950"
+   ],
+   "d": 1,
+   "c": "1930."
+  },
+  {
+   "s": "Sümerbank hangi alanda kurulmuştur?",
+   "o": [
+    "Dokuma ve sanayi",
+    "Madencilik",
+    "Tarım",
+    "Denizcilik"
+   ],
+   "d": 0,
+   "c": "Sanayi."
+  },
+  {
+   "s": "Hangisi günümüz millî kalkınma projelerinden biridir?",
+   "o": [
+    "TOGG",
+    "Aşar vergisi",
+    "Kapitülasyonlar",
+    "Tımar"
+   ],
+   "d": 0,
+   "c": "Yerli otomobil."
+  },
+  {
+   "s": "Hangisi gelişmişlik göstergesi değildir?",
+   "o": [
+    "Kişi başına gelir",
+    "Ortalama yaşam süresi",
+    "Okuryazarlık oranı",
+    "Ülkenin yüzölçümü"
+   ],
+   "d": 3,
+   "c": "Yüzölçümü gelişmişliği göstermez."
+  },
+  {
+   "s": "Dağıtım aşamasında ulaşım önemli bir rol oynar.",
+   "dy": true,
+   "c": "Taşımacılık."
+  },
+  {
+   "s": "İzmir İktisat Kongresi 1923'te toplanmıştır.",
+   "dy": true,
+   "c": "17 Şubat 1923."
+  },
+  {
+   "s": "Türkiye İş Bankası hangi yıl kurulmuştur?",
+   "o": [
+    "1924",
+    "1933",
+    "1935",
+    "1946"
+   ],
+   "d": 0,
+   "c": "1924."
+  },
+  {
+   "s": "Yerli üretimin artması hangisine yol açar?",
+   "o": [
+    "Dışa bağımlılığın azalmasına",
+    "İşsizliğin artmasına",
+    "İthalatın artmasına",
+    "Gelirin azalmasına"
+   ],
+   "d": 0,
+   "c": "Bağımsızlık."
+  },
+  {
+   "s": "Cumhuriyetin ilk yıllarında Türkiye'nin ilk sanayi planının adı nedir?",
+   "d": [
+    "birinci beş yıllık sanayi planı",
+    "beş yıllık sanayi planı",
+    "bes yillik sanayi plani"
+   ],
+   "c": "Birinci Beş Yıllık Sanayi Planı."
+  },
+  {
+   "s": "Ülkeye yurt dışından mal alınmasına ne ad verilir?",
+   "d": [
+    "ithalat"
+   ],
+   "c": "İthalat."
+  }
+ ]
+}

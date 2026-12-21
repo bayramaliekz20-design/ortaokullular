@@ -1,0 +1,393 @@
+{
+ "no": 3,
+ "ad": "Ortak Mirasımız",
+ "saat": 20,
+ "ciktilar": [
+  "SB.6.3.1",
+  "SB.6.3.2",
+  "SB.6.3.3",
+  "SB.6.3.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "İlk Türk devletleri",
+   "ciktilar": [
+    "SB.6.3.1 Türkistan'da kurulan ilk Türk devletlerinin medeniyetimize katkılarını sorgulayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Türklerin ana yurdu ve yaşam",
+     "h": "<p>Türklerin ana yurdu <b>Orta Asya (Türkistan)</b>'dır. Kurak iklim nedeniyle Türkler <b>göçebe</b> yaşamış ve <b>hayvancılıkla</b> geçinmişlerdir. Atı evcilleştirmeleri onları usta süvari yapmıştır. Keçe çadırlar (otağ), kımız, at arabası ve pantolon gibi buluşlar bu yaşamın ürünüdür.</p><p>Türk devletlerinde <b>kurultay</b> (danışma meclisi), <b>töre</b> (yazısız kurallar) ve <b>kut</b> (yönetme yetkisinin Tanrı'dan geldiği inancı) önemlidir.</p>"
+    },
+    {
+     "b": "İlk Türk devletleri",
+     "h": "<table class='t'><tr><th>Devlet</th><th>Önemli bilgiler</th></tr><tr><td>Asya Hun</td><td>Bilinen ilk Türk devleti; Mete Han ordu teşkilatında onlu sistemi kurdu (bugün de kullanılır); Çinliler Çin Seddi'ni yaptı</td></tr><tr><td>Kök Türk</td><td>\"Türk\" adını resmî olarak kullanan ilk devlet; Orhun (Göktürk) Yazıtları: Türk adının geçtiği, Türk alfabesiyle yazılmış ilk Türkçe yazılı belgeler</td></tr><tr><td>Uygur</td><td>Yerleşik hayata geçen ilk Türk devleti; kâğıt ve matbaa kullandılar; tapınak, saray, şehirler kurdular</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mete Han'ın kurduğu onlu sistem bugün de kullanıldığına göre ne söylenebilir?",
+     "adim": [
+      "Onlu sistemde ordu 10, 100, 1000, 10.000'lik birliklere ayrılır",
+      "Komuta ve düzen kolaylaşır",
+      "Günümüz ordularında da bölük-tabur gibi düzen vardır"
+     ],
+     "cevap": "Türklerin medeniyete kalıcı bir katkısıdır."
+    },
+    {
+     "s": "Orhun Yazıtları neden önemlidir?",
+     "adim": [
+      "Türk adının geçtiği ilk Türkçe yazılı belgelerdir",
+      "Kök Türk tarihini ve Bilge Kağan'ın öğütlerini anlatır",
+      "Türk alfabesinin varlığını gösterir"
+     ],
+     "cevap": "Türk tarihinin ve dilinin ilk yazılı belgeleridir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Bilinen ilk Türk devleti hangisidir?",
+     "o": [
+      "Kök Türk",
+      "Uygur",
+      "Asya Hun",
+      "Karahanlı"
+     ],
+     "d": 2,
+     "c": "Asya Hun."
+    },
+    {
+     "s": "Yerleşik hayata geçen ilk Türk devleti hangisidir?",
+     "o": [
+      "Asya Hun",
+      "Uygur",
+      "Kök Türk",
+      "Avar"
+     ],
+     "d": 1,
+     "c": "Uygurlar."
+    },
+    {
+     "s": "Türk devletlerinde önemli kararların alındığı meclise ne denir?",
+     "o": [
+      "Kurultay",
+      "Divan",
+      "Senato",
+      "Lonca"
+     ],
+     "d": 0,
+     "c": "Kurultay."
+    },
+    {
+     "s": "Orhun Yazıtları Kök Türklere aittir.",
+     "dy": true,
+     "c": "Göktürk Yazıtları."
+    },
+    {
+     "s": "Türkler Orta Asya'da çoğunlukla tarımla geçinmiştir.",
+     "dy": false,
+     "c": "Hayvancılıkla geçinmişlerdir."
+    },
+    {
+     "s": "Ordu teşkilatında onlu sistemi kuran Asya Hun hükümdarı kimdir?",
+     "d": [
+      "mete han",
+      "mete"
+     ],
+     "c": "Mete Han."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İslam medeniyeti ve Türklerin İslamiyet'i kabulü",
+   "ciktilar": [
+    "SB.6.3.2 VII-XIII. yüzyıllar arasında İslam medeniyetinin insanlığın ortak mirasına katkılarına dair akıl yürütebilme",
+    "SB.6.3.3 İslamiyet'in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "İslam medeniyetinin katkıları",
+     "h": "<table class='t'><tr><th>Alan</th><th>Katkı</th></tr><tr><td>Bilim</td><td>Harezmî: cebir, sıfırın kullanımı; Bîrûnî: Dünya'nın döndüğü, coğrafya; İbn-i Sina: El-Kanun (tıp)</td></tr><tr><td>Eğitim</td><td>Bağdat'ta Beytü'l-Hikme (bilim ve çeviri merkezi), Nizamiye Medreseleri</td></tr><tr><td>Felsefe</td><td>Farabi (\"Muallim-i Sânî\")</td></tr><tr><td>Mimari ve sanat</td><td>Cami, medrese, külliye, hat ve tezhip</td></tr><tr><td>Hukuk</td><td>Adalet ilkesine dayalı kurallar, kadılık</td></tr></table>"
+    },
+    {
+     "b": "Türklerin İslamiyet'i kabulü",
+     "h": "<p>Türkler 751 <b>Talas Savaşı</b>'ndan sonra İslamiyet'le yakınlaştı. <b>Karahanlılar</b> İslamiyet'i kabul eden ilk Türk devletidir (Satuk Buğra Han).</p><p><b>Değişimler</b>: Arap alfabesi kullanılmaya başlandı, cami ve medreseler yapıldı, isimler değişti, edebiyatta yeni eserler verildi:</p><table class='t'><tr><th>Eser</th><th>Yazar</th><th>Özellik</th></tr><tr><td>Kutadgu Bilig</td><td>Yusuf Has Hacib</td><td>Mutluluk veren bilgi; devlet yönetimi</td></tr><tr><td>Divanü Lügati't-Türk</td><td>Kaşgarlı Mahmud</td><td>İlk Türkçe sözlük; Araplara Türkçe öğretmek için</td></tr><tr><td>Atabetü'l-Hakayık</td><td>Edip Ahmet Yükneki</td><td>Ahlak öğütleri</td></tr><tr><td>Divan-ı Hikmet</td><td>Ahmet Yesevi</td><td>Tasavvufi şiirler</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kaşgarlı Mahmud Divanü Lügati't-Türk'ü neden yazmıştır?",
+     "adim": [
+      "Eser Araplara Türkçe öğretmek amacıyla yazıldı",
+      "Türkçenin Arapça kadar zengin olduğunu göstermek istedi"
+     ],
+     "cevap": "Araplara Türkçeyi öğretmek ve Türkçenin zenginliğini göstermek için."
+    },
+    {
+     "s": "Harezmî'nin çalışmaları günümüzü nasıl etkilemektedir?",
+     "adim": [
+      "Cebir onun eserinden adını aldı",
+      "Algoritma kelimesi onun adından gelir",
+      "Bilgisayar biliminin temelinde algoritma vardır"
+     ],
+     "cevap": "Cebir ve algoritma kavramlarıyla matematiğe ve bilgisayar bilimine katkı sağladı."
+    }
+   ],
+   "test": [
+    {
+     "s": "İslamiyet'i kabul eden ilk Türk devleti hangisidir?",
+     "o": [
+      "Uygur",
+      "Karahanlı",
+      "Gazneli",
+      "Kök Türk"
+     ],
+     "d": 1,
+     "c": "Karahanlılar."
+    },
+    {
+     "s": "İlk Türkçe sözlük hangisidir?",
+     "o": [
+      "Kutadgu Bilig",
+      "Divan-ı Hikmet",
+      "Divanü Lügati't-Türk",
+      "Atabetü'l-Hakayık"
+     ],
+     "d": 2,
+     "c": "Kaşgarlı Mahmud."
+    },
+    {
+     "s": "El-Kanun adlı tıp kitabının yazarı kimdir?",
+     "o": [
+      "İbn-i Sina",
+      "Farabi",
+      "Harezmî",
+      "Bîrûnî"
+     ],
+     "d": 0,
+     "c": "İbn-i Sina."
+    },
+    {
+     "s": "Beytü'l-Hikme Bağdat'ta kurulan bir bilim ve çeviri merkezidir.",
+     "dy": true,
+     "c": "Abbasiler döneminde."
+    },
+    {
+     "s": "İslamiyet'in kabulünden sonra Türkler Arap alfabesini kullanmaya başladı.",
+     "dy": true,
+     "c": "Alfabe değişti."
+    },
+    {
+     "s": "Kutadgu Bilig'in yazarı kimdir?",
+     "d": [
+      "yusuf has hacib",
+      "yusuf has hacip"
+     ],
+     "c": "Yusuf Has Hacib."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Anadolu'nun Türkleşmesi",
+   "ciktilar": [
+    "SB.6.3.4 XI-XIII. yüzyıllar arasında meydana gelen siyasi faaliyetler ve askerî mücadelelerin Anadolu'nun Türkleşmesi ve İslamlaşmasına etkisini özetleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Selçuklular ve Malazgirt",
+     "h": "<p><b>Büyük Selçuklu Devleti</b> 1040 <b>Dandanakan Savaşı</b> ile kuruldu. Sultan <b>Alparslan</b> 1071'de <b>Malazgirt Savaşı</b>'nda Bizans'ı yendi; Anadolu'nun kapıları Türklere açıldı.</p><p>Malazgirt'ten sonra Anadolu'da ilk Türk beylikleri kuruldu: <b>Saltuklular</b> (Erzurum), <b>Mengücekliler</b> (Erzincan), <b>Danişmentliler</b> (Sivas), <b>Artuklular</b> (Diyarbakır, Mardin), <b>Çaka Beyliği</b> (İzmir; ilk Türk donanması).</p>"
+    },
+    {
+     "b": "Türkiye Selçuklu Devleti",
+     "h": "<table class='t'><tr><th>Olay</th><th>Yıl</th><th>Sonuç</th></tr><tr><td>Türkiye Selçuklu Devleti'nin kuruluşu</td><td>1075</td><td>Süleyman Şah, başkent İznik (sonra Konya)</td></tr><tr><td>Haçlı Seferleri</td><td>1096'dan itibaren</td><td>Avrupalılar Kudüs'ü almak için sefer düzenledi</td></tr><tr><td>Miryokefalon Savaşı</td><td>1176</td><td>Anadolu'nun Türk yurdu olduğu kesinleşti</td></tr><tr><td>Kösedağ Savaşı</td><td>1243</td><td>Moğollara yenildi; Anadolu'da beylikler dönemi başladı</td></tr></table><p>Kervansaraylar, medreseler, darüşşifalar (hastane) ve <b>Ahilik</b> ile Anadolu'da Türk-İslam kültürü yerleşti.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Malazgirt ve Miryokefalon savaşlarının Anadolu'nun Türkleşmesindeki rollerini karşılaştırınız.",
+     "adim": [
+      "Malazgirt (1071): Anadolu'nun kapıları açıldı",
+      "Miryokefalon (1176): Bizans Türkleri çıkarma umudunu yitirdi",
+      "Anadolu'nun Türk yurdu olduğu kesinleşti"
+     ],
+     "cevap": "Malazgirt başlangıçtır; Miryokefalon Türk yurdu olmayı kesinleştirmiştir."
+    },
+    {
+     "s": "Selçukluların kervansaray yaptırmasının amacı nedir?",
+     "adim": [
+      "Ticaret yolları üzerindeki tüccarların güvenliği",
+      "Konaklama ve hayvanların bakımı",
+      "Ticaret gelişince devlet ve halk zenginleşir"
+     ],
+     "cevap": "Ticaretin güvenli şekilde gelişmesi."
+    }
+   ],
+   "test": [
+    {
+     "s": "Anadolu'nun kapılarını Türklere açan savaş hangisidir?",
+     "o": [
+      "Dandanakan",
+      "Malazgirt",
+      "Kösedağ",
+      "Talas"
+     ],
+     "d": 1,
+     "c": "1071 Malazgirt."
+    },
+    {
+     "s": "Anadolu'nun Türk yurdu olduğunu kesinleştiren savaş hangisidir?",
+     "o": [
+      "Miryokefalon",
+      "Malazgirt",
+      "Kösedağ",
+      "Dandanakan"
+     ],
+     "d": 0,
+     "c": "1176."
+    },
+    {
+     "s": "İlk Türk donanmasını kuran beylik hangisidir?",
+     "o": [
+      "Artuklular",
+      "Çaka Beyliği",
+      "Saltuklular",
+      "Mengücekliler"
+     ],
+     "d": 1,
+     "c": "İzmir."
+    },
+    {
+     "s": "Kösedağ Savaşı'nda Türkiye Selçukluları Moğollara yenilmiştir.",
+     "dy": true,
+     "c": "1243."
+    },
+    {
+     "s": "Haçlı Seferleri'nin amacı Kudüs'ü almaktı.",
+     "dy": true,
+     "c": "Dinî ve ekonomik amaçlar."
+    },
+    {
+     "s": "Malazgirt Savaşı hangi yıl yapılmıştır?",
+     "d": [
+      "1071"
+     ],
+     "c": "1071.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Kök Türklerden Selçuklulara uzanan süreçte Türk kültüründe neler değişti, neler devam etti?",
+   "adim": [
+    "Değişen: din, alfabe, yerleşik hayat, mimari",
+    "Devam eden: kurultay geleneği (divan), töre ve adalet anlayışı, devlet kurma geleneği, at ve ordu kültürü"
+   ],
+   "cevap": "Din ve alfabe değişti; devlet geleneği ve adalet anlayışı devam etti."
+  },
+  {
+   "s": "Anadolu'da Selçuklu döneminden kalan bir eser türünü ve işlevini yazınız.",
+   "adim": [
+    "Darüşşifa: hastane",
+    "Örnek: Divriği Ulu Camii ve Darüşşifası (UNESCO)"
+   ],
+   "cevap": "Darüşşifa: sağlık hizmeti veren hastane (ör. Divriği)."
+  }
+ ],
+ "test": [
+  {
+   "s": "Türk adını resmî olarak kullanan ilk Türk devleti hangisidir?",
+   "o": [
+    "Asya Hun",
+    "Kök Türk",
+    "Uygur",
+    "Selçuklu"
+   ],
+   "d": 1,
+   "c": "Kök Türk."
+  },
+  {
+   "s": "Divan-ı Hikmet'in yazarı kimdir?",
+   "o": [
+    "Ahmet Yesevi",
+    "Yunus Emre",
+    "Mevlana",
+    "Hacı Bektaş-ı Veli"
+   ],
+   "d": 0,
+   "c": "Ahmet Yesevi."
+  },
+  {
+   "s": "Büyük Selçuklu Devleti hangi savaşla kurulmuştur?",
+   "o": [
+    "Dandanakan",
+    "Malazgirt",
+    "Talas",
+    "Kösedağ"
+   ],
+   "d": 0,
+   "c": "1040."
+  },
+  {
+   "s": "Cebirin kurucusu kabul edilen bilim insanı kimdir?",
+   "o": [
+    "Harezmî",
+    "İbn-i Sina",
+    "Farabi",
+    "Bîrûnî"
+   ],
+   "d": 0,
+   "c": "Harezmî."
+  },
+  {
+   "s": "Uygurlar kâğıt ve matbaayı kullanmıştır.",
+   "dy": true,
+   "c": "Yerleşik hayat."
+  },
+  {
+   "s": "Karahanlılar İslamiyet'i kabul etmemiştir.",
+   "dy": false,
+   "c": "İlk Müslüman Türk devletidir."
+  },
+  {
+   "s": "Hangisi Malazgirt'ten sonra kurulan ilk Türk beyliklerinden biridir?",
+   "o": [
+    "Saltuklular",
+    "Osmanlılar",
+    "Karamanoğulları",
+    "Uygurlar"
+   ],
+   "d": 0,
+   "c": "Erzurum."
+  },
+  {
+   "s": "Türkiye Selçuklu Devleti'nin kurucusu kimdir?",
+   "o": [
+    "Alparslan",
+    "Süleyman Şah",
+    "Tuğrul Bey",
+    "Melikşah"
+   ],
+   "d": 1,
+   "c": "Kutalmışoğlu Süleyman Şah."
+  },
+  {
+   "s": "Türkiye Selçuklularının uzun süre başkenti olan şehir hangisidir?",
+   "d": [
+    "konya"
+   ],
+   "c": "Konya."
+  },
+  {
+   "s": "Talas Savaşı hangi yıl yapılmıştır?",
+   "d": [
+    "751"
+   ],
+   "c": "751."
+  }
+ ]
+}

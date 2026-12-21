@@ -1,0 +1,304 @@
+{
+ "no": 3,
+ "ad": "Farklı Dünyalar",
+ "saat": 30,
+ "ciktilar": [
+  "TR.6.3.1",
+  "TR.6.3.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Düşünceyi geliştirme yolları",
+   "ciktilar": [
+    "TR.6.3.1 Metinde kullanılan düşünceyi geliştirme yollarını belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Düşünceyi geliştirme yolları",
+     "h": "<table class='t'><tr><th>Yol</th><th>Açıklama</th><th>Örnek (özgün)</th></tr><tr><td>Tanımlama</td><td>Bir kavramın ne olduğunu açıklar; \"... -dir\"</td><td>Eskimo, kutup bölgelerinde yaşayan halklara verilen addır.</td></tr><tr><td>Örnekleme</td><td>Düşünceyi somutlaştırmak için örnek verir</td><td>Bazı ülkelerde okula tekneyle gidilir; örneğin ...</td></tr><tr><td>Karşılaştırma</td><td>İki varlığın benzer/farklı yönlerini ortaya koyar</td><td>Mısır sıcak ve kurak, Norveç ise soğuk ve yağışlıdır.</td></tr><tr><td>Tanık gösterme</td><td>Ünlü birinin sözünden yararlanır</td><td>Mevlana \"Ne olursan ol gel\" der.</td></tr><tr><td>Sayısal veri</td><td>İstatistik ve rakamlarla destekler</td><td>Dünyada 7000'den fazla dil konuşulur.</td></tr><tr><td>Benzetme</td><td>Düşünceyi bir benzetmeyle açıklar</td><td>Dünya, büyük bir ailenin evi gibidir.</td></tr></table>"
+    },
+    {
+     "b": "Örnek metin",
+     "h": "<p><i>Örnek (özgün):</i> \"Norveç'te kış aylarında güneş birkaç saat görünür; buna karşın yazın gece yarısı bile hava aydınlıktır. Mısır'da ise yıl boyunca güneş eksik olmaz. Bu farklı yaşam koşulları insanların giyiminden yemeklerine kadar her şeyi etkiler. Örneğin Norveçliler balığı kurutarak saklarken Mısırlılar hurmayı güneşte kurutur.\"</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek metinde hangi düşünceyi geliştirme yolları kullanılmıştır?",
+     "adim": [
+      "Norveç ile Mısır'ın iklimi karşılaştırılmış",
+      "\"Örneğin\" ile somut örnekler verilmiş"
+     ],
+     "cevap": "Karşılaştırma ve örnekleme"
+    },
+    {
+     "s": "\"Dünyadaki çocukların yaklaşık üçte biri okula yürüyerek gider.\" cümlesinde hangi yol kullanılmıştır?",
+     "adim": [
+      "\"Üçte biri\" sayısal bir bilgidir",
+      "Düşünce rakamla desteklenmiş"
+     ],
+     "cevap": "Sayısal veri"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Atatürk 'Hayatta en hakiki mürşit ilimdir.' der.\" cümlesinde hangi yol kullanılmıştır?",
+     "o": [
+      "Tanımlama",
+      "Tanık gösterme",
+      "Sayısal veri",
+      "Karşılaştırma"
+     ],
+     "d": 1,
+     "c": "Ünlü kişinin sözü."
+    },
+    {
+     "s": "\"Kültür, bir toplumun maddi ve manevi değerlerinin bütünüdür.\" cümlesinde hangi yol vardır?",
+     "o": [
+      "Tanımlama",
+      "Örnekleme",
+      "Benzetme",
+      "Tanık gösterme"
+     ],
+     "d": 0,
+     "c": "Tanım."
+    },
+    {
+     "s": "Hangisi karşılaştırma örneğidir?",
+     "o": [
+      "Kitap insanın dostudur.",
+      "Köyde hayat sakin, şehirde ise hareketlidir.",
+      "Dünyada 8 milyar insan yaşar.",
+      "Örneğin elma."
+     ],
+     "d": 1,
+     "c": "Köy-şehir farkı."
+    },
+    {
+     "s": "Örnekleme düşünceyi somutlaştırır.",
+     "dy": true,
+     "c": "Somut örnek."
+    },
+    {
+     "s": "Sayısal veri kullanmak metnin inandırıcılığını azaltır.",
+     "dy": false,
+     "c": "Artırır."
+    },
+    {
+     "s": "Ünlü birinin sözünü kullanarak düşünceyi destekleme yoluna ne denir?",
+     "d": [
+      "tanık gösterme",
+      "alıntı",
+      "tanik gosterme"
+     ],
+     "c": "Tanık gösterme."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Zamirler (adıllar)",
+   "ciktilar": [
+    "TR.6.3.2 Zamirleri türlerine göre ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Zamir türleri",
+     "h": "<p><b>Zamir</b>, ismin yerini tutan sözcüktür.</p><table class='t'><tr><th>Tür</th><th>Örnek</th></tr><tr><td>Kişi (şahıs) zamiri</td><td>ben, sen, o, biz, siz, onlar</td></tr><tr><td>Dönüşlülük zamiri</td><td>kendi (kendim, kendin, kendisi)</td></tr><tr><td>İşaret zamiri</td><td>bu, şu, o, bunlar, şunlar, öteki, beriki</td></tr><tr><td>Belgisiz zamir</td><td>biri, birkaçı, hepsi, kimi, herkes, bazıları</td></tr><tr><td>Soru zamiri</td><td>kim, ne, hangisi, kaçı, neresi</td></tr><tr><td>İlgi zamiri</td><td>-ki (benimki, okulunki)</td></tr></table>"
+    },
+    {
+     "b": "Sıfat mı, zamir mi?",
+     "h": "<p>Aynı sözcük ismin önünde onu belirtirse <b>sıfat</b>, ismin yerine geçerse <b>zamir</b>dir.</p><table class='t'><tr><th>Sıfat</th><th>Zamir</th></tr><tr><td><b>Bu</b> kitap çok güzel.</td><td><b>Bu</b> çok güzel.</td></tr><tr><td><b>Bazı</b> öğrenciler geldi.</td><td><b>Bazıları</b> geldi.</td></tr><tr><td><b>Hangi</b> ülke?</td><td><b>Hangisi</b>?</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Onlar Eskimoların hayatını merak ediyordu; kimi buz evlerini, kimi kızakları sordu.\" cümlesindeki zamirleri türleriyle belirtiniz.",
+     "adim": [
+      "\"Onlar\": kişi zamiri",
+      "\"kimi\": belgisiz zamir (iki kez)"
+     ],
+     "cevap": "Onlar (kişi), kimi (belgisiz)"
+    },
+    {
+     "s": "\"Benim kalemim kırıldı, seninkini verir misin?\" cümlesindeki ilgi zamirini bulunuz.",
+     "adim": [
+      "\"senin\" + \"-ki\" (senin kalemin yerine)",
+      "-ki ismin yerini tutuyor"
+     ],
+     "cevap": "seninki (ilgi zamiri -ki)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi dönüşlülük zamiridir?",
+     "o": [
+      "ben",
+      "kendi",
+      "bu",
+      "kim"
+     ],
+     "d": 1,
+     "c": "kendi."
+    },
+    {
+     "s": "Hangi cümlede \"şu\" zamirdir?",
+     "o": [
+      "Şu ev bizim.",
+      "Şunu bana ver.",
+      "Şu kalem kırık.",
+      "Şu yoldan gidelim."
+     ],
+     "d": 1,
+     "c": "İsmin yerinde."
+    },
+    {
+     "s": "\"Herkes bayrağı selamladı.\" cümlesindeki zamir türü nedir?",
+     "o": [
+      "Kişi",
+      "Belgisiz",
+      "Soru",
+      "İşaret"
+     ],
+     "d": 1,
+     "c": "Belgisiz."
+    },
+    {
+     "s": "Zamirler ismin yerini tutar.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "\"Hangi kitabı okudun?\" cümlesinde \"hangi\" soru zamiridir.",
+     "dy": false,
+     "c": "Soru sıfatıdır; ismi belirtir."
+    },
+    {
+     "s": "\"Ben, sen, o, biz, siz, onlar\" hangi zamir türüdür?",
+     "d": [
+      "kişi zamiri",
+      "şahıs zamiri",
+      "kisi zamiri"
+     ],
+     "c": "Kişi zamiri."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Farklı bir ülkeyi tanıtan bir paragraf yazarken hangi düşünceyi geliştirme yollarını kullanırsınız?",
+   "adim": [
+    "Tanımlama: ülkenin nerede olduğu",
+    "Sayısal veri: nüfus, sıcaklık",
+    "Karşılaştırma: Türkiye ile benzerlik ve farklar",
+    "Örnekleme: yemek, bayram örnekleri"
+   ],
+   "cevap": "Tanımlama, sayısal veri, karşılaştırma ve örnekleme."
+  },
+  {
+   "s": "\"Bunlar Japonya'dan getirilen hediyeler. Hangisini istersin?\" cümlelerindeki zamirleri belirleyiniz.",
+   "adim": [
+    "\"Bunlar\": işaret zamiri",
+    "\"Hangisini\": soru zamiri"
+   ],
+   "cevap": "Bunlar (işaret), hangisi (soru)"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Biri kapıyı çaldı.\" cümlesindeki zamir türü nedir?",
+   "o": [
+    "Belgisiz",
+    "Kişi",
+    "Soru",
+    "Dönüşlülük"
+   ],
+   "d": 0,
+   "c": "Biri."
+  },
+  {
+   "s": "Hangi cümlede tanımlama yapılmıştır?",
+   "o": [
+    "Fabl, hayvanların konuşturulduğu öğretici hikâyedir.",
+    "Fabllar eğlencelidir.",
+    "Örneğin Ağustos Böceği ile Karınca.",
+    "İki fabl okudum."
+   ],
+   "d": 0,
+   "c": "Tanım."
+  },
+  {
+   "s": "Hangisinde soru zamiri vardır?",
+   "o": [
+    "Kim geldi?",
+    "Hangi ülke?",
+    "Kaç kişi?",
+    "Ne zaman?"
+   ],
+   "d": 0,
+   "c": "Kim."
+  },
+  {
+   "s": "\"Kutup bölgelerinde sıcaklık -50 dereceye kadar düşer.\" cümlesinde hangi yol vardır?",
+   "o": [
+    "Sayısal veri",
+    "Tanık gösterme",
+    "Benzetme",
+    "Tanımlama"
+   ],
+   "d": 0,
+   "c": "Rakam."
+  },
+  {
+   "s": "\"Kendim yaptım.\" cümlesinde dönüşlülük zamiri vardır.",
+   "dy": true,
+   "c": "Kendim."
+  },
+  {
+   "s": "Benzetme bir düşünceyi geliştirme yolu olarak kullanılabilir.",
+   "dy": true,
+   "c": "Yol."
+  },
+  {
+   "s": "\"Bazı ülkelerde kış çok uzun sürer.\" cümlesinde \"bazı\" nedir?",
+   "o": [
+    "Belgisiz sıfat",
+    "Belgisiz zamir",
+    "İşaret sıfatı",
+    "Kişi zamiri"
+   ],
+   "d": 0,
+   "c": "İsmi belirtiyor."
+  },
+  {
+   "s": "Hangisi ilgi zamiri içerir?",
+   "o": [
+    "Bizimki daha büyük.",
+    "Bizim ev büyük.",
+    "Biz geldik.",
+    "Bize geldi."
+   ],
+   "d": 0,
+   "c": "Bizimki."
+  },
+  {
+   "s": "İsmin yerini tutan sözcüklere ne ad verilir?",
+   "d": [
+    "zamir",
+    "adıl",
+    "adil"
+   ],
+   "c": "Zamir (adıl)."
+  },
+  {
+   "s": "İki varlığın benzer ve farklı yönlerini ortaya koyma yoluna ne denir?",
+   "d": [
+    "karşılaştırma",
+    "karsilastirma"
+   ],
+   "c": "Karşılaştırma."
+  }
+ ]
+}

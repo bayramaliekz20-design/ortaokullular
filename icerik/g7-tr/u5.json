@@ -1,0 +1,302 @@
+{
+ "no": 5,
+ "ad": "Okuma Kültürü",
+ "saat": 25,
+ "ciktilar": [
+  "TR.7.5.1",
+  "TR.7.5.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Zarflar (belirteçler)",
+   "ciktilar": [
+    "TR.7.5.1 Zarfları türlerine göre ayırt eder"
+   ],
+   "anlatim": [
+    {
+     "b": "Zarf nedir?",
+     "h": "<p><b>Zarf</b>; fiillerin, fiilimsilerin, sıfatların ya da başka zarfların anlamını zaman, durum, miktar, yer-yön ve soru bakımından niteleyen sözcüklerdir.</p><table class='t'><tr><th>Tür</th><th>Soru</th><th>Örnek</th></tr><tr><td>Zaman zarfı</td><td>Ne zaman?</td><td>Kitabı <b>dün</b> bitirdim. <b>Akşam</b> okuruz.</td></tr><tr><td>Durum (hâl) zarfı</td><td>Nasıl?</td><td>Sayfaları <b>yavaş yavaş</b> çevirdi. <b>Sessizce</b> okudu.</td></tr><tr><td>Miktar (azlık-çokluk) zarfı</td><td>Ne kadar?</td><td><b>Çok</b> okur. <b>En</b> sevdiğim kitap. <b>Daha</b> güzel.</td></tr><tr><td>Yer-yön zarfı</td><td>Nereye? (ek almadan)</td><td><b>İçeri</b> girdi. <b>Yukarı</b> çıktı. <b>Geri</b> döndü.</td></tr><tr><td>Soru zarfı</td><td>Fiili soru yoluyla belirtir</td><td><b>Ne zaman</b> okuyacaksın? <b>Niçin</b> gelmedin?</td></tr></table>"
+    },
+    {
+     "b": "Zarf mı, sıfat mı, isim mi?",
+     "h": "<p>Aynı sözcük farklı görevlerde kullanılabilir:</p><ul><li><b>Güzel</b> kitap okudum. → sıfat (ismi niteler)</li><li><b>Güzel</b> okudu. → zarf (fiili niteler)</li><li><b>İçeri</b> girdi. → zarf / <b>İçeriye</b> girdi. → isim (yönelme eki aldı)</li><li><b>Akşam</b> geldi. → zarf / <b>Akşamı</b> bekledik. → isim</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Kütüphaneye dün akşam geldim, raflara uzun uzun baktım ve çok güzel bir roman seçtim.\" cümlesindeki zarfları türleriyle belirtiniz.",
+     "adim": [
+      "dün akşam: zaman zarfı (geldim)",
+      "uzun uzun: durum zarfı (baktım)",
+      "çok: miktar zarfı (güzel sıfatını niteliyor)",
+      "\"güzel\": romanı niteleyen sıfat"
+     ],
+     "cevap": "dün akşam (zaman), uzun uzun (durum), çok (miktar)"
+    },
+    {
+     "s": "\"Yukarı çık\" ile \"Yukarıya çık\" arasındaki fark nedir?",
+     "adim": [
+      "\"Yukarı\" ek almadan yön bildiriyor → yer-yön zarfı",
+      "\"Yukarıya\" yönelme eki almış → isim"
+     ],
+     "cevap": "İlkinde zarf, ikincisinde isim."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Kitabı dikkatle okudu.\" cümlesindeki zarf türü nedir?",
+     "o": [
+      "Zaman",
+      "Durum",
+      "Miktar",
+      "Yer-yön"
+     ],
+     "d": 1,
+     "c": "Nasıl?"
+    },
+    {
+     "s": "Hangi cümlede miktar zarfı vardır?",
+     "o": [
+      "Az okudu.",
+      "Erken geldi.",
+      "Geri döndü.",
+      "Hızlı yazdı."
+     ],
+     "d": 0,
+     "c": "Ne kadar?"
+    },
+    {
+     "s": "Hangi cümlede \"güzel\" zarftır?",
+     "o": [
+      "Güzel bir gün.",
+      "Güzel resim çizdi.",
+      "Çok güzel konuştu.",
+      "Güzel çiçekler."
+     ],
+     "d": 2,
+     "c": "Fiili niteler."
+    },
+    {
+     "s": "Yer-yön zarfları ek almadan kullanılır.",
+     "dy": true,
+     "c": "Ek alırsa isim olur."
+    },
+    {
+     "s": "\"Ne zaman geleceksin?\" cümlesinde soru zamiri vardır.",
+     "dy": false,
+     "c": "Soru zarfıdır."
+    },
+    {
+     "s": "\"Ne zaman?\" sorusuna cevap veren zarf türü hangisidir?",
+     "d": [
+      "zaman zarfı",
+      "zaman"
+     ],
+     "c": "Zaman zarfı."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Paragrafta anlam",
+   "ciktilar": [
+    "TR.7.5.2 Paragrafın konusunu, ana düşüncesini, yardımcı düşüncelerini ve yapısını belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Paragrafın yapısı",
+     "h": "<ul><li><b>Giriş cümlesi</b>: Paragrafa başlangıç olur; genel bir yargı içerir; \"bu, ancak, çünkü\" gibi bağlayıcılarla başlamaz.</li><li><b>Gelişme</b>: Düşünce açıklanır, örneklenir.</li><li><b>Sonuç cümlesi</b>: Paragrafı bağlar; genellikle ana düşünce buradadır.</li><li><b>Akışı bozan cümle</b>: Konu dışına çıkan, anlam bütünlüğünü bozan cümledir.</li></ul>"
+    },
+    {
+     "b": "Örnek paragraf",
+     "h": "<p><i>Örnek (özgün):</i> \"(I) Kitaplar insanı farklı dünyalara taşır. (II) Bir romanla Orta Asya bozkırlarında at koşturur, bir gezi kitabıyla Kutup'ta yürürüz. (III) Okudukça hayal gücümüz genişler, kelime dağarcığımız zenginleşir. (IV) Kütüphanemizin yeni boyası da çok güzel olmuş. (V) Bu yüzden okumak, insanın kendine yapabileceği en güzel yatırımdır.\"</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Örnek paragrafın ana düşüncesi nedir ve akışı bozan cümle hangisidir?",
+     "adim": [
+      "Son cümle (V) sonuç ve ana düşünceyi verir",
+      "IV. cümle kütüphanenin boyasından söz ediyor → konu dışı"
+     ],
+     "cevap": "Ana düşünce: Okumak insanın kendine yapabileceği en güzel yatırımdır; akışı bozan cümle IV."
+    },
+    {
+     "s": "Örnek paragrafta hangi düşünceyi geliştirme yolu kullanılmıştır?",
+     "adim": [
+      "II. cümle somut örnekler veriyor (bozkır, Kutup)"
+     ],
+     "cevap": "Örnekleme"
+    }
+   ],
+   "test": [
+    {
+     "s": "Paragrafın giriş cümlesi hangi özelliği taşır?",
+     "o": [
+      "\"Bu nedenle\" ile başlar",
+      "Genel bir yargı bildirir",
+      "Örnek verir",
+      "Soru sorar"
+     ],
+     "d": 1,
+     "c": "Genel yargı."
+    },
+    {
+     "s": "Ana düşünce genellikle paragrafın neresinde bulunur?",
+     "o": [
+      "Yalnızca ortasında",
+      "Giriş veya sonuç cümlesinde",
+      "Hiçbir yerde",
+      "Başlıkta"
+     ],
+     "d": 1,
+     "c": "Başta ya da sonda."
+    },
+    {
+     "s": "Konu dışına çıkan cümleye ne ad verilir?",
+     "o": [
+      "Giriş cümlesi",
+      "Akışı bozan cümle",
+      "Sonuç cümlesi",
+      "Ana düşünce"
+     ],
+     "d": 1,
+     "c": "Akışı bozar."
+    },
+    {
+     "s": "\"Çünkü\" ile başlayan bir cümle giriş cümlesi olamaz.",
+     "dy": true,
+     "c": "Önceki cümleye bağlıdır."
+    },
+    {
+     "s": "Yardımcı düşünceler ana düşünceyi destekler.",
+     "dy": true,
+     "c": "Destek."
+    },
+    {
+     "s": "Paragrafta yazarın okura vermek istediği temel mesaja ne denir?",
+     "d": [
+      "ana düşünce",
+      "ana fikir"
+     ],
+     "c": "Ana düşünce."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Dijital okuma ile basılı kitap okumayı karşılaştıran bir paragraf yazınız ve içinde iki zarf kullanınız.",
+   "adim": [
+    "Karşılaştırma yapılmalı",
+    "Zarf: \"daha kolay\" (miktar), \"dikkatle\" (durum)"
+   ],
+   "cevap": "Örnek: \"Dijital kitaplar daha kolay taşınır; basılı kitaplar ise dikkatle okunmaya daha uygundur.\""
+  },
+  {
+   "s": "\"Kitaplarla kurulan dostluk\" başlıklı bir paragrafın ana düşüncesi ne olabilir?",
+   "adim": [
+    "Başlık kitapları dosta benzetiyor",
+    "Kitaplar insanın yanında olur, öğretir, teselli eder"
+   ],
+   "cevap": "Kitaplar insanın her zaman yanında olan, öğreten ve yol gösteren dostlarıdır."
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Sabah erkenden kütüphaneye gitti.\" cümlesindeki zaman zarfı hangisidir?",
+   "o": [
+    "sabah erkenden",
+    "kütüphaneye",
+    "gitti",
+    "hiçbiri"
+   ],
+   "d": 0,
+   "c": "Ne zaman?"
+  },
+  {
+   "s": "Hangisinde \"geri\" sözcüğü zarftır?",
+   "o": [
+    "Geri döndü.",
+    "Gerisini sonra anlat.",
+    "Geride kaldı.",
+    "Geriye baktı."
+   ],
+   "d": 0,
+   "c": "Ek almamış."
+  },
+  {
+   "s": "\"En çok sevdiğim kitap\" ifadesinde \"en\" hangi sözcüğü niteler?",
+   "o": [
+    "çok",
+    "sevdiğim",
+    "kitap",
+    "hiçbiri"
+   ],
+   "d": 0,
+   "c": "Zarf zarfı niteler."
+  },
+  {
+   "s": "Hangisi paragrafta sonuç cümlesinde sık kullanılan ifadedir?",
+   "o": [
+    "Bu yüzden",
+    "Örneğin",
+    "Birincisi",
+    "Ayrıca"
+   ],
+   "d": 0,
+   "c": "Sonuç bildirir."
+  },
+  {
+   "s": "Zarflar sıfatları da niteleyebilir.",
+   "dy": true,
+   "c": "Çok güzel."
+  },
+  {
+   "s": "Akışı bozan cümle paragrafın ana düşüncesini destekler.",
+   "dy": false,
+   "c": "Bozar."
+  },
+  {
+   "s": "\"Niçin bu kitabı seçtin?\" cümlesindeki zarf türü nedir?",
+   "o": [
+    "Soru zarfı",
+    "Durum zarfı",
+    "Zaman zarfı",
+    "Miktar zarfı"
+   ],
+   "d": 0,
+   "c": "Niçin."
+  },
+  {
+   "s": "Paragrafı başlatmaya en uygun cümle hangisidir?",
+   "o": [
+    "Ancak herkes böyle düşünmez.",
+    "Okuma alışkanlığı küçük yaşta kazanılır.",
+    "Bu yüzden kitap okumalıyız.",
+    "Çünkü kitaplar öğretir."
+   ],
+   "d": 1,
+   "c": "Genel yargı."
+  },
+  {
+   "s": "\"Yavaşça okudu.\" cümlesindeki zarf türü nedir?",
+   "d": [
+    "durum zarfı",
+    "hâl zarfı",
+    "durum",
+    "hal zarfı"
+   ],
+   "c": "Durum zarfı."
+  },
+  {
+   "s": "Paragrafta konu dışına çıkan cümleye ne ad verilir?",
+   "d": [
+    "akışı bozan cümle",
+    "akisi bozan cumle"
+   ],
+   "c": "Akışı bozan cümle."
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "no": 2,
+ "ad": "Evimiz Dünya",
+ "saat": 20,
+ "ciktilar": [
+  "SB.5.2.1",
+  "SB.5.2.2",
+  "SB.5.2.3",
+  "SB.5.2.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Yaşadığımız ilin konumu ve çevresi",
+   "ciktilar": [
+    "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
+    "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Göreceli konum",
+     "h": "<p>Bir yerin <b>çevresindeki yerlere göre</b> anlatılan konumuna <b>göreceli (özel) konum</b> denir. Örnek: \"İstanbul, Marmara Denizi kıyısında, Asya ile Avrupa arasındadır.\"</p><p>Göreceli konum anlatılırken komşu iller, denizler, dağlar, akarsular ve <b>yönler</b> kullanılır. Ana yönler: kuzey, güney, doğu, batı. Ara yönler: kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Haritada üst taraf genellikle kuzeydir.</p>"
+    },
+    {
+     "b": "Doğal ve beşerî çevre",
+     "h": "<table class='t'><tr><th>Doğal çevre</th><th>Beşerî çevre</th></tr><tr><td>İnsan eli değmeden oluşan unsurlar</td><td>İnsanların oluşturduğu unsurlar</td></tr><tr><td>Dağ, ova, akarsu, göl, orman, iklim</td><td>Bina, yol, köprü, baraj, fabrika, tarla</td></tr></table><p>Çevre zamanla değişir. <b>Nedenler</b>: nüfus artışı, göç, sanayileşme, şehirleşme, teknoloji, doğal afetler. <b>Sonuçlar</b>: tarım alanlarının konuta dönüşmesi, ormanların azalması, ulaşımın gelişmesi, hava ve su kirliliği. Değişimin olumlu ve olumsuz sonuçları vardır.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Ankara'nın göreceli konumunu anlatan bir cümle yazınız.",
+     "adim": [
+      "Göreceli konum çevredeki yerlere göre anlatılır",
+      "Ankara İç Anadolu Bölgesi'nde, Kırıkkale'nin batısında, Eskişehir'in doğusundadır"
+     ],
+     "cevap": "Ankara, İç Anadolu Bölgesi'nde; doğusunda Kırıkkale, batısında Eskişehir bulunur."
+    },
+    {
+     "s": "Bir ovada fabrikalar kurulunca hangi değişimler olur?",
+     "adim": [
+      "Neden: sanayileşme",
+      "Olumlu: iş imkânı, göç ile nüfus artışı",
+      "Olumsuz: tarım alanı kaybı, kirlilik"
+     ],
+     "cevap": "İş imkânı artar; tarım alanları azalır, kirlilik oluşabilir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi göreceli konum ifadesidir?",
+     "o": [
+      "Türkiye Kuzey Yarım Küre'dedir ve 26°-45° doğu boylamları arasındadır",
+      "Sinop Karadeniz kıyısındadır",
+      "Dünya yuvarlaktır",
+      "Ekvator 0° paralelidir"
+     ],
+     "d": 1,
+     "c": "Çevredeki denize göre anlatılmıştır."
+    },
+    {
+     "s": "Hangisi beşerî çevre unsurudur?",
+     "o": [
+      "Göl",
+      "Dağ",
+      "Baraj",
+      "Orman"
+     ],
+     "d": 2,
+     "c": "İnsan yapımı."
+    },
+    {
+     "s": "Kuzey ile doğu arasındaki ara yön hangisidir?",
+     "o": [
+      "Kuzeybatı",
+      "Kuzeydoğu",
+      "Güneydoğu",
+      "Güneybatı"
+     ],
+     "d": 1,
+     "c": "Kuzeydoğu."
+    },
+    {
+     "s": "Şehirleşme ile tarım alanları azalabilir.",
+     "dy": true,
+     "c": "Tarlalar konuta dönüşür."
+    },
+    {
+     "s": "Doğal çevre unsurları insanlar tarafından yapılır.",
+     "dy": false,
+     "c": "Kendiliğinden oluşur."
+    },
+    {
+     "s": "Bir yerin çevresindeki yerlere göre anlatılan konumuna ne denir?",
+     "d": [
+      "göreceli konum",
+      "özel konum",
+      "goreceli konum"
+     ],
+     "c": "Göreceli (özel) konum."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Afetler ve afet bilinci",
+   "ciktilar": [
+    "SB.5.2.3 Yaşadığı ilde meydana gelebilecek afetlerin etkilerini azaltmaya yönelik farkındalık etkinliği fikrini eyleme dönüştürebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Afet türleri",
+     "h": "<table class='t'><tr><th>Afet</th><th>Nerede sık görülür?</th><th>Korunma</th></tr><tr><td>Deprem</td><td>Fay hatları (Türkiye'nin büyük bölümü)</td><td>Sağlam bina, eşyaları sabitleme, çök-kapan-tutun</td></tr><tr><td>Sel</td><td>Akarsu yatakları, yoğun yağışlı yerler</td><td>Dere yataklarına yapı yapmamak</td></tr><tr><td>Heyelan</td><td>Karadeniz gibi eğimli ve yağışlı yerler</td><td>Ağaçlandırma, istinat duvarı</td></tr><tr><td>Çığ</td><td>Kışın karlı, eğimli dağlık yerler (Doğu Anadolu)</td><td>Çığ uyarılarına uymak, ağaçlandırma</td></tr><tr><td>Orman yangını</td><td>Sıcak ve kuru yaz mevsimi (Akdeniz, Ege)</td><td>Ormanda ateş yakmamak, cam atmamak</td></tr></table>"
+    },
+    {
+     "b": "Afete hazırlık",
+     "h": "<p>Afetleri önleyemesek de <b>zararlarını azaltabiliriz</b>:</p><ul><li><b>Afet ve acil durum çantası</b>: su, konserve, el feneri, pil, düdük, ilk yardım malzemesi, kimlik fotokopileri.</li><li><b>Aile afet planı</b>: toplanma alanı, iletişim kişisi.</li><li>Okulda deprem ve yangın tatbikatları.</li><li>Acil durumda <b>112</b> aranır. AFAD ve e-Devlet üzerinden toplanma alanları öğrenilebilir.</li></ul>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Deprem anında sınıfta ne yapılmalıdır?",
+     "adim": [
+      "Paniğe kapılmadan sıranın yanına çökülür",
+      "Baş ve boyun kollarla korunur (kapan)",
+      "Sağlam bir yere tutunulur",
+      "Sarsıntı bitince düzenli şekilde toplanma alanına gidilir"
+     ],
+     "cevap": "Çök-kapan-tutun hareketi yapılır."
+    },
+    {
+     "s": "Karadeniz Bölgesi'nde heyelanın sık görülmesinin nedenleri nelerdir?",
+     "adim": [
+      "Çok yağış alır",
+      "Arazi eğimlidir",
+      "Yanlış yapılaşma ve ağaç kesimi"
+     ],
+     "cevap": "Bol yağış ve eğimli arazi."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi afet ve acil durum çantasında bulunmalıdır?",
+     "o": [
+      "Oyun konsolu",
+      "El feneri ve düdük",
+      "Süs eşyası",
+      "Ağır kitaplar"
+     ],
+     "d": 1,
+     "c": "Gerekli malzeme."
+    },
+    {
+     "s": "Dere yatağına ev yapmak hangi afetin zararını artırır?",
+     "o": [
+      "Çığ",
+      "Sel",
+      "Deprem",
+      "Kuraklık"
+     ],
+     "d": 1,
+     "c": "Sel suları yatağa döner."
+    },
+    {
+     "s": "Acil durumlarda aranan numara hangisidir?",
+     "o": [
+      "112",
+      "115",
+      "100",
+      "121"
+     ],
+     "d": 0,
+     "c": "112 Acil Çağrı."
+    },
+    {
+     "s": "Afetleri tamamen önleyemesek de zararlarını azaltabiliriz.",
+     "dy": true,
+     "c": "Hazırlık ile."
+    },
+    {
+     "s": "Çığ en çok yaz aylarında ovalarda görülür.",
+     "dy": false,
+     "c": "Kışın karlı, eğimli yerlerde görülür."
+    },
+    {
+     "s": "Deprem anında yapılan koruyucu hareket hangisidir? (üç kelime, tire ile)",
+     "d": [
+      "çök-kapan-tutun",
+      "çök kapan tutun",
+      "cok-kapan-tutun"
+     ],
+     "c": "Çök-kapan-tutun."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Ülkemizin kara komşuları",
+   "ciktilar": [
+    "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Kara komşularımız",
+     "h": "<table class='t'><tr><th>Yön</th><th>Komşu</th><th>Başkent</th></tr><tr><td>Kuzeybatı</td><td>Bulgaristan</td><td>Sofya</td></tr><tr><td>Batı</td><td>Yunanistan</td><td>Atina</td></tr><tr><td>Kuzeydoğu</td><td>Gürcistan</td><td>Tiflis</td></tr><tr><td>Doğu</td><td>Ermenistan</td><td>Erivan</td></tr><tr><td>Doğu</td><td>Azerbaycan (Nahçıvan Özerk Cumhuriyeti)</td><td>Bakü (Nahçıvan şehri)</td></tr><tr><td>Doğu</td><td>İran</td><td>Tahran</td></tr><tr><td>Güneydoğu</td><td>Irak</td><td>Bağdat</td></tr><tr><td>Güney</td><td>Suriye</td><td>Şam</td></tr></table><p>Türkiye'nin <b>8 kara komşusu</b> vardır. En uzun kara sınırımız <b>Suriye</b> ile, en kısa sınırımız <b>Nahçıvan (Azerbaycan)</b> ile dir.</p>"
+    },
+    {
+     "b": "Komşularla ilişkiler",
+     "h": "<p>Komşu ülkelerle ticaret, turizm, eğitim ve kültür alanlarında ilişkilerimiz vardır. Azerbaycan ile aynı soydan gelir, benzer bir dil konuşuruz (\"bir millet iki devlet\"). Sınır kapıları ticaret ve ulaşımı sağlar: Kapıkule (Bulgaristan), Sarp (Gürcistan), Gürbulak (İran), Habur (Irak), Dilucu (Nahçıvan).</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Türkiye'nin kara sınırı olan ülkeleri batıdan doğuya doğru sınıflandırınız.",
+     "adim": [
+      "Avrupa yakası: Yunanistan, Bulgaristan",
+      "Kuzeydoğu: Gürcistan, Ermenistan, Azerbaycan-Nahçıvan",
+      "Doğu-güney: İran, Irak, Suriye"
+     ],
+     "cevap": "Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak, Suriye"
+    },
+    {
+     "s": "Habur sınır kapısı hangi ülkeye açılır?",
+     "adim": [
+      "Habur Şırnak'tadır",
+      "Güneydoğu sınırında Irak'a açılır"
+     ],
+     "cevap": "Irak"
+    }
+   ],
+   "test": [
+    {
+     "s": "Türkiye'nin en uzun kara sınırı hangi ülkeyledir?",
+     "o": [
+      "İran",
+      "Irak",
+      "Suriye",
+      "Yunanistan"
+     ],
+     "d": 2,
+     "c": "Suriye."
+    },
+    {
+     "s": "Gürcistan'ın başkenti hangisidir?",
+     "o": [
+      "Tiflis",
+      "Bakü",
+      "Erivan",
+      "Sofya"
+     ],
+     "d": 0,
+     "c": "Tiflis."
+    },
+    {
+     "s": "Hangisi Türkiye'nin kara komşusu değildir?",
+     "o": [
+      "Bulgaristan",
+      "İran",
+      "Rusya",
+      "Ermenistan"
+     ],
+     "d": 2,
+     "c": "Rusya ile deniz yoluyla komşuyuz."
+    },
+    {
+     "s": "Türkiye'nin en kısa kara sınırı Nahçıvan iledir.",
+     "dy": true,
+     "c": "Yaklaşık 10 km."
+    },
+    {
+     "s": "Kapıkule sınır kapısı İran'a açılır.",
+     "dy": false,
+     "c": "Bulgaristan'a açılır."
+    },
+    {
+     "s": "Türkiye'nin kaç kara komşusu vardır?",
+     "d": [
+      "8"
+     ],
+     "c": "Sekiz.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir ilde ormanlık alanlar azalıp yerleşim alanları genişliyor. Bu durumun afetlerle ilişkisi var mıdır?",
+   "adim": [
+    "Orman azalınca toprak tutulamaz",
+    "Sel ve heyelan riski artar",
+    "Beşerî çevre doğal çevreyi değiştirir"
+   ],
+   "cevap": "Evet; orman kaybı sel ve heyelan riskini artırır."
+  },
+  {
+   "s": "İran'dan Türkiye'ye gelen bir tır hangi sınır kapısını kullanabilir ve hangi ilimize girer?",
+   "adim": [
+    "İran sınırında Gürbulak kapısı bulunur",
+    "Gürbulak Ağrı ilindedir"
+   ],
+   "cevap": "Gürbulak; Ağrı"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi doğal çevredeki bir değişimin nedenidir?",
+   "o": [
+    "Deprem",
+    "Bina yapılması",
+    "Yol açılması",
+    "Fabrika kurulması"
+   ],
+   "d": 0,
+   "c": "Doğal bir olay."
+  },
+  {
+   "s": "Hangisi Akdeniz ve Ege kıyılarında yazın sık görülen afettir?",
+   "o": [
+    "Çığ",
+    "Orman yangını",
+    "Heyelan",
+    "Tsunami"
+   ],
+   "d": 1,
+   "c": "Sıcak ve kuru yaz."
+  },
+  {
+   "s": "Haritalarda üst kenar genellikle hangi yönü gösterir?",
+   "o": [
+    "Güney",
+    "Doğu",
+    "Kuzey",
+    "Batı"
+   ],
+   "d": 2,
+   "c": "Kuzey."
+  },
+  {
+   "s": "Bakü hangi ülkenin başkentidir?",
+   "o": [
+    "Azerbaycan",
+    "Gürcistan",
+    "Ermenistan",
+    "İran"
+   ],
+   "d": 0,
+   "c": "Azerbaycan."
+  },
+  {
+   "s": "Göreceli konum anlatılırken yönlerden yararlanılır.",
+   "dy": true,
+   "c": "Kuzeyinde, doğusunda..."
+  },
+  {
+   "s": "Aile afet planında bir toplanma alanı belirlenmelidir.",
+   "dy": true,
+   "c": "Buluşma için."
+  },
+  {
+   "s": "Hangisi afet zararlarını azaltmaya yönelik bir davranış değildir?",
+   "o": [
+    "Eşyaları duvara sabitlemek",
+    "Tatbikatlara katılmak",
+    "Sağlam olmayan binada oturmaya devam etmek",
+    "Acil durum çantası hazırlamak"
+   ],
+   "d": 2,
+   "c": "Riski artırır."
+  },
+  {
+   "s": "Sarp sınır kapısı hangi ülkeye açılır?",
+   "o": [
+    "Gürcistan",
+    "Bulgaristan",
+    "Irak",
+    "Suriye"
+   ],
+   "d": 0,
+   "c": "Artvin-Gürcistan."
+  },
+  {
+   "s": "İnsanların oluşturduğu bina, yol, köprü gibi unsurların oluşturduğu çevreye ne denir?",
+   "d": [
+    "beşerî çevre",
+    "beseri cevre",
+    "beşeri çevre"
+   ],
+   "c": "Beşerî çevre."
+  },
+  {
+   "s": "Suriye'nin başkenti hangi şehirdir?",
+   "d": [
+    "şam",
+    "sam"
+   ],
+   "c": "Şam."
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "no": 4,
+ "ad": "Yaşayan Demokrasimiz",
+ "saat": 20,
+ "ciktilar": [
+  "SB.7.4.1",
+  "SB.7.4.2",
+  "SB.7.4.3",
+  "SB.7.4.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Türkiye Cumhuriyeti'nin nitelikleri ve yönetim yapısı",
+   "ciktilar": [
+    "SB.7.4.1 Türkiye Cumhuriyeti'nin temel niteliklerini özetleyebilme",
+    "SB.7.4.2 Türkiye Cumhuriyeti Devleti'nin yönetim yapısını çözümleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Cumhuriyetin nitelikleri",
+     "h": "<p>Anayasa'nın 2. maddesine göre Türkiye Cumhuriyeti; <b>demokratik, laik ve sosyal bir hukuk devletidir</b>. Atatürk milliyetçiliğine bağlıdır ve insan haklarına saygılıdır.</p><table class='t'><tr><th>Nitelik</th><th>Anlamı</th></tr><tr><td>Demokratik</td><td>Egemenlik kayıtsız şartsız milletindir; seçimlerle yönetim</td></tr><tr><td>Laik</td><td>Din ve devlet işleri birbirinden ayrıdır; din ve vicdan özgürlüğü güvencededir</td></tr><tr><td>Sosyal devlet</td><td>Vatandaşların refahını, sağlık, eğitim ve sosyal güvenliğini gözetir</td></tr><tr><td>Hukuk devleti</td><td>Devlet ve vatandaşlar kanunlara bağlıdır; yargı yolu herkese açıktır</td></tr></table>"
+    },
+    {
+     "b": "Yönetim yapısı",
+     "h": "<p>Devlet gücü: <b>yasama</b> (TBMM), <b>yürütme</b> (Cumhurbaşkanı), <b>yargı</b> (bağımsız mahkemeler; Anayasa Mahkemesi, Yargıtay, Danıştay).</p><table class='t'><tr><th>Merkezî yönetim</th><th>Yerel yönetim</th></tr><tr><td>Cumhurbaşkanı, bakanlıklar</td><td>Belediyeler (seçimle belediye başkanı ve meclis)</td></tr><tr><td>İl: vali (atanır)</td><td>İl özel idaresi</td></tr><tr><td>İlçe: kaymakam (atanır)</td><td>Köy: muhtar ve ihtiyar heyeti (seçilir)</td></tr></table>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir vatandaşın bir idari karara karşı mahkemeye başvurabilmesi Cumhuriyetin hangi niteliğiyle ilgilidir?",
+     "adim": [
+      "Devlet de kanunlara bağlıdır",
+      "Yargı yolu herkese açıktır"
+     ],
+     "cevap": "Hukuk devleti"
+    },
+    {
+     "s": "Vali ile belediye başkanını göreve geliş şekline göre karşılaştırınız.",
+     "adim": [
+      "Vali merkezî yönetimin temsilcisidir, atanır",
+      "Belediye başkanı yerel yönetimin başıdır, halk tarafından seçilir"
+     ],
+     "cevap": "Vali atanır; belediye başkanı seçilir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Din ve devlet işlerinin birbirinden ayrı olması hangi niteliktir?",
+     "o": [
+      "Sosyal devlet",
+      "Laiklik",
+      "Hukuk devleti",
+      "Cumhuriyet"
+     ],
+     "d": 1,
+     "c": "Laik."
+    },
+    {
+     "s": "İlçede merkezî yönetimi temsil eden kişi kimdir?",
+     "o": [
+      "Muhtar",
+      "Kaymakam",
+      "Belediye başkanı",
+      "Vali"
+     ],
+     "d": 1,
+     "c": "Kaymakam."
+    },
+    {
+     "s": "Hangisi yerel yönetim birimidir?",
+     "o": [
+      "Bakanlık",
+      "Valilik",
+      "Belediye",
+      "Kaymakamlık"
+     ],
+     "d": 2,
+     "c": "Belediye."
+    },
+    {
+     "s": "Sosyal devlet vatandaşlarının refahını gözetir.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Valiler halk tarafından seçilir.",
+     "dy": false,
+     "c": "Atanırlar."
+    },
+    {
+     "s": "Kanunların Anayasa'ya uygunluğunu denetleyen yüksek mahkeme hangisidir?",
+     "d": [
+      "anayasa mahkemesi",
+      "aym"
+     ],
+     "c": "Anayasa Mahkemesi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Demokrasinin gelişimi ve sorunları",
+   "ciktilar": [
+    "SB.7.4.3 Ülkemizdeki demokrasinin gelişimini, demokrasinin temel ilkeleri açısından yorumlayabilme",
+    "SB.7.4.4 Demokrasinin uygulama sürecinde karşılaşılan sorunları özetleyebilme"
+   ],
+   "anlatim": [
+    {
+     "b": "Demokrasinin gelişimi",
+     "h": "<table class='t'><tr><th>Yıl</th><th>Gelişme</th></tr><tr><td>1808</td><td>Sened-i İttifak: padişahın yetkileri ilk kez sınırlandı</td></tr><tr><td>1839</td><td>Tanzimat Fermanı: kanun üstünlüğü</td></tr><tr><td>1876</td><td>Kanun-ı Esasi ve I. Meşrutiyet: ilk anayasa ve meclis</td></tr><tr><td>1920</td><td>TBMM'nin açılması: millî egemenlik</td></tr><tr><td>1923</td><td>Cumhuriyetin ilanı</td></tr><tr><td>1930 / 1934</td><td>Kadınlara belediye seçimlerinde / milletvekili seçimlerinde seçme ve seçilme hakkı</td></tr><tr><td>1946</td><td>Çok partili hayata geçiş</td></tr><tr><td>1950</td><td>Halkın oyuyla iktidar değişikliği</td></tr></table>"
+    },
+    {
+     "b": "Demokrasinin sorunları",
+     "h": "<ul><li><b>Darbe ve darbe girişimleri</b> (15 Temmuz 2016 girişimi halk tarafından engellendi)</li><li><b>Terör</b> ve şiddet</li><li>Seçimlere <b>düşük katılım</b>, siyasete ilgisizlik</li><li><b>Dezenformasyon</b> ve kutuplaşma</li><li>Hak ve özgürlüklere yönelik ihlaller</li></ul><p>Çözüm: bilinçli ve etkin vatandaşlık, eleştirel düşünme, hukukun üstünlüğü, demokratik kurumların güçlendirilmesi.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kadınlara seçme ve seçilme hakkının tanınması demokrasinin hangi ilkesiyle ilgilidir?",
+     "adim": [
+      "Kadın ve erkekler siyasi hayata eşit katılabilir",
+      "Eşitlik ilkesi",
+      "Ayrıca seçme-seçilme hakkının genişlemesi"
+     ],
+     "cevap": "Eşitlik ilkesi"
+    },
+    {
+     "s": "Seçimlere katılımın düşük olması demokrasiyi nasıl etkiler?",
+     "adim": [
+      "Seçilenler toplumun küçük bir kısmının oyuyla belirlenir",
+      "Yönetimin temsil gücü azalır",
+      "Vatandaşların sesi karar süreçlerine yansımaz"
+     ],
+     "cevap": "Temsil gücü zayıflar; demokrasi zarar görür."
+    }
+   ],
+   "test": [
+    {
+     "s": "Türkiye'de çok partili hayata hangi yıl geçilmiştir?",
+     "o": [
+      "1923",
+      "1934",
+      "1946",
+      "1960"
+     ],
+     "d": 2,
+     "c": "1946."
+    },
+    {
+     "s": "Padişahın yetkilerini ilk kez sınırlayan belge hangisidir?",
+     "o": [
+      "Sened-i İttifak",
+      "Tanzimat Fermanı",
+      "Kanun-ı Esasi",
+      "Islahat Fermanı"
+     ],
+     "d": 0,
+     "c": "1808."
+    },
+    {
+     "s": "Hangisi demokrasinin sorunlarından biridir?",
+     "o": [
+      "Seçimlere yüksek katılım",
+      "Darbe girişimleri",
+      "Basın özgürlüğü",
+      "Hukukun üstünlüğü"
+     ],
+     "d": 1,
+     "c": "Sorun."
+    },
+    {
+     "s": "Türk kadınları milletvekili seçimlerinde 1934'te seçme ve seçilme hakkı kazandı.",
+     "dy": true,
+     "c": "5 Aralık 1934."
+    },
+    {
+     "s": "TBMM 1923'te açılmıştır.",
+     "dy": false,
+     "c": "23 Nisan 1920'de açılmıştır."
+    },
+    {
+     "s": "Halkın oyuyla ilk iktidar değişikliği hangi yıl gerçekleşmiştir?",
+     "d": [
+      "1950"
+     ],
+     "c": "14 Mayıs 1950.",
+     "num": true
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Cumhuriyetin ilanı ile TBMM'nin açılması arasındaki ilişkiyi millî egemenlik açısından açıklayınız.",
+   "adim": [
+    "1920: TBMM açıldı, egemenlik millete geçti",
+    "1923: Cumhuriyet ile devletin yönetim şekli belirlendi",
+    "İkisi de millî egemenliği kalıcı hâle getirdi"
+   ],
+   "cevap": "TBMM millî egemenliği başlattı; Cumhuriyet bunu yönetim şekli olarak kalıcılaştırdı."
+  },
+  {
+   "s": "Bir köyde yol sorunu yaşanıyorsa köylüler hangi yöneticilere başvurabilir?",
+   "adim": [
+    "Köyde: muhtar",
+    "İlçede: kaymakamlık, il özel idaresi veya büyükşehirlerde belediye"
+   ],
+   "cevap": "Muhtar aracılığıyla kaymakamlık ya da ilgili yerel yönetim."
+  }
+ ],
+ "test": [
+  {
+   "s": "'Egemenlik kayıtsız şartsız milletindir.' ilkesi Cumhuriyetin hangi niteliğiyle ilgilidir?",
+   "o": [
+    "Demokratik",
+    "Laik",
+    "Sosyal",
+    "Ekonomik"
+   ],
+   "d": 0,
+   "c": "Demokratik."
+  },
+  {
+   "s": "İlk Osmanlı anayasası hangi yıl ilan edilmiştir?",
+   "o": [
+    "1808",
+    "1839",
+    "1876",
+    "1920"
+   ],
+   "d": 2,
+   "c": "1876."
+  },
+  {
+   "s": "Köyde seçimle göreve gelen yönetici kimdir?",
+   "o": [
+    "Vali",
+    "Kaymakam",
+    "Muhtar",
+    "Bakan"
+   ],
+   "d": 2,
+   "c": "Muhtar."
+  },
+  {
+   "s": "Hangisi yargı organıdır?",
+   "o": [
+    "TBMM",
+    "Yargıtay",
+    "Cumhurbaşkanlığı",
+    "Bakanlık"
+   ],
+   "d": 1,
+   "c": "Yüksek mahkeme."
+  },
+  {
+   "s": "Hukuk devletinde devlet de kanunlara bağlıdır.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "Siyasete ilgisizlik demokrasiyi güçlendirir.",
+   "dy": false,
+   "c": "Zayıflatır."
+  },
+  {
+   "s": "Kadınlar belediye seçimlerinde hangi yıl oy kullanma hakkı kazandı?",
+   "o": [
+    "1923",
+    "1930",
+    "1946",
+    "1950"
+   ],
+   "d": 1,
+   "c": "1930."
+  },
+  {
+   "s": "İl düzeyinde merkezî yönetimin temsilcisi kimdir?",
+   "o": [
+    "Vali",
+    "Belediye başkanı",
+    "Muhtar",
+    "Milletvekili"
+   ],
+   "d": 0,
+   "c": "Vali."
+  },
+  {
+   "s": "Türkiye Cumhuriyeti'nin nitelikleri Anayasa'nın kaçıncı maddesinde yer alır? (rakamla)",
+   "d": [
+    "2"
+   ],
+   "c": "2. madde."
+  },
+  {
+   "s": "Devlet yönetiminin halkın seçtiği temsilcilerle yürütüldüğü ve egemenliğin millete ait olduğu yönetim biçimi nedir?",
+   "d": [
+    "cumhuriyet",
+    "demokrasi"
+   ],
+   "c": "Cumhuriyet (demokrasi)."
+  }
+ ]
+}
