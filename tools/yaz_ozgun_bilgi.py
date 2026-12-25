@@ -1,8 +1,9 @@
-"""Özgün soru havuzu: bilgi derslerinde (8. sınıf İnkılap Tarihi, 6-8. sınıf Din Kültürü, 5-6. sınıf İngilizce)
+"""Özgün soru havuzu: matematik dışındaki bütün derslerde (İnkılap Tarihi, Din Kültürü, İngilizce, Fen, Türkçe, Sosyal)
 olgu tablolarından üretilen sorular. Her soru bir tablo satırından kurulur; doğru cevap o satırdır, çeldiriciler
 aynı tablonun öteki satırlarıdır. İngilizce kelime ve dil bilgisi tabloları uygulamanın kendi ders içeriğinden
 (data/g5-ing.json, data/g6-ing.json) okunur.
-Çıktı: data/ozgun/g8-ink.json, g6-din.json, g7-din.json, g8-din.json, g5-ing.json, g6-ing.json ve index.json
+Fen 5-8, Türkçe 5-8, Sosyal 5-7, Din 5 ve İngilizce 7-8 tabloları tools/ozgun_bilgi2.py içindedir.
+Çıktı: data/ozgun/g<sınıf>-<ders>.json (matematik dışı 20 ders) ve index.json
 Kullanım: python3 tools/yaz_ozgun_bilgi.py"""
 import json, os, random, re, html
 
@@ -379,9 +380,10 @@ def uret(G, adlar, tohum):
             dene += 1
             try: q = r.choice(kal)(r)
             except Atla: continue
-            if q['s'] in gor: continue
+            anah = (q['s'], q['o'][q['d']])
+            if anah in gor: continue
             assert len(q['o']) == 4 and len(set(q['o'])) == 4, (ad, q)
-            gor.add(q['s']); qs.append(q)
+            gor.add(anah); qs.append(q)
         assert len(qs) >= 12, (ad, len(qs))
         konular.append({'ad': ad, 'qs': qs})
     return konular
@@ -408,4 +410,8 @@ if __name__ == '__main__':
     kaydet(8, 'ink', uret(INK, INK_AD, 'ink8'))
     for g in (6, 7, 8): kaydet(g, 'din', uret(DIN[g], DIN_AD[g], f'din{g}'))
     for g in (5, 6): kaydet(g, 'ing', uret(ing_kaliplar(g), ING_AD[g], f'ing{g}'))
+    exec(open(f'{kok}/tools/ozgun_bilgi2.py', encoding='utf-8').read())
+    for (d, g), birim in YENI.items():
+        adlar = {u['no']: u['ad'] for u in json.load(open(f'{kok}/data/g{g}-{d}.json'))['uniteler']}
+        kaydet(g, d, uret(hazirla(birim), adlar, f'{d}{g}'))
     index_yaz()

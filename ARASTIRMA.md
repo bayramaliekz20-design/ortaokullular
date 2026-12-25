@@ -214,5 +214,12 @@ MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya ba
   `TOHUM=<yıl>-W<hafta>`, `ADET=30` ile özgün matematik ve bilgi havuzlarını yeniden üretip yayına
   alır (depoya işlemez). Uygulama, konu testinin sonunda o konunun yeni sorularına bağlantı verir
   ve havuz sayfasında soruların hangi tarihte üretildiğini gösterir.
+- **Kapsam (Aralık 2026):** Haftalık yenilenen havuz artık **24 dersin hepsinde** var. Fen 5–8,
+  Türkçe 5–8, Sosyal Bilgiler 5–7, Din Kültürü 5 ve İngilizce 7–8 için olgu tabloları
+  `tools/ozgun_bilgi2.py` dosyasındadır; her ünite gerçek ünite adlarına göre eşleştirilmiştir.
+  Fen'de sayısal kalıplar (yay, kütle-ağırlık, sürat, bileşke kuvvet, yoğunluk, basınç, iş, kaldıraç),
+  Sosyal'de birikim ve kâr hesapları her seferinde yeni sayılarla kurulur. 4'ten az farklı değeri olan
+  küçük tablolar "hangisi doğrudur / yanlıştır" sorularına dönüştürülür. Varsayılan tohumla ünite başına
+  en az 12, haftalık üretimde (ADET=30) çoğu ünitede 20–30 soru çıkar.
 - **Sınır:** İsteğe göre anında yapay zekâ ile soru üretmek bir sunucu ya da API anahtarı gerektirir;
   uygulama tamamen ücretsiz ve sunucusuz kaldığı için yenilenme haftalık kurallı üretimle yapılır.

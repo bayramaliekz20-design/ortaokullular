@@ -90,6 +90,103 @@
 },
 {
 "sinif": "5",
+"ders": "fen",
+"soru": 140,
+"konular": [
+[
+"1. Gökyüzündeki Komşularımız ve Biz",
+20
+],
+[
+"2. Kuvveti Tanıyalım",
+20
+],
+[
+"3. Canlıların Yapısına Yolculuk",
+20
+],
+[
+"4. Işığın Dünyası",
+20
+],
+[
+"5. Maddenin Doğası",
+20
+],
+[
+"6. Yaşamımızdaki Elektrik",
+20
+],
+[
+"7. Sürdürülebilir Yaşam ve Geri Dönüşüm",
+20
+]
+]
+},
+{
+"sinif": "5",
+"ders": "tr",
+"soru": 115,
+"konular": [
+[
+"1. Oyun Dünyası",
+20
+],
+[
+"2. Atatürk'ü Tanımak",
+20
+],
+[
+"3. Duygularımı Tanıyorum",
+20
+],
+[
+"4. Geleneklerimiz",
+20
+],
+[
+"5. İletişim ve Sosyal İlişkiler",
+20
+],
+[
+"6. Sağlıklı Yaşıyorum",
+15
+]
+]
+},
+{
+"sinif": "5",
+"ders": "sos",
+"soru": 119,
+"konular": [
+[
+"1. Birlikte Yaşamak",
+20
+],
+[
+"2. Evimiz Dünya",
+20
+],
+[
+"3. Ortak Mirasımız",
+20
+],
+[
+"4. Yaşayan Demokrasimiz",
+19
+],
+[
+"5. Hayatımızdaki Ekonomi",
+20
+],
+[
+"6. Teknoloji ve Sosyal Bilimler",
+20
+]
+]
+},
+{
+"sinif": "5",
 "ders": "ing",
 "soru": 154,
 "konular": [
@@ -123,6 +220,33 @@
 ],
 [
 "8. Life in the Universe and Future",
+20
+]
+]
+},
+{
+"sinif": "5",
+"ders": "din",
+"soru": 100,
+"konular": [
+[
+"1. Allah İnancı",
+20
+],
+[
+"2. Namaz",
+20
+],
+[
+"3. Kur'an-ı Kerim",
+20
+],
+[
+"4. Peygamber Kıssaları",
+20
+],
+[
+"5. Mimarimizde Dinî Motifler",
 20
 ]
 ]
@@ -214,6 +338,103 @@
 ],
 [
 "Merkez açı ve yay uzunluğu",
+20
+]
+]
+},
+{
+"sinif": "6",
+"ders": "fen",
+"soru": 140,
+"konular": [
+[
+"1. Güneş Sistemi ve Tutulmalar",
+20
+],
+[
+"2. Kuvvetin Etkisinde Hareket",
+20
+],
+[
+"3. Canlılarda Sistemler",
+20
+],
+[
+"4. Işığın Yansıması ve Renkler",
+20
+],
+[
+"5. Maddenin Ayırt Edici Özellikleri",
+20
+],
+[
+"6. Elektriğin İletimi ve Direnç",
+20
+],
+[
+"7. Sürdürülebilir Yaşam ve Etkileşim",
+20
+]
+]
+},
+{
+"sinif": "6",
+"ders": "tr",
+"soru": 118,
+"konular": [
+[
+"1. Dilimizin Zenginliği",
+20
+],
+[
+"2. Bağımsızlık Yolu",
+20
+],
+[
+"3. Farklı Dünyalar",
+20
+],
+[
+"4. İletişim ve Sosyal İlişkiler",
+20
+],
+[
+"5. Bilim ve Teknoloji",
+20
+],
+[
+"6. Lider Ruhlar",
+18
+]
+]
+},
+{
+"sinif": "6",
+"ders": "sos",
+"soru": 120,
+"konular": [
+[
+"1. Birlikte Yaşamak",
+20
+],
+[
+"2. Evimiz Dünya",
+20
+],
+[
+"3. Ortak Mirasımız",
+20
+],
+[
+"4. Yaşayan Demokrasimiz",
+20
+],
+[
+"5. Hayatımızdaki Ekonomi",
+20
+],
+[
+"6. Teknoloji ve Sosyal Bilimler",
 20
 ]
 ]
@@ -381,6 +602,150 @@
 },
 {
 "sinif": "7",
+"ders": "fen",
+"soru": 140,
+"konular": [
+[
+"1. Uzay Çağı",
+20
+],
+[
+"2. Kuvvet ve Enerjiyi Keşfedelim",
+20
+],
+[
+"3. Vücudumuzdaki Sistemler",
+20
+],
+[
+"4. Işığın Kırılması ve Mercekler",
+20
+],
+[
+"5. Maddenin Doğasına Yolculuk",
+20
+],
+[
+"6. Elektriklenme",
+20
+],
+[
+"7. Sürdürülebilir Yaşam ve Enerji",
+20
+]
+]
+},
+{
+"sinif": "7",
+"ders": "tr",
+"soru": 119,
+"konular": [
+[
+"1. Hayat Boyu Gelişim",
+20
+],
+[
+"2. Bir Hilal Uğruna",
+20
+],
+[
+"3. İletişim ve Sosyal İlişkiler",
+20
+],
+[
+"4. Türk Sanatı",
+20
+],
+[
+"5. Okuma Kültürü",
+20
+],
+[
+"6. Hak ve Sorumluluklar",
+19
+]
+]
+},
+{
+"sinif": "7",
+"ders": "sos",
+"soru": 110,
+"konular": [
+[
+"1. Birlikte Yaşamak",
+18
+],
+[
+"2. Evimiz Dünya",
+18
+],
+[
+"3. Ortak Mirasımız",
+20
+],
+[
+"4. Yaşayan Demokrasimiz",
+16
+],
+[
+"5. Hayatımızdaki Ekonomi",
+18
+],
+[
+"6. Teknoloji ve Sosyal Bilimler",
+20
+]
+]
+},
+{
+"sinif": "7",
+"ders": "ing",
+"soru": 198,
+"konular": [
+[
+"1. Appearance and Personality",
+20
+],
+[
+"2. Sports",
+20
+],
+[
+"3. Biographies",
+20
+],
+[
+"4. Wild Animals",
+20
+],
+[
+"5. Television",
+20
+],
+[
+"6. Celebrations",
+20
+],
+[
+"7. Dreams",
+20
+],
+[
+"8. Public Buildings",
+20
+],
+[
+"9. Environment",
+18
+],
+[
+"10. Planets",
+20
+]
+]
+},
+{
+"sinif": "7",
 "ders": "din",
 "soru": 100,
 "konular": [
@@ -523,6 +888,80 @@
 },
 {
 "sinif": "8",
+"ders": "fen",
+"soru": 140,
+"konular": [
+[
+"1. Mevsimler ve İklim",
+20
+],
+[
+"2. DNA ve Genetik Kod",
+20
+],
+[
+"3. Basınç",
+20
+],
+[
+"4. Madde ve Endüstri",
+20
+],
+[
+"5. Basit Makineler",
+20
+],
+[
+"6. Enerji Dönüşümleri ve Çevre Bilimi",
+20
+],
+[
+"7. Elektrik Yükleri ve Elektrik Enerjisi",
+20
+]
+]
+},
+{
+"sinif": "8",
+"ders": "tr",
+"soru": 149,
+"konular": [
+[
+"1. Okuma Kültürü",
+20
+],
+[
+"2. Millî Mücadele ve Atatürk",
+20
+],
+[
+"3. Erdemler",
+20
+],
+[
+"4. Millî Kültürümüz",
+14
+],
+[
+"5. Bilim ve Teknoloji",
+15
+],
+[
+"6. Duygular",
+20
+],
+[
+"7. Doğa ve Evren",
+20
+],
+[
+"8. Sağlık ve Spor",
+20
+]
+]
+},
+{
+"sinif": "8",
 "ders": "ink",
 "soru": 140,
 "konular": [
@@ -552,6 +991,53 @@
 ],
 [
 "7. Atatürk'ün Ölümü ve Sonrası",
+20
+]
+]
+},
+{
+"sinif": "8",
+"ders": "ing",
+"soru": 196,
+"konular": [
+[
+"1. Friendship",
+20
+],
+[
+"2. Teen Life",
+20
+],
+[
+"3. In the Kitchen",
+20
+],
+[
+"4. On the Phone",
+16
+],
+[
+"5. The Internet",
+20
+],
+[
+"6. Adventures",
+20
+],
+[
+"7. Tourism",
+20
+],
+[
+"8. Chores",
+20
+],
+[
+"9. Science",
+20
+],
+[
+"10. Natural Forces",
 20
 ]
 ]
