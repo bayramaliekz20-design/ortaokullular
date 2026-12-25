@@ -196,3 +196,13 @@ table.t{margin:12px 0}
 @media (max-width:480px){table.t{font-size:14px}table.t td,table.t th{padding:6px 6px}}
 @media (max-width:480px){.runbar .wrap{padding:8px 16px;gap:8px}.runbar b{font-size:14px;min-width:0;flex-basis:100%}}
 .ovl{text-decoration:overline}
+/* hata bildir */
+.repb{background:none;border:0;color:var(--ink);opacity:.7;font-size:.85em;cursor:pointer;padding:6px 4px;margin-left:8px;text-decoration:underline dotted}
+.feedback .repb{display:block;margin:10px 0 0 -4px}
+.sol .repb{display:block;margin:8px 0 0 -4px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.mbox{background:var(--bg);color:var(--ink);border-radius:16px;max-width:520px;width:100%;padding:20px;max-height:90vh;overflow:auto}
+.mbox h2{margin:0 0 4px}
+.nedenler{display:grid;gap:6px;margin:10px 0}
+.nedenler label{display:flex;gap:8px;align-items:center;cursor:pointer}
+.mbox textarea{width:100%;box-sizing:border-box;border:2px solid var(--line);border-radius:10px;padding:10px;font:inherit;background:transparent;color:inherit}

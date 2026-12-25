@@ -38,6 +38,59 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const fmt = h => String(h ?? '').replace(/\{\{([^{}\/]+)\/([^{}]+)\}\}/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
 const LET = ['A', 'B', 'C', 'D', 'E'];
 const trLower = s => s.replace(/I/g, 'ı').replace(/İ/g, 'i').toLowerCase();
+
+/* ---------- hata bildir ---------- */
+const REPO = 'https://github.com/bayramaliekz20-design/ortaokullular';
+const REP = [];
+const plain = h => { const t = document.createElement('div'); t.innerHTML = fmt(h).replace(/<span class="fr"><span>([^<]*)<\/span><span>([^<]*)<\/span><\/span>/g, '$1/$2'); return t.textContent.replace(/\s+/g, ' ').trim(); };
+// Bir soru ya da örnek için "Hata bildir" düğmesi; bilgiler tıklanınca kullanılmak üzere saklanır.
+function repBtn(etiket, q, cevap) {
+  REP.push({ etiket, s: plain(q.s) + (q.o ? ' | ' + q.o.map((o, j) => `${LET[j]}) ${plain(o)}`).join(' ') : ''), cevap: plain(cevap ?? '') });
+  return `<button class="repb" type="button" data-rep="${REP.length - 1}" aria-label="Bu soruda hata bildir">⚑ Hata bildir</button>`;
+}
+const NEDEN = ['Cevap anahtarı yanlış', 'Soru ya da çözüm hatalı', 'Yazım / görünüm hatası', 'Diğer'];
+function openReport(r) {
+  const h1 = document.querySelector('.shead h1')?.textContent.trim() || '', yer = r.etiket.startsWith(h1) ? r.etiket : [h1, r.etiket].filter(Boolean).join(' · ');
+  const box = document.createElement('div');
+  box.className = 'modal';
+  box.innerHTML = `<div class="mbox" role="dialog" aria-modal="true" aria-labelledby="repT">
+    <h2 id="repT">Hata bildir</h2>
+    <p class="prog-note">${esc(yer)}</p>
+    <div class="nedenler">${NEDEN.map((n, i) => `<label><input type="radio" name="neden" value="${i}" ${i ? '' : 'checked'}> ${n}</label>`).join('')}</div>
+    <textarea id="repNot" rows="3" maxlength="600" placeholder="Ne yanlış? Doğrusu ne olmalı? (isteğe bağlı)"></textarea>
+    <p class="prog-note">Ad, e-posta gibi kişisel bilgi yazma. Bildirim önce bu cihaza kaydedilir; GitHub'a göndermek istersen hazır metinle bir konu (issue) sayfası açılır.</p>
+    <div class="next" style="justify-content:flex-start;flex-wrap:wrap">
+      <button class="btn" id="repGh">Kaydet ve GitHub'da aç</button>
+      <button class="btn ghost" id="repCp">Kaydet ve metni kopyala</button>
+      <button class="btn ghost" id="repX">Vazgeç</button>
+    </div><p id="repMsg" class="prog-note" role="status"></p></div>`;
+  document.body.appendChild(box);
+  const close = () => { box.remove(); document.removeEventListener('keydown', onKey); };
+  const onKey = e => { if (e.key === 'Escape') close(); };
+  document.addEventListener('keydown', onKey);
+  box.onclick = e => { if (e.target === box) close(); };
+  const kayit = () => {
+    const neden = NEDEN[+box.querySelector('[name=neden]:checked').value], not = box.querySelector('#repNot').value.trim();
+    const rec = { at: today(), yer, adres: location.hash, neden, not, s: r.s.slice(0, 1200), cevap: r.cevap.slice(0, 200) };
+    S.reports ||= []; S.reports.push(rec); if (S.reports.length > 100) S.reports.shift(); save();
+    return rec;
+  };
+  const metin = rec => `Yer: ${rec.yer}\nAdres: ${location.origin}${location.pathname}${rec.adres}\nNeden: ${rec.neden}\n\nSoru: ${rec.s}\nUygulamadaki cevap: ${rec.cevap || '-'}\n\nAçıklama: ${rec.not || '-'}`;
+  box.querySelector('#repX').onclick = close;
+  box.querySelector('#repGh').onclick = () => {
+    const rec = kayit();
+    window.open(`${REPO}/issues/new?title=${encodeURIComponent('Hata bildirimi: ' + rec.yer.slice(0, 90))}&labels=hata-bildirimi&body=${encodeURIComponent(metin(rec))}`, '_blank', 'noopener');
+    close();
+  };
+  box.querySelector('#repCp').onclick = async () => {
+    const rec = kayit(), t = metin(rec), msg = box.querySelector('#repMsg');
+    try { await navigator.clipboard.writeText(t); msg.textContent = 'Kaydedildi ve kopyalandı. Öğretmenine ya da bize iletebilirsin.'; }
+    catch (e) { msg.textContent = 'Kaydedildi. Kopyalama desteklenmiyor; metni elle seçebilirsin.'; box.querySelector('#repNot').value = t; }
+    box.querySelector('#repCp').disabled = box.querySelector('#repGh').disabled = true;
+  };
+  box.querySelector('#repNot').focus();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-rep]'); if (b && REP[b.dataset.rep]) openReport(REP[b.dataset.rep]); });
 const normAns = s => trLower(String(s)).replace(/−/g, '-').replace(/\s+/g, '').replace(/,/g, '.').replace(/[°'"’‘`]/g, '').replace(/ı/g, 'i').replace(/\.$/, '');
 
 async function load(file) {
@@ -184,7 +237,7 @@ function examplesHTML(list, startNo = 1) {
     <div class="q"><span class="n">Örnek ${startNo + i}.</span>${fmt(e.s)}
       ${e.o ? `<ul class="opts-static">${e.o.map((o, j) => `<li><b>${LET[j]})</b> ${fmt(o)}</li>`).join('')}</ul>` : ''}
     </div>
-    <footer><button class="btn ghost" data-open="${i}">Çözümü göster</button></footer>
+    <footer><button class="btn ghost" data-open="${i}">Çözümü göster</button>${repBtn(`Örnek ${startNo + i}`, e, e.cevap)}</footer>
     <div class="sol"><b>Çözüm</b><ol>${e.adim.map(a => `<li>${fmt(a)}</li>`).join('')}</ol>
       <div class="ans">Cevap: ${fmt(e.cevap)}</div></div>
   </div>`).join('');
@@ -292,7 +345,7 @@ function drawQuiz() {
     <div class="qbar"><i style="width:${(i / qs.length) * 100}%"></i></div>
     <div class="qtext">${fmt(q.s)}</div>
     ${opts}
-    ${c ? `<div class="feedback ${right ? 'ok' : 'no'}"><h3>${right ? 'Doğru!' : 'Yanlış'}</h3>${right ? '' : `<p>Doğru cevap: <b>${fmt(answerText(q))}</b></p>`}<div>${fmt(q.c)}</div></div>` : ''}
+    ${c ? `<div class="feedback ${right ? 'ok' : 'no'}"><h3>${right ? 'Doğru!' : 'Yanlış'}</h3>${right ? '' : `<p>Doğru cevap: <b>${fmt(answerText(q))}</b></p>`}<div>${fmt(q.c)}</div>${repBtn(`${quiz.title} · ${i + 1}. soru`, q, answerText(q))}</div>` : ''}
     <div class="next">
       ${c ? `<button class="btn" id="go">${i + 1 < qs.length ? 'Sonraki soru' : 'Sonucu gör'}</button>`
           : `<button class="btn" id="chk" ${a == null || a === '' ? 'disabled' : ''}>Kontrol et</button>`}
@@ -553,7 +606,7 @@ function drawRunResult() {
     <h2>Soru soru çözümler</h2>
     ${qs.map((q, k) => { const ok = ans[k] === q.d; return `<div class="ex ${ok ? '' : 'bad'}"><div class="q"><span class="n">${k + 1}. ${esc(tests[q._t].ad)} · ${ans[k] == null ? 'Boş' : ok ? 'Doğru' : 'Yanlış (' + LET[ans[k]] + ')'}</span>${fmt(q.s)}
       <ul class="opts-static">${q.o.map((o, j) => `<li class="${j === q.d ? 'right' : ''}"><b>${LET[j]})</b> ${fmt(o)}</li>`).join('')}</ul></div>
-      <footer><button class="btn ghost" data-open>Çözümü göster</button></footer><div class="sol"><div class="ans">Cevap: ${LET[q.d]}</div><p>${fmt(q.c)}</p></div></div>`; }).join('')}
+      <footer><button class="btn ghost" data-open>Çözümü göster</button>${repBtn(`${run.title} · ${k + 1}. soru`, q, answerText(q))}</footer><div class="sol"><div class="ans">Cevap: ${LET[q.d]}</div><p>${fmt(q.c)}</p></div></div>`; }).join('')}
   </div></div>`;
   bindExamples();
   document.getElementById('again').onclick = () => run.again();
@@ -776,9 +829,9 @@ async function viewYazili(g, d, yid) {
           ? `<textarea class="yaz" data-k="${k}" rows="4" placeholder="Çözümünü ve cevabını yaz">${esc(st.val[k] || '')}</textarea>`
           : `<input class="yaz" data-k="${k}" value="${esc(st.val[k] || '')}" placeholder="Cevabın" autocomplete="off">`}
         ${st.checked ? (it.tip === 'acik'
-          ? `<div class="sol" style="display:block"><b>Cevap anahtarı</b><ol>${it.q.adim.map(a => `<li>${fmt(a)}</li>`).join('')}</ol><div class="ans">Cevap: ${fmt(it.q.cevap)}</div>
+          ? `<div class="sol" style="display:block"><b>Cevap anahtarı</b><ol>${it.q.adim.map(a => `<li>${fmt(a)}</li>`).join('')}</ol><div class="ans">Cevap: ${fmt(it.q.cevap)}</div>${repBtn(`${P.y.ad} provası · ${k + 1}. soru`, it.q, it.q.cevap)}
               <div class="selfs">Kendini puanla: ${[[1, 'Tam'], [0.5, 'Kısmen'], [0, 'Yanlış/boş']].map(([v, l]) => `<button class="chip ${st.self[k] === v ? 'on' : ''}" data-self="${k}" data-v="${v}">${l}</button>`).join('')}</div></div>`
-          : `<div class="feedback ${isRight(it.q, st.val[k] || '') ? 'ok' : 'no'}"><h3>${isRight(it.q, st.val[k] || '') ? 'Doğru' : 'Yanlış'}</h3><p>Cevap: <b>${fmt(answerText(it.q))}</b></p><div>${fmt(it.q.c)}</div></div>`) : ''}
+          : `<div class="feedback ${isRight(it.q, st.val[k] || '') ? 'ok' : 'no'}"><h3>${isRight(it.q, st.val[k] || '') ? 'Doğru' : 'Yanlış'}</h3><p>Cevap: <b>${fmt(answerText(it.q))}</b></p><div>${fmt(it.q.c)}</div>${repBtn(`${P.y.ad} provası · ${k + 1}. soru`, it.q, answerText(it.q))}</div>`) : ''}
       </div>`).join('')}
       <div class="next">${st.checked ? `<div id="total"></div>` : '<button class="btn" id="eval">Kâğıdı değerlendir</button>'}</div>
     </div></div>`;
@@ -825,6 +878,9 @@ function viewSources() {
       <h2>Açık lisanslı kaynaklar</h2>
       <p><b>Ek soru havuzu:</b> <a href="https://matematik.ai/" rel="noopener">Matematik.ai</a> (ZONTROY Yazılım A.Ş.) tarafından <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" rel="noopener">CC BY 4.0</a> lisansıyla yayımlanan <a href="https://huggingface.co/datasets/zontroy/matematik-ai-qa-tr-meb-maarif" rel="noopener">Maarif</a> ve <a href="https://huggingface.co/datasets/zontroy/matematik-ai-qa-tr-lgs" rel="noopener">LGS</a> soru veri setlerinden (18.12.2026 sürümü). Değişiklikler: yalnızca 5-8. sınıf, görselsiz, tek doğru cevaplı ve çözümlü sorular alındı; formüller ve tablolar uygulamanın biçimine çevrildi. Veri sahibi içeriğin yapay zekâ destekli üretilmiş olabileceğini belirtir; bu sorular örneklem ve otomatik denetimle kontrol edildi, tek tek incelenmedi.</p>
       <p><b>LGS Türkiye ortalamaları:</b> MEB ODSGM merkezî sınav raporlarından derlenen <a href="https://huggingface.co/datasets/lemmaakademi/lgs-odsgm-raporlar-dagilimlar" rel="noopener">Lemma Akademi veri seti</a> (CC BY 4.0, doi:10.5281/zenodo.24841657).</p>
+      <h2>Hata bildirimi</h2>
+      <p>Bir soruda, cevapta ya da çözümde hata görürsen sorunun altındaki <b>⚑ Hata bildir</b> düğmesine dokun. Bildirim bu cihaza kaydedilir; istersen hazır metinle <a href="${REPO}/issues" rel="noopener">GitHub konu sayfasına</a> gönderebilir ya da metni kopyalayıp öğretmenine iletebilirsin. Bildirimler incelenip içerik düzeltilir.</p>
+      ${S.reports?.length ? `<p class="prog-note">Bu cihazdan ${S.reports.length} bildirim yapıldı.</p><ul class="src rep-list">${S.reports.slice(-5).reverse().map(r => `<li><b>${esc(r.at)}</b> · ${esc(r.yer)} · ${esc(r.neden)}</li>`).join('')}</ul>` : ''}
       <h2>Bu cihazdaki kayıtlar</h2>
       <p>İlerlemen, puanın ve yanlışların yalnızca bu tarayıcıda saklanır. Hesap ya da kişisel bilgi istenmez.</p>
       <div class="settings">
@@ -845,6 +901,7 @@ function notFound() { $app.innerHTML = `<div class="wrap"><p class="empty">Sayfa
 
 /* ---------- yönlendirme ---------- */
 async function route() {
+  REP.length = 0;
   const h = location.hash.slice(1);
   clearInterval(timerId);
   try {
