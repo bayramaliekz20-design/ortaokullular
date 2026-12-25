@@ -645,7 +645,7 @@ const HAV_NOT = `Kaynak: <a href="https://matematik.ai/" target="_blank" rel="no
 const HAV = {
   h: { dir: 'acik', ad: 'Ek soru havuzu', alt: 'açık kaynak', not: HAV_NOT, ic: '+' },
   o: { dir: 'ozgun', ad: 'Özgün soru havuzu', alt: 'Ortaokullular', ic: '∞',
-    not: 'Bu sorular Ortaokullular için yazıldı. Sayılar her denemede değişir; doğru cevaplar ve çözümler program tarafından hesaplanır.' }
+    not: 'Bu sorular Ortaokullular için yazıldı. Matematikte sayılar her denemede değişir ve cevaplar program tarafından hesaplanır; öteki derslerde sorular, ders bilgilerinden kurulan tablolardan üretilir.' }
 };
 const havIdx = {};
 async function havuzIdx(src) { return havIdx[src] ||= await load(`${HAV[src].dir}/index.json`).catch(() => ({ dersler: [] })); }

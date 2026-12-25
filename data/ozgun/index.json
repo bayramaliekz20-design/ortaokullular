@@ -89,6 +89,45 @@
 ]
 },
 {
+"sinif": "5",
+"ders": "ing",
+"soru": 154,
+"konular": [
+[
+"1. School Life",
+20
+],
+[
+"2. Classroom Life",
+20
+],
+[
+"3. Personal Life",
+20
+],
+[
+"4. Family Life",
+20
+],
+[
+"5. Life in the Neighbourhood and City",
+14
+],
+[
+"6. Life in the World",
+20
+],
+[
+"7. Life in Nature",
+20
+],
+[
+"8. Life in the Universe and Future",
+20
+]
+]
+},
+{
 "sinif": "6",
 "ders": "mat",
 "soru": 420,
@@ -175,6 +214,72 @@
 ],
 [
 "Merkez açı ve yay uzunluğu",
+20
+]
+]
+},
+{
+"sinif": "6",
+"ders": "ing",
+"soru": 160,
+"konular": [
+[
+"1. School Life",
+20
+],
+[
+"2. Classroom Life",
+20
+],
+[
+"3. Personal Life",
+20
+],
+[
+"4. Family Life",
+20
+],
+[
+"5. Life in the Neighbourhood and City",
+20
+],
+[
+"6. Life in the World and Culture",
+20
+],
+[
+"7. Life in Nature",
+20
+],
+[
+"8. Life in the Universe and Future",
+20
+]
+]
+},
+{
+"sinif": "6",
+"ders": "din",
+"soru": 94,
+"konular": [
+[
+"1. Peygamber ve İlahi Kitap İnancı",
+20
+],
+[
+"2. Ramazan ve Oruç",
+18
+],
+[
+"3. Ahlaki Davranışlar",
+16
+],
+[
+"4. Peygamberliğinden Önce Hz. Muhammed",
+20
+],
+[
+"5. Kültürümüzdeki Dinî Motifler",
 20
 ]
 ]
@@ -270,6 +375,33 @@
 ],
 [
 "Eşkenar dörtgen ve yamuğun alanı",
+20
+]
+]
+},
+{
+"sinif": "7",
+"ders": "din",
+"soru": 100,
+"konular": [
+[
+"1. Melek ve Ahiret İnancı",
+20
+],
+[
+"2. Hac, Umre ve Kurban",
+20
+],
+[
+"3. İslam Düşüncesinde Yorumlar",
+20
+],
+[
+"4. Peygamber Olarak Hz. Muhammed",
+20
+],
+[
+"5. Yaşayan Dünya Dinleri",
 20
 ]
 ]
@@ -385,6 +517,68 @@
 ],
 [
 "Piramit ve koni",
+20
+]
+]
+},
+{
+"sinif": "8",
+"ders": "ink",
+"soru": 140,
+"konular": [
+[
+"1. Bir Kahraman Doğuyor",
+20
+],
+[
+"2. Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+20
+],
+[
+"3. Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+20
+],
+[
+"4. Atatürkçülük ve Çağdaşlaşan Türkiye",
+20
+],
+[
+"5. Demokratikleşme Çabaları",
+20
+],
+[
+"6. Atatürk Dönemi Türk Dış Politikası",
+20
+],
+[
+"7. Atatürk'ün Ölümü ve Sonrası",
+20
+]
+]
+},
+{
+"sinif": "8",
+"ders": "din",
+"soru": 96,
+"konular": [
+[
+"1. Kader İnancı",
+18
+],
+[
+"2. Zekât ve Sadaka",
+20
+],
+[
+"3. Din ve Sosyal Hayat",
+18
+],
+[
+"4. Kur'an ve İnsan",
+20
+],
+[
+"5. Müslümanların Bilim ve Kültüre Katkısı",
 20
 ]
 ]

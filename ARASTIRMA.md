@@ -191,6 +191,10 @@ Açık kaynakta 7-8. sınıf görselsiz matematik sorusu az olduğu için (6 ve 
 
 5. ve 6. sınıf kalıpları `tools/ozgun_mat56.py` içindedir (aynı betik yükler): 5. sınıf 20 konu 400 soru, 6. sınıf 21 konu 420 soru. Konu adları Maarif programındaki ünite-konu listesiyle aynıdır. 5-6. sınıfta büyük sayılar MEB yazımıyla binlik boşlukla (4 805 362) gösterilir; π = 3 alınır; olasılık spektrumu etiketleri ders anlatımındakilerle aynıdır (imkânsız, az olasılıklı, eşit olasılıklı, çok olasılıklı, kesin).
 
+### Özgün soru havuzu: bilgi dersleri
+
+Ek havuzu olmayan derslere (8. sınıf İnkılap Tarihi, 6-8. sınıf Din Kültürü, 5-6. sınıf İngilizce) `tools/yaz_ozgun_bilgi.py` ile ünite başına en çok 20 soru üretildi: İnkılap 140, Din 6./7./8. sınıf 94/100/96, İngilizce 5./6. sınıf 154/160 soru. Sorular olgu tablolarından kurulur (olay–tarih, antlaşma–taraf, kavram–tanım, eser–yazar, bilim insanı–çalışma, ilke–tanım); doğru cevap tablonun o satırı, çeldiriciler aynı tablonun öteki satırlarıdır. Tarih sırası soruları yalnızca kesin tarihli olaylardan seçilir. Kaynaklarda farklı aktarılan ya da mezhebe göre değişen bilgiler (ör. suhuf sayfa sayıları, bazı fıkhi hükümler) tablolara alınmadı. İngilizce tablolar uygulamanın kendi ders anlatımlarındaki kelime, fiil, sıfat, zamir ve ülke tablolarından okunur; ayrıca 5. sınıfta saat söyleme, 6. sınıfta üç basamaklı sayı okuma kalıpları vardır. `index.json` bütün özgün havuzlardan yeniden kurulur.
+
 Instagram ve benzeri sosyal medya sayfalarındaki sorular alınmadı: telif sayfa sahibine ya da yayınevine ait ve Instagram otomatik içerik toplamayı yasaklıyor. Sahibi yazılı izin verirse kaynak gösterilerek eklenebilir.
 
 ### Telif

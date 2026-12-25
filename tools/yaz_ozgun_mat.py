@@ -924,4 +924,6 @@ for g, G in (('5', G5), ('6', G6), ('7', G7), ('8', G8)):
     json.dump({'konular': k}, open(f'{OUT}/g{g}-mat.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     idx.append({'sinif': g, 'ders': 'mat', 'soru': sum(len(x['qs']) for x in k), 'konular': [[x['ad'], len(x['qs'])] for x in k]})
     print(g, idx[-1]['soru'], 'soru,', len(k), 'konu', [(x['ad'][:20], len(x['qs'])) for x in k if len(x['qs']) < ADET])
-json.dump({'kaynak': 'Ortaokullular', 'dersler': idx}, open(f'{OUT}/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from yaz_ozgun_bilgi import index_yaz  # bütün özgün havuzlardan (matematik + bilgi dersleri) index.json
+index_yaz()
