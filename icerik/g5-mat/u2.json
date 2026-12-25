@@ -15,6 +15,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sayılar sağdan sola üçerli <b>bölüklere</b> ayrılır: birler, binler, milyonlar, milyarlar.</li><li><b>Basamak değeri</b> = rakam × bulunduğu basamak (4 352'de 3'ün basamak değeri 300).</li><li>Çözümleme: 5 207 = 5 × 1000 + 2 × 100 + 7 × 1.</li></ul>"
+    },
+    {
      "b": "Basamak ve bölük",
      "h": "<p>Sayıları sağdan sola üçerli gruplara ayırırız. Her gruba <b>bölük</b>, gruptaki her yere <b>basamak</b> denir.</p><div class='scroll'><table class='t'><tr><th colspan='3'>Milyarlar bölüğü</th><th colspan='3'>Milyonlar bölüğü</th><th colspan='3'>Binler bölüğü</th><th colspan='3'>Birler bölüğü</th></tr><tr><td>yüz</td><td>on</td><td>bir</td><td>yüz</td><td>on</td><td>bir</td><td>yüz</td><td>on</td><td>bir</td><td>yüz</td><td>on</td><td>bir</td></tr><tr><td></td><td></td><td>4</td><td>0</td><td>2</td><td>5</td><td>3</td><td>0</td><td>0</td><td>7</td><td>1</td><td>8</td></tr></table></div><p>Bu sayı <b>4 025 300 718</b> olarak yazılır ve \"dört milyar yirmi beş milyon üç yüz bin yedi yüz on sekiz\" diye okunur.</p><div class='box key'><b>Örüntü</b>Her bölükte okuma aynıdır: yüzler, onlar, birler okunur, ardından bölüğün adı söylenir. Sıfırlardan oluşan bölüğün adı okunmaz.</div>"
     },
@@ -25,6 +29,10 @@
     {
      "b": "Günlük hayatta büyük sayılar",
      "h": "<p>Türkiye'nin nüfusu, şehirler arası uzaklıklar, bir ülkenin bütçesi ya da Dünya ile Güneş arasındaki uzaklık gibi bilgiler çok basamaklı sayılarla ifade edilir. Haberlerde bu sayılar bazen kısaltılır: \"85,7 milyon\" yazımı yaklaşık 85 700 000'i gösterir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>0 rakamının basamak değeri her zaman <b>0</b>'dır.</li><li>Sayı okunurken her bölüğün adı söylenir: 3 040 500 → üç milyon kırk bin beş yüz.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -164,6 +172,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Problem çözme: anla → plan yap → uygula → kontrol et.</li><li>Çarpma ve bölme toplama-çıkarmadan <b>önce</b> yapılır.</li><li>Zaman: 1 saat = 60 dakika, 1 dakika = 60 saniye, 1 gün = 24 saat.</li></ul>"
+    },
+    {
      "b": "Problem çözme adımları",
      "h": "<ol><li><b>Anla:</b> Verilenler neler, istenen ne? Önemli bilgilerin altını çiz.</li><li><b>Plan yap:</b> Hangi işlemler gerekiyor? Şekil, tablo veya şerit modeli çiz.</li><li><b>Tahmin et:</b> Sonuç yaklaşık kaç olur? Yuvarlayarak düşün.</li><li><b>Uygula:</b> İşlemleri yap.</li><li><b>Kontrol et:</b> Sonuç tahminine yakın mı, soruya cevap veriyor mu?</li></ol>"
     },
@@ -174,6 +186,10 @@
     {
      "b": "Zaman ölçme problemleri",
      "h": "<p>1 saat = 60 dakika, 1 dakika = 60 saniye, 1 gün = 24 saat, 1 hafta = 7 gündür.</p><p>Örneğin 08.45'te başlayan ve 2 saat 30 dakika süren bir yolculuk 11.15'te biter. Dakikalar 60'ı geçince 1 saate çevrilir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir sayıyı 0'a <b>bölmek tanımsızdır</b>.</li><li>Bölmede kalan her zaman bölenden <b>küçük</b> olmalıdır.</li></ul></div>"
     }
    ],
    "ornekler": [

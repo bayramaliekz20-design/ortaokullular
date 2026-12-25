@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Oruç, imsaktan iftara kadar yemeden, içmeden uzak durmaktır; Ramazan orucu <b>farz</b>dır.</li><li>Sahur imsaktan önce yenen yemek, iftar güneş batınca orucun açılmasıdır.</li><li>Tutulamayan orucun sonradan tutulmasına <b>kaza</b> denir; oruç tutamayacak durumdakiler <b>fidye</b> verir.</li><li>Hikmetleri: sabır, irade, yoksulu anlama, şükür.</li></ul>"
+    },
+    {
      "b": "Oruç nedir?",
      "h": "<p><b>Oruç</b>; imsak vaktinden iftar vaktine kadar yemeden, içmeden ve orucu bozan şeylerden uzak durmaktır. Ramazan orucu, İslam'ın beş şartından biridir ve <b>farz</b>dır.</p><table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Sahur</td><td>İmsaktan önce yenen yemek</td></tr><tr><td>İmsak</td><td>Orucun başladığı vakit (tan yeri ağarması)</td></tr><tr><td>İftar</td><td>Güneş batınca orucun açılması</td></tr><tr><td>Fidye</td><td>Oruç tutamayacak durumdaki yaşlı/hastanın bir yoksulu doyurması</td></tr><tr><td>Kaza</td><td>Tutulamayan orucun sonra tutulması</td></tr></table>"
     },
     {
      "b": "Orucun hikmetleri",
      "h": "<p>Oruç; <b>sabrı ve iradeyi</b> güçlendirir, açların hâlini anlamayı sağlar, <b>yardımlaşmayı</b> artırır, nimetlerin değerini hatırlatır ve sağlığa katkı sunar.</p><p class='not'>Hasta, yolcu, hamile kişiler oruç tutmayabilir; tutamadıkları günleri daha sonra <b>kaza</b> ederler. Unutarak yiyip içmek orucu bozmaz.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Unutarak yemek yemek orucu <b>bozmaz</b>.</li><li>İmsak orucun <b>başladığı</b> vakittir; iftar bittiği vakittir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "kaza"
      ],
      "c": "Kaza."
+    },
+    {
+     "s": "Orucun başladığı vakte ne denir?",
+     "o": [
+      "İmsak",
+      "İftar",
+      "Sahur",
+      "Teravih"
+     ],
+     "d": 0,
+     "c": "İmsak."
+    },
+    {
+     "s": "Oruç sabır ve irade gücü kazandırır.",
+     "dy": true,
+     "c": "Orucun hikmetlerindendir."
+    },
+    {
+     "s": "Hastalık gibi bir nedenle oruç tutamayan kişinin sonradan oruç tutmasına ne denir?",
+     "o": [
+      "Kaza",
+      "Fidye",
+      "Sahur",
+      "İftar"
+     ],
+     "d": 0,
+     "c": "Kaza orucu."
+    },
+    {
+     "s": "Orucun kişiye kazandırdığı duygulardan biri hangisidir?",
+     "o": [
+      "Yoksulların hâlini anlamak",
+      "Bencillik",
+      "İsraf",
+      "Kibir"
+     ],
+     "d": 0,
+     "c": "Açlığı yaşayarak empati kurar."
     }
    ]
   },
@@ -106,6 +152,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ramazan, Kur'an'ın indirilmeye başlandığı aydır; teravih kılınır, mukabele okunur.</li><li><b>Kadir Gecesi</b> Kur'an'ın inmeye başladığı gecedir; bin aydan hayırlıdır.</li><li><b>Fıtır sadakası (fitre)</b> bayram namazından önce verilir.</li><li>Ramazan Bayramı'nda büyükler ziyaret edilir, küsler barışır.</li></ul>"
+    },
+    {
      "b": "Ramazan ayı",
      "h": "<p>Ramazan, <b>Kur'an-ı Kerim'in indirilmeye başlandığı</b> aydır. Bu ayda <b>teravih namazı</b> kılınır, <b>mukabele</b> okunur (Kur'an'ın baştan sona okunup takip edilmesi).</p><p><b>Kadir Gecesi</b>: Kur'an'ın indirilmeye başlandığı gecedir. Kadir suresinde \"bin aydan daha hayırlı\" olduğu bildirilir.</p>"
     },
@@ -116,6 +166,10 @@
     {
      "b": "Bir dua öğreniyorum: İftar duası",
      "h": "<p class='not'><i>Allâhümme leke sumtü ve bike âmentü ve aleyke tevekkeltü ve alâ rızkıke eftartü.</i></p><p><b>Anlamı (özet):</b> Allah'ım, senin rızan için oruç tuttum, sana inandım, sana güvendim ve senin verdiğin rızıkla orucumu açtım.</p><p>İftar duası, orucun Allah rızası için tutulduğunu ve rızkın O'ndan geldiğini hatırlatır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Fitre bayram namazından <b>önce</b> verilmelidir.</li><li>Teravih yatsı namazından <b>sonra</b> kılınır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -199,6 +253,33 @@
      ],
      "d": 0,
      "c": "Rızık Allah'tandır."
+    },
+    {
+     "s": "Kadir suresine göre Kadir Gecesi neden daha hayırlıdır?",
+     "o": [
+      "Bin aydan",
+      "Bir haftadan",
+      "Bir yıldan",
+      "On günden"
+     ],
+     "d": 0,
+     "c": "\"Bin aydan daha hayırlıdır.\""
+    },
+    {
+     "s": "Teravih namazı Ramazan ayında kılınır.",
+     "dy": true,
+     "c": "Ramazan'a özgüdür."
+    },
+    {
+     "s": "Ramazan Bayramı kaç gündür?",
+     "o": [
+      "3 gün",
+      "4 gün",
+      "1 gün",
+      "7 gün"
+     ],
+     "d": 0,
+     "c": "Ramazan Bayramı üç gündür (arife hariç)."
     }
    ]
   }

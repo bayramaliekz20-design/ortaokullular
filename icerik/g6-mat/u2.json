@@ -14,12 +14,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Deney</b> tekrarlanabilen işlem, <b>çıktı</b> her sonuç, <b>olay</b> istenen çıktılar.</li><li>Deneysel olasılık = olayın gözlenme sayısı ÷ toplam deneme sayısı.</li><li>Deneme sayısı arttıkça deneysel olasılık teorik olasılığa yaklaşır.</li></ul>"
+    },
+    {
      "b": "Deney, çıktı, olay",
      "h": "<p><b>Deney</b>: Sonucu önceden kesin bilinmeyen eylem (zar atmak, para atmak).<br><b>Çıktı</b>: Deneyin her bir sonucu (zar için 1, 2, …, 6).<br><b>Olay</b>: Çıktılardan oluşan istenen durum (\"çift sayı gelmesi\").</p>"
     },
     {
      "b": "Gözleme dayalı olasılık",
      "h": "<p>Bir deney çok kez tekrarlanır ve olayın kaç kez gerçekleştiği sayılır:</p><p style='text-align:center'><b>Deneysel olasılık = olayın gerçekleşme sayısı ÷ deneyin toplam tekrar sayısı</b></p><p>Bir para 50 kez atıldığında 22 kez yazı geldiyse yazı gelmesinin deneysel olasılığı {{22/50}} = {{11/25}} = 0,44 = %44 olur.</p><p>Deney sayısı arttıkça deneysel olasılık, beklenen (teorik) değere yaklaşır. Para için bu değer {{1/2}}'dir.</p><p>Olasılık 0 ile 1 arasında bir sayıdır: 0 → imkânsız, 1 → kesin.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Deneysel olasılık 0 ile 1 arasındadır; 1'den <b>büyük olamaz</b>.</li><li>10 atışta 3 tura gelmesi, turanın olasılığının ³⁄₁₀ olduğu anlamına gelmez; bu <b>deneysel</b> sonuçtur.</li></ul></div>"
     }
    ],
    "ornekler": [

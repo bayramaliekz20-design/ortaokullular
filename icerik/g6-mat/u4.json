@@ -15,6 +15,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Veri türleri: <b>kategorik</b> (renk, spor) ve <b>sayısal</b> (boy, not).</li><li>Gösterimler: sıklık tablosu, sütun grafiği, ikili sütun grafiği.</li><li><b>Aritmetik ortalama</b> = veriler toplamı ÷ veri sayısı; <b>açıklık</b> = en büyük − en küçük.</li></ul>"
+    },
+    {
      "b": "Veri türleri",
      "h": "<table class='t'><tr><th>Tür</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Kategorik veri</td><td>Sayı olmayan, gruplara ayrılan veri</td><td>En sevilen renk, ulaşım şekli</td></tr><tr><td>Nicel (kesikli) veri</td><td>Sayılarla ifade edilen, sayılarak bulunan veri</td><td>Kardeş sayısı, okunan kitap sayısı</td></tr></table><p>İstatistiksel araştırma süreci: <b>soru oluşturma → veri toplama → veriyi düzenleme ve gösterme → yorumlama ve karar verme</b>.</p>"
     },
@@ -25,6 +29,10 @@
     {
      "b": "Merkezî eğilim ve yayılım",
      "h": "<p><b>Aritmetik ortalama</b> = verilerin toplamı ÷ veri sayısı.<br><b>Açıklık</b> = en büyük değer − en küçük değer.</p><p>Veriler: 4, 7, 5, 8, 6 → toplam 30, ortalama 30 ÷ 5 = <b>6</b>; açıklık 8 − 4 = <b>4</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ortalama verilerden biri olmak <b>zorunda değildir</b>.</li><li>Açıklık verilerin ne kadar yayıldığını gösterir; ortalama değildir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -155,12 +163,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Grafiği okurken başlık, eksen adları ve ölçeğe bak.</li><li>İkili sütun grafiğinde iki grubu aynı kategoride karşılaştır.</li><li>Sonuç çıkarırken yalnızca veriye dayan.</li></ul>"
+    },
+    {
      "b": "Grafik okuma",
      "h": "<p>Bir grafiği yorumlarken: başlık, eksen adları, ölçek ve birimler kontrol edilir.</p><div class='fig'><svg viewBox='0 0 260 150' width='260' role='img' aria-label='Ulaşım şekli sütun grafiği'><line x1='30' y1='120' x2='250' y2='120' stroke='currentColor'/><line x1='30' y1='10' x2='30' y2='120' stroke='currentColor'/><rect x='45' y='40' width='35' height='80' fill='#4c9a7a'/><rect x='105' y='70' width='35' height='50' fill='#4c9a7a'/><rect x='165' y='100' width='35' height='20' fill='#4c9a7a'/><text x='62' y='36' font-size='11' text-anchor='middle' fill='currentColor'>16</text><text x='122' y='66' font-size='11' text-anchor='middle' fill='currentColor'>10</text><text x='182' y='96' font-size='11' text-anchor='middle' fill='currentColor'>4</text><text x='62' y='136' font-size='11' text-anchor='middle' fill='currentColor'>Yürüyüş</text><text x='122' y='136' font-size='11' text-anchor='middle' fill='currentColor'>Servis</text><text x='182' y='136' font-size='11' text-anchor='middle' fill='currentColor'>Otobüs</text></svg></div><p>Grafikte 30 öğrencinin okula geliş şekli görülüyor: en çok tercih edilen yürüyüştür (16 kişi).</p>"
     },
     {
      "b": "Yanıltıcı yorumlar",
      "h": "<ul><li>Az sayıda kişiden toplanan veriyle genelleme yapılamaz (\"5 kişiye sordum, Türkiye'de herkes bunu seviyor\" yanlıştır).</li><li>Eksen 0'dan başlamazsa farklar büyük görünebilir.</li><li>Ortalama tek başına yetmeyebilir; açıklığa da bakılır.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Eksen 0'dan başlamazsa küçük farklar <b>büyük</b> görünür.</li><li>Az kişiyle yapılan bir araştırmanın sonucu <b>herkes için</b> genellenemez.</li></ul></div>"
     }
    ],
    "ornekler": [

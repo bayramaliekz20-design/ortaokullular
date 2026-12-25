@@ -20,6 +20,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kenarortay, açıortay ve yükseklik üçgenin yardımcı elemanlarıdır.</li><li><b>Üçgen eşitsizliği</b>: bir kenar, diğer iki kenarın farkından büyük, toplamından küçüktür.</li><li>Büyük açının karşısında <b>büyük kenar</b> bulunur.</li></ul>"
+    },
+    {
      "b": "Kenarortay, açıortay, yükseklik",
      "h": "<ul><li><b>Kenarortay:</b> Bir köşeyi karşı kenarın <b>orta noktasına</b> birleştiren doğru parçası.</li><li><b>Açıortay:</b> Bir açıyı <b>iki eş parçaya</b> bölen ışının üçgen içindeki parçası.</li><li><b>Yükseklik:</b> Bir köşeden karşı kenara (ya da uzantısına) <b>dik</b> inen doğru parçası.</li></ul><div class='fig'><svg viewBox='0 0 220 140' width='220'><polygon points='20,120 200,120 80,20' fill='#eef6ff' stroke='#333'/><line x1='80' y1='20' x2='80' y2='120' stroke='#d33' stroke-dasharray='4'/><rect x='80' y='110' width='10' height='10' fill='none' stroke='#d33'/><line x1='80' y1='20' x2='110' y2='120' stroke='#0a7'/><text x='60' y='80' fill='#d33'>h</text><text x='100' y='80' fill='#0a7'>k</text><text x='12' y='134'>B</text><text x='196' y='134'>C</text><text x='75' y='14'>A</text><text x='104' y='134'>D</text></svg></div><p>Şekilde h yükseklik, k ise kenarortaydır (D, BC'nin orta noktası). Eşkenar üçgende üçü aynı doğru parçasıdır.</p>"
     },
@@ -30,6 +34,10 @@
     {
      "b": "Kenar-açı ilişkisi",
      "h": "<p>Bir üçgende <b>büyük açının karşısında büyük kenar</b>, küçük açının karşısında küçük kenar bulunur. Eş açıların karşısındaki kenarlar eştir.</p><p>m(Â) = 70°, m(B̂) = 50° ise m(Ĉ) = 60°. Sıralama: Â &gt; Ĉ &gt; B̂ → <b>a &gt; c &gt; b</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kenar uzunlukları 3, 4, 8 olan üçgen <b>çizilemez</b> (3 + 4 < 8).</li><li>Eşitsizlikte sınır değerler (fark ve toplam) dahil değildir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -156,12 +164,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Üç kenar, iki kenar ve aradaki açı ya da iki açı ve aradaki kenar verilirse tek bir üçgen çizilir.</li><li><b>Pisagor bağıntısı</b>: dik üçgende a² + b² = c² (c hipotenüs).</li><li>Bilinen üçlüler: 3-4-5, 6-8-10, 5-12-13.</li></ul>"
+    },
+    {
      "b": "Ne zaman tek bir üçgen çizilir?",
      "h": "<ul><li>Üç kenar uzunluğu (K, K, K)</li><li>İki kenar ve aralarındaki açı (K, A, K)</li><li>İki açı ve aralarındaki kenar (A, K, A)</li></ul><p>Yalnızca üç açı verilirse aynı biçimde fakat farklı büyüklükte sonsuz üçgen çizilebilir.</p>"
     },
     {
      "b": "Pisagor bağıntısı",
      "h": "<p>Dik üçgende dik kenarlar a ve b, hipotenüs (dik açının karşısı) c ise:</p><div class='box key'><b>a² + b² = c²</b></div><div class='fig'><svg viewBox='0 0 200 150' width='200'><polygon points='30,130 150,130 30,40' fill='#fff7d6' stroke='#333'/><rect x='30' y='120' width='10' height='10' fill='none' stroke='#333'/><text x='12' y='90'>3</text><text x='85' y='145'>4</text><text x='95' y='80'>5</text></svg></div><p>3² + 4² = 9 + 16 = 25 = 5². Sık görülen üçlüler: <b>3-4-5, 6-8-10, 5-12-13, 8-15-17</b>.</p><p>Kenarları verilen üçgenin dik olup olmadığı da bu bağıntıyla anlaşılır: en büyük kenarın karesi diğer ikisinin kareleri toplamına eşitse diktir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hipotenüs <b>dik açının karşısındaki</b> ve en uzun kenardır.</li><li>Pisagor yalnızca <b>dik</b> üçgenlerde geçerlidir.</li></ul></div>"
     }
    ],
    "ornekler": [

@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kur'an'ın en küçük bölümü <b>ayet</b>, ayetlerden oluşan bölüm <b>sure</b>dir.</li><li>Kur'an <b>114 sure</b> ve <b>30 cüz</b>den oluşur; her cüz yaklaşık 20 sayfadır.</li><li>İlk inen ayetler <b>Alak suresi</b>nin ilk ayetleridir; vahiy meleği <b>Cebrail</b>'dir.</li><li>Hicretten önce inenler <b>Mekki</b>, sonra inenler <b>Medeni</b> surelerdir.</li></ul>"
+    },
+    {
      "b": "İç düzen: ayet, sure, cüz",
      "h": "<p>Kur'an-ı Kerim'in en küçük bölümüne <b>ayet</b>, ayetlerden oluşan bölümlere <b>sure</b> denir. Mushaf, okumayı kolaylaştırmak için yaklaşık 20 sayfalık 30 eşit parçaya ayrılmıştır; her parçaya <b>cüz</b> denir.</p><table class='t'><tr><th>Bilgi</th><th>Açıklama</th></tr><tr><td>Sure sayısı</td><td>114</td></tr><tr><td>Cüz sayısı</td><td>30</td></tr><tr><td>İlk sure</td><td>Fâtiha suresi</td></tr><tr><td>Son sure</td><td>Nâs suresi</td></tr><tr><td>En uzun sure</td><td>Bakara suresi (286 ayet)</td></tr><tr><td>En kısa sure</td><td>Kevser suresi (3 ayet)</td></tr></table><p>Hicretten önce inen surelere <b>Mekki</b>, hicretten sonra inenlere <b>Medeni</b> sureler denir.</p>"
     },
     {
      "b": "Temel özellikleri",
      "h": "<p>Kur'an-ı Kerim; Allah tarafından Cebrail aracılığıyla Hz. Muhammed'e (sav) indirilmiş son ilahi kitaptır.</p><table class='t'><tr><th>Özellik</th><th>Açıklama</th></tr><tr><td>İnişi</td><td>610 yılında Ramazan ayında, Kadir gecesinde Hira mağarasında başladı; yaklaşık 23 yılda tamamlandı</td></tr><tr><td>İlk inen ayetler</td><td>Alak suresinin ilk 5 ayeti (\"Oku!\")</td></tr><tr><td>Dili</td><td>Arapça</td></tr><tr><td>Korunması</td><td>Ezberlenmiş, vahiy kâtiplerince yazılmış, Hz. Ebubekir döneminde kitap hâlinde toplanmıştır</td></tr><tr><td>Evrenselliği</td><td>Bütün insanlara ve her döneme seslenir</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kur'an 114 <b>sure</b>, 30 <b>cüz</b>dür; karıştırılmamalı.</li><li>İlk inen ayetler \"Oku!\" emriyle başlar (Alak suresi).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -100,6 +108,44 @@
       "114"
      ],
      "c": "114."
+    },
+    {
+     "s": "Mushafta ilk sırada yer alan sure hangisidir?",
+     "o": [
+      "Fatiha",
+      "Alak",
+      "Bakara",
+      "Nas"
+     ],
+     "d": 0,
+     "c": "Mushafın ilk suresi Fatiha'dır."
+    },
+    {
+     "s": "Kur'an-ı Kerim 114 sureden oluşur.",
+     "dy": true,
+     "c": "114 sure."
+    },
+    {
+     "s": "Hicretten önce Mekke'de inen surelere ne denir?",
+     "o": [
+      "Mekki sureler",
+      "Medeni sureler",
+      "Cüz",
+      "Hizip"
+     ],
+     "d": 0,
+     "c": "Mekki."
+    },
+    {
+     "s": "Mushafta son sırada yer alan sure hangisidir?",
+     "o": [
+      "Nas",
+      "Fatiha",
+      "İhlas",
+      "Kevser"
+     ],
+     "d": 0,
+     "c": "Nas suresi."
     }
    ]
   },
@@ -112,12 +158,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kur'an'ın ana konuları: inanç, ibadet, ahlak, kıssalar ve insan ilişkileri (muamelat).</li><li><b>Kıssa</b>: peygamberlerin ve geçmiş toplumların ibretli hikâyeleri.</li><li><b>Kevser suresi</b> 3 ayettir; namaz kılmak ve kurban kesmek emredilir; Kur'an'ın en kısa suresidir.</li></ul>"
+    },
+    {
      "b": "Ana konular",
      "h": "<p>Kur'an-ı Kerim hayatı bütün yönleriyle ele alır. Ana konularını şöyle gruplayabiliriz:</p><table class='t'><tr><th>Ana konu</th><th>Örnek</th></tr><tr><td>İnanç (iman)</td><td>Allah'ın birliği, melekler, ahiret</td></tr><tr><td>İbadet</td><td>Namaz, oruç, zekât, hac</td></tr><tr><td>Ahlak</td><td>Doğruluk, merhamet, adalet</td></tr><tr><td>Kıssalar</td><td>Peygamberlerin ve geçmiş toplumların ibretli hikâyeleri</td></tr><tr><td>İnsan ilişkileri (muamelat)</td><td>Ticarette dürüstlük, aile, komşuluk</td></tr><tr><td>Evren ve doğa</td><td>Gökler, yer, canlılar; düşünmeye davet</td></tr></table>"
     },
     {
      "b": "Bir sure öğreniyorum: Kevser suresi",
      "h": "<p><b>Kevser suresi</b> Kur'an-ı Kerim'in 108. suresidir; 3 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Şüphesiz biz sana pek çok iyilik ve nimet (kevser) verdik. Öyleyse Rabbin için namaz kıl ve kurban kes. Asıl soyu kesik olan, seni kötüleyendir.</p><p><b>Bize öğrettikleri:</b> Nimetlere şükretmek; şükrün namaz ve kurban gibi ibadetlerle gösterilmesi; kötü sözlere üzülmeyip doğru yolda devam etmek.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kevser suresinde emredilen iki ibadet <b>namaz ve kurban</b>dır.</li><li>Kıssalar tarih anlatmak için değil, <b>ibret</b> için anlatılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -195,6 +249,44 @@
       "muâmelât"
      ],
      "c": "Muamelat."
+    },
+    {
+     "s": "Kur'an'ın en kısa suresi hangisidir?",
+     "o": [
+      "Kevser",
+      "İhlas",
+      "Fatiha",
+      "Bakara"
+     ],
+     "d": 0,
+     "c": "Kevser, 3 ayet."
+    },
+    {
+     "s": "Kur'an'da ahlak konuları da yer alır.",
+     "dy": true,
+     "c": "Doğruluk, merhamet, adalet."
+    },
+    {
+     "s": "Kur'an'ın insanlar arası ilişkilere dair konusu hangisidir?",
+     "o": [
+      "Muamelat",
+      "İbadet",
+      "Kıssa",
+      "İman"
+     ],
+     "d": 0,
+     "c": "Muamelat."
+    },
+    {
+     "s": "Kevser suresinin kaç ayeti vardır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "d": 0,
+     "c": "3 ayet."
     }
    ]
   }

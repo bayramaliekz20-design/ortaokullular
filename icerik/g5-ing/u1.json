@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Okul yerleri: classroom, library, canteen, playground, science lab, gym.</li><li>Emir cümlesi fiille başlar: Sit down! Olumsuz emir: <b>Don't</b> run!</li><li><b>mustn't</b> yasak bildirir: You mustn't be late.</li><li>am / is / are: I am, he/she/it is, you/we/they are.</li></ul>"
+    },
+    {
      "b": "Okuldaki kişiler ve yerler",
      "h": "<table class='t'><tr><th>İngilizce</th><th>Türkçe</th></tr><tr><td>headmaster / headmistress</td><td>okul müdürü (erkek / kadın)</td></tr><tr><td>secretary</td><td>sekreter</td></tr><tr><td>coach</td><td>antrenör</td></tr><tr><td>library</td><td>kütüphane</td></tr><tr><td>canteen</td><td>kantin</td></tr><tr><td>lab (laboratory)</td><td>laboratuvar</td></tr><tr><td>sports field</td><td>spor sahası</td></tr><tr><td>conference hall</td><td>konferans salonu</td></tr><tr><td>notice board</td><td>duyuru panosu</td></tr><tr><td>gate</td><td>okul kapısı</td></tr></table><p><b>To be (am/is/are):</b> I <b>am</b> a student. She <b>is</b> our coach. They <b>are</b> in the library.</p>"
     },
     {
      "b": "Okul kuralları",
      "h": "<p>Yasakları <b>mustn't</b> veya <b>can't</b> ile; talimatları <b>emir cümlesi (imperative)</b> ile söyleriz.</p><table class='t'><tr><th>Yapı</th><th>Örnek</th><th>Anlamı</th></tr><tr><td>mustn't + fiil</td><td>You mustn't run in the corridor.</td><td>Koridorda koşmamalısın.</td></tr><tr><td>can't + fiil</td><td>You can't eat in the library.</td><td>Kütüphanede yemek yiyemezsin.</td></tr><tr><td>Emir (olumlu)</td><td>Wear your uniform.</td><td>Üniformanı giy.</td></tr><tr><td>Emir (olumsuz)</td><td>Don't shout!</td><td>Bağırma!</td></tr></table><p class='not'>İpucu: Emir cümlesi özne almaz ve fiilin yalın hâliyle başlar: <i>Be on time. Line up!</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"She <b>is</b> our teacher.\" doğru; \"She are\" yanlış.</li><li>Olumsuz emirde fiilden önce <b>Don't</b> gelir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "noticeboard"
      ],
      "c": "Notice board."
+    },
+    {
+     "s": "We borrow books from the ___.",
+     "o": [
+      "library",
+      "canteen",
+      "playground",
+      "gym"
+     ],
+     "d": 0,
+     "c": "Kütüphane."
+    },
+    {
+     "s": "___ shout in the library!",
+     "o": [
+      "Don't",
+      "Doesn't",
+      "Not",
+      "No"
+     ],
+     "d": 0,
+     "c": "Olumsuz emir: Don't."
+    },
+    {
+     "s": "\"Be quiet!\" bir emir cümlesidir.",
+     "dy": true,
+     "c": "Fiille başlar."
+    },
+    {
+     "s": "They ___ my classmates.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "d": 0,
+     "c": "they + are."
     }
    ]
   },
@@ -109,12 +155,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kulüpler: science club, drama club, chess club, sports club.</li><li>Soru sözcükleri: <b>Who</b> (kim), <b>What</b> (ne), <b>Where</b> (nerede), <b>When</b> (ne zaman).</li><li>like + fiil-<b>ing</b>: I like playing chess. Do you like dancing?</li><li>Zamirler: he (erkek), she (kadın), it (nesne/hayvan).</li></ul>"
+    },
+    {
      "b": "Kulüpler ve \"Do you like …ing?\"",
      "h": "<table class='t'><tr><th>Kulüp</th><th>Etkinlik</th></tr><tr><td>chess club</td><td>playing chess</td></tr><tr><td>drama club</td><td>acting</td></tr><tr><td>science club</td><td>doing experiments</td></tr><tr><td>music club</td><td>playing the guitar</td></tr><tr><td>folk dance club</td><td>dancing</td></tr><tr><td>environment club</td><td>planting trees</td></tr></table><p><b>Do you like + fiil-ing?</b> → <i>Do you like playing chess?</i> — <i>Yes, I do. / No, I don't.</i></p><p>Kişi zamirleri: <b>I, you, he, she, it, we, they</b>. <i>He loves acting. They like dancing.</i></p>"
     },
     {
      "b": "Ülkeler, a/an/the ve milli günler",
      "h": "<table class='t'><tr><th>Ülke</th><th>Örnek cümle</th></tr><tr><td>Türkiye</td><td>Ankara is the capital of Türkiye.</td></tr><tr><td>France</td><td>The Eiffel Tower is in France.</td></tr><tr><td>Japan</td><td>Tokyo is in Japan.</td></tr><tr><td>the UK</td><td>London is in the UK.</td></tr><tr><td>Azerbaijan</td><td>Baku is in Azerbaijan.</td></tr></table><p><b>a</b>: ünsüzle başlayan sözcük (a club), <b>an</b>: ünlü sesle başlayan sözcük (an art club), <b>the</b>: bilinen, tek olan şey (the Eiffel Tower).</p><p><b>Wh- soruları:</b> <i>Who</i> (kim) – <i>Who is your teacher?</i>; <i>What</i> (ne) – <i>What is your favourite club?</i></p><p>Milli günler: 29 October Republic Day, 23 April National Sovereignty and Children's Day, 19 May Commemoration of Atatürk, Youth and Sports Day.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Do you like <b>playing</b> football?\" doğru; \"like play\" yanlış.</li><li>Kişi sorarken <b>Who</b>, yer sorarken <b>Where</b> kullanılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -186,6 +240,44 @@
       "he"
      ],
      "c": "He."
+    },
+    {
+     "s": "___ is the school canteen? — It's on the ground floor.",
+     "o": [
+      "Where",
+      "Who",
+      "What",
+      "When"
+     ],
+     "d": 0,
+     "c": "Yer: where."
+    },
+    {
+     "s": "I like ___ in the drama club.",
+     "o": [
+      "acting",
+      "act",
+      "acts",
+      "to acts"
+     ],
+     "d": 0,
+     "c": "like + -ing."
+    },
+    {
+     "s": "\"Who is your best friend?\" bir kişi sorusudur.",
+     "dy": true,
+     "c": "Who = kim."
+    },
+    {
+     "s": "Which club is good for a student who likes painting?",
+     "o": [
+      "Art club",
+      "Chess club",
+      "Science club",
+      "Football club"
+     ],
+     "d": 0,
+     "c": "Resim: sanat kulübü."
     }
    ]
   }

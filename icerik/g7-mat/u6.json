@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Oran</b> iki çokluğun bölme yoluyla karşılaştırılmasıdır: a/b ya da a : b.</li><li>Aynı birimli çoklukların oranı birimsizdir.</li><li><b>Birim fiyat</b> = toplam fiyat ÷ miktar; ucuz olanı birim fiyat gösterir.</li></ul>"
+    },
+    {
      "b": "Oran nedir?",
      "h": "<p>Aynı ya da farklı birimlerdeki iki çokluğun bölme yoluyla karşılaştırılmasına <b>oran</b> denir: a : b ya da {{a/b}}.</p><ul><li>Sınıfta 12 kız, 18 erkek → kızların erkeklere oranı 12 : 18 = 2 : 3</li><li>Farklı birimler: 300 km'yi 4 saatte gitmek → 75 km/saat (<b>birim oran</b>)</li></ul>"
     },
     {
      "b": "Birim fiyat",
      "h": "<p>Hangi ürün daha ucuz? 2 kg 90 TL → 45 TL/kg; 3 kg 126 TL → 42 TL/kg. 3 kg'lık paket daha uygundur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Oran yazmadan önce birimleri <b>eşitle</b> (cm ile m karışık olmasın).</li><li>Oranda <b>sıra</b> önemlidir: kız/erkek ile erkek/kız farklıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -152,12 +160,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Orantı</b> iki oranın eşitliğidir: a/b = c/d → <b>a·d = b·c</b> (içler-dışlar).</li><li><b>Doğru orantı</b>: biri artınca diğeri aynı oranda artar; oranları sabittir (y = k·x).</li><li>Doğru orantının grafiği başlangıç noktasından geçen bir doğrudur.</li></ul>"
+    },
+    {
      "b": "Orantı",
      "h": "<p>İki oranın eşitliğine <b>orantı</b> denir: {{a/b}} = {{c/d}}. Orantıda <b>içler çarpımı dışlar çarpımına eşittir</b>: a · d = b · c.</p><p>{{3/5}} = {{x/20}} → 5x = 60 → x = 12</p>"
     },
     {
      "b": "Doğru orantı",
      "h": "<p>Bir çokluk artarken diğeri <b>aynı oranda artıyorsa</b> bu iki çokluk <b>doğru orantılıdır</b>. Oranları sabittir: y = k · x (k: orantı sabiti).</p><table class='t'><tr><th>Ekmek sayısı</th><th>1</th><th>2</th><th>3</th><th>5</th></tr><tr><td>Fiyat (TL)</td><td>15</td><td>30</td><td>45</td><td>75</td></tr></table><p>Orantı sabiti 15. Grafiği <b>başlangıç noktasından geçen</b> bir doğrudur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir çokluk artarken diğeri azalıyorsa doğru değil <b>ters</b> orantıdır.</li><li>Doğru orantıda y/x her zaman <b>aynı</b> sayıdır.</li></ul></div>"
     }
    ],
    "ornekler": [

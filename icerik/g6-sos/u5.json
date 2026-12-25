@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ovalar tarım (Çukurova pamuk, Konya buğday), çayırlar hayvancılık (Doğu Anadolu) için uygundur.</li><li>Türkiye <b>bor</b> madeninde dünyada çok zengindir; Atatürk Barajı Fırat üzerindedir.</li><li>Denizler balıkçılık ve turizm; tarihî ve doğal güzellikler turizm sağlar.</li><li>Teknoloji yeni meslekleri ortaya çıkarır (yazılımcı, veri analisti).</li></ul>"
+    },
+    {
      "b": "Ülkemizin kaynakları",
      "h": "<table class='t'><tr><th>Kaynak</th><th>Ekonomik faaliyet</th><th>Örnek</th></tr><tr><td>Verimli ovalar</td><td>Tarım</td><td>Çukurova (pamuk), Konya Ovası (buğday)</td></tr><tr><td>Çayır ve meralar</td><td>Hayvancılık</td><td>Doğu Anadolu</td></tr><tr><td>Madenler</td><td>Madencilik</td><td>Bor (dünya rezervinin büyük kısmı), krom, kömür</td></tr><tr><td>Akarsular</td><td>Enerji (HES)</td><td>Atatürk Barajı (Fırat)</td></tr><tr><td>Denizler ve kıyılar</td><td>Balıkçılık, turizm, ticaret</td><td>Karadeniz (hamsi), Antalya</td></tr><tr><td>Tarihî ve doğal güzellikler</td><td>Turizm</td><td>Kapadokya, Pamukkale, İstanbul</td></tr><tr><td>Güneş ve rüzgâr</td><td>Yenilenebilir enerji</td><td>Konya (GES), Ege kıyıları (RES)</td></tr></table>"
     },
     {
      "b": "Ekonomik faaliyetler ve meslekler",
      "h": "<p>Ekonomik faaliyetler meslekleri belirler: tarım → ziraat mühendisi, çiftçi; turizm → rehber, otelci, aşçı; sanayi → mühendis, teknisyen; bilişim → yazılımcı.</p><p><b>Değişen meslekler</b>: Teknoloji ile bazı meslekler azalırken (daktilograf, gişe memuru) yenileri ortaya çıkar (yapay zekâ uzmanı, drone pilotu, siber güvenlik uzmanı, veri analisti). Meslek seçerken ilgi, yetenek ve geleceğin ihtiyaçları dikkate alınmalıdır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Akarsulardan elektrik üreten santral <b>HES</b>'tir.</li><li>Doğu Anadolu'da hayvancılık yaygındır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "hidroelektrik santrali"
      ],
      "c": "HES."
+    },
+    {
+     "s": "Doğu Anadolu Bölgesi'nde hangi ekonomik faaliyet yaygındır?",
+     "o": [
+      "Büyükbaş hayvancılık",
+      "Çay tarımı",
+      "Turunçgil tarımı",
+      "Balıkçılık"
+     ],
+     "d": 0,
+     "c": "Geniş çayır ve meralar."
+    },
+    {
+     "s": "Karadeniz'de hamsi avcılığı yapılır.",
+     "dy": true,
+     "c": "Hamsi Karadeniz'in balığıdır."
+    },
+    {
+     "s": "Konya Ovası hangi ürünle bilinir?",
+     "o": [
+      "Buğday",
+      "Çay",
+      "Fındık",
+      "Muz"
+     ],
+     "d": 0,
+     "c": "Buğday."
+    },
+    {
+     "s": "Teknolojinin gelişmesiyle ortaya çıkan meslek hangisidir?",
+     "o": [
+      "Yazılım geliştirici",
+      "Demirci",
+      "Nalbant",
+      "Kalaycı"
+     ],
+     "d": 0,
+     "c": "Yazılımcılık yeni bir meslektir."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Girişimci</b> yeni bir fikri ürüne dönüştürüp risk alarak iş kurar.</li><li>Adımlar: ihtiyacı belirle → tasarla → maliyeti hesapla → fiyat belirle → pazarla.</li><li><b>Kâr = Satış geliri − Maliyet</b>; gelir maliyetten azsa zarar edilir.</li><li>Pazarlama ürünü hedef kitleye tanıtmaktır; dürüst olmak gerekir.</li></ul>"
+    },
+    {
      "b": "Girişimci ve yatırım",
      "h": "<p><b>Girişimci</b>: Yeni bir fikri ürüne veya hizmete dönüştüren, risk alarak iş kuran kişidir.</p><p>Bir ürün için: <b>1)</b> İhtiyacı belirle <b>2)</b> Ürünü tasarla <b>3)</b> Maliyeti hesapla (hammadde, işçilik, kira) <b>4)</b> Satış fiyatını belirle <b>5)</b> Pazarla.</p><p style='text-align:center'><b>Kâr = Satış geliri − Maliyet</b></p><p>Satış geliri maliyetten azsa <b>zarar</b> edilir.</p>"
     },
     {
      "b": "Pazarlama",
      "h": "<p><b>Pazarlama</b>; ürünün hedef kitleye tanıtılması ve satılması sürecidir.</p><ul><li><b>Hedef kitle</b>: Ürünü kimler alacak? (öğrenciler, aileler)</li><li><b>Tanıtım</b>: Afiş, sosyal medya, broşür, fuar</li><li><b>Marka ve ambalaj</b>: Akılda kalıcı isim ve logo</li><li><b>Dürüstlük</b>: Ürün hakkında doğru bilgi vermek; tüketici haklarına saygı</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Reklamda ürün hakkında <b>yanlış bilgi</b> vermek doğru değildir.</li><li>Hammadde, işçilik ve kira maliyete girer.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
      ],
      "c": "450 − 300.",
      "num": true
+    },
+    {
+     "s": "Maliyeti 200 TL olan bir ürün 150 TL'ye satılırsa ne olur?",
+     "o": [
+      "50 TL zarar edilir",
+      "50 TL kâr edilir",
+      "350 TL kâr edilir",
+      "Ne kâr ne zarar"
+     ],
+     "d": 0,
+     "c": "150 − 200 = −50."
+    },
+    {
+     "s": "Ürün tasarlamadan önce ihtiyacı belirlemek gerekir.",
+     "dy": true,
+     "c": "İlk adım ihtiyacı belirlemektir."
+    },
+    {
+     "s": "Bir ürünün hedef kitleye tanıtılmasına ne denir?",
+     "o": [
+      "Pazarlama",
+      "Maliyet",
+      "Üretim",
+      "Tasarruf"
+     ],
+     "d": 0,
+     "c": "Pazarlama."
+    },
+    {
+     "s": "Hangisi maliyete girer?",
+     "o": [
+      "Hammadde fiyatı",
+      "Satış geliri",
+      "Kâr",
+      "Müşteri yorumu"
+     ],
+     "d": 0,
+     "c": "Hammadde bir maliyet kalemidir."
     }
    ]
   }

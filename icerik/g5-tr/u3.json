@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hikâye unsurları: <b>olay</b> (ne oldu?), <b>kişiler</b> (kim?), <b>yer</b> (nerede?), <b>zaman</b> (ne zaman?).</li><li><b>Anlatıcı</b> olayları anlatan kişidir: 1. kişi (ben) ya da 3. kişi (o).</li><li>Metnin bölümleri: <b>giriş</b> (kişi ve yer tanıtılır), <b>gelişme</b> (olay ve sorun), <b>sonuç</b> (çözüm).</li></ul>"
+    },
+    {
      "b": "Hikâye unsurları",
      "h": "<table class='t'><tr><th>Unsur</th><th>Sorusu</th></tr><tr><td>Olay</td><td>Ne oldu?</td></tr><tr><td>Kişiler (karakterler)</td><td>Kimin başından geçti?</td></tr><tr><td>Yer (mekân)</td><td>Nerede oldu?</td></tr><tr><td>Zaman</td><td>Ne zaman oldu?</td></tr><tr><td>Anlatıcı</td><td>Kim anlatıyor? (1. kişi \"ben\" / 3. kişi \"o\")</td></tr></table><p><b>Ana karakter</b> olayların merkezindeki kişidir; <b>yardımcı karakterler</b> olayın gelişmesine katkı sağlar.</p>"
     },
     {
      "b": "Metnin bölümleri ve örnek",
      "h": "<p>Öyküleyici metinler üç bölümden oluşur: <b>Giriş</b> (kişiler, yer, zaman tanıtılır), <b>gelişme</b> (olay ve sorun ortaya çıkar), <b>sonuç</b> (sorun çözülür).</p><p><i>Örnek metin (özgün):</i> \"Yağmurlu bir kasım akşamı Deniz, penceresinin önünde oturmuş, ertesi günkü koşu yarışını düşünüyordu. İçi kıpır kıpırdı ama bir yandan da korkuyordu. Ya düşerse? Annesi yanına gelip elini tuttu: 'Önemli olan elinden geleni yapmak.' Deniz derin bir nefes aldı. Ertesi gün yarışı üçüncü bitirdi ve kendisiyle gurur duydu.\"</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sorunun çözümü <b>sonuç</b> bölümünde verilir.</li><li>Ana karakter olayların merkezindedir; yardımcı karakterler ona eşlik eder.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "anlatici"
      ],
      "c": "Anlatıcı."
+    },
+    {
+     "s": "Hikâyede \"Ne zaman oldu?\" sorusunun cevabı hangi unsuru verir?",
+     "o": [
+      "Zaman",
+      "Yer",
+      "Kişi",
+      "Olay"
+     ],
+     "d": 0,
+     "c": "Zaman."
+    },
+    {
+     "s": "\"Ayşe o sabah erkenden kalktı.\" diye başlayan hikâyede anlatıcı hangisidir?",
+     "o": [
+      "3. kişi",
+      "1. kişi",
+      "2. kişi",
+      "Anlatıcı yoktur"
+     ],
+     "d": 0,
+     "c": "\"O\" anlatımı: 3. kişi."
+    },
+    {
+     "s": "Gelişme bölümünde olaylar ve sorun ortaya çıkar.",
+     "dy": true,
+     "c": "Olay örgüsü gelişmede ilerler."
+    },
+    {
+     "s": "Hikâyede kişilerin ve yerin tanıtıldığı bölüm hangisidir?",
+     "o": [
+      "Giriş",
+      "Gelişme",
+      "Sonuç",
+      "Başlık"
+     ],
+     "d": 0,
+     "c": "Giriş."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Eş anlamlı</b>: yazılışı farklı, anlamı aynı (cevap – yanıt, okul – mektep).</li><li><b>Zıt anlamlı</b>: anlamca karşıt (kolay – zor, cesur – korkak).</li><li><b>Eş sesli</b>: yazılışı aynı, anlamı farklı (yüz: sayı, surat, yüzmek).</li></ul>"
+    },
+    {
      "b": "Eş ve zıt anlamlı sözcükler",
      "h": "<table class='t'><tr><th>Eş anlamlı (anlamdaş)</th><th>Zıt anlamlı (karşıt)</th></tr><tr><td>mutlu – sevinçli</td><td>mutlu – mutsuz</td></tr><tr><td>korku – endişe (yakın anlamlı)</td><td>cesur – korkak</td></tr><tr><td>öfke – kızgınlık</td><td>sevinç – keder</td></tr><tr><td>cevap – yanıt</td><td>kolay – zor</td></tr><tr><td>okul – mektep</td><td>açık – kapalı</td></tr></table><p>Zıt anlam için sözcük <b>aynı türden</b> olmalıdır: güzel – çirkin (ikisi de niteleme). \"Güzel değil\" bir zıt anlamlı sözcük değil, olumsuz anlatımdır.</p>"
     },
     {
      "b": "Eş sesli (sesteş) sözcükler",
      "h": "<p>Yazılışları ve okunuşları aynı, anlamları farklı sözcüklere <b>eş sesli</b> denir.</p><ul><li><b>yüz</b>: sayı (yüz kitap) / surat (yüzünü yıka) / yüzmek (denizde yüz)</li><li><b>dolu</b>: içi dolu / gökten yağan buz</li><li><b>gül</b>: çiçek / gülmek</li><li><b>yaz</b>: mevsim / yazmak</li><li><b>çay</b>: içecek / küçük akarsu</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Olumsuzluk eki zıt anlam yapmaz: gelmek – gelmemek <b>zıt anlamlı değildir</b>.</li><li>\"Kolay\" ile \"basit\" <b>eş anlamlıdır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "okul"
      ],
      "c": "Okul."
+    },
+    {
+     "s": "\"Siyah\" sözcüğünün eş anlamlısı hangisidir?",
+     "o": [
+      "kara",
+      "beyaz",
+      "ak",
+      "renk"
+     ],
+     "d": 0,
+     "c": "siyah – kara."
+    },
+    {
+     "s": "\"Uzun\" sözcüğünün zıt anlamlısı hangisidir?",
+     "o": [
+      "kısa",
+      "geniş",
+      "büyük",
+      "dar"
+     ],
+     "d": 0,
+     "c": "uzun – kısa."
+    },
+    {
+     "s": "\"Gül\" sözcüğü hem çiçek hem gülmek anlamında kullanılabilir.",
+     "dy": true,
+     "c": "Eş sesli sözcüktür."
+    },
+    {
+     "s": "Hangi cümlede \"çay\" küçük akarsu anlamındadır?",
+     "o": [
+      "Köyün yanından bir çay akıyordu.",
+      "Kahvaltıda çay içtik.",
+      "Çay bahçesine gittik.",
+      "Çay demlendi."
+     ],
+     "d": 0,
+     "c": "Akarsu anlamı."
     }
    ]
   }

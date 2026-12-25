@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Gerçek anlam</b>: sözcüğün akla gelen ilk anlamı (ağır çanta).</li><li><b>Mecaz anlam</b>: gerçek anlamından tamamen uzaklaşan yeni anlam (ağır söz = kırıcı).</li><li><b>Terim anlam</b>: bilim, sanat ya da spor alanına özgü anlam (açı, ofsayt, nota).</li></ul>"
+    },
+    {
      "b": "Gerçek ve mecaz anlam",
      "h": "<p><b>Gerçek (temel) anlam</b>: Sözcüğün akla gelen ilk anlamıdır. <b>Mecaz anlam</b>: Sözcüğün gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlamdır.</p><table class='t'><tr><th>Sözcük</th><th>Gerçek anlam</th><th>Mecaz anlam</th></tr><tr><td>ağır</td><td>Çantası çok <b>ağır</b>dı.</td><td>Bu sözler bana <b>ağır</b> geldi. (kırıcı)</td></tr><tr><td>soğuk</td><td><b>Soğuk</b> su içti.</td><td><b>Soğuk</b> bir bakış attı. (sevimsiz)</td></tr><tr><td>tatlı</td><td><b>Tatlı</b> bir kek yedik.</td><td><b>Tatlı</b> bir çocuk. (sevimli)</td></tr><tr><td>kırılmak</td><td>Bardak <b>kırıldı</b>.</td><td>Sözlerine çok <b>kırıldım</b>. (gücenmek)</td></tr></table>"
     },
     {
      "b": "Terim anlam",
      "h": "<p>Bir bilim, sanat, spor ya da meslek alanına özgü anlam taşıyan sözcüklere <b>terim</b> denir.</p><ul><li><b>Matematik</b>: açı, kesir, çarpan</li><li><b>Spor</b>: ofsayt, korner, smaç, pas</li><li><b>Fen</b>: hücre, kuvvet, mıknatıs</li><li><b>Müzik</b>: nota, ritim</li></ul><p class='not'>Bir sözcük farklı cümlelerde farklı anlamlar kazanabilir: \"Topu <b>kale</b>ye attı.\" (terim) / \"Eski <b>kale</b>yi gezdik.\" (gerçek)</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Aynı sözcük cümleye göre gerçek ya da mecaz olabilir: <b>cümleye bak</b>.</li><li>\"Kalem kırıldı.\" cümlesinde \"kırılmak\" <b>gerçek</b> anlamdadır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "terim"
      ],
      "c": "Terim."
+    },
+    {
+     "s": "\"Bu haber beni çok SOĞUK karşıladı.\" cümlesinde büyük harfli sözcük hangi anlamdadır?",
+     "o": [
+      "Mecaz anlam",
+      "Gerçek anlam",
+      "Terim anlam",
+      "Anlamsız"
+     ],
+     "d": 0,
+     "c": "Soğuk karşılamak: ilgisiz davranmak."
+    },
+    {
+     "s": "Hangisi matematik terimidir?",
+     "o": [
+      "üçgen",
+      "kapı",
+      "masa",
+      "sevgi"
+     ],
+     "d": 0,
+     "c": "Üçgen bir geometri terimidir."
+    },
+    {
+     "s": "\"Kış çok soğuk geçti.\" cümlesinde \"soğuk\" gerçek anlamdadır.",
+     "dy": true,
+     "c": "Sıcaklık anlamı."
+    },
+    {
+     "s": "\"Tatlı bir gülümseme\" ifadesinde \"tatlı\" hangi anlamdadır?",
+     "o": [
+      "Mecaz",
+      "Gerçek",
+      "Terim",
+      "Yan anlam değil"
+     ],
+     "d": 0,
+     "c": "Şeker tadı değil, sevimli anlamında."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Cümleler, kişi adları, yer adları, kurum adları ve unvanlar <b>büyük harfle</b> başlar.</li><li>Bağlaç olan <b>de/da</b> ayrı yazılır: Ben de geldim. Bulunma eki bitişik: evde.</li><li>Bağlaç olan <b>ki</b> ayrı yazılır: Duydum ki… Sıfat yapan <b>-ki</b> bitişik: bahçedeki.</li><li>Soru eki <b>mi</b> her zaman ayrı yazılır: Geldin mi?</li></ul>"
+    },
+    {
      "b": "Büyük harflerin kullanımı",
      "h": "<ul><li>Cümleler büyük harfle başlar.</li><li>Kişi adları ve soyadları: Ali Yılmaz</li><li>Ülke, şehir, yer adları: Türkiye, Bursa, Ağrı Dağı</li><li>Kurum ve kuruluş adları: Türk Dil Kurumu, Atatürk Ortaokulu</li><li>Unvanlar ve saygı sözleri: Doktor Ayşe Hanım, Ahmet Bey</li><li>Gün ve ay adları <b>belirli bir tarih bildirirse</b> büyük: 29 Ekim 1923 Pazartesi; bildirmezse küçük: Her pazartesi kitap okurum.</li><li>Özel adlara gelen ekler kesme işaretiyle ayrılır: Ankara'da, Ayşe'nin</li></ul>"
     },
     {
      "b": "de, ki ve mi'nin yazımı",
      "h": "<table class='t'><tr><th></th><th>Ayrı yazılan</th><th>Bitişik yazılan</th></tr><tr><td>de / da</td><td>Bağlaç (\"bile, dahi\" anlamı): Ben <b>de</b> geldim.</td><td>Bulunma eki (yer bildirir): Ev<b>de</b> kaldım.</td></tr><tr><td>ki</td><td>Bağlaç: Duydum <b>ki</b> gelmişsin.</td><td>Aitlik/zaman bildiren -ki: ev<b>deki</b>, yarın<b>ki</b></td></tr><tr><td>mi / mu</td><td>Soru eki her zaman ayrı: Geldin <b>mi</b>?</td><td>—</td></tr></table><p class='not'>Pratik yol: \"de\" çıkarıldığında cümlenin anlamı bozulmuyorsa bağlaçtır ve ayrı yazılır.</p><p>Sayılar ayrı yazılır: on beş, yüz yirmi. Sıra sayıları: 5., 5'inci, beşinci.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"de\" çıkarılınca anlam bozulmuyorsa <b>bağlaçtır</b>, ayrı yazılır.</li><li>\"Sende mi geliyorsun?\" yanlış; doğrusu \"<b>Sen de mi</b> geliyorsun?\"</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "Sen de mi geliyorsun"
      ],
      "c": "\"de\" bağlaçtır, ayrı yazılır."
+    },
+    {
+     "s": "Hangi cümlede \"de\" bulunma ekidir?",
+     "o": [
+      "Okulda çok eğlendik.",
+      "Ben de geleceğim.",
+      "Annem de çok sevindi.",
+      "Sen de haklısın."
+     ],
+     "d": 0,
+     "c": "Okulda: bulunma eki bitişik."
+    },
+    {
+     "s": "\"Masadaki kitap\" ifadesinde \"-ki\" bitişik yazılmıştır ve bu doğrudur.",
+     "dy": true,
+     "c": "Sıfat yapan -ki bitişik yazılır."
+    },
+    {
+     "s": "Hangisinin yazımı yanlıştır?",
+     "o": [
+      "ankara'ya gittik.",
+      "Ankara'ya gittik.",
+      "Türk Dil Kurumu",
+      "Doktor Ayşe Hanım"
+     ],
+     "d": 0,
+     "c": "Cümle ve özel isim büyük harfle başlar."
+    },
+    {
+     "s": "Hangi cümlede \"ki\" bağlaçtır ve ayrı yazılmıştır?",
+     "o": [
+      "Duydum ki yarın tatilmiş.",
+      "Bahçedeki ağaç büyüdü.",
+      "Seninki daha güzel.",
+      "Yarınki maç önemli."
+     ],
+     "d": 0,
+     "c": "Bağlaç olan ki ayrı yazılır: Duydum ki..."
     }
    ]
   }

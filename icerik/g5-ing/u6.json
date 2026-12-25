@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sayılabilen isimler (egg, apple) <b>How many</b>; sayılamayan isimler (flour, milk, sugar, water) <b>How much</b>.</li><li>Tarif fiilleri: boil (kaynatmak), mix, cut, add, bake.</li><li>have got / has got: She has got a bowl.</li><li>fresh: taze.</li></ul>"
+    },
+    {
      "b": "Yiyecekler ve tarif fiilleri",
      "h": "<table class='t'><tr><th>Yiyecek</th><th>Türkçe</th><th>Fiil</th><th>Türkçe</th></tr><tr><td>flour</td><td>un</td><td>boil</td><td>kaynatmak</td></tr><tr><td>butter</td><td>tereyağı</td><td>cut / slice</td><td>kesmek / dilimlemek</td></tr><tr><td>beans</td><td>fasulye</td><td>wash</td><td>yıkamak</td></tr><tr><td>garlic</td><td>sarımsak</td><td>heat</td><td>ısıtmak</td></tr><tr><td>dairy</td><td>süt ürünleri</td><td>mash</td><td>ezmek</td></tr><tr><td>nuts</td><td>kuruyemiş</td><td>taste</td><td>tadına bakmak</td></tr></table><p>Sıfatlar: <i>fresh (taze), home-made (ev yapımı), healthy (sağlıklı), fatty (yağlı), delicious/tasty (lezzetli)</i>.</p>"
     },
     {
      "b": "Countable / Uncountable ve have got",
      "h": "<table class='t'><tr><th>Sayılabilen</th><th>Sayılamayan</th></tr><tr><td>a lemon, two lemons</td><td>sugar, salt, flour, butter, oil</td></tr><tr><td>How many lemons?</td><td>How much sugar?</td></tr><tr><td>many, a few</td><td>much, a little</td></tr></table><p><b>Have got / Has got</b> (sahiplik): <i>I have got some eggs. She <b>has got</b> a new recipe. Have you got any salt?</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"flour\" (un) <b>sayılamayan</b> bir isimdir.</li><li>Sayılamayan isimler çoğul eki almaz: milk (milks ✘).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "fresh"
      ],
      "c": "Fresh."
+    },
+    {
+     "s": "How ___ milk do we need?",
+     "o": [
+      "much",
+      "many",
+      "any",
+      "a"
+     ],
+     "d": 0,
+     "c": "Sayılamayan: much."
+    },
+    {
+     "s": "Which one is countable?",
+     "o": [
+      "apple",
+      "sugar",
+      "water",
+      "rice"
+     ],
+     "d": 0,
+     "c": "Elma sayılabilir."
+    },
+    {
+     "s": "\"Mix the eggs\" yumurtaları karıştır demektir.",
+     "dy": true,
+     "c": "mix = karıştırmak."
+    },
+    {
+     "s": "How ___ tomatoes are there in the basket?",
+     "o": [
+      "many",
+      "much",
+      "any",
+      "some"
+     ],
+     "d": 0,
+     "c": "Sayılabilen: many."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Restoran: menu, waiter (garson), chef (aşçı), bill (hesap), dessert (tatlı), main course.</li><li>Sipariş: I'd like…, Can I have…? Garson: What would you like?</li><li><b>Can I</b> pay by card? izin ister.</li><li>book a table: masa ayırtmak.</li></ul>"
+    },
+    {
      "b": "Restoran kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>starter (appetizer)</td><td>başlangıç</td></tr><tr><td>main dish</td><td>ana yemek</td></tr><tr><td>dessert</td><td>tatlı</td></tr><tr><td>drink</td><td>içecek</td></tr><tr><td>chef</td><td>aşçıbaşı</td></tr><tr><td>order</td><td>sipariş / sipariş vermek</td></tr><tr><td>book a table</td><td>masa ayırtmak</td></tr><tr><td>pay in cash</td><td>nakit ödemek</td></tr></table>"
     },
     {
      "b": "Can ile izin ve sipariş",
      "h": "<table class='t'><tr><th>Garson</th><th>Müşteri</th></tr><tr><td>Are you ready to order?</td><td>Yes. Can I have the soup, please?</td></tr><tr><td>What would you like for the main dish?</td><td>I'd like grilled fish, please.</td></tr><tr><td>Anything to drink?</td><td>A glass of ayran, please.</td></tr><tr><td></td><td>Can I pay in cash? / Can I have the bill, please?</td></tr></table><p><b>Can I …?</b> kibarca izin istemek için kullanılır. Cevap: <i>Yes, of course. / Sorry, you can't.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hesabı <b>müşteri</b> öder; aşçı (chef) yemek yapar.</li><li>\"I'd like\" = I would like (istiyorum, kibar).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "a dessert"
      ],
      "c": "Dessert."
+    },
+    {
+     "s": "\"What would you like to drink?\" sorusunu kim sorar?",
+     "o": [
+      "Waiter",
+      "Customer",
+      "Chef's mother",
+      "Teacher"
+     ],
+     "d": 0,
+     "c": "Garson."
+    },
+    {
+     "s": "___ a glass of water, please.",
+     "o": [
+      "I'd like",
+      "I like",
+      "I liking",
+      "I'd liking"
+     ],
+     "d": 0,
+     "c": "Kibar istek."
+    },
+    {
+     "s": "\"The bill\" hesap demektir.",
+     "dy": true,
+     "c": "bill = hesap."
+    },
+    {
+     "s": "Which one is a dessert?",
+     "o": [
+      "ice cream",
+      "soup",
+      "salad",
+      "kebab"
+     ],
+     "d": 0,
+     "c": "Dondurma bir tatlıdır."
     }
    ]
   }

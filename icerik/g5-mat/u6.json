@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Eşitlik terazi gibidir: iki tarafa <b>aynı işlem</b> yapılırsa eşitlik bozulmaz.</li><li>Değişme özelliği: a + b = b + a, a × b = b × a.</li><li>Birleşme ve dağılma: (a + b) × c = a × c + b × c.</li></ul>"
+    },
+    {
      "b": "Eşitlik ve terazi",
      "h": "<p>Eşittir (=) işareti \"sonuç\" demek değildir; iki tarafın <b>aynı değerde</b> olduğunu söyler. Dengedeki bir terazi gibi düşün.</p><div class='fig'><svg viewBox='0 0 320 150' width='320'><path d='M160 30 V130 M110 130 H210' stroke='currentColor' stroke-width='4'/><path d='M40 50 H280' stroke='currentColor' stroke-width='4'/><path d='M60 50 L40 90 H100 L80 50 M240 50 L220 90 H280 L260 50' fill='none' stroke='currentColor' stroke-width='2'/><g font-family='Lexend' font-size='16' fill='currentColor' text-anchor='middle'><text x='70' y='84'>8 + 5</text><text x='250' y='84'>10 + 3</text></g><circle cx='160' cy='30' r='6' fill='var(--c)'/></svg></div><div class='box key'><b>Eşitliğin korunumu</b>Eşitliğin her iki tarafına aynı sayı eklenir ya da her iki tarafından aynı sayı çıkarılırsa, iki taraf aynı sayıyla çarpılır ya da (0 hariç) bölünürse eşitlik bozulmaz.</div><p>8 + 5 = 10 + 3 ise (8 + 5) + 4 = (10 + 3) + 4 de doğrudur.</p>"
     },
     {
      "b": "İşlem özellikleri",
      "h": "<ul><li><b>Değişme özelliği:</b> Toplamada ve çarpmada sayıların yeri değişse de sonuç değişmez. 7 + 9 = 9 + 7, 6 × 4 = 4 × 6. (Çıkarma ve bölmede bu özellik yoktur.)</li><li><b>Birleşme özelliği:</b> Üç sayı toplanırken ya da çarpılırken hangi ikisinin önce işleme gireceği sonucu değiştirmez. (25 × 7) × 4 = 7 × (25 × 4) = 700.</li><li><b>Dağılma özelliği:</b> Çarpma, toplama ve çıkarma üzerine dağılır. 6 × (10 + 3) = 6 × 10 + 6 × 3 = 78. 9 × 98 = 9 × (100 − 2) = 900 − 18 = 882.</li></ul><div class='box'><b>Zihinden işlem</b>Bu özellikler hesaplamayı kolaylaştırır: 4 × 37 × 25 = (4 × 25) × 37 = 3 700.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Çıkarma ve bölmede <b>değişme özelliği yoktur</b>: 8 − 3 ≠ 3 − 8.</li><li>Eşitliğin bir tarafına ekleme yapıp diğerine yapmazsan eşitlik bozulur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -158,6 +166,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İşlem sırası: <b>parantez → üs (kare, küp) → çarpma-bölme → toplama-çıkarma</b>.</li><li>Aynı öncelikteki işlemler <b>soldan sağa</b> yapılır.</li><li>Kare: 5² = 5 × 5 = 25; küp: 2³ = 2 × 2 × 2 = 8.</li></ul>"
+    },
+    {
      "b": "Hangi işlem önce yapılır?",
      "h": "<ol><li><b>Parantez içi</b></li><li><b>Üslü ifadeler</b> (kare ve küp)</li><li><b>Çarpma ve bölme</b> (soldan sağa, hangisi önce gelirse)</li><li><b>Toplama ve çıkarma</b> (soldan sağa)</li></ol><p>Örnek: 20 − 3 × 4 + 6 ÷ 2 = 20 − 12 + 3 = 11</p><div class='box warn'><b>Sık yapılan hata</b>Soldan sağa doğrudan işlem yapmak: 20 − 3 = 17, 17 × 4 = 68… Bu yanlıştır; önce çarpma ve bölme yapılır.</div>"
     },
@@ -168,6 +180,10 @@
     {
      "b": "Günlük hayattan",
      "h": "<p>\"Tanesi 15 TL olan 3 kalem ve 40 TL'lik bir defter aldım.\" Toplam: 3 × 15 + 40 = 45 + 40 = 85 TL. Problemi işleme dönüştürürken parantez gerekip gerekmediğine dikkat et: \"4 arkadaş 120 TL'lik pizzayı ve 40 TL'lik içeceği eşit paylaşıyor\" → (120 + 40) ÷ 4 = 40 TL.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>5² = 10 <b>değildir</b>; 5 × 5 = 25'tir.</li><li>3 + 4 × 2 = 11'dir; önce çarpma yapılır (14 değil).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -302,12 +318,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Örüntü</b>: belli bir kurala göre devam eden sayı ya da şekil dizisi.</li><li>Kuralı bulmak için ardışık terimler arasındaki farka bak.</li><li>Adım sayısı ile terim arasındaki ilişki yazılabilir: 3, 6, 9 → terim = 3 × adım.</li></ul>"
+    },
+    {
      "b": "Örüntü ve kural",
      "h": "<p>Belirli bir kurala göre devam eden sayı ya da şekil dizisine <b>örüntü</b>, dizideki her elemana <b>terim</b> denir.</p><ul><li>3, 7, 11, 15, … Kural: Her terim bir öncekinden 4 fazla (<b>4'er artan</b>).</li><li>2, 6, 18, 54, … Kural: Her terim bir öncekinin 3 katı.</li><li>1, 4, 9, 16, 25, … Kare sayılar: 1², 2², 3², …</li></ul>"
     },
     {
      "b": "Adım sayısı ile terim arasındaki ilişki",
      "h": "<p>Kibrit çöpleriyle yan yana kareler yapalım:</p><div class='fig'><svg viewBox='0 0 360 90' width='360'><g fill='none' stroke='var(--c)' stroke-width='4' stroke-linecap='round'><rect x='16' y='20' width='40' height='40'/><rect x='96' y='20' width='40' height='40'/><rect x='136' y='20' width='40' height='40'/><rect x='216' y='20' width='40' height='40'/><rect x='256' y='20' width='40' height='40'/><rect x='296' y='20' width='40' height='40'/></g><g font-family='Lexend' font-size='13' fill='currentColor'><text x='14' y='82'>1. adım: 4</text><text x='100' y='82'>2. adım: 7</text><text x='236' y='82'>3. adım: 10</text></g></svg></div><p>Her adımda 3 çöp eklenir. Kural: <b>adım sayısı × 3 + 1</b>. 10. adımda 10 × 3 + 1 = 31 çöp gerekir.</p><div class='box key'><b>Doğrula</b>Bulduğun kuralı bilinen adımlarda dene: 1 × 3 + 1 = 4 ✓, 2 × 3 + 1 = 7 ✓, 3 × 3 + 1 = 10 ✓.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Fark sabitse kural genellikle \"<b>fark × adım ± sayı</b>\" biçimindedir: 5, 8, 11 → 3 × adım + 2.</li><li>Kuralı bulduktan sonra ilk terimlerle <b>kontrol et</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -440,12 +464,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Algoritma</b>: bir problemi çözmek için sıralı adımlar.</li><li>İşlem makinesi girdiye kural uygular: girdi 4, kural \"× 3 + 1\" → çıktı 13.</li><li>Tablo ile girdi-çıktı ilişkisi düzenlenir.</li></ul>"
+    },
+    {
      "b": "Algoritma nedir?",
      "h": "<p>Bir problemi çözmek için izlenen, sırası belli adımlar dizisine <b>algoritma</b> denir. Yemek tarifi, bölme işleminin adımları ya da bir robotu yönlendiren komutlar birer algoritmadır.</p><ol><li>Bir sayı seç.</li><li>Sayıyı 3 ile çarp.</li><li>Sonuca 4 ekle.</li><li>Sonucu yaz.</li></ol><p>Bu algoritmaya 5 girersek: 5 × 3 = 15, 15 + 4 = 19 çıkar.</p>"
     },
     {
      "b": "Tablo ve işlem makinesi",
      "h": "<p>Algoritmanın girdi ve çıktılarını tabloyla gösterebiliriz:</p><div class='scroll'><table class='t'><tr><th>Girdi</th><td>1</td><td>2</td><td>5</td><td>10</td></tr><tr><th>Çıktı (×3 +4)</th><td>7</td><td>10</td><td>19</td><td>34</td></tr></table></div><p>Çıktıdan girdiyi bulmak için adımlar <b>tersten</b> ve <b>ters işlemlerle</b> yapılır: Çıktı 31 ise 31 − 4 = 27, 27 ÷ 3 = 9.</p><div class='box key'><b>Koşullu adım</b>Bazı algoritmalarda karar verilir: \"Sayı çift ise 2'ye böl, tek ise 1 ekle.\" Bu adım her girdide farklı çalışabilir.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Adımların <b>sırası</b> önemlidir: \"× 3 + 1\" ile \"+ 1 × 3\" farklı sonuç verir.</li><li>Çıktıdan girdiyi bulmak için işlemleri <b>tersten</b> uygula.</li></ul></div>"
     }
    ],
    "ornekler": [

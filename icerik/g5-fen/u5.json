@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Madde çok küçük <b>taneciklerden</b> oluşur; tanecikler sürekli hareket eder.</li><li>Katıda tanecikler çok yakın, yalnızca <b>titreşir</b>; sıvıda kayarak, gazda serbestçe hareket eder.</li><li>Katı ve sıvının belirli hacmi vardır; gazın belirli şekli ve hacmi yoktur.</li><li>Kokunun yayılması taneciklerin hareket ettiğini gösterir.</li></ul>"
+    },
+    {
      "b": "Tanecikli yapı",
      "h": "<p>Maddeler gözle görülemeyecek kadar küçük <b>taneciklerden</b> oluşur. Tanecikler arasında <b>boşluk</b> vardır ve tanecikler sürekli <b>hareket</b> eder.</p><table class='t'><tr><th>Hâl</th><th>Tanecikler arası boşluk</th><th>Hareket</th><th>Şekil/hacim</th></tr><tr><td>Katı</td><td>Çok az</td><td>Yalnız titreşim</td><td>Belirli şekil ve hacim</td></tr><tr><td>Sıvı</td><td>Katıdan fazla</td><td>Titreşim ve öteleme (birbiri üzerinden kayma)</td><td>Bulunduğu kabın şeklini alır, hacmi belirli</td></tr><tr><td>Gaz</td><td>Çok fazla</td><td>Serbest ve hızlı (titreşim, öteleme, dönme)</td><td>Belirli şekli ve hacmi yok</td></tr></table>"
     },
     {
      "b": "Kanıtlar",
      "h": "<ul><li>Su ile alkol karıştırılınca toplam hacim azalır → tanecikler arası boşluk vardır.</li><li>Parfüm kokusu odaya yayılır → gaz tanecikleri hareket eder.</li><li>Şırıngadaki hava sıkıştırılabilir, su sıkıştırılamaz (çok az) → gazlarda boşluk fazladır.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Katı tanecikleri de hareket eder: <b>titreşim</b>.</li><li>Tanecikler arası boşluk: gaz > sıvı > katı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "tanecikler"
      ],
      "c": "Tanecik."
+    },
+    {
+     "s": "Hangi hâldeki maddeler sıkıştırılabilir?",
+     "o": [
+      "Gaz",
+      "Katı",
+      "Sıvı",
+      "Hiçbiri"
+     ],
+     "d": 0,
+     "c": "Gaz tanecikleri arasında çok boşluk vardır."
+    },
+    {
+     "s": "Sıvılar bulundukları kabın şeklini alır.",
+     "dy": true,
+     "c": "Sıvının belirli şekli yoktur."
+    },
+    {
+     "s": "Taneciklerin en düzenli olduğu hâl hangisidir?",
+     "o": [
+      "Katı",
+      "Sıvı",
+      "Gaz",
+      "Hepsi aynı"
+     ],
+     "d": 0,
+     "c": "Katı."
+    },
+    {
+     "s": "Şekerin suda çözünüp gözden kaybolması neyi gösterir?",
+     "o": [
+      "Taneciklerin aralarındaki boşluklara dağıldığını",
+      "Şekerin yok olduğunu",
+      "Suyun buharlaştığını",
+      "Şekerin donduğunu"
+     ],
+     "d": 0,
+     "c": "Şeker tanecikleri suyun taneciklerinin arasına dağılır."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Isı</b> sıcaklık farkından dolayı aktarılan enerjidir; <b>sıcaklık</b> termometreyle ölçülür (°C).</li><li>Isı <b>sıcaktan soğuğa</b> akar; sıcaklıklar eşitlenince alışveriş durur.</li><li>Isı alan maddenin sıcaklığı artar, ısı veren maddenin sıcaklığı azalır.</li></ul>"
+    },
+    {
      "b": "Isı ve sıcaklık",
      "h": "<table class='t'><tr><th>Özellik</th><th>Isı</th><th>Sıcaklık</th></tr><tr><td>Tanım</td><td>Sıcaklığı yüksek maddeden düşük maddeye aktarılan enerji</td><td>Maddenin ne kadar sıcak ya da soğuk olduğunun ölçüsü</td></tr><tr><td>Birim</td><td>joule (J), kalori (cal)</td><td>derece Celsius (°C)</td></tr><tr><td>Ölçme aracı</td><td>Kalorimetre kabı</td><td>Termometre</td></tr><tr><td>Madde miktarına bağlı mı?</td><td>Evet</td><td>Hayır</td></tr></table>"
     },
     {
      "b": "Isı alışverişi",
      "h": "<p>Sıcaklıkları farklı iki madde temas ederse ısı <b>sıcaktan soğuğa</b> geçer; ısı alışverişi sıcaklıklar <b>eşitlenene</b> kadar sürer.</p><p>Aynı miktarda 20 °C ve 60 °C su karıştırılırsa son sıcaklık iki değerin arasında, yaklaşık <b>40 °C</b> olur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Isı soğuktan sıcağa <b>akmaz</b>.</li><li>Isı bir enerji türüdür; sıcaklık ise ölçülen bir değerdir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -186,6 +240,44 @@
      ],
      "c": "(30 + 70) ÷ 2.",
      "num": true
+    },
+    {
+     "s": "Sıcak çay soğuk bir odada bırakılırsa ne olur?",
+     "o": [
+      "Çay ısı vererek soğur",
+      "Çay ısı alarak ısınır",
+      "Oda soğur",
+      "Hiçbir şey değişmez"
+     ],
+     "d": 0,
+     "c": "Isı çaydan odaya akar."
+    },
+    {
+     "s": "Isı alan maddenin sıcaklığı genellikle artar.",
+     "dy": true,
+     "c": "Isı alınca sıcaklık artar."
+    },
+    {
+     "s": "Eşit miktarda 20 °C ve 60 °C su karıştırılırsa son sıcaklık yaklaşık kaç °C olur?",
+     "o": [
+      "40",
+      "80",
+      "20",
+      "60"
+     ],
+     "d": 0,
+     "c": "Ortalama: (20 + 60) ÷ 2 = 40."
+    },
+    {
+     "s": "Elimizi buzlu suya soktuğumuzda neden üşürüz?",
+     "o": [
+      "Elimizden suya ısı geçer",
+      "Sudan elimize ısı geçer",
+      "Su ısı üretir",
+      "Elimiz soğuk üretir"
+     ],
+     "d": 0,
+     "c": "Isı sıcaktan soğuğa akar."
     }
    ]
   },
@@ -199,6 +291,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Isı alınca: <b>erime</b> (katı → sıvı), <b>buharlaşma</b> (sıvı → gaz).</li><li>Isı verince: <b>donma</b> (sıvı → katı), <b>yoğuşma</b> (gaz → sıvı).</li><li>Metaller ısıyı iyi iletir; tahta, plastik, köpük, yün iyi <b>yalıtkandır</b>.</li><li>Yalıtım enerji tasarrufu sağlar.</li></ul>"
+    },
+    {
      "b": "Hâl değişimleri",
      "h": "<table class='t'><tr><th>Olay</th><th>Değişim</th><th>Isı</th><th>Örnek</th></tr><tr><td>Erime</td><td>Katı → sıvı</td><td>Alır</td><td>Buzun erimesi</td></tr><tr><td>Donma</td><td>Sıvı → katı</td><td>Verir</td><td>Suyun buz olması</td></tr><tr><td>Buharlaşma</td><td>Sıvı → gaz</td><td>Alır</td><td>Islak çamaşırın kuruması</td></tr><tr><td>Yoğuşma</td><td>Gaz → sıvı</td><td>Verir</td><td>Soğuk bardağın dışının terlemesi</td></tr><tr><td>Süblimleşme</td><td>Katı → gaz</td><td>Alır</td><td>Naftalinin küçülmesi</td></tr></table>"
     },
@@ -209,6 +305,10 @@
     {
      "b": "Isı yalıtımı",
      "h": "<p>Isı kaybını ya da kazancını azaltmak için yapılan uygulamalara <b>ısı yalıtımı</b> denir: evlerde dış cephe mantolaması, çift cam pencere, termos, kışın yün giysiler.</p><p>Yalıtım <b>enerji tasarrufu</b> sağlar ve aile bütçesine, çevreye katkı yapar.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Donma sırasında madde ısı <b>verir</b>.</li><li>Soğuk bardağın dışında oluşan su damlaları <b>yoğuşma</b>dır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -280,6 +380,50 @@
       "yogusma"
      ],
      "c": "Yoğuşma."
+    },
+    {
+     "s": "Buzdolabından çıkan soğuk şişenin dışında su damlacıkları oluşması hangi olaydır?",
+     "o": [
+      "Yoğuşma",
+      "Erime",
+      "Buharlaşma",
+      "Donma"
+     ],
+     "d": 0,
+     "c": "Havadaki su buharı yoğuşur."
+    },
+    {
+     "s": "Tencere saplarının plastik yapılmasının nedeni nedir?",
+     "o": [
+      "Plastiğin ısıyı iyi iletmemesi",
+      "Plastiğin ısıyı iyi iletmesi",
+      "Plastiğin ağır olması",
+      "Plastiğin erimesi"
+     ],
+     "d": 0,
+     "c": "Yalıtkan olduğu için eli yakmaz."
+    },
+    {
+     "s": "Hangisi ısı alarak gerçekleşir?",
+     "o": [
+      "Buharlaşma",
+      "Donma",
+      "Yoğuşma",
+      "Hiçbiri"
+     ],
+     "d": 0,
+     "c": "Sıvı → gaz ısı alır."
+    },
+    {
+     "s": "Kışın evlerin dış duvarlarına köpük levha kaplanmasının amacı nedir?",
+     "o": [
+      "Isı kaybını azaltmak",
+      "Evi ağırlaştırmak",
+      "Isı kaybını artırmak",
+      "Duvarı süslemek"
+     ],
+     "d": 0,
+     "c": "Köpük iyi bir ısı yalıtkanıdır."
     }
    ]
   }

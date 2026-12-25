@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bilgilendirici metin bir konuda bilgi verir; açık ve <b>nesnel</b> dil kullanılır.</li><li>Örnekler: ansiklopedi maddesi, haber, makale, kullanım kılavuzu.</li><li>Tablo ve grafik okurken başlığa, birimlere ve sütunlara dikkat edilir.</li></ul>"
+    },
+    {
      "b": "Bilgilendirici metin",
      "h": "<p><b>Bilgilendirici metinler</b> bir konuda okuru bilgilendirmek amacıyla yazılır; açık, anlaşılır ve <b>nesnel</b> bir dil kullanılır. Ansiklopedi maddeleri, haber metinleri, makaleler, kullanım kılavuzları bu türdendir.</p><p><b>Önemli bilgiyi bulmak için</b>: başlık ve alt başlıklara bakmak, kalın yazılan sözcüklere dikkat etmek, her paragrafın ilk ve son cümlelerini okumak, sayısal verilere dikkat etmek.</p><p><i>Örnek metin (özgün):</i> \"Uzmanlar 10-14 yaş arasındaki çocukların günde en az <b>60 dakika</b> hareket etmesini önerir. Düzenli hareket kalbi güçlendirir, kemikleri sağlamlaştırır ve uykuyu düzenler. Uzun süre ekran başında kalmak ise hareketsizliğe yol açar.\"</p>"
     },
     {
      "b": "Tablo ve grafik okuma",
      "h": "<p>Bir sınıfın haftalık spor süreleri (dakika):</p><table class='t'><tr><th>Gün</th><th>Pzt</th><th>Salı</th><th>Çar</th><th>Per</th><th>Cuma</th></tr><tr><td>Süre</td><td>40</td><td>60</td><td>30</td><td>60</td><td>90</td></tr></table><p>Tablo okurken başlığa, satır ve sütun adlarına, birimlere bakılır. En çok/en az değerler, toplam ve karşılaştırmalar yapılabilir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tablo okurken <b>birimlere</b> dikkat etmek gerekir (dakika, saat, kg).</li><li>Masal ve şiir bilgilendirici metin <b>değildir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -92,6 +100,44 @@
      ],
      "c": "90 − 30.",
      "num": true
+    },
+    {
+     "s": "Hangisi bilgilendirici metin değildir?",
+     "o": [
+      "Masal",
+      "Ansiklopedi maddesi",
+      "Kullanım kılavuzu",
+      "Haber"
+     ],
+     "d": 0,
+     "c": "Masal öyküleyici metindir."
+    },
+    {
+     "s": "Bilgilendirici metinlerde kişisel duygular ön plandadır.",
+     "dy": false,
+     "c": "Nesnel dil kullanılır."
+    },
+    {
+     "s": "Bir tabloda \"Süre (dakika)\" sütununda 30 yazıyorsa bu ne anlama gelir?",
+     "o": [
+      "30 dakika",
+      "30 saat",
+      "30 gün",
+      "30 kilometre"
+     ],
+     "d": 0,
+     "c": "Birim dakikadır."
+    },
+    {
+     "s": "Bilgilendirici bir metnin dili nasıl olmalıdır?",
+     "o": [
+      "Açık ve anlaşılır",
+      "Süslü ve karmaşık",
+      "Belirsiz",
+      "Abartılı"
+     ],
+     "d": 0,
+     "c": "Açık, anlaşılır, nesnel."
     }
    ]
   },
@@ -103,12 +149,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bağlantı ifadeleri: ekleme (ayrıca, ve), karşıtlık (ama, fakat, oysa), neden-sonuç (çünkü, bu yüzden), örnekleme (örneğin), sıralama (önce, sonra, son olarak).</li><li>Tartışmada görüşler kanıtlarla desteklenir; karşı taraf saygıyla dinlenir.</li><li>Hazırlıklı konuşmada önce <b>plan</b> yapılır.</li></ul>"
+    },
+    {
      "b": "Bağlantı ifadeleri",
      "h": "<table class='t'><tr><th>İşlev</th><th>İfadeler</th><th>Örnek</th></tr><tr><td>Ekleme</td><td>ve, ayrıca, bunun yanında, hem…hem</td><td>Spor kalbi güçlendirir; <b>ayrıca</b> uykuyu düzenler.</td></tr><tr><td>Karşıtlık</td><td>ama, fakat, ancak, oysa</td><td>Sebze sağlıklıdır <b>ama</b> kardeşim sevmez.</td></tr><tr><td>Neden-sonuç</td><td>çünkü, bu yüzden, bu nedenle</td><td>Su içmedi, <b>bu yüzden</b> başı ağrıdı.</td></tr><tr><td>Sıralama</td><td>önce, sonra, ilk olarak, son olarak</td><td><b>Önce</b> ısındık, <b>sonra</b> koştuk.</td></tr><tr><td>Örnekleme</td><td>örneğin, mesela</td><td>Meyveler, <b>örneğin</b> elma, lif içerir.</td></tr></table>"
     },
     {
      "b": "Tartışma ve hazırlıklı konuşma",
      "h": "<p><b>Tartışma</b>: Bir konuda farklı görüşlerin kanıtlarla savunulduğu konuşmadır. Kurallar: söz alarak konuşmak, karşı görüşe saygı, kanıt sunmak, kişileri değil fikirleri eleştirmek.</p><p><b>Hazırlıklı konuşma</b>: Konu belirlenir, bilgi toplanır, giriş-gelişme-sonuç planı yapılır, görsel ve örneklerle desteklenir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tartışmada <b>kişiye değil fikre</b> karşı çıkılır.</li><li>\"Önce, sonra, son olarak\" <b>sıralama</b> bildirir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -181,6 +235,44 @@
       "siralama"
      ],
      "c": "Sıralama."
+    },
+    {
+     "s": "\"Spor sağlığa iyi gelir; ___ insanı mutlu eder.\" boşluğa hangisi gelir?",
+     "o": [
+      "ayrıca",
+      "ama",
+      "oysa",
+      "çünkü"
+     ],
+     "d": 0,
+     "c": "Ekleme: ayrıca."
+    },
+    {
+     "s": "Hangisi neden-sonuç bildiren bir ifadedir?",
+     "o": [
+      "bu yüzden",
+      "örneğin",
+      "ayrıca",
+      "önce"
+     ],
+     "d": 0,
+     "c": "bu yüzden."
+    },
+    {
+     "s": "Tartışmada görüşleri kanıtlarla desteklemek gerekir.",
+     "dy": true,
+     "c": "Kanıt inandırıcılığı artırır."
+    },
+    {
+     "s": "Tartışmada hangisi doğru bir davranıştır?",
+     "o": [
+      "Karşı tarafı sonuna kadar dinlemek",
+      "Sesini yükseltmek",
+      "Alay etmek",
+      "Konuyu değiştirmek"
+     ],
+     "d": 0,
+     "c": "Saygılı dinleme."
     }
    ]
   }

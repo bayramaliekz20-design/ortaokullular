@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Olasılık bir olayın gerçekleşme şansıdır.</li><li>Spektrum: <b>imkânsız</b> – az olası – eşit şanslı – çok olası – <b>kesin</b>.</li><li>Torbada hangi renk çoksa onun çekilme olasılığı daha yüksektir.</li></ul>"
+    },
+    {
      "b": "Olay ve olasılık",
      "h": "<p>Gerçekleşip gerçekleşmeyeceğini merak ettiğimiz duruma <b>olay</b> denir: \"Yarın yağmur yağacak.\", \"Zarı atınca 6 gelecek.\" Bir olayın gerçekleşme şansına <b>olasılık</b> denir.</p><p>Olasılık 0 ile 1 arasında (0 ve 1 dahil) bir sayıyla ifade edilir. Buna <b>olasılık spektrumu</b> diyoruz:</p><div class='fig'><svg viewBox='0 0 360 110' width='360'><defs><linearGradient id='og' x1='0' x2='1'><stop offset='0' stop-color='#c42f24'/><stop offset='1' stop-color='#127a4a'/></linearGradient></defs><rect x='20' y='30' width='320' height='16' rx='8' fill='url(#og)'/><g font-family='Lexend' font-size='13' fill='currentColor' text-anchor='middle'><text x='24' y='22'>0</text><text x='180' y='22'>0,5</text><text x='336' y='22'>1</text><text x='30' y='70'>İmkânsız</text><text x='100' y='70'>Az olasılıklı</text><text x='180' y='70'>Eşit</text><text x='260' y='70'>Çok olasılıklı</text><text x='330' y='70'>Kesin</text></g></svg></div><ul><li><b>İmkânsız olay (0):</b> Asla gerçekleşmez. \"Zarda 7 gelmesi.\"</li><li><b>Kesin olay (1):</b> Mutlaka gerçekleşir. \"Zarda 7'den küçük bir sayı gelmesi.\"</li><li><b>Eşit olasılıklı (yarım, 0,5, %50):</b> Gerçekleşme ve gerçekleşmeme şansı aynı. \"Madeni parada tura gelmesi.\"</li></ul>"
     },
     {
      "b": "Az olasılıklı ve çok olasılıklı olaylar",
      "h": "<p>Bilgilerimize ve deneyimlerimize dayanarak olayları karşılaştırabiliriz (<b>öznel olasılık</b>):</p><ul><li>\"Temmuz ayında Antalya'ya kar yağması\" <b>az olasılıklı</b>dır (0'a yakın).</li><li>\"Ocak ayında Erzurum'a kar yağması\" <b>çok olasılıklı</b>dır (1'e yakın).</li></ul><div class='box key'><b>Torba örneği</b>Bir torbada 8 kırmızı, 2 mavi bilye var. Bakmadan bir bilye çekersek kırmızı gelmesi çok olasılıklı, mavi gelmesi az olasılıklıdır. Yeşil gelmesi imkânsızdır (0).</div><p>Olasılığı farklı biçimlerde yazabiliriz: yarım = {{1/2}} = 0,5 = %50.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Yarın güneş doğacak\" <b>kesin</b>, \"zarda 7 gelmesi\" imkânsızdır.</li><li>Az olası, imkânsız demek <b>değildir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [

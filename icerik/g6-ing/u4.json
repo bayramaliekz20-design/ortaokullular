@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Meslekler: dentist, pilot, journalist (gazeteci), lawyer (avukat), engineer, cook.</li><li>İş yerleri: clinic, airport, newspaper/TV channel, court, factory, restaurant.</li><li><b>Which</b> seçenekler arasından sorar: Which room is yours?</li><li>enjoy / like / love + fiil-<b>ing</b>: We enjoyed dancing.</li></ul>"
+    },
+    {
      "b": "Meslekler ve iş yerleri",
      "h": "<table class='t'><tr><th>Meslek</th><th>İş yeri</th></tr><tr><td>dentist (diş hekimi)</td><td>clinic / hospital</td></tr><tr><td>pilot</td><td>plane / airport</td></tr><tr><td>journalist / reporter (gazeteci / muhabir)</td><td>newspaper / TV channel</td></tr><tr><td>lawyer (avukat)</td><td>court / office</td></tr><tr><td>engineer (mühendis)</td><td>factory / construction</td></tr><tr><td>cook (aşçı)</td><td>restaurant</td></tr><tr><td>soldier (asker)</td><td>army</td></tr></table><p><i>employer</i> (işveren) – <i>employee</i> (çalışan); <i>earn money</i> (para kazanmak).</p>"
     },
     {
      "b": "Which, when/while ve dönüşlü zamirler",
      "h": "<p><b>Which</b> seçenekler arasında sorar: <i>Which job does your cousin do? Which room is upstairs?</i></p><p><b>when</b> (-dığında), <b>while</b> (-iken): <i>The cook prepares the food <b>when</b> the guests arrive. I wait outside <b>while</b> you are in the meeting.</i></p><table class='t'><tr><th>Zamir</th><th>Dönüşlü zamir</th></tr><tr><td>I</td><td>myself</td></tr><tr><td>you</td><td>yourself</td></tr><tr><td>he / she</td><td>himself / herself</td></tr><tr><td>we</td><td>ourselves</td></tr><tr><td>they</td><td>themselves</td></tr></table><p><i>The reporter is introducing <b>herself</b> to the audience.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Employer\" işveren, \"employee\" çalışan demektir.</li><li>enjoy'dan sonra fiil <b>-ing</b> alır: enjoy swimming.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "a lawyer"
      ],
      "c": "Lawyer."
+    },
+    {
+     "s": "A ___ works in a court.",
+     "o": [
+      "lawyer",
+      "pilot",
+      "cook",
+      "dentist"
+     ],
+     "d": 0,
+     "c": "Avukat mahkemede çalışır."
+    },
+    {
+     "s": "She enjoys ___ articles for the newspaper.",
+     "o": [
+      "writing",
+      "write",
+      "to writes",
+      "wrote"
+     ],
+     "d": 0,
+     "c": "enjoy + -ing."
+    },
+    {
+     "s": "A dentist works at a clinic or hospital.",
+     "dy": true,
+     "c": "Diş hekimi klinikte çalışır."
+    },
+    {
+     "s": "\"Mühendis\" İngilizcede nedir?",
+     "o": [
+      "engineer",
+      "journalist",
+      "lawyer",
+      "employer"
+     ],
+     "d": 0,
+     "c": "engineer."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ev eşyaları: curtain (perde), carpet (halı), pillow (yastık), blanket, drawer (çekmece), sink, cooker.</li><li>Kesin gelecek planı: <b>Present Progressive</b> → We are visiting Bursa next week.</li><li>Tarifeler ve programlar: <b>Simple Present</b> → The train leaves at 7.</li></ul>"
+    },
+    {
      "b": "Ev ve eşyalar",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>upstairs / downstairs</td><td>üst kat / alt kat</td></tr><tr><td>curtain</td><td>perde</td></tr><tr><td>carpet</td><td>halı</td></tr><tr><td>pillow / blanket</td><td>yastık / battaniye</td></tr><tr><td>drawer</td><td>çekmece</td></tr><tr><td>sink</td><td>lavabo</td></tr><tr><td>cooker</td><td>ocak</td></tr><tr><td>entrance</td><td>giriş</td></tr></table>"
     },
     {
      "b": "Gelecek planları ve tarifeler",
      "h": "<table class='t'><tr><th>Yapı</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>Present Progressive</td><td>Kesinleşmiş planlar</td><td>We are moving to a new apartment next week.</td></tr><tr><td>Simple Present</td><td>Tarife, program</td><td>The plane to London takes off at 9:15 tomorrow morning.</td></tr></table><p class='not'>İpucu: Otobüs, tren, uçak, ders programı gibi <b>tarifeli</b> olaylar gelecek anlamında da geniş zamanla söylenir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tarifede he/she/it ile fiil <b>-s</b> alır: The bus <b>leaves</b> at 7.</li><li>\"Upstairs\" üst kat, \"downstairs\" alt kattır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "curtains"
      ],
      "c": "Curtain."
+    },
+    {
+     "s": "The train ___ at 9:30 tomorrow morning.",
+     "o": [
+      "leaves",
+      "leave",
+      "is leave",
+      "leaving"
+     ],
+     "d": 0,
+     "c": "Tarife: simple present, -s."
+    },
+    {
+     "s": "I ___ my grandparents this weekend. I've got the tickets.",
+     "o": [
+      "am visiting",
+      "visit",
+      "visits",
+      "visited"
+     ],
+     "d": 0,
+     "c": "Kesin plan: present progressive."
+    },
+    {
+     "s": "\"Drawer\" çekmece demektir.",
+     "dy": true,
+     "c": "drawer = çekmece."
+    },
+    {
+     "s": "You wash your hands in the ___.",
+     "o": [
+      "sink",
+      "carpet",
+      "curtain",
+      "pillow"
+     ],
+     "d": 0,
+     "c": "Lavabo: sink."
     }
    ]
   }

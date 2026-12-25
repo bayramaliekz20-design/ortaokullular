@@ -14,12 +14,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Dinin izleri dilimizde: Bismillah, Elhamdülillah, İnşallah, Maşallah, Allah kabul etsin, Hayırlı olsun.</li><li>Geleneklerde: doğumda ezan, düğünde dua, vefatta mevlit.</li><li>Vakıf bir malın gelirinin sürekli hayır işine ayrılmasıdır.</li><li>Mimaride: cami, medrese, darüşşifa (hastane), imaret (aşevi), kervansaray.</li></ul>"
+    },
+    {
      "b": "Dildeki ve geleneklerdeki izler",
      "h": "<table class='t'><tr><th>Söz / gelenek</th><th>Ne zaman söylenir/yapılır?</th></tr><tr><td>Bismillah</td><td>Bir işe başlarken</td></tr><tr><td>Elhamdülillah</td><td>Şükrederken</td></tr><tr><td>İnşallah</td><td>Gelecekte yapılacak bir iş için</td></tr><tr><td>Maşallah</td><td>Beğenilen bir şey karşısında</td></tr><tr><td>Allah kabul etsin</td><td>İbadet yapan birine</td></tr><tr><td>Hayırlı olsun</td><td>Yeni bir işte</td></tr></table><p>Doğumda kulağa ezan okunması, düğünde dua, vefatta mevlit, bayramlarda ziyaret dinin hayata yansımalarıdır.</p>"
     },
     {
      "b": "Vakıf ve yardım kurumları",
      "h": "<p><b>Vakıf</b>; bir malın gelirinin sürekli olarak bir hayır işine ayrılmasıdır. Osmanlı'da <b>imaret</b> (aşevi), <b>kervansaray</b>, <b>çeşme</b>, <b>sebil</b>, <b>darüşşifa</b> (hastane) ve <b>medrese</b>ler vakıflarla yaşatıldı.</p><p>Günümüzde Türkiye Diyanet Vakfı, Kızılay gibi kurumlar yardımlaşma kültürünü sürdürür.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>Darüşşifa</b> hastane, <b>imaret</b> aşevidir.</li><li>\"Maşallah\" beğenilen bir şey karşısında söylenir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -90,6 +98,44 @@
       "imaret"
      ],
      "c": "İmaret."
+    },
+    {
+     "s": "Beğenilen bir şey karşısında hangi söz söylenir?",
+     "o": [
+      "Maşallah",
+      "Bismillah",
+      "İnşallah",
+      "Elhamdülillah"
+     ],
+     "d": 0,
+     "c": "Maşallah."
+    },
+    {
+     "s": "Vakıflar eğitim, sağlık ve sosyal yardım alanlarında hizmet vermiştir.",
+     "dy": true,
+     "c": "Vakıf kültürü."
+    },
+    {
+     "s": "Şükrederken hangi söz söylenir?",
+     "o": [
+      "Elhamdülillah",
+      "Maşallah",
+      "İnşallah",
+      "Bismillah"
+     ],
+     "d": 0,
+     "c": "Elhamdülillah."
+    },
+    {
+     "s": "Yolcuların konakladığı yapılara ne denir?",
+     "o": [
+      "Kervansaray",
+      "Darüşşifa",
+      "Medrese",
+      "İmaret"
+     ],
+     "d": 0,
+     "c": "Kervansaray."
     }
    ]
   },
@@ -99,12 +145,20 @@
    "ciktilar": [],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>İlahi</b> Allah sevgisini anlatan, ezgiyle okunan şiirdir; Yunus Emre'nin ilahileri ünlüdür.</li><li><b>Mevlit</b> Peygamberimizin doğumunu anlatır (Süleyman Çelebi); <b>naat</b> Peygamberimizi över; <b>münacat</b> Allah'a yalvarma şiiridir.</li><li><b>Tevhit</b> Allah'ın birliğini anlatır.</li><li>Ezan, mahya (minareler arası ışıklı yazı), salavat (Peygamberimize dua) kültürümüzün parçasıdır.</li></ul>"
+    },
+    {
      "b": "Edebiyatımızda",
      "h": "<table class='t'><tr><th>Tür / eser</th><th>Açıklama</th></tr><tr><td>İlahi</td><td>Allah sevgisini anlatan, ezgiyle okunan şiir; Yunus Emre'nin ilahileri çok sevilir</td></tr><tr><td>Mevlit</td><td>Peygamberimizin doğumunu anlatan eser; en ünlüsü Süleyman Çelebi'nin Vesîletü'n-Necât'ıdır</td></tr><tr><td>Naat</td><td>Peygamberimizi övmek için yazılan şiir</td></tr><tr><td>Münacat</td><td>Allah'a yalvarma ve dua şiiri</td></tr><tr><td>Tevhit</td><td>Allah'ın birliğini anlatan şiir</td></tr></table>"
     },
     {
      "b": "Musikimizde ve şehir hayatında",
      "h": "<p><b>Ezan</b> günde beş kez farklı makamlarla okunur; namaz vaktini bildirir. Cuma günü ve cenazelerden önce minareden <b>sala</b> verilir. Peygamberimize dua etmeye ve onu saygıyla anmaya <b>salavat</b> denir.</p><p>Ramazan'da iki minare arasına gerilen ışıklı yazılara <b>mahya</b> denir; bu gelenek bizim kültürümüze özgüdür.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Naat <b>Peygamberimizi</b>, münacat Allah'a yalvarmayı anlatır.</li><li>Mevlidin en ünlüsü <b>Süleyman Çelebi</b>'nin eseridir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "salavat getirmek"
      ],
      "c": "Salavat."
+    },
+    {
+     "s": "Allah'ın birliğini anlatan şiire ne denir?",
+     "o": [
+      "Tevhit",
+      "Naat",
+      "Mevlit",
+      "Münacat"
+     ],
+     "d": 0,
+     "c": "Tevhit."
+    },
+    {
+     "s": "Mevlit, Peygamberimizin doğumunu anlatan eserdir.",
+     "dy": true,
+     "c": "Mevlit."
+    },
+    {
+     "s": "En ünlü mevlidin yazarı kimdir?",
+     "o": [
+      "Süleyman Çelebi",
+      "Yunus Emre",
+      "Mevlana",
+      "Fuzuli"
+     ],
+     "d": 0,
+     "c": "Vesîletü'n-Necât: Süleyman Çelebi."
+    },
+    {
+     "s": "Allah'a yalvarma ve dua konulu şiire ne denir?",
+     "o": [
+      "Münacat",
+      "Naat",
+      "Mevlit",
+      "Tevhit"
+     ],
+     "d": 0,
+     "c": "Münacat."
     }
    ]
   }

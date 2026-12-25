@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Peygamber, Allah'ın mesajlarını insanlara ileten seçkin kişidir; bu mesaja <b>vahiy</b> denir.</li><li>Vahyi getiren melek <b>Cebrail</b>'dir.</li><li>Kur'an'da adı geçen peygamber sayısı <b>25</b>'tir; ilki Hz. Âdem, sonuncusu Hz. Muhammed'dir.</li><li>Peygamberlerin özellikleri: sıdk (doğruluk), emanet (güvenilirlik), fetanet (akıllılık), ismet (günahtan korunmuşluk), tebliğ (iletme).</li></ul>"
+    },
+    {
      "b": "Peygamber ve vahiy",
      "h": "<p><b>Peygamber (nebi, resul)</b>, Allah'ın mesajlarını insanlara ileten seçkin kişidir. Allah'ın peygamberlerine bildirdiği mesaja <b>vahiy</b> denir; vahyi getiren melek <b>Cebrail</b>'dir.</p><p>Kur'an'da adı geçen peygamber sayısı <b>25</b>'tir. İlki <b>Hz. Âdem</b>, sonuncusu <b>Hz. Muhammed</b>'dir.</p>"
     },
     {
      "b": "Peygamberlerin özellikleri",
      "h": "<table class='t'><tr><th>Özellik</th><th>Anlamı</th></tr><tr><td>Sıdk</td><td>Doğru sözlü olmak</td></tr><tr><td>Emanet</td><td>Güvenilir olmak</td></tr><tr><td>İsmet</td><td>Günah işlemekten korunmuş olmak</td></tr><tr><td>Fetanet</td><td>Akıllı ve zeki olmak</td></tr><tr><td>Tebliğ</td><td>Allah'ın emirlerini eksiksiz iletmek</td></tr></table><p>Peygamberler insanlara doğru yolu gösterir, örnek olur ve Allah'ın emirlerini açıklar.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Son peygamber Hz. İsa değil, <b>Hz. Muhammed</b>'dir.</li><li><b>İsmet</b> günahtan korunmuşluk, <b>fetanet</b> akıllılıktır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "vahy"
      ],
      "c": "Vahiy."
+    },
+    {
+     "s": "Peygamberlerin Allah'tan aldıkları mesajı eksiksiz iletmesine ne denir?",
+     "o": [
+      "Tebliğ",
+      "Fetanet",
+      "Sıdk",
+      "İsmet"
+     ],
+     "d": 0,
+     "c": "Tebliğ: iletme."
+    },
+    {
+     "s": "Vahyi peygamberlere getiren melek Cebrail'dir.",
+     "dy": true,
+     "c": "Cebrail vahiy meleğidir."
+    },
+    {
+     "s": "Peygamberlerin doğru sözlü olmasını ifade eden özellik hangisidir?",
+     "o": [
+      "Sıdk",
+      "Emanet",
+      "Tebliğ",
+      "Fetanet"
+     ],
+     "d": 0,
+     "c": "Sıdk: doğruluk."
+    },
+    {
+     "s": "Son peygamber kimdir?",
+     "o": [
+      "Hz. Muhammed",
+      "Hz. İsa",
+      "Hz. Musa",
+      "Hz. İbrahim"
+     ],
+     "d": 0,
+     "c": "Hz. Muhammed."
     }
    ]
   },
@@ -106,6 +152,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Dört büyük kitap: Tevrat (Hz. Musa), Zebur (Hz. Davud), İncil (Hz. İsa), Kur'an-ı Kerim (Hz. Muhammed).</li><li>Bazı peygamberlere küçük kitapçıklar olan <b>sahifeler</b> gönderildi.</li><li>Kur'an 610'da inmeye başladı, yaklaşık <b>23 yılda</b> tamamlandı.</li><li>Kur'an Hz. Ebubekir döneminde kitap hâline getirildi (<b>mushaf</b>), Hz. Osman döneminde çoğaltıldı.</li></ul>"
+    },
+    {
      "b": "Dört büyük kitap",
      "h": "<table class='t'><tr><th>Kitap</th><th>Peygamber</th></tr><tr><td>Tevrat</td><td>Hz. Musa</td></tr><tr><td>Zebur</td><td>Hz. Davud</td></tr><tr><td>İncil</td><td>Hz. İsa</td></tr><tr><td>Kur'an-ı Kerim</td><td>Hz. Muhammed</td></tr></table><p>Bazı peygamberlere küçük kitapçıklar olan <b>sahifeler</b> gönderilmiştir (Hz. Âdem, Hz. Şit, Hz. İdris, Hz. İbrahim).</p>"
     },
@@ -116,6 +166,10 @@
     {
      "b": "Bir sure öğreniyorum: Felak suresi",
      "h": "<p><b>Felak suresi</b> Kur'an-ı Kerim'in 113. suresidir; 5 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> De ki: Yarattığı şeylerin kötülüğünden, karanlığı çöktüğünde gecenin kötülüğünden, düğümlere üfleyenlerin kötülüğünden ve kıskandığı zaman kıskancın kötülüğünden sabahın Rabbine sığınırım.</p><p><b>Bize öğrettikleri:</b> Her türlü kötülükten Allah'a sığınmak; kıskançlığın zararını bilmek.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kur'an Hz. Osman döneminde <b>çoğaltıldı</b>; vahiy geldikçe Peygamberimiz zamanında yazılıyordu.</li><li>Zebur <b>Hz. Davud</b>'a gönderildi.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -198,6 +252,33 @@
      ],
      "d": 0,
      "c": "Kıskancın kötülüğünden."
+    },
+    {
+     "s": "Zebur hangi peygambere gönderilmiştir?",
+     "o": [
+      "Hz. Davud",
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Süleyman"
+     ],
+     "d": 0,
+     "c": "Zebur: Hz. Davud."
+    },
+    {
+     "s": "Kur'an-ı Kerim Peygamberimiz döneminde vahiy kâtiplerince yazılıyordu.",
+     "dy": true,
+     "c": "Vahiy kâtipleri yazıyordu."
+    },
+    {
+     "s": "Kur'an hangi halife döneminde çoğaltılarak farklı merkezlere gönderildi?",
+     "o": [
+      "Hz. Osman",
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Hz. Ali"
+     ],
+     "d": 0,
+     "c": "Hz. Osman döneminde çoğaltıldı."
     }
    ]
   }

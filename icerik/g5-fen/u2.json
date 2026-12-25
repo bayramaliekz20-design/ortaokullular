@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Kuvvet</b> itme ya da çekme etkisidir; birimi <b>newton (N)</b>.</li><li>Kuvvet <b>dinamometre</b> ile ölçülür.</li><li>Kuvvet cisimleri harekete geçirir, durdurur, yönünü, süratini ve şeklini değiştirebilir.</li></ul>"
+    },
+    {
      "b": "Kuvvet nedir?",
      "h": "<p>Cisimlere uygulanan <b>itme veya çekme</b> etkisine <b>kuvvet</b> denir. Kuvvet cisimlerin:</p><ul><li>Hareketsizken harekete geçmesini,</li><li>Hızının veya yönünün değişmesini,</li><li>Şeklinin değişmesini sağlayabilir.</li></ul><p>Kuvvetin birimi <b>newton (N)</b>'dur.</p>"
     },
     {
      "b": "Dinamometre",
      "h": "<p>Kuvvet <b>dinamometre</b> ile ölçülür. Dinamometrenin içinde bir <b>yay</b> vardır; asılan kuvvet büyüdükçe yay daha çok uzar.</p><p><b>Basit dinamometre modeli</b>: lastik ya da yay, karton (ölçek), kanca ve bilinen kütleler kullanılır. Eşit ağırlıklar eklendikçe uzama miktarı işaretlenerek ölçek çizilir.</p><p>Her dinamometrenin bir <b>ölçme sınırı</b> vardır; sınırın üstünde yay bozulur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Dinamometreye ölçme sınırından büyük kuvvet <b>uygulanmaz</b>; yay bozulur.</li><li>Yayın uzaması uygulanan kuvvetle <b>doğru orantılıdır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
      ],
      "c": "4 · 3.",
      "num": true
+    },
+    {
+     "s": "Bir yay 1 N için 2 cm uzuyorsa 5 N için kaç cm uzar?",
+     "o": [
+      "10",
+      "7",
+      "5",
+      "2,5"
+     ],
+     "d": 0,
+     "c": "5 × 2 = 10 cm."
+    },
+    {
+     "s": "Kuvvet duran bir cismi harekete geçirebilir.",
+     "dy": true,
+     "c": "Kuvvetin etkilerinden biridir."
+    },
+    {
+     "s": "Hamuru sıkınca şeklinin değişmesi kuvvetin hangi etkisidir?",
+     "o": [
+      "Şekil değiştirme",
+      "Yön değiştirme",
+      "Durdurma",
+      "Hızlandırma"
+     ],
+     "d": 0,
+     "c": "Şekil değişti."
+    },
+    {
+     "s": "Dinamometrenin içinde hangi parça bulunur?",
+     "o": [
+      "Yay",
+      "Pil",
+      "Ampul",
+      "Mıknatıs"
+     ],
+     "d": 0,
+     "c": "Yay."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Kütle</b> değişmeyen madde miktarıdır; birimi g ve kg; eşit kollu terazi ile ölçülür.</li><li><b>Ağırlık</b> bir cisme etki eden yer çekimi kuvvetidir; birimi <b>N</b>; dinamometre ile ölçülür.</li><li>Ay'da çekim az olduğu için ağırlık azalır, kütle değişmez.</li></ul>"
+    },
+    {
      "b": "Karşılaştırma",
      "h": "<table class='t'><tr><th>Özellik</th><th>Kütle</th><th>Ağırlık</th></tr><tr><td>Tanım</td><td>Bir cismin içerdiği madde miktarı</td><td>Cisme etki eden yer çekimi kuvveti</td></tr><tr><td>Birim</td><td>kilogram (kg), gram (g)</td><td>newton (N)</td></tr><tr><td>Ölçme aracı</td><td>Eşit kollu terazi</td><td>Dinamometre</td></tr><tr><td>Yere göre</td><td>Değişmez</td><td>Değişir (Ay'da azalır)</td></tr></table>"
     },
     {
      "b": "Örnek",
      "h": "<p>Dünya'da kütlesi 60 kg olan bir astronotun Ay'daki kütlesi yine <b>60 kg</b>'dır. Ancak Ay'ın çekim kuvveti Dünya'nınkinin yaklaşık {{1/6}}'sı olduğundan Ay'daki <b>ağırlığı</b> Dünya'dakinin yaklaşık {{1/6}}'sı olur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Günlük dilde \"kilom 40\" deriz ama bu aslında <b>kütle</b>dir.</li><li>Ağırlık yerden yere <b>değişir</b>, kütle değişmez.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "n"
      ],
      "c": "Newton."
+    },
+    {
+     "s": "Ay'da hangisi Dünya'dakine göre değişmez?",
+     "o": [
+      "Kütle",
+      "Ağırlık",
+      "İkisi de değişir",
+      "Hiçbiri"
+     ],
+     "d": 0,
+     "c": "Kütle değişmez."
+    },
+    {
+     "s": "Ağırlık dinamometre ile ölçülür.",
+     "dy": true,
+     "c": "Ağırlık bir kuvvettir."
+    },
+    {
+     "s": "Kütle hangi araçla ölçülür?",
+     "o": [
+      "Eşit kollu terazi",
+      "Dinamometre",
+      "Termometre",
+      "Cetvel"
+     ],
+     "d": 0,
+     "c": "Terazi."
+    },
+    {
+     "s": "Hangisi bir kuvvettir?",
+     "o": [
+      "Ağırlık",
+      "Kütle",
+      "Hacim",
+      "Sıcaklık"
+     ],
+     "d": 0,
+     "c": "Ağırlık yer çekimi kuvvetidir."
     }
    ]
   },
@@ -194,12 +286,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Sürtünme kuvveti</b> harekete <b>zıt yönde</b> etki eder.</li><li>Pürüzlü yüzeyde sürtünme fazla, pürüzsüz yüzeyde azdır.</li><li>Havada <b>hava direnci</b>, suda <b>su direnci</b> oluşur.</li><li>Yararı: yürümek, fren yapmak; zararı: aşınma, ısınma, enerji kaybı.</li></ul>"
+    },
+    {
      "b": "Sürtünme",
      "h": "<p>Birbirine temas eden yüzeyler arasında harekete <b>zıt yönde</b> oluşan kuvvete <b>sürtünme kuvveti</b> denir. Sürtünme hareketi <b>zorlaştırır</b> ve ısı açığa çıkarır (elleri ovuşturunca ısınması).</p><p>Pürüzlü yüzeylerde sürtünme fazla, pürüzsüz yüzeylerde azdır: halı &gt; tahta &gt; buz.</p><p>Sürtünme yalnız katılarda değil <b>havada ve suda</b> da oluşur (hava direnci, su direnci).</p>"
     },
     {
      "b": "Yararları ve zararları",
      "h": "<table class='t'><tr><th>Yararları</th><th>Zararları</th></tr><tr><td>Yürüyebilmemizi sağlar</td><td>Ayakkabı ve lastikleri aşındırır</td></tr><tr><td>Araçların fren yapmasını sağlar</td><td>Makinelerde enerji kaybı ve ısınma</td></tr><tr><td>Kibritin yanmasını sağlar</td><td>Hareketi zorlaştırır</td></tr></table><p>Sürtünmeyi <b>azaltmak</b> için: yağlama, tekerlek, rulman, cilalama. <b>Artırmak</b> için: kışın zincir takmak, kuma tuz/kum dökmek, ayakkabı tabanlarının tırtıllı olması.</p><p>Paraşüt, hava direncini artırarak düşüşü yavaşlatır; uçak, araba ve balıkların şekli sürtünmeyi azaltacak biçimdedir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sürtünme yalnızca katılar arasında değil, hava ve suda da oluşur.</li><li>Kışın lastiğe zincir takmak sürtünmeyi <b>artırır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -272,6 +372,44 @@
       "hava sürtünmesi"
      ],
      "c": "Hava direnci."
+    },
+    {
+     "s": "Kışın buzlu yollara kum dökülmesinin amacı nedir?",
+     "o": [
+      "Sürtünmeyi artırmak",
+      "Sürtünmeyi azaltmak",
+      "Buzu dondurmak",
+      "Yolu süslemek"
+     ],
+     "d": 0,
+     "c": "Kayma önlenir."
+    },
+    {
+     "s": "Kapı menteşelerinin yağlanması sürtünmeyi azaltır.",
+     "dy": true,
+     "c": "Yağ sürtünmeyi azaltır."
+    },
+    {
+     "s": "Balıkların ve gemilerin sivri şekilli olmasının nedeni nedir?",
+     "o": [
+      "Su direncini azaltmak",
+      "Su direncini artırmak",
+      "Ağırlaşmak",
+      "Yavaşlamak"
+     ],
+     "d": 0,
+     "c": "Sivri şekil direnci azaltır."
+    },
+    {
+     "s": "Hangisi sürtünmenin zararıdır?",
+     "o": [
+      "Ayakkabı tabanının aşınması",
+      "Yürüyebilmek",
+      "Fren yapabilmek",
+      "Kibrit yakabilmek"
+     ],
+     "d": 0,
+     "c": "Aşınma zarardır."
     }
    ]
   }

@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Okul görevleri: leader (lider), volunteer (gönüllü olmak), support (desteklemek), helpful (yardımsever), responsible (sorumlu).</li><li>Sıklık zarfları: always (her zaman) > usually > often > sometimes > seldom (nadiren) > never.</li><li>Geniş zamanda he/she/it ile fiile <b>-s</b> eklenir: She helps.</li></ul>"
+    },
+    {
      "b": "Okulda görevler",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th><th>Örnek</th></tr><tr><td>leader</td><td>lider</td><td>The class leader cares for the team.</td></tr><tr><td>volunteer</td><td>gönüllü olmak</td><td>I volunteer for the school clean-up.</td></tr><tr><td>support</td><td>desteklemek</td><td>Teachers support students.</td></tr><tr><td>helpful</td><td>yardımsever</td><td>Our monitor is very helpful.</td></tr><tr><td>responsible</td><td>sorumlu</td><td>She is responsible for the plants.</td></tr><tr><td>willingly / cheerfully</td><td>isteyerek / neşeyle</td><td>He helps willingly.</td></tr></table>"
     },
     {
      "b": "Simple Present ve sıklık zarfları",
      "h": "<p>Görevler ve rutinler geniş zamanla anlatılır. He/she/it ile fiil <b>-s</b> alır: <i>A leader always <b>cares</b> for the team.</i></p><table class='t'><tr><th>Zarf</th><th>Anlam</th></tr><tr><td>always</td><td>her zaman</td></tr><tr><td>usually</td><td>genellikle</td></tr><tr><td>often</td><td>sık sık</td></tr><tr><td>sometimes</td><td>bazen</td></tr><tr><td>seldom / rarely</td><td>nadiren</td></tr><tr><td>never</td><td>asla</td></tr></table><p>Zarf fiilden önce gelir: <i>Students <b>often</b> greet their teachers.</i> To be'den sonra gelir: <i>He <b>is always</b> on time.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sıklık zarfı fiilden <b>önce</b>, \"be\" fiilinden <b>sonra</b> gelir: I often help. / He is always kind.</li><li><b>Seldom</b> \"nadiren\" demektir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "helpful"
      ],
      "c": "Helpful."
+    },
+    {
+     "s": "He is ___ late for school. He comes on time every day.",
+     "o": [
+      "never",
+      "always",
+      "usually",
+      "often"
+     ],
+     "d": 0,
+     "c": "Her gün zamanında geliyor: asla geç kalmaz."
+    },
+    {
+     "s": "\"Responsible\" sorumlu demektir.",
+     "dy": true,
+     "c": "responsible = sorumlu."
+    },
+    {
+     "s": "\"Desteklemek\" İngilizcede nedir?",
+     "o": [
+      "support",
+      "volunteer",
+      "lead",
+      "fail"
+     ],
+     "d": 0,
+     "c": "support."
+    },
+    {
+     "s": "I ___ go to school by bike. I go once or twice a year.",
+     "o": [
+      "seldom",
+      "always",
+      "usually",
+      "often"
+     ],
+     "d": 0,
+     "c": "Yılda bir iki kez: nadiren."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Tören kelimeleri: ceremony (tören), national anthem (İstiklal Marşı), flag (bayrak), parade (geçit töreni), speech (konuşma).</li><li>Nesne zamirleri: me, you, him, her, it, us, them.</li><li>İyelik sıfatları: my, your, his, her, its, our, their.</li></ul>"
+    },
+    {
      "b": "Okul rutinleri ve törenler",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>ceremony</td><td>tören</td></tr><tr><td>national anthem</td><td>İstiklal Marşı (millî marş)</td></tr><tr><td>flag</td><td>bayrak</td></tr><tr><td>parade</td><td>geçit töreni</td></tr><tr><td>assembly</td><td>toplanma (okul toplantısı)</td></tr><tr><td>speech</td><td>konuşma</td></tr><tr><td>term</td><td>dönem</td></tr><tr><td>pass / fail</td><td>geçmek / kalmak (sınıfta)</td></tr></table><p><i>Every Monday, we sing the national anthem in the school yard. On 29 October, there is a parade.</i></p>"
     },
     {
      "b": "Nesne zamirleri",
      "h": "<table class='t'><tr><th>Özne</th><th>Nesne</th><th>Örnek</th></tr><tr><td>I</td><td>me</td><td>The teacher helps me.</td></tr><tr><td>you</td><td>you</td><td>I can see you.</td></tr><tr><td>he</td><td>him</td><td>We greet him.</td></tr><tr><td>she</td><td>her</td><td>They support her.</td></tr><tr><td>it</td><td>it</td><td>Hold it carefully.</td></tr><tr><td>we</td><td>us</td><td>She guides us.</td></tr><tr><td>they</td><td>them</td><td>The teacher supports them in their work.</td></tr></table><p>Nesne zamiri fiilden veya edattan (with, for, to) sonra gelir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"They\"ın nesne hâli <b>them</b>, iyelik sıfatı <b>their</b>dır.</li><li>\"Pass\" sınıfı geçmek, \"fail\" kalmak demektir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "a flag"
      ],
      "c": "Flag."
+    },
+    {
+     "s": "Can you give ___ the book? I need it.",
+     "o": [
+      "me",
+      "I",
+      "my",
+      "mine"
+     ],
+     "d": 0,
+     "c": "Nesne zamiri: me."
+    },
+    {
+     "s": "This is my brother. ___ name is Can.",
+     "o": [
+      "His",
+      "Her",
+      "Him",
+      "He"
+     ],
+     "d": 0,
+     "c": "Erkek: his."
+    },
+    {
+     "s": "\"Speech\" konuşma demektir.",
+     "dy": true,
+     "c": "speech = konuşma."
+    },
+    {
+     "s": "We sing the ___ every Monday at school.",
+     "o": [
+      "national anthem",
+      "parade",
+      "term",
+      "assembly hall"
+     ],
+     "d": 0,
+     "c": "İstiklal Marşı."
     }
    ]
   }

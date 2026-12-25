@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Dik prizma</b>: tabanları eş ve paralel, yan yüzleri dikdörtgen.</li><li>Hacim = <b>taban alanı × yükseklik</b>.</li><li>Yüzey alanı = 2 × taban alanı + yanal alan (taban çevresi × yükseklik).</li></ul>"
+    },
+    {
      "b": "Dik prizma",
      "h": "<p>Birbirine paralel ve eş iki <b>taban</b> ile tabanlara dik <b>yan yüzlerden</b> (dikdörtgen) oluşan cisimlere <b>dik prizma</b> denir. Adını tabanından alır: üçgen prizma, kare prizma, dikdörtgenler prizması, beşgen prizma…</p><table class='t'><tr><th>Taban n kenarlı ise</th><th>Sayı</th></tr><tr><td>Yüz</td><td>n + 2</td></tr><tr><td>Köşe</td><td>2n</td></tr><tr><td>Ayrıt</td><td>3n</td></tr></table><p>Üçgen prizma: 5 yüz, 6 köşe, 9 ayrıt. Küp, bütün yüzleri kare olan bir kare prizmadır.</p>"
     },
     {
      "b": "Açınım",
      "h": "<p>Bir prizmanın yüzeyini kesip düzleme açarsak iki taban ve yan yüzlerden oluşan bir <b>açınım</b> elde ederiz. Yan yüzler yan yana dizildiğinde uzunluğu <b>taban çevresine</b>, genişliği <b>yüksekliğe</b> eşit bir dikdörtgen oluşur.</p><div class='fig'><svg viewBox='0 0 260 130' width='260'><rect x='10' y='40' width='240' height='50' fill='#cfe8ff' stroke='#333'/><line x1='70' y1='40' x2='70' y2='90' stroke='#333'/><line x1='130' y1='40' x2='130' y2='90' stroke='#333'/><line x1='190' y1='40' x2='190' y2='90' stroke='#333'/><rect x='70' y='0' width='60' height='40' fill='#ffe9a8' stroke='#333'/><rect x='70' y='90' width='60' height='40' fill='#ffe9a8' stroke='#333'/><text x='120' y='70' font-size='11'>yan yüzler</text></svg></div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Prizmanın adı <b>tabanına</b> göre verilir: üçgen prizma, kare prizma.</li><li>Hacim birimi küp (cm³), alan birimi kare (cm²).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -139,12 +147,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Silindirin açınımı: iki daire + bir dikdörtgen (eni = 2πr, boyu = h).</li><li>Hacim = <b>π · r² · h</b>.</li><li>Yüzey alanı = 2πr² + 2πr · h.</li></ul>"
+    },
+    {
      "b": "Silindirin açınımı",
      "h": "<p>Silindirin iki daire biçiminde tabanı ve kıvrılınca bu dairelere sarılan bir <b>yanal yüzü</b> vardır. Açınımda yanal yüz bir dikdörtgendir: uzunluğu taban çevresi <b>2πr</b>, genişliği yükseklik <b>h</b>.</p><div class='fig'><svg viewBox='0 0 240 170' width='240'><circle cx='120' cy='25' r='22' fill='#ffe9a8' stroke='#333'/><rect x='20' y='47' width='200' height='70' fill='#cfe8ff' stroke='#333'/><circle cx='120' cy='139' r='22' fill='#ffe9a8' stroke='#333'/><text x='95' y='86' font-size='11'>2πr × h</text><text x='112' y='29' font-size='11'>r</text></svg></div>"
     },
     {
      "b": "Formüller",
      "h": "<div class='box key'><b>Silindir</b>Taban alanı = πr²<br>Yanal alan = 2πr · h<br>Yüzey alanı = 2πr² + 2πrh<br>Hacim = πr² · h</div><p>r = 3 cm, h = 10 cm, π ≈ 3 alınırsa: Yanal alan = 2 · 3 · 3 · 10 = 180 cm². Yüzey alanı = 2 · 3 · 9 + 180 = 234 cm². Hacim = 3 · 9 · 10 = 270 cm³.</p><div class='box warn'><b>Dikkat</b>Problem \"kapaksız\" diyorsa yalnız bir taban alınır. Hacimde 1 dm³ = 1 L'dir.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Açınımdaki dikdörtgenin bir kenarı <b>çember uzunluğu</b>dur.</li><li>Yarıçap ve çapı karıştırma.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -277,12 +293,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Dik piramit</b>: tabanı çokgen, yan yüzleri tepe noktasında birleşen üçgenler.</li><li><b>Dik koni</b>: tabanı daire, tepe noktası olan cisim.</li><li>Yüzey ve ayrıt sayıları tabandaki kenar sayısına göre değişir.</li></ul>"
+    },
+    {
      "b": "Dik piramit",
      "h": "<p>Tabanı bir çokgen, yan yüzleri bir tepe noktasında birleşen <b>üçgenler</b> olan cisme piramit denir. Tepeden tabana inen dikme tabanın merkezine düşüyorsa <b>dik piramittir</b>; yan yüzleri ikizkenar üçgendir.</p><table class='t'><tr><th>Taban n kenarlı</th><th>Sayı</th></tr><tr><td>Yüz</td><td>n + 1</td></tr><tr><td>Köşe</td><td>n + 1</td></tr><tr><td>Ayrıt</td><td>2n</td></tr></table><p>Kare piramit: 5 yüz, 5 köşe, 8 ayrıt. Yan yüzün tepe noktasından taban kenarına dik uzunluğa <b>yan yüz yüksekliği</b> denir.</p>"
     },
     {
      "b": "Dik koni",
      "h": "<p>Tabanı daire olan ve tepe noktası taban merkezinin tam üstünde bulunan cisme <b>dik koni</b> denir. Elemanları: taban yarıçapı r, yükseklik h, tepe noktası ve <b>ana doğru</b> (tepeden taban çemberine uzanan doğru parçası).</p><div class='fig'><svg viewBox='0 0 160 150' width='160'><polygon points='80,10 20,120 140,120' fill='#ffe9a8' stroke='#333'/><ellipse cx='80' cy='120' rx='60' ry='15' fill='#cfe8ff' stroke='#333'/><line x1='80' y1='10' x2='80' y2='120' stroke='#d33' stroke-dasharray='4'/><line x1='80' y1='120' x2='140' y2='120' stroke='#36c'/><text x='84' y='70' fill='#d33'>h</text><text x='106' y='116' fill='#36c'>r</text><text x='114' y='60'>ana doğru</text></svg></div><p>Dik koninin açınımı bir <b>daire</b> (taban) ve bir <b>daire dilimi</b>nden (yanal yüz) oluşur. h, r ve ana doğru bir dik üçgen oluşturduğu için Pisagor kullanılabilir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Koninin açınımında yan yüz bir <b>daire dilimidir</b>.</li><li>Kare piramidin 5 yüzü, 8 ayrıtı, 5 köşesi vardır.</li></ul></div>"
     }
    ],
    "ornekler": [

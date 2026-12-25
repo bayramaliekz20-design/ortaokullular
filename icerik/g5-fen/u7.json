@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Geri dönüştürülebilir atıklar: kâğıt, cam, plastik, metal.</li><li><b>Sıfır Atık</b>: önce azalt, sonra yeniden kullan, en son geri dönüştür.</li><li>Atık pil ve elektronik atıklar <b>özel kutulara</b> atılır.</li><li>Organik atıklardan <b>kompost</b> (gübre) yapılır.</li></ul>"
+    },
+    {
      "b": "Atık türleri",
      "h": "<table class='t'><tr><th>Geri dönüştürülebilen</th><th>Örnek</th></tr><tr><td>Kâğıt-karton</td><td>Gazete, kutu, defter</td></tr><tr><td>Plastik</td><td>Şişe, ambalaj</td></tr><tr><td>Cam</td><td>Kavanoz, şişe</td></tr><tr><td>Metal</td><td>Konserve kutusu, içecek kutusu</td></tr><tr><td>Organik atık</td><td>Meyve-sebze kabukları (kompost)</td></tr></table><p>Geri dönüştürülemeyen ya da özel toplama gerektiren atıklar: kirli peçete, ıslak mendil, kırık seramik, bazı karışık ambalajlar. <b>Atık pil</b>, ilaç ve elektronik atıklar <b>özel kutularda</b> toplanır; çünkü toprağa ve suya zarar verir.</p>"
     },
     {
      "b": "Geri dönüşümün önemi",
      "h": "<ul><li><b>Doğal kaynaklar</b> korunur (1 ton kâğıt ≈ yaklaşık 17 ağaç).</li><li><b>Enerji</b> tasarrufu sağlanır (alüminyum kutuyu yeniden üretmek çok daha az enerji harcar).</li><li>Çöp miktarı ve <b>çevre kirliliği</b> azalır.</li><li>Ekonomiye katkı sağlanır.</li></ul><p><b>Sıfır Atık</b> anlayışı: önce <b>azalt</b>, sonra <b>yeniden kullan</b>, en son <b>geri dönüştür</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sıfır Atık'ta ilk adım <b>azaltmak</b>tır.</li><li>Atık piller çöpe atılırsa toprağı ve suyu <b>kirletir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "kompost yapma"
      ],
      "c": "Kompost."
+    },
+    {
+     "s": "Hangisi tekrar kullanıma örnektir?",
+     "o": [
+      "Cam kavanozu kalemlik yapmak",
+      "Plastiği çöpe atmak",
+      "Yemeği israf etmek",
+      "Pili toprağa gömmek"
+     ],
+     "d": 0,
+     "c": "Yeniden kullanma."
+    },
+    {
+     "s": "Geri dönüşüm enerji tasarrufu sağlar.",
+     "dy": true,
+     "c": "Hammaddeden üretime göre daha az enerji harcanır."
+    },
+    {
+     "s": "Elma kabukları hangi yöntemle değerlendirilebilir?",
+     "o": [
+      "Kompost",
+      "Cam kumbarası",
+      "Pil kutusu",
+      "Metal kutusu"
+     ],
+     "d": 0,
+     "c": "Organik atık kompost olur."
+    },
+    {
+     "s": "Hangisi geri dönüştürülemez ya da ayrı toplanmalıdır?",
+     "o": [
+      "Atık pil",
+      "Gazete",
+      "Cam şişe",
+      "Teneke kutu"
+     ],
+     "d": 0,
+     "c": "Pil tehlikeli atıktır, özel kutuya atılır."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Atık kutusu renkleri (genel): <b>mavi</b> kâğıt, <b>yeşil</b> cam, <b>sarı</b> plastik, <b>gri</b> metal.</li><li>Atıkların kaynağında ayrı toplanması geri dönüşümü kolaylaştırır.</li><li><b>Sürdürülebilir yaşam</b>: bugünün ihtiyaçlarını gelecek nesillerin kaynaklarını tüketmeden karşılamak.</li></ul>"
+    },
+    {
      "b": "Atık yönetimi",
      "h": "<p>Atıkların <b>kaynağında ayrı toplanması</b>, taşınması, geri kazanılması ve uygun şekilde bertaraf edilmesine <b>atık yönetimi</b> denir.</p><table class='t'><tr><th>Kutu rengi (yaygın)</th><th>Atık</th></tr><tr><td>Mavi</td><td>Kâğıt-karton</td></tr><tr><td>Sarı</td><td>Plastik</td></tr><tr><td>Yeşil</td><td>Cam</td></tr><tr><td>Gri</td><td>Metal</td></tr><tr><td>Kahverengi</td><td>Organik atık</td></tr></table>"
     },
     {
      "b": "Okulda ve evde yapılabilecekler",
      "h": "<ul><li>Sınıfta ayrı atık kutuları kullanmak</li><li>Defterlerin boş sayfalarını değerlendirmek, kâğıdın iki yüzünü kullanmak</li><li>Bez çanta ve matara kullanmak</li><li>Suyu ve elektriği tasarruflu kullanmak</li><li>Eşyaları onarıp yeniden kullanmak, ihtiyaç fazlasını bağışlamak</li></ul><p><b>Sürdürülebilir yaşam</b>: Bugünün ihtiyaçlarını, gelecek nesillerin ihtiyaçlarını tehlikeye atmadan karşılamaktır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sürdürülebilirlik yalnızca bugünü değil, <b>gelecek nesilleri</b> de düşünmektir.</li><li>Plastik atıklar <b>sarı</b> kutuya atılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "atik yonetimi"
      ],
      "c": "Atık yönetimi."
+    },
+    {
+     "s": "Plastik atıklar genellikle hangi renkli kutuya atılır?",
+     "o": [
+      "Sarı",
+      "Mavi",
+      "Yeşil",
+      "Gri"
+     ],
+     "d": 0,
+     "c": "Sarı."
+    },
+    {
+     "s": "Bez çanta kullanmak sürdürülebilir bir davranıştır.",
+     "dy": true,
+     "c": "Plastik poşet tüketimini azaltır."
+    },
+    {
+     "s": "Metal atıklar genellikle hangi renkli kutuya atılır?",
+     "o": [
+      "Gri",
+      "Yeşil",
+      "Mavi",
+      "Sarı"
+     ],
+     "d": 0,
+     "c": "Gri."
+    },
+    {
+     "s": "Hangisi sürdürülebilir yaşama aykırıdır?",
+     "o": [
+      "Musluğu açık bırakmak",
+      "Kâğıdın iki yüzünü kullanmak",
+      "Toplu taşıma kullanmak",
+      "Işıkları gereksiz yakmamak"
+     ],
+     "d": 0,
+     "c": "Su israfı."
     }
    ]
   }

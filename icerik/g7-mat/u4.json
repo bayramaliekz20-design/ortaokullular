@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yansımada şekil ile görüntüsü yansıma doğrusuna <b>eşit uzaklıkta</b>dır.</li><li>Şeklin boyutu ve biçimi değişmez; yönü <b>ters</b> döner.</li><li>x eksenine göre yansıma: (a, b) → (a, −b); y eksenine göre: (a, b) → (−a, b).</li></ul>"
+    },
+    {
      "b": "Yansıma",
      "h": "<p>Bir şeklin bir doğruya (<b>yansıma doğrusu, simetri ekseni</b>) göre aynadaki görüntüsünü oluşturmaya <b>yansıma</b> denir.</p><ul><li>Her nokta ile görüntüsü yansıma doğrusuna <b>eşit uzaklıktadır</b>.</li><li>Nokta ile görüntüsünü birleştiren doğru parçası yansıma doğrusuna <b>diktir</b>.</li><li>Şekil ile görüntüsü <b>eştir</b>; yalnız yönü ters döner.</li></ul>"
     },
     {
      "b": "Koordinat düzleminde",
      "h": "<p>x eksenine göre yansıma: (a, b) → (a, −b)<br>y eksenine göre yansıma: (a, b) → (−a, b)</p><p>Örnek: A(3, 2) → x eksenine göre A'(3, −2); y eksenine göre A''(−3, 2).</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>x eksenine göre yansımada <b>y</b>'nin işareti değişir.</li><li>Görüntü ile şekli birleştiren doğru, yansıma doğrusuna diktir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -145,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Orta dikme</b>: doğru parçasını iki eşit parçaya bölen dik doğru; üzerindeki her nokta uçlara eşit uzaklıktadır.</li><li><b>Açıortay</b>: açıyı iki eş açıya bölen ışın; üzerindeki her nokta kollara eşit uzaklıktadır.</li><li>İnşada pergel ve cetvel kullanılır.</li></ul>"
+    },
+    {
      "b": "Orta dikme",
      "h": "<p>Bir doğru parçasını <b>ortalayan ve ona dik olan</b> doğruya <b>orta dikme</b> denir. Bir nokta ile yansıma görüntüsünü birleştiren doğru parçasının orta dikmesi yansıma doğrusudur.</p><p><b>İnşa</b>: Pergel AB'nin yarısından fazla açılır; A ve B merkezli iki yay çizilir; yayların kesiştiği iki nokta birleştirilir.</p><p>Orta dikme üzerindeki her nokta A ve B'ye <b>eşit uzaklıktadır</b>.</p>"
     },
     {
      "b": "Açıortay",
      "h": "<p>Bir açıyı <b>iki eş açıya</b> bölen ışına <b>açıortay</b> denir. Açının kolları açıortaya göre birbirinin yansımasıdır.</p><p><b>İnşa</b>: Köşe merkezli yay kollarda iki nokta belirler; bu noktalar merkezli eş yaylar kesiştirilir; köşe ile kesişim noktası birleştirilir.</p><p>Açıortay üzerindeki her nokta açının kollarına eşit uzaklıktadır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Orta dikme <b>dik</b> keser; yalnızca ortadan geçen doğru yetmez.</li><li>Pergel açıklığı inşa sırasında <b>değiştirilmez</b>.</li></ul></div>"
     }
    ],
    "ornekler": [

@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Sürekli veri</b>: ölçülerek elde edilir (boy, sıcaklık); histogram ve çizgi grafiğiyle gösterilir.</li><li><b>Ortalama</b> = toplam ÷ veri sayısı.</li><li><b>Ortanca</b> sıralanmış verilerin ortasındaki değer; <b>tepe değer</b> en çok tekrar eden değer.</li></ul>"
+    },
+    {
      "b": "Sürekli veri",
      "h": "<p><b>Sürekli veri</b> ölçme ile elde edilir ve iki değer arasında sonsuz değer alabilir: boy (152,4 cm), kütle, süre, sıcaklık.</p><p><b>Kesikli veri</b> sayma ile elde edilir: kardeş sayısı.</p><p>Sürekli veriler <b>gruplandırılarak</b> (ör. 140-149, 150-159 cm) <b>histogram</b> ile ya da zamana bağlı değişim <b>çizgi grafiği</b> ile gösterilir.</p>"
     },
     {
      "b": "Ortalama, ortanca, tepe değer",
      "h": "<table class='t'><tr><th>Ölçü</th><th>Nasıl bulunur?</th><th>3, 5, 5, 7, 10</th></tr><tr><td>Aritmetik ortalama</td><td>Toplam ÷ veri sayısı</td><td>30 ÷ 5 = 6</td></tr><tr><td>Ortanca (medyan)</td><td>Veriler sıralanır, ortadaki değer (çift sayıda veri varsa ortadaki ikisinin ortalaması)</td><td>5</td></tr><tr><td>Tepe değer (mod)</td><td>En çok tekrar eden değer</td><td>5</td></tr><tr><td>Açıklık</td><td>En büyük − en küçük</td><td>7</td></tr></table><p>Uç değerler ortalamayı çok etkiler; bu durumda ortanca veriyi daha iyi temsil eder.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ortancayı bulmadan önce verileri <b>sırala</b>.</li><li>Çift sayıda veride ortanca ortadaki iki sayının ortalamasıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -153,12 +161,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Uç değerler ortalamayı çok etkiler; ortanca daha az etkilenir.</li><li>Hangi ölçünün kullanıldığını sorgula.</li><li>Örneklem küçükse sonuç genellenemez.</li></ul>"
+    },
+    {
      "b": "Eleştirel okuma",
      "h": "<ul><li><b>Örneklem</b> yeterli büyüklükte ve temsil edici mi?</li><li>Grafiğin <b>ölçeği</b> ve eksen başlangıcı yanıltıcı mı?</li><li>Hangi merkezî eğilim ölçüsü seçilmiş ve neden?</li><li>Sonuç verilerden gerçekten çıkıyor mu?</li></ul>"
     },
     {
      "b": "Örnek",
      "h": "<p>Haber: \"Yeni ilaç kullananların ortalama iyileşme süresi 5 günden 4,8 güne düştü; büyük başarı!\" Grafikte dikey eksen 4,5'ten başladığı için düşüş çok büyük görünüyor. Gerçek fark yalnızca 0,2 gündür.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir aşırı yüksek değer ortalamayı <b>yükseltir</b>; bu durumda ortanca daha iyi temsil eder.</li><li>Grafiğin ölçeğine dikkat et.</li></ul></div>"
     }
    ],
    "ornekler": [

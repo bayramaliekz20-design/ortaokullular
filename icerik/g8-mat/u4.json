@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Çizgi grafiği</b> zaman içindeki değişimi gösterir.</li><li><b>Sütun grafiği</b> kategorileri karşılaştırır; ikili sütun iki grubu yan yana koyar.</li><li>Okurken eksenlere ve ölçeğe dikkat et.</li></ul>"
+    },
+    {
      "b": "Çizgi grafiği",
      "h": "<p>Bir verinin <b>zamana bağlı değişimini</b> göstermek için kullanılır. Noktalar çizgiyle birleştirilir; çizginin yükselmesi artışı, alçalması azalmayı gösterir.</p><div class='fig'><svg viewBox='0 0 360 220' width='360'><g stroke='currentColor' stroke-width='1.5'><path d='M40 20 V180 H340'/></g><g stroke='var(--line)'><path d='M40 140 H340M40 100 H340M40 60 H340M40 20 H340'/></g><polyline points='70,140 130,100 190,120 250,40 310,20' fill='none' stroke='var(--c)' stroke-width='3'/><polyline points='70,160 130,140 190,100 250,100 310,80' fill='none' stroke='#2f63d6' stroke-width='3' stroke-dasharray='7 5'/><g font-family='Lexend' font-size='12' fill='currentColor'><text x='22' y='184'>0</text><text x='16' y='144'>10</text><text x='16' y='104'>20</text><text x='16' y='64'>30</text><text x='16' y='24'>40</text><text x='60' y='200'>Oca</text><text x='120' y='200'>Şub</text><text x='180' y='200'>Mar</text><text x='240' y='200'>Nis</text><text x='298' y='200'>May</text><text x='96' y='72' fill='var(--c)'>A mağazası</text><text x='254' y='118' fill='#2f63d6'>B mağazası</text></g></svg></div><p>Grafikte iki mağazanın aylık satışları (bin TL) var. Mart'ta A'nın satışı düşmüş, B'ninki artmıştır. Fark en çok Nisan ve Mayıs'tadır: 35 − 20 = 40 − 25 = 15 bin TL.</p>"
     },
     {
      "b": "Sütun grafiği ve ikili sütun",
      "h": "<p>Kategorileri karşılaştırmak için kullanılır. İki ya da üç veri grubu yan yana sütunlarla gösterilebilir (ör. her sınıfta kız ve erkek öğrenci sayısı). Renk açıklaması mutlaka okunmalıdır.</p><div class='box key'><b>Okurken</b>Önce başlığı, eksenlerin neyi ve hangi birimi gösterdiğini, ölçek aralığını oku. Soruyu cevaplamak için hangi grubun hangi değere karşılık geldiğini tabloya dökmek hatayı azaltır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Çizgi grafiğinde artış ve azalışın <b>en büyük</b> olduğu aralığı eğime bakarak bul.</li><li>Eksen 0'dan başlamıyorsa farklar büyük görünür.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -141,12 +149,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Daire grafiği</b> bütünün parçalarını gösterir; merkez açı = (parça ÷ bütün) × 360°.</li><li>Zaman içinde değişim → çizgi; karşılaştırma → sütun; bütünün parçaları → daire.</li><li>Grafikler arası dönüşümde önce verileri tabloya çevir.</li></ul>"
+    },
+    {
      "b": "Daire grafiği ve merkez açı",
      "h": "<p>Daire grafiğinde bütün 360°'dir. Her kategorinin merkez açısı:</p><p><b>Merkez açı = {{kategori değeri/toplam}} × 360°</b></p><p>Örnek: 40 kişinin 10'u futbol seçtiyse futbol dilimi {{10/40}} × 360° = 90° olur.</p>"
     },
     {
      "b": "Hangi grafik ne zaman?",
      "h": "<div class='scroll'><table class='t'><tr><th>Grafik</th><th>Güçlü yanı</th><th>Zayıf yanı</th></tr><tr><td>Sütun</td><td>Kategorileri karşılaştırmak</td><td>Bütüne göre oranı görmek zor</td></tr><tr><td>Daire</td><td>Parçanın bütüne oranı</td><td>Değerler birbirine yakınsa fark görünmez, zaman gösteremez</td></tr><tr><td>Çizgi</td><td>Zamana bağlı değişim, eğilim</td><td>Kategorik karşılaştırma için uygun değil</td></tr></table></div><p>Sütun grafiğindeki veriler daire grafiğine dönüştürülebilir (her değer için merkez açı hesaplanır). Ancak \"aylara göre sıcaklık\" gibi bir bütünün parçası olmayan veriler daire grafiğiyle gösterilmez.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Daire grafiğinde açıların toplamı <b>360°</b>, yüzdelerin toplamı %100'dür.</li><li>%25 → 90°, %50 → 180°.</li></ul></div>"
     }
    ],
    "ornekler": [

@@ -15,6 +15,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İstatistiksel araştırma: soru sor → veri topla → düzenle → göster → yorumla.</li><li><b>Kategorik veri</b> sayı değil, sınıf bildirir (renk, tür, meyve).</li><li><b>Sıklık tablosu</b>: her kategorinin kaç kez görüldüğünü gösterir; çetele kullanılabilir.</li></ul>"
+    },
+    {
      "b": "İstatistiksel araştırma süreci",
      "h": "<ol><li><b>Soru oluştur:</b> Verilerle cevaplanabilecek bir araştırma sorusu yaz. \"Sınıfımızda en çok sevilen meyve hangisidir?\"</li><li><b>Veri topla:</b> Anket, gözlem ya da hazır kaynaklar (TÜİK gibi) kullan.</li><li><b>Veriyi düzenle ve görselleştir:</b> Sıklık tablosu ya da grafik hazırla.</li><li><b>Yorumla:</b> Sonuçlar soruna cevap veriyor mu? Karar ver.</li></ol><div class='box key'><b>İyi bir araştırma sorusu</b>Cevabı tek bir kişiden öğrenilemez; birçok veriye bakmayı gerektirir. \"Ahmet'in en sevdiği renk ne?\" istatistiksel bir soru değildir. \"Sınıfımızdaki öğrencilerin en sevdiği renk hangisi?\" istatistiksel bir sorudur.</div>"
     },
@@ -25,6 +29,10 @@
     {
      "b": "Sıklık tablosu",
      "h": "<p>Her kategoride kaç veri olduğunu gösteren tabloya <b>sıklık tablosu</b>, her kategorideki veri sayısına <b>sıklık</b> denir. Önce çetele tutulur (çentikler beşerli gruplanır), sonra sayılır.</p><div class='scroll'><table class='t'><tr><th>Okula geliş</th><th>Çetele</th><th>Sıklık</th></tr><tr><td>Yürüyerek</td><td>||||| ||||| ||</td><td>12</td></tr><tr><td>Servisle</td><td>||||| |||</td><td>8</td></tr><tr><td>Toplu taşıma</td><td>||||</td><td>4</td></tr><tr><td>Aile aracı</td><td>||||</td><td>4</td></tr><tr><th>Toplam</th><td></td><th>28</th></tr></table></div><p>Bu sınıfta en çok yürüyerek gelinmektedir. Sıklıkların toplamı, veri sayısına (28 öğrenci) eşittir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Araştırma sorusu <b>veri toplanabilecek</b> biçimde olmalıdır.</li><li>Sıklıkların toplamı, katılan kişi sayısına <b>eşit</b> olmalıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -156,6 +164,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Sütun grafiği</b>: kategorileri sütun boylarıyla karşılaştırır.</li><li><b>Nokta grafiği</b>: her veriyi bir noktayla gösterir.</li><li>Grafiği okurken başlığa, eksenlere ve ölçeğe bak.</li></ul>"
+    },
+    {
      "b": "Sütun grafiği",
      "h": "<p>Her kategorinin sıklığı bir sütunun yüksekliğiyle gösterilir. Sütunlar eşit genişlikte ve eşit aralıklıdır; dikey eksen 0'dan başlar ve eşit aralıklarla bölünür.</p><div class='fig'><svg viewBox='0 0 340 210' width='340'><g stroke='currentColor' stroke-width='1.5'><path d='M40 20 V170 H330'/></g><g stroke='var(--line)' stroke-width='1'><path d='M40 140 H330M40 110 H330M40 80 H330M40 50 H330'/></g><g fill='var(--c)'><rect x='60' y='50' width='44' height='120'/><rect x='130' y='90' width='44' height='80'/><rect x='200' y='130' width='44' height='40'/><rect x='270' y='130' width='44' height='40'/></g><g font-family='Lexend' font-size='12' fill='currentColor'><text x='24' y='174'>0</text><text x='24' y='144'>3</text><text x='24' y='114'>6</text><text x='24' y='84'>9</text><text x='18' y='54'>12</text><text x='56' y='190'>Yürüme</text><text x='130' y='190'>Servis</text><text x='196' y='190'>Toplu t.</text><text x='272' y='190'>Araba</text><text x='120' y='206'>Okula geliş şekli</text></g></svg></div>"
     },
@@ -166,6 +178,10 @@
     {
      "b": "Grafikleri eleştirel okumak",
      "h": "<p>Başkalarının hazırladığı grafik ve yorumları sorgulamalıyız:</p><ul><li>Dikey eksen 0'dan başlıyor mu? Başlamıyorsa küçük farklar çok büyük görünebilir.</li><li>Veriler kimden, kaç kişiden toplandı? 10 kişiye sorup \"Türkiye'deki çocuklar…\" diye genelleme yapmak yanlıştır (<b>yanlılık</b>).</li><li>Sonuç, grafikteki verilerle gerçekten destekleniyor mu?</li></ul><div class='box warn'><b>Örnek hata</b>Bir reklamda A marka 52, B marka 48 oy almış; eksen 45'ten başlatılınca A'nın sütunu B'ninkinin iki katı gibi görünüyor. Oysa fark yalnızca 4 oydur.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Dikey eksen 0'dan başlamıyorsa farklar <b>olduğundan büyük</b> görünebilir.</li><li>Ölçek 1'er değil 5'er artıyorsa sütun boyunu ona göre oku.</li></ul></div>"
     }
    ],
    "ornekler": [

@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Deney, çıktı ve olay kavramları; tüm çıktıların kümesi <b>örnek uzay</b>dır.</li><li><b>Eşit şanslı</b> olaylarda her çıktının gerçekleşme olasılığı aynıdır.</li><li>Hilesiz zar ve para eşit şanslıdır.</li></ul>"
+    },
+    {
      "b": "Deney, çıktı, olay",
      "h": "<ul><li><b>Deney:</b> Sonucu önceden kesin bilinmeyen işlem: zar atmak, torbadan top çekmek.</li><li><b>Olası durumlar (çıktılar):</b> Deneyin bütün sonuçları. Zar: 1, 2, 3, 4, 5, 6 → 6 olası durum.</li><li><b>Olay:</b> Olası durumların bir kısmı. \"Zarda çift sayı gelmesi\" olayının istenen durumları: 2, 4, 6.</li></ul>"
     },
     {
      "b": "Eşit şansa sahip olaylar",
      "h": "<p>Bütün çıktıların gelme şansı aynıysa <b>eşit şanslı</b>dır: hilesiz zar, hilesiz para, eş dilimli çark. n olası durum varsa her birinin olasılığı <b>{{1/n}}</b>'dir.</p><p>Torbada 3 kırmızı, 1 mavi top varsa \"kırmızı\" ve \"mavi\" renkleri eşit şanslı değildir; kırmızı gelme olasılığı daha fazladır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Torbada farklı sayıda renk varsa renklerin çekilme şansı <b>eşit değildir</b>.</li><li>İki zar atıldığında toplam 7 ile 2'nin olasılıkları farklıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -146,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>P(A) = istenen çıktı sayısı ÷ tüm çıktı sayısı.</li><li>Kesin olay 1, imkânsız olay 0.</li><li>Torbadan top çekilip geri konmazsa ikinci çekilişte toplam sayı <b>azalır</b>.</li></ul>"
+    },
+    {
      "b": "Olasılık formülü",
      "h": "<p><b>P(olay) = {{istenen durum sayısı/tüm olası durum sayısı}}</b></p><p>Torbada 4 kırmızı, 6 mavi top var. P(kırmızı) = {{4/10}} = {{2/5}}, P(mavi) = {{6/10}} = {{3/5}}.</p><div class='box key'><b>Kurallar</b>0 ≤ P ≤ 1. İmkânsız olay 0, kesin olay 1. Bir olayın olma ve olmama olasılıklarının toplamı 1'dir: P(kırmızı değil) = 1 − {{2/5}} = {{3/5}}.</div>"
     },
     {
      "b": "Değişen durumlar",
      "h": "<p>Torbaya top eklenir ya da çıkarılırsa hem istenen hem toplam durum sayısı değişebilir. Her seferinde yeni sayılarla yeniden hesapla. Örneğin yukarıdaki torbaya 2 kırmızı eklenirse P(kırmızı) = {{6/12}} = {{1/2}} olur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Toplar eklenip çıkarıldığında hem pay hem payda <b>değişebilir</b>.</li><li>Olasılık 0 ile 1 arasında bir sayıdır.</li></ul></div>"
     }
    ],
    "ornekler": [

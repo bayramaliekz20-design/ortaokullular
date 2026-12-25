@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Alan birimleri: km², hm², dam², m², dm², cm², mm²; her basamak <b>100 kat</b>.</li><li>Tarım alanı birimleri: 1 <b>ar</b> = 100 m², 1 <b>dekar</b> = 1000 m², 1 <b>hektar</b> = 10 000 m².</li><li>1 m² = 10 000 cm².</li></ul>"
+    },
+    {
      "b": "Birimler",
      "h": "<p>Alan birimi, kenarı 1 birim olan karenin alanıdır: 1 m² kenarı 1 m olan karenin alanıdır.</p><p>1 m = 10 dm olduğu için 1 m² = 10 × 10 = <b>100 dm²</b>. Alan birimleri <b>100'er 100'er</b> büyür.</p><table class='t'><tr><th>km²</th><th>hm²</th><th>dam²</th><th>m²</th><th>dm²</th><th>cm²</th><th>mm²</th></tr><tr><td>× 100</td><td>× 100</td><td>× 100</td><td>1</td><td>÷ 100</td><td>÷ 100</td><td>÷ 100</td></tr></table>"
     },
     {
      "b": "Tarım alanı birimleri",
      "h": "<table class='t'><tr><th>Birim</th><th>Değeri</th></tr><tr><td>ar</td><td>1 dam² = 100 m²</td></tr><tr><td>dekar (dönüm)</td><td>1000 m²</td></tr><tr><td>hektar</td><td>1 hm² = 10 000 m²</td></tr></table><p>3 m² = 30 000 cm²; 25 000 m² = 2,5 hektar = 25 dekar.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Alan birimleri 10 değil <b>100</b>'er kat değişir.</li><li>1 dönüm = 1 dekar = 1000 m².</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -156,12 +164,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Paralelkenarın alanı = <b>taban × yükseklik</b>.</li><li>Üçgenin alanı = <b>(taban × yükseklik) ÷ 2</b>.</li><li>Yükseklik tabana <b>dik</b> çizilen uzunluktur.</li></ul>"
+    },
+    {
      "b": "Paralelkenar",
      "h": "<p>Paralelkenarın bir ucundan kesilen dik üçgen diğer uca taşınırsa <b>dikdörtgen</b> oluşur. Bu yüzden:</p><p style='text-align:center'><b>Paralelkenarın alanı = taban × yükseklik</b></p><div class='fig'><svg viewBox='0 0 240 110' width='240' role='img' aria-label='Paralelkenar ve yüksekliği'><polygon points='50,90 210,90 180,20 20,20' fill='none' stroke='currentColor' stroke-width='2'/><line x1='50' y1='20' x2='50' y2='90' stroke='#c0583a' stroke-dasharray='4'/><text x='54' y='60' font-size='12' fill='#c0583a'>h</text><text x='125' y='105' font-size='12' fill='currentColor'>a (taban)</text></svg></div>"
     },
     {
      "b": "Üçgen",
      "h": "<p>Eş iki üçgen birleştirilince bir paralelkenar oluşur. Bu yüzden:</p><p style='text-align:center'><b>Üçgenin alanı = (taban × yükseklik) ÷ 2</b></p><p>Yükseklik, bir köşeden karşı kenara (veya uzantısına) indirilen dikmedir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yan kenar yükseklik <b>değildir</b>; tabana dik olanı kullan.</li><li>Üçgende ÷ 2'yi unutma.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -293,12 +309,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Çemberin uzunluğu = <b>2 × π × r</b> ya da π × çap.</li><li>π ≈ 3,14 ya da ²²⁄₇ (≈ 3) alınır.</li><li>Çevre ÷ çap her çemberde aynıdır: π.</li></ul>"
+    },
+    {
      "b": "Pi sayısı",
      "h": "<p>Farklı büyüklükteki çemberlerde <b>çevre ÷ çap</b> oranı hep aynıdır. Bu sabit sayıya <b>pi (π)</b> denir: π ≈ 3,14 (problemlerde çoğu zaman π = 3 alınır).</p><p style='text-align:center'><b>Çemberin uzunluğu = 2 · π · r = π · çap</b></p><p>r: yarıçap, çap = 2r.</p>"
     },
     {
      "b": "Uygulamalar",
      "h": "<ul><li>Bir tekerlek bir tam turda çevresi kadar yol alır.</li><li>Yarıçapı 5 cm olan çemberin uzunluğu (π = 3): 2 · 3 · 5 = 30 cm.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yarıçap verildiyse 2 ile çarpmayı unutma.</li><li>π bir ölçme birimi değil, <b>sabit bir sayıdır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -429,12 +453,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Köşesi çemberin merkezinde olan açıya <b>merkez açı</b> denir.</li><li>Yay uzunluğu = çember uzunluğu × (merkez açı ÷ 360).</li><li>90° merkez açı çemberin ¼'ünü, 180° yarısını gösterir.</li></ul>"
+    },
+    {
      "b": "Merkez açı",
      "h": "<p>Köşesi çemberin merkezinde olan açıya <b>merkez açı</b>, açının kolları arasında kalan çember parçasına <b>yay</b> denir. Tam çember 360°'dir.</p><p>Merkez açı kaç katına çıkarsa gördüğü yayın uzunluğu da o kadar katına çıkar:</p><p style='text-align:center'><b>Yay uzunluğu = çemberin uzunluğu × (merkez açı ÷ 360°)</b></p>"
     },
     {
      "b": "Örnek değerler",
      "h": "<table class='t'><tr><th>Merkez açı</th><th>Çemberin ne kadarı</th></tr><tr><td>90°</td><td>{{1/4}}</td></tr><tr><td>120°</td><td>{{1/3}}</td></tr><tr><td>180°</td><td>{{1/2}}</td></tr><tr><td>60°</td><td>{{1/6}}</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yay uzunluğu merkez açıyla <b>doğru orantılıdır</b>.</li><li>Tam çember 360°'dir.</li></ul></div>"
     }
    ],
    "ornekler": [

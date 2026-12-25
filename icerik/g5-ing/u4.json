@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Present Progressive</b>: am/is/are + fiil-ing → şu an olan eylem.</li><li>Yazım: swim → swimming, make → making, play → playing.</li><li>Zaman ifadeleri: now, right now, at the moment.</li><li>İyelik zamirleri: mine, yours, his, hers, ours, theirs.</li></ul>"
+    },
+    {
      "b": "Şimdiki zaman",
      "h": "<p>Şu anda yapılan eylemleri <b>am/is/are + fiil-ing</b> ile anlatırız.</p><table class='t'><tr><th>Özne</th><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I</td><td>I am cooking.</td><td>I'm not cooking.</td><td>Am I cooking?</td></tr><tr><td>He/She/It</td><td>She is brushing her teeth.</td><td>She isn't brushing …</td><td>Is she brushing …?</td></tr><tr><td>We/You/They</td><td>They are tidying the room.</td><td>They aren't tidying …</td><td>Are they tidying …?</td></tr></table><p>Yazım: <i>make → making, swim → swimming, play → playing</i>.</p>"
     },
     {
      "b": "Evdeki görevler ve iyelik zamirleri",
      "h": "<table class='t'><tr><th>Görev</th><th>Türkçe</th></tr><tr><td>tidy the room</td><td>odayı toplamak</td></tr><tr><td>take care of the pet</td><td>evcil hayvana bakmak</td></tr><tr><td>do the shopping</td><td>alışveriş yapmak</td></tr><tr><td>water the plants</td><td>çiçekleri sulamak</td></tr><tr><td>brush teeth</td><td>dişleri fırçalamak</td></tr></table><p>İyelik zamirleri: <b>mine, yours, his, hers</b>. <i>This bike is <b>mine</b>. That task is <b>hers</b>.</i> (İsimden sonra değil, ismin yerine kullanılır.)</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tek heceli, sessizle biten fiilde son harf ikilenir: run → <b>running</b>.</li><li>\"She <b>is</b> brushing\" doğru; \"She are\" yanlış.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "care"
      ],
      "c": "take care of."
+    },
+    {
+     "s": "Look! The baby ___.",
+     "o": [
+      "is sleeping",
+      "sleeps",
+      "are sleeping",
+      "sleep"
+     ],
+     "d": 0,
+     "c": "Look! → şimdiki zaman."
+    },
+    {
+     "s": "\"run\" fiilinin -ing hali nedir?",
+     "o": [
+      "running",
+      "runing",
+      "runeing",
+      "runs"
+     ],
+     "d": 0,
+     "c": "Son harf ikilenir."
+    },
+    {
+     "s": "\"This pen is mine.\" cümlesinde \"mine\" iyelik zamiridir.",
+     "dy": true,
+     "c": "mine = benimki."
+    },
+    {
+     "s": "We ___ dinner right now.",
+     "o": [
+      "are having",
+      "is having",
+      "has",
+      "having"
+     ],
+     "d": 0,
+     "c": "we + are + -ing."
     }
    ]
   },
@@ -109,12 +155,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hobiler: camping, fishing, painting, cycling, playing chess.</li><li><b>Simple Present</b> alışkanlık (every Saturday), <b>Present Progressive</b> şu an (now).</li><li>Question tag: He is fishing, <b>isn't he</b>?</li><li>have a picnic: piknik yapmak.</li></ul>"
+    },
+    {
      "b": "Hobiler ve aile etkinlikleri",
      "h": "<table class='t'><tr><th>Hobi / etkinlik</th><th>Türkçe</th></tr><tr><td>camping</td><td>kamp yapmak</td></tr><tr><td>cycling</td><td>bisiklet sürmek</td></tr><tr><td>fishing</td><td>balık tutmak</td></tr><tr><td>playing board games</td><td>masa oyunu oynamak</td></tr><tr><td>having a picnic</td><td>piknik yapmak</td></tr><tr><td>playing the guitar / piano</td><td>gitar / piyano çalmak</td></tr></table><p><i>My grandfather likes fishing. We usually have a picnic on Sundays.</i></p>"
     },
     {
      "b": "Simple Present mi, Present Progressive mi?",
      "h": "<table class='t'><tr><th>Simple Present</th><th>Present Progressive</th></tr><tr><td>Alışkanlık, rutin</td><td>Şu an / bu aralar</td></tr><tr><td>every day, usually, normally, on Sundays</td><td>now, at the moment, today, this weekend, Look!</td></tr><tr><td>We normally stay at home.</td><td>We are camping in the forest this weekend.</td></tr></table><p><b>Question tags:</b> <i>She is brushing her teeth, <b>isn't she</b>? They aren't sleeping, <b>are they</b>?</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"now\" <b>şimdiki zamanın</b> işaretidir; \"every day\" geniş zamanın.</li><li>Olumlu cümlenin etiketi olumsuz olur: She is…, isn't she?</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "picnic"
      ],
      "c": "Picnic."
+    },
+    {
+     "s": "I usually ___ my bike on Sundays.",
+     "o": [
+      "ride",
+      "am riding",
+      "rides",
+      "riding"
+     ],
+     "d": 0,
+     "c": "usually → geniş zaman."
+    },
+    {
+     "s": "Shh! Dad ___ a book now.",
+     "o": [
+      "is reading",
+      "reads",
+      "read",
+      "are reading"
+     ],
+     "d": 0,
+     "c": "now → şimdiki zaman."
+    },
+    {
+     "s": "\"Every weekend\" geniş zamanın zaman ifadesidir.",
+     "dy": true,
+     "c": "Alışkanlık."
+    },
+    {
+     "s": "They are painting, ___?",
+     "o": [
+      "aren't they",
+      "are they",
+      "don't they",
+      "isn't it"
+     ],
+     "d": 0,
+     "c": "Olumlu → olumsuz etiket."
     }
    ]
   }

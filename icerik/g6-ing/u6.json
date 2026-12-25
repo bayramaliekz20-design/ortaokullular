@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ülke – milliyet – dil: Germany – German – German; Greece – Greek; the Netherlands – Dutch; Sweden – Swedish.</li><li>Avusturya'da (Austria) Almanca konuşulur.</li><li>Ülke, milliyet ve dil adları <b>büyük harfle</b> başlar.</li><li>heritage: miras; capital: başkent.</li></ul>"
+    },
+    {
      "b": "Ülke – milliyet – dil",
      "h": "<table class='t'><tr><th>Ülke</th><th>Milliyet</th><th>Dil</th></tr><tr><td>Türkiye</td><td>Turkish</td><td>Turkish</td></tr><tr><td>Germany</td><td>German</td><td>German</td></tr><tr><td>Austria</td><td>Austrian</td><td>German</td></tr><tr><td>Greece</td><td>Greek</td><td>Greek</td></tr><tr><td>the Netherlands</td><td>Dutch</td><td>Dutch</td></tr><tr><td>Belgium</td><td>Belgian</td><td>Dutch, French, German</td></tr><tr><td>Poland</td><td>Polish</td><td>Polish</td></tr><tr><td>Sweden</td><td>Swedish</td><td>Swedish</td></tr><tr><td>India</td><td>Indian</td><td>Hindi, English</td></tr></table><p><i>Where are you from? — I'm from Poland. I'm Polish. I speak Polish.</i></p>"
     },
     {
      "b": "Kültür kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>capital</td><td>başkent</td></tr><tr><td>tradition</td><td>gelenek</td></tr><tr><td>heritage</td><td>miras</td></tr><tr><td>official language</td><td>resmî dil</td></tr><tr><td>foreign</td><td>yabancı</td></tr><tr><td>nation</td><td>ulus</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hollanda'nın milliyeti ve dili <b>Dutch</b>'tır.</li><li>Swedish İsveççe, <b>Danish</b> Danca'dır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "germany"
      ],
      "c": "Germany."
+    },
+    {
+     "s": "People from Poland are ___.",
+     "o": [
+      "Polish",
+      "Poland",
+      "Polite",
+      "Polan"
+     ],
+     "d": 0,
+     "c": "Poland → Polish."
+    },
+    {
+     "s": "In Austria, people speak ___.",
+     "o": [
+      "German",
+      "Austrian",
+      "Dutch",
+      "French"
+     ],
+     "d": 0,
+     "c": "Avusturya'da Almanca."
+    },
+    {
+     "s": "Nationality names start with a capital letter in English.",
+     "dy": true,
+     "c": "Turkish, German..."
+    },
+    {
+     "s": "\"Yunanistan\" İngilizcede nedir?",
+     "o": [
+      "Greece",
+      "Greek",
+      "Germany",
+      "Sweden"
+     ],
+     "d": 0,
+     "c": "Greece."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yemek kelimeleri: cuisine, ingredient (malzeme), dish, street food, spicy, sour, bitter, crunchy.</li><li><b>Simple Past</b> düzenli fiil: fiil + <b>-ed</b> (visited, tasted); stop → stopped.</li><li>Olumsuz: didn't + yalın fiil; soru: Did you + yalın fiil?</li><li>Question tag: She liked it, <b>didn't she</b>? / She didn't like it, <b>did she</b>?</li></ul>"
+    },
+    {
      "b": "Dünya mutfakları",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>cuisine</td><td>mutfak (yemek kültürü)</td></tr><tr><td>ingredient</td><td>malzeme</td></tr><tr><td>dish</td><td>yemek (tabak)</td></tr><tr><td>dumplings</td><td>mantı/hamur tatlısı türü</td></tr><tr><td>street food</td><td>sokak yemeği</td></tr><tr><td>spicy / sour / bitter</td><td>acı-baharatlı / ekşi / acı (tat)</td></tr><tr><td>crunchy / crispy</td><td>çıtır</td></tr></table>"
     },
     {
      "b": "Simple Past (düzenli fiiller)",
      "h": "<p>Düzenli fiillere <b>-ed</b> eklenir: <i>visit → visited, enjoy → enjoyed, taste → tasted, try → tried, stop → stopped</i>.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>We enjoyed the cuisine.</td><td>We didn't enjoy …</td><td>Did you enjoy …?</td></tr></table><p>Question tag: <i>They visited the capital of Greece, <b>didn't they</b>? She didn't taste the soup, <b>did she</b>?</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Did\" ile fiil <b>yalın</b> kalır: Did you enjoy? ✔ / Did you enjoyed? ✘</li><li>Olumlu cümlenin etiketi olumsuz, olumsuz cümlenin etiketi olumlu olur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "stopped"
      ],
      "c": "Stopped."
+    },
+    {
+     "s": "We ___ a delicious dish yesterday.",
+     "o": [
+      "tasted",
+      "taste",
+      "tastes",
+      "tasting"
+     ],
+     "d": 0,
+     "c": "Geçmiş: -ed."
+    },
+    {
+     "s": "___ you try the street food? — Yes, I did.",
+     "o": [
+      "Did",
+      "Do",
+      "Were",
+      "Are"
+     ],
+     "d": 0,
+     "c": "Did + you."
+    },
+    {
+     "s": "\"Spicy\" acı-baharatlı demektir.",
+     "dy": true,
+     "c": "spicy = baharatlı, acı."
+    },
+    {
+     "s": "He cooked dinner, ___?",
+     "o": [
+      "didn't he",
+      "did he",
+      "doesn't he",
+      "wasn't he"
+     ],
+     "d": 0,
+     "c": "Olumlu cümle → olumsuz etiket."
     }
    ]
   }

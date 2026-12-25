@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Eş küplerle yapıların <b>önden, yandan, üstten</b> görünümleri çizilir.</li><li>Görünümler kareli ya da izometrik kâğıda çizilir.</li><li>Küp sayısı katman katman sayılır.</li></ul>"
+    },
+    {
      "b": "Görünümler",
      "h": "<p>Eş küplerden oluşan bir yapı <b>önden, sağdan, soldan, arkadan ve üstten</b> bakılarak iki boyutlu olarak çizilir.</p><ul><li>Önden görünüm: her sütundaki en yüksek küp sayısı görünür.</li><li>Üstten görünüm: yapının taban izi.</li><li>Arkadan görünüm, önden görünümün aynadaki görüntüsüdür.</li></ul>"
     },
     {
      "b": "Küp sayısını bulma",
      "h": "<p>Üstten görünümde her kareye o noktadaki küp sayısı yazılırsa toplam küp sayısı bulunur.</p><table class='t'><tr><th></th><th>Sol</th><th>Orta</th><th>Sağ</th></tr><tr><td>Arka sıra</td><td>2</td><td>1</td><td>0</td></tr><tr><td>Ön sıra</td><td>3</td><td>1</td><td>2</td></tr></table><p>Toplam: 2 + 1 + 3 + 1 + 2 = <b>9 küp</b>. Önden bakınca sütun yükseklikleri: 3, 1, 2.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Görünümde arkada saklı kalan küpler <b>görünmez</b>; sayarken unutma.</li><li>Üstten görünüm yapının tabanını gösterir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -149,12 +157,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Dikdörtgenler prizmasının 6 yüzü vardır; karşılıklı yüzler eştir.</li><li>Yüzey alanı = <b>2 × (a·b + a·c + b·c)</b>.</li><li>Açınım, prizmanın yüzlerinin düzleme serilmiş hâlidir.</li></ul>"
+    },
+    {
      "b": "Yüzey alanı",
      "h": "<p>Dikdörtgenler prizmasının <b>6 yüzü</b> vardır; karşılıklı yüzler eştir. Ayrıtları a, b, c ise:</p><p style='text-align:center'><b>Yüzey alanı = 2 · (a·b + a·c + b·c)</b></p><p>Küpte (a = b = c): yüzey alanı = 6 · a².</p>"
     },
     {
      "b": "Açınım",
      "h": "<p>Prizma kesilip düzleme açıldığında oluşan şekle <b>açınım</b> denir. Yüzey alanı açınımın alanına eşittir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yüzey alanı birimi <b>cm²</b>, hacim birimi cm³'tür.</li><li>Üstü açık kutuda bir yüzü <b>çıkar</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -287,12 +303,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hacim = <b>en × boy × yükseklik</b> = taban alanı × yükseklik.</li><li>Küpün hacmi = a³.</li><li>1 dm³ = 1 litre = 1000 cm³; 1 m³ = 1000 dm³.</li></ul>"
+    },
+    {
      "b": "Hacim",
      "h": "<p>Bir cismin uzayda kapladığı yer miktarına <b>hacim</b> denir. Birim küplerle doldurularak ölçülür.</p><p style='text-align:center'><b>Hacim = a · b · c = taban alanı × yükseklik</b></p><p>Küpte: hacim = a³.</p>"
     },
     {
      "b": "Hacim birimleri",
      "h": "<p>1 m³ = 10 × 10 × 10 = <b>1000 dm³</b>. Hacim birimleri <b>1000'er 1000'er</b> değişir.</p><table class='t'><tr><th>Birim</th><th>Eşdeğer</th></tr><tr><td>1 m³</td><td>1000 dm³</td></tr><tr><td>1 dm³</td><td>1000 cm³ = 1 litre (L)</td></tr><tr><td>1 cm³</td><td>1 mililitre (mL)</td></tr><tr><td>1 m³</td><td>1000 L</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hacim birimleri <b>1000</b>'er kat değişir.</li><li>1 cm³ = 1 mL.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -423,12 +447,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Problemde önce istenen büyüklüğe karar ver: kaplama → yüzey alanı, doldurma → hacim.</li><li>Sığdırma problemlerinde her boyutu ayrı ayrı böl.</li><li>Birimleri eşitlemeyi unutma.</li></ul>"
+    },
+    {
      "b": "Problem çözme stratejisi",
      "h": "<ol><li>Cismi dikdörtgenler prizması olarak modelle.</li><li>Soru <b>kaplama/boyama/ambalaj</b> ise → yüzey alanı; <b>doldurma/sığdırma</b> ise → hacim.</li><li>Birimleri eşitle.</li><li>Açık kutu (üstü yok) ise yüzey alanından bir yüz çıkarılır.</li></ol>"
     },
     {
      "b": "Sığdırma",
      "h": "<p>Büyük kutuya küçük kutular sığdırılırken her boyuttaki sayı ayrı hesaplanır: 60 × 40 × 30 kutuya 10 × 10 × 10 küpler: 6 · 4 · 3 = 72 küp.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sığdırmada hacimleri bölmek her zaman doğru sonuç <b>vermez</b>; boyutları ayrı ayrı böl.</li><li>Boya, kaplama, ambalaj → <b>yüzey alanı</b>.</li></ul></div>"
     }
    ],
    "ornekler": [

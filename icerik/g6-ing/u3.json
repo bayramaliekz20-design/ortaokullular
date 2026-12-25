@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Aksesuar ve giysi: bracelet (bilezik), necklace (kolye), wallet/purse (cüzdan), trainers (spor ayakkabı), swimsuit.</li><li><b>have got / has got</b>: sahip olmak. I have got / She has got.</li><li><b>Whose</b> sahiplik sorar: Whose bag is this? — It's Ali's.</li></ul>"
+    },
+    {
      "b": "Görünüş ve aksesuarlar",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>bracelet</td><td>bilezik</td></tr><tr><td>necklace</td><td>kolye</td></tr><tr><td>wallet / purse</td><td>cüzdan</td></tr><tr><td>trainers</td><td>spor ayakkabı</td></tr><tr><td>swimsuit</td><td>mayo</td></tr><tr><td>pocket</td><td>cep</td></tr><tr><td>ankle / knee</td><td>ayak bileği / diz</td></tr><tr><td>attractive / lovely</td><td>çekici / sevimli</td></tr></table><p><i>He seems tired. She looks lovely in that dress.</i> (seem/look = görünmek)</p>"
     },
     {
      "b": "Have got ve Whose",
      "h": "<table class='t'><tr><th>Yapı</th><th>Örnek</th></tr><tr><td>I/you/we/they have got</td><td>I have got a new swimsuit.</td></tr><tr><td>he/she/it has got</td><td>She has got a lovely necklace.</td></tr><tr><td>Olumsuz</td><td>He hasn't got a wallet.</td></tr><tr><td>Soru</td><td>Have you got trainers? — Yes, I have.</td></tr></table><p><b>Whose</b> = kimin: <i>Whose wallet is this? — It's Can's. / It's mine.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>He/she/it ile <b>has got</b>; I/you/we/they ile <b>have got</b>.</li><li>Kısa cevap: Has she got a purse? — Yes, she <b>has</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "trainers"
      ],
      "c": "Trainers."
+    },
+    {
+     "s": "She ___ got a beautiful necklace.",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "are"
+     ],
+     "d": 0,
+     "c": "she + has got."
+    },
+    {
+     "s": "___ wallet is this? — It's my father's.",
+     "o": [
+      "Whose",
+      "Who",
+      "What",
+      "Where"
+     ],
+     "d": 0,
+     "c": "Sahiplik: whose."
+    },
+    {
+     "s": "\"Necklace\" kolye demektir.",
+     "dy": true,
+     "c": "necklace = kolye."
+    },
+    {
+     "s": "Have they got trainers? — No, they ___.",
+     "o": [
+      "haven't",
+      "hasn't",
+      "don't",
+      "aren't"
+     ],
+     "d": 0,
+     "c": "they → haven't."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kişilik sıfatları: clever, polite (kibar), rude (kaba), patient (sabırlı), lazy (tembel), tidy (düzenli).</li><li>Kısa sıfatlarda <b>-er / the -est</b>: tall → taller → the tallest.</li><li>Uzun sıfatlarda <b>more / the most</b>: patient → more patient → the most patient.</li><li>Düzensiz: good → better → the best; bad → worse → the worst.</li></ul>"
+    },
+    {
      "b": "Kişilik sıfatları",
      "h": "<table class='t'><tr><th>Sıfat</th><th>Türkçe</th><th>Sıfat</th><th>Türkçe</th></tr><tr><td>clever</td><td>zeki</td><td>lazy</td><td>tembel</td></tr><tr><td>polite</td><td>kibar</td><td>rude</td><td>kaba</td></tr><tr><td>patient</td><td>sabırlı</td><td>caring</td><td>şefkatli</td></tr><tr><td>tidy</td><td>düzenli</td><td>serious</td><td>ciddi</td></tr><tr><td>independent</td><td>bağımsız</td><td>organised</td><td>düzenli/planlı</td></tr><tr><td>social</td><td>sosyal</td><td>focused</td><td>odaklı</td></tr></table>"
     },
     {
      "b": "Comparative ve superlative (düzenli/düzensiz)",
      "h": "<table class='t'><tr><th>Sıfat</th><th>Comparative</th><th>Superlative</th></tr><tr><td>tall</td><td>taller than</td><td>the tallest</td></tr><tr><td>lazy</td><td>lazier than</td><td>the laziest</td></tr><tr><td>patient</td><td>more patient than</td><td>the most patient</td></tr><tr><td>good</td><td>better than</td><td>the best</td></tr><tr><td>bad</td><td>worse than</td><td>the worst</td></tr><tr><td>far</td><td>farther/further</td><td>the farthest</td></tr></table><p><i>She is taller than her sister. She is the tallest person in the room. My grandmother is the most patient person in our family.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>-y ile biten sıfatta y → i: lazy → <b>lazier</b> → the laziest.</li><li>Karşılaştırmada <b>than</b> kullanılır: Ali is taller than Can.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "patient"
      ],
      "c": "Patient."
+    },
+    {
+     "s": "My sister is ___ than me.",
+     "o": [
+      "tidier",
+      "tidyer",
+      "more tidy",
+      "the tidiest"
+     ],
+     "d": 0,
+     "c": "tidy → tidier."
+    },
+    {
+     "s": "This is ___ book in the library.",
+     "o": [
+      "the best",
+      "better",
+      "the goodest",
+      "best than"
+     ],
+     "d": 0,
+     "c": "good → the best."
+    },
+    {
+     "s": "\"Polite\" kibar demektir.",
+     "dy": true,
+     "c": "polite = kibar."
+    },
+    {
+     "s": "Elif is ___ student in our class.",
+     "o": [
+      "the most patient",
+      "more patient",
+      "patienter",
+      "the patientest"
+     ],
+     "d": 0,
+     "c": "Uzun sıfat: the most patient."
     }
    ]
   }

@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Öznel</b> yargı kişisel görüş içerir, kişiden kişiye değişir; <b>nesnel</b> yargı kanıtlanabilir.</li><li><b>Neden-sonuç</b>: \"-dığı için, çünkü, bu yüzden\" (Yağmur yağdığı için ıslandık).</li><li><b>Amaç-sonuç</b>: \"için, -mak üzere\" (Kazanmak için çalıştı).</li><li><b>Örtük anlam</b>: doğrudan söylenmeyen ama çıkarılabilen anlam (\"Ali de geldi.\" → başkaları da gelmiş).</li></ul>"
+    },
+    {
      "b": "Öznel ve nesnel yargı",
      "h": "<table class='t'><tr><th>Öznel yargı</th><th>Nesnel yargı</th></tr><tr><td>Kişisel görüş, duygu, beğeni içerir</td><td>Kanıtlanabilir, herkesçe kabul edilir</td></tr><tr><td>Kişiden kişiye değişir</td><td>Kişiden kişiye değişmez</td></tr><tr><td>\"Bu kitap çok sürükleyici.\"</td><td>\"Bu kitap 120 sayfadır.\"</td></tr><tr><td>\"Mahallemiz dünyanın en güzel yeridir.\"</td><td>\"Mahallemizde bir park vardır.\"</td></tr></table>"
     },
     {
      "b": "Neden-sonuç, amaç-sonuç ve açık-örtük",
      "h": "<ul><li><b>Neden-sonuç</b>: Bir yargı başka bir yargının nedenidir. \"Yağmur yağdığı <b>için</b> maç ertelendi.\" (çünkü, -den dolayı, -diği için)</li><li><b>Amaç-sonuç</b>: Eylem bir amaca ulaşmak için yapılır. \"Sınavı kazanmak <b>için</b> çalıştı.\" (için, diye, -mak üzere)</li><li><b>Açık ifade</b>: Doğrudan söylenen anlam. <b>Örtük ifade</b>: Söylenmeyen ama cümleden çıkarılan anlam. \"Bu sefer de geç kalmadın.\" → Örtük anlam: daha önce geç kalmıştı.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Güzel, sürükleyici, en iyi\" gibi beğeni sözcükleri cümleyi <b>öznel</b> yapar.</li><li>Neden-sonuçta sonuç <b>gerçekleşmiştir</b>; amaç-sonuçta amaç hedeflenir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "örtük"
      ],
      "c": "Örtük anlam."
+    },
+    {
+     "s": "Hangi cümle özneldir?",
+     "o": [
+      "Bu film çok eğlenceliydi.",
+      "Film iki saat sürdü.",
+      "Film saat sekizde başladı.",
+      "Filmde beş oyuncu var."
+     ],
+     "d": 0,
+     "c": "Eğlenceli: kişisel görüş."
+    },
+    {
+     "s": "\"Hastalandığı için okula gelmedi.\" cümlesinde hangi ilişki vardır?",
+     "o": [
+      "Neden-sonuç",
+      "Amaç-sonuç",
+      "Karşılaştırma",
+      "Koşul"
+     ],
+     "d": 0,
+     "c": "Hastalanmak neden, gelmemek sonuç."
+    },
+    {
+     "s": "\"Türkiye'nin başkenti Ankara'dır.\" nesnel bir yargıdır.",
+     "dy": true,
+     "c": "Kanıtlanabilir."
+    },
+    {
+     "s": "\"Ben de bu kitabı okudum.\" cümlesinden hangi örtük anlam çıkar?",
+     "o": [
+      "Başkaları da bu kitabı okumuştur",
+      "Kitap kötüdür",
+      "Kimse okumamıştır",
+      "Kitap yenidir"
+     ],
+     "d": 0,
+     "c": "\"de\" başkalarını da kapsar."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Kök</b>: sözcüğün anlamlı en küçük parçası. İsim kökü (göz, su), fiil kökü (gel-, oku-).</li><li><b>Yapım eki</b> yeni sözcük türetir: göz-lük, yaz-ar.</li><li><b>Çekim eki</b> sözcüğün anlamını değiştirmez, cümleye uydurur: ev-ler, ev-de, gel-di.</li></ul>"
+    },
+    {
      "b": "Kök",
      "h": "<p><b>Kök</b>: Sözcüğün anlamlı en küçük parçasıdır; daha fazla bölünemez.</p><ul><li><b>İsim kökü</b>: Varlık bildirir: göz, su, kitap, yol</li><li><b>Fiil kökü</b>: İş, oluş bildirir; sonuna -mak/-mek getirilebilir: gel(mek), oku(mak), yaz(mak)</li></ul>"
     },
     {
      "b": "Yapım ve çekim ekleri",
      "h": "<table class='t'><tr><th>Yapım eki</th><th>Çekim eki</th></tr><tr><td>Yeni anlamda sözcük türetir</td><td>Sözcüğün anlamını değiştirmez, cümledeki görevini belirler</td></tr><tr><td>göz → göz<b>lük</b>, göz<b>cü</b></td><td>göz → göz<b>ler</b>, göz<b>ün</b>, göz<b>e</b></td></tr><tr><td>yaz → yaz<b>ı</b>, yaz<b>ar</b></td><td>yaz → yaz<b>dı</b>, yaz<b>acak</b></td></tr><tr><td>Kökten hemen sonra gelir</td><td>Yapım eklerinden sonra gelir</td></tr></table><p>Kökün aldığı yapım ekleriyle oluşan yeni yapıya <b>gövde</b> denir: göz-lük (gövde) + -ler (çekim) = gözlükler.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yapım ekleri her zaman çekim eklerinden <b>önce</b> gelir: göz-lük-ler.</li><li>Fiil kökünün sonuna -mak/-mek getirilebilir: oku(mak).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "kok"
      ],
      "c": "Kök."
+    },
+    {
+     "s": "\"Kitaplık\" sözcüğündeki \"-lık\" eki hangisidir?",
+     "o": [
+      "Yapım eki",
+      "Çekim eki",
+      "Kök",
+      "Soru eki"
+     ],
+     "d": 0,
+     "c": "Yeni bir sözcük türetmiş."
+    },
+    {
+     "s": "\"Okuyorlar\" sözcüğünün kökü hangisidir?",
+     "o": [
+      "oku-",
+      "okuyor",
+      "okuyorlar",
+      "ok"
+     ],
+     "d": 0,
+     "c": "Fiil kökü oku-."
+    },
+    {
+     "s": "\"Evler\" sözcüğündeki \"-ler\" çekim ekidir.",
+     "dy": true,
+     "c": "Çoğul eki çekim ekidir."
+    },
+    {
+     "s": "\"Gözlükçüler\" sözcüğünde kaç yapım eki vardır?",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "0"
+     ],
+     "d": 0,
+     "c": "göz-lük-çü-ler: -lük ve -çü yapım, -ler çekim eki."
     }
    ]
   }

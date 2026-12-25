@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İnsanın gruplardaki <b>rolleri</b> zamanla değişir: öğrenci, çalışan, anne-baba, dede-nine.</li><li>Roller değişince hak ve sorumluluklar da değişir.</li><li>Ortak kültürel bağlarımız: dil, bayramlar, gelenekler, İstiklal Marşı, bayrak.</li><li>Kültürel bağlar toplumsal birliği <b>güçlendirir</b>.</li></ul>"
+    },
+    {
      "b": "Zamanla değişen roller",
      "h": "<p>İnsanın dâhil olduğu gruplar ve bu gruplardaki rolleri <b>zamanla değişir</b>. Bir çocuk ilkokulda öğrenciyken ortaokula geçer, ileride üniversite öğrencisi, çalışan, anne/baba, dede/nine olur.</p><p>Roller değişirken <b>hak ve sorumluluklar</b> da değişir: 5. sınıfta sınıf temsilcisi olan öğrenci 8. sınıfta okul meclisi başkanı olabilir. Teknoloji, göç ve aile yapısındaki değişimler de rolleri etkiler (ör. uzaktan çalışan ebeveynler).</p>"
     },
     {
      "b": "Kültürel bağlar ve millî değerler",
      "h": "<p><b>Kültürel bağlarımız</b>: ortak dil (Türkçe), ortak tarih, gelenek ve görenekler, inançlar, sanat, mutfak, millî ve dinî bayramlar.</p><p><b>Millî değerler</b>: bayrak, İstiklal Marşı, vatan sevgisi, bağımsızlık, şehitlik ve gazilik, misafirperverlik, yardımlaşma.</p><p>Bu bağlar toplumu bir arada tutan <b>harç</b> gibidir; zor zamanlarda (afetler, millî mücadeleler) birlik ve beraberliği güçlendirir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir kişinin aynı anda birden çok rolü olabilir: hem öğrenci hem kardeş hem takım kaptanı.</li><li>Millî marşımız <b>İstiklal Marşı</b>'dır; şairi Mehmet Âkif Ersoy'dur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -98,6 +106,44 @@
       "istiklal marsi"
      ],
      "c": "İstiklal Marşı."
+    },
+    {
+     "s": "İstiklal Marşı'nın şairi kimdir?",
+     "o": [
+      "Mehmet Âkif Ersoy",
+      "Yunus Emre",
+      "Namık Kemal",
+      "Ziya Gökalp"
+     ],
+     "d": 0,
+     "c": "Mehmet Âkif Ersoy."
+    },
+    {
+     "s": "Bir kişinin aynı anda birden fazla rolü olabilir.",
+     "dy": true,
+     "c": "Hem öğrenci hem kardeş olabilir."
+    },
+    {
+     "s": "Hangisi ortak kültürel bağlarımızdan biridir?",
+     "o": [
+      "Bayramlarda büyükleri ziyaret etmek",
+      "Yalnızca bir kişiye ait alışkanlık",
+      "Bir şirketin reklamı",
+      "Bir oyunun kuralı"
+     ],
+     "d": 0,
+     "c": "Bayram gelenekleri ortak kültürdür."
+    },
+    {
+     "s": "Bir öğrencinin mezun olup öğretmen olması neyi gösterir?",
+     "o": [
+      "Rollerin zamanla değiştiğini",
+      "Kültürün değişmediğini",
+      "Hakların hiç değişmediğini",
+      "Grupların olmadığını"
+     ],
+     "d": 0,
+     "c": "Roller zamanla değişir."
     }
    ]
   },
@@ -109,12 +155,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Toplumsal sorunlar: çevre kirliliği, trafik, gürültü, israf, akran zorbalığı, kamu malına zarar.</li><li>Sorun çözme: tanımla → nedenleri araştır → çözüm üret → tartış ve seç → uygula, değerlendir.</li><li><b>Müzakere</b>: tarafların konuşarak ortak çözüme ulaşması; <b>uzlaşma</b>: ortak noktada buluşma.</li><li>Kazan-kazan çözümünde iki taraf da memnun kalır.</li></ul>"
+    },
+    {
      "b": "Toplumsal sorunlar",
      "h": "<p>Toplumsal hayatta karşılaşılabilecek sorunlar: çevre kirliliği, trafik, gürültü, israf, akran zorbalığı, kamu malına zarar verme, sokak hayvanlarının bakımı, kuralların çiğnenmesi.</p><p>Sorun çözme adımları: <b>1)</b> Sorunu tanımla <b>2)</b> Nedenlerini araştır <b>3)</b> Çözüm önerileri üret <b>4)</b> Önerileri tartış ve en uygununu seç <b>5)</b> Uygula ve sonucu değerlendir.</p>"
     },
     {
      "b": "Müzakere ve uzlaşma",
      "h": "<p><b>Müzakere</b>: Farklı görüşteki tarafların karşılıklı konuşarak ortak bir çözüme ulaşma sürecidir. <b>Uzlaşma</b> ise tarafların ortak noktada buluşmasıdır.</p><ul><li>Karşı tarafı dikkatle ve sözünü kesmeden dinlemek (etkin dinleme)</li><li>Ben dili kullanmak: \"Ben ... olunca üzülüyorum.\"</li><li>Görüşleri kanıtlarla desteklemek</li><li>Herkesin kazandığı (kazan-kazan) çözümler aramak</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sorun çözmenin ilk adımı sorunu <b>tanımlamak</b>tır.</li><li>Müzakerede söz kesilmez, karşı taraf <b>dinlenir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -187,6 +241,44 @@
       "uzlasma"
      ],
      "c": "Uzlaşma."
+    },
+    {
+     "s": "Sorun çözme sürecinin son adımı hangisidir?",
+     "o": [
+      "Uygulayıp sonucu değerlendirmek",
+      "Sorunu tanımlamak",
+      "Nedenleri araştırmak",
+      "Çözüm önerileri üretmek"
+     ],
+     "d": 0,
+     "c": "Son adım uygulama ve değerlendirmedir."
+    },
+    {
+     "s": "Akran zorbalığı bir toplumsal sorundur.",
+     "dy": true,
+     "c": "Okullarda karşılaşılan bir sorundur."
+    },
+    {
+     "s": "İki arkadaş aynı topu oynamak istiyor ve sırayla oynamaya karar veriyorlar. Bu hangisine örnektir?",
+     "o": [
+      "Uzlaşma",
+      "Zorbalık",
+      "Önyargı",
+      "İsraf"
+     ],
+     "d": 0,
+     "c": "Ortak noktada buluşmuşlar."
+    },
+    {
+     "s": "Müzakerede hangisi yapılmalıdır?",
+     "o": [
+      "Karşı tarafı dinlemek",
+      "Bağırmak",
+      "Söz kesmek",
+      "Alay etmek"
+     ],
+     "d": 0,
+     "c": "Etkin dinleme gereklidir."
     }
    ]
   }

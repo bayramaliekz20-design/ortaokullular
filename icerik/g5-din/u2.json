@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Namaz günde beş vakit kılınan ve İslam'ın beş şartından biri olan ibadettir; Peygamberimiz \"dinin direği\" demiştir.</li><li>Farz rekâtları: sabah 2, öğle 4, ikindi 4, akşam 3, yatsı 4.</li><li>Dış şartlar (hazırlık): hadesten ve necasetten taharet, setr-i avret, istikbal-i kıble, vakit, niyet.</li><li>İç şartlar (rükünler): iftitah tekbiri, kıyam, kıraat, rükû, secde, ka'de-i ahîre.</li></ul>"
+    },
+    {
      "b": "Namaz",
      "h": "<p><b>Namaz</b>; belirli vakitlerde, belirli hareket ve sözlerle Allah'a yapılan ibadettir. Günde <b>beş vakit</b> kılınır ve İslam'ın beş şartından biridir. Peygamberimiz namazı \"dinin direği\" olarak nitelemiştir.</p><table class='t'><tr><th>Vakit</th><th>Farz rekât</th></tr><tr><td>Sabah</td><td>2</td></tr><tr><td>Öğle</td><td>4</td></tr><tr><td>İkindi</td><td>4</td></tr><tr><td>Akşam</td><td>3</td></tr><tr><td>Yatsı</td><td>4</td></tr></table>"
     },
     {
      "b": "Namazın şartları",
      "h": "<table class='t'><tr><th>Dış şartlar (namazdan önce)</th><th>İç şartlar (namazın içinde)</th></tr><tr><td>Hadesten taharet (abdest)</td><td>İftitah tekbiri</td></tr><tr><td>Necasetten taharet (temizlik)</td><td>Kıyam (ayakta durmak)</td></tr><tr><td>Setr-i avret (örtünme)</td><td>Kıraat (Kur'an okumak)</td></tr><tr><td>İstikbal-i kıble (kıbleye yönelme)</td><td>Rükû</td></tr><tr><td>Vakit</td><td>Secde</td></tr><tr><td>Niyet</td><td>Ka'de-i ahîre (son oturuş)</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sabah namazının farzı <b>2</b>, akşamın <b>3</b> rekâttır.</li><li>Abdest namazın <b>dış</b> şartıdır; rükû iç şartıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
      ],
      "c": "4.",
      "num": true
+    },
+    {
+     "s": "İkindi namazının farzı kaç rekâttır?",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "d": 0,
+     "c": "İkindi farzı 4 rekât."
+    },
+    {
+     "s": "Hangisi namazın dış şartlarındandır?",
+     "o": [
+      "Kıbleye yönelmek",
+      "Rükû",
+      "Secde",
+      "Kıyam"
+     ],
+     "d": 0,
+     "c": "İstikbal-i kıble dış şarttır."
+    },
+    {
+     "s": "Yatsı namazının farzı 4 rekâttır.",
+     "dy": true,
+     "c": "Yatsı farzı 4 rekât."
+    },
+    {
+     "s": "Namazda ayakta durmaya ne denir?",
+     "o": [
+      "Kıyam",
+      "Rükû",
+      "Secde",
+      "Ka'de"
+     ],
+     "d": 0,
+     "c": "Kıyam."
     }
    ]
   },
@@ -107,6 +153,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Beş vakit namaz farzdır; <b>cuma namazı</b> cemaatle kılınır ve hutbe okunur.</li><li><b>Cenaze namazı</b> farz-ı kifâyedir; rükû ve secdesi yoktur.</li><li><b>Bayram namazları</b> vaciptir; <b>vitir</b> 3 rekâttır; <b>teravih</b> Ramazan'da yatsıdan sonra kılınır.</li><li>Namaz düzen, temizlik ve zamanı iyi kullanma alışkanlığı kazandırır.</li></ul>"
+    },
+    {
      "b": "Namaz çeşitleri",
      "h": "<table class='t'><tr><th>Namaz</th><th>Hükmü / Özelliği</th></tr><tr><td>Beş vakit namaz</td><td>Farz</td></tr><tr><td>Cuma namazı</td><td>Erkeklere farz; cemaatle kılınır, hutbe okunur</td></tr><tr><td>Cenaze namazı</td><td>Farz-ı kifâye; rükû ve secdesi yoktur</td></tr><tr><td>Bayram namazları</td><td>Vacip; Ramazan ve Kurban bayramlarında kılınır</td></tr><tr><td>Vitir namazı</td><td>Vacip; yatsıdan sonra 3 rekât</td></tr><tr><td>Teravih</td><td>Sünnet; Ramazan'da kılınır</td></tr></table>"
     },
@@ -117,6 +167,10 @@
     {
      "b": "Bir dua öğreniyorum: Tahiyyat duası",
      "h": "<p>Tahiyyat (Ettehiyyâtü) duası namazda her oturuşta okunur.</p><p class='not'><i>Ettehiyyâtü lillâhi vessalevâtü vettayyibât. Esselâmü aleyke eyyühen-nebiyyü ve rahmetullâhi ve berakâtüh. Esselâmü aleynâ ve alâ ibâdillâhis-sâlihîn. Eşhedü en lâ ilâhe illallâh ve eşhedü enne Muhammeden abdühû ve rasûlüh.</i></p><p><b>Anlamı (özet):</b> Bütün saygılar, dualar ve güzel sözler Allah'a aittir. Ey Peygamber, Allah'ın selamı, rahmeti ve bereketi senin üzerine olsun. Selam bizim ve Allah'ın iyi kullarının üzerine olsun. Allah'tan başka ilah olmadığına ve Muhammed'in O'nun kulu ve elçisi olduğuna şahitlik ederim.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Teravih <b>Ramazan</b> ayında kılınır, Kurban Bayramı'nda değil.</li><li>Tahiyyat duası <b>oturuşlarda</b> okunur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -199,6 +253,33 @@
      ],
      "d": 2,
      "c": "Her oturuşta okunur."
+    },
+    {
+     "s": "Ramazan ve Kurban bayramlarında kılınan namazın hükmü nedir?",
+     "o": [
+      "Vacip",
+      "Farz",
+      "Sünnet",
+      "Mekruh"
+     ],
+     "d": 0,
+     "c": "Bayram namazları vaciptir."
+    },
+    {
+     "s": "Cenaze namazında rükû ve secde yoktur.",
+     "dy": true,
+     "c": "Ayakta kılınır."
+    },
+    {
+     "s": "Vitir namazı hangi namazdan sonra kılınır?",
+     "o": [
+      "Yatsı",
+      "Sabah",
+      "Öğle",
+      "İkindi"
+     ],
+     "d": 0,
+     "c": "Yatsıdan sonra."
     }
    ]
   }

@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Şehir yerleri: museum, art gallery, castle (kale), square, bridge, mosque.</li><li>Kısa sıfat: <b>-er than</b> (big → bigger than).</li><li>Uzun sıfat: <b>more … than</b> (beautiful → more beautiful than).</li><li>Düzensiz: good → better, bad → worse.</li></ul>"
+    },
+    {
      "b": "Şehirdeki yerler",
      "h": "<table class='t'><tr><th>Yer</th><th>Türkçe</th><th>Ne yapılır?</th></tr><tr><td>art gallery</td><td>sanat galerisi</td><td>look at paintings</td></tr><tr><td>sports centre</td><td>spor merkezi</td><td>do sports</td></tr><tr><td>castle</td><td>kale</td><td>take a tour</td></tr><tr><td>museum</td><td>müze</td><td>see ancient objects</td></tr><tr><td>square</td><td>meydan</td><td>meet friends</td></tr><tr><td>street fair</td><td>sokak festivali/panayırı</td><td>attend an event</td></tr><tr><td>mosque</td><td>cami</td><td>visit historic places</td></tr></table><p>Sıfatlar: <i>ancient (antik), crowded (kalabalık), quiet (sessiz), modern, traditional, peaceful (huzurlu), famous (ünlü)</i>.</p>"
     },
     {
      "b": "Karşılaştırma (Comparatives)",
      "h": "<table class='t'><tr><th>Sıfat türü</th><th>Kural</th><th>Örnek</th></tr><tr><td>Kısa sıfat</td><td>+ -er than</td><td>The tower is taller than the castle.</td></tr><tr><td>-y ile biten</td><td>y → -ier</td><td>busy → busier</td></tr><tr><td>Uzun sıfat</td><td>more … than</td><td>The sofa is more comfortable than the armchair.</td></tr><tr><td>Düzensiz</td><td>good → better, bad → worse</td><td>This café is better than that one.</td></tr></table><p class='not'>Kısa sıfatta ünlü-ünsüz ile bitenlerde son harf çiftlenir: big → bigger, hot → hotter.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"good\"un karşılaştırması <b>better</b>'dır; \"gooder\" yanlış.</li><li>Tek heceli, sesli+sessizle biten sıfatta son harf ikilenir: big → <b>bigger</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "a castle"
      ],
      "c": "Castle."
+    },
+    {
+     "s": "İstanbul is ___ than Bursa.",
+     "o": [
+      "bigger",
+      "biger",
+      "more big",
+      "biggest"
+     ],
+     "d": 0,
+     "c": "big → bigger."
+    },
+    {
+     "s": "This museum is ___ than that one.",
+     "o": [
+      "more interesting",
+      "interestinger",
+      "most interesting",
+      "more interestinger"
+     ],
+     "d": 0,
+     "c": "Uzun sıfat: more."
+    },
+    {
+     "s": "\"bad\" sıfatının karşılaştırma hali \"worse\"tür.",
+     "dy": true,
+     "c": "bad → worse."
+    },
+    {
+     "s": "You can see old ships at a ___ museum.",
+     "o": [
+      "sea",
+      "art",
+      "toy",
+      "science"
+     ],
+     "d": 0,
+     "c": "Deniz müzesi."
     }
    ]
   },
@@ -109,12 +155,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Odalar: bedroom, bathroom, kitchen, living room, dining room.</li><li>Eşyalar: wardrobe (gardırop), sofa, bed, oven (fırın), fridge, lift (asansör).</li><li>There is / There are: There are four chairs.</li><li>Sahiplik: <b>'s</b> → my mother's car (annemin arabası).</li></ul>"
+    },
+    {
      "b": "Odalar ve eşyalar",
      "h": "<table class='t'><tr><th>Oda</th><th>Eşya</th></tr><tr><td>kitchen (mutfak)</td><td>fridge, oven, dishwasher, cupboard</td></tr><tr><td>bedroom (yatak odası)</td><td>bed, wardrobe, lamp</td></tr><tr><td>sitting/living room (oturma odası)</td><td>sofa, armchair, bookcase</td></tr><tr><td>bathroom (banyo)</td><td>mirror, towel</td></tr><tr><td>dining room (yemek odası)</td><td>table, chairs, plates</td></tr></table><p>Ev türleri: <i>flat/apartment (apartman dairesi), detached house (müstakil ev)</i>. <i>balcony, garden, garage, lift (asansör), roof (çatı)</i>.</p>"
     },
     {
      "b": "There is/are ve 's (iyelik)",
      "h": "<p><i>There <b>is</b> a wide sofa in the living room. There <b>are</b> two bedrooms in our flat.</i></p><p>Bir şeyin kime ait olduğunu <b>'s</b> ile gösteririz: <i>This is <b>Anna's</b> bicycle. My <b>brother's</b> room is upstairs.</i></p><p>Malzeme sıfatları: <i>wooden (ahşap), metal, plastic, glass (cam), handmade (el yapımı)</i>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Fırın (oven) <b>mutfakta</b>, banyoda değil.</li><li>\"lift\" İngiliz İngilizcesi, \"elevator\" Amerikan İngilizcesidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "a lift"
      ],
      "c": "Lift (AmE: elevator)."
+    },
+    {
+     "s": "We cook meals in the ___.",
+     "o": [
+      "kitchen",
+      "bedroom",
+      "bathroom",
+      "garden"
+     ],
+     "d": 0,
+     "c": "Mutfak."
+    },
+    {
+     "s": "There ___ a sofa in the living room.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "d": 0,
+     "c": "Tekil: there is."
+    },
+    {
+     "s": "We keep food cold in the fridge.",
+     "dy": true,
+     "c": "Buzdolabı."
+    },
+    {
+     "s": "\"Ali's room\" ne demektir?",
+     "o": [
+      "Ali'nin odası",
+      "Ali odada",
+      "Ali'ye oda",
+      "Odalar Ali"
+     ],
+     "d": 0,
+     "c": "'s sahiplik."
     }
    ]
   }

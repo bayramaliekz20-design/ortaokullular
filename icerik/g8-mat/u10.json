@@ -16,6 +16,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Eş</b> şekillerin tüm kenarları ve açıları eşittir.</li><li><b>Benzer</b> şekillerin açıları eşit, kenarları orantılıdır; oran = benzerlik oranı.</li><li>Benzer şekillerin çevreleri oranı benzerlik oranına eşittir.</li></ul>"
+    },
+    {
      "b": "Eşlik",
      "h": "<p>Biçimleri ve boyutları aynı olan şekillere <b>eş</b> denir (≅). Eş şekillerde karşılıklı kenarlar eşit uzunlukta, karşılıklı açılar eşit ölçüdedir. Biri diğerinin üzerine tam olarak kapanır.</p>"
     },
@@ -26,6 +30,10 @@
     {
      "b": "Benzer şekillerde çevre",
      "h": "<p>Benzerlik oranı k ise çevrelerin oranı da <b>k</b>'dir. Kenarı 3 cm olan kareyle kenarı 6 cm olan kare benzerdir (k = 2); çevreleri 12 ve 24 cm.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Benzerlikte açılar <b>değişmez</b>; yalnızca kenarlar orantılı büyür ya da küçülür.</li><li>Her eş şekil benzerdir; her benzer şekil eş değildir.</li></ul></div>"
     }
    ],
    "ornekler": [

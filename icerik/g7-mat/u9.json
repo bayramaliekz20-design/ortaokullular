@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Dairenin alanı = <b>π · r²</b>.</li><li>Daire diliminin alanı = π · r² × (merkez açı ÷ 360).</li><li>π ≈ 3 ya da 3,14 alınır.</li></ul>"
+    },
+    {
      "b": "Dairenin alanı",
      "h": "<p>Daire çok sayıda eş dilime ayrılıp dilimler ters-düz dizilirse yaklaşık bir <b>paralelkenar</b> (dikdörtgen) oluşur: tabanı çemberin yarısı (π · r), yüksekliği r.</p><p style='text-align:center'><b>Dairenin alanı = π · r²</b></p><p>r = 4 cm, π = 3 → alan = 3 · 16 = 48 cm².</p>"
     },
     {
      "b": "Daire dilimi",
      "h": "<p>Merkez açısı α olan daire diliminin alanı:</p><p style='text-align:center'><b>Dilimin alanı = π · r² · (α ÷ 360°)</b></p><p>Çeyrek daire (90°) → dairenin {{1/4}}'ü; yarım daire (180°) → {{1/2}}'si.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Çap verildiyse önce <b>yarıçapı</b> bul.</li><li>Alan (π·r²) ile çevreyi (2·π·r) karıştırma.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -154,12 +162,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Eşkenar dörtgenin alanı = <b>(köşegen₁ × köşegen₂) ÷ 2</b> ya da taban × yükseklik.</li><li>Yamuğun alanı = <b>((alt taban + üst taban) ÷ 2) × yükseklik</b>.</li><li>Yükseklik tabanlara diktir.</li></ul>"
+    },
+    {
      "b": "Eşkenar dörtgen",
      "h": "<p>Eşkenar dörtgenin köşegenleri birbirine diktir. Köşegenleri e ve f ise:</p><p style='text-align:center'><b>Alan = (e · f) ÷ 2</b></p><p>Eşkenar dörtgen bir paralelkenar olduğundan alanı <b>taban × yükseklik</b> ile de bulunur.</p>"
     },
     {
      "b": "Yamuk",
      "h": "<p>Yamuk, kendisine eş bir yamukla ters çevrilip birleştirilirse tabanı (a + c), yüksekliği h olan bir paralelkenar oluşur.</p><p style='text-align:center'><b>Yamuğun alanı = (a + c) · h ÷ 2</b></p><p>a ve c: paralel kenarlar (tabanlar), h: yükseklik.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yamukta yan kenar yükseklik <b>değildir</b> (dik yamuk hariç).</li><li>Köşegen formülünde ÷ 2'yi unutma.</li></ul></div>"
     }
    ],
    "ornekler": [

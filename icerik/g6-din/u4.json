@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Peygamberimizin doğduğu dönemdeki inanç ve ahlak bozulmasına <b>Cahiliye Dönemi</b> denir.</li><li>Kâbe'nin çevresinde putlar vardı; kabile savaşları ve haksızlıklar yaygındı.</li><li>Kâbe'yi <b>Hz. İbrahim ve Hz. İsmail</b> inşa etti.</li><li><b>Fil suresi</b> (5 ayet): Ebrehe'nin fillerle Kâbe'yi yıkma girişiminin başarısız olmasını anlatır; o yıla Fil Yılı (571) denir.</li></ul>"
+    },
+    {
      "b": "Cahiliye Dönemi",
      "h": "<p>Hz. Muhammed'in (sav) doğduğu dönemde Arap Yarımadası'nda yaşanan inanç ve ahlak bozulmasına <b>Cahiliye Dönemi</b> denir.</p><table class='t'><tr><th>Alan</th><th>Durum</th></tr><tr><td>İnanç</td><td>Kâbe'nin çevresine putlar konmuştu; çoğu kişi putlara tapıyordu</td></tr><tr><td>Toplum</td><td>Kabileler arasında kan davaları ve savaşlar vardı</td></tr><tr><td>Kadın ve çocuk</td><td>Kız çocuklarına ve kadınlara değer verilmiyordu</td></tr><tr><td>Ekonomi</td><td>Ticaret önemliydi; panayırlarda alışveriş ve şiir yarışmaları yapılırdı</td></tr></table>"
     },
     {
      "b": "Kâbe ve Fil olayı",
      "h": "<p><b>Kâbe</b>, Hz. İbrahim ve oğlu Hz. İsmail tarafından tek Allah'a ibadet için inşa edilmiştir. Peygamberimizin doğduğu yıl (571) Ebrehe adlı komutan Kâbe'yi yıkmak için fillerle Mekke'ye gelmiş, ancak Allah onları ebabil kuşlarıyla durdurmuştur. Bu yüzden o yıla <b>Fil Yılı</b> denir.</p><p><b>Fil suresi</b> Kur'an-ı Kerim'in 105. suresidir; 5 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Rabbin fil sahiplerine ne yaptı, görmedin mi? Onların tuzaklarını boşa çıkarmadı mı? Üzerlerine sürü sürü kuşlar gönderdi; kuşlar onlara pişmiş çamurdan taşlar attı ve onları yenmiş ekin yaprağı gibi yaptı.</p><p><b>Bize öğrettikleri:</b> Allah'ın Kâbe'yi koruduğunu; güce ve kibre güvenen zalimlerin sonunun iyi olmadığını.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kâbe'yi yıkmak isteyen komutan <b>Ebrehe</b>'dir.</li><li>Peygamberimizin doğduğu yıl <b>Fil Yılı</b>'dır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -101,6 +109,44 @@
       "fil yili"
      ],
      "c": "Fil Yılı."
+    },
+    {
+     "s": "Fil suresinde anlatılan olayın kahramanı olan komutan kimdir?",
+     "o": [
+      "Ebrehe",
+      "Ebu Cehil",
+      "Ebu Leheb",
+      "Ebu Talib"
+     ],
+     "d": 0,
+     "c": "Ebrehe."
+    },
+    {
+     "s": "Cahiliye Dönemi'nde Kâbe'nin çevresinde putlar vardı.",
+     "dy": true,
+     "c": "Putperestlik yaygındı."
+    },
+    {
+     "s": "Kâbe hangi şehirdedir?",
+     "o": [
+      "Mekke",
+      "Medine",
+      "Kudüs",
+      "Taif"
+     ],
+     "d": 0,
+     "c": "Mekke."
+    },
+    {
+     "s": "Cahiliye Dönemi'nin özelliklerinden biri hangisidir?",
+     "o": [
+      "Kabileler arasında kan davaları",
+      "Herkesin haklarına saygı",
+      "Kadınlara değer verilmesi",
+      "Tek Allah inancının yaygınlığı"
+     ],
+     "d": 0,
+     "c": "Kan davaları ve savaşlar vardı."
     }
    ]
   },
@@ -113,12 +159,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Peygamberimiz 571'de Mekke'de doğdu; babası Abdullah doğumundan önce vefat etti.</li><li>Annesi Âmine 6 yaşındayken vefat etti; süt annesi Halime'dir.</li><li>Dedesi Abdülmuttalip 8 yaşına kadar, sonra amcası Ebû Tâlib baktı.</li><li>Gençliğinde ticaretle uğraştı, dürüstlüğüyle <b>el-Emîn</b> oldu; Hz. Hatice ile evlendi.</li></ul>"
+    },
+    {
      "b": "Çocukluk yılları",
      "h": "<table class='t'><tr><th>Olay</th><th>Bilgi</th></tr><tr><td>Doğum</td><td>571 yılında Mekke'de doğdu.</td></tr><tr><td>Babası</td><td>Abdullah; Peygamberimiz doğmadan vefat etti.</td></tr><tr><td>Annesi</td><td>Âmine; Peygamberimiz 6 yaşındayken vefat etti.</td></tr><tr><td>Süt annesi</td><td>Halime; çölde, Benî Sa'd yurdunda büyüdü.</td></tr><tr><td>Dedesi</td><td>Abdülmuttalip; 8 yaşına kadar ona baktı.</td></tr><tr><td>Amcası</td><td>Ebû Tâlib; dedesinin vefatından sonra yanında büyüdü.</td></tr></table>"
     },
     {
      "b": "Gençlik yılları ve el-Emîn",
      "h": "<p>Gençliğinde çobanlık ve ticaret yaptı. Dürüstlüğü sebebiyle halk ona <b>\"el-Emîn\"</b> (güvenilir kişi) dedi. Haksızlığa uğrayanları korumak için kurulan <b>Hilfu'l-Fudûl</b> (Erdemliler Topluluğu) cemiyetinde yer aldı.</p><p>Kâbe onarımında <b>Hacerü'l-Esved</b>'in yerine konması konusundaki anlaşmazlığı, taşı bir örtünün ortasına koyup kabile temsilcilerine taşıtarak barışla çözdü.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Annesi Peygamberimiz <b>6 yaşındayken</b> vefat etti.</li><li>Peygamberimiz gençliğinde <b>ticaretle</b> uğraştı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -192,6 +246,44 @@
       "muhammedülemin"
      ],
      "c": "el-Emîn."
+    },
+    {
+     "s": "Peygamberimizin annesinin adı nedir?",
+     "o": [
+      "Âmine",
+      "Halime",
+      "Hatice",
+      "Fatıma"
+     ],
+     "d": 0,
+     "c": "Âmine."
+    },
+    {
+     "s": "Peygamberimizin babası o doğmadan önce vefat etmiştir.",
+     "dy": true,
+     "c": "Babası Abdullah."
+    },
+    {
+     "s": "Peygamberimiz dedesinin yanında kaç yaşına kadar kaldı?",
+     "o": [
+      "8",
+      "6",
+      "12",
+      "20"
+     ],
+     "d": 0,
+     "c": "8 yaşına kadar."
+    },
+    {
+     "s": "Peygamberimizin ilk eşi kimdir?",
+     "o": [
+      "Hz. Hatice",
+      "Hz. Aişe",
+      "Hz. Halime",
+      "Hz. Âmine"
+     ],
+     "d": 0,
+     "c": "Hz. Hatice."
     }
    ]
   }

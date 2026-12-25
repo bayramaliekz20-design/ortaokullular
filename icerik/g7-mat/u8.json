@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Benzer terimler</b> aynı değişkene ve üsse sahiptir; yalnızca bunlar toplanıp çıkarılır: 3x + 5x = 8x.</li><li>Bir sayıyla çarpmada <b>dağılma</b>: 3(x + 4) = 3x + 12.</li><li>Parantez önündeki eksi işareti içerideki tüm terimlerin işaretini değiştirir.</li></ul>"
+    },
+    {
      "b": "Benzer terimler",
      "h": "<p>Değişkenleri ve üsleri aynı olan terimlere <b>benzer terimler</b> denir: 3x ve −5x benzer; 3x ve 3y benzer değil.</p><p>Toplama ve çıkarma yalnız benzer terimler arasında yapılır: <b>katsayılar toplanır</b>.</p><p>(4x + 3) + (2x − 7) = 6x − 4<br>(5a − 2) − (3a − 6) = 5a − 2 − 3a + 6 = 2a + 4</p>"
     },
     {
      "b": "Bir sayıyla çarpma (dağılma)",
      "h": "<p>Parantez önündeki sayı içerideki <b>her terimle</b> çarpılır:</p><p>3(2x − 5) = 6x − 15<br>−2(x + 4) = −2x − 8<br>{{1/2}}(4y + 6) = 2y + 3</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>3x + 2 = 5x <b>değildir</b>; x ile sabit terim toplanmaz.</li><li>−(x − 5) = −x <b>+</b> 5.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -151,12 +159,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Denklemde eşitliğin iki tarafına aynı işlem yapılır; bilinmeyen yalnız bırakılır.</li><li>Karşı tarafa geçen terim işaret değiştirir: x + 7 = 12 → x = 5.</li><li>Eşitsizlik sembolleri: <, >, ≤, ≥.</li></ul>"
+    },
+    {
      "b": "Denklem çözme",
      "h": "<p>Eşitliğin <b>iki tarafına aynı işlem</b> yapılırsa eşitlik bozulmaz.</p><p>3x + 5 = 20 → 3x = 15 → x = 5</p><p>2(x − 3) = x + 4 → 2x − 6 = x + 4 → x = 10</p>"
     },
     {
      "b": "Eşitsizlik",
      "h": "<p>&lt; (küçük), &gt; (büyük), ≤ (küçük eşit), ≥ (büyük eşit).</p><p>Eşitsizliğin iki tarafına aynı sayı eklenir/çıkarılır; <b>pozitif</b> sayıyla çarpılır/bölünür, yön değişmez.</p><p>2x + 3 &gt; 11 → 2x &gt; 8 → x &gt; 4</p><p>Sayı doğrusunda: x &gt; 4 için 4'te <b>içi boş</b> daire, sağa ok; x ≥ 4 için <b>içi dolu</b> daire.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bulduğun sonucu denklemde yerine koyarak <b>kontrol et</b>.</li><li>2x = 10 → x = 5; 10'dan 2 <b>çıkarılmaz</b>, bölünür.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -289,12 +305,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Cebirle ispat: ardışık iki sayı n ve n + 1, çift sayı 2n, tek sayı 2n + 1.</li><li>Ardışık üç sayının toplamı 3n + 3 = 3(n + 1) → her zaman 3'ün katıdır.</li><li>Algoritma sözel, akış şeması ya da sözde kodla ifade edilir.</li></ul>"
+    },
+    {
      "b": "Cebirle ispat",
      "h": "<p>Çift sayı: <b>2n</b>, tek sayı: <b>2n + 1</b> (n tam sayı).</p><ul><li><b>İki çift sayının toplamı çifttir</b>: 2a + 2b = 2(a + b).</li><li><b>Ardışık iki tam sayının toplamı tektir</b>: n + (n + 1) = 2n + 1.</li><li><b>Ardışık üç tam sayının toplamı 3'ün katıdır</b>: n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1).</li></ul><p>Birkaç örnekle doğrulamak ispat değildir; cebirsel gösterim tüm sayılar için geçerlidir.</p>"
     },
     {
      "b": "Algoritma ifade yöntemleri",
      "h": "<p>Bir algoritma <b>adım adım yazı</b>, <b>akış şeması</b> ya da <b>sözde kod</b> ile ifade edilir.</p><p>Akış şemasında: oval → başla/bitir, paralelkenar → girdi/çıktı, dikdörtgen → işlem, eşkenar dörtgen → karar (evet/hayır).</p><p>Örnek: \"Sayıyı al; çiftse 2'ye böl, tekse 3 ile çarpıp 1 ekle; sonucu yaz.\" 6 → 3; 7 → 22.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Birkaç örnekte doğru olması <b>ispat değildir</b>; genel harfli ifade gerekir.</li><li>Akış şemasında karar kutusu <b>eşkenar dörtgen</b>dir.</li></ul></div>"
     }
    ],
    "ornekler": [

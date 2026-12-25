@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Işık kaynakları doğal (Güneş, yıldız, ateş böceği) ve yapay (ampul, mum) olabilir.</li><li>Işık her yöne ve <b>doğrusal</b> yayılır.</li><li><b>Saydam</b> (cam) ışığı geçirir, <b>yarı saydam</b> (buzlu cam, yağlı kâğıt) kısmen, <b>opak</b> (tahta) geçirmez.</li></ul>"
+    },
+    {
      "b": "Işığın yayılması",
      "h": "<p>Işık bir kaynaktan çıkarak <b>her yöne</b> ve <b>doğrusal</b> olarak yayılır. Bu doğrultular <b>ışın</b> adı verilen oklarla gösterilir.</p><p>Işık kaynakları: <b>doğal</b> (Güneş, yıldızlar, ateş böceği) ve <b>yapay</b> (ampul, mum, el feneri). Ay ışık kaynağı değildir; ışığı yansıtır.</p><p>Deney: Üç kartonun deliği aynı hizadaysa mum alevi görülür; biri kaydırılırsa görülmez → ışık doğrusal yayılır.</p>"
     },
     {
      "b": "Işığı geçirme durumları",
      "h": "<table class='t'><tr><th>Madde türü</th><th>Özellik</th><th>Örnek</th></tr><tr><td>Saydam</td><td>Işığın tamamına yakınını geçirir; arkası net görülür</td><td>Cam, temiz su, hava</td></tr><tr><td>Yarı saydam</td><td>Işığın bir kısmını geçirir; arkası bulanık görülür</td><td>Buzlu cam, yağlı kâğıt, tül perde</td></tr><tr><td>Opak (saydam olmayan)</td><td>Işığı geçirmez; arkası görülmez</td><td>Tahta, metal, karton, taş</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ay ışık kaynağı <b>değildir</b>; yansıtır.</li><li>Yağlı kâğıt <b>yarı saydam</b>dır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "opak madde"
      ],
      "c": "Opak."
+    },
+    {
+     "s": "Hangisi yapay ışık kaynağıdır?",
+     "o": [
+      "El feneri",
+      "Güneş",
+      "Ateş böceği",
+      "Yıldız"
+     ],
+     "d": 0,
+     "c": "İnsan yapımı."
+    },
+    {
+     "s": "Ay bir ışık kaynağıdır.",
+     "dy": false,
+     "c": "Ay Güneş ışığını yansıtır."
+    },
+    {
+     "s": "Hangisi saydam bir maddedir?",
+     "o": [
+      "Pencere camı",
+      "Tahta",
+      "Buzlu cam",
+      "Karton"
+     ],
+     "d": 0,
+     "c": "Işığı tamamen geçirir."
+    },
+    {
+     "s": "Işığın doğrusal yayıldığını gösteren durum hangisidir?",
+     "o": [
+      "Bulutların arasından sızan ışık hüzmeleri",
+      "Suyun kaynaması",
+      "Buzun erimesi",
+      "Rüzgârın esmesi"
+     ],
+     "d": 0,
+     "c": "Işık düz çizgiler hâlinde görünür."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Opak bir cismin arkasında ışık almayan karanlık bölgeye <b>tam gölge</b> denir.</li><li>Gölge için: ışık kaynağı, opak cisim, gölgenin düştüğü yüzey (perde) gerekir.</li><li>Cisim kaynağa yaklaşırsa gölge <b>büyür</b>, uzaklaşırsa küçülür.</li><li>Gölgeler öğle vakti en kısadır.</li></ul>"
+    },
+    {
      "b": "Gölge nasıl oluşur?",
      "h": "<p>Işık doğrusal yayıldığı için <b>opak</b> bir cismin arkasına geçemez. Işık almayan bu karanlık bölgeye <b>tam gölge</b> denir.</p><p>Gölge oluşması için gerekenler: <b>ışık kaynağı, opak cisim, gölgenin düştüğü yüzey (perde)</b>.</p>"
     },
     {
      "b": "Gölgenin büyüklüğü",
      "h": "<table class='t'><tr><th>Değişiklik</th><th>Gölge</th></tr><tr><td>Cisim ışık kaynağına yaklaşırsa</td><td>Büyür</td></tr><tr><td>Cisim ışık kaynağından uzaklaşırsa (perdeye yaklaşırsa)</td><td>Küçülür</td></tr><tr><td>Perde cisimden uzaklaşırsa</td><td>Büyür</td></tr></table><p>Gölgenin şekli cismin ışığa dönük yüzünün şekline benzer, ancak rengi cismin renginden bağımsızdır; gölge her zaman koyudur. Güneş gökyüzünde yükseldikçe (öğlen) gölgeler kısalır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Gölge her zaman <b>siyah</b> (karanlık) olur; cismin renginde olmaz.</li><li>Saydam cisimler gölge <b>oluşturmaz</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -182,6 +236,44 @@
       "gölge"
      ],
      "c": "Tam gölge."
+    },
+    {
+     "s": "Kırmızı bir topun gölgesi hangi renktedir?",
+     "o": [
+      "Siyah",
+      "Kırmızı",
+      "Pembe",
+      "Beyaz"
+     ],
+     "d": 0,
+     "c": "Gölge ışığın ulaşmadığı karanlık bölgedir."
+    },
+    {
+     "s": "Cisim ışık kaynağına yaklaştırılırsa gölgesi büyür.",
+     "dy": true,
+     "c": "Daha çok ışığı engeller."
+    },
+    {
+     "s": "Hangisi tam gölge oluşturur?",
+     "o": [
+      "Tahta blok",
+      "Cam bardak",
+      "Saydam poşet",
+      "Su"
+     ],
+     "d": 0,
+     "c": "Opak madde."
+    },
+    {
+     "s": "Sabah güneş doğudayken bir ağacın gölgesi hangi yöne düşer?",
+     "o": [
+      "Batı",
+      "Doğu",
+      "Kuzey",
+      "Güney"
+     ],
+     "d": 0,
+     "c": "Gölge kaynağın tersine düşer."
     }
    ]
   }

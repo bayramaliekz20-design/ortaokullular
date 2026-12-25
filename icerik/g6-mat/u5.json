@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Paralel iki doğru bir kesenle kesilince <b>yöndeş</b>, <b>iç ters</b> ve <b>dış ters</b> açılar eşit olur.</li><li>Karşı durumlu açılar (aynı tarafta, iç ya da dış) toplamı <b>180°</b>dir.</li><li>Bu durumda sadece iki farklı açı ölçüsü vardır ve toplamları 180°dir.</li></ul>"
+    },
+    {
      "b": "Açı çiftleri",
      "h": "<div class='fig'><svg viewBox='0 0 260 150' width='260' role='img' aria-label='İki paralel doğru ve bir kesen'><line x1='10' y1='45' x2='250' y2='45' stroke='currentColor'/><line x1='10' y1='110' x2='250' y2='110' stroke='currentColor'/><line x1='90' y1='5' x2='190' y2='145' stroke='#c0583a' stroke-width='2'/><text x='238' y='40' font-size='12' fill='currentColor'>d1</text><text x='238' y='105' font-size='12' fill='currentColor'>d2</text><text x='93' y='40' font-size='12' fill='currentColor'>1</text><text x='128' y='40' font-size='12' fill='currentColor'>2</text><text x='100' y='60' font-size='12' fill='currentColor'>4</text><text x='128' y='60' font-size='12' fill='currentColor'>3</text><text x='140' y='105' font-size='12' fill='currentColor'>5</text><text x='176' y='105' font-size='12' fill='currentColor'>6</text><text x='148' y='126' font-size='12' fill='currentColor'>8</text><text x='176' y='126' font-size='12' fill='currentColor'>7</text></svg></div><table class='t'><tr><th>Açı çifti</th><th>Örnek</th><th>İlişki</th></tr><tr><td>Yöndeş açılar</td><td>1 ve 5, 2 ve 6</td><td>Eşit</td></tr><tr><td>İç ters açılar</td><td>3 ve 5, 4 ve 6</td><td>Eşit</td></tr><tr><td>Dış ters açılar</td><td>1 ve 7, 2 ve 8</td><td>Eşit</td></tr><tr><td>Karşı durumlu iç açılar</td><td>4 ve 5, 3 ve 6</td><td>Toplamı 180°</td></tr><tr><td>Ters açılar</td><td>1 ve 3, 2 ve 4</td><td>Eşit</td></tr><tr><td>Komşu bütünler açılar</td><td>1 ve 2</td><td>Toplamı 180°</td></tr></table>"
     },
     {
      "b": "Özet",
      "h": "<p>Paralel iki doğru bir kesenle kesildiğinde oluşan sekiz açıdan <b>dar açıların hepsi eşit</b>, <b>geniş açıların hepsi eşit</b>tir; bir dar ve bir geniş açının toplamı 180°'dir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Eşitlikler doğrular <b>paralel</b> değilse geçerli olmaz.</li><li>Karşı durumlu açılar eşit değil, <b>bütünlerdir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -155,12 +163,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Paralelkenar, dikdörtgen, eşkenar dörtgen ve karede köşegenler birbirini <b>ortalar</b>.</li><li>Dikdörtgen ve karede köşegenler <b>eşit</b>; eşkenar dörtgen ve karede köşegenler <b>dik</b> kesişir.</li><li>Paralelkenarda karşılıklı kenarlar paralel ve eşit, karşılıklı açılar eşittir.</li></ul>"
+    },
+    {
      "b": "Köşegenleri birbirini ortalayan dörtgenler",
      "h": "<p>Köşegenleri <b>birbirini ortalayan</b> (orta noktalarında kesişen) her dörtgen bir <b>paralelkenardır</b>.</p><table class='t'><tr><th>Dörtgen</th><th>Köşegenler</th></tr><tr><td>Paralelkenar</td><td>Birbirini ortalar</td></tr><tr><td>Dikdörtgen</td><td>Birbirini ortalar ve uzunlukları eşittir</td></tr><tr><td>Eşkenar dörtgen</td><td>Birbirini ortalar ve birbirine diktir</td></tr><tr><td>Kare</td><td>Birbirini ortalar, eşittir ve diktir</td></tr><tr><td>Yamuk</td><td>Genel olarak birbirini ortalamaz</td></tr></table>"
     },
     {
      "b": "Kenar ve açı özellikleri",
      "h": "<ul><li><b>Paralelkenar</b>: Karşılıklı kenarlar paralel ve eşit; karşılıklı açılar eşit; ardışık açılar toplamı 180°.</li><li><b>Dikdörtgen</b>: Tüm açılar 90°.</li><li><b>Eşkenar dörtgen</b>: Dört kenar eşit.</li><li><b>Kare</b>: Dört kenar eşit, açılar 90°.</li><li><b>Yamuk</b>: Yalnız bir çift karşılıklı kenar paralel.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Her kare bir dikdörtgendir; her dikdörtgen kare <b>değildir</b>.</li><li>Yamukta köşegenler birbirini <b>ortalamaz</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -285,12 +301,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Üçgenin iç açıları toplamı <b>180°</b>, dörtgenin iç açıları toplamı <b>360°</b>.</li><li>Paralelkenarda komşu açılar toplamı 180°.</li><li>Bilinmeyen açıyı toplamdan bilinenleri çıkararak bul.</li></ul>"
+    },
+    {
      "b": "Açılar toplamı",
      "h": "<ul><li>Üçgenin iç açıları toplamı <b>180°</b>.</li><li>Dörtgenin iç açıları toplamı <b>360°</b> (bir köşegen dörtgeni iki üçgene ayırır).</li><li>Eşkenar üçgenin her açısı 60°; ikizkenar üçgende taban açıları eşit.</li><li>Yamukta paralel kenarlar arasındaki aynı yan taraftaki açıların toplamı 180°.</li></ul>"
     },
     {
      "b": "Örnek tablo",
      "h": "<table class='t'><tr><th>Şekil</th><th>Verilen</th><th>Bulunan</th></tr><tr><td>Üçgen</td><td>50°, 70°</td><td>60°</td></tr><tr><td>İkizkenar üçgen</td><td>Tepe açısı 40°</td><td>Taban açıları 70°</td></tr><tr><td>Dörtgen</td><td>90°, 100°, 80°</td><td>90°</td></tr><tr><td>Yamuk</td><td>Alt taban açısı 65°</td><td>Aynı kenar üstündeki açı 115°</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Dış açı ile iç açı bir doğru üzerinde <b>bütünlerdir</b> (toplam 180°).</li><li>Eşkenar üçgenin her açısı <b>60°</b>dir.</li></ul></div>"
     }
    ],
    "ornekler": [

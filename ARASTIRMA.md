@@ -200,3 +200,19 @@ Instagram ve benzeri sosyal medya sayfalarındaki sorular alınmadı: telif sayf
 ### Telif
 
 MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya bakın). Yayınevi, dershane ve özel sitelerin soru bankaları kopyalanmaz; onların yerine aynı soru tiplerinde özgün sorular yazılır.
+
+## 12. 10 soruluk konu testleri, Kısaca/Dikkat bölümleri ve haftalık yenilenen sorular
+
+- **Konu testleri:** 24 dersin 380 konusunun her birinde değerlendirme testi tam **10 soru**dur.
+  Eksik sorular `tools/ek/<ders>.py` dosyalarından gelir; matematikte ise `yaz_ozgun_mat.py`
+  üreticisinden (sabit tohum `konu-testi`) doldurulur.
+- **Daha kolay anlatım:** Her konunun anlatımı **"Kısaca"** (3–4 maddelik özet) ile başlar ve
+  **"Dikkat: sık yapılan hatalar"** kutusuyla biter. İçerik `tools/ek/*.py` içindedir.
+- **Uygulama:** `python3 tools/ek_uygula.py <ders>` → `python3 tools/derle.py <ders>`.
+  Araç tekrar çalıştırılabilir: var olan bölümü ikinci kez eklemez, aynı metinli soruyu tekrar koymaz.
+- **Haftalık yenilenen sorular:** `.github/workflows/pages.yml` her pazartesi 03:17 UTC'de çalışır.
+  `TOHUM=<yıl>-W<hafta>`, `ADET=30` ile özgün matematik ve bilgi havuzlarını yeniden üretip yayına
+  alır (depoya işlemez). Uygulama, konu testinin sonunda o konunun yeni sorularına bağlantı verir
+  ve havuz sayfasında soruların hangi tarihte üretildiğini gösterir.
+- **Sınır:** İsteğe göre anında yapay zekâ ile soru üretmek bir sunucu ya da API anahtarı gerektirir;
+  uygulama tamamen ücretsiz ve sunucusuz kaldığı için yenilenme haftalık kurallı üretimle yapılır.

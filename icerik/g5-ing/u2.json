@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sınıf eşyaları: dictionary, rubber (silgi), ruler, smartboard, pencil case.</li><li><b>There is</b> tekil, <b>There are</b> çoğul: There are 20 desks.</li><li>Nesne zamirleri: me, you, him, her, it, us, them.</li><li>Dersler: Maths, Science, PE (beden eğitimi), Music, Art.</li></ul>"
+    },
+    {
      "b": "Sınıf eşyaları ve dersler",
      "h": "<table class='t'><tr><th>Sınıf eşyası</th><th>Türkçe</th><th>Ders</th><th>Türkçe</th></tr><tr><td>rubber (eraser)</td><td>silgi</td><td>Maths</td><td>Matematik</td></tr><tr><td>pencil case</td><td>kalem kutusu</td><td>Science</td><td>Fen Bilimleri</td></tr><tr><td>rubbish bin</td><td>çöp kutusu</td><td>Social Studies</td><td>Sosyal Bilgiler</td></tr><tr><td>smartboard</td><td>akıllı tahta</td><td>P.E.</td><td>Beden Eğitimi</td></tr><tr><td>dictionary</td><td>sözlük</td><td>IT</td><td>Bilişim Teknolojileri</td></tr><tr><td>bookshelf</td><td>kitaplık</td><td>Religion and Morals</td><td>Din Kültürü</td></tr></table><p>Sınıf dili: <i>Raise your hand.</i> (Parmak kaldır.) <i>Can I borrow your rubber?</i> (Silgini ödünç alabilir miyim?) <i>Tidy up your desk.</i> (Sırânı topla.)</p>"
     },
     {
      "b": "There is / There are ve nesne zamirleri",
      "h": "<table class='t'><tr><th>Yapı</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>There is</td><td>Tekil</td><td>There is a new student in the class.</td></tr><tr><td>There are</td><td>Çoğul</td><td>There are fifty students in my class.</td></tr><tr><td>Is there …?</td><td>Soru</td><td>Is there a dictionary on the desk?</td></tr></table><table class='t'><tr><th>Özne zamiri</th><th>Nesne zamiri</th></tr><tr><td>I</td><td>me</td></tr><tr><td>you</td><td>you</td></tr><tr><td>he</td><td>him</td></tr><tr><td>she</td><td>her</td></tr><tr><td>we</td><td>us</td></tr><tr><td>they</td><td>them</td></tr></table><p><i>Can you give <b>me</b> your eraser? I like <b>her</b>.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Çoğul isimle <b>There are</b> kullanılır.</li><li>\"he\"nin nesne hâli <b>him</b>, \"she\"nin <b>her</b>dir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -103,6 +111,44 @@
       "a rubber"
      ],
      "c": "Rubber (AmE: eraser)."
+    },
+    {
+     "s": "There ___ thirty students in my class.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "d": 0,
+     "c": "Çoğul: there are."
+    },
+    {
+     "s": "Can you help ___? (she)",
+     "o": [
+      "her",
+      "she",
+      "his",
+      "hers"
+     ],
+     "d": 0,
+     "c": "she → her."
+    },
+    {
+     "s": "We measure lines with a ruler.",
+     "dy": true,
+     "c": "Cetvel."
+    },
+    {
+     "s": "In ___ lessons, we sing songs.",
+     "o": [
+      "Music",
+      "Maths",
+      "Science",
+      "PE"
+     ],
+     "d": 0,
+     "c": "Müzik."
     }
    ]
   },
@@ -115,12 +161,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Günler: Monday, Tuesday, Wednesday, Thursday, Friday (hafta içi); Saturday, Sunday (hafta sonu).</li><li>Saat: o'clock (tam), half past (buçuk), quarter past (çeyrek geçe), quarter to (çeyrek var).</li><li>Günlerle <b>on</b>: on Monday; saatle <b>at</b>: at 9 o'clock.</li><li>Sayılar: twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety.</li></ul>"
+    },
+    {
      "b": "Günler ve ders programı",
      "h": "<p>Günler: <b>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</b>. Hafta içi <i>weekday</i>, hafta sonu <i>weekend</i>.</p><table class='t'><tr><th>Soru</th><th>Cevap</th></tr><tr><td>When do you have Science?</td><td>We have Science on Monday.</td></tr><tr><td>What time does the English class start?</td><td>It starts at nine o'clock.</td></tr><tr><td>What time does school finish?</td><td>It finishes at quarter past three.</td></tr></table><p>Günlerden önce <b>on</b>, saatlerden önce <b>at</b> kullanılır: <i>on Monday, at 9 o'clock</i>.</p>"
     },
     {
      "b": "What time is it?",
      "h": "<table class='t'><tr><th>Saat</th><th>İngilizce</th></tr><tr><td>08.00</td><td>It's eight o'clock.</td></tr><tr><td>08.15</td><td>It's quarter past eight.</td></tr><tr><td>08.30</td><td>It's half past eight.</td></tr><tr><td>08.45</td><td>It's quarter to nine.</td></tr><tr><td>08.10</td><td>It's ten past eight.</td></tr><tr><td>08.50</td><td>It's ten to nine.</td></tr></table><p class='not'>past = geçiyor (yarıma kadar), to = var (yarımdan sonra bir sonraki saate).</p><p>Sayılar 50-100: fifty, sixty, seventy, eighty, ninety, one hundred.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"forty\" yazılır; \"fourty\" <b>yanlıştır</b>.</li><li>Saturday ve Sunday <b>hafta sonu</b>dur (weekend).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -193,6 +247,44 @@
      ],
      "c": "75.",
      "num": true
+    },
+    {
+     "s": "\"It's half past three.\" Saat kaçtır?",
+     "o": [
+      "03.30",
+      "03.15",
+      "03.45",
+      "02.30"
+     ],
+     "d": 0,
+     "c": "half past = buçuk."
+    },
+    {
+     "s": "The lesson starts ___ 9 o'clock.",
+     "o": [
+      "at",
+      "on",
+      "in",
+      "by"
+     ],
+     "d": 0,
+     "c": "Saat → at."
+    },
+    {
+     "s": "\"Forty\" 40 demektir.",
+     "dy": true,
+     "c": "40 = forty."
+    },
+    {
+     "s": "Which day comes before Friday?",
+     "o": [
+      "Thursday",
+      "Saturday",
+      "Wednesday",
+      "Monday"
+     ],
+     "d": 0,
+     "c": "Cuma'dan önce Perşembe."
     }
    ]
   }

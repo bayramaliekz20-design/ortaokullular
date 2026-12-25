@@ -17,6 +17,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Olasılık = istenen çıktı sayısı ÷ tüm çıktı sayısı; 0 ile 1 arasındadır.</li><li>Bir olay ile <b>tümleyeni</b>nin olasılıkları toplamı 1'dir.</li><li>Eş olasılıklı olaylarda her çıktının şansı aynıdır (madeni para, zar).</li></ul>"
+    },
+    {
      "b": "Olasılık hesabı",
      "h": "<p>Tüm çıktıların gerçekleşme şansı eşitse:</p><p style='text-align:center'><b>P(A) = istenen çıktı sayısı ÷ tüm çıktı sayısı</b></p><p>Zar atıldığında asal sayı gelmesi: {2, 3, 5} → P = {{3/6}} = {{1/2}}.</p>"
     },
@@ -27,6 +31,10 @@
     {
      "b": "Eş olasılıklı olaylar",
      "h": "<p>Olasılıkları eşit olan olaylara <b>eş olasılıklı</b> denir. Para atışında yazı ve tura eş olasılıklıdır. Torbada 3 kırmızı, 5 mavi top varsa kırmızı ve mavi çekme eş olasılıklı <b>değildir</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>P(olmaması) = <b>1 − P(olması)</b>.</li><li>Olasılık 1'den büyük ya da negatif <b>olamaz</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -151,12 +159,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Ayrık olaylar</b> aynı anda gerçekleşemez (zarda 2 ve 5 gelmesi).</li><li>Ayrık olaylarda: P(A veya B) = P(A) + P(B).</li><li>Ayrık olmayan olaylarda ortak çıktılar iki kez sayılmaz.</li></ul>"
+    },
+    {
      "b": "Ayrık olaylar",
      "h": "<p>Aynı anda gerçekleşemeyen olaylara <b>ayrık olaylar</b> denir.</p><ul><li>Zarda \"çift gelmesi\" ve \"tek gelmesi\" → ayrık (ortak çıktı yok).</li><li>Zarda \"çift gelmesi\" ve \"asal gelmesi\" → ayrık <b>değil</b> (2 ortak).</li></ul><p>Bir olay ile tümleyeni her zaman ayrıktır.</p>"
     },
     {
      "b": "Ayrık olaylarda olasılık",
      "h": "<p>A ve B ayrık ise: <b>P(A veya B) = P(A) + P(B)</b>.</p><p>Zarda 1 veya 6 gelmesi: {{1/6}} + {{1/6}} = {{1/3}}.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Çift sayı\" ve \"3'ten büyük\" olayları ayrık <b>değildir</b> (4 ve 6 ortak).</li><li>Ortak çıktıyı <b>bir kez</b> say.</li></ul></div>"
     }
    ],
    "ornekler": [

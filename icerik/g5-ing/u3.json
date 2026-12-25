@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Vücut: head, eye, ear, nose, mouth, tooth/teeth, hand, foot/feet.</li><li>Görünüş: tall, short, curly hair, straight hair, blonde.</li><li>Giysi: gloves (eldiven), scarf, coat, boots, sunglasses.</li><li>İyelik sıfatları: my, your, his, her, our, their.</li></ul>"
+    },
+    {
      "b": "Vücut ve dış görünüş",
      "h": "<table class='t'><tr><th>Vücut</th><th>Türkçe</th><th>Görünüş</th><th>Türkçe</th></tr><tr><td>head</td><td>baş</td><td>tall / short</td><td>uzun / kısa boylu</td></tr><tr><td>neck</td><td>boyun</td><td>thin</td><td>zayıf</td></tr><tr><td>finger</td><td>parmak</td><td>curly hair</td><td>kıvırcık saç</td></tr><tr><td>foot / feet</td><td>ayak / ayaklar</td><td>straight hair</td><td>düz saç</td></tr><tr><td>tooth / teeth</td><td>diş / dişler</td><td>wavy hair</td><td>dalgalı saç</td></tr><tr><td>face</td><td>yüz</td><td>round / oval face</td><td>yuvarlak / oval yüz</td></tr></table><p><i>She is tall and thin. She has got long, curly hair and a round face.</i></p>"
     },
     {
      "b": "Kıyafetler ve iyelik sıfatları",
      "h": "<p>Kıyafetler: <b>coat, jacket, scarf, gloves, boots, jumper, skirt, trousers, cap, sunglasses, raincoat, umbrella</b>. Fiiller: <i>wear</i> (giymek), <i>try on</i> (denemek).</p><table class='t'><tr><th>Zamir</th><th>İyelik sıfatı</th><th>Örnek</th></tr><tr><td>I</td><td>my</td><td>I love my bag.</td></tr><tr><td>you</td><td>your</td><td>Is this your scarf?</td></tr><tr><td>he</td><td>his</td><td>His jacket is blue.</td></tr><tr><td>she</td><td>her</td><td>Her boots are new.</td></tr><tr><td>we</td><td>our</td><td>Our uniforms are grey.</td></tr><tr><td>they</td><td>their</td><td>Their caps are red.</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Düzensiz çoğullar: tooth → <b>teeth</b>, foot → <b>feet</b>.</li><li>Kadın için <b>her</b>, erkek için <b>his</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "tall"
      ],
      "c": "Tall."
+    },
+    {
+     "s": "We wear a ___ around our neck in winter.",
+     "o": [
+      "scarf",
+      "glove",
+      "sunglasses",
+      "boot"
+     ],
+     "d": 0,
+     "c": "Atkı boyna takılır."
+    },
+    {
+     "s": "\"Feet\" kelimesinin tekili nedir?",
+     "o": [
+      "foot",
+      "feets",
+      "feet",
+      "foots"
+     ],
+     "d": 0,
+     "c": "foot → feet."
+    },
+    {
+     "s": "\"Straight hair\" düz saç demektir.",
+     "dy": true,
+     "c": "straight = düz."
+    },
+    {
+     "s": "My brother likes ___ new trainers.",
+     "o": [
+      "his",
+      "her",
+      "their",
+      "its"
+     ],
+     "d": 0,
+     "c": "Erkek: his."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Günlük rutin: wake up, get up, brush teeth, have breakfast, go to school, go to bed.</li><li>Sıklık zarfları: always > usually > often > sometimes > rarely > never.</li><li>Geniş zamanda he/she/it ile fiil <b>-s</b> alır: She goes.</li><li>Olumsuz: don't / doesn't + yalın fiil.</li></ul>"
+    },
+    {
      "b": "Geniş zaman (Simple Present)",
      "h": "<p>Alışkanlıkları ve rutinleri <b>Simple Present</b> ile anlatırız. He/she/it ile fiile <b>-s</b> eklenir.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I read a book every day.</td><td>I don't read …</td><td>Do you read …?</td></tr><tr><td>She wears a coat.</td><td>She doesn't wear …</td><td>Does she wear …?</td></tr></table><p><b>Question tags:</b> <i>She reads a book every evening, <b>doesn't she</b>?</i> <i>You don't watch TV, <b>do you</b>?</i> Olumlu cümleye olumsuz, olumsuz cümleye olumlu soru eki gelir.</p>"
     },
     {
      "b": "Sıklık zarfları (How often?)",
      "h": "<table class='t'><tr><th>Zarf</th><th>Sıklık</th></tr><tr><td>always</td><td>%100 – her zaman</td></tr><tr><td>usually</td><td>%80 – genellikle</td></tr><tr><td>often</td><td>%60 – sık sık</td></tr><tr><td>sometimes</td><td>%40 – bazen</td></tr><tr><td>rarely</td><td>%10 – nadiren</td></tr><tr><td>never</td><td>%0 – asla</td></tr></table><p>Sıklık zarfı fiilden önce, <i>to be</i>'den sonra gelir: <i>He <b>usually</b> wears sunglasses. She is <b>always</b> happy.</i></p><p><i>How often do you go shopping? — I sometimes go shopping.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Rarely\" (nadiren), \"always\"tan <b>daha az</b> sıklık bildirir.</li><li>doesn't'tan sonra fiil <b>-s almaz</b>: He doesn't play.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "always"
      ],
      "c": "Always."
+    },
+    {
+     "s": "He ___ up at 7 o'clock every day.",
+     "o": [
+      "gets",
+      "get",
+      "getting",
+      "is get"
+     ],
+     "d": 0,
+     "c": "he + -s."
+    },
+    {
+     "s": "I ___ like milk. I never drink it.",
+     "o": [
+      "don't",
+      "doesn't",
+      "am not",
+      "isn't"
+     ],
+     "d": 0,
+     "c": "I + don't."
+    },
+    {
+     "s": "\"Sometimes\" bazen demektir.",
+     "dy": true,
+     "c": "sometimes = bazen."
+    },
+    {
+     "s": "She ___ watch TV in the morning.",
+     "o": [
+      "doesn't",
+      "don't",
+      "isn't",
+      "not"
+     ],
+     "d": 0,
+     "c": "she + doesn't."
     }
    ]
   }

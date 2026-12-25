@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Kenarortay</b>: köşeyi karşı kenarın orta noktasına birleştirir.</li><li><b>Açıortay</b>: köşedeki açıyı iki eşit parçaya böler.</li><li><b>Yükseklik</b>: köşeden karşı kenara dik inilen doğru parçası.</li></ul>"
+    },
+    {
      "b": "Tanımlar",
      "h": "<table class='t'><tr><th>Yardımcı eleman</th><th>Tanım</th><th>Sayısı</th></tr><tr><td>Kenarortay</td><td>Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçası</td><td>3</td></tr><tr><td>Açıortay</td><td>Bir iç açıyı iki eş parçaya bölen, karşı kenara kadar uzanan doğru parçası</td><td>3</td></tr><tr><td>Yükseklik</td><td>Bir köşeden karşı kenara (veya uzantısına) çizilen dik doğru parçası</td><td>3</td></tr></table><p>Üç kenarortay tek noktada kesişir (<b>ağırlık merkezi</b>). Dik üçgende iki dik kenar aynı zamanda yüksekliktir; geniş açılı üçgende iki yükseklik üçgenin dışında kalır.</p>"
     },
     {
      "b": "Kenarortay inşası",
      "h": "<p>Önce kenarın <b>orta dikmesi</b> inşa edilerek orta noktası bulunur; sonra bu nokta karşı köşeyle birleştirilir.</p><p>Eşkenar üçgende aynı köşeden çizilen kenarortay, açıortay ve yükseklik <b>çakışır</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Geniş açılı üçgende iki yükseklik üçgenin <b>dışına</b> düşer.</li><li>Eşkenar üçgende kenarortay, açıortay ve yükseklik <b>çakışır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [

@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Doğruluk</b>: sözde, davranışta ve işte dürüst olmak.</li><li>Peygamberimiz gençliğinde bile <b>el-Emîn</b> (güvenilir) diye anıldı.</li><li>Yalan güveni yok eder; doğruluk güven ve huzur getirir.</li><li><b>Merhamet</b> başkalarının acısını hissedip iyilik yapmaktır; insanlara, hayvanlara ve doğaya gösterilir.</li></ul>"
+    },
+    {
      "b": "Doğru sözlülük",
      "h": "<p><b>Doğruluk</b>; sözde, davranışta ve işte dürüst olmaktır. Peygamberimiz gençliğinde bile <b>el-Emîn</b> (güvenilir) diye anılmıştır. Yalan, güveni yok eder; doğruluk ise insanlar arasında güveni ve huzuru artırır.</p><table class='t'><tr><th>Doğruluk örneği</th><th>Doğruluğa aykırı</th></tr><tr><td>Hatasını kabul etmek</td><td>Suçu başkasına atmak</td></tr><tr><td>Sınavda kendi bilgisiyle cevap vermek</td><td>Kopya çekmek</td></tr><tr><td>Verdiği sözü tutmak</td><td>Sözünden dönmek</td></tr></table>"
     },
     {
      "b": "Merhamet",
      "h": "<p><b>Merhamet</b>; başkalarının acısını hissetmek ve onlara iyilik yapmaktır. Merhamet yalnız insanlara değil hayvanlara ve doğaya da gösterilir. Peygamberimiz, susuz kalan bir köpeğe su veren kişinin bu iyiliği sayesinde bağışlandığını anlatmıştır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Merhamet yalnızca insanlara değil, <b>hayvanlara ve doğaya</b> da gösterilir.</li><li>Hatayı kabul etmek doğruluğun göstergesidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "sıdk"
      ],
      "c": "Doğruluk."
+    },
+    {
+     "s": "Hangisi merhametli bir davranıştır?",
+     "o": [
+      "Sokak hayvanlarına su koymak",
+      "Hayvanlara taş atmak",
+      "Ağaç dallarını kırmak",
+      "Arkadaşıyla alay etmek"
+     ],
+     "d": 0,
+     "c": "Hayvanlara şefkat."
+    },
+    {
+     "s": "Hatasını kabul etmek doğru sözlülüğün göstergesidir.",
+     "dy": true,
+     "c": "Dürüstlük."
+    },
+    {
+     "s": "Sınavda kopya çekmek hangi değere aykırıdır?",
+     "o": [
+      "Doğruluk",
+      "Cömertlik",
+      "Sabır",
+      "Temizlik"
+     ],
+     "d": 0,
+     "c": "Dürüst olmayan davranış."
+    },
+    {
+     "s": "\"el-Emîn\" lakabının anlamı nedir?",
+     "o": [
+      "Güvenilir",
+      "Cömert",
+      "Cesur",
+      "Bilgin"
+     ],
+     "d": 0,
+     "c": "Güvenilir kişi."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Adap</b>: bir işi yaparken uyulması gereken güzel davranış kuralları; nezaket incelik ve kibarlıktır.</li><li>Selamlaşma: \"Esselamü aleyküm\" — \"Ve aleyküm selam\"; herkese selam verilir.</li><li>Konuşma: sözü kesmemek, yüksek sesle konuşmamak, güzel söz söylemek.</li><li>Yeme-içme: besmeleyle başlamak, sağ elle yemek, israf etmemek, sonunda şükretmek.</li></ul>"
+    },
+    {
      "b": "Selamlaşma ve konuşma adabı",
      "h": "<p><b>Adap</b>, bir işi yaparken uyulması gereken güzel davranış kurallarıdır; <b>nezaket</b> ise incelik ve kibarlıktır.</p><table class='t'><tr><th>Adap</th><th>Örnek davranış</th></tr><tr><td>Selamlaşma</td><td>\"Esselamü aleyküm\" – \"Ve aleyküm selam\"; tanıdık-tanımadık herkese selam vermek</td></tr><tr><td>Konuşma</td><td>Sözü kesmemek, yüksek sesle konuşmamak, doğru ve güzel söz söylemek</td></tr><tr><td>Dinleme</td><td>Karşıdakinin yüzüne bakmak, dikkatle dinlemek</td></tr></table><p>Hz. Muhammed: <i>\"Selamı aranızda yayınız.\"</i></p>"
     },
     {
      "b": "Yeme-içme adabı",
      "h": "<p>Yemeğe <b>besmele</b> ile başlanır, sağ elle yenir, önümüzden yenir, israf edilmez, yemek sonunda <b>şükredilir</b> (\"Elhamdülillah\"). Yemeğin aşırısından kaçınılır; Peygamberimiz midenin üçte birini yemeğe, üçte birini suya, üçte birini nefese ayırmayı tavsiye etmiştir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Selam yalnızca tanıdıklara değil, <b>herkese</b> verilir.</li><li>Yemekte israf etmemek de adabın parçasıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "ve aleyküm selam"
      ],
      "c": "Ve aleyküm selam."
+    },
+    {
+     "s": "Yemeği bitirince ne yapılmalıdır?",
+     "o": [
+      "Allah'a şükretmek",
+      "Kalan yemeği atmak",
+      "Hemen kalkıp gitmek",
+      "Yüksek sesle konuşmak"
+     ],
+     "d": 0,
+     "c": "Şükretmek."
+    },
+    {
+     "s": "Konuşurken karşımızdakinin sözünü kesmemek gerekir.",
+     "dy": true,
+     "c": "Konuşma adabı."
+    },
+    {
+     "s": "Hangisi yeme-içme adabına aykırıdır?",
+     "o": [
+      "Tabağa yiyebileceğinden fazla yemek koymak",
+      "Besmeleyle başlamak",
+      "Sağ elle yemek",
+      "Ağzı kapalı çiğnemek"
+     ],
+     "d": 0,
+     "c": "İsraf adaba aykırıdır."
+    },
+    {
+     "s": "Selam vermenin sonucu hangisidir?",
+     "o": [
+      "İnsanlar arasında sevgi ve yakınlık artar",
+      "Kavga çıkar",
+      "İnsanlar birbirinden uzaklaşır",
+      "Hiçbir etkisi olmaz"
+     ],
+     "d": 0,
+     "c": "Selam sevgiyi artırır."
     }
    ]
   },
@@ -197,12 +289,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Vatan</b> üzerinde özgürce yaşadığımız topraklardır; onu korumak ve temiz tutmak sevgimizi gösterir.</li><li>Vatan uğruna canını veren <b>şehit</b>, savaşıp sağ dönen <b>gazi</b>dir.</li><li><b>Kunut duaları</b> yatsı namazından sonra kılınan vitir namazında okunur; iki duadan oluşur.</li></ul>"
+    },
+    {
      "b": "Vatan sevgisi",
      "h": "<p><b>Vatan</b>, üzerinde özgürce yaşadığımız, ibadet ettiğimiz topraklardır. Vatanı sevmek; onu korumak, temiz tutmak, kurallara uymak ve ülkemize faydalı olmakla gösterilir. Vatan uğruna canını verene <b>şehit</b>, savaşa katılıp sağ dönene <b>gazi</b> denir. Şehitlerimizi rahmetle anar, gazilerimize saygı duyarız.</p>"
     },
     {
      "b": "Bir dua öğreniyorum: Kunut duaları",
      "h": "<p>Kunut duaları <b>vitir namazının</b> üçüncü rekâtında okunur. İki duadan oluşur; birincisi <i>\"Allâhümme innâ nesteînüke…\"</i> diye başlar.</p><p class='not'><b>Anlamı (özet):</b> Allah'ım! Senden yardım ister, bağışlanma diler, sana inanır ve güveniriz. Bize verdiğin nimetler için sana şükreder, nankörlük etmeyiz. Yalnız sana kulluk eder, rahmetini umar ve azabından korkarız.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kunut duaları <b>vitir</b> namazında okunur.</li><li>Kamu malına zarar vermek vatan sevgisiyle bağdaşmaz.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -274,6 +374,44 @@
       "şehid"
      ],
      "c": "Şehit."
+    },
+    {
+     "s": "Hangisi vatan sevgisinin göstergesidir?",
+     "o": [
+      "Parkları temiz tutmak",
+      "Duvarlara yazı yazmak",
+      "Ağaçlara zarar vermek",
+      "Çöpleri yere atmak"
+     ],
+     "d": 0,
+     "c": "Ortak alanları korumak."
+    },
+    {
+     "s": "Vitir namazında Kunut duaları okunur.",
+     "dy": true,
+     "c": "Kunut duaları vitirde okunur."
+    },
+    {
+     "s": "Şehit kime denir?",
+     "o": [
+      "Vatan uğruna hayatını kaybeden kişiye",
+      "Savaştan sağ dönen kişiye",
+      "Asker olmayan kişiye",
+      "Yaşlı kişiye"
+     ],
+     "d": 0,
+     "c": "Şehit."
+    },
+    {
+     "s": "Kunut duaları kaç duadan oluşur?",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "5"
+     ],
+     "d": 0,
+     "c": "İki duadan oluşur."
     }
    ]
   }

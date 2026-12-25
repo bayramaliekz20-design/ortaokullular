@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Basit devre elemanları: <b>pil</b> (enerji kaynağı), <b>ampul</b>, <b>anahtar</b>, <b>bağlantı kablosu</b>.</li><li>Ampulün yanması için devrenin <b>kapalı</b> olması gerekir.</li><li>Devre şemasında her elemanın bir sembolü vardır; daire içinde çarpı = ampul.</li></ul>"
+    },
+    {
      "b": "Devre elemanları",
      "h": "<table class='t'><tr><th>Eleman</th><th>Görevi</th><th>Sembol</th></tr><tr><td>Pil</td><td>Elektrik enerjisi kaynağı</td><td>Uzun ve kısa paralel çizgi (uzun +)</td></tr><tr><td>Ampul</td><td>Elektrik enerjisini ışığa dönüştürür</td><td>Daire içinde çarpı</td></tr><tr><td>Bağlantı kablosu</td><td>Elektriği iletir</td><td>Düz çizgi</td></tr><tr><td>Anahtar</td><td>Devreyi açar/kapatır</td><td>Açık ya da kapalı kol</td></tr><tr><td>Duy</td><td>Ampulü tutar</td><td>Sembolü yoktur</td></tr><tr><td>Pil yatağı</td><td>Pili tutar</td><td>Sembolü yoktur</td></tr></table>"
     },
     {
      "b": "Devre şeması",
      "h": "<div class='fig'><svg viewBox='0 0 240 130' width='240' role='img' aria-label='Pil, anahtar ve ampulden oluşan basit devre şeması'><line x1='30' y1='30' x2='95' y2='30' stroke='currentColor' stroke-width='2'/><line x1='95' y1='18' x2='95' y2='42' stroke='currentColor' stroke-width='3'/><line x1='105' y1='24' x2='105' y2='36' stroke='currentColor' stroke-width='3'/><line x1='105' y1='30' x2='210' y2='30' stroke='currentColor' stroke-width='2'/><line x1='210' y1='30' x2='210' y2='100' stroke='currentColor' stroke-width='2'/><line x1='210' y1='100' x2='140' y2='100' stroke='currentColor' stroke-width='2'/><circle cx='125' cy='100' r='15' fill='none' stroke='currentColor' stroke-width='2'/><line x1='114' y1='89' x2='136' y2='111' stroke='currentColor' stroke-width='2'/><line x1='136' y1='89' x2='114' y2='111' stroke='currentColor' stroke-width='2'/><line x1='110' y1='100' x2='80' y2='100' stroke='currentColor' stroke-width='2'/><line x1='80' y1='100' x2='55' y2='88' stroke='currentColor' stroke-width='2'/><circle cx='80' cy='100' r='2.5' fill='currentColor'/><circle cx='50' cy='100' r='2.5' fill='currentColor'/><line x1='50' y1='100' x2='30' y2='100' stroke='currentColor' stroke-width='2'/><line x1='30' y1='100' x2='30' y2='30' stroke='currentColor' stroke-width='2'/><text x='92' y='14' font-size='11' fill='currentColor'>pil</text><text x='112' y='125' font-size='11' fill='currentColor'>ampul</text><text x='40' y='80' font-size='11' fill='currentColor'>anahtar</text></svg></div><p>Ampulün yanması için devre <b>kapalı</b> olmalıdır: elektrik pilin bir ucundan çıkıp diğer ucuna kesintisiz dönebilmelidir. Anahtar açıkken devre <b>açık devre</b>dir ve ampul yanmaz.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Anahtar açıkken devre <b>açık</b>tır, akım geçmez.</li><li>Kablolar elektriği iletir; enerji kaynağı pildir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -93,6 +101,44 @@
       "anahtar"
      ],
      "c": "Anahtar."
+    },
+    {
+     "s": "Anahtar kapatılınca ampul neden yanar?",
+     "o": [
+      "Devre tamamlanır ve akım geçer",
+      "Pil biter",
+      "Kablo kopar",
+      "Ampul soğur"
+     ],
+     "d": 0,
+     "c": "Kapalı devre."
+    },
+    {
+     "s": "Pil bir elektrik devresinde enerji kaynağıdır.",
+     "dy": true,
+     "c": "Pil enerji sağlar."
+    },
+    {
+     "s": "Devre şemasında kısa ve uzun paralel çizgilerle gösterilen eleman hangisidir?",
+     "o": [
+      "Pil",
+      "Ampul",
+      "Anahtar",
+      "Kablo"
+     ],
+     "d": 0,
+     "c": "Pil sembolü."
+    },
+    {
+     "s": "Devredeki ampulü yakıp söndürmek için hangisi kullanılır?",
+     "o": [
+      "Anahtar",
+      "Pil",
+      "Kablo",
+      "Duy"
+     ],
+     "d": 0,
+     "c": "Anahtar."
     }
    ]
   },
@@ -104,12 +150,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Pil sayısı artarsa ampul <b>daha parlak</b> yanar.</li><li>Seri bağlı ampul sayısı artarsa her ampul <b>daha sönük</b> yanar.</li><li>Kontrollü deneyde yalnızca <b>bir değişken</b> değiştirilir (bağımsız değişken).</li><li>Elektrik güvenliği: ıslak elle prize dokunma, kabloları çekme, prizlere cisim sokma.</li></ul>"
+    },
+    {
      "b": "Değişkenler",
      "h": "<table class='t'><tr><th>Değişiklik</th><th>Parlaklık</th></tr><tr><td>Pil sayısı artarsa (seri, aynı yönde)</td><td>Artar</td></tr><tr><td>Ampul sayısı artarsa (seri)</td><td>Azalır</td></tr><tr><td>Pil sayısı azalırsa</td><td>Azalır</td></tr></table><p>Deneylerde yalnız <b>bir değişken</b> değiştirilir, diğerleri sabit tutulur (kontrollü deney).</p><ul><li><b>Bağımsız değişken</b>: Değiştirdiğimiz (pil sayısı).</li><li><b>Bağımlı değişken</b>: Ölçtüğümüz/gözlediğimiz (ampul parlaklığı).</li><li><b>Kontrol edilen değişkenler</b>: Sabit tuttuklarımız (ampul türü, kablo).</li></ul>"
     },
     {
      "b": "Güvenli kullanım",
      "h": "<ul><li>Prizlere metal cisim sokulmaz.</li><li>Islak elle elektrikli araçlara dokunulmaz.</li><li>Prizlere çok sayıda alet bağlanmaz.</li><li>Kullanılmayan cihazlar fişten çekilir; tasarruflu (LED) ampuller kullanılır.</li></ul><p>Deneylerde yalnız <b>pil</b> kullanılır; şehir elektriği tehlikelidir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Değiştirdiğimiz değişken <b>bağımsız</b>, ölçtüğümüz değişken <b>bağımlı</b> değişkendir.</li><li>Ampul sayısı artınca parlaklık <b>azalır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -181,6 +235,44 @@
       "bagimsiz degisken"
      ],
      "c": "Bağımsız değişken."
+    },
+    {
+     "s": "Bir devreye seri bağlı ikinci bir ampul eklenirse ilk ampulün parlaklığı nasıl değişir?",
+     "o": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Ampul patlar"
+     ],
+     "d": 0,
+     "c": "Ampul sayısı artınca parlaklık azalır."
+    },
+    {
+     "s": "Pil sayısı artırılırsa ampul daha parlak yanar.",
+     "dy": true,
+     "c": "Enerji artar."
+    },
+    {
+     "s": "Pil sayısının parlaklığa etkisini incelerken hangisi sabit tutulmalıdır?",
+     "o": [
+      "Ampul sayısı",
+      "Pil sayısı",
+      "Parlaklık",
+      "Hiçbiri"
+     ],
+     "d": 0,
+     "c": "Yalnızca pil sayısı değişmeli."
+    },
+    {
+     "s": "Hangisi elektrik güvenliği açısından yanlıştır?",
+     "o": [
+      "Prize metal çatal sokmak",
+      "Fişi tutarak çekmek",
+      "Kuru elle prize dokunmak",
+      "Hasarlı kabloları değiştirmek"
+     ],
+     "d": 0,
+     "c": "Metal elektriği iletir, çarpılma olur."
     }
    ]
   }

@@ -22,12 +22,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bir sayının karesi olan sayılar <b>tam kare</b>dir: 1, 4, 9, 16, 25…</li><li>√a² = a; √49 = 7.</li><li>Tam kare olmayan sayının karekökü iki ardışık doğal sayı arasındadır: 6 < √40 < 7.</li></ul>"
+    },
+    {
      "b": "Tam kare ve karekök",
      "h": "<p>Bir doğal sayının karesi olan sayılara <b>tam kare sayı</b> denir: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, …</p><p>Alanı 49 cm² olan karenin bir kenarı 7 cm'dir. Bu ilişki <b>karekök</b> ile gösterilir: √49 = 7.</p><div class='box key'><b>Kural</b>√(a²) = a (a ≥ 0). Karekök ile kare alma birbirinin tersidir.</div>"
     },
     {
      "b": "Tam kare olmayan sayılar",
      "h": "<p>√31 bir doğal sayı değildir. Hangi iki doğal sayı arasında olduğunu bulmak için 31'e en yakın tam kareler bulunur:</p><p>25 &lt; 31 &lt; 36 → √25 &lt; √31 &lt; √36 → <b>5 &lt; √31 &lt; 6</b></p><p>31, 36'ya daha yakın olduğu için √31 yaklaşık 6'ya daha yakındır (≈ 5,57).</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>√ sonucu negatif <b>olamaz</b>: √25 = 5.</li><li>√40'ın hangi sayıya daha yakın olduğuna komşu tam karelere bakarak karar ver (36 ve 49 → 6'ya yakın).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -160,6 +168,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>a√b biçimi: √72 = √(36·2) = 6√2.</li><li>Çarpma-bölme: √a · √b = √(a·b), √a ÷ √b = √(a÷b).</li><li>Toplama-çıkarma: yalnız kök içi aynı olanlar: 3√2 + 5√2 = 8√2.</li></ul>"
+    },
+    {
      "b": "a√b biçiminde yazma",
      "h": "<p>Kök içindeki sayı, bir çarpanı tam kare olacak şekilde ayrılır:</p><p>√72 = √(36 × 2) = 6√2      √50 = √(25 × 2) = 5√2</p><p>Tersine, katsayı kök içine karesi alınarak girer: 3√5 = √(9 × 5) = √45.</p><div class='box key'><b>İpucu</b>En büyük tam kare çarpanı seç: √72 = √(4 × 18) = 2√18 de doğrudur ama sadeleşmemiştir; 2√18 = 2 × 3√2 = 6√2.</div>"
     },
@@ -174,6 +186,10 @@
     {
      "b": "Çarpınca doğal sayı yapan çarpan",
      "h": "<p>√12 = 2√3 olduğundan √12 × √3 = √36 = 6 bir doğal sayıdır. Kök içini tam kare yapan en küçük çarpan aranır: √18 ifadesini doğal sayı yapan en küçük çarpan √2'dir (√18 × √2 = √36 = 6).</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>√2 + √3 = √5 <b>değildir</b>.</li><li>Kök dışına çıkarırken en büyük tam kare çarpanı kullan.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -311,12 +327,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ondalık ifadenin karekökü: √0,09 = 0,3; √1,44 = 1,2.</li><li><b>Rasyonel</b> sayılar a/b şeklinde yazılır; <b>irrasyonel</b> sayılar yazılamaz (√2, π).</li><li>Rasyonel ve irrasyonel sayılar birlikte <b>gerçek sayıları</b> oluşturur.</li></ul>"
+    },
+    {
      "b": "Ondalık ifadelerin karekökü",
      "h": "<p>Ondalık sayı kesre çevrilir; pay ve payda tam kare ise karekök kolayca bulunur:</p><p>√0,09 = √{{9/100}} = {{3/10}} = 0,3     √1,44 = √{{144/100}} = {{12/10}} = 1,2</p><p>0,4 tam kare değildir: {{40/100}} → √40 bir doğal sayı değil.</p>"
     },
     {
      "b": "Rasyonel, irrasyonel, gerçek",
      "h": "<ul><li><b>Rasyonel sayılar:</b> {{a/b}} (a, b tam sayı, b ≠ 0) biçiminde yazılabilen sayılar: 3, −{{2/5}}, 0,75, 0,333…, √25.</li><li><b>İrrasyonel sayılar:</b> Kesir olarak yazılamayan, ondalık gösterimi devirsiz ve sonsuz olan sayılar: √2, √3, √10, π.</li><li><b>Gerçek (reel) sayılar:</b> Rasyonel ve irrasyonel sayıların tamamı. Sayı doğrusunun her noktası bir gerçek sayıdır.</li></ul><div class='box key'><b>Hızlı test</b>Kök içi tam kare (ya da payı ve paydası tam kare olan kesir) ise karekök rasyoneldir; değilse irrasyoneldir.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>√0,9 = 0,3 <b>değildir</b>; √0,09 = 0,3.</li><li>√16 = 4 rasyoneldir; her köklü sayı irrasyonel değildir.</li></ul></div>"
     }
    ],
    "ornekler": [

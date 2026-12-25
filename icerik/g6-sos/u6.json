@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Kültürel etkileşim</b>: toplumlar arasında dil, yemek, sanat ve bilgi alışverişi.</li><li>İpek Yolu ve Baharat Yolu mallarla birlikte kâğıt, pusula ve fikirleri yaydı.</li><li>Buharlı tren, telgraf, telefon, internet iletişimi hızlandırdı: dünya \"küresel köy\" oldu.</li><li>Fikrî haklar: telif (eser), patent (icat), marka; korsan ürün bu hakları ihlal eder.</li></ul>"
+    },
+    {
      "b": "Ulaşım, iletişim ve kültürel etkileşim",
      "h": "<p><b>Kültürel etkileşim</b>, farklı toplumların birbirinden dil, yemek, giyim, sanat ve bilgi alışverişi yapmasıdır.</p><ul><li><b>Geçmişte</b>: <b>İpek Yolu</b> (Çin'den Avrupa'ya) ve <b>Baharat Yolu</b> ile mallar yanında kâğıt, matbaa, pusula ve fikirler yayıldı. Posta güvercinleri, ulaklar, menziller kullanıldı.</li><li><b>Sanayi Devrimi</b>: Buharlı gemi ve tren, telgraf ve telefon mesafeleri kısalttı.</li><li><b>Günümüz</b>: Uçak, hızlı tren, internet, uydu, sosyal medya ile dünya bir <b>küresel köy</b>e dönüştü.</li></ul>"
     },
     {
      "b": "Patent ve telif hakları",
      "h": "<table class='t'><tr><th>Hak</th><th>Neyi korur?</th><th>Örnek</th></tr><tr><td>Patent</td><td>Bir buluşu (icadı)</td><td>Yeni bir makine, ilaç</td></tr><tr><td>Telif hakkı</td><td>Fikir ve sanat eserlerini</td><td>Kitap, şarkı, film, yazılım, resim</td></tr><tr><td>Marka</td><td>Ürün veya hizmetin adı ve logosunu</td><td>Firma logosu</td></tr><tr><td>Endüstriyel tasarım</td><td>Ürünün dış görünüşünü</td><td>Bir şişenin özgün şekli</td></tr></table><p>Türkiye'de patent ve marka başvuruları <b>Türk Patent ve Marka Kurumu</b>'na yapılır. Korsan kitap, film veya yazılım kullanmak telif hakkını ihlal eder; emeğe saygı göstermek gerekir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir icadı koruyan hak <b>patent</b>, bir kitabı ya da şarkıyı koruyan hak <b>telif</b>tir.</li><li>Korsan kitap almak yazarın emeğine zarar verir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "kuresel koy"
      ],
      "c": "Küresel köy."
+    },
+    {
+     "s": "Bir şarkının izinsiz kopyalanıp satılması hangi hakkı ihlal eder?",
+     "o": [
+      "Telif hakkı",
+      "Seçme hakkı",
+      "Eğitim hakkı",
+      "Dilekçe hakkı"
+     ],
+     "d": 0,
+     "c": "Eser sahibinin telif hakkı."
+    },
+    {
+     "s": "İpek Yolu Çin'den Avrupa'ya uzanan bir ticaret yoludur.",
+     "dy": true,
+     "c": "İpek Yolu."
+    },
+    {
+     "s": "Hangisi iletişimi en çok hızlandıran gelişmedir?",
+     "o": [
+      "İnternet",
+      "Posta güvercini",
+      "Ulak",
+      "At arabası"
+     ],
+     "d": 0,
+     "c": "İnternet."
+    },
+    {
+     "s": "Bir buluşun sahibine verilen koruma belgesine ne denir?",
+     "o": [
+      "Patent",
+      "Telif",
+      "Marka",
+      "Fatura"
+     ],
+     "d": 0,
+     "c": "Patent."
     }
    ]
   }

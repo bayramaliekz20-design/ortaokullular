@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Virgülün solu tam kısım, sağı ondalık kısımdır.</li><li>Ondalık basamaklar: onda birler, yüzde birler, binde birler.</li><li>4,25 → dört tam yüzde yirmi beş.</li></ul>"
+    },
+    {
      "b": "Basamaklar",
      "h": "<p>Ondalık gösterimde virgülün solu tam kısım, sağı ondalık kısımdır.</p><table class='t'><tr><th>Yüzler</th><th>Onlar</th><th>Birler</th><th>,</th><th>Onda birler</th><th>Yüzde birler</th><th>Binde birler</th></tr><tr><td>3</td><td>5</td><td>2</td><td>,</td><td>4</td><td>0</td><td>7</td></tr></table><p>352,407 sayısında 4'ün basamak değeri {{4/10}} = 0,4; 7'nin basamak değeri {{7/1000}} = 0,007'dir.</p>"
     },
     {
      "b": "Çözümleme ve okuma",
      "h": "<p>352,407 = 300 + 50 + 2 + {{4/10}} + {{0/100}} + {{7/1000}}</p><p>Okunuşu: <i>üç yüz elli iki tam binde dört yüz yedi</i>.</p><p>Paydası 10, 100, 1000 olan kesirler ondalık gösterimle yazılır: {{23/100}} = 0,23; {{5/1000}} = 0,005.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>0,3 ile 0,30 <b>eşittir</b>.</li><li>Virgülden sonraki basamak sayısı fazla diye sayı büyük olmaz: 0,4 > 0,35.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -152,12 +160,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kesir bir <b>bölme</b>dir: ³⁄₄ = 3 ÷ 4 = 0,75.</li><li>Paydası 10, 100, 1000 yapılabilen kesirler kolayca ondalığa çevrilir: ²⁄₅ = ⁴⁄₁₀ = 0,4.</li><li>Ondalık gösterimi kesre çevir: 0,35 = ³⁵⁄₁₀₀ = ⁷⁄₂₀.</li></ul>"
+    },
+    {
      "b": "Kesir bir bölmedir",
      "h": "<p>{{a/b}} kesri <b>a ÷ b</b> bölme işlemini gösterir. 3 pizza 4 kişiye eşit paylaştırılırsa kişi başına {{3/4}} pizza düşer.</p><p>Bileşik kesir tam sayılı kesre bölme ile çevrilir: {{17/5}} → 17 ÷ 5 = 3, kalan 2 → 3{{2/5}}.</p>"
     },
     {
      "b": "Kesri ondalık gösterime çevirme",
      "h": "<p>Pay paydaya bölünür ya da payda 10, 100, 1000 yapılır:</p><ul><li>{{3/4}} = {{75/100}} = 0,75</li><li>{{2/5}} = {{4/10}} = 0,4</li><li>{{7/8}} = 7 ÷ 8 = 0,875</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bölmede pay bölünen, payda <b>bölendir</b>.</li><li>Kesri sadeleştirmeyi unutma.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -289,12 +305,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kesirlerle toplama-çıkarmada paydalar <b>eşitlenir</b>; çarpmada pay paya, payda paydaya çarpılır.</li><li>Bölmede ikinci kesir <b>ters çevrilip</b> çarpılır.</li><li>Bir çokluğun yüzdesi: 200'ün %15'i = 200 × 15 ÷ 100 = 30.</li></ul>"
+    },
+    {
      "b": "Kesirlerle işlemler",
      "h": "<ul><li><b>Toplama/çıkarma</b>: paydalar eşitlenir. {{1/2}} + {{1/3}} = {{3/6}} + {{2/6}} = {{5/6}}</li><li><b>Çarpma</b>: pay ile pay, payda ile payda. {{2/3}} × {{3/4}} = {{6/12}} = {{1/2}}</li><li><b>Bölme</b>: ikinci kesir ters çevrilip çarpılır. {{3/4}} ÷ {{1/2}} = {{3/4}} × {{2/1}} = {{3/2}}</li><li>Bir çokluğun kesri: 24'ün {{3/8}}'i = 24 ÷ 8 × 3 = 9</li></ul>"
     },
     {
      "b": "Ondalık gösterim ve yüzdeler",
      "h": "<ul><li>Ondalıklarda toplama/çıkarma: virgüller alt alta. 3,25 + 1,7 = 4,95</li><li>Çarpma: virgül yokmuş gibi çarp, virgülden sonraki toplam basamak kadar ayır. 1,2 × 0,3 = 0,36</li><li>Yüzde: %25 = {{25/100}} = {{1/4}} = 0,25. 80'in %25'i = 20</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Toplamada paydaları <b>toplamazsın</b>: ¹⁄₂ + ¹⁄₃ ≠ ²⁄₅.</li><li>Ondalık toplamada virgüller <b>alt alta</b> gelmelidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -427,12 +451,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Uzunluk birimleri: km, hm, dam, m, dm, cm, mm; her basamak <b>10 kat</b>.</li><li>Büyük birimden küçüğe çevirirken çarp, küçükten büyüğe çevirirken böl.</li><li>1 km = 1000 m, 1 m = 100 cm, 1 cm = 10 mm.</li></ul>"
+    },
+    {
      "b": "Birimler",
      "h": "<p>Uzunluğun temel birimi <b>metre (m)</b>dir. Birimler 10'ar 10'ar büyür:</p><table class='t'><tr><th>km</th><th>hm</th><th>dam</th><th>m</th><th>dm</th><th>cm</th><th>mm</th></tr><tr><td>1000 m</td><td>100 m</td><td>10 m</td><td>1 m</td><td>0,1 m</td><td>0,01 m</td><td>0,001 m</td></tr></table><p>Büyük birimden küçüğe geçerken <b>çarparız</b>, küçükten büyüğe geçerken <b>böleriz</b>. Her basamakta 10.</p>"
     },
     {
      "b": "Dönüşüm örnekleri",
      "h": "<ul><li>3,2 km = 3200 m</li><li>450 cm = 4,5 m</li><li>75 mm = 7,5 cm</li><li>1 m = 100 cm = 1000 mm</li></ul><p>Uygun birim seçimi: kalem boyu → cm, şehirler arası uzaklık → km, karınca boyu → mm.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>2,5 km = <b>2500</b> m (250 değil).</li><li>İşlem yapmadan önce tüm uzunlukları <b>aynı birime</b> çevir.</li></ul></div>"
     }
    ],
    "ornekler": [

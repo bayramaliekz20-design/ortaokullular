@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ders çalışma fiilleri: review (gözden geçirmek), revise (tekrar etmek), practise, focus, search.</li><li><b>Present Progressive</b>: am/is/are + fiil-ing → şu anda olan eylem: She is reading now.</li><li>Zaman ifadeleri: now, right now, at the moment, Look!, Listen!</li></ul>"
+    },
+    {
      "b": "Çalışma rutinleri",
      "h": "<table class='t'><tr><th>Fiil</th><th>Türkçe</th></tr><tr><td>review (notes)</td><td>gözden geçirmek</td></tr><tr><td>revise</td><td>tekrar etmek (sınava çalışmak)</td></tr><tr><td>practise</td><td>alıştırma yapmak</td></tr><tr><td>focus</td><td>odaklanmak</td></tr><tr><td>search</td><td>araştırmak</td></tr><tr><td>work in pairs / groups</td><td>ikili / grup çalışmak</td></tr><tr><td>read aloud / silently</td><td>sesli / sessiz okumak</td></tr></table><p><i>I usually review my notes after school. We work in groups in Science class.</i></p>"
     },
     {
      "b": "Present Progressive vs Simple Present",
      "h": "<table class='t'><tr><th>Simple Present (rutin)</th><th>Present Progressive (şu an)</th></tr><tr><td>I brush my teeth every morning.</td><td>Today I am brushing them after breakfast.</td></tr><tr><td>every day, usually, normally, on Fridays</td><td>now, at the moment, today, right now</td></tr><tr><td>They study in the library every day.</td><td>They are studying in the classroom now.</td></tr></table><p><b>How often?</b> sıklık sorar: <i>How often do you review your notes? — Twice a week.</i></p><p>Question tags: <i>She is marking the tests now, <b>isn't she</b>? They study every day, <b>don't they</b>?</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"right now\" şimdiki zamanın ifadesidir, geniş zamanın değil.</li><li>He/she/it ile <b>is</b>, they/we/you ile <b>are</b> kullanılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "to focus"
      ],
      "c": "Focus."
+    },
+    {
+     "s": "Listen! The teacher ___ a story.",
+     "o": [
+      "is reading",
+      "reads",
+      "read",
+      "are reading"
+     ],
+     "d": 0,
+     "c": "Listen! → şimdiki zaman, tekil: is reading."
+    },
+    {
+     "s": "They ___ for the exam at the moment.",
+     "o": [
+      "are revising",
+      "is revising",
+      "revises",
+      "revising"
+     ],
+     "d": 0,
+     "c": "they + are + -ing."
+    },
+    {
+     "s": "\"Focus\" odaklanmak demektir.",
+     "dy": true,
+     "c": "focus = odaklanmak."
+    },
+    {
+     "s": "I usually ___ my notes after school.",
+     "o": [
+      "review",
+      "am reviewing",
+      "reviews",
+      "reviewing"
+     ],
+     "d": 0,
+     "c": "usually → geniş zaman, I + yalın fiil."
     }
    ]
   },
@@ -109,12 +155,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yüzler: 150 = one hundred and fifty; 275 = two hundred and seventy-five.</li><li>Sıra sayıları: first, second, third, fifth, twelfth, twenty-first.</li><li>Öğrenme etkinlikleri: in pairs (ikili), in groups, peer (akran), take turns (sırayla).</li></ul>"
+    },
+    {
      "b": "Sayılar",
      "h": "<table class='t'><tr><th>Sayı</th><th>İngilizce</th></tr><tr><td>100</td><td>one hundred</td></tr><tr><td>150</td><td>one hundred and fifty</td></tr><tr><td>275</td><td>two hundred and seventy-five</td></tr><tr><td>340</td><td>three hundred and forty</td></tr><tr><td>500</td><td>five hundred</td></tr></table><table class='t'><tr><th>Sıra sayısı</th><th>İngilizce</th></tr><tr><td>1st</td><td>first</td></tr><tr><td>2nd</td><td>second</td></tr><tr><td>3rd</td><td>third</td></tr><tr><td>5th</td><td>fifth</td></tr><tr><td>12th</td><td>twelfth</td></tr><tr><td>21st</td><td>twenty-first</td></tr><tr><td>50th</td><td>fiftieth</td></tr></table>"
     },
     {
      "b": "Öğrenme etkinlikleri ve kelime sırası",
      "h": "<p>Etkinlikler: <i>task (görev), exercise (alıştırma), diary (günlük), method (yöntem), peer (akran)</i>. Zarflar: <i>in turns (sırayla), one after another (birbiri ardına), together (birlikte)</i>.</p><p><b>İyelik sıfatları:</b> <i>I always keep <b>my</b> diary on the table.</i></p><p><b>Zarf sırası:</b> sıklık zarfı fiilden önce: <i>He <b>normally</b> brushes his teeth after breakfast.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İngiliz İngilizcesinde yüzlerden sonra <b>and</b> gelir: three hundred and five.</li><li>first, second, third düzensizdir; diğerleri genellikle <b>-th</b> alır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -186,6 +240,44 @@
      ],
      "c": "305.",
      "num": true
+    },
+    {
+     "s": "\"Two hundred and sixty\" = ?",
+     "o": [
+      "260",
+      "216",
+      "206",
+      "2060"
+     ],
+     "d": 0,
+     "c": "200 + 60."
+    },
+    {
+     "s": "Which one is \"12.\" (on ikinci)?",
+     "o": [
+      "twelfth",
+      "twelve",
+      "twentieth",
+      "twelveth"
+     ],
+     "d": 0,
+     "c": "twelfth."
+    },
+    {
+     "s": "\"Take turns\" sırayla yapmak demektir.",
+     "dy": true,
+     "c": "take turns = sırayla yapmak."
+    },
+    {
+     "s": "\"Third\" kaçıncı demektir?",
+     "o": [
+      "Üçüncü",
+      "Otuzuncu",
+      "Üç",
+      "Birinci"
+     ],
+     "d": 0,
+     "c": "third = üçüncü."
     }
    ]
   }

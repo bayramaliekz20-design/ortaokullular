@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>< küçüktür, > büyüktür, ≤ küçük eşit, ≥ büyük eşit.</li><li>Sayı doğrusunda: <, > → <b>içi boş</b> daire; ≤, ≥ → <b>içi dolu</b> daire.</li><li>\"En az\" → ≥, \"en çok\" → ≤.</li></ul>"
+    },
+    {
      "b": "Eşitsizlik sembolleri",
      "h": "<table class='t'><tr><th>Sembol</th><th>Okunuşu</th><th>Günlük dil</th></tr><tr><td>x &gt; 3</td><td>büyüktür</td><td>3'ten fazla</td></tr><tr><td>x &lt; 3</td><td>küçüktür</td><td>3'ten az</td></tr><tr><td>x ≥ 3</td><td>büyük eşittir</td><td>en az 3</td></tr><tr><td>x ≤ 3</td><td>küçük eşittir</td><td>en fazla 3</td></tr></table><p>\"Otoyolda hız en fazla 120 km/sa\" → h ≤ 120. \"Ehliyet için en az 18 yaş\" → y ≥ 18.</p>"
     },
     {
      "b": "Sayı doğrusunda gösterim",
      "h": "<p>≥ ve ≤ için sınır sayı dahildir: <b>içi dolu yuvarlak</b>. &gt; ve &lt; için dahil değildir: <b>içi boş yuvarlak</b>. Çözüm bölgesi ok ile boyanır.</p><div class='fig'><svg viewBox='0 0 300 90' width='300'><line x1='10' y1='30' x2='290' y2='30' stroke='#333'/><circle cx='110' cy='30' r='6' fill='#d33'/><line x1='110' y1='30' x2='285' y2='30' stroke='#d33' stroke-width='4'/><text x='104' y='52'>2</text><text x='180' y='18'>x ≥ 2</text><line x1='10' y1='70' x2='290' y2='70' stroke='#333'/><circle cx='190' cy='70' r='6' fill='white' stroke='#36c' stroke-width='2'/><line x1='15' y1='70' x2='184' y2='70' stroke='#36c' stroke-width='4'/><text x='184' y='88'>5</text><text x='60' y='62'>x &lt; 5</text></svg></div><p>−1 &lt; x ≤ 4 gibi iki sınırlı eşitsizlikte iki sınır arası boyanır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"En az 18 yaş\" x ≥ 18'dir, x > 18 değil.</li><li>İçi boş daire o sayının çözüme <b>dahil olmadığını</b> gösterir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -145,8 +153,16 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Eşitsizlik denklem gibi çözülür.</li><li>İki taraf <b>negatif</b> bir sayıyla çarpılır ya da bölünürse yön <b>değişir</b>.</li><li>Çözüm kümesi sayı doğrusunda gösterilir.</li></ul>"
+    },
+    {
      "b": "Çözüm kuralları",
      "h": "<p>Eşitsizlikler denklemler gibi çözülür; tek fark vardır:</p><div class='box warn'><b>Altın kural</b>Her iki taraf <b>negatif</b> bir sayıyla çarpılır ya da bölünürse eşitsizliğin yönü <b>değişir</b>.</div><p>2x + 5 &lt; 13 → 2x &lt; 8 → <b>x &lt; 4</b></p><p>−3x ≥ 12 → x <b>≤</b> −4 (−3'e bölünce yön döndü)</p><p>Kontrol: x = −5 için −3 · (−5) = 15 ≥ 12 ✓</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>−2x > 6 → x <b><</b> −3.</li><li>Pozitif sayıyla çarpma-bölmede yön değişmez.</li></ul></div>"
     }
    ],
    "ornekler": [

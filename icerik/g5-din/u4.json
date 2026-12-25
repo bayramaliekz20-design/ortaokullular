@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Peygamber Allah'ın mesajını insanlara ileten seçilmiş kişidir; bu iletmeye <b>tebliğ</b> denir.</li><li>Özellikleri: sıdk, emanet, fetanet, ismet, tebliğ.</li><li>Kur'an'da adı geçen <b>25</b> peygamber vardır; ilki Hz. Âdem.</li><li><b>Ülülazm</b> peygamberler: Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa, Hz. Muhammed.</li></ul>"
+    },
+    {
      "b": "Peygamber kimdir?",
      "h": "<p><b>Peygamber</b>, Allah'ın mesajını insanlara ileten seçilmiş kişidir. Peygamberler bu mesajı insanlara iletir (<b>tebliğ</b>) ve yaşayışlarıyla örnek olur.</p><table class='t'><tr><th>Özellik</th><th>Anlamı</th></tr><tr><td>Sıdk</td><td>Doğru sözlü olmak</td></tr><tr><td>Emanet</td><td>Güvenilir olmak</td></tr><tr><td>Fetanet</td><td>Akıllı ve zeki olmak</td></tr><tr><td>İsmet</td><td>Günahtan korunmuş olmak</td></tr><tr><td>Tebliğ</td><td>Allah'ın mesajını eksiksiz iletmek</td></tr></table>"
     },
     {
      "b": "Kur'an'da adı geçen peygamberler",
      "h": "<p>Kur'an'da 25 peygamberin adı geçer; ilki <b>Hz. Âdem</b>, sonuncusu <b>Hz. Muhammed</b>'dir (sav). Zorluklar karşısında büyük sabır gösteren beş peygambere <b>ülülazm</b> denir: Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed.</p><p>Peygamberler insanları Allah'a kulluğa ve güzel ahlaka çağırmıştır; bu çağrıya <b>davet</b> denir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hz. Yunus ülülazm peygamberlerden <b>değildir</b>.</li><li><b>Emanet</b> güvenilirlik, <b>fetanet</b> akıllılıktır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -100,6 +108,44 @@
       "fetânet"
      ],
      "c": "Fetanet."
+    },
+    {
+     "s": "Peygamberlerin güvenilir olmasına ne denir?",
+     "o": [
+      "Emanet",
+      "Fetanet",
+      "Tebliğ",
+      "İsmet"
+     ],
+     "d": 0,
+     "c": "Emanet."
+    },
+    {
+     "s": "Hz. Musa ülülazm peygamberlerdendir.",
+     "dy": true,
+     "c": "Ülülazm: Nuh, İbrahim, Musa, İsa, Muhammed."
+    },
+    {
+     "s": "Son peygamber kimdir?",
+     "o": [
+      "Hz. Muhammed",
+      "Hz. İsa",
+      "Hz. Âdem",
+      "Hz. Nuh"
+     ],
+     "d": 0,
+     "c": "Hz. Muhammed."
+    },
+    {
+     "s": "Peygamberlerin doğru sözlü olmasına ne denir?",
+     "o": [
+      "Sıdk",
+      "İsmet",
+      "Emanet",
+      "Tebliğ"
+     ],
+     "d": 0,
+     "c": "Sıdk."
     }
    ]
   },
@@ -111,12 +157,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kıssalar ibret ve öğüt vermek için anlatılır.</li><li>Hz. Nuh tufandan önce gemi yaptı (sabır); Hz. Yunus balığın karnında dua etti (tövbe); Hz. İbrahim putlara karşı çıktı (tevhit).</li><li><b>Kureyş suresi</b> 4 ayettir; Kureyşlilere verilen nimetleri hatırlatır ve \"bu evin\" (<b>Kâbe</b>) Rabbine ibadeti emreder.</li></ul>"
+    },
+    {
      "b": "Kıssalardan dersler",
      "h": "<p>Kur'an'daki peygamber hikâyelerine <b>kıssa</b> denir. Kıssalar tarih anlatmak için değil, <b>ibret ve öğüt</b> vermek için anlatılır.</p><table class='t'><tr><th>Peygamber</th><th>Kıssadan bir olay</th><th>Öğüt</th></tr><tr><td>Hz. Nuh</td><td>Tufandan önce gemi yapması</td><td>Sabır ve kararlılık</td></tr><tr><td>Hz. İbrahim</td><td>Putlara tapılmasına karşı çıkması</td><td>Tek Allah'a inanmak, cesaret</td></tr><tr><td>Hz. Yunus</td><td>Balığın karnında Allah'a dua etmesi</td><td>Hatayı kabul edip tövbe etmek, ümit</td></tr><tr><td>Hz. Musa</td><td>Firavunun zulmüne karşı durması</td><td>Haksızlığa karşı cesaret</td></tr><tr><td>Hz. Yusuf</td><td>Kardeşlerini affetmesi</td><td>Affedicilik, iffet</td></tr></table>"
     },
     {
      "b": "Bir sure öğreniyorum: Kureyş suresi",
      "h": "<p><b>Kureyş suresi</b> Kur'an-ı Kerim'in 106. suresidir; 4 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Kureyş kabilesine kış ve yaz yolculuklarını kolaylaştıran, onları açlıktan doyuran ve korkudan emin kılan bu evin (Kâbe'nin) Rabbine kulluk etsinler.</p><p><b>Bize öğrettikleri:</b> Nimetlerin Allah'tan geldiğini bilmek; güven ve bolluk içinde yaşamanın şükrünü kulluk ederek göstermek.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kureyş suresinde sözü edilen \"ev\" <b>Kâbe</b>'dir.</li><li>Balığın karnında dua eden peygamber <b>Hz. Yunus</b>'tur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -193,6 +247,44 @@
       "kâbe"
      ],
      "c": "Kâbe."
+    },
+    {
+     "s": "Putları kırarak tek Allah inancını savunan peygamber kimdir?",
+     "o": [
+      "Hz. İbrahim",
+      "Hz. Yunus",
+      "Hz. Nuh",
+      "Hz. Musa"
+     ],
+     "d": 0,
+     "c": "Hz. İbrahim."
+    },
+    {
+     "s": "Kureyş suresi Kureyşlilere verilen nimetleri hatırlatır.",
+     "dy": true,
+     "c": "Yaz ve kış yolculukları, güven ve yiyecek."
+    },
+    {
+     "s": "Hz. Nuh kıssasından çıkarılan temel öğüt hangisidir?",
+     "o": [
+      "Sabır ve Allah'a güven",
+      "Ticaret",
+      "Savaş",
+      "Kibir"
+     ],
+     "d": 0,
+     "c": "Sabır."
+    },
+    {
+     "s": "Kureyş suresinde hangi yolculuklardan söz edilir?",
+     "o": [
+      "Yaz ve kış yolculukları",
+      "Hac yolculuğu",
+      "Hicret",
+      "Miraç"
+     ],
+     "d": 0,
+     "c": "Ticaret kervanları."
     }
    ]
   }

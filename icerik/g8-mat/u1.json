@@ -16,6 +16,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bir sayıyı kalansız bölen sayılar <b>çarpan</b>ıdır.</li><li>Asal çarpanlara ayırma: 72 = 2³ · 3².</li><li>Pozitif çarpan sayısı = üslerin birer fazlasının çarpımı: 72 → (3+1)(2+1) = 12.</li></ul>"
+    },
+    {
      "b": "Çarpan ve kat",
      "h": "<p>a ve b pozitif tam sayılar olmak üzere a × b = c ise <b>a ve b, c'nin çarpanlarıdır</b>; c de a'nın ve b'nin <b>katıdır</b>.</p><p>24'ün çarpanlarını bulmak için çarpımı 24 olan sayı çiftlerini yazarız:</p><div class='scroll'><table class='t'><tr><td>1 × 24</td><td>2 × 12</td><td>3 × 8</td><td>4 × 6</td></tr></table></div><p>24'ün çarpanları: <b>1, 2, 3, 4, 6, 8, 12, 24</b> (8 tane). Çiftleri, sayının kareköküne yaklaşınca aramayı bırakırız.</p><div class='box key'><b>Bilgi</b>1 her sayının çarpanıdır. Her sayı kendisinin çarpanıdır. Bir sayının katları sonsuz tanedir, çarpanları ise sınırlıdır.</div>"
     },
@@ -26,6 +30,10 @@
     {
      "b": "Çarpan sayısını bulmanın kısa yolu",
      "h": "<p>Sayı asal çarpanlarına üslü biçimde ayrılır, her üsse 1 eklenip çarpılır:</p><p>72 = 2³ × 3² → (3 + 1) × (2 + 1) = <b>12 çarpan</b>.</p><div class='box warn'><b>Dikkat</b>Soruda \"asal çarpan\" mı yoksa \"çarpan (bölen)\" mı sorulduğuna bak. 72'nin 2 asal çarpanı, 12 çarpanı vardır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>1 asal sayı değildir; <b>2</b> tek çift asaldır.</li><li>Çarpan sayısını bulurken önce sayıyı <b>asal çarpanlara</b> ayır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -160,6 +168,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>EBOB</b>: en büyük ortak bölen (eşit parçalara bölme, en büyük kare fayans).</li><li><b>EKOK</b>: en küçük ortak kat (aynı anda tekrar karşılaşma, en küçük kare oluşturma).</li><li>EBOB(a, b) × EKOK(a, b) = a × b.</li><li><b>Aralarında asal</b>: EBOB'u 1 olan sayılar (8 ve 15).</li></ul>"
+    },
+    {
      "b": "EBOB ve EKOK nedir?",
      "h": "<ul><li><b>EBOB (en büyük ortak bölen):</b> İki sayıyı da tam bölen en büyük sayı.</li><li><b>EKOK (en küçük ortak kat):</b> İki sayının da katı olan en küçük pozitif sayı.</li></ul><p><b>Bölme yöntemi</b> (12 ve 18):</p><div class='scroll'><table class='t'><tr><th>12</th><th>18</th><th>bölen</th></tr><tr><td>6</td><td>9</td><td>2 ✓</td></tr><tr><td>3</td><td>9</td><td>2</td></tr><tr><td>1</td><td>3</td><td>3 ✓</td></tr><tr><td>1</td><td>1</td><td>3</td></tr></table></div><p>İki sayıyı birlikte bölen (✓) bölenlerin çarpımı EBOB = 2 × 3 = <b>6</b>. Bütün bölenlerin çarpımı EKOK = 2 × 2 × 3 × 3 = <b>36</b>.</p><div class='box key'><b>Kural</b>İki sayının çarpımı = EBOB × EKOK. 12 × 18 = 216 = 6 × 36.</div>"
     },
@@ -170,6 +182,10 @@
     {
      "b": "Aralarında asal sayılar",
      "h": "<p>1'den başka ortak böleni olmayan, yani EBOB'u 1 olan iki sayıya <b>aralarında asal</b> denir. 8 ve 15 aralarında asaldır (ikisi de asal olmadığı hâlde).</p><ul><li>Ardışık iki doğal sayı her zaman aralarında asaldır.</li><li>Aralarında asal iki sayının EKOK'u çarpımlarına eşittir: EKOK(8, 15) = 120.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Aralarında asal sayıların kendilerinin asal olması <b>gerekmez</b>.</li><li>Parçalama → EBOB; birleştirme, buluşma → <b>EKOK</b>.</li></ul></div>"
     }
    ],
    "ornekler": [

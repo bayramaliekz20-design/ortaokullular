@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Doğa etkinlikleri: hiking (doğa yürüyüşü), sailing (yelken), climbing, camping, skiing, picking fruit.</li><li>Düzensiz geçmiş: go → went, see → saw, make → made, take → took, swim → swam, ride → rode, eat → ate.</li></ul>"
+    },
+    {
      "b": "Doğa etkinlikleri",
      "h": "<table class='t'><tr><th>Etkinlik</th><th>Türkçe</th></tr><tr><td>hiking</td><td>doğa yürüyüşü</td></tr><tr><td>rafting</td><td>rafting</td></tr><tr><td>sailing</td><td>yelken</td></tr><tr><td>climbing</td><td>tırmanış</td></tr><tr><td>camping</td><td>kamp</td></tr><tr><td>snowboarding / skiing</td><td>snowboard / kayak</td></tr><tr><td>picking fruit</td><td>meyve toplamak</td></tr></table>"
     },
     {
      "b": "Düzensiz fiiller",
      "h": "<table class='t'><tr><th>Fiil</th><th>Geçmiş</th><th>Fiil</th><th>Geçmiş</th></tr><tr><td>go</td><td>went</td><td>see</td><td>saw</td></tr><tr><td>make</td><td>made</td><td>take</td><td>took</td></tr><tr><td>ride</td><td>rode</td><td>swim</td><td>swam</td></tr><tr><td>become</td><td>became</td><td>catch</td><td>caught</td></tr><tr><td>have</td><td>had</td><td>eat</td><td>ate</td></tr></table><p><i>We <b>went</b> hiking last weekend. Energy use <b>became</b> less sustainable, <b>didn't it</b>?</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Düzensiz fiiller <b>-ed</b> almaz: go → went (goed ✘).</li><li>\"Hiking\" doğa yürüyüşüdür; yelken \"sailing\"dir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "took"
      ],
      "c": "Took."
+    },
+    {
+     "s": "We ___ camping last weekend.",
+     "o": [
+      "went",
+      "goed",
+      "go",
+      "gone"
+     ],
+     "d": 0,
+     "c": "go → went."
+    },
+    {
+     "s": "They ___ sandwiches by the lake.",
+     "o": [
+      "ate",
+      "eated",
+      "eat",
+      "eats"
+     ],
+     "d": 0,
+     "c": "eat → ate."
+    },
+    {
+     "s": "\"see\" fiilinin geçmiş hali \"saw\"dır.",
+     "dy": true,
+     "c": "see → saw."
+    },
+    {
+     "s": "Which activity do you do on the sea?",
+     "o": [
+      "sailing",
+      "climbing",
+      "hiking",
+      "skiing"
+     ],
+     "d": 0,
+     "c": "Yelken denizde yapılır."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Çevre kelimeleri: pollution, rubbish (çöp), smoke, destroy, protect, recycle, reduce, reuse, prevent.</li><li><b>must</b>: zorunluluk ya da güçlü öneri; <b>mustn't</b>: yasak.</li><li><b>have to / has to</b>: kural ya da dış zorunluluk; <b>don't have to</b>: gerekli değil.</li></ul>"
+    },
+    {
      "b": "Çevre sorunları",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>pollution</td><td>kirlilik</td></tr><tr><td>rubbish</td><td>çöp</td></tr><tr><td>smoke</td><td>duman</td></tr><tr><td>destroy</td><td>yok etmek</td></tr><tr><td>protect / save</td><td>korumak / kurtarmak</td></tr><tr><td>recycle</td><td>geri dönüştürmek</td></tr><tr><td>reduce / reuse</td><td>azaltmak / yeniden kullanmak</td></tr><tr><td>prevent</td><td>önlemek</td></tr></table>"
     },
     {
      "b": "Must / have to",
      "h": "<table class='t'><tr><th>Yapı</th><th>Örnek</th><th>Anlam</th></tr><tr><td>must</td><td>We must reduce plastic waste.</td><td>Zorunluluk (konuşanın düşüncesi)</td></tr><tr><td>have to / has to</td><td>Factories have to stop polluting rivers.</td><td>Dış zorunluluk / kural</td></tr><tr><td>mustn't</td><td>You mustn't throw rubbish into the sea.</td><td>Yasak</td></tr><tr><td>don't have to</td><td>You don't have to buy new bags.</td><td>Gerek yok</td></tr></table><p class='not'><b>mustn't</b> (yasak) ile <b>don't have to</b> (gerek yok) farklıdır!</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>mustn't</b> yasak; <b>don't have to</b> \"gerek yok\" demektir.</li><li>He/she/it ile <b>has to</b> kullanılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "to protect"
      ],
      "c": "Protect."
+    },
+    {
+     "s": "You ___ throw rubbish into the sea. It is forbidden.",
+     "o": [
+      "mustn't",
+      "must",
+      "have to",
+      "don't have to"
+     ],
+     "d": 0,
+     "c": "Yasak: mustn't."
+    },
+    {
+     "s": "She ___ to recycle plastic at school.",
+     "o": [
+      "has",
+      "have",
+      "must",
+      "is"
+     ],
+     "d": 0,
+     "c": "she + has to."
+    },
+    {
+     "s": "\"Reduce\" azaltmak demektir.",
+     "dy": true,
+     "c": "reduce = azaltmak."
+    },
+    {
+     "s": "It's sunny. You ___ take an umbrella.",
+     "o": [
+      "don't have to",
+      "mustn't",
+      "must",
+      "has to"
+     ],
+     "d": 0,
+     "c": "Gerek yok: don't have to."
     }
    ]
   }

@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bilinmeyen nicelik harfle gösterilir: <b>değişken</b> (x, a, n).</li><li>\"Bir sayının 3 katının 5 fazlası\" → 3x + 5.</li><li>Terim: 3x; <b>katsayı</b>: 3; <b>sabit terim</b>: 5.</li></ul>"
+    },
+    {
      "b": "Değişken ve cebirsel ifade",
      "h": "<p>Değeri bilinmeyen ya da değişebilen niceliklere <b>değişken</b> denir ve harflerle gösterilir (x, a, n…).</p><p>İçinde en az bir değişken ve işlem bulunan ifadelere <b>cebirsel ifade</b> denir.</p><table class='t'><tr><th>Sözel ifade</th><th>Cebirsel ifade</th></tr><tr><td>Bir sayının 3 fazlası</td><td>x + 3</td></tr><tr><td>Bir sayının 5 katı</td><td>5x</td></tr><tr><td>Bir sayının yarısı</td><td>x ÷ 2</td></tr><tr><td>Bir sayının 2 katının 4 eksiği</td><td>2x − 4</td></tr><tr><td>Ali'nin yaşı a ise 5 yıl önceki yaşı</td><td>a − 5</td></tr></table>"
     },
     {
      "b": "Terim, katsayı, sabit",
      "h": "<p>3x + 7 ifadesinde: <b>terimler</b> 3x ve 7; x'in <b>katsayısı</b> 3; <b>sabit terim</b> 7.</p><p><b>Değer hesaplama</b>: x = 4 için 3x + 7 = 3 · 4 + 7 = 19.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"5 eksiği\" x − 5, \"5'ten eksiği\" <b>5 − x</b>'tir.</li><li>x'in katsayısı 1'dir; yazılmaz ama vardır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -153,12 +161,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Örüntünün kuralı terimler arasındaki fark ile bulunur.</li><li>Fark sabit ve d ise kural: <b>d × n + (ilk terim − d)</b>.</li><li>4, 7, 10, 13 → kural 3n + 1.</li></ul>"
+    },
+    {
      "b": "Örüntünün kuralı",
      "h": "<p>Terimleri arasında belirli bir ilişki bulunan dizilere <b>örüntü</b> denir. Ardışık terimler arasındaki fark sabitse kural <b>(fark) × n ± sayı</b> biçimindedir.</p><table class='t'><tr><th>Sıra (n)</th><th>1</th><th>2</th><th>3</th><th>4</th><th>n</th></tr><tr><td>Terim</td><td>5</td><td>8</td><td>11</td><td>14</td><td>3n + 2</td></tr></table><p>Fark 3 → 3n; birinci terim 3 · 1 + 2 = 5 → kural <b>3n + 2</b>. 20. terim: 3 · 20 + 2 = 62.</p>"
     },
     {
      "b": "Şekil örüntüleri",
      "h": "<p>Kibrit çöpleriyle yan yana kareler: 1 kare → 4 çöp, 2 kare → 7 çöp, 3 kare → 10 çöp. Her yeni kare 3 çöp ekler → <b>3n + 1</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kuralı bulduktan sonra <b>ilk terimle</b> kontrol et: n = 1 → 3 + 1 = 4 ✔.</li><li>Şekil örüntülerinde her adımda eklenen parça sayısını say.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -291,12 +307,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Algoritma: girdi → kural adımları → çıktı.</li><li>Cebirsel ifade bir algoritma gibi düşünülebilir: \"2 ile çarp, 3 ekle\" → 2x + 3.</li><li><b>Tersine çalışma</b>: çıktıdan girdiyi bulmak için ters işlemleri ters sırayla uygula.</li></ul>"
+    },
+    {
      "b": "Algoritma",
      "h": "<p><b>Algoritma</b>, bir problemi çözmek için izlenen sıralı adımlardır. Akış şeması ile gösterilebilir.</p><ol><li>Başla</li><li>Bir sayı al (x)</li><li>x'i 3 ile çarp</li><li>Sonuca 5 ekle</li><li>Sonucu yaz</li><li>Bitir</li></ol><p>Bu algoritma <b>3x + 5</b> ifadesini hesaplar. x = 4 → 17.</p>"
     },
     {
      "b": "Tersine çalışma",
      "h": "<p>Algoritmanın çıktısı biliniyorsa adımlar <b>ters sırayla ve ters işlemle</b> uygulanır. Çıktı 26 ise: 26 − 5 = 21, 21 ÷ 3 = 7 → girilen sayı 7.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tersine çalışırken \"+3\"ün tersi \"−3\", \"×2\"nin tersi \"<b>÷2</b>\"dir.</li><li>Adım sırası değişirse ifade de değişir.</li></ul></div>"
     }
    ],
    "ornekler": [

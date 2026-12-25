@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Demokrasi</b>: egemenliğin halka ait olduğu yönetim; eşitlik, özgürlük, seçme-seçilme hakkı.</li><li><b>Cumhuriyet</b>: halkın yöneticilerini belirli süreler için seçtiği yönetim şekli.</li><li>Türkiye Cumhuriyeti <b>29 Ekim 1923</b>'te ilan edildi.</li><li>Etkin vatandaş kurallara uyar, oy kullanır, çevresine duyarlıdır; oy kullanma yaşı <b>18</b>.</li></ul>"
+    },
+    {
      "b": "Demokrasi ve cumhuriyet",
      "h": "<p><b>Demokrasi</b>: Halkın kendi kendini yönettiği, egemenliğin halka ait olduğu yönetim biçimidir. Temel ilkeleri: eşitlik, özgürlük, seçme ve seçilme hakkı, çoğulculuk, hukukun üstünlüğü.</p><p><b>Cumhuriyet</b>: Halkın kendini yönetecek kişileri belirli süreler için <b>seçtiği</b> yönetim şeklidir. Türkiye Cumhuriyeti <b>29 Ekim 1923</b>'te ilan edildi. Cumhuriyet, demokrasinin en iyi uygulanabildiği yönetim şeklidir.</p><p>Okulda <b>sınıf başkanlığı seçimleri</b> ve <b>okul meclisi</b> demokrasi örnekleridir.</p>"
     },
     {
      "b": "Etkin vatandaş",
      "h": "<p><b>Etkin vatandaş</b>; haklarını bilen ve kullanan, sorumluluklarını yerine getiren, toplumsal sorunlara duyarlı olan ve çözüm için harekete geçen kişidir.</p><ul><li>Seçimlerde oy kullanır (18 yaş).</li><li>Vergisini öder, kanunlara uyar.</li><li>Çevreye, kamu mallarına sahip çıkar.</li><li>Gönüllü çalışmalara katılır, sorunları ilgili kurumlara bildirir.</li></ul><p>Etkin vatandaşlar toplumun düzenli, huzurlu ve gelişmiş olmasını sağlar.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Demokraside egemenlik bir kişiye değil, <b>halka</b> aittir.</li><li>Okul meclisi seçimleri demokrasi kültürünün bir örneğidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
      ],
      "c": "18 yaş.",
      "num": true
+    },
+    {
+     "s": "Demokrasinin temel ilkelerinden biri hangisidir?",
+     "o": [
+      "Eşitlik",
+      "Ayrımcılık",
+      "Tek kişi yönetimi",
+      "Baskı"
+     ],
+     "d": 0,
+     "c": "Eşitlik."
+    },
+    {
+     "s": "Cumhuriyet 29 Ekim 1923'te ilan edilmiştir.",
+     "dy": true,
+     "c": "29 Ekim 1923."
+    },
+    {
+     "s": "Hangisi etkin vatandaş davranışıdır?",
+     "o": [
+      "Seçimlerde oy kullanmak",
+      "Kamu malına zarar vermek",
+      "Vergi kaçırmak",
+      "Kurallara uymamak"
+     ],
+     "d": 0,
+     "c": "Oy kullanmak."
+    },
+    {
+     "s": "Sınıf başkanı seçimi hangisine örnektir?",
+     "o": [
+      "Demokratik seçim",
+      "Atama",
+      "Miras",
+      "Kura"
+     ],
+     "d": 0,
+     "c": "Oy ile seçim."
     }
    ]
   },
@@ -109,12 +155,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Temel haklar doğuştan gelir, <b>devredilemez ve vazgeçilemez</b>: yaşama, eğitim, sağlık, düşünce özgürlüğü, oyun hakkı.</li><li>Her hakkın yanında bir <b>sorumluluk</b> vardır.</li><li>Çocuk hakları 1989 <b>BM Çocuk Hakları Sözleşmesi</b> ile korunur.</li><li>Başvurulacak kurumlar: muhtarlık (ikametgâh), nüfus müdürlüğü (kimlik), Kamu Denetçiliği (şikâyet).</li></ul>"
+    },
+    {
      "b": "Temel haklar",
      "h": "<p><b>Temel haklar</b>, insanın doğuştan sahip olduğu, devredilemez ve vazgeçilemez haklardır: yaşama hakkı, eğitim hakkı, sağlık hakkı, düşünce ve ifade özgürlüğü, kişi dokunulmazlığı, mülkiyet hakkı, dinlenme ve oyun hakkı.</p><p><b>Çocuk Haklarına Dair Sözleşme</b> (1989), çocukların haklarını korur. Her hakkın bir <b>sorumluluğu</b> vardır: Eğitim hakkımız varsa derslere katılmak, ifade özgürlüğümüz varsa başkalarının haklarına saygı göstermek sorumluluğumuzdur. Haklarımız <b>başkalarının hakkının başladığı yerde</b> sona erer.</p>"
     },
     {
      "b": "Başvurulacak kurumlar",
      "h": "<table class='t'><tr><th>İhtiyaç / sorun</th><th>Kurum</th></tr><tr><td>Mahalle sorunları, ikametgâh belgesi</td><td>Muhtarlık</td></tr><tr><td>Su, park, çöp, yol, otobüs</td><td>Belediye</td></tr><tr><td>Hastalık</td><td>Hastane, aile sağlığı merkezi</td></tr><tr><td>Güvenlik, kayıp eşya</td><td>Emniyet (polis), jandarma</td></tr><tr><td>Acil durum</td><td>112 Acil Çağrı Merkezi</td></tr><tr><td>Kimlik, pasaport</td><td>Nüfus Müdürlüğü</td></tr><tr><td>Kamu hizmetiyle ilgili şikâyet</td><td>CİMER, Kamu Denetçiliği Kurumu (Ombudsman)</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kimlik kartı <b>nüfus müdürlüğünden</b>, ikametgâh muhtarlıktan ya da e-Devlet'ten alınır.</li><li>Hakkımızı kullanırken başkalarının haklarına saygı göstermeliyiz.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -188,6 +242,44 @@
       "cocuk haklari sozlesmesi"
      ],
      "c": "Çocuk Haklarına Dair Sözleşme."
+    },
+    {
+     "s": "Kimlik kartı almak için hangi kuruma başvurulur?",
+     "o": [
+      "Nüfus ve Vatandaşlık Müdürlüğü",
+      "Belediye",
+      "Hastane",
+      "Okul"
+     ],
+     "d": 0,
+     "c": "Nüfus müdürlüğü."
+    },
+    {
+     "s": "Oyun oynamak bir çocuk hakkıdır.",
+     "dy": true,
+     "c": "Dinlenme ve oyun hakkı."
+    },
+    {
+     "s": "Eğitim hakkının yanında öğrencinin sorumluluğu hangisidir?",
+     "o": [
+      "Derslerine düzenli çalışmak",
+      "Okula gitmemek",
+      "Okul eşyalarına zarar vermek",
+      "Ödev yapmamak"
+     ],
+     "d": 0,
+     "c": "Hak-sorumluluk."
+    },
+    {
+     "s": "Çocuk Hakları Sözleşmesi hangi kuruluş tarafından kabul edilmiştir?",
+     "o": [
+      "Birleşmiş Milletler",
+      "AFAD",
+      "Kızılay",
+      "TEMA"
+     ],
+     "d": 0,
+     "c": "BM, 1989."
     }
    ]
   }

@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kaynaklar: su, toprak, orman, maden, enerji, zaman, para; kaynaklar <b>sınırlı</b>, ihtiyaçlar sınırsızdır.</li><li><b>İhtiyaç</b> yaşamak için gerekli (beslenme, barınma); <b>istek</b> zorunlu olmayan (yeni oyuncak).</li><li>Bütçe: gelir ve giderlerin planı. Gelir > gider → artı bütçe; gelir < gider → <b>açık bütçe</b>.</li><li>Bütçede önce <b>ihtiyaçlar</b> karşılanır.</li></ul>"
+    },
+    {
      "b": "Kaynaklar ve verimlilik",
      "h": "<p><b>Kaynaklar</b>: su, toprak, orman, maden, enerji, zaman ve para. Kaynaklar <b>sınırlı</b>, ihtiyaçlar ise <b>sınırsızdır</b>.</p><p><b>Verimli kullanım</b>: Su ve elektrik tasarrufu, israfı önlemek, geri dönüşüm, toplu taşıma kullanmak. Verimli kullanım doğayı korur, aile bütçesine katkı sağlar ve gelecek nesillere kaynak bırakır.</p>"
     },
     {
      "b": "İhtiyaç, istek ve bütçe",
      "h": "<table class='t'><tr><th>İhtiyaç</th><th>İstek</th></tr><tr><td>Yaşamak için zorunlu olanlar</td><td>Olmasa da yaşanabilecek olanlar</td></tr><tr><td>Beslenme, barınma, giyinme, sağlık, eğitim</td><td>Yeni oyun konsolu, markalı ayakkabı, oyuncak</td></tr></table><p><b>Bütçe</b>: Belirli bir süre içindeki <b>gelir</b> ve <b>giderlerin</b> planlanmasıdır.</p><ul><li>Gelir = gider → denk bütçe</li><li>Gelir > gider → fazla veren bütçe (tasarruf yapılır)</li><li>Gelir < gider → açık veren bütçe (borçlanma)</li></ul><p>Bütçe yaparken önce <b>ihtiyaçlar</b> karşılanır, sonra istekler; bir kısım para <b>birikim</b>e ayrılır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bütçe yaparken önce istekler değil, <b>ihtiyaçlar</b> karşılanır.</li><li>Birikim = gelir − gider.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
      ],
      "c": "(300−250)×4.",
      "num": true
+    },
+    {
+     "s": "Aylık harçlığı 200 TL olan Elif ayda 150 TL harcıyor. 3 ayda kaç TL biriktirir?",
+     "o": [
+      "150",
+      "50",
+      "600",
+      "450"
+     ],
+     "d": 0,
+     "c": "(200 − 150) × 3 = 150."
+    },
+    {
+     "s": "Musluğu kapatarak diş fırçalamak kaynakların verimli kullanımıdır.",
+     "dy": true,
+     "c": "Su tasarrufu."
+    },
+    {
+     "s": "Hangisi bir istektir?",
+     "o": [
+      "Yeni çıkan oyun konsolu",
+      "Ekmek",
+      "Su",
+      "Barınma"
+     ],
+     "d": 0,
+     "c": "Zorunlu değildir."
+    },
+    {
+     "s": "Geliri giderinden fazla olan bütçeye ne denir?",
+     "o": [
+      "Artı (fazla) bütçe",
+      "Açık bütçe",
+      "Denk bütçe",
+      "Borç"
+     ],
+     "d": 0,
+     "c": "Gelir > gider."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ekonomik faaliyetler: tarım (Rize çay, Giresun fındık, Konya buğday), hayvancılık (Erzurum, Kars), ormancılık, madencilik, sanayi, ticaret, turizm (Antalya).</li><li><b>Sanayi</b>: hammaddeyi işleyerek ürün hâline getirmek.</li><li>Doğal etkenler (iklim, yer şekli) ve beşerî etkenler (nüfus, ulaşım, sermaye) faaliyetleri etkiler.</li></ul>"
+    },
+    {
      "b": "Ekonomik faaliyetler",
      "h": "<table class='t'><tr><th>Faaliyet</th><th>Açıklama</th><th>Örnek il</th></tr><tr><td>Tarım</td><td>Bitki yetiştirme</td><td>Konya (buğday), Rize (çay), Giresun (fındık)</td></tr><tr><td>Hayvancılık</td><td>Hayvan yetiştirme, süt-et üretimi</td><td>Erzurum, Kars (büyükbaş)</td></tr><tr><td>Ormancılık</td><td>Kereste, mobilya</td><td>Bolu, Kastamonu</td></tr><tr><td>Madencilik</td><td>Maden çıkarma</td><td>Zonguldak (taş kömürü), Balıkesir (bor)</td></tr><tr><td>Sanayi</td><td>Hammaddeyi işleyip ürün üretme</td><td>Bursa (otomotiv), Kocaeli</td></tr><tr><td>Ticaret</td><td>Alım-satım</td><td>İstanbul, Gaziantep</td></tr><tr><td>Turizm</td><td>Gezi ve konaklama hizmetleri</td><td>Antalya, Muğla, Nevşehir</td></tr><tr><td>Balıkçılık</td><td>Deniz ve göl ürünleri</td><td>Trabzon, Sinop</td></tr></table>"
     },
     {
      "b": "Ekonomik faaliyetleri belirleyen etkenler",
      "h": "<p>Bir ildeki ekonomik faaliyetleri <b>doğal etkenler</b> (iklim, yer şekilleri, toprak, su kaynakları, madenler) ve <b>beşerî etkenler</b> (nüfus, ulaşım, sermaye, teknoloji, bilgi birikimi) belirler.</p><p>Örneğin Rize'de çay tarımının yapılması bol yağış ve ılıman iklimle; Antalya'da turizmin gelişmesi güneşli günler, deniz ve tarihî eserlerle ilgilidir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ekonomik faaliyetleri yalnızca doğal değil, <b>beşerî</b> etkenler de belirler.</li><li>Ticaret malların <b>alım ve satımı</b>dır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "ticaret"
      ],
      "c": "Ticaret."
+    },
+    {
+     "s": "Fındık tarımıyla tanınan il hangisidir?",
+     "o": [
+      "Giresun",
+      "Konya",
+      "Antalya",
+      "Erzurum"
+     ],
+     "d": 0,
+     "c": "Giresun."
+    },
+    {
+     "s": "Erzurum ve Kars'ta büyükbaş hayvancılık yaygındır.",
+     "dy": true,
+     "c": "Geniş çayırlar vardır."
+    },
+    {
+     "s": "Hangisi ekonomik faaliyeti etkileyen doğal etkendir?",
+     "o": [
+      "İklim",
+      "Ulaşım",
+      "Nüfus",
+      "Sermaye"
+     ],
+     "d": 0,
+     "c": "İklim doğaldır."
+    },
+    {
+     "s": "Pamuğun kumaşa dönüştürülmesi hangi ekonomik faaliyettir?",
+     "o": [
+      "Sanayi",
+      "Tarım",
+      "Turizm",
+      "Madencilik"
+     ],
+     "d": 0,
+     "c": "Hammadde işlenir."
     }
    ]
   }

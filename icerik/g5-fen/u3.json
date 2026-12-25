@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Canlıların en küçük yapı birimi <b>hücre</b>dir; mikroskopla incelenir.</li><li>Ortak yapılar: hücre zarı, sitoplazma, çekirdek.</li><li>Yalnızca bitki hücresinde: <b>hücre duvarı</b> ve <b>kloroplast</b>.</li><li>Hücre zarı madde giriş-çıkışını denetler; çekirdek hücreyi yönetir.</li></ul>"
+    },
+    {
      "b": "Hücre",
      "h": "<p>Canlıların yapısını oluşturan en küçük yapı birimine <b>hücre</b> denir. Hücreler çok küçüktür; <b>mikroskop</b> ile görülür.</p><p>Hücrenin temel kısımları: <b>hücre zarı</b> (madde giriş-çıkışını denetler), <b>sitoplazma</b> (yaşamsal olayların gerçekleştiği sıvı kısım), <b>çekirdek</b> (hücreyi yönetir, kalıtsal bilgiyi taşır).</p>"
     },
     {
      "b": "Karşılaştırma",
      "h": "<table class='t'><tr><th>Yapı</th><th>Bitki hücresi</th><th>Hayvan hücresi</th></tr><tr><td>Hücre zarı</td><td>Var</td><td>Var</td></tr><tr><td>Sitoplazma</td><td>Var</td><td>Var</td></tr><tr><td>Çekirdek</td><td>Var</td><td>Var</td></tr><tr><td>Hücre duvarı</td><td>Var (dışta, koruyucu ve şekil veren)</td><td>Yok</td></tr><tr><td>Kloroplast</td><td>Var (fotosentez)</td><td>Yok</td></tr><tr><td>Koful</td><td>Büyük ve az sayıda</td><td>Küçük ve çok sayıda</td></tr><tr><td>Şekil</td><td>Köşeli, belirli</td><td>Yuvarlak, değişken</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hayvan hücresinde hücre duvarı <b>yoktur</b>.</li><li>Kloroplast fotosentez yapar ve bitkiye yeşil renk verir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -92,6 +100,44 @@
       "sitoplazma"
      ],
      "c": "Sitoplazma."
+    },
+    {
+     "s": "Hücrenin yönetim merkezi hangisidir?",
+     "o": [
+      "Çekirdek",
+      "Hücre zarı",
+      "Sitoplazma",
+      "Hücre duvarı"
+     ],
+     "d": 0,
+     "c": "Çekirdek."
+    },
+    {
+     "s": "Bitki hücresinde kloroplast bulunur.",
+     "dy": true,
+     "c": "Fotosentez yapar."
+    },
+    {
+     "s": "Bitki hücresine şekil ve dayanıklılık veren yapı hangisidir?",
+     "o": [
+      "Hücre duvarı",
+      "Çekirdek",
+      "Sitoplazma",
+      "Koful"
+     ],
+     "d": 0,
+     "c": "Hücre duvarı."
+    },
+    {
+     "s": "Hangisi hem bitki hem hayvan hücresinde bulunur?",
+     "o": [
+      "Hücre zarı",
+      "Kloroplast",
+      "Hücre duvarı",
+      "Hiçbiri"
+     ],
+     "d": 0,
+     "c": "Hücre zarı ortaktır."
     }
    ]
   },
@@ -103,8 +149,16 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sıralama: <b>hücre → doku → organ → sistem → organizma</b>.</li><li>Doku: aynı yapı ve görevdeki hücreler topluluğu.</li><li>Organ: dokuların bir araya gelmesi (kalp, mide, akciğer).</li><li>Sistem: ortak görevi yapan organlar (sindirim, dolaşım).</li></ul>"
+    },
+    {
      "b": "Organizasyon basamakları",
      "h": "<p style='text-align:center'><b>Hücre → Doku → Organ → Sistem → Organizma</b></p><table class='t'><tr><th>Basamak</th><th>Tanım</th><th>Örnek</th></tr><tr><td>Hücre</td><td>En küçük yapı birimi</td><td>Kas hücresi</td></tr><tr><td>Doku</td><td>Aynı yapı ve görevdeki hücreler topluluğu</td><td>Kas dokusu</td></tr><tr><td>Organ</td><td>Dokuların bir araya gelmesiyle oluşan yapı</td><td>Kalp, mide</td></tr><tr><td>Sistem</td><td>Ortak görev yapan organlar</td><td>Dolaşım sistemi</td></tr><tr><td>Organizma</td><td>Sistemlerin oluşturduğu canlı</td><td>İnsan</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Organ, sistemden <b>küçük</b> bir basamaktır.</li><li>Kan bir <b>doku</b>dur, organ değildir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -178,6 +232,44 @@
       "sistem"
      ],
      "c": "Sistem."
+    },
+    {
+     "s": "Midenin bulunduğu sistem hangisidir?",
+     "o": [
+      "Sindirim sistemi",
+      "Dolaşım sistemi",
+      "Solunum sistemi",
+      "Destek ve hareket sistemi"
+     ],
+     "d": 0,
+     "c": "Mide sindirim sistemindedir."
+    },
+    {
+     "s": "Kalp bir organdır.",
+     "dy": true,
+     "c": "Kalp dolaşım sisteminin organıdır."
+    },
+    {
+     "s": "Organizasyon basamaklarında dokudan sonra hangisi gelir?",
+     "o": [
+      "Organ",
+      "Hücre",
+      "Sistem",
+      "Organizma"
+     ],
+     "d": 0,
+     "c": "Hücre → doku → organ."
+    },
+    {
+     "s": "Hangisi bir doku örneğidir?",
+     "o": [
+      "Kas dokusu",
+      "Kalp",
+      "Sindirim sistemi",
+      "İnsan"
+     ],
+     "d": 0,
+     "c": "Kas dokusu."
     }
    ]
   },
@@ -190,6 +282,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Destek ve hareket sistemi: <b>iskelet</b>, <b>kaslar</b>, <b>eklemler</b>.</li><li>Kemik çeşitleri: uzun (uyluk), kısa (bilek), yassı (kafatası, kaburga, kürek).</li><li>Eklemler: oynar (diz, dirsek), yarı oynar (omurlar), oynamaz (kafatası).</li><li>Kaslar: çizgili (isteğe bağlı), düz (isteğe bağlı değil), kalp kası (isteğe bağlı değil).</li></ul>"
+    },
+    {
      "b": "İskelet",
      "h": "<p>Destek ve hareket sistemi <b>iskelet</b> ve <b>kaslardan</b> oluşur. İskelet; kemik, kıkırdak ve eklemlerden oluşur.</p><table class='t'><tr><th>Kemik türü</th><th>Örnek</th></tr><tr><td>Uzun kemik</td><td>Uyluk, kol kemiği</td></tr><tr><td>Kısa kemik</td><td>El ve ayak bilek kemikleri</td></tr><tr><td>Yassı kemik</td><td>Kafatası, kaburga, kürek kemiği</td></tr></table><p>İskeletin görevleri: vücuda destek ve şekil vermek, iç organları korumak (kafatası beyni, kaburgalar kalbi ve akciğerleri korur), hareketi sağlamak, kan hücresi üretmek (kemik iliği).</p>"
     },
@@ -200,6 +296,10 @@
     {
      "b": "Sağlık",
      "h": "<ul><li>Kalsiyum (süt, yoğurt, peynir) ve D vitamini (güneş ışığı) almak</li><li>Düzenli egzersiz yapmak</li><li>Dik oturmak, ağır çantayı tek omuzda taşımamak</li><li>Spor yaparken koruyucu ekipman kullanmak</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Omurlar arasındaki eklem <b>yarı oynar</b>dır.</li><li>Kalp kası isteğimiz dışında çalışır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -273,6 +373,44 @@
       "kalp ve akciğerler"
      ],
      "c": "Kalp ve akciğerler."
+    },
+    {
+     "s": "Kafatası kemikleri arasındaki eklem türü hangisidir?",
+     "o": [
+      "Oynamaz eklem",
+      "Oynar eklem",
+      "Yarı oynar eklem",
+      "Eklem yoktur"
+     ],
+     "d": 0,
+     "c": "Kafatası kemikleri hareket etmez."
+    },
+    {
+     "s": "Çizgili kaslar isteğimize bağlı çalışır.",
+     "dy": true,
+     "c": "Kol ve bacak kasları."
+    },
+    {
+     "s": "Hangisi uzun kemiktir?",
+     "o": [
+      "Uyluk kemiği",
+      "Kafatası",
+      "Bilek kemiği",
+      "Kaburga"
+     ],
+     "d": 0,
+     "c": "Uyluk en uzun kemiktir."
+    },
+    {
+     "s": "Kemik sağlığı için hangisi önemlidir?",
+     "o": [
+      "Süt ürünleri ve güneş ışığı",
+      "Asitli içecekler",
+      "Hareketsizlik",
+      "Ağır çanta taşımak"
+     ],
+     "d": 0,
+     "c": "Kalsiyum ve D vitamini."
     }
    ]
   }

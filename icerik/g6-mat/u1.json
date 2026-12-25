@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bir sayıyı kalansız bölen sayılar o sayının <b>çarpanları</b>dır: 12 → 1, 2, 3, 4, 6, 12.</li><li>Bir sayının <b>katları</b> o sayının doğal sayılarla çarpımıdır: 4 → 0, 4, 8, 12…</li><li>Çarpanlar sonludur, katlar sonsuzdur.</li></ul>"
+    },
+    {
      "b": "Çarpan (bölen)",
      "h": "<p>Bir doğal sayıyı <b>kalansız bölen</b> doğal sayılara o sayının <b>çarpanları</b> (bölenleri) denir.</p><p>12 = 1 × 12 = 2 × 6 = 3 × 4 → 12'nin çarpanları: <b>1, 2, 3, 4, 6, 12</b></p><p>Çarpanları bulurken sayıyı iki doğal sayının çarpımı olarak yazarız; çarpanlar <b>çiftler</b> hâlinde bulunur. 1 her sayının çarpanıdır; her sayı kendisinin de çarpanıdır.</p>"
     },
     {
      "b": "Kat",
      "h": "<p>Bir doğal sayının doğal sayılarla çarpımına o sayının <b>katları</b> denir.</p><p>4'ün katları: 0, 4, 8, 12, 16, 20, …</p><p>Bir sayının katları <b>sonsuz</b> tanedir, çarpanları ise sınırlı sayıdadır. \"12, 4'ün katıdır\" ile \"4, 12'nin çarpanıdır\" aynı anlama gelir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>1 her sayının çarpanıdır; sayı <b>kendisinin de</b> çarpanıdır.</li><li>0 her sayının katıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -157,12 +165,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>2: son basamak çift. 5: son basamak 0 ya da 5. 10: son basamak 0.</li><li>3: rakamlar toplamı 3'ün katı. 9: rakamlar toplamı 9'un katı.</li><li>4: son iki basamak 4'ün katı. 6: hem 2'ye hem 3'e bölünür.</li></ul>"
+    },
+    {
      "b": "Kurallar",
      "h": "<table class='t'><tr><th>Bölen</th><th>Kural</th><th>Örnek</th></tr><tr><td>2</td><td>Birler basamağı çift (0, 2, 4, 6, 8)</td><td>358</td></tr><tr><td>3</td><td>Rakamları toplamı 3'ün katı</td><td>471 → 4+7+1 = 12</td></tr><tr><td>4</td><td>Son iki basamağın oluşturduğu sayı 4'ün katı (veya 00)</td><td>1316 → 16</td></tr><tr><td>5</td><td>Birler basamağı 0 veya 5</td><td>845</td></tr><tr><td>6</td><td>Hem 2 hem 3 ile bölünür</td><td>252</td></tr><tr><td>9</td><td>Rakamları toplamı 9'un katı</td><td>738 → 18</td></tr><tr><td>10</td><td>Birler basamağı 0</td><td>590</td></tr></table>"
     },
     {
      "b": "Kalanı bulma",
      "h": "<ul><li>3 ve 9 ile bölümden kalan: rakamlar toplamının 3'e (9'a) bölümünden kalana eşittir. 725 → 7+2+5 = 14 → 14'ün 9'a bölümünden kalan 5.</li><li>5 ile bölümden kalan: birler basamağının 5'e bölümünden kalan. 238 → 8 → kalan 3.</li><li>10 ile bölümden kalan: birler basamağıdır.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>9'a bölünen her sayı 3'e de bölünür; tersi <b>her zaman</b> doğru değildir (12).</li><li>Kalanı bulmak için rakamlar toplamının 3'e ya da 9'a bölümünden kalana bak.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -294,12 +310,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Asal sayı</b>: yalnızca 1'e ve kendisine bölünen, 1'den büyük sayı: 2, 3, 5, 7, 11, 13…</li><li>Asal çarpanlara ayırma: sayıyı asal sayılara bölerek ilerle (çarpan ağacı ya da bölen listesi).</li><li>60 = 2 × 2 × 3 × 5 = 2² × 3 × 5.</li></ul>"
+    },
+    {
      "b": "Asal sayı",
      "h": "<p>1 ve kendisinden başka çarpanı olmayan, 1'den büyük doğal sayılara <b>asal sayı</b> denir.</p><p>100'den küçük asal sayılar: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97</p><ul><li><b>1 asal değildir</b> (tek çarpanı vardır).</li><li><b>2</b> tek çift asal sayıdır.</li><li>Asal olmayan, 1'den büyük sayılara <b>bileşik sayı</b> denir.</li></ul><p>Bir sayının asal olup olmadığını anlamak için o sayıyı karekökünden küçük asal sayılara böleriz: 91 → 7 ile bölünür (91 = 7 × 13) → asal değil.</p>"
     },
     {
      "b": "Asal çarpanlara ayırma",
      "h": "<p>Bir sayı, asal çarpanlarının çarpımı biçiminde <b>tek bir şekilde</b> yazılır. <b>Bölen listesi</b> ya da <b>çarpan ağacı</b> kullanılır:</p><table class='t'><tr><th>60</th><th>Bölen</th></tr><tr><td>60</td><td>2</td></tr><tr><td>30</td><td>2</td></tr><tr><td>15</td><td>3</td></tr><tr><td>5</td><td>5</td></tr><tr><td>1</td><td></td></tr></table><p>60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. Asal çarpanları: <b>2, 3, 5</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>1 asal sayı <b>değildir</b>; 2 tek çift asal sayıdır.</li><li>Asal çarpanlar <b>farklı</b> asal sayılardır: 60'ın asal çarpanları 2, 3, 5.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -431,12 +455,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>EBOB</b>: sayıların ortak bölenlerinin en büyüğü (paylaştırma, eşit parçalara ayırma).</li><li><b>EKOK</b>: sayıların ortak katlarının en küçüğü (tekrar aynı anda olma, buluşma).</li><li>12 ve 18: EBOB 6, EKOK 36.</li></ul>"
+    },
+    {
      "b": "Ortak bölen ve EBOB",
      "h": "<p>İki sayının ortak bölenlerinin en büyüğüne <b>en büyük ortak bölen (EBOB)</b> denir.</p><p>12'nin bölenleri: 1, 2, 3, 4, 6, 12 — 18'in bölenleri: 1, 2, 3, 6, 9, 18 → ortak bölenler 1, 2, 3, 6 → <b>EBOB = 6</b></p><p><b>Ne zaman?</b> Bir bütünü <b>en büyük eş parçalara</b> bölmek, karışık grupları <b>en az sayıda</b> eşit gruba ayırmak.</p>"
     },
     {
      "b": "Ortak kat ve EKOK",
      "h": "<p>İki sayının ortak katlarının (0 hariç) en küçüğüne <b>en küçük ortak kat (EKOK)</b> denir.</p><p>4'ün katları: 4, 8, <b>12</b>, 16, 20, 24 — 6'nın katları: 6, <b>12</b>, 18, 24 → <b>EKOK = 12</b></p><p><b>Ne zaman?</b> Olayların <b>yeniden aynı anda</b> gerçekleşmesi, küçük parçalardan <b>en küçük</b> bütünü oluşturmak.</p><table class='t'><tr><th>Sayılar</th><th>EBOB</th><th>EKOK</th></tr><tr><td>12, 18</td><td>6</td><td>36</td></tr><tr><td>8, 12</td><td>4</td><td>24</td></tr><tr><td>5, 7</td><td>1</td><td>35</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"En az kaç\" sorusu her zaman EKOK değildir; \"<b>en büyük parça</b>\" sorusu EBOB'dur.</li><li>EBOB sayılardan büyük olamaz, EKOK sayılardan küçük olamaz.</li></ul></div>"
     }
    ],
    "ornekler": [

@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Etkinlik kelimeleri: festival, audience (seyirci), musician, perform (sahne almak), raise money, stage.</li><li><b>was</b>: I/he/she/it; <b>were</b>: you/we/they.</li><li>Olumsuz: wasn't / weren't. Soru: Was he…? Were they…?</li><li>decide / want / plan + <b>to</b> + fiil: We decided to raise money.</li></ul>"
+    },
+    {
      "b": "Festivaller ve etkinlikler",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>festival</td><td>festival</td></tr><tr><td>audience</td><td>seyirci</td></tr><tr><td>musician</td><td>müzisyen</td></tr><tr><td>perform</td><td>sahne almak</td></tr><tr><td>raise money</td><td>para toplamak (bağış)</td></tr><tr><td>wedding</td><td>düğün</td></tr><tr><td>stage / platform</td><td>sahne</td></tr></table>"
     },
     {
      "b": "Was / were ve gerund-infinitive",
      "h": "<table class='t'><tr><th>Özne</th><th>Olumlu</th><th>Olumsuz</th></tr><tr><td>I / he / she / it</td><td>was</td><td>wasn't</td></tr><tr><td>you / we / they</td><td>were</td><td>weren't</td></tr></table><p><i>The festival <b>was</b> amazing, <b>wasn't it</b>? There <b>weren't</b> many people at the wedding, <b>were there</b>?</i></p><p><b>enjoy / like / love + -ing</b>: <i>I enjoy <b>listening</b> to rock music.</i> <b>plan / want / decide + to</b>: <i>We planned <b>to raise</b> money.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"They was\" yanlıştır; doğrusu <b>They were</b>.</li><li>decide'dan sonra <b>to + yalın fiil</b> gelir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "a musician"
      ],
      "c": "Musician."
+    },
+    {
+     "s": "I ___ at the concert yesterday.",
+     "o": [
+      "was",
+      "were",
+      "am",
+      "be"
+     ],
+     "d": 0,
+     "c": "I + was."
+    },
+    {
+     "s": "___ the musicians good? — Yes, they were.",
+     "o": [
+      "Were",
+      "Was",
+      "Are",
+      "Did"
+     ],
+     "d": 0,
+     "c": "they → were."
+    },
+    {
+     "s": "\"Perform\" sahne almak demektir.",
+     "dy": true,
+     "c": "perform = sahne almak."
+    },
+    {
+     "s": "They planned ___ a party.",
+     "o": [
+      "to organise",
+      "organising",
+      "organise",
+      "organised"
+     ],
+     "d": 0,
+     "c": "plan + to + fiil."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ulaşım: underground/tube (metro), tram, lorry (kamyon), ferry (vapur), motorcycle, van.</li><li><b>by</b> + araç: by bus, by tram; yürüyerek: <b>on foot</b>.</li><li>Zaman edatları: <b>at</b> saat (at 8), <b>on</b> gün (on Monday), <b>in</b> ay/yıl (in May).</li><li>Overpass üst geçit, underpass alt geçittir.</li></ul>"
+    },
+    {
      "b": "Ulaşım araçları",
      "h": "<table class='t'><tr><th>Araç</th><th>Türkçe</th></tr><tr><td>underground / tube (subway)</td><td>metro</td></tr><tr><td>tram</td><td>tramvay</td></tr><tr><td>lorry (truck)</td><td>kamyon</td></tr><tr><td>ship / ferry</td><td>gemi / vapur</td></tr><tr><td>motorcycle</td><td>motosiklet</td></tr><tr><td>van</td><td>minibüs/kamyonet</td></tr></table><p><b>by</b> + araç: <i>by bus, by car, by tram</i>; ama <b>on foot</b> (yürüyerek). <i>overpass</i> (üst geçit), <i>underpass</i> (alt geçit), <i>public transport</i> (toplu taşıma).</p>"
     },
     {
      "b": "Edatlar ve sorular",
      "h": "<table class='t'><tr><th>Edat</th><th>Anlam</th><th>Örnek</th></tr><tr><td>in front of / behind</td><td>önünde / arkasında</td><td>The bus stop is in front of the bank.</td></tr><tr><td>between</td><td>arasında</td><td>The café is between the bank and the school.</td></tr><tr><td>next to / near</td><td>yanında / yakınında</td><td>The truck stopped near the railway.</td></tr><tr><td>across / through</td><td>karşıya / içinden</td><td>She walked across the road.</td></tr><tr><td>on / in / at (zaman)</td><td>gün / ay-yıl / saat</td><td>on Monday, in May, at 7 p.m.</td></tr></table><p><b>Why</b> (neden) ve <b>When</b> (ne zaman): <i>Why was the train late? — Because of the rain. When did the concert start? — At 7 p.m.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"by foot\" yanlış; doğrusu <b>on foot</b>.</li><li>Günlerle <b>on</b>, aylarla <b>in</b>, saatlerle <b>at</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "a lorry"
      ],
      "c": "Lorry (AmE: truck)."
+    },
+    {
+     "s": "My birthday is ___ June.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "d": 0,
+     "c": "Ay → in."
+    },
+    {
+     "s": "We went to the island ___ ferry.",
+     "o": [
+      "by",
+      "on",
+      "in",
+      "at"
+     ],
+     "d": 0,
+     "c": "by + araç."
+    },
+    {
+     "s": "\"Lorry\" kamyon demektir.",
+     "dy": true,
+     "c": "lorry = kamyon (truck)."
+    },
+    {
+     "s": "The festival is ___ Saturday.",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "d": 0,
+     "c": "Gün → on."
     }
    ]
   }

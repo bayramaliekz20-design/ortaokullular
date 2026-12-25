@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Evrendeki <b>düzen ve uyum</b> (gece-gündüz, mevsimler) her şeyin bir ölçüyle yaratıldığını gösterir.</li><li>Allah'ın bir ve tek olduğuna inanmaya <b>tevhit</b>, Allah'a ortak koşmaya <b>şirk</b> denir.</li><li><b>İhlas suresi</b> (4 ayet) Allah'ın birliğini anlatır.</li></ul>"
+    },
+    {
      "b": "Evrendeki düzen",
      "h": "<p>Güneş her gün doğudan doğar, mevsimler sırayla gelir, gece ile gündüz birbirini izler. Evrendeki bu <b>düzen ve uyum</b>, her şeyin bir ölçüye göre yaratıldığını gösterir.</p><table class='t'><tr><th>Düzen örneği</th><th>Ne gösterir?</th></tr><tr><td>Dünya'nın Güneş çevresinde dönmesi</td><td>Mevsimlerin oluşması</td></tr><tr><td>Bitkilerin fotosentez yapması</td><td>Canlıların oksijen ve besin bulması</td></tr><tr><td>İnsan vücudundaki sistemler</td><td>Her organın bir görevi olması</td></tr></table><p>İslam'a göre bu düzeni kuran ve koruyan <b>Allah</b>'tır. Kur'an'da insanlar evrene bakıp düşünmeye davet edilir.</p>"
     },
     {
      "b": "Allah'ın birliği (tevhid)",
      "h": "<p>Allah'ın bir ve tek olduğuna inanmaya <b>tevhid</b> denir. Allah'ın eşi, benzeri, ortağı yoktur. Bu inanç <b>İhlas suresinde</b> şöyle anlatılır:</p><p class='not'>\"De ki: O Allah birdir. Allah her şeyden müstağnidir, her şey O'na muhtaçtır. O doğurmamış ve doğmamıştır. Hiçbir şey O'na denk değildir.\" (İhlas suresi, 1-4)</p><p>Allah'a ortak koşmaya <b>şirk</b> denir; İslam'da en büyük günahtır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İslam'a göre evrendeki düzen tesadüf <b>değildir</b>.</li><li>Tevhit birlik, şirk ortak koşmaktır; karıştırılmamalı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "ihlâs"
      ],
      "c": "İhlas suresi."
+    },
+    {
+     "s": "İhlas suresinin ana konusu nedir?",
+     "o": [
+      "Allah'ın birliği",
+      "Namaz",
+      "Oruç",
+      "Peygamber kıssaları"
+     ],
+     "d": 0,
+     "c": "Tevhit."
+    },
+    {
+     "s": "Mevsimlerin sırayla gelmesi evrendeki düzene örnektir.",
+     "dy": true,
+     "c": "Düzenli bir döngüdür."
+    },
+    {
+     "s": "Hangisi evrendeki düzene örnektir?",
+     "o": [
+      "Güneş'in her gün doğudan doğması",
+      "Bir oyuncağın kırılması",
+      "Bir yazının silinmesi",
+      "Bir kalemin kaybolması"
+     ],
+     "d": 0,
+     "c": "Düzenli olay."
+    },
+    {
+     "s": "Allah'a ortak koşmak anlamına gelen kavram hangisidir?",
+     "o": [
+      "Şirk",
+      "Tevhit",
+      "Şükür",
+      "Tebliğ"
+     ],
+     "d": 0,
+     "c": "Şirk."
     }
    ]
   },
@@ -109,12 +155,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Allah'ın güzel isimlerine <b>Esmaü'l-Hüsna</b> denir.</li><li>Rahman (dünyada herkese merhamet eden), Rahîm (ahirette müminlere merhamet eden), Halık (yaratan), Rezzak (rızık veren), Alîm (her şeyi bilen), Basîr (her şeyi gören), Semî (her şeyi işiten).</li><li>Şükür; sözle (Elhamdülillah) ve davranışla (nimeti doğru kullanmak) yapılır.</li></ul>"
+    },
+    {
      "b": "Esmaü'l-Hüsna",
      "h": "<p>Allah'ın güzel isimlerine <b>Esmaü'l-Hüsna</b> denir.</p><table class='t'><tr><th>İsim</th><th>Anlamı</th></tr><tr><td>Rahman</td><td>Dünyada bütün varlıklara merhamet eden</td></tr><tr><td>Rahîm</td><td>Ahirette müminlere merhamet eden</td></tr><tr><td>Halık</td><td>Yaratan</td></tr><tr><td>Rezzak</td><td>Rızık veren</td></tr><tr><td>Alîm</td><td>Her şeyi bilen</td></tr><tr><td>Basîr</td><td>Her şeyi gören</td></tr><tr><td>Semî</td><td>Her şeyi işiten</td></tr><tr><td>Vedûd</td><td>Çok seven, sevilmeye layık olan</td></tr></table>"
     },
     {
      "b": "Allah'ın sevgisi ve merhameti",
      "h": "<p>Allah'ın bize verdiği nimetler (sağlık, aile, yiyecekler, doğa) O'nun sevgi ve merhametinin işaretleridir. Müslümanlar her işe <b>besmele</b> ile başlar: <i>\"Bismillâhirrahmânirrahîm\"</i> (Rahman ve Rahîm olan Allah'ın adıyla).</p><p>Nimetlere karşı teşekkür etmeye <b>şükür</b> denir. Şükür; sözle (Elhamdülillah), davranışla (nimeti israf etmemek) ve ibadetle yapılır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Şükür yalnızca sözle değil, <b>davranışla</b> da yapılır.</li><li>Basîr <b>gören</b>, Semî <b>işiten</b> demektir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -186,6 +240,44 @@
       "sukur"
      ],
      "c": "Şükür."
+    },
+    {
+     "s": "\"Halık\" isminin anlamı nedir?",
+     "o": [
+      "Yaratan",
+      "Rızık veren",
+      "Her şeyi bilen",
+      "Her şeyi gören"
+     ],
+     "d": 0,
+     "c": "Halık: yaratan."
+    },
+    {
+     "s": "\"Her şeyi gören\" anlamındaki isim hangisidir?",
+     "o": [
+      "Basîr",
+      "Semî",
+      "Alîm",
+      "Rezzak"
+     ],
+     "d": 0,
+     "c": "Basîr."
+    },
+    {
+     "s": "Nimetleri israf etmemek davranışla şükürdür.",
+     "dy": true,
+     "c": "Nimeti doğru kullanmak şükürdür."
+    },
+    {
+     "s": "\"Semî\" isminin anlamı nedir?",
+     "o": [
+      "Her şeyi işiten",
+      "Her şeyi gören",
+      "Yaratan",
+      "Merhamet eden"
+     ],
+     "d": 0,
+     "c": "Semî: işiten."
     }
    ]
   }

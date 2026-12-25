@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İnsan aile, sınıf, okul, arkadaş grubu, takım gibi pek çok gruba dâhil olur.</li><li>Her grupta bir <b>rolümüz</b> vardır; her rol hak ve sorumluluk getirir.</li><li><b>Kültür</b>: bir toplumun dil, gelenek, inanç ve sanat değerlerinin bütünü.</li><li>Farklı kültürlere <b>saygı</b> duymak birlikte yaşamanın temelidir.</li></ul>"
+    },
+    {
      "b": "Gruplar ve roller",
      "h": "<p>İnsan yaşamı boyunca pek çok <b>gruba</b> dâhil olur: aile, sınıf, okul, arkadaş grubu, spor takımı, mahalle. Her grupta bir <b>rolümüz</b> vardır ve her rol beraberinde <b>hak ve sorumluluklar</b> getirir.</p><table class='t'><tr><th>Grup</th><th>Rol</th><th>Sorumluluk örneği</th></tr><tr><td>Aile</td><td>Çocuk, kardeş</td><td>Ev işlerine yardım etmek</td></tr><tr><td>Sınıf</td><td>Öğrenci, sınıf başkanı</td><td>Kurallara uymak, sınıfı temsil etmek</td></tr><tr><td>Takım</td><td>Oyuncu, kaptan</td><td>Antrenmanlara katılmak</td></tr><tr><td>Mahalle</td><td>Komşu</td><td>Çevreyi temiz tutmak</td></tr></table><p>Bir kişi aynı anda birden fazla rol üstlenebilir. Rollerimizi yerine getirmemek grubun düzenini etkiler.</p>"
     },
     {
      "b": "Kültürel özelliklere saygı",
      "h": "<p><b>Kültür</b>; bir toplumun dili, inançları, gelenekleri, yemekleri, giyimi, müziği ve sanatı gibi maddi ve manevi değerlerinin bütünüdür. Ülkemizin farklı yörelerinde farklı yemekler, oyunlar, ağızlar ve düğün gelenekleri vardır.</p><p>Farklılıklara <b>saygı</b> göstermek; hoşgörüyü, dostluğu ve <b>birlikte yaşamayı</b> güçlendirir. Ortak değerlerimiz (bayramlar, millî günler, Türkçe, misafirperverlik) ise toplumu birbirine bağlar.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir kişi aynı anda <b>birden fazla</b> grupta yer alabilir.</li><li>Kültürün maddi ögeleri elle tutulur (giysi, yapı, el sanatı); manevi ögeleri tutulmaz (dil, inanç, gelenek).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "kultur"
      ],
      "c": "Kültür."
+    },
+    {
+     "s": "Bir öğrencinin ailesindeki rolü hangisi olabilir?",
+     "o": [
+      "Kardeş",
+      "Sınıf başkanı",
+      "Takım kaptanı",
+      "Okul meclisi üyesi"
+     ],
+     "d": 0,
+     "c": "Ailedeki rol: kardeş, evlat."
+    },
+    {
+     "s": "Her rolün hakları ve sorumlulukları vardır.",
+     "dy": true,
+     "c": "Rol hak ve sorumluluk getirir."
+    },
+    {
+     "s": "Hangisi kültürün manevi ögesidir?",
+     "o": [
+      "Bayram gelenekleri",
+      "Halı",
+      "Cami",
+      "Yöresel kıyafet"
+     ],
+     "d": 0,
+     "c": "Gelenek elle tutulmaz."
+    },
+    {
+     "s": "Farklı kültürden bir arkadaşımıza karşı nasıl davranmalıyız?",
+     "o": [
+      "Saygılı ve hoşgörülü",
+      "Alaycı",
+      "Dışlayıcı",
+      "İlgisiz"
+     ],
+     "d": 0,
+     "c": "Saygı ve hoşgörü."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>İmece</b>: köyde bir işin herkesçe birlikte yapılması.</li><li><b>Ahilik</b>: esnafın dürüstlük ve yardımlaşma ilkeleriyle örgütlenmesi.</li><li><b>Vakıf</b>: bir malın gelirinin hayır işine ayrılması (çeşme, aşevi, okul).</li><li>Günümüzde: Kızılay, AFAD, TEMA, LÖSEV gibi kuruluşlar.</li></ul>"
+    },
+    {
      "b": "Yardımlaşma geleneğimiz",
      "h": "<p>Türk toplumunda yardımlaşma ve dayanışma köklü bir gelenektir:</p><ul><li><b>İmece</b>: Köyde bir işin (ev yapımı, hasat) herkesçe birlikte yapılması.</li><li><b>Ahilik</b>: Esnafın dürüstlük ve yardımlaşma ilkeleriyle örgütlenmesi.</li><li><b>Vakıflar</b>: Hayır amacıyla kurulan; çeşme, aşevi, kervansaray, okul işleten kurumlar.</li><li><b>Askıda ekmek</b>, kermes, kurban ve ramazan yardımları.</li></ul>"
     },
     {
      "b": "Günümüzde dayanışma kurumları",
      "h": "<table class='t'><tr><th>Kurum</th><th>Görevi</th></tr><tr><td>Türk Kızılay</td><td>Afet ve savaşlarda insani yardım, kan bağışı</td></tr><tr><td>AFAD</td><td>Afet ve acil durum yönetimi</td></tr><tr><td>Türkiye Diyanet Vakfı, Darüşşafaka vb.</td><td>Eğitim ve sosyal yardım</td></tr><tr><td>TEMA Vakfı</td><td>Erozyonla mücadele, ağaçlandırma</td></tr><tr><td>LÖSEV, TOG vb.</td><td>Hasta çocuklara ve gençlere destek</td></tr></table><p>Öğrenciler de kitap bağışı, okul kermesi, hayvanlara mama bırakma ve gönüllülük çalışmalarıyla katkı sağlayabilir. Yardımlaşma toplumsal <b>birlik ve beraberliği</b> güçlendirir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yardımlaşma yalnızca kurumların değil, <b>herkesin</b> görevidir; öğrenciler de katkı sağlar.</li><li><b>AFAD</b> afet ve acil durumlardan, <b>TEMA</b> erozyonla mücadeleden sorumludur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "ahilik teşkilatı"
      ],
      "c": "Ahilik."
+    },
+    {
+     "s": "Doğal afetlerde kan bağışı ve yardım dağıtımı yapan kuruluş hangisidir?",
+     "o": [
+      "Kızılay",
+      "TEMA",
+      "Ahilik",
+      "Belediye kütüphanesi"
+     ],
+     "d": 0,
+     "c": "Kızılay."
+    },
+    {
+     "s": "Ahilik, esnaf ve sanatkârların teşkilatıdır.",
+     "dy": true,
+     "c": "Ahilik."
+    },
+    {
+     "s": "Okulda ihtiyaç sahibi öğrenciler için kitap toplamak hangisine örnektir?",
+     "o": [
+      "Yardımlaşma",
+      "İsraf",
+      "Rekabet",
+      "Önyargı"
+     ],
+     "d": 0,
+     "c": "Yardımlaşma."
+    },
+    {
+     "s": "Osmanlı'da çeşme, aşevi ve okul yaptırılmasını sağlayan kurum hangisidir?",
+     "o": [
+      "Vakıf",
+      "Kurultay",
+      "Divan",
+      "Meclis"
+     ],
+     "d": 0,
+     "c": "Vakıf."
     }
    ]
   }

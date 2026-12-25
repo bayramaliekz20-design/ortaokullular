@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Ortak miras</b>: geçmişten gelen ve toplumun ortak değeri olan eserler.</li><li>Somut miras: cami, köprü, kale, höyük; somut olmayan: türkü, halk oyunu, masal, el sanatları.</li><li>Anadolu'nun ilk yerleşimleri: <b>Karain Mağarası</b> (Antalya), <b>Çatalhöyük</b> (Konya), <b>Göbeklitepe</b> (Şanlıurfa).</li><li>Tarımın başlamasıyla yerleşik hayata geçildi.</li></ul>"
+    },
+    {
      "b": "Ortak miras",
      "h": "<p>Geçmişten günümüze ulaşan ve toplumun ortak değeri olan eserlere <b>ortak miras</b> denir.</p><table class='t'><tr><th>Somut (elle tutulur)</th><th>Somut olmayan</th></tr><tr><td>Cami, köprü, han, kervansaray, kale, höyük, müze eserleri</td><td>Halk oyunları, türküler, masallar, el sanatı ustalığı, gelenekler (ebru, Nevruz, Türk kahvesi kültürü)</td></tr></table><p>Bazı eserler insanlığın ortak mirası olarak <b>UNESCO Dünya Mirası Listesi</b>'ndedir: Göbeklitepe, Çatalhöyük, İstanbul'un tarihî alanları, Göreme ve Kapadokya, Hattuşa, Efes, Safranbolu...</p><p>Ortak mirası korumak hepimizin görevidir: eserlere zarar vermemek, yazı yazmamak, temiz tutmak.</p>"
     },
     {
      "b": "İlk yerleşim yerleri",
      "h": "<p>İnsanlar önceleri avcılık ve toplayıcılıkla geçinip mağaralarda yaşadı (Antalya-<b>Karain Mağarası</b>). <b>Tarımın</b> ve hayvanları evcilleştirmenin başlamasıyla <b>yerleşik hayata</b> geçildi.</p><table class='t'><tr><th>Yerleşim</th><th>Yer</th><th>Özellik</th></tr><tr><td>Göbeklitepe</td><td>Şanlıurfa</td><td>Bilinen en eski tapınak alanı (yaklaşık 12 bin yıl önce); dikilitaşlar</td></tr><tr><td>Çatalhöyük</td><td>Konya</td><td>Bitişik evler, damdan giriş, duvar resimleri</td></tr><tr><td>Çayönü</td><td>Diyarbakır</td><td>Erken köy yerleşimi, ilk dokuma izleri</td></tr><tr><td>Hacılar</td><td>Burdur</td><td>Kerpiç evler, çanak çömlek</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Çatalhöyük'te evler bitişikti ve <b>damdan</b> girilirdi.</li><li>Tarihî eserlere yazı yazmak ortak mirasa <b>zarar</b> verir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "karain mağarası"
      ],
      "c": "Karain Mağarası."
+    },
+    {
+     "s": "Çatalhöyük hangi ilimizdedir?",
+     "o": [
+      "Konya",
+      "Şanlıurfa",
+      "Antalya",
+      "Çorum"
+     ],
+     "d": 0,
+     "c": "Konya."
+    },
+    {
+     "s": "Türküler somut olmayan kültürel mirasımızdandır.",
+     "dy": true,
+     "c": "Elle tutulmaz."
+    },
+    {
+     "s": "Göbeklitepe hangi ilimizdedir?",
+     "o": [
+      "Şanlıurfa",
+      "Konya",
+      "İzmir",
+      "Van"
+     ],
+     "d": 0,
+     "c": "Şanlıurfa."
+    },
+    {
+     "s": "Ortak mirasımızı korumak için hangisi yapılmalıdır?",
+     "o": [
+      "Müzeleri ziyaret edip eserlere zarar vermemek",
+      "Tarihî duvarlara yazı yazmak",
+      "Kalelerden taş almak",
+      "Höyükleri izinsiz kazmak"
+     ],
+     "d": 0,
+     "c": "Koruma ve saygı."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Mezopotamya Fırat ve Dicle arasıdır.</li><li><b>Sümerler</b>: çivi yazısı, ziggurat, ilk yazılı kanunlar, tekerlek.</li><li><b>Hititler</b>: Kadeş Antlaşması (ilk yazılı antlaşma). <b>Lidyalılar</b>: parayı ilk kullandı, Kral Yolu.</li><li><b>Urartular</b>: su kanalları ve barajlar. <b>Frigler</b>: tarıma önem, Gordion.</li></ul>"
+    },
+    {
      "b": "Mezopotamya",
      "h": "<p><b>Mezopotamya</b>, Fırat ile Dicle nehirleri arasındaki verimli topraklardır.</p><table class='t'><tr><th>Medeniyet</th><th>Ortak mirasa katkısı</th></tr><tr><td>Sümerler</td><td>Yazıyı (çivi yazısı) buldular; ziggurat tapınakları, ilk yazılı kanunlar (Urkagina, Ur-Nammu), tekerlek, 12 aylık takvim</td></tr><tr><td>Babiller</td><td>Hammurabi Kanunları (sert cezalar, \"göze göz\")</td></tr><tr><td>Asurlar</td><td>Anadolu ile ticaret (Kültepe/Kaniş); yazıyı Anadolu'ya getirdiler; Ninova kütüphanesi</td></tr></table>"
     },
     {
      "b": "Anadolu medeniyetleri",
      "h": "<table class='t'><tr><th>Medeniyet</th><th>Merkez</th><th>Ortak mirasa katkısı</th></tr><tr><td>Hititler</td><td>Hattuşa (Çorum)</td><td>Bilinen ilk yazılı antlaşma: Kadeş Antlaşması; Pankuş meclisi</td></tr><tr><td>Frigler</td><td>Gordion (Ankara)</td><td>Tarıma önem; tarım aletini kırana ölüm cezası; dokumacılık</td></tr><tr><td>Lidyalılar</td><td>Sardes (Manisa)</td><td>Parayı ilk kullandılar; Kral Yolu ile ticaret</td></tr><tr><td>İyonlar</td><td>Ege kıyıları</td><td>Bilim ve felsefe; Tales, Heredot; Efes</td></tr><tr><td>Urartular</td><td>Tuşpa (Van)</td><td>Su kanalları ve barajlar, madencilik</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Parayı ilk kullanan <b>Lidyalılar</b>, yazıyı ilk bulan <b>Sümerler</b>'dir.</li><li>Kadeş Antlaşması <b>Hititler</b> ile Mısırlılar arasında yapılmıştır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "ziggurat"
      ],
      "c": "Ziggurat."
+    },
+    {
+     "s": "Kral Yolu'nu yapan Anadolu medeniyeti hangisidir?",
+     "o": [
+      "Lidyalılar",
+      "Hititler",
+      "Urartular",
+      "Frigler"
+     ],
+     "d": 0,
+     "c": "Lidyalılar ticaret için Kral Yolu'nu yaptı."
+    },
+    {
+     "s": "Sümerler çivi yazısını bulmuştur.",
+     "dy": true,
+     "c": "Çivi yazısı."
+    },
+    {
+     "s": "Su kanalları ve barajlarıyla tanınan Anadolu medeniyeti hangisidir?",
+     "o": [
+      "Urartular",
+      "Lidyalılar",
+      "Sümerler",
+      "Frigler"
+     ],
+     "d": 0,
+     "c": "Urartular."
+    },
+    {
+     "s": "Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+     "o": [
+      "Hititler ve Mısırlılar",
+      "Sümerler ve Akadlar",
+      "Lidyalılar ve Persler",
+      "Urartular ve Asurlar"
+     ],
+     "d": 0,
+     "c": "Hititler ve Mısırlılar."
     }
    ]
   }

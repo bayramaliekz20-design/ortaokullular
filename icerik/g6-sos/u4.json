@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Yasama</b> (kanun yapmak): TBMM, 600 milletvekili.</li><li><b>Yürütme</b> (kanunları uygulamak): Cumhurbaşkanı, yardımcıları ve bakanlar.</li><li><b>Yargı</b> (anlaşmazlıkları çözmek): bağımsız mahkemeler.</li><li>Güçler ayrılığı demokrasinin temel şartıdır; sivil toplum kuruluşları gönüllü kuruluşlardır.</li></ul>"
+    },
+    {
      "b": "Yasama, yürütme, yargı",
      "h": "<table class='t'><tr><th>Güç</th><th>Görevi</th><th>Kullanan</th></tr><tr><td>Yasama</td><td>Kanun yapmak, değiştirmek, kaldırmak</td><td>Türkiye Büyük Millet Meclisi (600 milletvekili)</td></tr><tr><td>Yürütme</td><td>Kanunları uygulamak, ülkeyi yönetmek</td><td>Cumhurbaşkanı (ve yardımcıları, bakanlar)</td></tr><tr><td>Yargı</td><td>Anlaşmazlıkları çözmek, adaleti sağlamak</td><td>Bağımsız mahkemeler</td></tr></table><p>Güçlerin farklı organlara ayrılması (<b>güçler ayrılığı</b>) demokrasinin temel şartıdır. Milletvekilleri ve Cumhurbaşkanı 5 yılda bir halk tarafından seçilir.</p>"
     },
     {
      "b": "Kararları etkileyen unsurlar",
      "h": "<ul><li><b>Seçimler</b>: Halk oyuyla yöneticileri belirler.</li><li><b>Kamuoyu</b>: Toplumun bir konudaki ortak görüşü.</li><li><b>Medya</b>: Haber ve bilgi yayarak kamuoyunu etkiler.</li><li><b>Sivil toplum kuruluşları (STK)</b>: Dernek, vakıf, sendikalar; görüş ve öneri sunar.</li><li><b>Siyasi partiler</b> ve <b>anayasa/hukuk</b>.</li></ul><p>Yerel yönetimde de belediye meclisi, muhtar ve kent konseyleri kararlara katılır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sivil toplum kuruluşları <b>devlet kurumu değildir</b>; gönüllülerce kurulur (Kızılay, TEMA).</li><li>Kanun yapma yetkisi Cumhurbaşkanında değil, <b>TBMM</b>'dedir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
      ],
      "c": "600.",
      "num": true
+    },
+    {
+     "s": "Kanunları uygulama ve ülkeyi yönetme görevi hangi güce aittir?",
+     "o": [
+      "Yürütme",
+      "Yasama",
+      "Yargı",
+      "Sivil toplum"
+     ],
+     "d": 0,
+     "c": "Yürütme."
+    },
+    {
+     "s": "Mahkemeler bağımsızdır.",
+     "dy": true,
+     "c": "Yargı bağımsızlığı."
+    },
+    {
+     "s": "Hangisi bir sivil toplum kuruluşudur?",
+     "o": [
+      "TEMA Vakfı",
+      "Millî Eğitim Bakanlığı",
+      "Anayasa Mahkemesi",
+      "Valilik"
+     ],
+     "d": 0,
+     "c": "Gönüllü kuruluş."
+    },
+    {
+     "s": "Milletvekillerini kim seçer?",
+     "o": [
+      "Halk (seçmenler)",
+      "Cumhurbaşkanı",
+      "Valiler",
+      "Mahkemeler"
+     ],
+     "d": 0,
+     "c": "Seçimle halk seçer."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Anayasa temel hak ve özgürlükleri güvence altına alır.</li><li>Kişi hakları (yaşama, düşünce özgürlüğü), sosyal-ekonomik haklar (eğitim, sağlık), siyasi haklar (seçme-seçilme, dilekçe).</li><li>Sorumluluklar: kanunlara uymak, vergi vermek, askerlik, oy kullanmak.</li><li>Dijital vatandaşlık: e-Devlet, e-Nabız, MHRS; kişisel veriler KVKK ile korunur; şifre paylaşılmaz.</li></ul>"
+    },
+    {
      "b": "Haklar ve toplumsal düzen",
      "h": "<p><b>Anayasa</b>, temel hak ve özgürlükleri güvence altına alır. Haklar üç grupta incelenir:</p><table class='t'><tr><th>Grup</th><th>Örnek</th></tr><tr><td>Kişi hakları</td><td>Yaşama, kişi dokunulmazlığı, düşünce özgürlüğü, konut dokunulmazlığı</td></tr><tr><td>Sosyal ve ekonomik haklar</td><td>Eğitim, sağlık, çalışma, sosyal güvenlik</td></tr><tr><td>Siyasi haklar</td><td>Seçme-seçilme, dilekçe, siyasi parti kurma</td></tr></table><p>Vatandaşın sorumlulukları: kanunlara uymak, vergi vermek, askerlik görevi, seçimlere katılmak. Haklar ve sorumluluklar dengelenince <b>toplumsal düzen</b> sağlanır.</p>"
     },
     {
      "b": "Dijitalleşme ve vatandaşlık",
      "h": "<p>Devlet hizmetlerinin internet üzerinden sunulması (<b>e-Devlet</b>) vatandaşlık haklarının kullanımını kolaylaştırır:</p><ul><li>e-Devlet: belge alma, başvuru, sorgulama</li><li>e-Nabız: sağlık kayıtlarına erişim</li><li>MHRS: hastane randevusu</li><li>e-Okul: not ve devamsızlık takibi</li><li>CİMER: dilekçe ve şikâyet</li></ul><p><b>Riskler</b>: kişisel verilerin çalınması, sahte siteler, dijital eşitsizlik (internete erişemeyenler). Kişisel veriler <b>KVKK</b> (Kişisel Verilerin Korunması Kanunu) ile korunur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Eğitim hakkı <b>sosyal ve ekonomik</b> haktır; seçme-seçilme siyasi haktır.</li><li>e-Devlet şifresi <b>kimseyle paylaşılmaz</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "anayasa"
      ],
      "c": "Anayasa."
+    },
+    {
+     "s": "Eğitim hakkı hangi hak grubundadır?",
+     "o": [
+      "Sosyal ve ekonomik haklar",
+      "Siyasi haklar",
+      "Kişi hakları",
+      "Hiçbiri"
+     ],
+     "d": 0,
+     "c": "Sosyal ve ekonomik hak."
+    },
+    {
+     "s": "Dilekçe hakkı siyasi haklardandır.",
+     "dy": true,
+     "c": "Siyasi hak."
+    },
+    {
+     "s": "Sağlık bilgilerimizi görebildiğimiz dijital sistem hangisidir?",
+     "o": [
+      "e-Nabız",
+      "e-Okul",
+      "UYAP",
+      "TEMA"
+     ],
+     "d": 0,
+     "c": "e-Nabız."
+    },
+    {
+     "s": "Hangisi bir vatandaşlık sorumluluğudur?",
+     "o": [
+      "Kanunlara uymak",
+      "Kamu malına zarar vermek",
+      "Vergi kaçırmak",
+      "Çevreyi kirletmek"
+     ],
+     "d": 0,
+     "c": "Kanunlara uymak."
     }
    ]
   }

@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Denklemde bilinmeyen yalnız bırakılır; iki tarafa aynı işlem yapılır.</li><li>Paydalı denklemde önce paydalar <b>eşitlenir</b> ya da ortak katla çarpılır.</li><li>Sözel problem: bilinmeyene x de, verileri denkleme dönüştür.</li></ul>"
+    },
+    {
      "b": "Denklem çözmenin kuralı",
      "h": "<p>Eşitliğin iki tarafına <b>aynı işlem</b> yapılırsa eşitlik bozulmaz. Amaç bilinmeyeni yalnız bırakmaktır.</p><p>3x − 7 = 11 → 3x = 18 → <b>x = 6</b></p><p>Parantezli: 2(x + 4) = x − 1 → 2x + 8 = x − 1 → <b>x = −9</b></p><div class='box key'><b>Kesirli denklem</b>Paydaların EKOK'u ile her terimi çarp: {{x/2}} + {{x/3}} = 10 → 3x + 2x = 60 → x = 12.</div>"
     },
     {
      "b": "Problemleri denkleme çevirme",
      "h": "<ol><li>Bilinmeyene harf ver.</li><li>Cümleyi eşitliğe çevir.</li><li>Çöz ve sonucu kontrol et.</li></ol><p>\"Bir sayının 3 katının 5 fazlası 26'dır\" → 3x + 5 = 26 → x = 7.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Parantez önündeki eksiyi tüm terimlere <b>dağıt</b>.</li><li>Bulduğun değeri yerine koyarak kontrol et.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -152,12 +160,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Koordinat sisteminde nokta (x, y) ile gösterilir; önce yatay, sonra dikey.</li><li>Doğrusal ilişki: y = mx + n; grafiği bir doğrudur.</li><li>Tablo oluşturup noktaları işaretleyerek grafik çizilir.</li></ul>"
+    },
+    {
      "b": "Koordinat sistemi",
      "h": "<p>Yatay eksen <b>x ekseni</b>, düşey eksen <b>y ekseni</b>, kesiştikleri nokta <b>orijin (0, 0)</b>'dır. Her nokta (x, y) sıralı ikilisiyle gösterilir. Eksenler düzlemi dört bölgeye ayırır:</p><div class='fig'><svg viewBox='0 0 200 200' width='200'><line x1='100' y1='10' x2='100' y2='190' stroke='#333'/><line x1='10' y1='100' x2='190' y2='100' stroke='#333'/><text x='140' y='55'>I (+,+)</text><text x='25' y='55'>II (−,+)</text><text x='25' y='150'>III (−,−)</text><text x='135' y='150'>IV (+,−)</text><text x='182' y='116'>x</text><text x='105' y='18'>y</text><circle cx='140' cy='80' r='4' fill='#d33'/><text x='146' y='84'>A(2,1)</text></svg></div><div class='box warn'><b>Dikkat</b>Önce x (yatay), sonra y (düşey) yazılır. (3, 0) x ekseni üzerinde, (0, 3) y ekseni üzerindedir.</div>"
     },
     {
      "b": "Doğrusal ilişki ve grafik",
      "h": "<p>Bir değişken diğerine bağlı olarak <b>sabit miktarda</b> artıyor ya da azalıyorsa ilişki doğrusaldır ve y = ax + b biçiminde yazılır; grafiği bir <b>doğrudur</b>.</p><p>Taksi: açılış 20 TL, km başına 15 TL → y = 15x + 20.</p><table class='t'><tr><th>x (km)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>y (TL)</th><td>20</td><td>35</td><td>50</td><td>65</td></tr></table><p><b>Grafik çizmek:</b> İki nokta yeter. Eksenleri kestiği noktalar en kolayıdır: x = 0 koy y'yi bul; y = 0 koy x'i bul.</p><p>y = 2x − 4: x = 0 → y = −4; y = 0 → x = 2. (0, −4) ve (2, 0)'dan geçen doğru.</p><p>y = 3 yatay, x = −2 düşey doğrudur. y = ax doğruları orijinden geçer.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>(3, 2) ile (2, 3) <b>farklı</b> noktalardır.</li><li>x eksenini kestiği yerde y = 0, y eksenini kestiği yerde <b>x = 0</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -285,12 +301,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Eğim</b> = dikey değişim ÷ yatay değişim = (y₂ − y₁) ÷ (x₂ − x₁).</li><li>y = mx + n doğrusunda eğim <b>m</b>'dir.</li><li>Sağa doğru yükselen doğrunun eğimi pozitif, alçalanınki negatiftir; yatay doğrunun eğimi 0.</li></ul>"
+    },
+    {
      "b": "Eğim nedir?",
      "h": "<p>Eğim, bir doğrunun dikliğidir: <b>m = {{dikey değişim/yatay değişim}}</b>. Bir rampa 4 m ilerlerken 1 m yükseliyorsa eğimi {{1/4}}'tür.</p><p>İki noktası bilinen doğruda: (x₁, y₁) ve (x₂, y₂) için m = {{y₂ − y₁/x₂ − x₁}}.</p><p>y = mx + n denkleminde <b>x'in katsayısı eğimdir</b>. y = 3x − 2 doğrusunun eğimi 3'tür.</p>"
     },
     {
      "b": "Eğimin işareti",
      "h": "<div class='fig'><svg viewBox='0 0 300 100' width='300'><line x1='10' y1='90' x2='80' y2='20' stroke='#0a7' stroke-width='3'/><text x='15' y='15'>pozitif</text><line x1='110' y1='20' x2='180' y2='90' stroke='#d33' stroke-width='3'/><text x='115' y='15'>negatif</text><line x1='210' y1='55' x2='290' y2='55' stroke='#36c' stroke-width='3'/><text x='230' y='45'>sıfır</text></svg></div><ul><li>Soldan sağa yükselen doğru: <b>pozitif</b> eğim.</li><li>Soldan sağa alçalan doğru: <b>negatif</b> eğim.</li><li>Yatay doğru (y = 3): eğim <b>0</b>.</li><li>Düşey doğru (x = 2): eğim <b>tanımsız</b>.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Eğimde <b>dikey</b> değişim paya yazılır.</li><li>Dikey doğrunun eğimi tanımsızdır.</li></ul></div>"
     }
    ],
    "ornekler": [

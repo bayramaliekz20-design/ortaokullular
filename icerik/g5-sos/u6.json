@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Teknoloji iletişim, sağlık ve eğitimde kolaylık sağlar.</li><li>Olumsuz etkiler: hareketsizlik, göz ve duruş bozukluğu, yüz yüze iletişimin azalması.</li><li>İnternette kişisel bilgiler (adres, şifre, okul) <b>paylaşılmaz</b>; başkalarının fotoğrafı izinsiz paylaşılmaz.</li><li><b>Siber zorbalık</b>: internet üzerinden rahatsız etme ve tehdit; eski piller özel kutulara atılır.</li></ul>"
+    },
+    {
      "b": "Teknolojinin etkileri",
      "h": "<table class='t'><tr><th>Alan</th><th>Olumlu etki</th><th>Olumsuz etki</th></tr><tr><td>İletişim</td><td>Uzaktakilerle hızlı iletişim</td><td>Yüz yüze iletişimin azalması</td></tr><tr><td>Sağlık</td><td>Teşhis ve tedavide gelişme</td><td>Hareketsizlik, göz ve duruş bozukluğu</td></tr><tr><td>Eğitim</td><td>Bilgiye kolay erişim, uzaktan eğitim</td><td>Yanlış bilgi, dikkat dağınıklığı</td></tr><tr><td>Ulaşım</td><td>Hızlı ve konforlu seyahat</td><td>Hava kirliliği, trafik kazaları</td></tr><tr><td>Ekonomi</td><td>Üretim artar, e-ticaret</td><td>Bazı mesleklerin kaybolması</td></tr></table>"
     },
     {
      "b": "Bilinçli kullanım ve dijital güvenlik",
      "h": "<ul><li>Ekran süresini sınırlamak, mola vermek, uyumadan önce cihaz kullanmamak.</li><li>Kişisel bilgileri (adres, şifre, okul) paylaşmamak; güçlü şifre kullanmak.</li><li>Tanımadığı kişilerle görüşmemek; rahatsız edici durumu ailesine ve öğretmenine söylemek.</li><li>Bilginin doğruluğunu farklı kaynaklardan kontrol etmek.</li><li><b>Siber zorbalık</b> yapmamak; başkalarının fotoğrafını izinsiz paylaşmamak.</li><li>Elektronik atıkları (pil, eski telefon) atık toplama noktalarına götürmek.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İnternetteki her bilgi <b>doğru değildir</b>; güvenilir kaynaklardan kontrol edilir.</li><li>Siber zorbalıkla karşılaşınca bir <b>büyüğe</b> haber verilir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "siber zorbalik"
      ],
      "c": "Siber zorbalık."
+    },
+    {
+     "s": "İnternette tanımadığı biri adresini sorarsa ne yapmalıdır?",
+     "o": [
+      "Paylaşmamalı ve ailesine haber vermeli",
+      "Hemen paylaşmalı",
+      "Şifresini de vermeli",
+      "Okulunu söylemeli"
+     ],
+     "d": 0,
+     "c": "Kişisel bilgi paylaşılmaz."
+    },
+    {
+     "s": "Ekran karşısında uzun süre kalmak sağlığı olumsuz etkileyebilir.",
+     "dy": true,
+     "c": "Göz ve duruş bozukluğu."
+    },
+    {
+     "s": "Hangisi teknolojinin olumlu etkisidir?",
+     "o": [
+      "Uzaktaki yakınlarla görüntülü konuşmak",
+      "Hareketsizlik",
+      "Göz yorgunluğu",
+      "Uyku düzeninin bozulması"
+     ],
+     "d": 0,
+     "c": "İletişim kolaylığı."
+    },
+    {
+     "s": "Bir bilginin doğruluğunu anlamak için ne yapılmalıdır?",
+     "o": [
+      "Güvenilir birkaç kaynaktan kontrol etmek",
+      "İlk gördüğüne inanmak",
+      "Hemen paylaşmak",
+      "Hiç okumamak"
+     ],
+     "d": 0,
+     "c": "Kaynak kontrolü."
     }
    ]
   }

@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Türklerin ana yurdu <b>Orta Asya</b>'dır; göçebe yaşam ve hayvancılık yaygındı.</li><li>Bilinen ilk Türk devleti <b>Asya Hun</b>'dur; Mete Han ordu teşkilatında onlu sistemi kurdu.</li><li>Kök Türkler Orhun Yazıtları'nı bıraktı; <b>Uygurlar</b> yerleşik hayata geçti.</li><li>Kurultay danışma meclisi, töre yazısız kurallar, kut yönetme yetkisidir.</li></ul>"
+    },
+    {
      "b": "Türklerin ana yurdu ve yaşam",
      "h": "<p>Türklerin ana yurdu <b>Orta Asya (Türkistan)</b>'dır. Kurak iklim nedeniyle Türkler <b>göçebe</b> yaşamış ve <b>hayvancılıkla</b> geçinmişlerdir. Atı evcilleştirmeleri onları usta süvari yapmıştır. Keçe çadırlar (otağ), kımız, at arabası ve pantolon gibi buluşlar bu yaşamın ürünüdür.</p><p>Türk devletlerinde <b>kurultay</b> (danışma meclisi), <b>töre</b> (yazısız kurallar) ve <b>kut</b> (yönetme yetkisinin Tanrı'dan geldiği inancı) önemlidir.</p>"
     },
     {
      "b": "İlk Türk devletleri",
      "h": "<table class='t'><tr><th>Devlet</th><th>Önemli bilgiler</th></tr><tr><td>Asya Hun</td><td>Bilinen ilk Türk devleti; Mete Han ordu teşkilatında onlu sistemi kurdu (bugün de kullanılır); Çinliler Çin Seddi'ni yaptı</td></tr><tr><td>Kök Türk</td><td>\"Türk\" adını resmî olarak kullanan ilk devlet; Orhun (Göktürk) Yazıtları: Türk adının geçtiği, Türk alfabesiyle yazılmış ilk Türkçe yazılı belgeler</td></tr><tr><td>Uygur</td><td>Yerleşik hayata geçen ilk Türk devleti; kâğıt ve matbaa kullandılar; tapınak, saray, şehirler kurdular</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yerleşik hayata geçen ilk Türk devleti <b>Uygurlar</b>'dır.</li><li>Orhun Yazıtları <b>Kök Türklere</b> aittir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "mete"
      ],
      "c": "Mete Han."
+    },
+    {
+     "s": "Türk adını ilk kez devlet adı olarak kullanan devlet hangisidir?",
+     "o": [
+      "Kök Türkler",
+      "Asya Hun",
+      "Uygurlar",
+      "Karahanlılar"
+     ],
+     "d": 0,
+     "c": "Kök Türkler."
+    },
+    {
+     "s": "Kurultay, önemli kararların alındığı danışma meclisidir.",
+     "dy": true,
+     "c": "Kurultay."
+    },
+    {
+     "s": "Türk devletlerinde yazısız hukuk kurallarına ne denir?",
+     "o": [
+      "Töre",
+      "Kut",
+      "Kurultay",
+      "Otağ"
+     ],
+     "d": 0,
+     "c": "Töre."
+    },
+    {
+     "s": "Türklerin göçebe yaşamasının temel nedeni hangisidir?",
+     "o": [
+      "Kurak iklim ve hayvancılık",
+      "Denizcilik",
+      "Sanayileşme",
+      "Madencilik"
+     ],
+     "d": 0,
+     "c": "Otlak arayışı göçebeliği gerektirdi."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İslam medeniyeti bilim, eğitim, felsefe ve mimaride büyük katkılar yaptı (Harezmî, İbn-i Sina, Farabi, Beytü'l-Hikme).</li><li>İslamiyet'i kabul eden ilk Türk devleti <b>Karahanlılar</b>'dır.</li><li>Karahanlı eserleri: Kutadgu Bilig (Yusuf Has Hacib), Divanü Lügati't-Türk (Kaşgarlı Mahmud, ilk Türkçe sözlük).</li><li>Türkler İslamiyet'ten sonra Arap alfabesini kullanmaya başladı.</li></ul>"
+    },
+    {
      "b": "İslam medeniyetinin katkıları",
      "h": "<table class='t'><tr><th>Alan</th><th>Katkı</th></tr><tr><td>Bilim</td><td>Harezmî: cebir, sıfırın kullanımı; Bîrûnî: Dünya'nın döndüğü, coğrafya; İbn-i Sina: El-Kanun (tıp)</td></tr><tr><td>Eğitim</td><td>Bağdat'ta Beytü'l-Hikme (bilim ve çeviri merkezi), Nizamiye Medreseleri</td></tr><tr><td>Felsefe</td><td>Farabi (\"Muallim-i Sânî\")</td></tr><tr><td>Mimari ve sanat</td><td>Cami, medrese, külliye, hat ve tezhip</td></tr><tr><td>Hukuk</td><td>Adalet ilkesine dayalı kurallar, kadılık</td></tr></table>"
     },
     {
      "b": "Türklerin İslamiyet'i kabulü",
      "h": "<p>Türkler 751 <b>Talas Savaşı</b>'ndan sonra İslamiyet'le yakınlaştı. <b>Karahanlılar</b> İslamiyet'i kabul eden ilk Türk devletidir (Satuk Buğra Han).</p><p><b>Değişimler</b>: Arap alfabesi kullanılmaya başlandı, cami ve medreseler yapıldı, isimler değişti, edebiyatta yeni eserler verildi:</p><table class='t'><tr><th>Eser</th><th>Yazar</th><th>Özellik</th></tr><tr><td>Kutadgu Bilig</td><td>Yusuf Has Hacib</td><td>Mutluluk veren bilgi; devlet yönetimi</td></tr><tr><td>Divanü Lügati't-Türk</td><td>Kaşgarlı Mahmud</td><td>İlk Türkçe sözlük; Araplara Türkçe öğretmek için</td></tr><tr><td>Atabetü'l-Hakayık</td><td>Edip Ahmet Yükneki</td><td>Ahlak öğütleri</td></tr><tr><td>Divan-ı Hikmet</td><td>Ahmet Yesevi</td><td>Tasavvufi şiirler</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kutadgu Bilig <b>Yusuf Has Hacib</b>'in, Divanü Lügati't-Türk <b>Kaşgarlı Mahmud</b>'un eseridir.</li><li>İlk Müslüman Türk devleti Karahanlılar'dır; Selçuklular değil.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -186,6 +240,44 @@
       "yusuf has hacip"
      ],
      "c": "Yusuf Has Hacib."
+    },
+    {
+     "s": "Divanü Lügati't-Türk'ün yazarı kimdir?",
+     "o": [
+      "Kaşgarlı Mahmud",
+      "Yusuf Has Hacib",
+      "Farabi",
+      "İbn-i Sina"
+     ],
+     "d": 0,
+     "c": "İlk Türkçe sözlük."
+    },
+    {
+     "s": "Karahanlılar İslamiyet'i kabul eden ilk Türk devletidir.",
+     "dy": true,
+     "c": "Karahanlılar."
+    },
+    {
+     "s": "Cebirin kurucusu sayılan bilgin kimdir?",
+     "o": [
+      "Harezmî",
+      "Farabi",
+      "Bîrûnî",
+      "İbn-i Sina"
+     ],
+     "d": 0,
+     "c": "Harezmî."
+    },
+    {
+     "s": "\"Muallim-i Sânî\" (İkinci Öğretmen) olarak anılan bilgin kimdir?",
+     "o": [
+      "Farabi",
+      "Harezmî",
+      "Bîrûnî",
+      "Kaşgarlı Mahmud"
+     ],
+     "d": 0,
+     "c": "Farabi."
     }
    ]
   },
@@ -197,12 +289,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Büyük Selçuklu Devleti 1040 Dandanakan Savaşı ile kuruldu.</li><li><b>Malazgirt</b> (1071) Anadolu'nun kapılarını Türklere açtı.</li><li>İlk Türk beylikleri: Saltuklu, Mengücekli, Danişmentli, Artuklu, Çaka (ilk Türk donanması).</li><li><b>Miryokefalon</b> (1176) Anadolu'nun Türk yurdu olduğunu kesinleştirdi; Kösedağ'da (1243) Moğollara yenildiler.</li></ul>"
+    },
+    {
      "b": "Selçuklular ve Malazgirt",
      "h": "<p><b>Büyük Selçuklu Devleti</b> 1040 <b>Dandanakan Savaşı</b> ile kuruldu. Sultan <b>Alparslan</b> 1071'de <b>Malazgirt Savaşı</b>'nda Bizans'ı yendi; Anadolu'nun kapıları Türklere açıldı.</p><p>Malazgirt'ten sonra Anadolu'da ilk Türk beylikleri kuruldu: <b>Saltuklular</b> (Erzurum), <b>Mengücekliler</b> (Erzincan), <b>Danişmentliler</b> (Sivas), <b>Artuklular</b> (Diyarbakır, Mardin), <b>Çaka Beyliği</b> (İzmir; ilk Türk donanması).</p>"
     },
     {
      "b": "Türkiye Selçuklu Devleti",
      "h": "<table class='t'><tr><th>Olay</th><th>Yıl</th><th>Sonuç</th></tr><tr><td>Türkiye Selçuklu Devleti'nin kuruluşu</td><td>1075</td><td>Süleyman Şah, başkent İznik (sonra Konya)</td></tr><tr><td>Haçlı Seferleri</td><td>1096'dan itibaren</td><td>Avrupalılar Kudüs'ü almak için sefer düzenledi</td></tr><tr><td>Miryokefalon Savaşı</td><td>1176</td><td>Anadolu'nun Türk yurdu olduğu kesinleşti</td></tr><tr><td>Kösedağ Savaşı</td><td>1243</td><td>Moğollara yenildi; Anadolu'da beylikler dönemi başladı</td></tr></table><p>Kervansaraylar, medreseler, darüşşifalar (hastane) ve <b>Ahilik</b> ile Anadolu'da Türk-İslam kültürü yerleşti.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kapıları açan <b>Malazgirt</b>, Türk yurdu olduğunu kesinleştiren <b>Miryokefalon</b>'dur.</li><li>İlk Türk donanmasını <b>Çaka Bey</b> kurdu.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -276,6 +376,44 @@
      ],
      "c": "1071.",
      "num": true
+    },
+    {
+     "s": "Büyük Selçuklu Devleti hangi savaşla kurulmuştur?",
+     "o": [
+      "Dandanakan",
+      "Malazgirt",
+      "Miryokefalon",
+      "Kösedağ"
+     ],
+     "d": 0,
+     "c": "1040 Dandanakan."
+    },
+    {
+     "s": "Malazgirt Savaşı'nda Sultan Alparslan Bizans'ı yenmiştir.",
+     "dy": true,
+     "c": "1071."
+    },
+    {
+     "s": "Miryokefalon Savaşı hangi yıl yapılmıştır?",
+     "o": [
+      "1176",
+      "1071",
+      "1040",
+      "1243"
+     ],
+     "d": 0,
+     "c": "1176."
+    },
+    {
+     "s": "Artuklular hangi bölgede kurulmuştur?",
+     "o": [
+      "Diyarbakır ve Mardin",
+      "Erzurum",
+      "İzmir",
+      "Sivas"
+     ],
+     "d": 0,
+     "c": "Artuklular Diyarbakır-Mardin çevresinde."
     }
    ]
   }

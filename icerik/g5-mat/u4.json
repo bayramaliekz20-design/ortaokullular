@@ -15,6 +15,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kesir: <b>pay / payda</b>; payda bütünün kaç eş parçaya bölündüğünü, pay kaç parçanın alındığını gösterir.</li><li><b>Basit</b> kesir pay < payda; <b>bileşik</b> kesir pay ≥ payda; <b>tam sayılı</b> kesir 2 ¹⁄₃ gibi.</li><li>Pay ve payda aynı sayıyla çarpılır ya da bölünürse <b>denk kesir</b> elde edilir: ¹⁄₂ = ²⁄₄.</li></ul>"
+    },
+    {
      "b": "Birim kesirden kesire",
      "h": "<p>Bir bütün eş parçalara bölündüğünde parçalardan her biri <b>birim kesir</b>dir. Pizza 8 eş dilime bölünürse bir dilim {{1/8}}'dir.</p><div class='fig'><svg viewBox='0 0 320 70' width='320'><g stroke='currentColor' stroke-width='2'><rect x='10' y='10' width='300' height='44' fill='none'/><rect x='10' y='10' width='112.5' height='44' fill='var(--c)' opacity='.75'/><path d='M47.5 10v44M85 10v44M122.5 10v44M160 10v44M197.5 10v44M235 10v44M272.5 10v44'/></g></svg></div><p>Yukarıda 8 eş parçadan 3'ü boyalı: <b>{{3/8}}</b>. Çizginin üstündeki sayı <b>pay</b> (alınan parça sayısı), altındaki <b>payda</b> (bütünün bölündüğü eş parça sayısı)dır. {{3/8}}, üç tane {{1/8}}'den oluşur.</p>"
     },
@@ -29,6 +33,10 @@
     {
      "b": "Sayı doğrusunda kesirler",
      "h": "<div class='fig'><svg viewBox='0 0 340 70' width='340'><path d='M20 30 H320' stroke='currentColor' stroke-width='2.5'/><g stroke='currentColor' stroke-width='2'><path d='M30 22v16M105 24v12M180 24v12M255 24v12M330 22v16'/></g><circle cx='255' cy='30' r='6' fill='var(--c)'/><g font-family='Lexend' font-size='14' fill='currentColor' text-anchor='middle'><text x='30' y='60'>0</text><text x='105' y='60'>1/4</text><text x='180' y='60'>2/4</text><text x='255' y='60'>3/4</text><text x='330' y='60'>1</text></g></svg></div><p>0 ile 1 arası 4 eş parçaya bölündü; işaretli nokta {{3/4}}'tür.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Parçalar <b>eş</b> değilse kesir yazılamaz.</li><li>Bileşik kesri tam sayılı kesre çevir: ⁷⁄₃ = 2 ¹⁄₃ (7 ÷ 3 = 2 kalan 1).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -166,12 +174,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Paydası 10, 100, 1000 olan kesirler ondalık gösterimle yazılır: ³⁄₁₀ = 0,3; ²⁵⁄₁₀₀ = 0,25.</li><li><b>Yüzde</b> paydası 100 olan kesirdir: %40 = ⁴⁰⁄₁₀₀ = 0,40.</li><li>Virgülden sonraki ilk basamak onda birler, ikincisi yüzde birlerdir.</li></ul>"
+    },
+    {
      "b": "Ondalık gösterim",
      "h": "<p>Paydası 10, 100, 1000 olan (ya da bunlara genişletilebilen) kesirler <b>ondalık gösterimle</b> yazılabilir. Virgülün solu tam kısım, sağı kesir kısmıdır.</p><div class='scroll'><table class='t'><tr><th>Kesir</th><td>{{3/10}}</td><td>{{45/100}}</td><td>{{7/100}}</td><td>2{{5/10}}</td><td>{{125/1000}}</td></tr><tr><th>Ondalık</th><td>0,3</td><td>0,45</td><td>0,07</td><td>2,5</td><td>0,125</td></tr><tr><th>Okunuşu</th><td>sıfır tam onda üç</td><td>sıfır tam yüzde kırk beş</td><td>sıfır tam yüzde yedi</td><td>iki tam onda beş</td><td>sıfır tam binde yüz yirmi beş</td></tr></table></div><p>Marketteki fiyatlar (24,75 TL), boy uzunluğu (1,42 m) ve sınav puanları ondalık gösterime örnektir.</p>"
     },
     {
      "b": "Yüzde",
      "h": "<p>Paydası 100 olan kesirler <b>yüzde</b> sembolüyle (%) de gösterilir. {{35/100}} = 0,35 = <b>%35</b> (\"yüzde otuz beş\").</p><p>Yüzlük kart modeli: 100 kareden 35'i boyanırsa %35 boyanmış olur.</p><div class='box key'><b>Sık kullanılan eşitlikler</b>{{1/2}} = 0,5 = %50 · {{1/4}} = 0,25 = %25 · {{3/4}} = 0,75 = %75 · {{1/5}} = 0,2 = %20 · {{1/10}} = 0,1 = %10</div><p>Paydayı 100'e genişletebiliyorsan yüzdeye çevirmek kolaydır: {{3/20}} = {{15/100}} = %15.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>0,5 ile 0,50 <b>eşittir</b>; sondaki sıfır değeri değiştirmez.</li><li>%100 bütünün <b>tamamı</b>, %50 yarısıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -308,6 +324,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Paydaları eşitse <b>payı büyük</b> olan büyüktür.</li><li>Payları eşitse <b>paydası küçük</b> olan büyüktür (¹⁄₃ > ¹⁄₅).</li><li>Pay ve paydalar farklıysa paydalar eşitlenir; ondalık gösterimlerde basamak basamak karşılaştırılır.</li></ul>"
+    },
+    {
      "b": "Paydaları eşit kesirler",
      "h": "<p>Paydaları eşit kesirlerde bütün aynı sayıda parçaya bölünmüştür. <b>Payı büyük olan kesir daha büyüktür:</b> {{5/8}} &gt; {{3/8}}.</p>"
     },
@@ -322,6 +342,10 @@
     {
      "b": "Ondalık gösterimleri karşılaştırma",
      "h": "<p>Önce tam kısımlar, eşitse onda birler, sonra yüzde birler basamağı karşılaştırılır. 0,7 ile 0,65: onda birlerde 7 &gt; 6 → 0,7 &gt; 0,65.</p><div class='box warn'><b>Sık yapılan hata</b>\"65 büyük 7'den, öyleyse 0,65 &gt; 0,7\" demek yanlıştır. 0,7 = 0,70 yazarak karşılaştır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>¹⁄₄ ile ¹⁄₈'de paydası büyük olan <b>küçüktür</b>: parçalar küçülür.</li><li>0,7 > 0,65 çünkü onda birler basamağında 7 > 6; basamak sayısı fazla olan büyük olmaz.</li></ul></div>"
     }
    ],
    "ornekler": [

@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Çevre</b>: şeklin tüm kenar uzunluklarının toplamı.</li><li>Dikdörtgenin çevresi = 2 × (uzun kenar + kısa kenar).</li><li>Karenin çevresi = 4 × kenar.</li></ul>"
+    },
+    {
      "b": "Çevre nedir?",
      "h": "<p>Bir şeklin bütün kenar uzunluklarının toplamına <b>çevre uzunluğu</b> denir. Bahçenin etrafına çekilecek tel, resim çerçevesinin kenarlığı çevre uzunluğuna örnektir.</p><div class='fig'><svg viewBox='0 0 300 170' width='300'><rect x='40' y='30' width='220' height='100' fill='none' stroke='currentColor' stroke-width='2.5'/><g font-family='Lexend' font-size='15' fill='currentColor'><text x='135' y='22'>8 cm</text><text x='135' y='152'>8 cm</text><text x='2' y='86'>3 cm</text><text x='266' y='86'>3 cm</text><text x='30' y='24'>A</text><text x='262' y='24'>B</text><text x='262' y='146'>C</text><text x='26' y='146'>D</text></g></svg></div><p>Dikdörtgenin karşılıklı kenarları eşittir. Ç(ABCD) = 8 + 3 + 8 + 3 = 22 cm ya da kısaca <b>Ç = 2 × (uzun kenar + kısa kenar)</b> = 2 × 11 = 22 cm.</p>"
     },
     {
      "b": "Aynı çevreye sahip farklı dikdörtgenler",
      "h": "<p>Çevre uzunluğu 20 cm olan, kenarları doğal sayı olan dikdörtgenleri bulalım. İki farklı kenarın toplamı 20 ÷ 2 = 10 cm olmalıdır:</p><div class='scroll'><table class='t'><tr><th>Uzun kenar</th><td>9</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><th>Kısa kenar</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></table></div><div class='box key'><b>Genelleme</b>Aynı çevre uzunluğuna sahip birden çok dikdörtgen vardır. Kenarlar toplamı her zaman çevrenin yarısıdır. Son durumda (5 ve 5) dikdörtgen bir karedir.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Aynı çevreye sahip dikdörtgenlerin kenarları ve alanları <b>farklı</b> olabilir.</li><li>Çevre birimi uzunluk birimidir: cm, m (cm² değil).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -153,12 +161,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Alan</b>: bir yüzeyin kapladığı yer; birim kare ile ölçülür.</li><li>Dikdörtgenin alanı = uzun kenar × kısa kenar; karenin alanı = kenar × kenar.</li><li>Alan birimi: cm², m².</li></ul>"
+    },
+    {
      "b": "Birim kare ile alan ölçme",
      "h": "<p>Bir yüzeyin kapladığı yerin büyüklüğüne <b>alan</b> denir. Alanı ölçmek için yüzeyi eş karelerle kaplarız ve kare sayısını sayarız.</p><div class='fig'><svg viewBox='0 0 260 130' width='260'><g fill='light-dark(#ffe3df,#3a1f1b)' stroke='var(--c)' stroke-width='1.5'><rect x='20' y='20' width='200' height='80'/></g><g stroke='var(--c)' stroke-width='1.2'><path d='M60 20v80M100 20v80M140 20v80M180 20v80M20 60h200'/></g><g font-family='Lexend' font-size='14' fill='currentColor'><text x='100' y='122'>5 birim</text><text x='226' y='66'>2 birim</text></g></svg></div><p>Bu dikdörtgen 5 × 2 = 10 birim kare ile kaplanır. Kenarı 1 cm olan kareye <b>1 santimetrekare (1 cm²)</b>, kenarı 1 m olan kareye <b>1 metrekare (1 m²)</b> denir.</p><div class='box key'><b>Genelleme</b>Dikdörtgenin alanı, iki ardışık kenarının uzunlukları çarpımıdır: A = uzun kenar × kısa kenar. Karenin alanı = kenar × kenar.</div><p>Farklı büyüklükte birim kareler seçersen ölçüm sonucu değişir. Bu yüzden herkesin aynı birimi (cm², m²) kullanması gerekir.</p>"
     },
     {
      "b": "Alan ile çevre arasındaki ilişki",
      "h": "<p>Alanı 12 cm² olan dikdörtgenler: 12 × 1, 6 × 2, 4 × 3. Çevreleri sırasıyla 26 cm, 16 cm ve 14 cm'dir.</p><div class='box key'><b>Önemli</b>Aynı alana sahip dikdörtgenlerin çevreleri farklı olabilir. Aynı çevreye sahip dikdörtgenlerin alanları da farklı olabilir. Aynı çevreye sahip dikdörtgenlerden en büyük alanlı olanı kenarları birbirine en yakın olandır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Alanı aynı olan şekillerin çevresi <b>farklı</b> olabilir.</li><li>Alan hesaplarken iki kenarı <b>çarp</b>, toplama.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -288,12 +304,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Çit, çerçeve, kenar süsü → <b>çevre</b>; halı, boya, fayans → <b>alan</b>.</li><li>Birleşik şekilleri dikdörtgenlere ayır, alanları topla.</li><li>Önce birimleri eşitle (m ile cm karışık olmasın).</li></ul>"
+    },
+    {
      "b": "Çevre mi, alan mı?",
      "h": "<p>Problemi çözmeden önce ne istendiğine karar ver:</p><ul><li>Kenar boyunca bir şey dizilecek, çekilecek ya da yürünecekse (çit, kurdele, şerit, yürüyüş yolu) <b>çevre</b> sorulur.</li><li>Yüzey kaplanacak ya da boyanacaksa (halı, fayans, boya, çim) <b>alan</b> sorulur.</li></ul>"
     },
     {
      "b": "Birleşik şekiller",
      "h": "<p>Karmaşık şekilleri dikdörtgenlere ayırıp alanları toplayabiliriz. Bir dikdörtgenden bir parça kesilmişse büyük alandan kesilen parçanın alanını çıkarırız.</p><div class='fig'><svg viewBox='0 0 260 175' width='260'><path d='M20 20 H140 V94 H230 V150 H20 Z' fill='light-dark(#ffe3df,#3a1f1b)' stroke='currentColor' stroke-width='2.5'/><path d='M140 94 V150' stroke='var(--c)' stroke-dasharray='5 4' stroke-width='2'/><g font-family='Lexend' font-size='14' fill='currentColor'><text x='70' y='14'>6 m</text><text x='0' y='90'>7 m</text><text x='170' y='88'>5 m</text><text x='236' y='126'>3 m</text></g></svg></div><p>Şekli kesikli çizgiden iki dikdörtgene ayır: soldaki 6 × 7 = 42 m², sağdaki 5 × 3 = 15 m². Toplam alan 42 + 15 = <b>57 m²</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bahçeye tel çekmek çevre, çim ekmek <b>alan</b> problemidir.</li><li>Birleşik şeklin çevresinde içteki ortak kenarlar <b>sayılmaz</b>.</li></ul></div>"
     }
    ],
    "ornekler": [

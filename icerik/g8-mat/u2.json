@@ -18,6 +18,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>aⁿ: a'nın n kez kendisiyle çarpımı.</li><li>Negatif taban: çift üs → pozitif, tek üs → negatif: (−2)⁴ = 16, (−2)³ = −8.</li><li>Negatif üs: a⁻ⁿ = 1/aⁿ; a⁰ = 1 (a ≠ 0).</li></ul>"
+    },
+    {
      "b": "Üslü ifade",
      "h": "<p>aⁿ ifadesinde a <b>taban</b>, n <b>üs</b>tür ve a'nın n tane çarpımını gösterir: 3⁴ = 3 × 3 × 3 × 3 = 81.</p><ul><li>a¹ = a</li><li>a⁰ = 1 (a ≠ 0)</li><li>1ⁿ = 1</li></ul>"
     },
@@ -28,6 +32,10 @@
     {
      "b": "Negatif üs",
      "h": "<p>Negatif üs, sayının <b>çarpma işlemine göre tersini</b> alır:</p><p>a⁻ⁿ = {{1/aⁿ}}    Örnek: 2⁻³ = {{1/8}},  5⁻¹ = {{1/5}},  ({{2/3}})⁻² = ({{3/2}})² = {{9/4}}</p><div class='box key'><b>İpucu</b>Negatif üs sayının işaretini değiştirmez: 2⁻² pozitif bir sayıdır ({{1/4}}).</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>−2⁴ = <b>−16</b>, (−2)⁴ = 16; parantez fark yaratır.</li><li>2⁻³ negatif bir sayı <b>değildir</b>: ⅛.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -165,6 +173,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Tabanlar aynıysa çarpmada üsler toplanır: aᵐ · aⁿ = aᵐ⁺ⁿ; bölmede çıkarılır.</li><li>Üslü ifadenin kuvveti: (aᵐ)ⁿ = aᵐ·ⁿ.</li><li>Toplama-çıkarmada yalnızca <b>aynı</b> terimler toplanır: 3·2⁵ + 2⁵ = 4·2⁵.</li></ul>"
+    },
+    {
      "b": "Çarpma ve bölme",
      "h": "<ul><li>Tabanlar aynıysa çarpmada üsler toplanır: aᵐ × aⁿ = aᵐ⁺ⁿ.  2³ × 2⁴ = 2⁷</li><li>Tabanlar aynıysa bölmede üsler çıkarılır: aᵐ ÷ aⁿ = aᵐ⁻ⁿ.  5⁶ ÷ 5² = 5⁴</li><li>Üsler aynıysa tabanlar çarpılır: aⁿ × bⁿ = (a × b)ⁿ.  2³ × 5³ = 10³</li><li>Üssün üssü: (aᵐ)ⁿ = aᵐ·ⁿ.  (3²)⁴ = 3⁸</li></ul>"
     },
@@ -175,6 +187,10 @@
     {
      "b": "Tabanları eşitlemek",
      "h": "<p>4, 8, 16, 32 gibi sayılar 2'nin kuvveti; 9, 27, 81 ise 3'ün kuvvetidir. Soru çözerken tabanlar aynı yapılır:</p><p>8² × 4³ = (2³)² × (2²)³ = 2⁶ × 2⁶ = 2¹²</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>2³ + 2³ = 2⁶ <b>değildir</b>; 2 · 2³ = 2⁴.</li><li>Tabanlar farklıysa önce <b>eşitle</b>: 4 = 2², 8 = 2³.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -309,6 +325,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ondalık sayılar 10'un kuvvetleriyle çözümlenir: 3,25 = 3·10⁰ + 2·10⁻¹ + 5·10⁻².</li><li><b>Bilimsel gösterim</b>: a · 10ⁿ, 1 ≤ a < 10.</li><li>Çok büyük ve çok küçük sayılar kısa yazılır: 0,00042 = 4,2 · 10⁻⁴.</li></ul>"
+    },
+    {
      "b": "10'un kuvvetleriyle çözümleme",
      "h": "<p>10⁰ = 1, 10¹ = 10, 10² = 100, 10⁻¹ = 0,1, 10⁻² = 0,01, 10⁻³ = 0,001</p><p>82,53 = 8 × 10¹ + 2 × 10⁰ + 5 × 10⁻¹ + 3 × 10⁻²</p><p>Bir sayıyı farklı biçimlerde yazabiliriz: 3 400 = 34 × 10² = 340 × 10¹ = 0,34 × 10⁴.</p>"
     },
@@ -319,6 +339,10 @@
     {
      "b": "Karşılaştırma",
      "h": "<p>Bilimsel gösterimdeki sayılarda önce üslere bakılır; üssü büyük olan daha büyüktür. Üsler eşitse katsayılar karşılaştırılır: 3,2 × 10⁵ &gt; 9,8 × 10⁴.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>25 · 10³ bilimsel gösterim <b>değildir</b>; 2,5 · 10⁴ olmalı.</li><li>Karşılaştırmada önce 10'un üslerine bak.</li></ul></div>"
     }
    ],
    "ornekler": [

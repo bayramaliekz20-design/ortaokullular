@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Konu</b>: metinde neyden söz edildiği (\"Bu metin neyi anlatıyor?\").</li><li><b>Ana fikir</b>: yazarın vermek istediği temel mesaj (\"Yazar bize ne söylemek istiyor?\").</li><li><b>Yardımcı fikirler</b> ana fikri destekler.</li><li><b>Özet</b>: metnin önemli noktalarını kendi cümlelerimizle kısaca anlatmak; ayrıntı ve yorum eklenmez.</li></ul>"
+    },
+    {
      "b": "Konu ve ana fikir",
      "h": "<ul><li><b>Konu</b>: Metinde neyden söz edildiğidir. \"Bu metin neyi anlatıyor?\"</li><li><b>Ana fikir (ana düşünce)</b>: Yazarın okura vermek istediği temel mesajdır. \"Yazar bize ne söylemek istiyor?\"</li><li><b>Yardımcı fikirler</b>: Ana fikri destekleyen, açıklayan düşüncelerdir.</li><li><b>Başlık</b>: Metnin konusunu veya ana fikrini yansıtan kısa ve dikkat çekici söz.</li></ul>"
     },
     {
      "b": "Örnek metin ve özetleme",
      "h": "<p><i>Örnek metin (özgün):</i> \"Babaannemin evinde bayram sabahları başka güzeldir. Erkenden kalkılır, en güzel giysiler giyilir. Önce büyüklerin elleri öpülür, sonra komşulara gidilir. Küçükler şeker toplar, büyükler hal hatır sorar. Küs olanlar bayramda barışır. Bayramlar, insanları birbirine yaklaştıran en güzel geleneklerimizdendir.\"</p><p><b>Özetleme</b>: Metnin en önemli bilgilerini, kendi cümlelerimizle ve kısaca anlatmaktır. Ayrıntılar, örnekler ve tekrarlar atılır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Konu ile ana fikir <b>aynı değildir</b>: konu \"dostluk\", ana fikir \"gerçek dost zor günde belli olur\".</li><li>Özette kendi yorumumuzu <b>katmayız</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -92,6 +100,44 @@
       "ana düşünce"
      ],
      "c": "Ana fikir."
+    },
+    {
+     "s": "\"Bu metin neyi anlatıyor?\" sorusunun cevabı neyi verir?",
+     "o": [
+      "Konuyu",
+      "Ana fikri",
+      "Başlığı",
+      "Yardımcı fikri"
+     ],
+     "d": 0,
+     "c": "Konu."
+    },
+    {
+     "s": "Hangisi bir ana fikir cümlesidir?",
+     "o": [
+      "Kitap okumak insanın ufkunu genişletir.",
+      "Kitaplar",
+      "Kütüphane",
+      "Okuma saati"
+     ],
+     "d": 0,
+     "c": "Bir mesaj içeriyor."
+    },
+    {
+     "s": "Başlık metnin içeriğine uygun olmalıdır.",
+     "dy": true,
+     "c": "Başlık konuyu ya da ana fikri yansıtır."
+    },
+    {
+     "s": "Özetlemede hangisi yapılır?",
+     "o": [
+      "Önemli olaylar kısaca anlatılır",
+      "Tüm ayrıntılar yazılır",
+      "Kendi yorumumuz eklenir",
+      "Metin aynen kopyalanır"
+     ],
+     "d": 0,
+     "c": "Özet kısa ve öz olur."
     }
    ]
   },
@@ -103,12 +149,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Deyim</b>: genellikle mecaz anlamlı, kalıplaşmış söz grubu; bir kavramı karşılar (göz atmak, eli açık).</li><li><b>Atasözü</b>: söyleyeni belli olmayan, öğüt veren kalıplaşmış söz; cümle hâlindedir.</li><li>Örnek: \"Damlaya damlaya göl olur.\" (atasözü), \"kulak vermek\" (deyim).</li></ul>"
+    },
+    {
      "b": "Deyim",
      "h": "<p><b>Deyim</b>: Genellikle mecaz anlamlı, kalıplaşmış, ilgi çekici bir kavramı veya durumu anlatan söz grubudur. Cümle hâlinde değildir, bir kavramı karşılar.</p><table class='t'><tr><th>Deyim</th><th>Anlamı</th></tr><tr><td>göz atmak</td><td>şöyle bir bakmak</td></tr><tr><td>kulak vermek</td><td>dikkatle dinlemek</td></tr><tr><td>eli açık</td><td>cömert</td></tr><tr><td>ağzı kulaklarına varmak</td><td>çok sevinmek</td></tr><tr><td>dili tutulmak</td><td>şaşkınlıktan konuşamamak</td></tr><tr><td>etekleri zil çalmak</td><td>çok sevinmek</td></tr></table>"
     },
     {
      "b": "Atasözü",
      "h": "<p><b>Atasözü</b>: Atalarımızın uzun deneyimlerle elde ettiği, öğüt veren, genel bir kural bildiren kalıplaşmış <b>cümlelerdir</b>. Söyleyeni belli değildir.</p><table class='t'><tr><th>Atasözü</th><th>Anlamı</th></tr><tr><td>Damlaya damlaya göl olur.</td><td>Küçük birikimler zamanla büyük olur.</td></tr><tr><td>Sakla samanı, gelir zamanı.</td><td>Gereksiz görünen şeyler bir gün işe yarar.</td></tr><tr><td>Komşu komşunun külüne muhtaçtır.</td><td>Komşular birbirine ihtiyaç duyar.</td></tr><tr><td>Bir elin nesi var, iki elin sesi var.</td><td>Birlikte çalışmak başarı getirir.</td></tr><tr><td>Ağaç yaşken eğilir.</td><td>Eğitim küçük yaşta verilmelidir.</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Deyim cümle değildir; atasözü bir <b>yargı</b> bildirir.</li><li>Atasözlerinin söyleyeni <b>belli değildir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -180,6 +234,44 @@
       "agzi kulaklarina varmak"
      ],
      "c": "Ağzı kulaklarına varmak."
+    },
+    {
+     "s": "\"Göz atmak\" deyiminin anlamı nedir?",
+     "o": [
+      "Şöyle bir bakmak",
+      "Göz kırpmak",
+      "Gözünü kapatmak",
+      "Ağlamak"
+     ],
+     "d": 0,
+     "c": "Kısaca bakmak."
+    },
+    {
+     "s": "Hangisi bir deyimdir?",
+     "o": [
+      "ağzı kulaklarına varmak",
+      "Damlaya damlaya göl olur.",
+      "Sakla samanı gelir zamanı.",
+      "Ak akçe kara gün içindir."
+     ],
+     "d": 0,
+     "c": "Deyim; diğerleri atasözü."
+    },
+    {
+     "s": "Atasözleri genellikle öğüt verir.",
+     "dy": true,
+     "c": "Toplumun deneyimini aktarır."
+    },
+    {
+     "s": "\"Eli açık\" deyiminin zıt anlamlısı hangisidir?",
+     "o": [
+      "eli sıkı",
+      "eli boş",
+      "eli ayağı",
+      "elden ele"
+     ],
+     "d": 0,
+     "c": "Cimri: eli sıkı."
     }
    ]
   }

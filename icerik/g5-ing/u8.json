@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yeryüzü şekilleri: desert (çöl), ocean, lake, river, mountain, island (ada), forest.</li><li>Mevsimler: spring, summer, autumn, winter. climate: iklim.</li><li>Genel doğrular geniş zamanla anlatılır: The sun <b>rises</b> in the east.</li></ul>"
+    },
+    {
      "b": "Yeryüzü şekilleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>continent</td><td>kıta</td></tr><tr><td>ocean</td><td>okyanus</td></tr><tr><td>desert</td><td>çöl</td></tr><tr><td>valley</td><td>vadi</td></tr><tr><td>lake</td><td>göl</td></tr><tr><td>island</td><td>ada</td></tr><tr><td>canyon</td><td>kanyon</td></tr><tr><td>coral reef</td><td>mercan resifi</td></tr><tr><td>sand dune</td><td>kum tepesi</td></tr></table><p>İklim ve mevsim: <i>climate (iklim), season (mevsim): spring, summer, autumn, winter; temperature (sıcaklık)</i>.</p>"
     },
     {
      "b": "Dünya hakkında cümleler",
      "h": "<p><i>There are seven continents on Earth. The Pacific is the biggest ocean. The Sahara is a hot desert. Türkiye has got four seasons.</i></p><p>Bilgi verirken <b>Simple Present</b> kullanırız: <i>The sun <b>rises</b> in the east.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Okyanus (ocean) göl (lake) ve denizden <b>çok daha büyüktür</b>.</li><li>Güneş doğudan doğar, <b>batıdan</b> batar: sets in the west.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "an island"
      ],
      "c": "Island."
+    },
+    {
+     "s": "The sun ___ in the west.",
+     "o": [
+      "sets",
+      "set",
+      "rises",
+      "is rise"
+     ],
+     "d": 0,
+     "c": "Batar: sets."
+    },
+    {
+     "s": "The Amazon is a big ___ in South America.",
+     "o": [
+      "river",
+      "desert",
+      "island",
+      "ocean"
+     ],
+     "d": 0,
+     "c": "Amazon bir nehirdir."
+    },
+    {
+     "s": "\"Autumn\" sonbahar demektir.",
+     "dy": true,
+     "c": "autumn = sonbahar."
+    },
+    {
+     "s": "Which one is the largest ocean?",
+     "o": [
+      "the Pacific Ocean",
+      "the Black Sea",
+      "Lake Van",
+      "the Nile"
+     ],
+     "d": 0,
+     "c": "Büyük Okyanus."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>be going to</b> + yalın fiil: plan ve niyet → I am going to visit my aunt.</li><li>Zaman ifadeleri: tomorrow, next week, next summer, this weekend.</li><li>Tatil: pack a suitcase, sunbathe, build a sandcastle, amusement park.</li></ul>"
+    },
+    {
      "b": "Be going to",
      "h": "<p>Önceden yapılmış planları <b>am/is/are + going to + fiil</b> ile anlatırız.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I'm going to visit my grandma.</td><td>I'm not going to stay at home.</td><td>Are you going to travel?</td></tr><tr><td>She is going to swim in the sea.</td><td>She isn't going to …</td><td>Is she going to …?</td></tr><tr><td>They are going to explore the island.</td><td>They aren't going to …</td><td>Are they going to …?</td></tr></table><p>Zaman ifadeleri: <i>tomorrow, next week, next summer, this weekend, in the summer holiday</i>.</p>"
     },
     {
      "b": "Tatil kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>pack (a suitcase)</td><td>bavul hazırlamak</td></tr><tr><td>go sightseeing</td><td>gezip görmek</td></tr><tr><td>seaside / beach</td><td>deniz kenarı / plaj</td></tr><tr><td>amusement park</td><td>lunapark</td></tr><tr><td>build a sandcastle</td><td>kumdan kale yapmak</td></tr><tr><td>collect seashells</td><td>deniz kabuğu toplamak</td></tr><tr><td>book a hotel</td><td>otel ayırtmak</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>She <b>is</b> going to swim ✔; \"She are going to\" ✘.</li><li>be going to'dan sonra fiil <b>yalın</b> gelir: going to visit.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "sandcastle"
      ],
      "c": "Sandcastle."
+    },
+    {
+     "s": "We ___ going to visit Cappadocia next summer.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "d": 0,
+     "c": "we + are."
+    },
+    {
+     "s": "She is going ___ a sandcastle.",
+     "o": [
+      "to build",
+      "build",
+      "building",
+      "builds"
+     ],
+     "d": 0,
+     "c": "going to + yalın fiil."
+    },
+    {
+     "s": "\"Tomorrow\" gelecek zamanı gösterir.",
+     "dy": true,
+     "c": "yarın."
+    },
+    {
+     "s": "Which sentence is a future plan?",
+     "o": [
+      "I am going to travel to Antalya.",
+      "I travelled to Antalya.",
+      "I travel every day.",
+      "I was in Antalya."
+     ],
+     "d": 0,
+     "c": "be going to."
     }
    ]
   }

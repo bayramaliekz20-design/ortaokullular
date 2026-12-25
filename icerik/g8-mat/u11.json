@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Öteleme</b>: şekli yönü ve boyutu değişmeden kaydırma: (x, y) → (x + a, y + b).</li><li><b>Yansıma</b>: x eksenine göre (x, −y), y eksenine göre (−x, y).</li><li>Her iki dönüşümde de şekil ile görüntüsü <b>eş</b>tir.</li></ul>"
+    },
+    {
      "b": "Öteleme",
      "h": "<p>Bir şeklin biçimi, boyutu ve yönü değişmeden belli bir doğrultuda kaydırılmasına <b>öteleme</b> denir. Öteleme sonunda şekil kendisine <b>eştir</b>.</p><div class='box key'><b>Kural</b>Sağa a birim: x + a · Sola a birim: x − a<br>Yukarı b birim: y + b · Aşağı b birim: y − b</div><p>A(2, −1) noktası 3 birim sola, 4 birim yukarı ötelenirse A'(−1, 3) olur.</p>"
     },
     {
      "b": "Yansıma",
      "h": "<p>Bir şeklin bir doğruya (aynaya) göre simetriğine <b>yansıma</b> denir. Nokta ve görüntüsü, yansıma doğrusuna <b>eşit uzaklıktadır</b>; aralarındaki doğru parçası yansıma doğrusuna diktir.</p><table class='t'><tr><th>Yansıma doğrusu</th><th>A(x, y)'nin görüntüsü</th></tr><tr><td>x ekseni</td><td>(x, <b>−y</b>)</td></tr><tr><td>y ekseni</td><td>(<b>−x</b>, y)</td></tr></table><div class='fig'><svg viewBox='0 0 200 200' width='200'><line x1='100' y1='10' x2='100' y2='190' stroke='#333'/><line x1='10' y1='100' x2='190' y2='100' stroke='#333'/><polygon points='120,80 160,80 120,40' fill='#cfe8ff' stroke='#36c'/><polygon points='80,80 40,80 80,40' fill='#ffe9a8' stroke='#c90'/><polygon points='120,120 160,120 120,160' fill='#d7f5d0' stroke='#0a7'/><text x='140' y='35' font-size='11'>şekil</text><text x='20' y='35' font-size='11'>y'ye göre</text><text x='130' y='180' font-size='11'>x'e göre</text></svg></div><p>Yansımada şeklin <b>yönü ters döner</b> (sağ-sol ya da alt-üst), ama boyutu değişmez.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sağa öteleme x'i artırır, <b>yukarı</b> öteleme y'yi artırır.</li><li>Yansımada şeklin yönü ters döner, ötelemede dönmez.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -142,8 +150,16 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ardışık dönüşümde dönüşümler <b>sırayla</b> uygulanır; ilk görüntü ikinci dönüşümün şekli olur.</li><li>Öteleme + yansıma gibi birleşimler yapılabilir.</li><li>Her adımda koordinatları tabloya yaz.</li></ul>"
+    },
+    {
      "b": "Dönüşümleri sırayla uygulama",
      "h": "<p>Birden çok dönüşüm verildiğinde her biri <b>bir öncekinin görüntüsüne</b> uygulanır.</p><p>A(2, 3) → x eksenine göre yansıma → (2, −3) → y eksenine göre yansıma → <b>(−2, −3)</b>.</p><div class='box key'><b>Bilgi</b>Önce x'e sonra y'ye göre (ya da tersi) yansıma, noktanın iki koordinatının da işaretini değiştirir: (x, y) → (−x, −y). Bu, orijin etrafında 180° dönmeyle aynıdır.</div><p>Öteleme ile yansımanın sırası değişirse sonuç değişebilir. Bu yüzden verilen sırayı izle.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Dönüşümlerin <b>sırası</b> değişirse sonuç değişebilir.</li><li>Ara görüntüyü atlamadan ilerle.</li></ul></div>"
     }
    ],
    "ornekler": [

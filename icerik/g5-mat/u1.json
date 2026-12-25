@@ -21,6 +21,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Doğru</b> iki yönde sonsuza uzar; <b>ışın</b> bir uçtan başlar, tek yönde uzar; <b>doğru parçası</b> iki ucu bellidir.</li><li>Birbirini 90° ile kesen doğrulara <b>dik</b> doğrular denir.</li><li>Çizimde cetvel, gönye ve iletki kullanılır.</li></ul>"
+    },
+    {
      "b": "Nokta, doğru, doğru parçası ve ışın",
      "h": "<p>Geometrinin en temel yapı taşı <b>nokta</b>dır. Noktanın boyutu yoktur; yalnızca bir yeri gösterir ve büyük harfle adlandırılır: A noktası.</p><div class='fig'><svg viewBox='0 0 520 170' width='520'><g stroke='currentColor' stroke-width='2.5' fill='none' stroke-linecap='round'><path d='M20 40 H200'/><path d='M14 40 l10 -6 M14 40 l10 6 M206 40 l-10 -6 M206 40 l-10 6'/><path d='M280 40 H460'/><path d='M40 120 H200'/><path d='M206 120 l-10 -6 M206 120 l-10 6'/></g><g fill='currentColor'><circle cx='70' cy='40' r='5'/><circle cx='150' cy='40' r='5'/><circle cx='280' cy='40' r='5'/><circle cx='460' cy='40' r='5'/><circle cx='40' cy='120' r='5'/><circle cx='120' cy='120' r='5'/><circle cx='370' cy='120' r='6'/></g><g fill='currentColor' font-size='16' font-family='Lexend,sans-serif'><text x='62' y='68'>A</text><text x='143' y='68'>B</text><text x='272' y='68'>C</text><text x='452' y='68'>D</text><text x='34' y='148'>K</text><text x='113' y='148'>L</text><text x='378' y='115'>M</text><text x='60' y='22'>AB doğrusu</text><text x='310' y='22'>CD doğru parçası [CD]</text><text x='60' y='100'>KL ışını [KL</text><text x='340' y='150'>M noktası</text></g></svg></div><ul><li><b>Doğru:</b> İki yönde sonsuza kadar uzar, başı ve sonu yoktur. Üzerindeki iki noktayla adlandırılır: AB doğrusu. Bir doğru ölçülemez.</li><li><b>Doğru parçası:</b> Bir doğrunun iki noktası arasında kalan sınırlı parçasıdır: [CD]. Uzunluğu cetvelle ölçülebilir.</li><li><b>Işın:</b> Bir noktadan başlayıp tek yönde sonsuza uzar: [KL. Başlangıç noktası köşeli parantezle gösterilir.</li></ul><div class='box key'><b>Unutma</b>İki noktadan yalnızca bir doğru geçer. Bir noktadan ise sonsuz sayıda doğru geçer.</div>"
     },
@@ -31,6 +35,10 @@
     {
      "b": "Çizim araçları",
      "h": "<table class='t'><tr><th>Araç</th><th>Ne için kullanılır?</th></tr><tr><td>Cetvel</td><td>Doğru, doğru parçası ve ışın çizmek; uzunluk ölçmek</td></tr><tr><td>Gönye</td><td>Dik açı ve dikme çizmek</td></tr><tr><td>İletki</td><td>Açı ölçmek ve istenen ölçüde açı çizmek</td></tr><tr><td>Pergel</td><td>Çember çizmek, uzunluk taşımak</td></tr><tr><td>Dinamik geometri yazılımı</td><td>Şekilleri bilgisayarda çizip sürükleyerek incelemek</td></tr></table><div class='box'><b>Deneyim</b>Kâğıdı ikiye katlayıp katlama çizgisini tekrar kendi üzerine katlarsan iki katlama çizgisi birbirine dik olur. Böylece araç kullanmadan da dikme elde edebilirsin.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Işın [AB gibi gösterilir; <b>başlangıç noktası</b> önce yazılır.</li><li>Doğru parçasının uzunluğu ölçülebilir, doğrunun ve ışının <b>ölçülemez</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -177,6 +185,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Açı</b>: başlangıç noktaları ortak iki ışının oluşturduğu şekil; birimi derece (°).</li><li>Dar açı < 90°, dik açı = 90°, geniş açı 90°–180° arası, doğru açı = 180°.</li><li>İletkinin merkezi açının köşesine, 0 çizgisi bir kola konur.</li></ul>"
+    },
+    {
      "b": "Açı nedir?",
      "h": "<p>Başlangıç noktaları aynı olan iki ışının oluşturduğu şekle <b>açı</b> denir. Işınlar açının <b>kolları</b>, ortak başlangıç noktası açının <b>köşesi</b>dir.</p><div class='fig'><svg viewBox='0 0 300 170' width='300'><g stroke='currentColor' stroke-width='2.5' stroke-linecap='round'><path d='M40 140 H270'/><path d='M40 140 L210 30'/></g><path d='M90 140 A50 50 0 0 0 82 113' fill='none' stroke='var(--c)' stroke-width='3'/><circle cx='40' cy='140' r='5' fill='currentColor'/><g font-family='Lexend' font-size='16' fill='currentColor'><text x='28' y='162'>B</text><text x='212' y='26'>A</text><text x='262' y='162'>C</text><text x='100' y='132' fill='var(--c)'>35°</text></g></svg></div><p>Bu açı <b>ABC açısı</b> diye okunur ve ∡ABC biçiminde yazılır. Köşe harfi her zaman ortada yazılır. Açının ölçüsü <b>derece</b> ile ifade edilir: m(∡ABC) = 35°.</p>"
     },
@@ -187,6 +199,10 @@
     {
      "b": "Açı türleri",
      "h": "<div class='scroll'><table class='t'><tr><th>Açı</th><th>Ölçüsü</th></tr><tr><td>Dar açı</td><td>0° ile 90° arası</td></tr><tr><td>Dik açı</td><td>Tam 90°</td></tr><tr><td>Geniş açı</td><td>90° ile 180° arası</td></tr><tr><td>Doğru açı</td><td>Tam 180°</td></tr><tr><td>Tam açı</td><td>Tam 360°</td></tr></table></div><div class='box key'><b>Saatle düşün</b>Saat 3'te akrep ile yelkovan arasında dik açı (90°), saat 6'da doğru açı (180°) oluşur. Saat 1'de dar açı, saat 5'te geniş açı vardır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İletkide hangi sıradaki (iç ya da dış) sayıları okuduğuna dikkat et: <b>0'dan başlayan</b> sırayı oku.</li><li>Kolların uzunluğu açının ölçüsünü <b>değiştirmez</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -335,6 +351,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Tümler</b> açılar toplamı 90°, <b>bütünler</b> açılar toplamı 180°dir.</li><li>Kesişen iki doğrunun oluşturduğu <b>ters açılar</b> eşittir.</li><li>Paralel iki doğruyu kesen bir doğru eşit açılar oluşturur (yöndeş, iç ters açılar).</li></ul>"
+    },
+    {
      "b": "İki doğrunun durumu",
      "h": "<p>Düzlemdeki iki doğru üç biçimde olabilir:</p><ul><li><b>Kesişen doğrular:</b> Bir noktada kesişir. Kesiştiklerinde dört açı oluşur.</li><li><b>Paralel doğrular:</b> Hiç kesişmez, aralarındaki uzaklık her yerde aynıdır. d ∥ k biçiminde gösterilir. Tren rayları paralel doğruları modeller.</li><li><b>Çakışık doğrular:</b> Üst üste gelir, bütün noktaları ortaktır.</li></ul><p>Kesişen doğrular 90° açıyla kesişiyorsa <b>dik kesişen doğrular</b>dır: d ⊥ k.</p>"
     },
@@ -349,6 +369,10 @@
     {
      "b": "Üç doğru: paralel iki doğru ve bir kesen",
      "h": "<p>Paralel iki doğruyu üçüncü bir doğru (kesen) kestiğinde 8 açı oluşur. Bu açılardan aynı konumda olanlar (yöndeş açılar) eşittir. Bu yüzden 8 açının hepsi yalnızca iki farklı ölçüden oluşur ve bu iki ölçü bütünlerdir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tümler 90, bütünler 180: \"<b>T</b>ümler küçük, <b>B</b>ütünler büyük\" diye hatırla.</li><li>Komşu açılar yalnızca köşe ve bir kolu ortak olan açılardır; toplamları her zaman 180° olmaz.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -487,6 +511,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Çokgen</b>: doğru parçalarıyla sınırlanan kapalı şekil; kenar sayısına göre adlandırılır.</li><li>Üçgen 3, dörtgen 4, beşgen 5, altıgen 6 kenarlıdır.</li><li>Üçgenin iç açıları toplamı <b>180°</b>dir.</li></ul>"
+    },
+    {
      "b": "Çokgen nasıl oluşur?",
      "h": "<p>Düzlemde en az üç doğru, son doğru ilkiyle kesişecek biçimde ardışık olarak kesiştiğinde kapalı bir bölge oluşur. Doğru parçalarından oluşan bu kapalı şekle <b>çokgen</b> denir.</p><ul><li>Çokgeni oluşturan doğru parçaları <b>kenar</b>, kenarların birleştiği noktalar <b>köşe</b>dir.</li><li>Kenarların iç bölgede oluşturduğu açılar <b>iç açı</b>dır.</li><li>Bir çokgende kenar, köşe ve iç açı sayıları eşittir.</li></ul><div class='box warn'><b>Çokgen değildir</b>Çember (eğri çizgiden oluşur), açık şekiller ve kenarları birbirini kesen şekiller çokgen değildir.</div>"
     },
@@ -497,6 +525,10 @@
     {
      "b": "Üçgende iç açılar",
      "h": "<p>Kâğıttan bir üçgen kes, üç köşesini yırtıp köşeleri yan yana getir: üç açı birlikte bir <b>doğru açı</b> oluşturur.</p><div class='box key'><b>Genelleme</b>Üçgenin iç açılarının ölçüleri toplamı 180°'dir. Dörtgen bir köşegenle iki üçgene ayrıldığı için iç açıları toplamı 2 × 180° = 360°'dir.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Daire ve çember <b>çokgen değildir</b>; kenarları doğru parçası değildir.</li><li>Bir çokgende kenar sayısı = köşe sayısı = açı sayısı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -630,6 +662,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Çember</b> merkeze eşit uzaklıktaki noktalar; <b>daire</b> çember ve iç bölgesidir.</li><li>Yarıçap merkezden çembere, çap çemberin iki noktasını merkezden geçerek birleştirir: <b>çap = 2 × yarıçap</b>.</li><li>Açılarına göre üçgenler: dar açılı, dik açılı, geniş açılı.</li></ul>"
+    },
+    {
      "b": "Çember ve daire",
      "h": "<p>Bir düzlemde sabit bir noktaya eşit uzaklıktaki noktaların oluşturduğu kapalı eğriye <b>çember</b> denir. Sabit nokta <b>merkez</b>dir.</p><ul><li><b>Yarıçap (r):</b> Merkezi çember üzerindeki bir noktaya birleştiren doğru parçası.</li><li><b>Çap:</b> Merkezden geçen ve uçları çember üzerinde olan doğru parçası. Çap = 2 × yarıçap.</li><li><b>Daire:</b> Çember ile çemberin iç bölgesinin birleşimi. Çember bir halka gibi, daire ise bozuk para gibidir.</li></ul><div class='fig'><svg viewBox='0 0 220 200' width='220'><circle cx='110' cy='100' r='80' fill='none' stroke='currentColor' stroke-width='2.5'/><path d='M30 100 H190' stroke='var(--c)' stroke-width='2.5'/><path d='M110 100 L160 38' stroke='#0e8f7e' stroke-width='2.5'/><circle cx='110' cy='100' r='4' fill='currentColor'/><g font-family='Lexend' font-size='14' fill='currentColor'><text x='100' y='122'>M</text><text x='60' y='92' fill='var(--c)'>çap</text><text x='140' y='80' fill='#0e8f7e'>r</text></g></svg></div>"
     },
@@ -640,6 +676,10 @@
     {
      "b": "Açılarına göre üçgenler",
      "h": "<ul><li><b>Dar açılı üçgen:</b> Üç açısı da dar.</li><li><b>Dik üçgen:</b> Bir açısı 90°.</li><li><b>Geniş açılı üçgen:</b> Bir açısı geniş.</li></ul><p>Bir üçgende en fazla bir dik ya da bir geniş açı olabilir, çünkü iç açılar toplamı 180°'dir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir üçgende en fazla <b>bir</b> dik ya da bir geniş açı olabilir.</li><li>Pergelin açıklığı <b>yarıçap</b> kadardır.</li></ul></div>"
     }
    ],
    "ornekler": [

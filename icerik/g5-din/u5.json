@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Cuma ve bayram namazlarının kılındığı büyük ibadet yerine <b>cami</b>, küçüğüne <b>mescit</b> denir.</li><li><b>Külliye</b>: cami çevresindeki medrese, imaret, darüşşifa, hamam, kütüphane gibi yapılar topluluğu.</li><li>İmaret yoksullara yemek verilen, darüşşifa hastaların tedavi edildiği yerdir.</li><li><b>Mimar Sinan</b> Osmanlı'nın en ünlü mimarıdır (Süleymaniye, Selimiye).</li></ul>"
+    },
+    {
      "b": "İbadet yerleri ve külliyeler",
      "h": "<p>İslam'da ibadet için yapılan binalar mimarimizin en güzel örnekleridir. Cuma ve bayram namazlarının kılındığı büyük ibadet yerine <b>cami</b>, daha küçük ve genellikle cuma namazı kılınmayan ibadet yerine <b>mescit</b> denir.</p><p>Caminin çevresinde medrese, kütüphane, aşevi (imaret), hamam ve şifahane gibi yapılarla kurulan yapı topluluğuna <b>külliye</b> denir. Külliyeler ibadetin yanında eğitim, sağlık ve yardımlaşma merkezleriydi.</p>"
     },
     {
      "b": "Dinin sanata etkisi",
      "h": "<p>Dinin etkisiyle gelişen sanatlar: <b>hat</b> (güzel yazı), <b>tezhip</b> (süsleme), <b>ebru</b>, <b>çini</b>, <b>minyatür</b> ve <b>ahşap oymacılığı</b>. Edebiyatta Allah'ı öven şiirlere <b>tevhid</b> ve <b>münacat</b>, Peygamberimizi övenlere <b>naat</b> denir. Süleyman Çelebi'nin <b>Mevlid</b>'i ve Yunus Emre'nin <b>ilahileri</b> önemli örneklerdir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Külliyeler yalnızca ibadet için değil; <b>eğitim, sağlık ve sosyal yardım</b> için de kullanılırdı.</li><li>Mescitte genellikle cuma namazı kılınmaz.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "dârüşşifa"
      ],
      "c": "Şifahane (darüşşifa)."
+    },
+    {
+     "s": "Külliyelerde eğitim verilen bölüm hangisidir?",
+     "o": [
+      "Medrese",
+      "İmaret",
+      "Darüşşifa",
+      "Hamam"
+     ],
+     "d": 0,
+     "c": "Medrese."
+    },
+    {
+     "s": "Süleymaniye Camii Mimar Sinan'ın eseridir.",
+     "dy": true,
+     "c": "İstanbul, Süleymaniye."
+    },
+    {
+     "s": "Mimar Sinan'ın \"ustalık eserim\" dediği cami hangisidir?",
+     "o": [
+      "Selimiye Camii",
+      "Süleymaniye Camii",
+      "Şehzade Camii",
+      "Sultanahmet Camii"
+     ],
+     "d": 0,
+     "c": "Selimiye (Edirne)."
+    },
+    {
+     "s": "Külliyelerin topluma sağladığı yararlardan biri hangisidir?",
+     "o": [
+      "Yoksullara yemek verilmesi",
+      "Vergi toplanması",
+      "Savaş yapılması",
+      "Ticaretin yasaklanması"
+     ],
+     "d": 0,
+     "c": "İmaret."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Mihrap</b> kıble yönünü gösterir; <b>minber</b> hutbe okunan merdivenli yerdir; <b>kürsü</b> vaaz verilen yerdir.</li><li><b>Minare</b> ezanın okunduğu kule; <b>şadırvan</b> abdest alınan musluklu yapıdır.</li><li>Örnekler: Selimiye (Edirne), Süleymaniye (İstanbul), Divriği Ulu Camii (Sivas, UNESCO).</li></ul>"
+    },
+    {
      "b": "Caminin bölümleri",
      "h": "<table class='t'><tr><th>Bölüm</th><th>Ne işe yarar?</th></tr><tr><td>Mihrap</td><td>Kıble yönünü gösteren, imamın namaz kıldırdığı oyuk</td></tr><tr><td>Minber</td><td>Cuma ve bayramlarda hutbe okunan merdivenli yer</td></tr><tr><td>Kürsü</td><td>Vaaz verilen yükseltilmiş yer</td></tr><tr><td>Minare</td><td>Ezanın okunduğu yüksek kule; şerefe denen balkonları vardır</td></tr><tr><td>Kubbe</td><td>Ana mekânı örten yarım küre biçimli çatı</td></tr><tr><td>Şadırvan</td><td>Avluda abdest alınan musluklu yapı</td></tr><tr><td>Son cemaat yeri</td><td>Caminin girişindeki, namaza geç kalanların da kullandığı bölüm</td></tr><tr><td>Müezzin mahfili</td><td>Müezzinin bulunduğu yüksek bölüm</td></tr></table>"
     },
     {
      "b": "Cami örnekleri",
      "h": "<table class='t'><tr><th>Cami</th><th>Şehir</th><th>Öne çıkan özellik</th></tr><tr><td>Selimiye Camii</td><td>Edirne</td><td>Mimar Sinan'ın \"ustalık eserim\" dediği cami; UNESCO Dünya Mirası</td></tr><tr><td>Süleymaniye Camii</td><td>İstanbul</td><td>Mimar Sinan'ın \"kalfalık eserim\" dediği külliye</td></tr><tr><td>Sultanahmet Camii</td><td>İstanbul</td><td>Altı minaresi ve mavi çinileri</td></tr><tr><td>Divriği Ulu Camii ve Darüşşifası</td><td>Sivas</td><td>Taş işçiliği; UNESCO Dünya Mirası</td></tr><tr><td>Bursa Ulu Camii</td><td>Bursa</td><td>20 kubbesi ve hat yazıları</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hutbe <b>minberde</b>, vaaz <b>kürsüde</b> verilir.</li><li>Selimiye Camii <b>Edirne</b>'dedir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -191,6 +245,44 @@
       "minber"
      ],
      "c": "Minber."
+    },
+    {
+     "s": "Camide vaaz verilen yükseltilmiş yere ne denir?",
+     "o": [
+      "Kürsü",
+      "Minber",
+      "Mihrap",
+      "Minare"
+     ],
+     "d": 0,
+     "c": "Kürsü."
+    },
+    {
+     "s": "Şadırvan abdest almak için kullanılır.",
+     "dy": true,
+     "c": "Şadırvan."
+    },
+    {
+     "s": "Süleymaniye Camii hangi şehirdedir?",
+     "o": [
+      "İstanbul",
+      "Edirne",
+      "Bursa",
+      "Konya"
+     ],
+     "d": 0,
+     "c": "İstanbul."
+    },
+    {
+     "s": "Divriği Ulu Camii hangi ilimizdedir?",
+     "o": [
+      "Sivas",
+      "Erzurum",
+      "Kayseri",
+      "Malatya"
+     ],
+     "d": 0,
+     "c": "Sivas."
     }
    ]
   }

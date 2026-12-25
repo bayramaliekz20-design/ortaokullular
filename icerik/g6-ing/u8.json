@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Gezegenler: Mercury (Güneş'e en yakın), Venus (en sıcak), Earth, Mars (Kızıl Gezegen), Jupiter (en büyük), Saturn (halkalı).</li><li>Kelimeler: orbit (yörünge), atmosphere, gravity.</li><li>Aşırı hava: blizzard (kar fırtınası), flood (sel), drought (kuraklık), lightning (şimşek), hurricane.</li></ul>"
+    },
+    {
      "b": "Gezegenler",
      "h": "<table class='t'><tr><th>Gezegen</th><th>Özellik</th></tr><tr><td>Mercury</td><td>Güneş'e en yakın gezegen</td></tr><tr><td>Venus</td><td>En sıcak gezegen</td></tr><tr><td>Earth</td><td>Üzerinde yaşam olan gezegen</td></tr><tr><td>Mars</td><td>Kızıl gezegen</td></tr><tr><td>Jupiter</td><td>En büyük gezegen</td></tr><tr><td>Saturn</td><td>Halkalarıyla ünlü</td></tr><tr><td>Uranus / Neptune</td><td>Soğuk, uzak gezegenler</td></tr></table><p>Kelimeler: <i>orbit (yörünge), atmosphere (atmosfer), the Sun, the Moon, bright (parlak), far (uzak), close (yakın)</i>.</p>"
     },
     {
      "b": "Aşırı hava olayları",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>storm / thunderstorm</td><td>fırtına / gök gürültülü fırtına</td></tr><tr><td>lightning / thunder</td><td>şimşek / gök gürültüsü</td></tr><tr><td>flood</td><td>sel</td></tr><tr><td>drought</td><td>kuraklık</td></tr><tr><td>tornado / hurricane</td><td>hortum / kasırga</td></tr><tr><td>blizzard</td><td>kar fırtınası</td></tr><tr><td>freezing</td><td>dondurucu</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Flood\" sel, \"drought\" <b>kuraklık</b>tır.</li><li>En büyük gezegen <b>Jupiter</b>, en sıcak gezegen <b>Venus</b>'tür.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "lightning"
      ],
      "c": "Lightning."
+    },
+    {
+     "s": "Which is the biggest planet?",
+     "o": [
+      "Jupiter",
+      "Mars",
+      "Venus",
+      "Mercury"
+     ],
+     "d": 0,
+     "c": "Jupiter."
+    },
+    {
+     "s": "There is no rain for months. This is a ___.",
+     "o": [
+      "drought",
+      "flood",
+      "blizzard",
+      "hurricane"
+     ],
+     "d": 0,
+     "c": "Kuraklık."
+    },
+    {
+     "s": "Venus is the hottest planet.",
+     "dy": true,
+     "c": "Venüs en sıcak gezegendir."
+    },
+    {
+     "s": "\"Sel\" İngilizcede nedir?",
+     "o": [
+      "flood",
+      "drought",
+      "storm",
+      "orbit"
+     ],
+     "d": 0,
+     "c": "flood."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>be going to</b>: plan, niyet ya da kanıta dayalı tahmin (Look at the clouds! It's going to rain.).</li><li><b>will</b>: düşünceye dayalı tahmin (I think…, I hope…, probably).</li><li>won't = will not.</li><li>Kelimeler: population (nüfus), invent (icat etmek), run out (tükenmek).</li></ul>"
+    },
+    {
      "b": "Will ve be going to",
      "h": "<table class='t'><tr><th>Yapı</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>be going to</td><td>Plan / niyet</td><td>Scientists are going to build new space stations.</td></tr><tr><td>will</td><td>Tahmin (I think …)</td><td>I think new planets will have water.</td></tr><tr><td>won't</td><td>Olumsuz tahmin</td><td>People won't live on Mars soon.</td></tr></table><p>Tahmin kelimeleri: <i>I think, I hope, I expect, I suppose, probably, maybe</i>.</p>"
     },
     {
      "b": "Gelecek zaman soru ekleri",
      "h": "<p><i>The Earth will become warmer if we don't act quickly, <b>won't it</b>?</i></p><p><i>They are going to build robots, <b>aren't they</b>?</i></p><p>Kelimeler: <i>technology, population (nüfus), invent (icat etmek), predict (tahmin etmek), run out (tükenmek), source (kaynak)</i>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Gözle görülen kanıt varsa <b>be going to</b> kullanılır.</li><li>will'den sonra fiil <b>yalın</b> gelir: will live (will lives ✘).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,50 @@
       "to invent"
      ],
      "c": "Invent."
+    },
+    {
+     "s": "I think people ___ on the Moon in the future.",
+     "o": [
+      "will live",
+      "will lives",
+      "are live",
+      "living"
+     ],
+     "d": 0,
+     "c": "I think → will + yalın fiil."
+    },
+    {
+     "s": "We have bought the paint. We ___ our room tomorrow.",
+     "o": [
+      "are going to paint",
+      "will painted",
+      "paint",
+      "painted"
+     ],
+     "d": 0,
+     "c": "Plan: be going to."
+    },
+    {
+     "s": "Robots will help people, ___?",
+     "o": [
+      "won't they",
+      "will they",
+      "don't they",
+      "aren't they"
+     ],
+     "d": 0,
+     "c": "Olumlu will → won't they."
+    },
+    {
+     "s": "Scientists ___ a new medicine next year. They have already planned it.",
+     "o": [
+      "are going to test",
+      "tests",
+      "tested",
+      "testing"
+     ],
+     "d": 0,
+     "c": "Plan: be going to."
     }
    ]
   }
