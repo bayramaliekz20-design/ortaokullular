@@ -1,72 +1,412 @@
 {
-  "no": 1,
-  "ad": "Okuma Kültürü",
-  "saat": 20,
-  "ciktilar": ["T.8.3.9", "T.8.3.11", "T.8.3.26", "T.8.3.34"],
-  "konular": [
+ "no": 1,
+ "ad": "Okuma Kültürü",
+ "saat": 20,
+ "ciktilar": [
+  "T.8.3.9",
+  "T.8.3.11",
+  "T.8.3.26",
+  "T.8.3.34"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Fiilimsiler",
+   "ciktilar": [
+    "T.8.3.9 Fiilimsilerin cümledeki işlevlerini kavrar"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Fiilimsiler",
-      "ciktilar": ["T.8.3.9 Fiilimsilerin cümledeki işlevlerini kavrar"],
-      "anlatim": [
-        {"b": "Fiilimsi nedir?", "h": "<p>Fiil kök ya da gövdelerine belirli ekler getirilerek türetilen, cümlede <b>isim, sıfat ya da zarf</b> görevinde kullanılan kelimelere <b>fiilimsi</b> denir. Fiilimsiler kip ve kişi eki almaz; cümlenin yüklemi olmazlar, yan cümlecik kurarlar.</p><div class='box key'><b>Üç tür</b><b>İsim-fiil</b> · <b>Sıfat-fiil</b> · <b>Zarf-fiil</b></div>"},
-        {"b": "İsim-fiil (ad eylem)", "h": "<p>Ekleri: <b>-ma, -me, -mak, -mek, -ış, -iş, -uş, -üş</b>. Bir varlığa, işe ad olur.</p><ul><li>Kitap <b>okumak</b> en büyük zevkimdir.</li><li>Onun <b>gülüşü</b> herkesi neşelendirir.</li></ul><div class='box warn'><b>Dikkat</b>Olumsuzluk eki -ma/-me ile karıştırma: \"Bugün gelme.\" cümlesinde \"gelme\" yüklemdir, isim-fiil değildir. Kalıplaşıp bir nesnenin adı olanlar da (dondurma, çakmak, giriş) artık fiilimsi sayılmaz.</div>"},
-        {"b": "Sıfat-fiil (ortaç)", "h": "<p>Ekleri: <b>-an, -en, -ası, -esi, -maz, -mez, -ar, -er, -dık, -dik, -acak, -ecek, -mış, -miş</b>. Genellikle bir ismi niteler.</p><ul><li><b>Uçan</b> kuşlara baktık.</li><li><b>Okunacak</b> kitapları masaya bıraktı.</li><li><b>Tanıdık</b> bir ses duydum.</li></ul><p>Nitelediği isim düşerse sıfat-fiil adlaşır: <b>Gelenler</b> salona alındı.</p>"},
-        {"b": "Zarf-fiil (bağ eylem)", "h": "<p>Ekleri: <b>-ip, -arak, -ınca, -dıkça, -madan, -ken, -alı, -a…-a, -r…-maz, -casına</b>. Cümleye zaman, durum gibi anlamlar katar; fiili niteler.</p><ul><li>Eve <b>gelince</b> haber ver.</li><li>Çocuk <b>koşarak</b> yanımıza geldi.</li><li>Kapıyı <b>açar açmaz</b> içeri daldı.</li></ul>"}
-      ],
-      "ornekler": [
-        {"s": "\"Sabah erkenden kalkıp koşmaya giden komşumuz, yorgun görünmüyordu.\" cümlesindeki fiilimsileri ve türlerini bulunuz.", "adim": ["kalkıp: -ıp → zarf-fiil", "koşmaya: -ma → isim-fiil", "giden: -en, \"komşumuz\"u niteliyor → sıfat-fiil"], "cevap": "kalkıp (zarf-fiil), koşmaya (isim-fiil), giden (sıfat-fiil)"},
-        {"s": "\"Dondurma yemeyi çok severim.\" cümlesinde hangi kelime fiilimsidir?", "adim": ["dondurma: kalıplaşmış, bir yiyeceğin adı → fiilimsi değil", "yemeyi: ye- + -me → isim-fiil"], "cevap": "yemeyi"}
-      ],
-      "test": [
-        {"s": "Hangi cümlede isim-fiil vardır?", "o": ["Koşan çocuk düştü.", "Yüzmek sağlığa yararlıdır.", "Gelince ara.", "Bu kitabı okudum."], "d": 1, "c": "Yüz-mek."},
-        {"s": "\"Kırılan vazoyu kimse fark etmedi.\" cümlesindeki fiilimsinin türü hangisidir?", "o": ["İsim-fiil", "Sıfat-fiil", "Zarf-fiil", "Fiilimsi yoktur"], "d": 1, "c": "Kırılan vazo."},
-        {"s": "\"Ders bitince bahçeye çıktık.\" cümlesinde zarf-fiil vardır.", "dy": true, "c": "bit-ince."},
-        {"s": "Hangi cümlede fiilimsi yoktur?", "o": ["Gülerek konuştu.", "Okunacak kitaplar burada.", "Çakmağı masaya bıraktı.", "Yazmayı öğrendi."], "d": 2, "c": "Çakmak kalıplaşmıştır."},
-        {"s": "\"Söylemeden gitti.\" cümlesindeki \"söylemeden\" kelimesi hangi türdendir?", "o": ["İsim-fiil", "Sıfat-fiil", "Zarf-fiil", "Fiil"], "d": 2, "c": "-madan."},
-        {"s": "Fiilimsiler kip ve kişi eki alarak cümlenin yüklemi olur.", "dy": false, "c": "Yüklem olmazlar."},
-        {"s": "\"Bilinmeyen yollarda yürümeyi severim.\" cümlesinde kaç fiilimsi vardır?", "d": ["2"], "num": true, "c": "bilinmeyen, yürümeyi."},
-        {"s": "\"Dün bana gelme.\" cümlesindeki \"gelme\" için hangisi doğrudur?", "o": ["İsim-fiildir", "Olumsuz emir kipidir, fiildir", "Sıfat-fiildir", "Zarf-fiildir"], "d": 1, "c": "Olumsuzluk eki."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Fiilimsi, fiilden türeyip cümlede <b>isim, sıfat ya da zarf</b> görevi yapan kelimedir; yüklem olmaz.</li><li>İsim-fiil ekleri: <b>-ma, -mak, -ış</b> (okumak, gülüş).</li><li>Sıfat-fiil ekleri: <b>-an, -ası, -mez, -ar, -dik, -ecek, -miş</b> (kırılan vazo).</li><li>Zarf-fiil ekleri: <b>-ıp, -arak, -ınca, -dıkça, -madan, -ken</b> … (gülerek, gelince).</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Metin türleri, anlatım biçimleri, düşünceyi geliştirme yolları",
-      "ciktilar": ["T.8.3.11 Metindeki anlatım biçimlerini belirler", "T.8.3.26 Metin türlerini ayırt eder", "T.8.3.34 Okuduklarında kullanılan düşünceyi geliştirme yollarını belirler"],
-      "anlatim": [
-        {"b": "Metin türleri", "h": "<table class='t'><tr><th>Tür</th><th>Özelliği</th></tr><tr><td>Fıkra (köşe yazısı)</td><td>Güncel bir konuda kişisel görüş, kısa ve samimi</td></tr><tr><td>Makale</td><td>Bir görüşü kanıtlarla, ciddi ve bilimsel bir dille savunur</td></tr><tr><td>Deneme</td><td>Yazar kendi kendiyle konuşur gibi, kanıtlama kaygısı olmadan düşüncelerini anlatır</td></tr><tr><td>Roman</td><td>Uzun, çok olaylı, çok kişili hikâye edici metin</td></tr><tr><td>Destan</td><td>Bir milletin hayatını derinden etkileyen olayları olağanüstü unsurlarla anlatır (Ergenekon)</td></tr></table>"},
-        {"b": "Anlatım biçimleri", "h": "<ul><li><b>Öyküleyici:</b> Olay anlatılır; zaman, yer, kişi vardır.</li><li><b>Betimleyici:</b> Varlıkların görünüşü sözcüklerle resmedilir; sıfatlar yoğundur.</li><li><b>Açıklayıcı:</b> Bilgi verilir, öğretmek amaçlanır.</li><li><b>Tartışmacı:</b> Bir görüş savunulur, karşıt görüş çürütülmeye çalışılır.</li></ul>"},
-        {"b": "Düşünceyi geliştirme yolları", "h": "<ul><li><b>Tanımlama:</b> \"… nedir?\" sorusuna cevap verir.</li><li><b>Örneklendirme:</b> \"Örneğin…\"</li><li><b>Karşılaştırma:</b> İki varlığın benzerlik ve farkları.</li><li><b>Tanık gösterme:</b> Ünlü birinin sözüne başvurma.</li><li><b>Sayısal verilerden yararlanma:</b> İstatistik, oran.</li><li><b>Benzetme:</b> Bir şeyi başka şeye benzeterek anlatma.</li></ul>"}
-      ],
-      "ornekler": [
-        {"s": "\"Ülkemizde kişi başına düşen yıllık kitap okuma oranı 2015'te 1,1 iken bugün 2'ye yaklaştı.\" cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?", "adim": ["Oran ve yıl verilmiş", "Rakamlarla destek → sayısal veri"], "cevap": "Sayısal verilerden yararlanma"}
-      ],
-      "test": [
-        {"s": "Bir görüşü kanıtlarla, bilimsel bir dille savunan metin türü hangisidir?", "o": ["Deneme", "Makale", "Fıkra", "Roman"], "d": 1, "c": "Makale."},
-        {"s": "\"Goethe'nin dediği gibi 'Okumayı öğrenmek ömür boyu sürer.'\" cümlesinde hangi yol kullanılmıştır?", "o": ["Tanımlama", "Tanık gösterme", "Karşılaştırma", "Sayısal veri"], "d": 1, "c": "Ünlü birinin sözü."},
-        {"s": "Betimleyici anlatımda sıfatlar sıkça kullanılır.", "dy": true, "c": "Görünüş resmedilir."},
-        {"s": "Yazarın kendi kendisiyle konuşur gibi, kesin yargılara varmadan düşüncelerini anlattığı tür hangisidir?", "o": ["Deneme", "Makale", "Destan", "Haber"], "d": 0, "c": "Deneme."},
-        {"s": "\"Kitap, insanlığın ortak hafızasıdır.\" cümlesinde hangi yol kullanılmıştır?", "o": ["Örneklendirme", "Tanımlama", "Tanık gösterme", "Sayısal veri"], "d": 1, "c": "Ne olduğu söyleniyor."},
-        {"s": "Ergenekon bir destandır.", "dy": true, "c": "Türk destanı."},
-        {"s": "Bir görüşü savunup karşıt görüşü çürütmeye çalışan anlatım biçimi hangisidir?", "o": ["Öyküleyici", "Betimleyici", "Açıklayıcı", "Tartışmacı"], "d": 3, "c": "Tartışmacı."}
-      ]
+     "b": "Fiilimsi nedir?",
+     "h": "<p>Fiil kök ya da gövdelerine belirli ekler getirilerek türetilen, cümlede <b>isim, sıfat ya da zarf</b> görevinde kullanılan kelimelere <b>fiilimsi</b> denir. Fiilimsiler kip ve kişi eki almaz; cümlenin yüklemi olmazlar, yan cümlecik kurarlar.</p><div class='box key'><b>Üç tür</b><b>İsim-fiil</b> · <b>Sıfat-fiil</b> · <b>Zarf-fiil</b></div>"
+    },
+    {
+     "b": "İsim-fiil (ad eylem)",
+     "h": "<p>Ekleri: <b>-ma, -me, -mak, -mek, -ış, -iş, -uş, -üş</b>. Bir varlığa, işe ad olur.</p><ul><li>Kitap <b>okumak</b> en büyük zevkimdir.</li><li>Onun <b>gülüşü</b> herkesi neşelendirir.</li></ul><div class='box warn'><b>Dikkat</b>Olumsuzluk eki -ma/-me ile karıştırma: \"Bugün gelme.\" cümlesinde \"gelme\" yüklemdir, isim-fiil değildir. Kalıplaşıp bir nesnenin adı olanlar da (dondurma, çakmak, giriş) artık fiilimsi sayılmaz.</div>"
+    },
+    {
+     "b": "Sıfat-fiil (ortaç)",
+     "h": "<p>Ekleri: <b>-an, -en, -ası, -esi, -maz, -mez, -ar, -er, -dık, -dik, -acak, -ecek, -mış, -miş</b>. Genellikle bir ismi niteler.</p><ul><li><b>Uçan</b> kuşlara baktık.</li><li><b>Okunacak</b> kitapları masaya bıraktı.</li><li><b>Tanıdık</b> bir ses duydum.</li></ul><p>Nitelediği isim düşerse sıfat-fiil adlaşır: <b>Gelenler</b> salona alındı.</p>"
+    },
+    {
+     "b": "Zarf-fiil (bağ eylem)",
+     "h": "<p>Ekleri: <b>-ip, -arak, -ınca, -dıkça, -madan, -ken, -alı, -a…-a, -r…-maz, -casına</b>. Cümleye zaman, durum gibi anlamlar katar; fiili niteler.</p><ul><li>Eve <b>gelince</b> haber ver.</li><li>Çocuk <b>koşarak</b> yanımıza geldi.</li><li>Kapıyı <b>açar açmaz</b> içeri daldı.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Gelme!\" cümlesindeki -me olumsuzluk ekidir; kelime yüklem olduğu için fiilimsi <b>değildir</b>.</li><li>Sıfat-fiil, isim tamlamasındaki ismi düşerse adlaşır: \"Gelenler oturdu.\" yine sıfat-fiildir.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "\"Kütüphanenin loş salonunda, eski kitapların kokusunu içine çekerek okumaya dalan genç kız, saatin geçtiğini fark etmedi.\" cümlesindeki fiilimsileri türleriyle yazınız.", "adim": ["çekerek: -arak → zarf-fiil", "okumaya: -ma → isim-fiil", "dalan: -an, \"genç kız\"ı niteler → sıfat-fiil", "geçtiğini: -tik → sıfat-fiil (adlaşmış)"], "cevap": "çekerek (zarf), okumaya (isim), dalan (sıfat), geçtiğini (sıfat-fiil)"},
-    {"s": "Bir metinde \"Romanlar da tıpkı yolculuklar gibidir; bizi hiç görmediğimiz yerlere götürür.\" deniyor. Hangi düşünceyi geliştirme yolu kullanılmıştır?", "adim": ["Roman ile yolculuk arasında benzerlik kuruluyor", "\"gibi\" benzetme edatı"], "cevap": "Benzetme"},
-    {"s": "Güncel bir olay hakkında gazetede yayımlanan, samimi bir dille kişisel görüş bildiren kısa yazının türü nedir?", "adim": ["Güncel konu, kişisel görüş, gazete sütunu"], "cevap": "Fıkra (köşe yazısı)"}
-  ],
-  "test": [
-    {"s": "\"Ağlayarak gelen çocuğu teselli etmeye çalıştık.\" cümlesindeki fiilimsilerin türleri sırasıyla hangisidir?", "o": ["Zarf-fiil, sıfat-fiil, isim-fiil", "Sıfat-fiil, zarf-fiil, isim-fiil", "İsim-fiil, sıfat-fiil, zarf-fiil", "Zarf-fiil, isim-fiil, sıfat-fiil"], "d": 0, "c": "ağlayarak, gelen, etmeye."},
-    {"s": "Hangi cümlede sıfat-fiil adlaşmıştır?", "o": ["Okuyan öğrenciler başarılı olur.", "Okuyanlar başarılı olur.", "Okumak önemlidir.", "Okuyunca anladım."], "d": 1, "c": "Nitelenen isim düştü."},
-    {"s": "Deneme türünde yazar kesin kanıtlar sunmak zorundadır.", "dy": false, "c": "Makalede zorunlu."},
-    {"s": "\"Türkiye'de 2023'te 450 milyon kitap basıldı.\" cümlesinde hangi düşünceyi geliştirme yolu vardır?", "o": ["Sayısal verilerden yararlanma", "Tanımlama", "Benzetme", "Tanık gösterme"], "d": 0, "c": "Sayı."},
-    {"s": "\"Giriş kapısı kapalıydı.\" cümlesinde \"giriş\" kelimesi isim-fiildir.", "dy": false, "c": "Kalıplaşmış isim."},
-    {"s": "Olayların zaman, yer ve kişilere bağlı olarak anlatıldığı anlatım biçimi hangisidir?", "o": ["Öyküleyici", "Açıklayıcı", "Tartışmacı", "Betimleyici"], "d": 0, "c": "Olay."},
-    {"s": "\"Okudukça yeni dünyalar keşfediyorum.\" cümlesindeki fiilimsi hangi ekle yapılmıştır?", "o": ["-dıkça", "-ınca", "-arak", "-an"], "d": 0, "c": "Zarf-fiil."},
-    {"s": "Hangisi zarf-fiil eki değildir?", "o": ["-ip", "-ken", "-madan", "-mak"], "d": 3, "c": "-mak isim-fiil eki."},
-    {"s": "\"Yolda koşan atlılar\" söz grubunda sıfat-fiil vardır.", "dy": true, "c": "koşan atlılar."},
-    {"s": "İki varlığın benzer ve farklı yönlerini ortaya koyan düşünceyi geliştirme yolu hangisidir?", "o": ["Karşılaştırma", "Tanımlama", "Örneklendirme", "Tanık gösterme"], "d": 0, "c": "Karşılaştırma."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "\"Sabah erkenden kalkıp koşmaya giden komşumuz, yorgun görünmüyordu.\" cümlesindeki fiilimsileri ve türlerini bulunuz.",
+     "adim": [
+      "kalkıp: -ıp → zarf-fiil",
+      "koşmaya: -ma → isim-fiil",
+      "giden: -en, \"komşumuz\"u niteliyor → sıfat-fiil"
+     ],
+     "cevap": "kalkıp (zarf-fiil), koşmaya (isim-fiil), giden (sıfat-fiil)"
+    },
+    {
+     "s": "\"Dondurma yemeyi çok severim.\" cümlesinde hangi kelime fiilimsidir?",
+     "adim": [
+      "dondurma: kalıplaşmış, bir yiyeceğin adı → fiilimsi değil",
+      "yemeyi: ye- + -me → isim-fiil"
+     ],
+     "cevap": "yemeyi"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede isim-fiil vardır?",
+     "o": [
+      "Koşan çocuk düştü.",
+      "Yüzmek sağlığa yararlıdır.",
+      "Gelince ara.",
+      "Bu kitabı okudum."
+     ],
+     "d": 1,
+     "c": "Yüz-mek."
+    },
+    {
+     "s": "\"Kırılan vazoyu kimse fark etmedi.\" cümlesindeki fiilimsinin türü hangisidir?",
+     "o": [
+      "İsim-fiil",
+      "Sıfat-fiil",
+      "Zarf-fiil",
+      "Fiilimsi yoktur"
+     ],
+     "d": 1,
+     "c": "Kırılan vazo."
+    },
+    {
+     "s": "\"Ders bitince bahçeye çıktık.\" cümlesinde zarf-fiil vardır.",
+     "dy": true,
+     "c": "bit-ince."
+    },
+    {
+     "s": "Hangi cümlede fiilimsi yoktur?",
+     "o": [
+      "Gülerek konuştu.",
+      "Okunacak kitaplar burada.",
+      "Çakmağı masaya bıraktı.",
+      "Yazmayı öğrendi."
+     ],
+     "d": 2,
+     "c": "Çakmak kalıplaşmıştır."
+    },
+    {
+     "s": "\"Söylemeden gitti.\" cümlesindeki \"söylemeden\" kelimesi hangi türdendir?",
+     "o": [
+      "İsim-fiil",
+      "Sıfat-fiil",
+      "Zarf-fiil",
+      "Fiil"
+     ],
+     "d": 2,
+     "c": "-madan."
+    },
+    {
+     "s": "Fiilimsiler kip ve kişi eki alarak cümlenin yüklemi olur.",
+     "dy": false,
+     "c": "Yüklem olmazlar."
+    },
+    {
+     "s": "\"Bilinmeyen yollarda yürümeyi severim.\" cümlesinde kaç fiilimsi vardır?",
+     "d": [
+      "2"
+     ],
+     "num": true,
+     "c": "bilinmeyen, yürümeyi."
+    },
+    {
+     "s": "\"Dün bana gelme.\" cümlesindeki \"gelme\" için hangisi doğrudur?",
+     "o": [
+      "İsim-fiildir",
+      "Olumsuz emir kipidir, fiildir",
+      "Sıfat-fiildir",
+      "Zarf-fiildir"
+     ],
+     "d": 1,
+     "c": "Olumsuzluk eki."
+    },
+    {
+     "s": "\"Koşarak gelen çocuk nefes nefese kaldı.\" cümlesindeki fiilimsiler sırasıyla hangi türdendir?",
+     "o": [
+      "Zarf-fiil, sıfat-fiil",
+      "Sıfat-fiil, isim-fiil",
+      "İsim-fiil, zarf-fiil",
+      "Sıfat-fiil, zarf-fiil"
+     ],
+     "d": 0,
+     "c": "Koşarak (nasıl?) zarf-fiil; gelen (hangi çocuk?) sıfat-fiil."
+    },
+    {
+     "s": "\"Okumak\" kelimesi bir isim-fiildir.",
+     "dy": true,
+     "c": "-mak isim-fiil ekidir."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Metin türleri, anlatım biçimleri, düşünceyi geliştirme yolları",
+   "ciktilar": [
+    "T.8.3.11 Metindeki anlatım biçimlerini belirler",
+    "T.8.3.26 Metin türlerini ayırt eder",
+    "T.8.3.34 Okuduklarında kullanılan düşünceyi geliştirme yollarını belirler"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Makale</b> bir görüşü kanıtlarla savunur; <b>deneme</b> kanıtlama kaygısı olmadan samimi bir dille düşünce anlatır; <b>fıkra</b> güncel konuda kısa görüş bildirir.</li><li>Anlatım biçimleri: öyküleyici (olay), betimleyici (görüntü), açıklayıcı (bilgi), tartışmacı (görüş savunma).</li><li>Düşünceyi geliştirme yolları: tanımlama, örneklendirme, karşılaştırma, tanık gösterme, sayısal veri, benzetme.</li></ul>"
+    },
+    {
+     "b": "Metin türleri",
+     "h": "<table class='t'><tr><th>Tür</th><th>Özelliği</th></tr><tr><td>Fıkra (köşe yazısı)</td><td>Güncel bir konuda kişisel görüş, kısa ve samimi</td></tr><tr><td>Makale</td><td>Bir görüşü kanıtlarla, ciddi ve bilimsel bir dille savunur</td></tr><tr><td>Deneme</td><td>Yazar kendi kendiyle konuşur gibi, kanıtlama kaygısı olmadan düşüncelerini anlatır</td></tr><tr><td>Roman</td><td>Uzun, çok olaylı, çok kişili hikâye edici metin</td></tr><tr><td>Destan</td><td>Bir milletin hayatını derinden etkileyen olayları olağanüstü unsurlarla anlatır (Ergenekon)</td></tr></table>"
+    },
+    {
+     "b": "Anlatım biçimleri",
+     "h": "<ul><li><b>Öyküleyici:</b> Olay anlatılır; zaman, yer, kişi vardır.</li><li><b>Betimleyici:</b> Varlıkların görünüşü sözcüklerle resmedilir; sıfatlar yoğundur.</li><li><b>Açıklayıcı:</b> Bilgi verilir, öğretmek amaçlanır.</li><li><b>Tartışmacı:</b> Bir görüş savunulur, karşıt görüş çürütülmeye çalışılır.</li></ul>"
+    },
+    {
+     "b": "Düşünceyi geliştirme yolları",
+     "h": "<ul><li><b>Tanımlama:</b> \"… nedir?\" sorusuna cevap verir.</li><li><b>Örneklendirme:</b> \"Örneğin…\"</li><li><b>Karşılaştırma:</b> İki varlığın benzerlik ve farkları.</li><li><b>Tanık gösterme:</b> Ünlü birinin sözüne başvurma.</li><li><b>Sayısal verilerden yararlanma:</b> İstatistik, oran.</li><li><b>Benzetme:</b> Bir şeyi başka şeye benzeterek anlatma.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ünlü birinin sözüne başvurmak <b>tanık gösterme</b>dir; örneklendirme ile karıştırma.</li><li>\"…dır\" ile biten ve bir kavramı açıklayan cümle <b>tanımlama</b>dır.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Ülkemizde kişi başına düşen yıllık kitap okuma oranı 2015'te 1,1 iken bugün 2'ye yaklaştı.\" cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?",
+     "adim": [
+      "Oran ve yıl verilmiş",
+      "Rakamlarla destek → sayısal veri"
+     ],
+     "cevap": "Sayısal verilerden yararlanma"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir görüşü kanıtlarla, bilimsel bir dille savunan metin türü hangisidir?",
+     "o": [
+      "Deneme",
+      "Makale",
+      "Fıkra",
+      "Roman"
+     ],
+     "d": 1,
+     "c": "Makale."
+    },
+    {
+     "s": "\"Goethe'nin dediği gibi 'Okumayı öğrenmek ömür boyu sürer.'\" cümlesinde hangi yol kullanılmıştır?",
+     "o": [
+      "Tanımlama",
+      "Tanık gösterme",
+      "Karşılaştırma",
+      "Sayısal veri"
+     ],
+     "d": 1,
+     "c": "Ünlü birinin sözü."
+    },
+    {
+     "s": "Betimleyici anlatımda sıfatlar sıkça kullanılır.",
+     "dy": true,
+     "c": "Görünüş resmedilir."
+    },
+    {
+     "s": "Yazarın kendi kendisiyle konuşur gibi, kesin yargılara varmadan düşüncelerini anlattığı tür hangisidir?",
+     "o": [
+      "Deneme",
+      "Makale",
+      "Destan",
+      "Haber"
+     ],
+     "d": 0,
+     "c": "Deneme."
+    },
+    {
+     "s": "\"Kitap, insanlığın ortak hafızasıdır.\" cümlesinde hangi yol kullanılmıştır?",
+     "o": [
+      "Örneklendirme",
+      "Tanımlama",
+      "Tanık gösterme",
+      "Sayısal veri"
+     ],
+     "d": 1,
+     "c": "Ne olduğu söyleniyor."
+    },
+    {
+     "s": "Ergenekon bir destandır.",
+     "dy": true,
+     "c": "Türk destanı."
+    },
+    {
+     "s": "Bir görüşü savunup karşıt görüşü çürütmeye çalışan anlatım biçimi hangisidir?",
+     "o": [
+      "Öyküleyici",
+      "Betimleyici",
+      "Açıklayıcı",
+      "Tartışmacı"
+     ],
+     "d": 3,
+     "c": "Tartışmacı."
+    },
+    {
+     "s": "\"Türkiye'de her yıl yaklaşık 15 milyon ağaç dikiliyor.\" cümlesinde hangi düşünceyi geliştirme yolu kullanılmıştır?",
+     "o": [
+      "Sayısal verilerden yararlanma",
+      "Tanık gösterme",
+      "Benzetme",
+      "Tanımlama"
+     ],
+     "d": 0,
+     "c": "Sayı ile desteklenen bilgi: sayısal veri."
+    },
+    {
+     "s": "Açıklayıcı anlatımın amacı okura bilgi vermektir.",
+     "dy": true,
+     "c": "Açıklayıcı anlatım bilgilendirir."
+    },
+    {
+     "s": "Güncel bir konuyu kısa ve samimi bir dille ele alan gazete yazısı hangisidir?",
+     "o": [
+      "Fıkra (köşe yazısı)",
+      "Roman",
+      "Destan",
+      "Makale"
+     ],
+     "d": 0,
+     "c": "Fıkra güncel konularda kişisel görüş bildirir."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Kütüphanenin loş salonunda, eski kitapların kokusunu içine çekerek okumaya dalan genç kız, saatin geçtiğini fark etmedi.\" cümlesindeki fiilimsileri türleriyle yazınız.",
+   "adim": [
+    "çekerek: -arak → zarf-fiil",
+    "okumaya: -ma → isim-fiil",
+    "dalan: -an, \"genç kız\"ı niteler → sıfat-fiil",
+    "geçtiğini: -tik → sıfat-fiil (adlaşmış)"
+   ],
+   "cevap": "çekerek (zarf), okumaya (isim), dalan (sıfat), geçtiğini (sıfat-fiil)"
+  },
+  {
+   "s": "Bir metinde \"Romanlar da tıpkı yolculuklar gibidir; bizi hiç görmediğimiz yerlere götürür.\" deniyor. Hangi düşünceyi geliştirme yolu kullanılmıştır?",
+   "adim": [
+    "Roman ile yolculuk arasında benzerlik kuruluyor",
+    "\"gibi\" benzetme edatı"
+   ],
+   "cevap": "Benzetme"
+  },
+  {
+   "s": "Güncel bir olay hakkında gazetede yayımlanan, samimi bir dille kişisel görüş bildiren kısa yazının türü nedir?",
+   "adim": [
+    "Güncel konu, kişisel görüş, gazete sütunu"
+   ],
+   "cevap": "Fıkra (köşe yazısı)"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Ağlayarak gelen çocuğu teselli etmeye çalıştık.\" cümlesindeki fiilimsilerin türleri sırasıyla hangisidir?",
+   "o": [
+    "Zarf-fiil, sıfat-fiil, isim-fiil",
+    "Sıfat-fiil, zarf-fiil, isim-fiil",
+    "İsim-fiil, sıfat-fiil, zarf-fiil",
+    "Zarf-fiil, isim-fiil, sıfat-fiil"
+   ],
+   "d": 0,
+   "c": "ağlayarak, gelen, etmeye."
+  },
+  {
+   "s": "Hangi cümlede sıfat-fiil adlaşmıştır?",
+   "o": [
+    "Okuyan öğrenciler başarılı olur.",
+    "Okuyanlar başarılı olur.",
+    "Okumak önemlidir.",
+    "Okuyunca anladım."
+   ],
+   "d": 1,
+   "c": "Nitelenen isim düştü."
+  },
+  {
+   "s": "Deneme türünde yazar kesin kanıtlar sunmak zorundadır.",
+   "dy": false,
+   "c": "Makalede zorunlu."
+  },
+  {
+   "s": "\"Türkiye'de 2023'te 450 milyon kitap basıldı.\" cümlesinde hangi düşünceyi geliştirme yolu vardır?",
+   "o": [
+    "Sayısal verilerden yararlanma",
+    "Tanımlama",
+    "Benzetme",
+    "Tanık gösterme"
+   ],
+   "d": 0,
+   "c": "Sayı."
+  },
+  {
+   "s": "\"Giriş kapısı kapalıydı.\" cümlesinde \"giriş\" kelimesi isim-fiildir.",
+   "dy": false,
+   "c": "Kalıplaşmış isim."
+  },
+  {
+   "s": "Olayların zaman, yer ve kişilere bağlı olarak anlatıldığı anlatım biçimi hangisidir?",
+   "o": [
+    "Öyküleyici",
+    "Açıklayıcı",
+    "Tartışmacı",
+    "Betimleyici"
+   ],
+   "d": 0,
+   "c": "Olay."
+  },
+  {
+   "s": "\"Okudukça yeni dünyalar keşfediyorum.\" cümlesindeki fiilimsi hangi ekle yapılmıştır?",
+   "o": [
+    "-dıkça",
+    "-ınca",
+    "-arak",
+    "-an"
+   ],
+   "d": 0,
+   "c": "Zarf-fiil."
+  },
+  {
+   "s": "Hangisi zarf-fiil eki değildir?",
+   "o": [
+    "-ip",
+    "-ken",
+    "-madan",
+    "-mak"
+   ],
+   "d": 3,
+   "c": "-mak isim-fiil eki."
+  },
+  {
+   "s": "\"Yolda koşan atlılar\" söz grubunda sıfat-fiil vardır.",
+   "dy": true,
+   "c": "koşan atlılar."
+  },
+  {
+   "s": "İki varlığın benzer ve farklı yönlerini ortaya koyan düşünceyi geliştirme yolu hangisidir?",
+   "o": [
+    "Karşılaştırma",
+    "Tanımlama",
+    "Örneklendirme",
+    "Tanık gösterme"
+   ],
+   "d": 0,
+   "c": "Karşılaştırma."
+  }
+ ]
 }

@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İletişimin ögeleri: gönderici, alıcı, mesaj, kanal ve geri bildirim.</li><li>Etkili iletişim: etkin dinleme, <b>empati</b>, ben dili, göz teması, nezaket.</li><li>Engeller: önyargı, söz kesmek, suçlayıcı sen dili, alay etmek.</li><li><b>Fırsat eşitliği</b>: herkesin imkânlardan eşit yararlanması (rampa, Braille alfabesi, sesli kütüphane).</li></ul>"
+    },
+    {
      "b": "Etkili iletişim",
      "h": "<p><b>İletişim</b>; duygu, düşünce ve bilgilerin kaynaktan alıcıya aktarılmasıdır. Ögeleri: <b>gönderici (kaynak), alıcı, mesaj, kanal (araç), geri bildirim</b>.</p><ul><li><b>Etkili iletişimi kolaylaştıranlar</b>: etkin dinleme, empati, ben dili, göz teması, açık ve anlaşılır konuşma, nezaket.</li><li><b>Engeller</b>: önyargı, sözünü kesmek, suçlayıcı sen dili, alay etmek, emir vermek, dikkat dağınıklığı.</li></ul><p><b>Empati</b>: Kendini karşındakinin yerine koyarak onun duygu ve düşüncelerini anlamaktır.</p>"
     },
     {
      "b": "Özel gereksinimli bireyler ve fırsat eşitliği",
      "h": "<p><b>Fırsat eşitliği</b>: Herkesin eğitim, sağlık, ulaşım ve iş gibi imkânlardan eşit şekilde yararlanabilmesidir. Özel gereksinimli bireyler için bu ancak <b>erişilebilirlik</b> düzenlemeleriyle sağlanır:</p><ul><li>Rampa, asansör, hissedilebilir yüzey (sarı yollar), sesli trafik ışığı</li><li>Braille alfabeli kitaplar, işaret dili tercümesi, altyazı</li><li>Kaynaştırma eğitimi, özel eğitim ve rehabilitasyon merkezleri</li><li>Engelli park yerleri, ücretsiz toplu taşıma kartları</li></ul><p>Bizim sorumluluğumuz: Engelli park yerine park etmemek, sarı yolları kapatmamak, önyargısız ve saygılı davranmak.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Sen hep geç kalıyorsun!\" suçlayıcı <b>sen dili</b>dir; \"Geç kalınca endişeleniyorum\" ben dilidir.</li><li>Geri bildirim iletişimin vazgeçilmez ögesidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "firsat esitligi"
      ],
      "c": "Fırsat eşitliği."
+    },
+    {
+     "s": "\"Odamı dağıtınca çok üzülüyorum.\" cümlesi hangi iletişim tarzına örnektir?",
+     "o": [
+      "Ben dili",
+      "Sen dili",
+      "Emir verme",
+      "Alay etme"
+     ],
+     "d": 0,
+     "c": "Kendi duygusunu anlatır, suçlamaz."
+    },
+    {
+     "s": "Önyargı etkili iletişimi engeller.",
+     "dy": true,
+     "c": "Karşıdakini dinlemeden yargılamaya yol açar."
+    },
+    {
+     "s": "Binalara rampa yapılması neyi sağlamaya yöneliktir?",
+     "o": [
+      "Fırsat eşitliğini",
+      "Kültürel çeşitliliği",
+      "Ekonomik büyümeyi",
+      "Nüfus artışını"
+     ],
+     "d": 0,
+     "c": "Engelli bireylerin erişimini sağlar."
+    },
+    {
+     "s": "İletişimde alıcının mesaja verdiği karşılığa ne denir?",
+     "o": [
+      "Geri bildirim",
+      "Kanal",
+      "Kaynak",
+      "Mesaj"
+     ],
+     "d": 0,
+     "c": "Geri bildirim iletişimi tamamlar."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Türk milleti tehlike anlarında <b>birlik içinde</b> hareket etmiştir.</li><li>Çanakkale (1915), Millî Mücadele (1919-1922), Kıbrıs Barış Harekâtı (1974) ve 15 Temmuz 2016 bunun örnekleridir.</li><li>Millî Mücadele'de Tekâlif-i Milliye emirleriyle halk orduya destek verdi.</li><li>Kasıtlı yanlış bilgi (<b>dezenformasyon</b>) birliği zayıflatır.</li></ul>"
+    },
+    {
      "b": "Tarihte millî birlik",
      "h": "<p>Türk milleti varlığını tehdit eden durumlarda birlik içinde hareket etmiştir:</p><table class='t'><tr><th>Olay</th><th>Toplumun tutumu</th></tr><tr><td>Çanakkale Savaşı (1915)</td><td>Her yaştan ve her yöreden gençler cepheye koştu; \"Çanakkale geçilmez\"</td></tr><tr><td>Millî Mücadele (1919-1922)</td><td>Kadın, çocuk, yaşlı cepheye mühimmat taşıdı (Kara Fatma, Şerife Bacı); Tekâlif-i Milliye emirlerine destek</td></tr><tr><td>Kıbrıs Barış Harekâtı (1974)</td><td>Kıbrıs Türklerinin güvenliği için toplumsal destek</td></tr><tr><td>15 Temmuz 2016</td><td>Darbe girişimine karşı halk demokrasiye sahip çıktı</td></tr><tr><td>6 Şubat 2023 depremleri</td><td>Yurdun dört bir yanından yardım ve gönüllülük</td></tr></table>"
     },
     {
      "b": "Millî bilinç",
      "h": "<p><b>Millî mesele</b>: Bütün milleti ilgilendiren, devletin bağımsızlığı, toprak bütünlüğü ve vatandaşların güvenliği ile ilgili konulardır (terörle mücadele, Kıbrıs, dış Türkler, afetler).</p><p>Millî meseleler karşısında doğru bilgiye dayanmak, dezenformasyona (yanlış bilgi) karşı dikkatli olmak, birlik ve beraberliği korumak her vatandaşın görevidir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Doğrulanmamış haberi paylaşmak millî birliğe <b>zarar</b> verebilir.</li><li>Kara Fatma ve Şerife Bacı Millî Mücadele'nin kadın kahramanlarıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "dezenformasyon"
      ],
      "c": "Dezenformasyon."
+    },
+    {
+     "s": "Millî Mücadele'de cepheye mühimmat taşıyan kadın kahramanlardan biri kimdir?",
+     "o": [
+      "Şerife Bacı",
+      "Halide Nusret",
+      "Nene Hatun",
+      "Sabiha Gökçen"
+     ],
+     "d": 0,
+     "c": "Şerife Bacı Kastamonu'dan cepheye mühimmat taşırken şehit oldu."
+    },
+    {
+     "s": "Dezenformasyon kasıtlı olarak yanlış bilgi yaymaktır.",
+     "dy": true,
+     "c": "Bilinçli yanıltmadır."
+    },
+    {
+     "s": "15 Temmuz 2016'da yaşanan olay hangisidir?",
+     "o": [
+      "Darbe girişimi",
+      "Kıbrıs Barış Harekâtı",
+      "Çanakkale Savaşı",
+      "Cumhuriyetin ilanı"
+     ],
+     "d": 0,
+     "c": "Halk darbe girişimine karşı demokrasiye sahip çıktı."
+    },
+    {
+     "s": "Millî birliği güçlendiren davranış hangisidir?",
+     "o": [
+      "Haberlerin doğruluğunu kontrol etmek",
+      "Yanlış bilgi yaymak",
+      "Farklılıkları düşmanlık sebebi saymak",
+      "Ortak değerleri küçümsemek"
+     ],
+     "d": 0,
+     "c": "Doğru bilgi birliği korur."
     }
    ]
   }

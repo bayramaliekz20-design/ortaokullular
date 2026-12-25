@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Programlar: news, documentary, talk show, reality show, soap opera, cartoon, quiz show, sitcom.</li><li>Tercih: I prefer A <b>to</b> B. Fikir: I think … / In my opinion …</li><li>Sıfatlar: educational, boring, funny, exciting.</li></ul>"
+    },
+    {
      "b": "TV programları",
      "h": "<table class='t'><tr><th>Program</th><th>Türkçe</th></tr><tr><td>news</td><td>haberler</td></tr><tr><td>documentary</td><td>belgesel</td></tr><tr><td>talk show</td><td>sohbet programı</td></tr><tr><td>reality show</td><td>gerçeklik şovu</td></tr><tr><td>soap opera</td><td>pembe dizi</td></tr><tr><td>cartoon</td><td>çizgi film</td></tr><tr><td>quiz show</td><td>yarışma</td></tr><tr><td>sports program</td><td>spor programı</td></tr><tr><td>sitcom</td><td>durum komedisi</td></tr></table>"
     },
     {
      "b": "Tercih ve fikir bildirme",
      "h": "<table class='t'><tr><th>İşlev</th><th>Örnek</th></tr><tr><td>Tercih</td><td>I prefer documentaries to soap operas.</td></tr><tr><td>Favori</td><td>My favourite TV program is a quiz show.</td></tr><tr><td>Fikir</td><td>I think reality shows are pretty boring.</td></tr><tr><td>Fikir sorma</td><td>What do you think about cartoons?</td></tr></table><p>Sıfatlar: <i>amusing/funny, boring, educational (öğretici), exciting, informative (bilgilendirici), violent (şiddet içeren)</i>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Doğa ve hayvanları anlatan program <b>documentary</b>'dir.</li><li>Soap opera pembe dizi, sitcom durum komedisidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "the news"
      ],
      "c": "News."
+    },
+    {
+     "s": "A funny TV series about the daily lives of a family is a ____.",
+     "o": [
+      "sitcom",
+      "news",
+      "documentary",
+      "quiz show"
+     ],
+     "d": 0,
+     "c": "Durum komedisi."
+    },
+    {
+     "s": "\"I think documentaries are ____. I learn a lot.\"",
+     "o": [
+      "educational",
+      "boring",
+      "awful",
+      "silly"
+     ],
+     "d": 0,
+     "c": "Öğretici."
+    },
+    {
+     "s": "A quiz show is a competition program.",
+     "dy": true,
+     "c": "Yarışma programı."
+    },
+    {
+     "s": "\"I prefer cartoons ____ the news.\"",
+     "o": [
+      "to",
+      "than",
+      "from",
+      "of"
+     ],
+     "d": 0,
+     "c": "prefer A to B."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kelimeler: channel, remote control, episode, series, audience, broadcast.</li><li>Geçmiş: Did you watch …? — Yes, I did. / What did you watch last night?</li><li>Sıklık: I never / sometimes / always watch …</li></ul>"
+    },
+    {
      "b": "Rutinler",
      "h": "<p><i>I never/sometimes/often/usually/always watch football matches at weekends. I can't wait for it!</i></p><p>TV ile ilgili kelimeler: <i>channel (kanal), remote control (kumanda), episode (bölüm), series (dizi), audience (izleyici), broadcast (yayınlamak)</i>.</p>"
     },
     {
      "b": "Geçmişte izlediklerimiz",
      "h": "<table class='t'><tr><th>Soru</th><th>Cevap</th></tr><tr><td>Did you watch the match last night?</td><td>Yes, I did. It was exciting! / No, I didn't.</td></tr><tr><td>What did you watch yesterday?</td><td>I watched a documentary about whales.</td></tr><tr><td>Was it interesting?</td><td>Yes, it was. / No, it wasn't.</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Did ile fiil yalın gelir: Did you <b>watch</b>…?</li><li>episode bir dizinin <b>bölümü</b>, series dizinin kendisidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -182,6 +236,44 @@
       "a channel"
      ],
      "c": "Channel."
+    },
+    {
+     "s": "\"I missed the last ____ of my favourite series.\"",
+     "o": [
+      "episode",
+      "channel",
+      "remote control",
+      "audience"
+     ],
+     "d": 0,
+     "c": "Bölüm: episode."
+    },
+    {
+     "s": "\"Did you watch the match last night?\" — \"Yes, I ____.\"",
+     "o": [
+      "did",
+      "do",
+      "was",
+      "watched"
+     ],
+     "d": 0,
+     "c": "Kısa cevap: did."
+    },
+    {
+     "s": "\"audience\" izleyici demektir.",
+     "dy": true,
+     "c": "audience = izleyici kitlesi."
+    },
+    {
+     "s": "\"The channel ____ the news at 7 p.m. every day.\"",
+     "o": [
+      "broadcasts",
+      "broadcast",
+      "broadcasting",
+      "is broadcast"
+     ],
+     "d": 0,
+     "c": "Geniş zaman, tekil özne."
     }
    ]
   }

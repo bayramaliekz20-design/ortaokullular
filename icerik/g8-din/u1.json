@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Kader</b>: Allah'ın olacak her şeyi ezelden bilmesi ve belirlemesi.</li><li><b>Kaza</b>: kaderde belirlenenlerin zamanı gelince gerçekleşmesi.</li><li>Evrendeki değişmeyen düzene <b>sünnetullah</b> (Allah'ın yasaları) denir.</li><li>Yasalar: fiziki, biyolojik, toplumsal ve ahlaki yasalar.</li></ul>"
+    },
+    {
      "b": "Kader ve kaza",
      "h": "<table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Kader</td><td>Allah'ın, olacak her şeyin zamanını, yerini ve özelliklerini ezelden bilmesi ve belirlemesi</td></tr><tr><td>Kaza</td><td>Kaderde belirlenen şeylerin zamanı gelince gerçekleşmesi</td></tr></table><p>Kader inancı, İslam'ın <b>iman esaslarından</b> biridir. Kaza kelimesi günlük dildeki \"trafik kazası\" anlamında değil, <b>gerçekleşme</b> anlamındadır.</p>"
     },
     {
      "b": "Evrendeki yasalar",
      "h": "<p>Allah evreni belli bir ölçü ve düzen içinde yaratmıştır. Bu düzeni sağlayan yasalara <b>sünnetullah</b> (Allah'ın yasaları) denir.</p><table class='t'><tr><th>Yasa türü</th><th>Örnek</th></tr><tr><td>Fiziki yasalar</td><td>Yer çekimi, suyun 100 °C'de kaynaması, gece ile gündüzün oluşması</td></tr><tr><td>Biyolojik yasalar</td><td>Canlıların doğması, büyümesi, yaşlanması; bitkilerin fotosentez yapması</td></tr><tr><td>Toplumsal yasalar</td><td>Adaletin toplumları ayakta tutması, haksızlığın toplumları çökertmesi</td></tr><tr><td>Psikolojik yasalar</td><td>İnsanın sevinmesi, üzülmesi, korkması, öfkelenmesi</td></tr></table><p>Bu yasalar değişmez; bilim insanları evreni bu düzen sayesinde inceleyebilir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Din kültüründe \"kaza\" trafik kazası anlamında <b>kullanılmaz</b>; gerçekleşme demektir.</li><li>\"Emek veren kazanır\" gibi insan topluluklarıyla ilgili düzenler <b>toplumsal</b> yasadır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
       "sunnetullah"
      ],
      "c": "Sünnetullah = Allah'ın evrendeki yasaları."
+    },
+    {
+     "s": "Suyun deniz seviyesinde 100 °C'de kaynaması hangi tür yasaya örnektir?",
+     "o": [
+      "Fiziki yasa",
+      "Biyolojik yasa",
+      "Toplumsal yasa",
+      "Ahlaki yasa"
+     ],
+     "d": 0,
+     "c": "Maddeyle ilgili düzen fiziki yasadır."
+    },
+    {
+     "s": "Evrendeki yasalar Allah'ın koyduğu düzeni gösterir.",
+     "dy": true,
+     "c": "Sünnetullah, Allah'ın evrene koyduğu yasalardır."
+    },
+    {
+     "s": "Kaderde belirlenen bir şeyin zamanı gelince gerçekleşmesine ne denir?",
+     "o": [
+      "Kaza",
+      "Ecel",
+      "Tevekkül",
+      "Rızık"
+     ],
+     "d": 0,
+     "c": "Gerçekleşme anlamındaki kavram kazadır."
+    },
+    {
+     "s": "Canlıların doğup büyümesi ve yaşlanması hangi yasayla ilgilidir?",
+     "o": [
+      "Biyolojik yasa",
+      "Fiziki yasa",
+      "Toplumsal yasa",
+      "Ahlaki yasa"
+     ],
+     "d": 0,
+     "c": "Canlılarla ilgili düzen biyolojik yasadır."
     }
    ]
   },
@@ -111,6 +157,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Allah insana akıl ve <b>irade</b> verdi; insan kendi isteğiyle yaptıklarından sorumludur.</li><li><b>Külli irade</b> Allah'ın sınırsız, <b>cüz'i irade</b> insanın sınırlı iradesidir.</li><li>İhtiyari davranış insanın isteğine bağlıdır; ıztırari durum (boy, göz rengi) elinde değildir.</li><li>Kavramlar: ecel (ömrün sonu), rızık (yararlanılan her şey), tevekkül (çalışıp sonucu Allah'a bırakmak).</li></ul>"
+    },
+    {
      "b": "İnsanın iradesi",
      "h": "<p>Allah insana akıl ve <b>irade</b> (seçme özgürlüğü) vermiştir. İnsan, kendi isteğiyle yaptığı davranışlardan sorumludur.</p><table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Külli irade</td><td>Allah'ın her şeyi kapsayan sınırsız iradesi</td></tr><tr><td>Cüz'i irade</td><td>İnsana verilmiş sınırlı seçme gücü</td></tr><tr><td>İhtiyari davranış</td><td>İnsanın kendi isteğiyle yaptığı davranış (ders çalışmak, yalan söylememek)</td></tr><tr><td>Iztırari davranış</td><td>İnsanın elinde olmayan durum (boy, göz rengi, doğduğu yer, kalp atışı)</td></tr></table><p>İnsan yalnızca <b>ihtiyari</b> davranışlarından sorumludur. \"Kaderimde varmış\" diyerek kötü davranışlarını kadere yüklemek doğru değildir.</p>"
     },
@@ -121,6 +171,10 @@
     {
      "b": "Bir sure öğreniyorum: Tebbet suresi",
      "h": "<p><b>Tebbet suresi</b> Kur'an-ı Kerim'in 111. suresidir; 5 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Ebu Leheb'in elleri kurusun, kurudu da. Malı ve kazandıkları ona fayda vermedi. O alevli bir ateşe girecek; karısı da odun taşıyıcı olarak. Boynunda hurma lifinden bir ip olacak.</p><p><b>Bize öğrettikleri:</b> İnsanın sonucunun malına değil, inanç ve davranışlarına bağlı olduğunu; hakka karşı çıkanın kendi yaptıklarının sonucunu göreceğini.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tevekkül çalışmadan beklemek <b>değildir</b>; önce bütün çaba gösterilir.</li><li>Kötü davranışı \"kaderimde varmış\" diyerek kadere yüklemek doğru değildir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -202,6 +256,33 @@
      ],
      "d": 0,
      "c": "Ebu Leheb."
+    },
+    {
+     "s": "Hangisi ihtiyari (insanın isteğine bağlı) bir davranıştır?",
+     "o": [
+      "Ders çalışmak",
+      "Göz renginin kahverengi olması",
+      "Kalbin atması",
+      "Doğulan şehir"
+     ],
+     "d": 0,
+     "c": "Ders çalışmak insanın seçimidir."
+    },
+    {
+     "s": "Rızık; sağlık, bilgi ve yetenek gibi nimetleri de kapsar.",
+     "dy": true,
+     "c": "Rızık yalnızca yiyecek içecek değildir."
+    },
+    {
+     "s": "Allah'ın her şeyi kapsayan sınırsız iradesine ne denir?",
+     "o": [
+      "Külli irade",
+      "Cüz'i irade",
+      "Tevekkül",
+      "Ecel"
+     ],
+     "d": 0,
+     "c": "Külli irade Allah'a aittir."
     }
    ]
   }

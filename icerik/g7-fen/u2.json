@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kuvvet cismi <b>kendi doğrultusunda</b> hareket ettirirse iş yapılır.</li><li>İş = kuvvet × yol (W = F × x); birimi joule (J).</li><li>Cisim hareket etmiyorsa ya da kuvvet hareket yönüne dikse iş <b>sıfırdır</b>.</li></ul>"
+    },
+    {
      "b": "Fiziksel anlamda iş",
      "h": "<p>Bir cisme uygulanan kuvvet, cismi <b>kuvvet doğrultusunda</b> hareket ettirirse fiziksel anlamda <b>iş</b> yapılmış olur.</p><p style='text-align:center'><b>İş = kuvvet × kuvvet doğrultusunda alınan yol</b> (W = F × x)</p><p>Birimi <b>joule (J)</b>: 1 J = 1 N × 1 m.</p>"
     },
     {
      "b": "İş yapılmayan durumlar",
      "h": "<ul><li>Kuvvet uygulandığı hâlde cisim hareket etmiyorsa (duvarı itmek): iş = 0</li><li>Kuvvet ile hareket doğrultusu birbirine dikse (çantayı elde tutup yatay yürümek): iş = 0</li><li>Kuvvet uygulanmadan hareket (sürtünmesiz ortamda kendiliğinden kayma): iş = 0</li></ul><p class='not'>Günlük hayattaki \"iş\" ile fiziksel iş aynı değildir: ders çalışmak yorucudur ama fiziksel anlamda iş değildir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Duvarı itmek yorucu olsa da duvar hareket etmediği için fiziksel anlamda iş <b>yapılmaz</b>.</li><li>Çantayı elde tutup yatay yürürken çantaya iş yapılmaz (kuvvet yukarı, hareket yatay).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
      ],
      "c": "150 ÷ 30.",
      "num": true
+    },
+    {
+     "s": "40 N'luk kuvvetle bir kutu kuvvet doğrultusunda 5 m çekilirse kaç J iş yapılır?",
+     "o": [
+      "200",
+      "45",
+      "8",
+      "35"
+     ],
+     "d": 0,
+     "c": "W = 40 × 5 = 200 J."
+    },
+    {
+     "s": "Kitabı yerden alıp rafa koymak fiziksel anlamda iştir.",
+     "dy": true,
+     "c": "Kuvvet doğrultusunda yer değiştirme var."
+    },
+    {
+     "s": "Hangisinde fiziksel anlamda iş yapılmaz?",
+     "o": [
+      "Ağır bir kutuyu yerinden oynatamadan itmek",
+      "Bisikleti iterek yürütmek",
+      "Kovayı kuyudan çekmek",
+      "Topu havaya atmak"
+     ],
+     "d": 0,
+     "c": "Cisim hareket etmezse iş yapılmaz."
+    },
+    {
+     "s": "1 joule hangisine eşittir?",
+     "o": [
+      "1 N × 1 m",
+      "1 N ÷ 1 m",
+      "1 kg × 1 m",
+      "1 N × 1 s"
+     ],
+     "d": 0,
+     "c": "J = N · m."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Kinetik enerji</b> hareket enerjisidir; kütleye ve sürate bağlıdır.</li><li><b>Çekim potansiyel enerjisi</b> yükseklikten gelir; kütleye ve yüksekliğe bağlıdır.</li><li><b>Esneklik potansiyel enerjisi</b> gerilen ya da sıkışan cisimde depolanır (yay, sapan).</li><li>Enerji yoktan var edilemez, yok edilemez; yalnızca dönüşür.</li></ul>"
+    },
+    {
      "b": "Enerji türleri",
      "h": "<p><b>Enerji</b>, iş yapabilme yeteneğidir; birimi joule'dür.</p><table class='t'><tr><th>Enerji</th><th>Tanım</th><th>Bağlı olduğu</th><th>Örnek</th></tr><tr><td>Kinetik</td><td>Hareket enerjisi</td><td>Kütle ve sürat</td><td>Koşan çocuk, akan su</td></tr><tr><td>Çekim potansiyel</td><td>Yükseklikten dolayı depolanan</td><td>Kütle ve yükseklik</td><td>Daldaki elma, barajdaki su</td></tr><tr><td>Esneklik potansiyel</td><td>Şekil değiştiren cisimde depolanan</td><td>Esneme/sıkışma miktarı</td><td>Gerilmiş yay, sapan, ok</td></tr></table>"
     },
     {
      "b": "Enerji dönüşümü ve korunumu",
      "h": "<p>Enerji yoktan var edilemez, var olan enerji yok edilemez; yalnızca bir türden başka türe <b>dönüşür</b>.</p><ul><li>Yukarıdan düşen top: potansiyel → kinetik</li><li>Yukarı atılan top: kinetik → potansiyel</li><li>Salıncak: potansiyel ↔ kinetik</li></ul><p>Sürtünme varsa enerjinin bir kısmı <b>ısıya</b> dönüşür; bu yüzden salıncak zamanla durur. Toplam enerji yine korunur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kinetik enerji yüksekliğe <b>bağlı değildir</b>.</li><li>Düşen cisimde potansiyel enerji azalır, kinetik enerji artar.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "kinetik"
      ],
      "c": "Kinetik enerji."
+    },
+    {
+     "s": "Barajda biriken suyun sahip olduğu enerji hangisidir?",
+     "o": [
+      "Çekim potansiyel enerjisi",
+      "Kinetik enerji",
+      "Esneklik potansiyel enerjisi",
+      "Ses enerjisi"
+     ],
+     "d": 0,
+     "c": "Yükseklikte depolanan enerji."
+    },
+    {
+     "s": "Kütlesi aynı olan iki araçtan daha hızlı gidenin kinetik enerjisi daha büyüktür.",
+     "dy": true,
+     "c": "Kinetik enerji sürate bağlıdır."
+    },
+    {
+     "s": "Yukarı fırlatılan top yükselirken enerjisi nasıl dönüşür?",
+     "o": [
+      "Kinetik → potansiyel",
+      "Potansiyel → kinetik",
+      "Esneklik → kinetik",
+      "Hiç dönüşmez"
+     ],
+     "d": 0,
+     "c": "Yavaşlar ve yükselir: kinetik azalır, potansiyel artar."
+    },
+    {
+     "s": "Kurulmuş bir oyuncak arabanın yayında hangi enerji depolanır?",
+     "o": [
+      "Esneklik potansiyel enerjisi",
+      "Çekim potansiyel enerjisi",
+      "Isı enerjisi",
+      "Işık enerjisi"
+     ],
+     "d": 0,
+     "c": "Sıkışan yayda esneklik potansiyel enerjisi."
     }
    ]
   }

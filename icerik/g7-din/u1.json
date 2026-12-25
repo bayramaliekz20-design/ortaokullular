@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Duyularla algılanamayan âleme <b>gayb</b> denir; melek, cin ve şeytan bu varlıklardandır.</li><li>Melekler nurdan yaratılmıştır, Allah'a isyan etmez; cinler ateşten yaratılmıştır ve sorumludur.</li><li>Dört büyük melek: Cebrail (vahiy), Mikail (tabiat olayları), İsrafil (sûr), Azrail (ölüm).</li><li>Amelleri yazan meleklere <b>Kirâmen Kâtibîn</b> denir.</li></ul>"
+    },
+    {
      "b": "Görünen ve görünmeyen varlıklar",
      "h": "<p>Evrende duyularımızla algılayabildiğimiz varlıklar (insan, hayvan, bitki) yanında algılayamadığımız varlıklar da vardır. Duyularla algılanamayan âleme <b>gayb</b> denir. Melekler, cinler ve şeytan bu varlıklardandır.</p><table class='t'><tr><th>Varlık</th><th>Özelliği</th></tr><tr><td>Melek</td><td>Nurdan yaratılmış; Allah'a isyan etmez</td></tr><tr><td>Cin</td><td>Ateşten yaratılmış; iradesi vardır, sorumludur</td></tr><tr><td>Şeytan</td><td>İnsanı kötülüğe çağıran, Allah'ın rahmetinden kovulmuş varlık</td></tr></table>"
     },
     {
      "b": "Melekler ve görevleri",
      "h": "<p>Meleklere iman, imanın şartlarındandır. Melekler yemez, içmez, uyumaz; erkeklik-dişilik özellikleri yoktur.</p><table class='t'><tr><th>Melek</th><th>Görevi</th></tr><tr><td>Cebrail</td><td>Vahiy getirmek</td></tr><tr><td>Mikail</td><td>Tabiat olaylarını yönetmek</td></tr><tr><td>İsrafil</td><td>Sûr'a üflemek (kıyameti başlatmak)</td></tr><tr><td>Azrail</td><td>Ölüm meleği; canları almak</td></tr><tr><td>Kirâmen Kâtibîn</td><td>İnsanların iyi ve kötü amellerini yazmak</td></tr><tr><td>Münker ve Nekir</td><td>Kabirde sorgulamak</td></tr><tr><td>Hafaza melekleri</td><td>İnsanları korumak</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tabiat olaylarını yöneten melek <b>Mikail</b>'dir; Azrail ölümle görevlidir.</li><li>Cinlerin iradesi vardır; meleklerin isyan etme özelliği yoktur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "gayp"
      ],
      "c": "Gayb."
+    },
+    {
+     "s": "Sûra üfleyerek kıyameti başlatacak melek hangisidir?",
+     "o": [
+      "İsrafil",
+      "Cebrail",
+      "Mikail",
+      "Azrail"
+     ],
+     "d": 0,
+     "c": "Sûr: İsrafil."
+    },
+    {
+     "s": "Cinlerin iradesi vardır ve sorumludurlar.",
+     "dy": true,
+     "c": "Cinler sorumlu varlıklardır."
+    },
+    {
+     "s": "Ölüm meleği hangisidir?",
+     "o": [
+      "Azrail",
+      "İsrafil",
+      "Mikail",
+      "Cebrail"
+     ],
+     "d": 0,
+     "c": "Azrail can almakla görevlidir."
+    },
+    {
+     "s": "Melekler neyden yaratılmıştır?",
+     "o": [
+      "Nurdan",
+      "Ateşten",
+      "Topraktan",
+      "Sudan"
+     ],
+     "d": 0,
+     "c": "Melekler nurdan yaratılmıştır."
     }
    ]
   },
@@ -108,6 +154,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ahiret aşamaları: ölüm → kabir (berzah) → kıyamet → ba's (diriliş) → haşir → mizan → hesap → sırat → cennet/cehennem.</li><li><b>Mizan</b> amellerin tartılması, <b>haşir</b> hesap için toplanma, <b>sırat</b> köprüdür.</li><li>Ahiret inancı insana sorumluluk bilinci ve adalet duygusu kazandırır.</li></ul>"
+    },
+    {
      "b": "Ahiret hayatının aşamaları",
      "h": "<table class='t'><tr><th>Aşama</th><th>Açıklama</th></tr><tr><td>Ölüm</td><td>Dünya hayatının sona ermesi</td></tr><tr><td>Kabir (berzah)</td><td>Ölüm ile yeniden diriliş arasındaki hayat</td></tr><tr><td>Kıyamet</td><td>Evrenin düzeninin bozulup dünya hayatının sona ermesi</td></tr><tr><td>Ba's (yeniden diriliş)</td><td>Bütün insanların yeniden diriltilmesi</td></tr><tr><td>Haşir</td><td>İnsanların hesap için toplanması</td></tr><tr><td>Mizan</td><td>Amellerin tartılması</td></tr><tr><td>Hesap</td><td>Dünyada yapılanların sorgulanması</td></tr><tr><td>Sırat</td><td>Cehennem üzerinde kurulu köprü</td></tr><tr><td>Cennet / Cehennem</td><td>Ebedî mutluluk / ceza yurdu</td></tr></table>"
     },
@@ -118,6 +168,10 @@
     {
      "b": "Bir sure öğreniyorum: Nâs suresi",
      "h": "<p><b>Nâs suresi</b> Kur'an-ı Kerim'in 114. suresidir; 6 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> De ki: İnsanların Rabbine, insanların hükümdarına, insanların ilahına sığınırım; sinsi vesvesecinin, insanların kalplerine kötü düşünceler fısıldayanın kötülüğünden. O vesveseci cinlerden de olabilir, insanlardan da.</p><p><b>Bize öğrettikleri:</b> Kötü düşüncelerden ve kötü telkinlerden Allah'a sığınmak; çevremizdeki kötü yönlendirmelere karşı dikkatli olmak.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kabir hayatına <b>berzah</b> denir; haşir toplanmadır.</li><li>Ba's yeniden diriliş, kıyamet evren düzeninin bozulmasıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -204,6 +258,33 @@
      ],
      "d": 3,
      "c": "Son sure, 114."
+    },
+    {
+     "s": "Ölüm ile yeniden diriliş arasındaki hayata ne denir?",
+     "o": [
+      "Berzah (kabir hayatı)",
+      "Haşir",
+      "Mizan",
+      "Sırat"
+     ],
+     "d": 0,
+     "c": "Kabir hayatı: berzah."
+    },
+    {
+     "s": "Ahiret inancı insanın davranışlarına dikkat etmesini sağlar.",
+     "dy": true,
+     "c": "Sorumluluk bilinci kazandırır."
+    },
+    {
+     "s": "Evrendeki düzenin bozulup dünya hayatının sona ermesine ne denir?",
+     "o": [
+      "Kıyamet",
+      "Ba's",
+      "Hesap",
+      "Haşir"
+     ],
+     "d": 0,
+     "c": "Kıyamet."
     }
    ]
   }

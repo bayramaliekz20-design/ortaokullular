@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Zekât</b>, zengin sayılan Müslümanın malının belli bir kısmını ihtiyaç sahiplerine vermesidir; mali bir ibadettir.</li><li>Şartları: Müslüman, akıllı, ergen olmak; nisap miktarı mala sahip olmak; mal üzerinden bir yıl geçmesi.</li><li>Para ve ticaret mallarında oran <b>kırkta bir</b>dir (%2,5).</li><li>Toprak ürünlerinden verilen zekâta <b>öşür</b> denir.</li></ul>"
+    },
+    {
      "b": "Zekât nedir?",
      "h": "<p><b>Zekât</b>, dinen zengin sayılan Müslümanın malının belli bir kısmını, Allah rızası için ihtiyaç sahiplerine vermesidir. İslam'ın beş şartından biridir ve <b>mali bir ibadettir</b>.</p><p>Kelime anlamı: <i>artma, bereket, temizlenme</i>.</p>"
     },
     {
      "b": "Zekâtın farz olmasının şartları",
      "h": "<table class='t'><tr><th>Şart</th><th>Açıklama</th></tr><tr><td>Müslüman olmak</td><td>Gayrimüslime zekât farz değildir</td></tr><tr><td>Akıllı ve ergen (buluğ çağına girmiş) olmak</td><td>Akıl hastası ve çocuklar sorumlu değildir (Hanefi görüşü)</td></tr><tr><td>Nisap miktarı mala sahip olmak</td><td>Temel ihtiyaçlar ve borçlar dışında en az 80,18 g altın veya değerinde mal</td></tr><tr><td>Malın üzerinden bir yıl geçmesi</td><td>Kameri (hicri) takvime göre</td></tr><tr><td>Malın artıcı (nema) özellikte olması</td><td>Para, altın, ticaret malı, hayvan gibi</td></tr></table><p>Para, altın ve ticaret mallarının zekâtı <b>kırkta bir</b> ({{1/40}}), yani <b>%2,5</b> oranındadır. Toprak ürünlerinin zekâtına <b>öşür</b> denir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kırkta bir = %2,5'tir; %4 değildir. 40 000 TL için 1 000 TL verilir.</li><li>Nisap hesabında temel ihtiyaçlar ve borçlar <b>düşülür</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -102,6 +110,38 @@
       "2000"
      ],
      "c": "80 000 ÷ 40 = 2000."
+    },
+    {
+     "s": "40 000 TL ticaret malı için verilmesi gereken zekât kaç TL'dir?",
+     "o": [
+      "1 000",
+      "4 000",
+      "400",
+      "2 000"
+     ],
+     "d": 0,
+     "c": "40 000 ÷ 40 = 1 000 TL."
+    },
+    {
+     "s": "Zekât mali bir ibadettir.",
+     "dy": true,
+     "c": "Mal ile yapılan ibadettir."
+    },
+    {
+     "s": "Hangisi zekâtın farz olmasının şartlarından biridir?",
+     "o": [
+      "Malın üzerinden bir yıl geçmesi",
+      "Evli olmak",
+      "Hacca gitmiş olmak",
+      "Belli bir mesleği olmak"
+     ],
+     "d": 0,
+     "c": "Mal üzerinden kameri takvimle bir yıl geçmelidir."
+    },
+    {
+     "s": "Zekât kelimesi artma, bereket ve temizlenme anlamlarına gelir.",
+     "dy": true,
+     "c": "Sözlük anlamı budur."
     }
    ]
   },
@@ -116,12 +156,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Zekât verilecek <b>sekiz</b> grup Tevbe suresi 60. ayette sayılır: fakirler, yoksullar, borçlular, yolda kalmışlar…</li><li>Kişi zekâtını anne-babasına, çocuklarına, torunlarına ve eşine veremez; kardeşlerine verebilir.</li><li><b>Sadaka</b>: gönüllü her türlü iyilik; güler yüz bile sadakadır.</li><li><b>Fitre</b>: Ramazan bayramı namazından önce verilen sadaka. <b>Sadaka-i cariye</b>: sevabı süren hayır (çeşme, okul).</li></ul>"
+    },
+    {
      "b": "Zekât kimlere verilir? (Tevbe suresi, 60. ayet)",
      "h": "<ol><li>Fakirler</li><li>Yoksullar (miskinler)</li><li>Zekât toplamakla görevli olanlar</li><li>Kalpleri İslam'a ısındırılmak istenenler</li><li>Esaret altında olanlar (köleler)</li><li>Borçlular</li><li>Allah yolunda olanlar</li><li>Yolda kalmışlar</li></ol><p class='not'>Kişi zekâtını <b>anne-babasına, dede-ninesine, çocuklarına, torunlarına ve eşine</b> veremez; çünkü bunların bakımı zaten onun sorumluluğundadır. <b>Kardeşlere</b> ve diğer akrabalara verilebilir.</p>"
     },
     {
      "b": "Sadaka ve fitre",
      "h": "<table class='t'><tr><th>Kavram</th><th>Açıklama</th></tr><tr><td>Sadaka</td><td>Allah rızası için gönüllü olarak yapılan her türlü yardım. Güler yüz, yoldaki engeli kaldırmak da sadakadır.</td></tr><tr><td>Sadaka-i cariye</td><td>Sevabı sürekli devam eden sadaka: çeşme, okul, kütüphane yaptırmak, faydalı bilgi bırakmak</td></tr><tr><td>Fitre (sadaka-i fıtr)</td><td>Ramazan ayında, bayram namazından önce verilmesi gereken sadaka; durumu iyi olan her Müslüman kendisi ve bakmakla yükümlü olduğu kişiler için verir</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Zekât <b>kardeşe</b> verilebilir; anne-babaya ve çocuğa verilemez.</li><li>Sadaka yalnızca para yardımı değildir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -198,6 +246,38 @@
       "8"
      ],
      "c": "Tevbe 60'ta sekiz sınıf sayılır."
+    },
+    {
+     "s": "Yaptıran kişinin ölümünden sonra da sevabı devam eden hayırlara ne denir?",
+     "o": [
+      "Sadaka-i cariye",
+      "Fitre",
+      "Öşür",
+      "Nisap"
+     ],
+     "d": 0,
+     "c": "Çeşme, okul, kütüphane gibi."
+    },
+    {
+     "s": "Kişi zekâtını kendi çocuğuna verebilir.",
+     "dy": false,
+     "c": "Çocuğun bakımı zaten onun sorumluluğundadır."
+    },
+    {
+     "s": "Hangisi zekât verilecek yerlerden biridir?",
+     "o": [
+      "Borçlular",
+      "Zengin komşular",
+      "Kendi anne ve babası",
+      "Kendi eşi"
+     ],
+     "d": 0,
+     "c": "Borçlular sekiz gruptan biridir."
+    },
+    {
+     "s": "Fitre Ramazan bayramı namazından önce verilmelidir.",
+     "dy": true,
+     "c": "Bayram namazından önce verilmesi gerekir."
     }
    ]
   },
@@ -212,12 +292,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hz. Şuayb <b>Medyen</b> halkına gönderildi.</li><li>Medyen halkı ticarette <b>ölçü ve tartıda hile</b> yapıyordu; Hz. Şuayb onları dürüstlüğe çağırdı.</li><li><b>Mâûn suresi</b> (107. sure, 7 ayet) yetimi itip yoksulu doyurmayanları ve gösteriş için ibadet edenleri eleştirir.</li></ul>"
+    },
+    {
      "b": "Hz. Şuayb (a.s.)",
      "h": "<p>Hz. Şuayb, <b>Medyen</b> halkına gönderilmiş bir peygamberdir. Medyen halkı ticaretle uğraşıyor, <b>ölçü ve tartıda hile</b> yapıyordu.</p><p>Hz. Şuayb onları tek Allah'a inanmaya, <b>ölçüyü ve tartıyı tam yapmaya</b>, insanların hakkını yememeye çağırdı. Halk onu dinlemedi ve helak oldu.</p><p>Ders: Ticarette dürüstlük, kul hakkına saygı.</p>"
     },
     {
      "b": "Mâûn suresi (107. sure, 7 ayet)",
      "h": "<p>Anlamı: \"Dini yalanlayanı gördün mü? İşte o, yetimi itip kakar. Yoksulu doyurmaya teşvik etmez. Yazıklar olsun o namaz kılanlara ki onlar namazlarını ciddiye almazlar. Onlar gösteriş yaparlar ve <b>en küçük yardımı</b> bile engellerler.\"</p><p>Ana fikir: Gerçek inanç, ibadetle birlikte <b>yardımlaşmayı</b> ve <b>ihtiyaç sahiplerini gözetmeyi</b> gerektirir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hz. Şuayb kıssasının dersi ticarette dürüstlük ve <b>kul hakkı</b>dır.</li><li>Mâûn \"en küçük yardım\" demektir; sure yardımlaşmanın önemini vurgular.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -294,6 +382,38 @@
       "107"
      ],
      "c": "107. sure."
+    },
+    {
+     "s": "Hz. Şuayb kıssasından çıkarılacak en önemli ders hangisidir?",
+     "o": [
+      "Ticarette dürüst olmak",
+      "Uzun yolculuk yapmak",
+      "Çok mal biriktirmek",
+      "Kervanla ticaret yapmak"
+     ],
+     "d": 0,
+     "c": "Ölçü ve tartıda hile yapılmamalıdır."
+    },
+    {
+     "s": "Mâûn suresi yetimlere ve yoksullara karşı duyarsızlığı eleştirir.",
+     "dy": true,
+     "c": "Sure yardımlaşmayı öğütler."
+    },
+    {
+     "s": "Mâûn kelimesinin anlamı hangisidir?",
+     "o": [
+      "En küçük yardım",
+      "Zaman",
+      "Bolluk",
+      "Ölçü"
+     ],
+     "d": 0,
+     "c": "Mâûn: küçük yardım, ödünç verilen eşya."
+    },
+    {
+     "s": "Medyen halkı Hz. Şuayb'ın uyarılarına uymuştur.",
+     "dy": false,
+     "c": "Halk uyarıları dinlemedi."
     }
    ]
   }

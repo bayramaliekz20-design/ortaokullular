@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bir bölgedeki canlı türlerinin çeşitliliğine <b>biyoçeşitlilik</b> denir.</li><li>Türkiye farklı iklimleri sayesinde biyoçeşitlilik bakımından zengindir.</li><li><b>Endemik</b> tür yalnızca belirli bir bölgede yaşar: Van kedisi, Ankara keçisi, inci kefali.</li><li>Tehditler: habitat kaybı, kirlilik, kaçak avcılık, istilacı türler, iklim değişikliği.</li></ul>"
+    },
+    {
      "b": "Biyoçeşitlilik",
      "h": "<p>Bir bölgedeki canlı türlerinin çeşitliliğine <b>biyoçeşitlilik</b> denir. Türkiye; üç farklı iklim bölgesi, dağlar, göller ve denizler sayesinde biyoçeşitlilik bakımından zengindir. Pek çok <b>endemik</b> (yalnızca belirli bir bölgede yaşayan) türe sahiptir: Ankara keçisi, Van kedisi, Van balığı (inci kefali), sığla ağacı.</p><p><b>Önemi</b>: Besin, ilaç, temiz hava ve su; ekosistemlerin dengesi; tozlaşma; ekonomik değer.</p>"
     },
     {
      "b": "Tehditler",
      "h": "<table class='t'><tr><th>Tehdit</th><th>Örnek</th></tr><tr><td>Yaşam alanlarının yok edilmesi</td><td>Ormanların kesilmesi, sulak alanların kurutulması</td></tr><tr><td>Kirlilik</td><td>Hava, su, toprak kirliliği; plastik atıklar</td></tr><tr><td>Aşırı avlanma</td><td>Yasa dışı avcılık, küçük balıkların avlanması</td></tr><tr><td>İklim değişikliği</td><td>Küresel ısınma, kuraklık</td></tr><tr><td>İstilacı türler</td><td>Bir bölgeye dışarıdan gelen türlerin yerli türleri yok etmesi</td></tr><tr><td>Orman yangınları</td><td>Dikkatsizlik, anız yakma</td></tr></table><p>Koruma: milli parklar, av yasakları, gen bankaları (tohum bankası), bilinçli tüketim.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İstilacı türler yerli türler için <b>zararlı</b> olabilir.</li><li>Milli parklar ve tohum bankaları biyoçeşitliliği korur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "biyolojik çeşitlilik"
      ],
      "c": "Biyoçeşitlilik."
+    },
+    {
+     "s": "Hangisi Türkiye'ye özgü endemik bir türdür?",
+     "o": [
+      "Van kedisi",
+      "Kanguru",
+      "Panda",
+      "Kutup ayısı"
+     ],
+     "d": 0,
+     "c": "Van kedisi endemiktir."
+    },
+    {
+     "s": "Kaçak avcılık biyoçeşitliliği tehdit eder.",
+     "dy": true,
+     "c": "Türlerin azalmasına yol açar."
+    },
+    {
+     "s": "Bitki tohumlarının gelecek için saklandığı yere ne denir?",
+     "o": [
+      "Tohum bankası",
+      "Hayvanat bahçesi",
+      "Sera",
+      "Botanik müze"
+     ],
+     "d": 0,
+     "c": "Tohum bankası."
+    },
+    {
+     "s": "Biyoçeşitliliğin korunması için hangisi yapılmalıdır?",
+     "o": [
+      "Doğal yaşam alanlarını korumak",
+      "Ormanları kesmek",
+      "Atıkları göle atmak",
+      "Kaçak avlanmak"
+     ],
+     "d": 0,
+     "c": "Habitat korunmalıdır."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kömür ve odun yakmak hava kirliliğine, asit yağmuruna ve ormanların azalmasına yol açar.</li><li>Havasız ortamda <b>karbon monoksit</b> oluşur: renksiz, kokusuz ve zehirlidir.</li><li>Çözümler: ısı yalıtımı, kaliteli yakıt, yenilenebilir enerji, baca temizliği.</li><li>Kükürtlü gazlar yağmurla birleşince <b>asit yağmuru</b> oluşur.</li></ul>"
+    },
+    {
      "b": "Yakıtlar ve etkileri",
      "h": "<table class='t'><tr><th>Yakıt</th><th>Etki</th></tr><tr><td>Kömür</td><td>Kükürt dioksit ve is; hava kirliliği, solunum hastalıkları, asit yağmuru</td></tr><tr><td>Odun</td><td>Duman ve is; ormanların azalması</td></tr><tr><td>Doğal gaz</td><td>Daha temiz yanar ama yine de karbon dioksit salar</td></tr><tr><td>Fuel-oil</td><td>Hava kirliliği</td></tr></table><p>Kömür sobası ve doğal gaz cihazlarında havasız ortamda <b>karbon monoksit</b> oluşur. Renksiz ve kokusuzdur, <b>zehirlidir</b>. Önlem: bacaların temizliği, ortamın havalandırılması, karbon monoksit dedektörü.</p>"
     },
     {
      "b": "Çözümler",
      "h": "<ul><li>Yenilenebilir enerji kaynakları: güneş, rüzgâr, jeotermal</li><li>Evlerde ısı yalıtımı (daha az yakıt)</li><li>Toplu taşıma, bisiklet</li><li>Ağaçlandırma</li><li>Kaliteli yakıt ve filtreli bacalar</li></ul><p>Bir çevre problemi çözülürken: <b>problemi tanımla → nedenleri araştır → çözüm önerileri üret → uygula → sonucu değerlendir</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Karbon monoksit <b>kokusuzdur</b>; fark edilmeden zehirlenmeye yol açar.</li><li>Doğal gaz daha temiz yanar ama karbondioksit salar.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "asit yagmuru"
      ],
      "c": "Asit yağmuru."
+    },
+    {
+     "s": "Karbon monoksit zehirlenmesini önlemek için hangisi yapılmalıdır?",
+     "o": [
+      "Bacaları düzenli temizletmek",
+      "Pencereleri hiç açmamak",
+      "Sobayı gece kapatmadan uyumak",
+      "Bacayı kapatmak"
+     ],
+     "d": 0,
+     "c": "Baca temizliği ve havalandırma önemlidir."
+    },
+    {
+     "s": "Asit yağmurları ormanlara ve tarihî yapılara zarar verir.",
+     "dy": true,
+     "c": "Asit yağmuru aşındırır."
+    },
+    {
+     "s": "Hangisi ısınmada daha temiz bir seçenektir?",
+     "o": [
+      "Güneş enerjisi",
+      "Kalitesiz kömür",
+      "Islak odun",
+      "Lastik yakmak"
+     ],
+     "d": 0,
+     "c": "Güneş enerjisi kirletmez."
+    },
+    {
+     "s": "Evlerde yalıtım yapılmasının yararı hangisidir?",
+     "o": [
+      "Yakıt tüketimini azaltır",
+      "Hava kirliliğini artırır",
+      "Isıyı dışarı atar",
+      "Elektrik faturasını artırır"
+     ],
+     "d": 0,
+     "c": "Isı kaybı azalır."
     }
    ]
   }

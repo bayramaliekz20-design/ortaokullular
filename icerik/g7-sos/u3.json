@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Osmanlı Beyliği 1299'da Söğüt-Domaniç çevresinde <b>Osman Bey</b> tarafından kuruldu.</li><li>Büyüme politikaları: istimalet (hoşgörü), iskân (Türkmen yerleştirme), tımar, devşirme.</li><li>İstanbul 1453'te II. Mehmet (Fatih) tarafından fethedildi.</li><li>Halifelik Yavuz Sultan Selim döneminde Osmanlıya geçti (1517); Preveze (1538) ile Akdeniz'de üstünlük sağlandı.</li></ul>"
+    },
+    {
      "b": "Kuruluş ve politikalar",
      "h": "<p>Osmanlı Beyliği 1299'da Söğüt-Domaniç çevresinde <b>Osman Bey</b> tarafından kuruldu. Bir beylikten <b>cihan devletine</b> (dünya devleti) dönüşmesini sağlayan politikalar:</p><table class='t'><tr><th>Politika</th><th>Açıklama</th></tr><tr><td>İstimalet</td><td>Fethedilen yerlerde halka hoşgörü ve adaletli davranarak gönlünü kazanmak</td></tr><tr><td>İskân</td><td>Fethedilen yerlere Türkmen nüfusu yerleştirmek</td></tr><tr><td>Tımar sistemi</td><td>Toprak gelirini askerlere vererek atlı asker (tımarlı sipahi) yetiştirmek</td></tr><tr><td>Devşirme</td><td>Hristiyan ailelerin çocuklarını eğitip asker ve devlet adamı yetiştirmek (yeniçeri)</td></tr><tr><td>Merkezî ve güçlü yönetim</td><td>Divan-ı Hümayun, kanunnameler, liyakat</td></tr></table>"
     },
     {
      "b": "Önemli fetihler",
      "h": "<table class='t'><tr><th>Olay</th><th>Yıl</th><th>Padişah</th><th>Sonuç</th></tr><tr><td>İstanbul'un fethi</td><td>1453</td><td>Fatih Sultan Mehmet</td><td>Bizans yıkıldı; Orta Çağ kapandı, Yeni Çağ başladı</td></tr><tr><td>Mercidabık ve Ridaniye</td><td>1516-1517</td><td>Yavuz Sultan Selim</td><td>Memlükler yıkıldı; halifelik Osmanlıya geçti; kutsal yerler</td></tr><tr><td>Mohaç</td><td>1526</td><td>Kanuni Sultan Süleyman</td><td>Macaristan alındı</td></tr><tr><td>Preveze Deniz Savaşı</td><td>1538</td><td>Kanuni (Barbaros Hayreddin Paşa)</td><td>Akdeniz bir Türk gölü hâline geldi</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Halifelik <b>Yavuz</b> döneminde geçti; Kanuni döneminde değil.</li><li><b>İstimalet</b> gönül kazanma, <b>iskân</b> yerleştirme politikasıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "tımar sistemi"
      ],
      "c": "Tımar sistemi."
+    },
+    {
+     "s": "Fethedilen yerlerde halka hoşgörülü davranarak gönlünü kazanma politikasına ne denir?",
+     "o": [
+      "İstimalet",
+      "İskân",
+      "Tımar",
+      "Devşirme"
+     ],
+     "d": 0,
+     "c": "İstimalet: gönül alma."
+    },
+    {
+     "s": "Halifelik Osmanlıya Yavuz Sultan Selim döneminde geçmiştir.",
+     "dy": true,
+     "c": "Mısır seferi sonrası (1517)."
+    },
+    {
+     "s": "İstanbul'u fetheden padişah kimdir?",
+     "o": [
+      "II. Mehmet (Fatih)",
+      "Yavuz Sultan Selim",
+      "Kanuni Sultan Süleyman",
+      "Orhan Bey"
+     ],
+     "d": 0,
+     "c": "1453'te Fatih Sultan Mehmet."
+    },
+    {
+     "s": "Preveze Deniz Savaşı'nda Osmanlı donanmasının komutanı kimdir?",
+     "o": [
+      "Barbaros Hayrettin Paşa",
+      "Piri Reis",
+      "Turgut Reis",
+      "Kılıç Ali Paşa"
+     ],
+     "d": 0,
+     "c": "1538 Preveze: Barbaros."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Coğrafi Keşifler, Rönesans-Reform, Sanayi Devrimi ve Fransız İhtilali Avrupa'yı değiştirdi.</li><li>Lale Devri: İbrahim Müteferrika ilk Türk matbaasını kurdu.</li><li>III. Selim Nizam-ı Cedit'i kurdu; II. Mahmut Yeniçeri Ocağı'nı kaldırdı (1826) ve ilk resmî gazete Takvim-i Vekayi'yi çıkardı.</li><li>Tanzimat Fermanı (1839) kanun önünde eşitlik; Kanun-ı Esasi (1876) ilk anayasa.</li></ul>"
+    },
+    {
      "b": "Avrupa'daki gelişmeler",
      "h": "<p>Avrupa'da <b>Coğrafi Keşifler</b> (sömürgecilik, ticaret yollarının değişmesi), <b>Rönesans</b> ve <b>Reform</b>, <b>Sanayi Devrimi</b> ve <b>Fransız İhtilali</b> (milliyetçilik) dünya dengelerini değiştirdi. Osmanlı ekonomik ve askerî açıdan geri kalmaya başladı; yenilik yapma ihtiyacı doğdu.</p>"
     },
     {
      "b": "Osmanlı'da yenilikler",
      "h": "<table class='t'><tr><th>Dönem</th><th>Yenilik</th></tr><tr><td>Lale Devri (1718-1730)</td><td>İbrahim Müteferrika ilk Türk matbaasını kurdu; Avrupa'ya geçici elçiler gönderildi</td></tr><tr><td>III. Selim</td><td>Nizam-ı Cedit ordusu; Avrupa başkentlerinde daimi elçilikler</td></tr><tr><td>II. Mahmut</td><td>Yeniçeri Ocağı kaldırıldı (1826); ilk resmî gazete Takvim-i Vekayi; nüfus sayımı; Sened-i İttifak (1808)</td></tr><tr><td>Tanzimat Fermanı (1839)</td><td>Can, mal, namus güvenliği; kanun önünde eşitlik</td></tr><tr><td>Islahat Fermanı (1856)</td><td>Gayrimüslimlere yeni haklar</td></tr><tr><td>I. Meşrutiyet (1876)</td><td>İlk anayasa Kanun-ı Esasi; ilk meclis (Meclis-i Mebusan)</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Nizam-ı Cedit <b>III. Selim</b> dönemindedir.</li><li>Yeniçeri Ocağı'nı kaldıran <b>II. Mahmut</b>'tur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -187,6 +241,44 @@
       "takvim-i vekâyi"
      ],
      "c": "Takvim-i Vekayi."
+    },
+    {
+     "s": "Nizam-ı Cedit ordusunu kuran padişah kimdir?",
+     "o": [
+      "III. Selim",
+      "II. Mahmut",
+      "II. Abdülhamit",
+      "III. Ahmet"
+     ],
+     "d": 0,
+     "c": "Nizam-ı Cedit: III. Selim."
+    },
+    {
+     "s": "Kanun-ı Esasi 1876'da ilan edilmiştir.",
+     "dy": true,
+     "c": "I. Meşrutiyet ile."
+    },
+    {
+     "s": "İlk Türk matbaası hangi dönemde kurulmuştur?",
+     "o": [
+      "Lale Devri",
+      "Tanzimat Dönemi",
+      "Kuruluş Dönemi",
+      "Meşrutiyet Dönemi"
+     ],
+     "d": 0,
+     "c": "1727'de Lale Devri'nde."
+    },
+    {
+     "s": "Avrupa'da milliyetçilik fikrini yayan olay hangisidir?",
+     "o": [
+      "Fransız İhtilali",
+      "Coğrafi Keşifler",
+      "Reform",
+      "Rönesans"
+     ],
+     "d": 0,
+     "c": "1789 Fransız İhtilali."
     }
    ]
   },
@@ -198,12 +290,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Mimar Sinan</b>: Şehzade (çıraklık), Süleymaniye (kalfalık), Selimiye (ustalık, Edirne).</li><li>Geleneksel sanatlar: hat, tezhip, ebru, minyatür, çini, halı-kilim.</li><li>Külliye: cami çevresinde medrese, imaret, darüşşifa, hamam ve kütüphane.</li><li>Evliya Çelebi Seyahatname'yi, Piri Reis Kitab-ı Bahriye'yi yazdı; loncalar esnafı düzenledi.</li></ul>"
+    },
+    {
      "b": "Mimari ve sanat",
      "h": "<p><b>Mimar Sinan</b>, Osmanlı'nın en büyük mimarıdır. Eserleri: <b>Şehzade Camii</b> (çıraklık), <b>Süleymaniye Camii</b> (kalfalık), <b>Selimiye Camii</b> (ustalık; Edirne).</p><p><b>Geleneksel sanatlar</b>: hat (güzel yazı), tezhip (süsleme), ebru (kâğıt süsleme), minyatür (küçük resim), çini (İznik, Kütahya), halı-kilim. <b>Külliye</b>: cami etrafında medrese, imaret (aşevi), darüşşifa, hamam, kütüphaneden oluşan yapı topluluğu.</p>"
     },
     {
      "b": "Bilim ve sosyal hayat",
      "h": "<table class='t'><tr><th>Kişi</th><th>Alan</th><th>Eser/katkı</th></tr><tr><td>Piri Reis</td><td>Denizcilik, harita</td><td>Kitab-ı Bahriye; Amerika'yı gösteren dünya haritası (1513)</td></tr><tr><td>Evliya Çelebi</td><td>Gezi</td><td>Seyahatname</td></tr><tr><td>Katip Çelebi</td><td>Bilim, bibliyografya</td><td>Keşfü'z-Zunun, Cihannüma</td></tr><tr><td>Ali Kuşçu</td><td>Astronomi, matematik</td><td>Fatih döneminde İstanbul'da dersler</td></tr><tr><td>Takiyüddin</td><td>Astronomi</td><td>İstanbul Rasathanesi</td></tr></table><p><b>Vakıflar</b> eğitim ve sosyal yardım hizmetleri verdi; <b>loncalar</b> esnafın üretim ve ticaret düzenini sağladı. Kahvehaneler, Karagöz-Hacivat ve meddah kültürel yaşamın parçasıydı.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Selimiye Camii <b>Edirne</b>'dedir; Süleymaniye İstanbul'dadır.</li><li><b>Ebru</b> su üzerinde boyayla yapılır; tezhip altın yaldızlı süslemedir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -276,6 +376,44 @@
       "piri reis"
      ],
      "c": "Piri Reis."
+    },
+    {
+     "s": "Mimar Sinan'ın 'kalfalık eserim' dediği yapı hangisidir?",
+     "o": [
+      "Süleymaniye Camii",
+      "Selimiye Camii",
+      "Şehzade Camii",
+      "Sultanahmet Camii"
+     ],
+     "d": 0,
+     "c": "Çıraklık Şehzade, kalfalık Süleymaniye, ustalık Selimiye."
+    },
+    {
+     "s": "Darüşşifa Osmanlı'da hastane olarak kullanılan yapıdır.",
+     "dy": true,
+     "c": "Darüşşifa = hastane."
+    },
+    {
+     "s": "Güzel yazı sanatına ne ad verilir?",
+     "o": [
+      "Hat",
+      "Ebru",
+      "Minyatür",
+      "Çini"
+     ],
+     "d": 0,
+     "c": "Hat sanatı."
+    },
+    {
+     "s": "Külliyelerde yoksullara yemek verilen bölüme ne denir?",
+     "o": [
+      "İmaret",
+      "Medrese",
+      "Darüşşifa",
+      "Kervansaray"
+     ],
+     "d": 0,
+     "c": "İmaret = aşevi."
     }
    ]
   }

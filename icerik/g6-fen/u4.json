@@ -22,6 +22,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Işığın yüzeye çarpıp geri dönmesine <b>yansıma</b> denir.</li><li>Düzgün yansımada (ayna, durgun su) net görüntü oluşur; dağınık yansımada (kâğıt, duvar) görüntü oluşmaz.</li><li>Gelme açısı = yansıma açısı; açılar <b>normal</b> ile ölçülür.</li><li>Düz ayna, çukur ayna (diş hekimi, far), tümsek ayna (dikiz aynası, market).</li></ul>"
+    },
+    {
      "b": "Yansıma",
      "h": "<p>Işığın bir yüzeye çarparak geri dönmesine <b>yansıma</b> denir.</p><ul><li><b>Düzgün yansıma</b>: Pürüzsüz yüzeylerde (ayna, durgun su); paralel gelen ışınlar paralel yansır, net görüntü oluşur.</li><li><b>Dağınık yansıma</b>: Pürüzlü yüzeylerde (kâğıt, duvar); ışınlar farklı yönlere yansır, görüntü oluşmaz. Cisimleri görmemizi sağlar.</li></ul>"
     },
@@ -32,6 +36,10 @@
     {
      "b": "Ayna çeşitleri",
      "h": "<table class='t'><tr><th>Ayna</th><th>Görüntü</th><th>Kullanım</th></tr><tr><td>Düz ayna</td><td>Cisimle aynı boyda, sağ-sol ters, aynaya uzaklığı cisimle eşit</td><td>Banyo, giyim aynası, periskop</td></tr><tr><td>Çukur ayna</td><td>Yakındaki cismi büyük gösterir; ışığı toplar</td><td>Diş hekimi aynası, makyaj aynası, el feneri, güneş ocağı</td></tr><tr><td>Tümsek ayna</td><td>Görüntüyü küçük ve geniş alanlı gösterir</td><td>Araç dikiz aynası, market güvenlik aynası, kavşak aynası</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Açılar yüzeyle değil, <b>normalle</b> ölçülür: yüzeyle 30° → gelme açısı 60°.</li><li>Tümsek ayna geniş alanı küçük gösterir: dikiz aynası.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -103,6 +111,44 @@
      ],
      "c": "Normal ile açı: 90 − 30.",
      "num": true
+    },
+    {
+     "s": "Araçların dikiz aynalarında hangi ayna kullanılır?",
+     "o": [
+      "Tümsek ayna",
+      "Çukur ayna",
+      "Düz ayna",
+      "Mercek"
+     ],
+     "d": 0,
+     "c": "Geniş görüş alanı sağlar."
+    },
+    {
+     "s": "Gelme açısı yansıma açısına eşittir.",
+     "dy": true,
+     "c": "Yansıma kuralı."
+    },
+    {
+     "s": "Yüzeyle 40° açı yapan ışının yansıma açısı kaç derecedir?",
+     "o": [
+      "50",
+      "40",
+      "90",
+      "80"
+     ],
+     "d": 0,
+     "c": "Normalle açı 90 − 40 = 50°."
+    },
+    {
+     "s": "Hangisinde düzgün yansıma olur?",
+     "o": [
+      "Durgun göl yüzeyi",
+      "Kâğıt",
+      "Duvar",
+      "Kumaş"
+     ],
+     "d": 0,
+     "c": "Pürüzsüz yüzey."
     }
    ]
   },
@@ -117,6 +163,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Işığın madde tarafından tutulmasına <b>soğurma</b> denir; soğurulan ışık genellikle ısıya dönüşür.</li><li>Koyu renkler ışığı daha çok soğurur ve daha çok ısınır.</li><li>Beyaz ışık prizmada 7 renge ayrılır.</li><li>Cisim kendi rengini yansıtır, diğer renkleri soğurur; siyah hepsini soğurur, beyaz hepsini yansıtır.</li></ul>"
+    },
+    {
      "b": "Soğurma",
      "h": "<p>Işığın madde tarafından tutulmasına <b>soğurma</b> denir. Soğurulan ışık enerjisi genellikle <b>ısıya</b> dönüşür.</p><p>Koyu renkli cisimler ışığı daha çok soğurur, daha çok ısınır. Bu yüzden yazın açık renk giysiler tercih edilir; güneş panelleri ve güneş enerjili su ısıtıcıları koyu renklidir.</p>"
     },
@@ -127,6 +177,10 @@
     {
      "b": "Güneş enerjisinin kullanımı",
      "h": "<ul><li>Güneş panelleri (ışık → elektrik)</li><li>Güneş enerjili su ısıtıcıları</li><li>Güneş ocakları (çukur ayna ile ışığı toplar)</li><li>Seralar, güneş enerjili hesap makinesi ve aydınlatma</li></ul><p>Güneş enerjisi <b>yenilenebilir</b> ve temiz bir enerji kaynağıdır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Mavi kitap kırmızı ışık altında <b>siyah</b> görünür; çünkü yansıtacak mavi ışık yoktur.</li><li>Yazın açık renk giysiler daha az ısınır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -199,6 +253,44 @@
       "soğurulma"
      ],
      "c": "Soğurma."
+    },
+    {
+     "s": "Beyaz bir gömlek kırmızı ışık altında hangi renkte görünür?",
+     "o": [
+      "Kırmızı",
+      "Beyaz",
+      "Siyah",
+      "Mavi"
+     ],
+     "d": 0,
+     "c": "Beyaz gelen tüm renkleri yansıtır; yalnızca kırmızı var."
+    },
+    {
+     "s": "Güneş panelleri ışığı iyi soğurması için koyu renklidir.",
+     "dy": true,
+     "c": "Koyu renk çok soğurur."
+    },
+    {
+     "s": "Kırmızı bir elma beyaz ışık altında hangi rengi yansıtır?",
+     "o": [
+      "Kırmızı",
+      "Yeşil",
+      "Mavi",
+      "Hepsini"
+     ],
+     "d": 0,
+     "c": "Kendi rengini yansıtır."
+    },
+    {
+     "s": "Yazın açık renkli giysiler giymenin nedeni hangisidir?",
+     "o": [
+      "Işığı daha az soğurmaları",
+      "Işığı daha çok soğurmaları",
+      "Daha ağır olmaları",
+      "Daha ucuz olmaları"
+     ],
+     "d": 0,
+     "c": "Açık renk az soğurur, az ısınır."
     }
    ]
   }

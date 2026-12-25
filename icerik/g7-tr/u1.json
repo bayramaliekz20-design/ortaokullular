@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Fiil iş, oluş, hareket ya da durum bildirir; köküne -mak/-mek getirilebilir.</li><li><b>İş fiili</b> bir nesneyi etkiler (okumak, kırmak); \"onu\" sorusuna cevap verir.</li><li><b>Durum fiili</b> nesne almaz, öznenin durumunu bildirir (uyumak, gülmek).</li><li><b>Oluş fiili</b> kendiliğinden, zamanla olan değişimi bildirir (sararmak, büyümek).</li></ul>"
+    },
+    {
      "b": "Fiil nedir?",
      "h": "<p><b>Fiil (eylem)</b>; iş, oluş, hareket ya da durum bildiren sözcüklerdir. Fiil köklerine \"-mak/-mek\" getirilebilir: koş-mak, düşün-mek. Fiiller kip ve kişi eki alarak cümlede <b>yüklem</b> olur: Koş-tu-m.</p>"
     },
     {
      "b": "Anlam özelliklerine göre fiiller",
      "h": "<table class='t'><tr><th>Tür</th><th>Özellik</th><th>Örnek</th></tr><tr><td>İş (kılış) fiili</td><td>Bir nesneyi etkiler; \"onu\" sorusuna cevap verir</td><td>okumak, yazmak, kırmak, boyamak</td></tr><tr><td>Durum fiili</td><td>Nesne almaz, öznenin durumunu bildirir</td><td>uyumak, gülmek, koşmak, oturmak</td></tr><tr><td>Oluş fiili</td><td>Belli bir zaman içinde kendiliğinden gerçekleşen değişim</td><td>büyümek, sararmak, acıkmak, yaşlanmak</td></tr></table><p class='not'>Pratik: Fiilin önüne \"onu\" getir. Anlamlıysa iş fiili (onu okudu); anlamsızsa durum veya oluş fiilidir (onu uyudu ✗). Oluşta bir değişim ve zaman vardır (yaprak sarardı).</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Onu …\" diye sorabiliyorsan iş fiilidir: onu kırdı ✔, onu uyudu ✘.</li><li>Oluş fiilinde değişim zamanla <b>kendiliğinden</b> olur: ağaç yeşerdi, saçları ağardı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "eylem"
      ],
      "c": "Fiil."
+    },
+    {
+     "s": "\"Çocuk mışıl mışıl uyudu.\" cümlesindeki fiil hangi türdendir?",
+     "o": [
+      "Durum fiili",
+      "İş fiili",
+      "Oluş fiili",
+      "Yardımcı fiil"
+     ],
+     "d": 0,
+     "c": "Nesne almaz, öznenin durumunu bildirir."
+    },
+    {
+     "s": "\"Kapıyı boyadı.\" cümlesindeki fiil iş fiilidir.",
+     "dy": true,
+     "c": "Onu (kapıyı) boyadı."
+    },
+    {
+     "s": "\"Bebek her geçen gün büyüyor.\" cümlesindeki fiil hangi türdendir?",
+     "o": [
+      "Oluş fiili",
+      "İş fiili",
+      "Durum fiili",
+      "Ek fiil"
+     ],
+     "d": 0,
+     "c": "Büyümek zamanla kendiliğinden olur."
+    },
+    {
+     "s": "\"Annem pastayı kesti.\" cümlesindeki fiilin türü hangisidir?",
+     "o": [
+      "İş fiili",
+      "Durum fiili",
+      "Oluş fiili",
+      "Yardımcı fiil"
+     ],
+     "d": 0,
+     "c": "Onu (pastayı) kesti."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Haber kipleri zaman bildirir: görülen geçmiş (-dı), öğrenilen geçmiş (-mış), şimdiki (-yor), gelecek (-acak), geniş (-r, -ar).</li><li>Geniş zamanın olumsuzu <b>-maz/-mez</b> ile yapılır.</li><li>Kişi ekleri fiilin kim tarafından yapıldığını gösterir: geldi-m, geldi-n, geldi-k…</li></ul>"
+    },
+    {
      "b": "Haber kipleri",
      "h": "<p><b>Kip</b>, fiilin zamanını veya dilek bildiren ektir. Haber kipleri fiilin yapıldığı zamanı bildirir.</p><table class='t'><tr><th>Kip</th><th>Ek</th><th>Örnek</th></tr><tr><td>Görülen geçmiş zaman</td><td>-dı, -di, -du, -dü, -tı...</td><td>çalış<b>tı</b></td></tr><tr><td>Öğrenilen (duyulan) geçmiş zaman</td><td>-mış, -miş, -muş, -müş</td><td>çalış<b>mış</b></td></tr><tr><td>Şimdiki zaman</td><td>-(ı)yor</td><td>çalış<b>ıyor</b></td></tr><tr><td>Gelecek zaman</td><td>-acak, -ecek</td><td>çalış<b>acak</b></td></tr><tr><td>Geniş zaman</td><td>-r, -ar, -er, -ır (olumsuzu -maz/-mez)</td><td>çalış<b>ır</b></td></tr></table>"
     },
     {
      "b": "Kişi ekleri",
      "h": "<table class='t'><tr><th>Kişi</th><th>Ek (geçmiş zaman)</th><th>Örnek</th></tr><tr><td>1. tekil (ben)</td><td>-m</td><td>geldi<b>m</b></td></tr><tr><td>2. tekil (sen)</td><td>-n</td><td>geldi<b>n</b></td></tr><tr><td>3. tekil (o)</td><td>—</td><td>geldi</td></tr><tr><td>1. çoğul (biz)</td><td>-k</td><td>geldi<b>k</b></td></tr><tr><td>2. çoğul (siz)</td><td>-nız</td><td>geldi<b>niz</b></td></tr><tr><td>3. çoğul (onlar)</td><td>-lar</td><td>geldi<b>ler</b></td></tr></table><p><b>Görülen geçmiş zaman</b> olayın bizzat görüldüğünü, <b>öğrenilen geçmiş zaman</b> ise başkasından duyulduğunu bildirir: \"Ali gelmiş.\" (duydum)</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>-mış</b> başkasından duyulan, <b>-dı</b> görülen geçmişi bildirir.</li><li>\"Gördük\" sözcüğünde -dü görülen geçmiş, -k 1. çoğul kişi ekidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -182,6 +236,44 @@
       "gelecek"
      ],
      "c": "Gelecek zaman."
+    },
+    {
+     "s": "\"Yağmur yağmış.\" cümlesindeki kip hangisidir?",
+     "o": [
+      "Öğrenilen geçmiş zaman",
+      "Görülen geçmiş zaman",
+      "Geniş zaman",
+      "Şimdiki zaman"
+     ],
+     "d": 0,
+     "c": "-mış duyulan geçmişi bildirir."
+    },
+    {
+     "s": "\"Yazacağız\" sözcüğünün kişisi hangisidir?",
+     "o": [
+      "1. çoğul (biz)",
+      "2. çoğul (siz)",
+      "3. tekil (o)",
+      "1. tekil (ben)"
+     ],
+     "d": 0,
+     "c": "-ız: biz."
+    },
+    {
+     "s": "\"Okur\" sözcüğünde geniş zaman eki vardır.",
+     "dy": true,
+     "c": "-ur geniş zaman ekidir."
+    },
+    {
+     "s": "Hangisinde şimdiki zaman eki vardır?",
+     "o": [
+      "çalışıyor",
+      "çalıştı",
+      "çalışacak",
+      "çalışmış"
+     ],
+     "d": 0,
+     "c": "-yor şimdiki zaman."
     }
    ]
   }

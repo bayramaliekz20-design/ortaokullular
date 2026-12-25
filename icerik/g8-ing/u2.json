@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Çok sevmek: adore, love. Sevmek: like, enjoy, be fond of, be keen on. Fark etmez: don't mind.</li><li>Sevmemek: don't like, dislike. Nefret etmek: hate, can't stand.</li><li>Tercih: <b>prefer A to B</b>; <b>would rather A than B</b>.</li></ul>"
+    },
+    {
      "b": "Sevme derecesi",
      "h": "<table class='t'><tr><th>İfade</th><th>Anlamı</th></tr><tr><td>adore / love</td><td>bayılmak / çok sevmek</td></tr><tr><td>like / enjoy / be fond of / be keen on</td><td>sevmek, hoşlanmak</td></tr><tr><td>don't mind</td><td>fark etmez, sorun etmem</td></tr><tr><td>don't like / dislike</td><td>sevmemek</td></tr><tr><td>hate / can't stand</td><td>nefret etmek, dayanamamak</td></tr></table><p class='not'>Bu fiillerden sonra fiil gelirse genellikle <b>V-ing</b> kullanılır: <i>I enjoy <b>reading</b>. She can't stand <b>waiting</b>. He is fond of <b>drawing</b>.</i></p>"
     },
     {
      "b": "Tercih belirtme",
      "h": "<ul><li><b>prefer A to B</b>: I prefer football <b>to</b> basketball.</li><li><b>prefer V-ing to V-ing</b>: I prefer reading <b>to</b> watching TV.</li><li><b>would rather + V1 + than + V1</b>: I would rather stay home <b>than</b> go out.</li></ul><p>Sebep vermek için: <i>because it is relaxing / exciting / boring …</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bu fiillerden sonra fiil genellikle <b>-ing</b> alır: I enjoy <b>reading</b>.</li><li>prefer ile <b>to</b>, would rather ile <b>than</b> kullanılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -101,6 +109,44 @@
       "to"
      ],
      "c": "prefer A to B."
+    },
+    {
+     "s": "\"She can't ____ waiting in long queues.\"",
+     "o": [
+      "stand",
+      "like",
+      "enjoy",
+      "prefer"
+     ],
+     "d": 0,
+     "c": "can't stand = dayanamamak."
+    },
+    {
+     "s": "\"I'm fond ____ playing the guitar.\"",
+     "o": [
+      "of",
+      "on",
+      "in",
+      "to"
+     ],
+     "d": 0,
+     "c": "be fond of."
+    },
+    {
+     "s": "\"I adore\" ifadesi \"I hate\" ifadesinden daha güçlü bir sevme bildirir.",
+     "dy": true,
+     "c": "adore = bayılmak; hate = nefret etmek."
+    },
+    {
+     "s": "\"I prefer swimming ____ running.\"",
+     "o": [
+      "to",
+      "than",
+      "from",
+      "of"
+     ],
+     "d": 0,
+     "c": "prefer A to B."
     }
    ]
   },
@@ -113,12 +159,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sıklık: always (%100) > usually > often > sometimes > rarely > never (%0).</li><li>Zarf ana fiilden <b>önce</b>, am/is/are'dan <b>sonra</b> gelir.</li><li>Geniş zamanda he/she/it ile fiile -s/-es eklenir; olumsuz ve soruda <b>does</b> kullanılır.</li></ul>"
+    },
+    {
      "b": "Sıklık zarfları (Adverbs of frequency)",
      "h": "<table class='t'><tr><th>Zarf</th><th>Yaklaşık sıklık</th></tr><tr><td>always</td><td>%100</td></tr><tr><td>usually</td><td>%80-90</td></tr><tr><td>often / frequently</td><td>%60-70</td></tr><tr><td>sometimes</td><td>%40-50</td></tr><tr><td>rarely / seldom</td><td>%10-20</td></tr><tr><td>never</td><td>%0</td></tr></table><p>Zarf <b>ana fiilden önce</b>, <b>am/is/are'dan sonra</b> gelir: <i>I <b>usually</b> get up at 7. She is <b>always</b> late.</i></p>"
     },
     {
      "b": "Geniş zaman (Simple Present)",
      "h": "<p>Alışkanlıklar ve rutinler için kullanılır. He/She/It ile fiile <b>-s/-es</b> eklenir.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>She watches TV.</td><td>She doesn't watch TV.</td><td>Does she watch TV?</td></tr><tr><td>They play games.</td><td>They don't play games.</td><td>Do they play games?</td></tr></table><p>Sıklık sorusu: <b>How often</b> do you go to the gym? — Twice a week.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"She always is late\" değil, <b>\"She is always late\"</b>.</li><li>does'tan sonra fiil yalın gelir: Does she <b>watch</b>…? (watches değil)</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -198,6 +252,44 @@
       "does not"
      ],
      "c": "Does ile sorulan soruya kısa cevap: No, he doesn't."
+    },
+    {
+     "s": "\"He ____ breakfast at 7 every morning.\"",
+     "o": [
+      "has",
+      "have",
+      "having",
+      "is have"
+     ],
+     "d": 0,
+     "c": "He ile fiil -s alır: has."
+    },
+    {
+     "s": "Which one means \"hiçbir zaman\"?",
+     "o": [
+      "never",
+      "often",
+      "usually",
+      "sometimes"
+     ],
+     "d": 0,
+     "c": "never = %0."
+    },
+    {
+     "s": "\"She doesn't likes coffee.\" cümlesi doğrudur.",
+     "dy": false,
+     "c": "doesn't'tan sonra fiil yalın: doesn't like."
+    },
+    {
+     "s": "\"____ your sister go to school by bike?\"",
+     "o": [
+      "Does",
+      "Do",
+      "Is",
+      "Are"
+     ],
+     "d": 0,
+     "c": "He/she/it ile soru: Does."
     }
    ]
   }

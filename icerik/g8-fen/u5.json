@@ -1,72 +1,401 @@
 {
-  "no": 5,
-  "ad": "Basit Makineler",
-  "saat": 9,
-  "ciktilar": ["F.8.5.1.1", "F.8.5.1.2"],
-  "konular": [
+ "no": 5,
+ "ad": "Basit Makineler",
+ "saat": 9,
+ "ciktilar": [
+  "F.8.5.1.1",
+  "F.8.5.1.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Kaldıraçlar ve makaralar",
+   "ciktilar": [
+    "F.8.5.1.1 Basit makinelerin sağladığı avantajları örnekler üzerinden açıklar"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Kaldıraçlar ve makaralar",
-      "ciktilar": ["F.8.5.1.1 Basit makinelerin sağladığı avantajları örnekler üzerinden açıklar"],
-      "anlatim": [
-        {"b": "Basit makine ne sağlar?", "h": "<p>Basit makineler; kuvvetin <b>yönünü</b> ya da <b>büyüklüğünü</b> değiştirerek veya hız/yol kazancı sağlayarak iş yapmayı kolaylaştırır.</p><div class='box key'><b>Altın kural</b>Basit makineler <b>işten kazanç sağlamaz</b>. Kuvvetten kazanç varsa yoldan kayıp vardır (ya da tersi).</div><p><b>Mekanik avantaj</b> = {{yük/kuvvet}}. 1'den büyükse kuvvetten kazanç vardır.</p>"},
-        {"b": "Kaldıraç", "h": "<p>Bir destek noktası etrafında dönebilen çubuk. <b>Yük × yük kolu = Kuvvet × kuvvet kolu</b></p><div class='fig'><svg viewBox='0 0 260 110' width='260'><line x1='20' y1='50' x2='240' y2='50' stroke='#7a5' stroke-width='6'/><polygon points='90,55 75,85 105,85' fill='#555'/><rect x='15' y='20' width='30' height='26' fill='#c66'/><text x='16' y='15' font-size='11'>Yük</text><line x1='235' y1='15' x2='235' y2='45' stroke='#36c' stroke-width='3'/><polygon points='229,40 241,40 235,48' fill='#36c'/><text x='200' y='15' font-size='11'>Kuvvet</text><text x='40' y='100' font-size='10'>yük kolu</text><text x='140' y='100' font-size='10'>kuvvet kolu</text></svg></div><table class='t'><tr><th>Tür</th><th>Ortada olan</th><th>Örnek</th></tr><tr><td>1. sınıf</td><td>Destek</td><td>Makas, tahterevalli, pense, kerpeten</td></tr><tr><td>2. sınıf</td><td>Yük</td><td>El arabası, gazoz açacağı, fındık kıracağı</td></tr><tr><td>3. sınıf</td><td>Kuvvet</td><td>Cımbız, maşa, olta, kürek; kuvvetten kazanç yok, yoldan kazanç var</td></tr></table>"},
-        {"b": "Makaralar", "h": "<ul><li><b>Sabit makara:</b> Yerinde döner. Kuvvetin <b>yönünü</b> değiştirir, kuvvetten kazanç yoktur (F = Y). Bayrak direği.</li><li><b>Hareketli makara:</b> Yükle birlikte hareket eder. Kuvvetten <b>2 kat</b> kazanç sağlar (F = {{Y/2}}), ipi 2 kat fazla çekmek gerekir.</li><li><b>Palanga:</b> Sabit ve hareketli makaralardan oluşur. Yükü taşıyan ip sayısı n ise F = {{Y/n}}.</li></ul>"}
-      ],
-      "ornekler": [
-        {"s": "Kaldıraçta 300 N'lik yük destekten 0,5 m, kuvvet destekten 1,5 m uzaktadır. Dengede uygulanan kuvvet kaç N'dur?", "adim": ["300 · 0,5 = F · 1,5", "150 = 1,5F"], "cevap": "100 N"},
-        {"s": "800 N'lik yük, yükü 4 ipin taşıdığı palangayla kaldırılıyor. Gereken kuvvet ne kadardır? (Makara ağırlıkları önemsiz)", "adim": ["F = {{Y/n}}", "{{800/4}}"], "cevap": "200 N"}
-      ],
-      "test": [
-        {"s": "Basit makineler hangisinden kazanç sağlamaz?", "o": ["Kuvvet", "Yol", "İş", "Yön"], "d": 2, "c": "Altın kural."},
-        {"s": "El arabası kaçıncı sınıf kaldıraçtır?", "o": ["1", "2", "3", "Kaldıraç değildir"], "d": 1, "c": "Yük ortada."},
-        {"s": "Sabit makara kuvvetten kazanç sağlar.", "dy": false, "c": "Yalnız yön değiştirir."},
-        {"s": "Hareketli makarayla 600 N'lik yük kaç N kuvvetle dengelenir?", "d": ["300"], "num": true, "c": "{{600/2}}."},
-        {"s": "Cımbız için hangisi doğrudur?", "o": ["Kuvvetten kazanç sağlar", "Destek ortadadır", "Kuvvet ortadadır, kuvvetten kazanç yoktur", "Yük ortadadır"], "d": 2, "c": "3. sınıf kaldıraç."},
-        {"s": "Kaldıraçta kuvvet kolu, yük kolundan uzunsa kuvvetten kazanç vardır.", "dy": true, "c": "F < Y."},
-        {"s": "Tahterevallide 40 kg'lık çocuk destekten 1,5 m uzakta oturuyor. 30 kg'lık çocuk dengeleme için destekten kaç m uzağa oturmalıdır?", "d": ["2"], "num": true, "c": "40 · 1,5 = 30 · x."},
-        {"s": "Makas kaçıncı sınıf kaldıraçtır?", "o": ["1", "2", "3", "Makara"], "d": 0, "c": "Destek ortada."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Basit makineler işi <b>kolaylaştırır</b> ama işten kazanç sağlamaz.</li><li>Kuvvetten kazanç varsa yoldan kayıp vardır.</li><li>Kaldıraçta denge: <b>yük × yük kolu = kuvvet × kuvvet kolu</b>.</li><li>Sabit makara yalnızca kuvvetin yönünü değiştirir; hareketli makara kuvveti yarıya indirir.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Eğik düzlem, çıkrık, vida, dişli ve kasnak",
-      "ciktilar": ["F.8.5.1.1 Basit makinelerin sağladığı avantajları açıklar", "F.8.5.1.2 Basit makinelerden yararlanarak iş kolaylığı sağlayacak bir düzenek tasarlar"],
-      "anlatim": [
-        {"b": "Eğik düzlem, vida ve kama", "h": "<p><b>Eğik düzlem:</b> Yükü doğrudan kaldırmak yerine eğimli yüzeyden çıkarmak. <b>F · L = Y · h</b> (L: eğik düzlemin boyu, h: yükseklik). Eğim azaldıkça (L uzadıkça) kuvvet azalır, yol artar. Rampa, merdiven, dağ yolları.</p><p><b>Vida:</b> Silindire sarılmış eğik düzlemdir. Vida adımı küçüldükçe kuvvetten kazanç artar. Kavanoz kapağı, cıvata.</p><p><b>Kama:</b> İki eğik düzlemin birleşimi: balta, bıçak, çivi.</p>"},
-        {"b": "Çıkrık, dişli ve kasnak", "h": "<p><b>Çıkrık:</b> Kolu büyük, silindiri küçük düzenek. Kol yarıçapı silindirden büyük olduğu kadar kuvvetten kazanç sağlar. Kuyu çıkrığı, kapı kolu, tornavida, direksiyon.</p><p><b>Dişliler:</b> Birbirine geçmiş dişliler <b>zıt yönde</b> döner. Küçük dişli büyükten daha hızlı (daha çok tur) döner. Diş sayısı × tur sayısı her iki dişlide eşittir.</p><p><b>Kasnaklar:</b> Kayış ya da zincirle bağlı kasnaklar düz bağlıysa <b>aynı yönde</b>, çapraz bağlıysa zıt yönde döner. Bisiklette zincirle bağlı dişliler aynı yönde döner.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Boyu 5 m, yüksekliği 1 m olan eğik düzlemle 500 N'lik yük çıkarılacaktır. Gereken kuvvet kaç N'dur? (Sürtünme yok)", "adim": ["F · L = Y · h", "F · 5 = 500 · 1"], "cevap": "100 N"},
-        {"s": "20 dişli A dişlisi 30 dişli B dişlisine geçmiştir. A 6 tur dönerse B kaç tur döner?", "adim": ["20 · 6 = 30 · x", "x = 4"], "cevap": "4 tur (A'nın tersi yönde)"}
-      ],
-      "test": [
-        {"s": "Vida hangi basit makinenin özel bir şeklidir?", "o": ["Makara", "Eğik düzlem", "Kaldıraç", "Dişli"], "d": 1, "c": "Silindire sarılı eğik düzlem."},
-        {"s": "Birbirine geçmiş iki dişli aynı yönde döner.", "dy": false, "c": "Zıt yönde."},
-        {"s": "Yüksekliği 2 m, boyu 8 m olan eğik düzlemde 400 N'lik yükü çıkarmak için kaç N kuvvet gerekir?", "d": ["100"], "num": true, "c": "F · 8 = 400 · 2."},
-        {"s": "Hangisi çıkrık örneğidir?", "o": ["Kapı kolu", "Makas", "Balta", "Rampa"], "d": 0, "c": "Kol + silindir."},
-        {"s": "Eğik düzlemin yüksekliği sabitken boyu uzatılırsa gereken kuvvet ne olur?", "o": ["Artar", "Azalır", "Değişmez", "Sıfır olur"], "d": 1, "c": "F = {{Y · h/L}}."},
-        {"s": "Balta, iki eğik düzlemin birleşimi olan kamaya örnektir.", "dy": true, "c": "Kama."},
-        {"s": "10 dişli bir dişli 40 dişli dişliyle birlikte dönüyor. Büyük dişli 1 tur atarken küçük dişli kaç tur atar?", "d": ["4"], "num": true, "c": "40 · 1 = 10 · x."},
-        {"s": "Bisiklette pedal dişlisi ile arka tekerlek dişlisi nasıl döner?", "o": ["Zincirle bağlı, aynı yönde", "Zıt yönde", "Biri döner diğeri durur", "Dik açıyla"], "d": 0, "c": "Düz bağlı kasnak gibi."}
-      ]
+     "b": "Basit makine ne sağlar?",
+     "h": "<p>Basit makineler; kuvvetin <b>yönünü</b> ya da <b>büyüklüğünü</b> değiştirerek veya hız/yol kazancı sağlayarak iş yapmayı kolaylaştırır.</p><div class='box key'><b>Altın kural</b>Basit makineler <b>işten kazanç sağlamaz</b>. Kuvvetten kazanç varsa yoldan kayıp vardır (ya da tersi).</div><p><b>Mekanik avantaj</b> = {{yük/kuvvet}}. 1'den büyükse kuvvetten kazanç vardır.</p>"
+    },
+    {
+     "b": "Kaldıraç",
+     "h": "<p>Bir destek noktası etrafında dönebilen çubuk. <b>Yük × yük kolu = Kuvvet × kuvvet kolu</b></p><div class='fig'><svg viewBox='0 0 260 110' width='260'><line x1='20' y1='50' x2='240' y2='50' stroke='#7a5' stroke-width='6'/><polygon points='90,55 75,85 105,85' fill='#555'/><rect x='15' y='20' width='30' height='26' fill='#c66'/><text x='16' y='15' font-size='11'>Yük</text><line x1='235' y1='15' x2='235' y2='45' stroke='#36c' stroke-width='3'/><polygon points='229,40 241,40 235,48' fill='#36c'/><text x='200' y='15' font-size='11'>Kuvvet</text><text x='40' y='100' font-size='10'>yük kolu</text><text x='140' y='100' font-size='10'>kuvvet kolu</text></svg></div><table class='t'><tr><th>Tür</th><th>Ortada olan</th><th>Örnek</th></tr><tr><td>1. sınıf</td><td>Destek</td><td>Makas, tahterevalli, pense, kerpeten</td></tr><tr><td>2. sınıf</td><td>Yük</td><td>El arabası, gazoz açacağı, fındık kıracağı</td></tr><tr><td>3. sınıf</td><td>Kuvvet</td><td>Cımbız, maşa, olta, kürek; kuvvetten kazanç yok, yoldan kazanç var</td></tr></table>"
+    },
+    {
+     "b": "Makaralar",
+     "h": "<ul><li><b>Sabit makara:</b> Yerinde döner. Kuvvetin <b>yönünü</b> değiştirir, kuvvetten kazanç yoktur (F = Y). Bayrak direği.</li><li><b>Hareketli makara:</b> Yükle birlikte hareket eder. Kuvvetten <b>2 kat</b> kazanç sağlar (F = {{Y/2}}), ipi 2 kat fazla çekmek gerekir.</li><li><b>Palanga:</b> Sabit ve hareketli makaralardan oluşur. Yükü taşıyan ip sayısı n ise F = {{Y/n}}.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kaldıraç sınıfı ortadaki elemana göre belirlenir: destek ortada → 1., yük ortada → 2., kuvvet ortada → 3. sınıf.</li><li>3. sınıf kaldıraçta (cımbız, maşa) kuvvetten kazanç <b>yoktur</b>.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bir işçi 900 N'lik kasayı 1,5 m yüksekliğe kaldırmak istiyor. Yalnızca 300 N kuvvet uygulayabildiğine göre en az kaç metrelik rampa kullanmalıdır?", "adim": ["F · L = Y · h", "300 · L = 900 · 1,5", "L = 4,5"], "cevap": "4,5 m"},
-    {"s": "Bir öğrenci bayrak direğindeki bayrağı ipi aşağı çekerek yukarı çıkarıyor. Bu düzeneğin sağladığı avantaj nedir?", "adim": ["Direğin tepesinde sabit makara var", "Kuvvet büyüklüğü değişmez", "Yön değişir: aşağı çekince bayrak yukarı çıkar"], "cevap": "Kuvvetin yönünü değiştirir; kuvvetten kazanç yoktur."},
-    {"s": "Hareketli makarayla 200 N'lik yük 3 m yükseltiliyor. İp ne kadar çekilmiş ve ne kadar kuvvet uygulanmıştır?", "adim": ["Kuvvet: {{200/2}} = 100 N", "Kuvvetten 2 kat kazanç → yoldan 2 kat kayıp", "İp 6 m çekilir"], "cevap": "100 N, 6 m (iş aynı: 600 J)"}
-  ],
-  "test": [
-    {"s": "Hangisi kuvvetten kazanç sağlamaz, yalnız yoldan ve hızdan kazanç sağlar?", "o": ["El arabası", "Gazoz açacağı", "Maşa", "Kerpeten"], "d": 2, "c": "3. sınıf kaldıraç."},
-    {"s": "Yükü 3 ipin taşıdığı palangada 450 N'lik yük için kaç N kuvvet gerekir?", "d": ["150"], "num": true, "c": "{{450/3}}."},
-    {"s": "Basit makinelerde kuvvetten kazanç arttıkça yoldan kayıp da artar.", "dy": true, "c": "İş korunur."},
-    {"s": "Kapı kolu uzatılırsa kapıyı açmak için gereken kuvvet ne olur?", "o": ["Artar", "Azalır", "Değişmez", "İki katına çıkar"], "d": 1, "c": "Kuvvet kolu uzar."},
-    {"s": "Gazoz açacağında destek, yük ve kuvvetin sıralaması hangisidir?", "o": ["Yük ortada", "Destek ortada", "Kuvvet ortada", "Hepsi aynı noktada"], "d": 0, "c": "2. sınıf kaldıraç."},
-    {"s": "Dağ yollarının virajlı (zikzak) yapılmasının nedeni hangisidir?", "o": ["Eğimi azaltıp daha az kuvvetle çıkmak", "Yolu kısaltmak", "Hızı artırmak", "Manzara"], "d": 0, "c": "Uzun eğik düzlem."},
-    {"s": "Sabit makara ile 50 kg kütleli bir yük dengelenirken uygulanan kuvvet yükün ağırlığına eşittir.", "dy": true, "c": "F = Y."},
-    {"s": "Kaldıraçta 120 N'lik yük destekten 2 m uzakta. 40 N'lik kuvvet destekten kaç m uzağa uygulanmalıdır?", "d": ["6"], "num": true, "c": "240 = 40 · x."},
-    {"s": "Vidanın adımı (diş aralığı) küçültülürse ne olur?", "o": ["Kuvvetten kazanç artar", "Kuvvetten kazanç azalır", "İş azalır", "Hiçbir şey değişmez"], "d": 0, "c": "Daha uzun eğik düzlem."},
-    {"s": "Hangisi bir basit makine değildir?", "o": ["Rampa", "Tornavida", "Pense", "Termometre"], "d": 3, "c": "Ölçüm aracı."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Kaldıraçta 300 N'lik yük destekten 0,5 m, kuvvet destekten 1,5 m uzaktadır. Dengede uygulanan kuvvet kaç N'dur?",
+     "adim": [
+      "300 · 0,5 = F · 1,5",
+      "150 = 1,5F"
+     ],
+     "cevap": "100 N"
+    },
+    {
+     "s": "800 N'lik yük, yükü 4 ipin taşıdığı palangayla kaldırılıyor. Gereken kuvvet ne kadardır? (Makara ağırlıkları önemsiz)",
+     "adim": [
+      "F = {{Y/n}}",
+      "{{800/4}}"
+     ],
+     "cevap": "200 N"
+    }
+   ],
+   "test": [
+    {
+     "s": "Basit makineler hangisinden kazanç sağlamaz?",
+     "o": [
+      "Kuvvet",
+      "Yol",
+      "İş",
+      "Yön"
+     ],
+     "d": 2,
+     "c": "Altın kural."
+    },
+    {
+     "s": "El arabası kaçıncı sınıf kaldıraçtır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "Kaldıraç değildir"
+     ],
+     "d": 1,
+     "c": "Yük ortada."
+    },
+    {
+     "s": "Sabit makara kuvvetten kazanç sağlar.",
+     "dy": false,
+     "c": "Yalnız yön değiştirir."
+    },
+    {
+     "s": "Hareketli makarayla 600 N'lik yük kaç N kuvvetle dengelenir?",
+     "d": [
+      "300"
+     ],
+     "num": true,
+     "c": "{{600/2}}."
+    },
+    {
+     "s": "Cımbız için hangisi doğrudur?",
+     "o": [
+      "Kuvvetten kazanç sağlar",
+      "Destek ortadadır",
+      "Kuvvet ortadadır, kuvvetten kazanç yoktur",
+      "Yük ortadadır"
+     ],
+     "d": 2,
+     "c": "3. sınıf kaldıraç."
+    },
+    {
+     "s": "Kaldıraçta kuvvet kolu, yük kolundan uzunsa kuvvetten kazanç vardır.",
+     "dy": true,
+     "c": "F < Y."
+    },
+    {
+     "s": "Tahterevallide 40 kg'lık çocuk destekten 1,5 m uzakta oturuyor. 30 kg'lık çocuk dengeleme için destekten kaç m uzağa oturmalıdır?",
+     "d": [
+      "2"
+     ],
+     "num": true,
+     "c": "40 · 1,5 = 30 · x."
+    },
+    {
+     "s": "Makas kaçıncı sınıf kaldıraçtır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "Makara"
+     ],
+     "d": 0,
+     "c": "Destek ortada."
+    },
+    {
+     "s": "Hareketli makarada 300 N'lik yükü dengelemek için kaç N kuvvet gerekir? (Makara ağırlığı önemsiz)",
+     "o": [
+      "150",
+      "300",
+      "600",
+      "100"
+     ],
+     "d": 0,
+     "c": "Hareketli makara kuvveti yarıya indirir."
+    },
+    {
+     "s": "Fındık kıracağı 2. sınıf kaldıraçtır.",
+     "dy": true,
+     "c": "Yük ortadadır."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Eğik düzlem, çıkrık, vida, dişli ve kasnak",
+   "ciktilar": [
+    "F.8.5.1.1 Basit makinelerin sağladığı avantajları açıklar",
+    "F.8.5.1.2 Basit makinelerden yararlanarak iş kolaylığı sağlayacak bir düzenek tasarlar"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Eğik düzlemde F · L = Y · h; eğik düzlem uzadıkça kuvvet azalır.</li><li>Vida, silindire sarılmış eğik düzlemdir; kama iki eğik düzlemin birleşimidir.</li><li>Çıkrıkta kol ne kadar uzunsa kuvvetten kazanç o kadar artar.</li><li>Birbirine geçen dişliler <b>zıt</b> yönde, zincir ya da kayışla bağlı olanlar <b>aynı</b> yönde döner.</li></ul>"
+    },
+    {
+     "b": "Eğik düzlem, vida ve kama",
+     "h": "<p><b>Eğik düzlem:</b> Yükü doğrudan kaldırmak yerine eğimli yüzeyden çıkarmak. <b>F · L = Y · h</b> (L: eğik düzlemin boyu, h: yükseklik). Eğim azaldıkça (L uzadıkça) kuvvet azalır, yol artar. Rampa, merdiven, dağ yolları.</p><p><b>Vida:</b> Silindire sarılmış eğik düzlemdir. Vida adımı küçüldükçe kuvvetten kazanç artar. Kavanoz kapağı, cıvata.</p><p><b>Kama:</b> İki eğik düzlemin birleşimi: balta, bıçak, çivi.</p>"
+    },
+    {
+     "b": "Çıkrık, dişli ve kasnak",
+     "h": "<p><b>Çıkrık:</b> Kolu büyük, silindiri küçük düzenek. Kol yarıçapı silindirden büyük olduğu kadar kuvvetten kazanç sağlar. Kuyu çıkrığı, kapı kolu, tornavida, direksiyon.</p><p><b>Dişliler:</b> Birbirine geçmiş dişliler <b>zıt yönde</b> döner. Küçük dişli büyükten daha hızlı (daha çok tur) döner. Diş sayısı × tur sayısı her iki dişlide eşittir.</p><p><b>Kasnaklar:</b> Kayış ya da zincirle bağlı kasnaklar düz bağlıysa <b>aynı yönde</b>, çapraz bağlıysa zıt yönde döner. Bisiklette zincirle bağlı dişliler aynı yönde döner.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Küçük dişli büyük dişliden <b>daha çok</b> tur atar.</li><li>Eğik düzlemde kuvvet azalır ama <b>alınan yol artar</b>.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Boyu 5 m, yüksekliği 1 m olan eğik düzlemle 500 N'lik yük çıkarılacaktır. Gereken kuvvet kaç N'dur? (Sürtünme yok)",
+     "adim": [
+      "F · L = Y · h",
+      "F · 5 = 500 · 1"
+     ],
+     "cevap": "100 N"
+    },
+    {
+     "s": "20 dişli A dişlisi 30 dişli B dişlisine geçmiştir. A 6 tur dönerse B kaç tur döner?",
+     "adim": [
+      "20 · 6 = 30 · x",
+      "x = 4"
+     ],
+     "cevap": "4 tur (A'nın tersi yönde)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Vida hangi basit makinenin özel bir şeklidir?",
+     "o": [
+      "Makara",
+      "Eğik düzlem",
+      "Kaldıraç",
+      "Dişli"
+     ],
+     "d": 1,
+     "c": "Silindire sarılı eğik düzlem."
+    },
+    {
+     "s": "Birbirine geçmiş iki dişli aynı yönde döner.",
+     "dy": false,
+     "c": "Zıt yönde."
+    },
+    {
+     "s": "Yüksekliği 2 m, boyu 8 m olan eğik düzlemde 400 N'lik yükü çıkarmak için kaç N kuvvet gerekir?",
+     "d": [
+      "100"
+     ],
+     "num": true,
+     "c": "F · 8 = 400 · 2."
+    },
+    {
+     "s": "Hangisi çıkrık örneğidir?",
+     "o": [
+      "Kapı kolu",
+      "Makas",
+      "Balta",
+      "Rampa"
+     ],
+     "d": 0,
+     "c": "Kol + silindir."
+    },
+    {
+     "s": "Eğik düzlemin yüksekliği sabitken boyu uzatılırsa gereken kuvvet ne olur?",
+     "o": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Sıfır olur"
+     ],
+     "d": 1,
+     "c": "F = {{Y · h/L}}."
+    },
+    {
+     "s": "Balta, iki eğik düzlemin birleşimi olan kamaya örnektir.",
+     "dy": true,
+     "c": "Kama."
+    },
+    {
+     "s": "10 dişli bir dişli 40 dişli dişliyle birlikte dönüyor. Büyük dişli 1 tur atarken küçük dişli kaç tur atar?",
+     "d": [
+      "4"
+     ],
+     "num": true,
+     "c": "40 · 1 = 10 · x."
+    },
+    {
+     "s": "Bisiklette pedal dişlisi ile arka tekerlek dişlisi nasıl döner?",
+     "o": [
+      "Zincirle bağlı, aynı yönde",
+      "Zıt yönde",
+      "Biri döner diğeri durur",
+      "Dik açıyla"
+     ],
+     "d": 0,
+     "c": "Düz bağlı kasnak gibi."
+    },
+    {
+     "s": "Yüksekliği 1 m, boyu 5 m olan eğik düzlemde 500 N'lik yük kaç N kuvvetle çıkarılır? (Sürtünme yok)",
+     "o": [
+      "100",
+      "500",
+      "2500",
+      "250"
+     ],
+     "d": 0,
+     "c": "F · 5 = 500 · 1 → F = 100 N."
+    },
+    {
+     "s": "Kayışla bağlı iki kasnak aynı yönde döner.",
+     "dy": true,
+     "c": "Kayış (düz) bağlantıda dönüş yönü aynıdır."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir işçi 900 N'lik kasayı 1,5 m yüksekliğe kaldırmak istiyor. Yalnızca 300 N kuvvet uygulayabildiğine göre en az kaç metrelik rampa kullanmalıdır?",
+   "adim": [
+    "F · L = Y · h",
+    "300 · L = 900 · 1,5",
+    "L = 4,5"
+   ],
+   "cevap": "4,5 m"
+  },
+  {
+   "s": "Bir öğrenci bayrak direğindeki bayrağı ipi aşağı çekerek yukarı çıkarıyor. Bu düzeneğin sağladığı avantaj nedir?",
+   "adim": [
+    "Direğin tepesinde sabit makara var",
+    "Kuvvet büyüklüğü değişmez",
+    "Yön değişir: aşağı çekince bayrak yukarı çıkar"
+   ],
+   "cevap": "Kuvvetin yönünü değiştirir; kuvvetten kazanç yoktur."
+  },
+  {
+   "s": "Hareketli makarayla 200 N'lik yük 3 m yükseltiliyor. İp ne kadar çekilmiş ve ne kadar kuvvet uygulanmıştır?",
+   "adim": [
+    "Kuvvet: {{200/2}} = 100 N",
+    "Kuvvetten 2 kat kazanç → yoldan 2 kat kayıp",
+    "İp 6 m çekilir"
+   ],
+   "cevap": "100 N, 6 m (iş aynı: 600 J)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi kuvvetten kazanç sağlamaz, yalnız yoldan ve hızdan kazanç sağlar?",
+   "o": [
+    "El arabası",
+    "Gazoz açacağı",
+    "Maşa",
+    "Kerpeten"
+   ],
+   "d": 2,
+   "c": "3. sınıf kaldıraç."
+  },
+  {
+   "s": "Yükü 3 ipin taşıdığı palangada 450 N'lik yük için kaç N kuvvet gerekir?",
+   "d": [
+    "150"
+   ],
+   "num": true,
+   "c": "{{450/3}}."
+  },
+  {
+   "s": "Basit makinelerde kuvvetten kazanç arttıkça yoldan kayıp da artar.",
+   "dy": true,
+   "c": "İş korunur."
+  },
+  {
+   "s": "Kapı kolu uzatılırsa kapıyı açmak için gereken kuvvet ne olur?",
+   "o": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "İki katına çıkar"
+   ],
+   "d": 1,
+   "c": "Kuvvet kolu uzar."
+  },
+  {
+   "s": "Gazoz açacağında destek, yük ve kuvvetin sıralaması hangisidir?",
+   "o": [
+    "Yük ortada",
+    "Destek ortada",
+    "Kuvvet ortada",
+    "Hepsi aynı noktada"
+   ],
+   "d": 0,
+   "c": "2. sınıf kaldıraç."
+  },
+  {
+   "s": "Dağ yollarının virajlı (zikzak) yapılmasının nedeni hangisidir?",
+   "o": [
+    "Eğimi azaltıp daha az kuvvetle çıkmak",
+    "Yolu kısaltmak",
+    "Hızı artırmak",
+    "Manzara"
+   ],
+   "d": 0,
+   "c": "Uzun eğik düzlem."
+  },
+  {
+   "s": "Sabit makara ile 50 kg kütleli bir yük dengelenirken uygulanan kuvvet yükün ağırlığına eşittir.",
+   "dy": true,
+   "c": "F = Y."
+  },
+  {
+   "s": "Kaldıraçta 120 N'lik yük destekten 2 m uzakta. 40 N'lik kuvvet destekten kaç m uzağa uygulanmalıdır?",
+   "d": [
+    "6"
+   ],
+   "num": true,
+   "c": "240 = 40 · x."
+  },
+  {
+   "s": "Vidanın adımı (diş aralığı) küçültülürse ne olur?",
+   "o": [
+    "Kuvvetten kazanç artar",
+    "Kuvvetten kazanç azalır",
+    "İş azalır",
+    "Hiçbir şey değişmez"
+   ],
+   "d": 0,
+   "c": "Daha uzun eğik düzlem."
+  },
+  {
+   "s": "Hangisi bir basit makine değildir?",
+   "o": [
+    "Rampa",
+    "Tornavida",
+    "Pense",
+    "Termometre"
+   ],
+   "d": 3,
+   "c": "Ölçüm aracı."
+  }
+ ]
 }

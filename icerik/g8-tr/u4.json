@@ -1,67 +1,388 @@
 {
-  "no": 4,
-  "ad": "Millî Kültürümüz",
-  "saat": 20,
-  "ciktilar": ["T.8.3.13", "T.8.3.16", "T.8.3.17", "T.8.3.26"],
-  "konular": [
+ "no": 4,
+ "ad": "Millî Kültürümüz",
+ "saat": 20,
+ "ciktilar": [
+  "T.8.3.13",
+  "T.8.3.16",
+  "T.8.3.17",
+  "T.8.3.26"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Paragrafta anlam",
+   "ciktilar": [
+    "T.8.3.13 Okuduklarını özetler",
+    "T.8.3.16 Metnin konusunu belirler",
+    "T.8.3.17 Metnin ana fikrini/ana duygusunu belirler"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Paragrafta anlam",
-      "ciktilar": ["T.8.3.13 Okuduklarını özetler", "T.8.3.16 Metnin konusunu belirler", "T.8.3.17 Metnin ana fikrini/ana duygusunu belirler"],
-      "anlatim": [
-        {"b": "Konu, ana fikir, yardımcı fikir", "h": "<ul><li><b>Konu:</b> Metinde üzerinde durulan olay, durum ya da düşünce. \"Metin neyden söz ediyor?\" (genellikle tek kelime ya da kelime grubu: <i>halı dokumacılığı</i>)</li><li><b>Ana fikir:</b> Yazarın okura vermek istediği temel mesaj. \"Yazar ne demek istiyor?\" Genellikle paragrafın <b>giriş ya da sonuç</b> cümlesinde yer alır.</li><li><b>Yardımcı fikirler:</b> Ana fikri destekleyen, açıklayan diğer düşünceler.</li></ul><div class='box warn'><b>Tuzak</b>Ana fikir sorusunda doğru bilgi veren ama metnin yalnız bir bölümünü karşılayan seçenekler yardımcı fikirdir. Tüm metni kapsayan seçeneği ara.</div>"},
-        {"b": "Paragrafın yapısı ve akış", "h": "<p>Paragraf <b>giriş, gelişme, sonuç</b> bölümlerinden oluşur. Giriş cümlesi bağlayıcı ifadeyle (<i>bu yüzden, ama, çünkü, bu da</i>) başlamaz; bağımsız ve geneldir. Akışı bozan cümle, konuya ya da bakış açısına uymayan cümledir.</p><p><b>Özetleme:</b> Metindeki temel düşünceler, ayrıntılar ve örnekler çıkarılarak kısaca, kendi cümlelerimizle anlatılır.</p>"}
-      ],
-      "ornekler": [
-        {"s": "\"Ebru, kâğıt üzerine aktarılan su resmidir. Kitre ile koyulaştırılmış suyun yüzeyine boyalar serpilir, fırça ve bizle desen oluşturulur. Ardından kâğıt suya bırakılıp kaldırılır. Her ebru tektir; aynısını ikinci kez yapmak mümkün değildir. Bu yüzden ebru, sabır isteyen ve tekrarı olmayan bir sanattır.\" Bu paragrafın konusu ve ana fikri nedir?", "adim": ["Konu: Ebru sanatı", "Son cümle bütün metni toparlıyor"], "cevap": "Konu: ebru; ana fikir: Ebru, sabır isteyen ve tekrarı olmayan bir sanattır."}
-      ],
-      "test": [
-        {"s": "Bir paragrafın ana fikri genellikle nerede bulunur?", "o": ["Giriş ya da sonuç cümlesinde", "Yalnızca ortada", "Başlıkta", "Hiçbir yerde"], "d": 0, "c": "Çoğunlukla."},
-        {"s": "\"Metin neyden söz ediyor?\" sorusunun cevabı hangisidir?", "o": ["Ana fikir", "Konu", "Yardımcı fikir", "Başlık"], "d": 1, "c": "Konu."},
-        {"s": "Paragrafın giriş cümlesi \"Bu nedenle\" gibi bağlayıcı bir ifadeyle başlayabilir.", "dy": false, "c": "Giriş bağımsızdır."},
-        {"s": "\"Âşık Veysel, gözleri görmemesine rağmen sazı ve sözüyle Anadolu'nun sesi oldu. Şiirlerinde toprağı, insanı ve sevgiyi anlattı. Onun türküleri bugün hâlâ dilden dile dolaşıyor.\" Bu paragrafın konusu hangisidir?", "o": ["Âşık Veysel", "Saz yapımı", "Anadolu coğrafyası", "Görme engelliler"], "d": 0, "c": "Üzerinde durulan kişi."},
-        {"s": "Ana fikri destekleyen, açıklayan düşüncelere yardımcı fikir denir.", "dy": true, "c": "Tanım."},
-        {"s": "Özet yazarken hangisi yapılmaz?", "o": ["Temel düşünceleri almak", "Kendi cümlelerimizi kullanmak", "Tüm örnekleri ve ayrıntıları aynen yazmak", "Kısa tutmak"], "d": 2, "c": "Ayrıntılar çıkarılır."},
-        {"s": "Paragrafın akışını bozan cümle hangisidir?", "o": ["Konu dışına çıkan cümle", "Giriş cümlesi", "Sonuç cümlesi", "En uzun cümle"], "d": 0, "c": "Konu bütünlüğü."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Konu</b>: metin neyden söz ediyor? <b>Ana fikir</b>: yazar ne demek istiyor?</li><li>Ana fikir genellikle giriş ya da sonuç cümlesindedir.</li><li>Yardımcı fikirler ana fikri destekler.</li><li>Giriş cümlesi \"Bu nedenle, ama, çünkü\" gibi bağlayıcılarla başlamaz.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Fiilde çatı",
-      "ciktilar": ["Dil bilgisi: fiillerin özne ve nesneye göre çatı özellikleri (LGS)"],
-      "anlatim": [
-        {"b": "Nesnesine göre çatı", "h": "<ul><li><b>Geçişli fiil:</b> Nesne alabilir. \"Neyi? Kimi?\" sorusu sorulabilir. <i>Mektubu yazdı.</i> (Neyi yazdı?)</li><li><b>Geçişsiz fiil:</b> Nesne alamaz. <i>Çocuk uyudu.</i> (Neyi uyudu? sorulamaz)</li></ul><p>Fiile -dır, -t, -ır gibi ekler getirilerek geçişsiz fiil geçişli yapılabilir: uyu- → uyu<b>t</b>-.</p>"},
-        {"b": "Öznesine göre çatı", "h": "<ul><li><b>Etken:</b> Öznesi belli olan, işi yapanın belli olduğu fiil. <i>Ayşe camı sildi.</i></li><li><b>Edilgen:</b> İşi yapan belli değildir; fiil <b>-l</b> ya da <b>-n</b> eki alır, cümlede <b>sözde özne</b> bulunur. <i>Cam silindi.</i> (Kim sildi? belli değil)</li></ul><div class='box key'><b>Kontrol</b>Cümlede \"kim tarafından?\" sorusunun cevabı yoksa ve fiilde -l/-n eki varsa edilgendir. Edilgen fiiller nesne almaz.</div>"}
-      ],
-      "ornekler": [
-        {"s": "\"Halılar el tezgâhlarında dokundu.\" cümlesindeki fiilin çatısını belirleyiniz.", "adim": ["doku-n-du: -n eki var", "İşi yapan belli değil; \"halılar\" sözde özne → edilgen", "Edilgen fiil nesne almaz → geçişsiz"], "cevap": "Edilgen, geçişsiz"}
-      ],
-      "test": [
-        {"s": "\"Kapı açıldı.\" cümlesindeki fiil hangi çatıdadır?", "o": ["Etken", "Edilgen", "Geçişli", "Belirtisiz"], "d": 1, "c": "Açan belli değil, -l eki."},
-        {"s": "Hangisinde geçişli fiil vardır?", "o": ["Bebek uyudu.", "Ali kitabı okudu.", "Kuşlar uçtu.", "Hava karardı."], "d": 1, "c": "Neyi okudu?"},
-        {"s": "Edilgen çatılı fiillerin öznesine sözde özne denir.", "dy": true, "c": "İşi yapmayan özne."},
-        {"s": "\"Yemekler annem tarafından hazırlandı.\" cümlesinde \"tarafından\" ifadesi kimin yaptığını gösterse de fiil edilgendir.", "dy": true, "c": "Fiil -n/-l eki almış, sözde özne var."},
-        {"s": "\"Uyu-\" fiili hangi ekle geçişli olur?", "o": ["-t", "-l", "-n", "-ş"], "d": 0, "c": "uyut-."},
-        {"s": "\"Öğrenciler sınıfa girdi.\" cümlesindeki fiil hangi çatı özelliğindedir?", "o": ["Etken, geçişsiz", "Edilgen, geçişli", "Etken, geçişli", "Edilgen, geçişsiz"], "d": 0, "c": "Özne belli; neyi girdi sorulamaz."},
-        {"s": "Edilgen bir fiil belirtili nesne alabilir.", "dy": false, "c": "Nesne almaz."}
-      ]
+     "b": "Konu, ana fikir, yardımcı fikir",
+     "h": "<ul><li><b>Konu:</b> Metinde üzerinde durulan olay, durum ya da düşünce. \"Metin neyden söz ediyor?\" (genellikle tek kelime ya da kelime grubu: <i>halı dokumacılığı</i>)</li><li><b>Ana fikir:</b> Yazarın okura vermek istediği temel mesaj. \"Yazar ne demek istiyor?\" Genellikle paragrafın <b>giriş ya da sonuç</b> cümlesinde yer alır.</li><li><b>Yardımcı fikirler:</b> Ana fikri destekleyen, açıklayan diğer düşünceler.</li></ul><div class='box warn'><b>Tuzak</b>Ana fikir sorusunda doğru bilgi veren ama metnin yalnız bir bölümünü karşılayan seçenekler yardımcı fikirdir. Tüm metni kapsayan seçeneği ara.</div>"
+    },
+    {
+     "b": "Paragrafın yapısı ve akış",
+     "h": "<p>Paragraf <b>giriş, gelişme, sonuç</b> bölümlerinden oluşur. Giriş cümlesi bağlayıcı ifadeyle (<i>bu yüzden, ama, çünkü, bu da</i>) başlamaz; bağımsız ve geneldir. Akışı bozan cümle, konuya ya da bakış açısına uymayan cümledir.</p><p><b>Özetleme:</b> Metindeki temel düşünceler, ayrıntılar ve örnekler çıkarılarak kısaca, kendi cümlelerimizle anlatılır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Doğru bilgi verip yalnızca bir bölümü anlatan seçenek <b>yardımcı fikirdir</b>; bütün metni kapsayanı seç.</li><li>Akışı bozan cümle konuyla ilgili görünse de paragrafın <b>asıl düşüncesinden</b> sapar.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "\"Nasreddin Hoca fıkraları, yüzyıllardır güldürürken düşündürür. Hoca'nın hazırcevaplığı, olaylara getirdiği beklenmedik bakış, dinleyeni hem eğlendirir hem eğitir. Bu yüzden fıkralar kuşaktan kuşağa aktarılmış, dünyanın birçok diline çevrilmiştir.\" Paragrafın ana fikri nedir? Altı çizili fiillerin (aktarılmış, çevrilmiştir) çatısını belirtiniz.", "adim": ["Ana fikir: Nasreddin Hoca fıkraları güldürürken düşündürür", "aktar-ıl-mış, çevr-il-miş: -l eki, yapan belli değil → edilgen"], "cevap": "Ana fikir: Fıkralar güldürürken düşündürür; fiiller edilgendir."},
-    {"s": "\"Usta, bakır tencereyi çekiçle dövdü.\" cümlesini edilgen çatıya çeviriniz.", "adim": ["Özne (usta) düşer", "Nesne sözde özne olur", "Fiile -l/-n eki eklenir"], "cevap": "Bakır tencere çekiçle dövüldü."},
-    {"s": "\"Çini, Türk süsleme sanatının önemli dallarından biridir. Selçuklu ve Osmanlı mimarisinde camileri, sarayları süslemiştir. İznik ve Kütahya bu sanatın merkezleri olmuştur.\" Bu paragrafın konusunu yazınız.", "adim": ["Tüm cümleler çini sanatı etrafında"], "cevap": "Çini sanatı"}
-  ],
-  "test": [
-    {"s": "Hangisinde edilgen çatılı fiil vardır?", "o": ["Çocuklar top oynadı.", "Kitaplar rafa dizildi.", "Annem çay demledi.", "Kardeşim uyudu."], "d": 1, "c": "diz-il-di."},
-    {"s": "\"Yazar, bu paragrafta neyi anlatmak istiyor?\" sorusu neyi sorar?", "o": ["Konu", "Ana fikir", "Başlık", "Yardımcı fikir"], "d": 1, "c": "Mesaj."},
-    {"s": "\"Koştu\" fiili geçişsizdir.", "dy": true, "c": "Neyi koştu? sorulamaz."},
-    {"s": "\"Türk kahvesi, köpüğü ve fincanıyla bir ikram kültürüdür. Misafire sunulması, sohbetin başlangıcıdır. 'Bir fincan kahvenin kırk yıl hatırı vardır.' sözü bu kültürü özetler.\" Bu paragrafta ana düşünce nedir?", "o": ["Türk kahvesi bir ikram ve sohbet kültürüdür.", "Kahve sağlığa zararlıdır.", "Fincanlar porselenden yapılır.", "Kahve çekirdekleri ithal edilir."], "d": 0, "c": "Bütün paragrafı kapsar."},
-    {"s": "\"Kilimler renkli iplerle dokunur.\" cümlesinde \"kilimler\" sözde öznedir.", "dy": true, "c": "Edilgen fiil."},
-    {"s": "Hangi fiil hem etken hem geçişlidir?", "o": ["Pencereyi açtı.", "Pencere açıldı.", "Çocuk güldü.", "Yaprak düştü."], "d": 0, "c": "Özne gizli (o), nesne var."},
-    {"s": "Bir metnin özetinde yazarın kullandığı tüm örnekler bulunmalıdır.", "dy": false, "c": "Ayrıntılar çıkarılır."},
-    {"s": "\"Gelenekler, nesilden nesile aktarılarak yaşar.\" cümlesindeki fiilimsi hangi çatıdadır?", "o": ["Edilgen", "Etken", "Dönüşlü", "İşteş"], "d": 0, "c": "aktar-ıl-arak."},
-    {"s": "Paragrafta konu dışına çıkan cümle hangi özelliği bozar?", "o": ["Anlam akışını ve bütünlüğü", "Yazım kurallarını", "Noktalamayı", "Cümle uzunluğunu"], "d": 0, "c": "Akış."},
-    {"s": "\"Fırına ekmek koyuldu.\" cümlesindeki fiilin öznesine göre çatısı hangisidir?", "o": ["Edilgen", "Etken", "Geçişli", "Belirsiz"], "d": 0, "c": "koy-ul-du."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "\"Ebru, kâğıt üzerine aktarılan su resmidir. Kitre ile koyulaştırılmış suyun yüzeyine boyalar serpilir, fırça ve bizle desen oluşturulur. Ardından kâğıt suya bırakılıp kaldırılır. Her ebru tektir; aynısını ikinci kez yapmak mümkün değildir. Bu yüzden ebru, sabır isteyen ve tekrarı olmayan bir sanattır.\" Bu paragrafın konusu ve ana fikri nedir?",
+     "adim": [
+      "Konu: Ebru sanatı",
+      "Son cümle bütün metni toparlıyor"
+     ],
+     "cevap": "Konu: ebru; ana fikir: Ebru, sabır isteyen ve tekrarı olmayan bir sanattır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir paragrafın ana fikri genellikle nerede bulunur?",
+     "o": [
+      "Giriş ya da sonuç cümlesinde",
+      "Yalnızca ortada",
+      "Başlıkta",
+      "Hiçbir yerde"
+     ],
+     "d": 0,
+     "c": "Çoğunlukla."
+    },
+    {
+     "s": "\"Metin neyden söz ediyor?\" sorusunun cevabı hangisidir?",
+     "o": [
+      "Ana fikir",
+      "Konu",
+      "Yardımcı fikir",
+      "Başlık"
+     ],
+     "d": 1,
+     "c": "Konu."
+    },
+    {
+     "s": "Paragrafın giriş cümlesi \"Bu nedenle\" gibi bağlayıcı bir ifadeyle başlayabilir.",
+     "dy": false,
+     "c": "Giriş bağımsızdır."
+    },
+    {
+     "s": "\"Âşık Veysel, gözleri görmemesine rağmen sazı ve sözüyle Anadolu'nun sesi oldu. Şiirlerinde toprağı, insanı ve sevgiyi anlattı. Onun türküleri bugün hâlâ dilden dile dolaşıyor.\" Bu paragrafın konusu hangisidir?",
+     "o": [
+      "Âşık Veysel",
+      "Saz yapımı",
+      "Anadolu coğrafyası",
+      "Görme engelliler"
+     ],
+     "d": 0,
+     "c": "Üzerinde durulan kişi."
+    },
+    {
+     "s": "Ana fikri destekleyen, açıklayan düşüncelere yardımcı fikir denir.",
+     "dy": true,
+     "c": "Tanım."
+    },
+    {
+     "s": "Özet yazarken hangisi yapılmaz?",
+     "o": [
+      "Temel düşünceleri almak",
+      "Kendi cümlelerimizi kullanmak",
+      "Tüm örnekleri ve ayrıntıları aynen yazmak",
+      "Kısa tutmak"
+     ],
+     "d": 2,
+     "c": "Ayrıntılar çıkarılır."
+    },
+    {
+     "s": "Paragrafın akışını bozan cümle hangisidir?",
+     "o": [
+      "Konu dışına çıkan cümle",
+      "Giriş cümlesi",
+      "Sonuç cümlesi",
+      "En uzun cümle"
+     ],
+     "d": 0,
+     "c": "Konu bütünlüğü."
+    },
+    {
+     "s": "Paragrafın giriş cümlesi olmaya en uygun cümle hangisidir?",
+     "o": [
+      "Kitap okumak insanın hayal dünyasını zenginleştirir.",
+      "Bu yüzden her gün okumalıyız.",
+      "Ama çoğu kişi buna vakit ayırmaz.",
+      "Çünkü okumak keyiflidir."
+     ],
+     "d": 0,
+     "c": "Bağlayıcıyla başlamayan, genel bir yargı."
+    },
+    {
+     "s": "Bir metnin konusu genellikle tek kelime ya da kelime grubuyla ifade edilir.",
+     "dy": true,
+     "c": "Ör. \"halı dokumacılığı\"."
+    },
+    {
+     "s": "\"Yazar bu metinde ne demek istiyor?\" sorusu neyi bulmaya yöneliktir?",
+     "o": [
+      "Ana fikir",
+      "Konu",
+      "Başlık",
+      "Anlatım biçimi"
+     ],
+     "d": 0,
+     "c": "Yazarın vermek istediği mesaj ana fikirdir."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Fiilde çatı",
+   "ciktilar": [
+    "Dil bilgisi: fiillerin özne ve nesneye göre çatı özellikleri (LGS)"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Geçişli</b> fiil nesne alabilir (neyi? sorusu sorulur), <b>geçişsiz</b> fiil alamaz.</li><li><b>Etken</b>: işi yapan bellidir. <b>Edilgen</b>: işi yapan belli değildir, fiil -l/-n eki alır.</li><li>Edilgen cümlede özne <b>sözde özne</b>dir (\"Cam silindi.\").</li></ul>"
+    },
+    {
+     "b": "Nesnesine göre çatı",
+     "h": "<ul><li><b>Geçişli fiil:</b> Nesne alabilir. \"Neyi? Kimi?\" sorusu sorulabilir. <i>Mektubu yazdı.</i> (Neyi yazdı?)</li><li><b>Geçişsiz fiil:</b> Nesne alamaz. <i>Çocuk uyudu.</i> (Neyi uyudu? sorulamaz)</li></ul><p>Fiile -dır, -t, -ır gibi ekler getirilerek geçişsiz fiil geçişli yapılabilir: uyu- → uyu<b>t</b>-.</p>"
+    },
+    {
+     "b": "Öznesine göre çatı",
+     "h": "<ul><li><b>Etken:</b> Öznesi belli olan, işi yapanın belli olduğu fiil. <i>Ayşe camı sildi.</i></li><li><b>Edilgen:</b> İşi yapan belli değildir; fiil <b>-l</b> ya da <b>-n</b> eki alır, cümlede <b>sözde özne</b> bulunur. <i>Cam silindi.</i> (Kim sildi? belli değil)</li></ul><div class='box key'><b>Kontrol</b>Cümlede \"kim tarafından?\" sorusunun cevabı yoksa ve fiilde -l/-n eki varsa edilgendir. Edilgen fiiller nesne almaz.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"tarafından\" sözü işi yapanı söyler ama cümle yine <b>edilgen</b>dir.</li><li>Edilgen fiil nesne alamaz; geçişsizdir.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Halılar el tezgâhlarında dokundu.\" cümlesindeki fiilin çatısını belirleyiniz.",
+     "adim": [
+      "doku-n-du: -n eki var",
+      "İşi yapan belli değil; \"halılar\" sözde özne → edilgen",
+      "Edilgen fiil nesne almaz → geçişsiz"
+     ],
+     "cevap": "Edilgen, geçişsiz"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Kapı açıldı.\" cümlesindeki fiil hangi çatıdadır?",
+     "o": [
+      "Etken",
+      "Edilgen",
+      "Geçişli",
+      "Belirtisiz"
+     ],
+     "d": 1,
+     "c": "Açan belli değil, -l eki."
+    },
+    {
+     "s": "Hangisinde geçişli fiil vardır?",
+     "o": [
+      "Bebek uyudu.",
+      "Ali kitabı okudu.",
+      "Kuşlar uçtu.",
+      "Hava karardı."
+     ],
+     "d": 1,
+     "c": "Neyi okudu?"
+    },
+    {
+     "s": "Edilgen çatılı fiillerin öznesine sözde özne denir.",
+     "dy": true,
+     "c": "İşi yapmayan özne."
+    },
+    {
+     "s": "\"Yemekler annem tarafından hazırlandı.\" cümlesinde \"tarafından\" ifadesi kimin yaptığını gösterse de fiil edilgendir.",
+     "dy": true,
+     "c": "Fiil -n/-l eki almış, sözde özne var."
+    },
+    {
+     "s": "\"Uyu-\" fiili hangi ekle geçişli olur?",
+     "o": [
+      "-t",
+      "-l",
+      "-n",
+      "-ş"
+     ],
+     "d": 0,
+     "c": "uyut-."
+    },
+    {
+     "s": "\"Öğrenciler sınıfa girdi.\" cümlesindeki fiil hangi çatı özelliğindedir?",
+     "o": [
+      "Etken, geçişsiz",
+      "Edilgen, geçişli",
+      "Etken, geçişli",
+      "Edilgen, geçişsiz"
+     ],
+     "d": 0,
+     "c": "Özne belli; neyi girdi sorulamaz."
+    },
+    {
+     "s": "Edilgen bir fiil belirtili nesne alabilir.",
+     "dy": false,
+     "c": "Nesne almaz."
+    },
+    {
+     "s": "\"Ödevler zamanında teslim edildi.\" cümlesindeki fiil hangi çatıdadır?",
+     "o": [
+      "Edilgen",
+      "Etken",
+      "Geçişli",
+      "Dönüşlü"
+     ],
+     "d": 0,
+     "c": "İşi yapan belli değil: edilgen."
+    },
+    {
+     "s": "\"Ali kitabı okudu.\" cümlesindeki fiil etken ve geçişlidir.",
+     "dy": true,
+     "c": "Özne belli (Ali), nesne var (kitabı)."
+    },
+    {
+     "s": "Hangisinde geçişsiz fiil vardır?",
+     "o": [
+      "Bebek uyudu.",
+      "Ödevi bitirdi.",
+      "Kapıyı kapattı.",
+      "Mektubu yazdı."
+     ],
+     "d": 0,
+     "c": "\"Neyi uyudu?\" sorulamaz."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Nasreddin Hoca fıkraları, yüzyıllardır güldürürken düşündürür. Hoca'nın hazırcevaplığı, olaylara getirdiği beklenmedik bakış, dinleyeni hem eğlendirir hem eğitir. Bu yüzden fıkralar kuşaktan kuşağa aktarılmış, dünyanın birçok diline çevrilmiştir.\" Paragrafın ana fikri nedir? Altı çizili fiillerin (aktarılmış, çevrilmiştir) çatısını belirtiniz.",
+   "adim": [
+    "Ana fikir: Nasreddin Hoca fıkraları güldürürken düşündürür",
+    "aktar-ıl-mış, çevr-il-miş: -l eki, yapan belli değil → edilgen"
+   ],
+   "cevap": "Ana fikir: Fıkralar güldürürken düşündürür; fiiller edilgendir."
+  },
+  {
+   "s": "\"Usta, bakır tencereyi çekiçle dövdü.\" cümlesini edilgen çatıya çeviriniz.",
+   "adim": [
+    "Özne (usta) düşer",
+    "Nesne sözde özne olur",
+    "Fiile -l/-n eki eklenir"
+   ],
+   "cevap": "Bakır tencere çekiçle dövüldü."
+  },
+  {
+   "s": "\"Çini, Türk süsleme sanatının önemli dallarından biridir. Selçuklu ve Osmanlı mimarisinde camileri, sarayları süslemiştir. İznik ve Kütahya bu sanatın merkezleri olmuştur.\" Bu paragrafın konusunu yazınız.",
+   "adim": [
+    "Tüm cümleler çini sanatı etrafında"
+   ],
+   "cevap": "Çini sanatı"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisinde edilgen çatılı fiil vardır?",
+   "o": [
+    "Çocuklar top oynadı.",
+    "Kitaplar rafa dizildi.",
+    "Annem çay demledi.",
+    "Kardeşim uyudu."
+   ],
+   "d": 1,
+   "c": "diz-il-di."
+  },
+  {
+   "s": "\"Yazar, bu paragrafta neyi anlatmak istiyor?\" sorusu neyi sorar?",
+   "o": [
+    "Konu",
+    "Ana fikir",
+    "Başlık",
+    "Yardımcı fikir"
+   ],
+   "d": 1,
+   "c": "Mesaj."
+  },
+  {
+   "s": "\"Koştu\" fiili geçişsizdir.",
+   "dy": true,
+   "c": "Neyi koştu? sorulamaz."
+  },
+  {
+   "s": "\"Türk kahvesi, köpüğü ve fincanıyla bir ikram kültürüdür. Misafire sunulması, sohbetin başlangıcıdır. 'Bir fincan kahvenin kırk yıl hatırı vardır.' sözü bu kültürü özetler.\" Bu paragrafta ana düşünce nedir?",
+   "o": [
+    "Türk kahvesi bir ikram ve sohbet kültürüdür.",
+    "Kahve sağlığa zararlıdır.",
+    "Fincanlar porselenden yapılır.",
+    "Kahve çekirdekleri ithal edilir."
+   ],
+   "d": 0,
+   "c": "Bütün paragrafı kapsar."
+  },
+  {
+   "s": "\"Kilimler renkli iplerle dokunur.\" cümlesinde \"kilimler\" sözde öznedir.",
+   "dy": true,
+   "c": "Edilgen fiil."
+  },
+  {
+   "s": "Hangi fiil hem etken hem geçişlidir?",
+   "o": [
+    "Pencereyi açtı.",
+    "Pencere açıldı.",
+    "Çocuk güldü.",
+    "Yaprak düştü."
+   ],
+   "d": 0,
+   "c": "Özne gizli (o), nesne var."
+  },
+  {
+   "s": "Bir metnin özetinde yazarın kullandığı tüm örnekler bulunmalıdır.",
+   "dy": false,
+   "c": "Ayrıntılar çıkarılır."
+  },
+  {
+   "s": "\"Gelenekler, nesilden nesile aktarılarak yaşar.\" cümlesindeki fiilimsi hangi çatıdadır?",
+   "o": [
+    "Edilgen",
+    "Etken",
+    "Dönüşlü",
+    "İşteş"
+   ],
+   "d": 0,
+   "c": "aktar-ıl-arak."
+  },
+  {
+   "s": "Paragrafta konu dışına çıkan cümle hangi özelliği bozar?",
+   "o": [
+    "Anlam akışını ve bütünlüğü",
+    "Yazım kurallarını",
+    "Noktalamayı",
+    "Cümle uzunluğunu"
+   ],
+   "d": 0,
+   "c": "Akış."
+  },
+  {
+   "s": "\"Fırına ekmek koyuldu.\" cümlesindeki fiilin öznesine göre çatısı hangisidir?",
+   "o": [
+    "Edilgen",
+    "Etken",
+    "Geçişli",
+    "Belirsiz"
+   ],
+   "d": 0,
+   "c": "koy-ul-du."
+  }
+ ]
 }

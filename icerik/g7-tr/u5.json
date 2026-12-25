@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Zarf; fiilleri, sıfatları ya da başka zarfları niteler.</li><li>Zaman (ne zaman?), durum (nasıl?), miktar (ne kadar?), yer-yön (nereye? — ek almadan), soru zarfları.</li><li>\"Güzel\" bir fiili nitelerse zarf, ismi nitelerse sıfattır.</li></ul>"
+    },
+    {
      "b": "Zarf nedir?",
      "h": "<p><b>Zarf</b>; fiillerin, fiilimsilerin, sıfatların ya da başka zarfların anlamını zaman, durum, miktar, yer-yön ve soru bakımından niteleyen sözcüklerdir.</p><table class='t'><tr><th>Tür</th><th>Soru</th><th>Örnek</th></tr><tr><td>Zaman zarfı</td><td>Ne zaman?</td><td>Kitabı <b>dün</b> bitirdim. <b>Akşam</b> okuruz.</td></tr><tr><td>Durum (hâl) zarfı</td><td>Nasıl?</td><td>Sayfaları <b>yavaş yavaş</b> çevirdi. <b>Sessizce</b> okudu.</td></tr><tr><td>Miktar (azlık-çokluk) zarfı</td><td>Ne kadar?</td><td><b>Çok</b> okur. <b>En</b> sevdiğim kitap. <b>Daha</b> güzel.</td></tr><tr><td>Yer-yön zarfı</td><td>Nereye? (ek almadan)</td><td><b>İçeri</b> girdi. <b>Yukarı</b> çıktı. <b>Geri</b> döndü.</td></tr><tr><td>Soru zarfı</td><td>Fiili soru yoluyla belirtir</td><td><b>Ne zaman</b> okuyacaksın? <b>Niçin</b> gelmedin?</td></tr></table>"
     },
     {
      "b": "Zarf mı, sıfat mı, isim mi?",
      "h": "<p>Aynı sözcük farklı görevlerde kullanılabilir:</p><ul><li><b>Güzel</b> kitap okudum. → sıfat (ismi niteler)</li><li><b>Güzel</b> okudu. → zarf (fiili niteler)</li><li><b>İçeri</b> girdi. → zarf / <b>İçeriye</b> girdi. → isim (yönelme eki aldı)</li><li><b>Akşam</b> geldi. → zarf / <b>Akşamı</b> bekledik. → isim</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yer-yön zarfları <b>ek almaz</b>: içeri girdi ✔, içeriye girdi → dolaylı tümleç.</li><li>\"Ne zaman geleceksin?\" sorusunda \"ne zaman\" bir soru <b>zarfı</b>dır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "zaman"
      ],
      "c": "Zaman zarfı."
+    },
+    {
+     "s": "\"Akşam parka gideceğiz.\" cümlesindeki zarf türü nedir?",
+     "o": [
+      "Zaman zarfı",
+      "Durum zarfı",
+      "Miktar zarfı",
+      "Yer-yön zarfı"
+     ],
+     "d": 0,
+     "c": "Ne zaman? → akşam."
+    },
+    {
+     "s": "Hangi cümlede yer-yön zarfı vardır?",
+     "o": [
+      "Çocuklar dışarı çıktı.",
+      "Çocuklar dışarıda oynadı.",
+      "Çocuklar dışarıdan geldi.",
+      "Çocuklar dışarıya baktı."
+     ],
+     "d": 0,
+     "c": "Ek almayan \"dışarı\" yer-yön zarfıdır."
+    },
+    {
+     "s": "\"Çok yorgunum.\" cümlesinde \"çok\" miktar zarfıdır.",
+     "dy": true,
+     "c": "Ne kadar yorgun? → çok."
+    },
+    {
+     "s": "\"Hızlı koşan atlet kazandı.\" ile \"Atlet hızlı koştu.\" cümlelerinde \"hızlı\" sırasıyla hangi görevdedir?",
+     "o": [
+      "Zarf, zarf",
+      "Sıfat, zarf",
+      "Zarf, sıfat",
+      "Sıfat, sıfat"
+     ],
+     "d": 0,
+     "c": "İkisinde de fiili (koşan, koştu) niteler: zarf."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Giriş cümlesi genel bir yargı içerir; bağlayıcıyla başlamaz.</li><li>Gelişmede düşünce açıklanır ve örneklenir; sonuç cümlesi paragrafı bağlar.</li><li>Ana düşünce çoğunlukla giriş ya da sonuç cümlesindedir.</li><li>Konu dışına çıkan cümle <b>akışı bozan cümle</b>dir.</li></ul>"
+    },
+    {
      "b": "Paragrafın yapısı",
      "h": "<ul><li><b>Giriş cümlesi</b>: Paragrafa başlangıç olur; genel bir yargı içerir; \"bu, ancak, çünkü\" gibi bağlayıcılarla başlamaz.</li><li><b>Gelişme</b>: Düşünce açıklanır, örneklenir.</li><li><b>Sonuç cümlesi</b>: Paragrafı bağlar; genellikle ana düşünce buradadır.</li><li><b>Akışı bozan cümle</b>: Konu dışına çıkan, anlam bütünlüğünü bozan cümledir.</li></ul>"
     },
     {
      "b": "Örnek paragraf",
      "h": "<p><i>Örnek (özgün):</i> \"(I) Kitaplar insanı farklı dünyalara taşır. (II) Bir romanla Orta Asya bozkırlarında at koşturur, bir gezi kitabıyla Kutup'ta yürürüz. (III) Okudukça hayal gücümüz genişler, kelime dağarcığımız zenginleşir. (IV) Kütüphanemizin yeni boyası da çok güzel olmuş. (V) Bu yüzden okumak, insanın kendine yapabileceği en güzel yatırımdır.\"</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Çünkü, bu yüzden, ancak\" ile başlayan cümle giriş cümlesi olamaz.</li><li>Ana düşünce seçeneği paragrafın <b>bütününü</b> kapsamalıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -181,6 +235,44 @@
       "ana fikir"
      ],
      "c": "Ana düşünce."
+    },
+    {
+     "s": "Hangisi bir paragrafın sonuç cümlesi olmaya en uygundur?",
+     "o": [
+      "Kısacası, düzenli uyku sağlığımızın temelidir.",
+      "Uyku, vücudun dinlenme hâlidir.",
+      "Çünkü uyurken beynimiz çalışır.",
+      "Örneğin çocuklar daha çok uyur."
+     ],
+     "d": 0,
+     "c": "\"Kısacası\" ile toparlayan cümle sonuçtur."
+    },
+    {
+     "s": "Akışı bozan cümle paragrafın konusundan sapar.",
+     "dy": true,
+     "c": "Anlam bütünlüğünü bozar."
+    },
+    {
+     "s": "\"Paragrafta asıl anlatılmak istenen nedir?\" sorusu neyi sorar?",
+     "o": [
+      "Ana düşünce",
+      "Konu",
+      "Başlık",
+      "Yardımcı düşünce"
+     ],
+     "d": 0,
+     "c": "Yazarın temel mesajı."
+    },
+    {
+     "s": "Hangisi paragrafın giriş cümlesi olabilir?",
+     "o": [
+      "Spor, insan sağlığı için vazgeçilmezdir.",
+      "Bu yüzden her gün yürümeliyiz.",
+      "Ama çoğu insan buna uymaz.",
+      "Çünkü hareket kalbi güçlendirir."
+     ],
+     "d": 0,
+     "c": "Bağlayıcı olmayan genel yargı."
     }
    ]
   }

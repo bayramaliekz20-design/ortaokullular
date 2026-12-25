@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Anlamla ilgili bozukluklar: gereksiz sözcük, yanlış anlamda sözcük, çelişen anlam, yanlış sıralama.</li><li>Yapıyla ilgili bozukluklar: özne-yüklem uyumsuzluğu, öge eksikliği, ek eksikliği.</li><li>\"Ben ve arkadaşım … gittik\": özne birden çok kişiyse yüklem uyumlu olmalıdır.</li></ul>"
+    },
+    {
      "b": "Anlamla ilgili bozukluklar",
      "h": "<table class='t'><tr><th>Bozukluk</th><th>Bozuk cümle</th><th>Düzeltilmiş</th></tr><tr><td>Gereksiz sözcük</td><td>Okula <b>yaya olarak</b> yürüyerek gitti.</td><td>Okula yürüyerek gitti.</td></tr><tr><td>Yanlış anlamda sözcük</td><td>Bu konuda çok <b>bilgiç</b> bir öğretmendir.</td><td>Bu konuda çok bilgili bir öğretmendir.</td></tr><tr><td>Çelişen anlam</td><td><b>Kesinlikle belki</b> gelir.</td><td>Belki gelir. / Kesinlikle gelir.</td></tr><tr><td>Sözcüklerin yanlış sıralanması</td><td><b>Bir</b> güzel çocuk hakkı anlattı.</td><td>Güzel bir çocuk...</td></tr></table>"
     },
     {
      "b": "Yapıyla ilgili bozukluklar",
      "h": "<table class='t'><tr><th>Bozukluk</th><th>Bozuk cümle</th><th>Düzeltilmiş</th></tr><tr><td>Özne-yüklem uyumsuzluğu</td><td>Ben ve kardeşim parka <b>gitti</b>.</td><td>Ben ve kardeşim parka gittik.</td></tr><tr><td>Ek eksikliği / yanlışlığı</td><td>Çocuklar hakları <b>ve</b> sorumluluklarını bilmeli.</td><td>Çocuklar haklarını ve sorumluluklarını bilmeli.</td></tr><tr><td>Öge (yüklem) eksikliği</td><td>Bu kitabı hem beğendim hem de herkese.</td><td>Bu kitabı hem beğendim hem de herkese önerdim.</td></tr></table><p class='not'>Ortak kullanılan bir ögenin ekleri farklı olmalıysa, ortak kullanım bozukluk yaratır: \"Öğretmenine saygı ve sevgi duyar\" doğrudur; \"Öğretmenine güvenir ve sever\" bozuktur (öğretmenini sever).</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Yaklaşık\" ve \"kadar\" aynı anlamdadır; birlikte kullanılmaz.</li><li>\"Kesinlikle\" ve \"belki\" bir arada çelişki oluşturur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -92,6 +100,44 @@
       "gittik"
      ],
      "c": "Gittik."
+    },
+    {
+     "s": "\"Sonunda nihayet tatile çıktık.\" cümlesindeki bozukluğun nedeni hangisidir?",
+     "o": [
+      "Gereksiz sözcük",
+      "Özne eksikliği",
+      "Çelişki",
+      "Ek eksikliği"
+     ],
+     "d": 0,
+     "c": "\"sonunda\" ve \"nihayet\" aynı anlamda."
+    },
+    {
+     "s": "\"Siz ve kardeşiniz bize gelin.\" cümlesinde anlatım bozukluğu var mıdır?",
+     "o": [
+      "Yoktur; özne ve yüklem uyumludur",
+      "Gereksiz sözcük vardır",
+      "Çelişki vardır",
+      "Yüklem eksiktir"
+     ],
+     "d": 0,
+     "c": "Siz + kardeşiniz = siz → gelin."
+    },
+    {
+     "s": "\"Bu kitabın fiyatı çok pahalı.\" cümlesinde anlatım bozukluğu vardır.",
+     "dy": true,
+     "c": "Fiyat yüksek olur; kitap pahalı olur."
+    },
+    {
+     "s": "Hangi cümlede anlatım bozukluğu yoktur?",
+     "o": [
+      "Ödevimi bitirip dışarı çıktım.",
+      "Geri dönüp tekrar baktı.",
+      "Yaklaşık beş kadar kişi geldi.",
+      "Kesinlikle belki gelir."
+     ],
+     "d": 0,
+     "c": "Diğerlerinde gereksiz sözcük ya da çelişki var."
     }
    ]
   },
@@ -103,12 +149,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ekleme: ayrıca, üstelik. Karşıtlık: ama, oysa, buna karşın. Neden-sonuç: çünkü, bu yüzden, dolayısıyla.</li><li>Örnekleme: örneğin, mesela. Özetleme: kısacası, özetle. Açıklama: yani, başka bir deyişle.</li><li>Metinleri karşılaştırırken konu, ana düşünce, anlatım biçimi ve bakış açısı incelenir.</li></ul>"
+    },
+    {
      "b": "Geçiş ve bağlantı ifadeleri",
      "h": "<table class='t'><tr><th>İşlev</th><th>İfadeler</th></tr><tr><td>Ekleme</td><td>ve, ayrıca, bunun yanı sıra, üstelik</td></tr><tr><td>Karşıtlık</td><td>ama, fakat, ancak, buna karşın, oysa, öte yandan</td></tr><tr><td>Neden-sonuç</td><td>çünkü, bu nedenle, bu yüzden, dolayısıyla</td></tr><tr><td>Örnekleme</td><td>örneğin, mesela, söz gelimi</td></tr><tr><td>Özetleme / sonuç</td><td>kısacası, sonuç olarak, özetle</td></tr><tr><td>Sıralama</td><td>ilk olarak, ardından, son olarak</td></tr><tr><td>Açıklama</td><td>yani, başka bir deyişle</td></tr></table>"
     },
     {
      "b": "Metinleri karşılaştırma",
      "h": "<p>Aynı konuyu işleyen iki metni karşılaştırırken: <b>konu, ana düşünce, tür, anlatım biçimi, dil ve üslup, hedef kitle, kullanılan kanıtlar</b> incelenir.</p><p><i>Örnek:</i> \"Çocuk Haklarına Dair Sözleşme\" bir resmî belgedir; nesnel, maddeler hâlinde ve kurallı bir dil kullanır. Aynı konudaki bir öykü ise bir çocuğun yaşadıklarını duygusal ve öznel bir dille anlatır. Konuları ortak, amaçları ve anlatımları farklıdır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Aynı konuyu işleyen metinlerin anlatımı ve bakış açısı <b>farklı olabilir</b>.</li><li>\"Kısacası\" yeni bilgi değil, <b>özet</b> getirir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -181,6 +235,44 @@
       "aciklama"
      ],
      "c": "Açıklama."
+    },
+    {
+     "s": "\"Bu ürün çok kullanışlı; ____ fiyatı da uygun.\" boşluğa hangisi gelir?",
+     "o": [
+      "üstelik",
+      "oysa",
+      "çünkü",
+      "örneğin"
+     ],
+     "d": 0,
+     "c": "Ekleme: üstelik."
+    },
+    {
+     "s": "\"Yağmur durmadı; ____ maç ertelendi.\" boşluğa hangisi gelir?",
+     "o": [
+      "bu yüzden",
+      "örneğin",
+      "ayrıca",
+      "yani"
+     ],
+     "d": 0,
+     "c": "Sonuç: bu yüzden."
+    },
+    {
+     "s": "\"Oysa\" karşıtlık bildiren bir bağlantı ifadesidir.",
+     "dy": true,
+     "c": "oysa = karşıtlık."
+    },
+    {
+     "s": "Hangisi örnekleme amacıyla kullanılır?",
+     "o": [
+      "söz gelimi",
+      "dolayısıyla",
+      "buna karşın",
+      "özetle"
+     ],
+     "d": 0,
+     "c": "Söz gelimi = örneğin."
     }
    ]
   }

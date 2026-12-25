@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Atatürk siyasi ve askerî zaferlerin <b>ekonomik zaferlerle</b> taçlanması gerektiğini söyledi.</li><li>1923 İzmir İktisat Kongresi; 1924 İş Bankası; 1925 Aşar vergisinin kaldırılması.</li><li>1926 Kabotaj Kanunu: kıyılarda taşımacılık Türk gemilerine verildi.</li><li>1933 Sümerbank, 1935 Etibank; 1934 I. Beş Yıllık Sanayi Planı.</li></ul>"
+    },
+    {
      "b": "Cumhuriyetin ilk yılları",
      "h": "<p>Cumhuriyet kurulduğunda ülke uzun savaşlardan çıkmış, sanayi zayıf, nüfus az, ulaşım yetersizdi. Atatürk \"Siyasi ve askerî zaferler ne kadar büyük olursa olsun, ekonomik zaferlerle taçlandırılmazlarsa kalıcı olamaz.\" diyerek ekonomik kalkınmaya önem verdi.</p><table class='t'><tr><th>Yıl</th><th>Hamle</th></tr><tr><td>1923</td><td>İzmir İktisat Kongresi: millî ekonomi ilkeleri</td></tr><tr><td>1924</td><td>Türkiye İş Bankası</td></tr><tr><td>1925</td><td>Aşar vergisi kaldırıldı (köylü rahatladı)</td></tr><tr><td>1926</td><td>Kabotaj Kanunu: kıyılarda taşımacılık Türk gemilerine verildi</td></tr><tr><td>1930</td><td>Türkiye Cumhuriyet Merkez Bankası</td></tr><tr><td>1933-1934</td><td>Sümerbank; Birinci Beş Yıllık Sanayi Planı</td></tr><tr><td>1935</td><td>Etibank (madencilik)</td></tr></table>"
     },
     {
      "b": "Günümüzde kalkınma",
      "h": "<p>Günümüzde millî kalkınma; savunma sanayi (insansız hava araçları, millî tank, gemi), millî otomobil (TOGG), uzay çalışmaları (Türkiye Uzay Ajansı, uydular), enerji yatırımları (Akkuyu, doğal gaz keşifleri), ulaşım projeleri (Marmaray, Osmangazi Köprüsü, hızlı tren) ile sürmektedir.</p><p>Bu hamleler <b>dışa bağımlılığı azaltır</b>, istihdam sağlar, ihracatı artırır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>Etibank</b> madencilik, <b>Sümerbank</b> dokuma ve sanayi alanındadır.</li><li>Kalkınma hamleleri dışa bağımlılığı <b>azaltmayı</b> amaçlar.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "aşar vergisi"
      ],
      "c": "Aşar."
+    },
+    {
+     "s": "Aşar vergisinin kaldırılmasından en çok kim yararlanmıştır?",
+     "o": [
+      "Köylü",
+      "Tüccar",
+      "Memur",
+      "Asker"
+     ],
+     "d": 0,
+     "c": "Ürünün onda biri alınan vergi köylüyü zorluyordu."
+    },
+    {
+     "s": "Kabotaj Kanunu 1926'da çıkarılmıştır.",
+     "dy": true,
+     "c": "1 Temmuz 1926: Denizcilik ve Kabotaj Bayramı."
+    },
+    {
+     "s": "Türkiye İş Bankası hangi yıl kurulmuştur?",
+     "o": [
+      "1924",
+      "1930",
+      "1933",
+      "1923"
+     ],
+     "d": 0,
+     "c": "1924."
+    },
+    {
+     "s": "Dokuma ve sanayi alanında yatırım yapan banka hangisidir?",
+     "o": [
+      "Sümerbank",
+      "Etibank",
+      "Ziraat Bankası",
+      "Merkez Bankası"
+     ],
+     "d": 0,
+     "c": "Sümerbank 1933."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Ekonomik döngü: <b>üretim → dağıtım → tüketim</b>; birbirine bağlıdır.</li><li>Dağıtım aksarsa ürün tüketiciye ulaşmaz, fiyat artar.</li><li>Bilinçli tüketici ihtiyacı kadar alır, etiket okur, fiş ister, haklarını bilir.</li><li>Gelişmiş ülkelerde kişi başı gelir ve okuryazarlık yüksek, tarımda çalışan oranı düşüktür; teknoloji ihraç ederler.</li></ul>"
+    },
+    {
      "b": "Ekonomik döngü",
      "h": "<p><b>Üretim</b>: İhtiyaçları karşılamak için mal ve hizmet ortaya koymak. <b>Dağıtım</b>: Ürünlerin tüketiciye ulaştırılması (ulaşım, depolama, ticaret). <b>Tüketim</b>: Mal ve hizmetlerin kullanılması.</p><p>Bu üç aşama birbirine bağlıdır: Üretim olmadan tüketim olmaz; dağıtım aksarsa ürün tüketiciye ulaşmaz, fiyat artar. <b>Bilinçli tüketici</b>: ihtiyacı kadar alır, etiketi okur, fiş/fatura ister, haklarını bilir.</p>"
     },
     {
      "b": "Gelişmişlik göstergeleri",
      "h": "<table class='t'><tr><th>Gelişmiş ülke</th><th>Gelişmekte olan ülke</th></tr><tr><td>Kişi başına düşen gelir yüksek</td><td>Gelir daha düşük</td></tr><tr><td>Sanayi ve hizmet sektörü ağırlıklı</td><td>Tarım payı daha yüksek</td></tr><tr><td>Teknoloji ihraç eder</td><td>Hammadde ihraç eder</td></tr><tr><td>Eğitim seviyesi ve ortalama yaşam süresi yüksek</td><td>Eğitim ve sağlık imkânları sınırlı</td></tr><tr><td>Bebek ölüm oranı düşük</td><td>Bebek ölüm oranı yüksek</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Teknoloji ürünü ihraç eden ülkeler genellikle <b>gelişmiş</b> ülkelerdir.</li><li>Fiş ve fatura istemek tüketici haklarını korur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "tuketim"
      ],
      "c": "Tüketim."
+    },
+    {
+     "s": "Hangisi gelişmekte olan ülkelerin özelliğidir?",
+     "o": [
+      "Çalışanların büyük kısmı tarımda çalışır",
+      "Kişi başı gelir çok yüksektir",
+      "Teknoloji ürünü ihraç ederler",
+      "Okuryazarlık çok yüksektir"
+     ],
+     "d": 0,
+     "c": "Tarımda çalışan oranı yüksektir."
+    },
+    {
+     "s": "Bilinçli tüketici alışverişte fiş ister.",
+     "dy": true,
+     "c": "Hakkını arayabilmek için gerekir."
+    },
+    {
+     "s": "Bir fabrikada ayakkabı yapılması ekonomik döngünün hangi aşamasıdır?",
+     "o": [
+      "Üretim",
+      "Dağıtım",
+      "Tüketim",
+      "Tasarruf"
+     ],
+     "d": 0,
+     "c": "Mal ortaya koymak üretimdir."
+    },
+    {
+     "s": "Ürünlerin kamyonla mağazalara taşınması hangi aşamadır?",
+     "o": [
+      "Dağıtım",
+      "Üretim",
+      "Tüketim",
+      "Yatırım"
+     ],
+     "d": 0,
+     "c": "Tüketiciye ulaştırma: dağıtım."
     }
    ]
   }

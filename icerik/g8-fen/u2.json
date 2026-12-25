@@ -1,115 +1,674 @@
 {
-  "no": 2,
-  "ad": "DNA ve Genetik Kod",
-  "saat": 21,
-  "ciktilar": ["F.8.2.1", "F.8.2.2", "F.8.2.3", "F.8.2.4", "F.8.2.5"],
-  "konular": [
+ "no": 2,
+ "ad": "DNA ve Genetik Kod",
+ "saat": 21,
+ "ciktilar": [
+  "F.8.2.1",
+  "F.8.2.2",
+  "F.8.2.3",
+  "F.8.2.4",
+  "F.8.2.5"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Nükleotid, gen, DNA ve kromozom",
+   "ciktilar": [
+    "F.8.2.1.1 Nükleotid, gen, DNA ve kromozom kavramlarını açıklayarak ilişkilendirir",
+    "F.8.2.1.2 DNA'nın yapısını model üzerinde gösterir",
+    "F.8.2.1.3 DNA'nın kendini nasıl eşlediğini ifade eder"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Nükleotid, gen, DNA ve kromozom",
-      "ciktilar": ["F.8.2.1.1 Nükleotid, gen, DNA ve kromozom kavramlarını açıklayarak ilişkilendirir", "F.8.2.1.2 DNA'nın yapısını model üzerinde gösterir", "F.8.2.1.3 DNA'nın kendini nasıl eşlediğini ifade eder"],
-      "anlatim": [
-        {"b": "Küçükten büyüğe sıralama", "h": "<p><b>Nükleotid → Gen → DNA → Kromozom</b></p><ul><li><b>Nükleotid:</b> DNA'nın yapı birimi. Bir <b>fosfat</b>, bir <b>şeker (deoksiriboz)</b> ve bir <b>organik baz</b>dan oluşur.</li><li><b>Gen:</b> Bir özelliği (göz rengi gibi) belirleyen DNA parçası.</li><li><b>DNA:</b> Canlının bütün kalıtsal bilgisini taşıyan, sarmal (çift zincirli) molekül.</li><li><b>Kromozom:</b> DNA'nın özel proteinlerle paketlenerek kısalıp kalınlaşmış hâli. İnsanın vücut hücrelerinde 46 kromozom vardır.</li></ul>"},
-        {"b": "DNA'nın yapısı", "h": "<p>Dört çeşit organik baz vardır: <b>Adenin (A), Timin (T), Guanin (G), Sitozin (C)</b>. Karşılıklı zincirlerde <b>A daima T ile, G daima C ile</b> eşleşir. Bu yüzden bir DNA'da A sayısı = T sayısı, G sayısı = C sayısıdır.</p><div class='fig'><svg viewBox='0 0 220 140' width='220'><line x1='40' y1='10' x2='40' y2='130' stroke='#36c' stroke-width='6'/><line x1='180' y1='10' x2='180' y2='130' stroke='#36c' stroke-width='6'/><g font-size='13'><line x1='43' y1='25' x2='177' y2='25' stroke='#999'/><text x='70' y='22'>A</text><text x='140' y='22'>T</text><line x1='43' y1='55' x2='177' y2='55' stroke='#999'/><text x='70' y='52'>G</text><text x='140' y='52'>C</text><line x1='43' y1='85' x2='177' y2='85' stroke='#999'/><text x='70' y='82'>T</text><text x='140' y='82'>A</text><line x1='43' y1='115' x2='177' y2='115' stroke='#999'/><text x='70' y='112'>C</text><text x='140' y='112'>G</text></g></svg></div><p>Düz çizilmiş bir merdivene benzetirsek kenarlar şeker-fosfat, basamaklar baz çiftleridir. Gerçekte merdiven <b>sarmal</b> biçimde kıvrılmıştır (Watson ve Crick, 1953).</p>"},
-        {"b": "DNA'nın eşlenmesi", "h": "<p>Hücre bölünmeden önce DNA kendini eşler: Zincirler fermuar gibi açılır; ortamdaki serbest nükleotidler her zincirin karşısına <b>A-T, G-C</b> kuralına göre yerleşir. Sonuçta iki özdeş DNA oluşur ve her birinde bir eski, bir yeni zincir bulunur.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Bir DNA zincirindeki baz dizisi ATGCCA ise karşı zincirin dizisi nedir?", "adim": ["A↔T, G↔C eşleşir", "A→T, T→A, G→C, C→G, C→G, A→T"], "cevap": "TACGGT"},
-        {"s": "Bir DNA molekülünde 300 nükleotid vardır ve bunların 80'i adenindir. Kaç guanin vardır?", "adim": ["A = T = 80 → 160", "Kalan 140 nükleotid G + C", "G = C = 70"], "cevap": "70"}
-      ],
-      "test": [
-        {"s": "Hangisi küçükten büyüğe doğru sıralanmıştır?", "o": ["Gen, nükleotid, DNA, kromozom", "Nükleotid, gen, DNA, kromozom", "Kromozom, DNA, gen, nükleotid", "DNA, gen, kromozom, nükleotid"], "d": 1, "c": "Yapı biriminden pakete."},
-        {"s": "Nükleotidin yapısında hangisi bulunmaz?", "o": ["Fosfat", "Şeker", "Organik baz", "Protein"], "d": 3, "c": "Fosfat + şeker + baz."},
-        {"s": "DNA'da adenin karşısına her zaman guanin gelir.", "dy": false, "c": "A-T eşleşir."},
-        {"s": "Bir DNA'da 120 sitozin varsa kaç guanin vardır?", "d": ["120"], "num": true, "c": "G = C."},
-        {"s": "Bir zincir GGATC ise karşı zincir hangisidir?", "o": ["CCTAG", "GGATC", "CCATG", "TTGCA"], "d": 0, "c": "G→C, A→T, T→A, C→G."},
-        {"s": "DNA eşlenmesi sonunda oluşan iki DNA birbirinin aynısıdır.", "dy": true, "c": "Kalıp zincirlere göre eşlenir."},
-        {"s": "Bir özelliğin ortaya çıkmasını sağlayan DNA parçasına ne denir?", "o": ["Kromozom", "Gen", "Nükleotid", "Çekirdek"], "d": 1, "c": "Tanım."},
-        {"s": "İnsanın vücut hücrelerinde kaç kromozom vardır?", "d": ["46"], "num": true, "c": "23 çift."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Küçükten büyüğe: <b>nükleotid → gen → DNA → kromozom</b>.</li><li>Nükleotid = fosfat + şeker (deoksiriboz) + organik baz.</li><li>DNA'da <b>A her zaman T ile, G her zaman C ile</b> eşleşir; bu yüzden A = T ve G = C sayısıdır.</li><li>DNA kendini eşler: oluşan iki DNA birbirinin aynısıdır.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Kalıtım",
-      "ciktilar": ["F.8.2.2.1 Kalıtımla ilgili kavramları tanımlar", "F.8.2.2.2 Tek karakter çaprazlamaları ile ilgili problemler çözer", "F.8.2.2.3 Akraba evliliklerinin genetik sonuçlarını tartışır"],
-      "anlatim": [
-        {"b": "Temel kavramlar", "h": "<ul><li><b>Kalıtım:</b> Özelliklerin anne-babadan yavrulara aktarılması. Mendel bezelyelerle çalışarak kuralları ortaya koydu.</li><li><b>Baskın (dominant) gen:</b> Büyük harfle gösterilir (A). Tek başına özelliği gösterir.</li><li><b>Çekinik (resesif) gen:</b> Küçük harfle gösterilir (a). Yalnızca <b>aa</b> olduğunda görülür.</li><li><b>Homozigot (saf döl):</b> AA ya da aa. <b>Heterozigot (melez):</b> Aa.</li><li><b>Genotip:</b> Gen yapısı (Aa). <b>Fenotip:</b> Dış görünüş (sarı tohum).</li></ul>"},
-        {"b": "Çaprazlama ve Punnett karesi", "h": "<p>Bezelyede sarı tohum (S) yeşile (s) baskındır. İki melez sarı (Ss × Ss) çaprazlanırsa:</p><table class='t'><tr><th></th><th>S</th><th>s</th></tr><tr><th>S</th><td>SS</td><td>Ss</td></tr><tr><th>s</th><td>Ss</td><td>ss</td></tr></table><p>Genotip oranı 1 SS : 2 Ss : 1 ss. Fenotip oranı <b>3 sarı : 1 yeşil</b>. Yeşil tohumlu olma olasılığı {{1/4}}.</p>"},
-        {"b": "Akraba evliliği", "h": "<p>Akrabaların gen yapıları birbirine benzer. Çekinik hastalık genini taşıyan iki akrabanın çocuğunda bu genler bir araya gelip (aa) hastalık ortaya çıkma olasılığı <b>artar</b>. Bu nedenle akraba evlilikleri önerilmez.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Mor çiçek (M) beyaza (m) baskındır. Mm × mm çaprazlamasında beyaz çiçekli bitki oluşma olasılığı nedir?", "adim": ["Gametler: M, m ve m, m", "Mm, Mm, mm, mm", "2 beyaz / 4"], "cevap": "{{1/2}}"},
-        {"s": "Kahverengi gözlü (baskın) anne ve babanın mavi gözlü (çekinik) bir çocuğu oluyor. Anne ve babanın genotipleri nedir?", "adim": ["Mavi göz kk olmalı: her ebeveynden birer k gelmiş", "Ebeveynler kahverengi: en az bir K taşıyorlar"], "cevap": "İkisi de Kk (heterozigot)"}
-      ],
-      "test": [
-        {"s": "Çekinik bir özelliğin görülebilmesi için genotip nasıl olmalıdır?", "o": ["AA", "Aa", "aa", "aA"], "d": 2, "c": "İki çekinik gen."},
-        {"s": "Aa genotipli bireyin özelliği için hangisi doğrudur?", "o": ["Homozigot baskın", "Heterozigot, baskın özelliği gösterir", "Çekinik özelliği gösterir", "Saf döl"], "d": 1, "c": "Melez."},
-        {"s": "AA × aa çaprazlamasından oluşan bireylerin tamamı Aa'dır.", "dy": true, "c": "Biri A, biri a verir."},
-        {"s": "Aa × Aa çaprazlamasında çekinik fenotipli birey oluşma olasılığı kaçtır?", "o": ["0", "{{1/4}}", "{{1/2}}", "{{3/4}}"], "d": 1, "c": "aa {{1/4}}."},
-        {"s": "Bir bireyin dış görünüşüne ne ad verilir?", "o": ["Genotip", "Fenotip", "Gen", "Alel"], "d": 1, "c": "Tanım."},
-        {"s": "Akraba evliliklerinde çekinik genetik hastalıkların görülme olasılığı artar.", "dy": true, "c": "Benzer genler."},
-        {"s": "Kalıtımın temel kurallarını bezelyelerle çalışarak ortaya koyan bilim insanı kimdir?", "o": ["Darwin", "Mendel", "Pasteur", "Newton"], "d": 1, "c": "Gregor Mendel."},
-        {"s": "Aa × aa çaprazlamasında baskın fenotipli birey oluşma olasılığı yüzde kaçtır?", "d": ["50"], "num": true, "c": "Aa, Aa, aa, aa."}
-      ]
+     "b": "Küçükten büyüğe sıralama",
+     "h": "<p><b>Nükleotid → Gen → DNA → Kromozom</b></p><ul><li><b>Nükleotid:</b> DNA'nın yapı birimi. Bir <b>fosfat</b>, bir <b>şeker (deoksiriboz)</b> ve bir <b>organik baz</b>dan oluşur.</li><li><b>Gen:</b> Bir özelliği (göz rengi gibi) belirleyen DNA parçası.</li><li><b>DNA:</b> Canlının bütün kalıtsal bilgisini taşıyan, sarmal (çift zincirli) molekül.</li><li><b>Kromozom:</b> DNA'nın özel proteinlerle paketlenerek kısalıp kalınlaşmış hâli. İnsanın vücut hücrelerinde 46 kromozom vardır.</li></ul>"
     },
     {
-      "no": 3,
-      "ad": "Mutasyon, modifikasyon ve adaptasyon",
-      "ciktilar": ["F.8.2.3.1 Mutasyonu açıklar", "F.8.2.3.2 Modifikasyonu açıklar", "F.8.2.3.3 Mutasyon ile modifikasyon arasındaki farkları çıkarır", "F.8.2.4.1 Canlıların yaşadıkları çevreye uyumlarını açıklar"],
-      "anlatim": [
-        {"b": "Mutasyon ve modifikasyon", "h": "<table class='t'><tr><th></th><th>Mutasyon</th><th>Modifikasyon</th></tr><tr><td>Ne değişir?</td><td>DNA (gen yapısı)</td><td>Yalnızca görünüş</td></tr><tr><td>Kalıtsal mı?</td><td>Üreme hücresindeyse <b>evet</b></td><td><b>Hayır</b></td></tr><tr><td>Nedeni</td><td>Radyasyon, bazı kimyasallar, X ışınları, aşırı sıcaklık</td><td>Çevre koşulları: sıcaklık, ışık, beslenme</td></tr><tr><td>Örnek</td><td>Albinizm, Down sendromu, dört yapraklı yonca</td><td>Güneşte bronzlaşma, spor yapanın kaslarının gelişmesi, ortanca çiçeğinin toprağa göre renk değiştirmesi</td></tr></table><p>Mutasyonların çoğu zararlıdır; bazıları zararsız ya da yararlı olabilir.</p>"},
-        {"b": "Adaptasyon", "h": "<p>Canlının bulunduğu ortamda yaşama ve üreme şansını artıran kalıtsal özelliklerine <b>adaptasyon</b> denir.</p><ul><li>Kutup ayısının kalın yağ tabakası ve beyaz kürkü</li><li>Kaktüsün diken şeklindeki yaprakları (su kaybını azaltır)</li><li>Devenin hörgücü ve geniş tabanlı ayakları</li><li>Bukalemunun renk değiştirmesi</li></ul><p>Doğada çevreye uyum sağlayan bireylerin hayatta kalıp üreme şansının yüksek olmasına <b>doğal seçilim</b> denir.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Aynı genetik yapıdaki iki fasulye tohumundan biri aydınlık, diğeri karanlık ortamda büyütülüyor. Karanlıktaki bitki sarı renkte oluyor. Bu değişim kalıtsal mıdır?", "adim": ["Genler aynı, fark çevreden kaynaklanıyor", "DNA değişmediği için yavrulara aktarılmaz"], "cevap": "Hayır, bu bir modifikasyondur."}
-      ],
-      "test": [
-        {"s": "Hangisi bir mutasyon örneğidir?", "o": ["Yazın bronzlaşma", "Albinizm", "Spor yapanın kaslarının gelişmesi", "Az beslenen bitkinin kısa kalması"], "d": 1, "c": "DNA'da değişim."},
-        {"s": "Modifikasyonlar kalıtsaldır.", "dy": false, "c": "DNA değişmez."},
-        {"s": "Mutasyonun nedenlerinden biri hangisidir?", "o": ["Dengeli beslenme", "Radyasyon", "Spor yapma", "Bol su içme"], "d": 1, "c": "X ışınları, radyasyon, kimyasallar."},
-        {"s": "Kaktüslerin yapraklarının diken şeklinde olması hangisine örnektir?", "o": ["Modifikasyon", "Adaptasyon", "Mutasyon", "Çaprazlama"], "d": 1, "c": "Kurak ortama uyum."},
-        {"s": "Üreme hücrelerinde oluşan mutasyonlar yavrulara aktarılabilir.", "dy": true, "c": "Gametle geçer."},
-        {"s": "Ortanca çiçeğinin toprağın pH değerine göre mavi ya da pembe açması hangisidir?", "o": ["Mutasyon", "Modifikasyon", "Adaptasyon", "Kalıtım"], "d": 1, "c": "Çevreye bağlı, DNA değişmez."},
-        {"s": "Ortama uyum sağlayan bireylerin hayatta kalıp daha çok üremesine ne ad verilir?", "o": ["Doğal seçilim", "Mutasyon", "Modifikasyon", "Klonlama"], "d": 0, "c": "Tanım."}
-      ]
+     "b": "DNA'nın yapısı",
+     "h": "<p>Dört çeşit organik baz vardır: <b>Adenin (A), Timin (T), Guanin (G), Sitozin (C)</b>. Karşılıklı zincirlerde <b>A daima T ile, G daima C ile</b> eşleşir. Bu yüzden bir DNA'da A sayısı = T sayısı, G sayısı = C sayısıdır.</p><div class='fig'><svg viewBox='0 0 220 140' width='220'><line x1='40' y1='10' x2='40' y2='130' stroke='#36c' stroke-width='6'/><line x1='180' y1='10' x2='180' y2='130' stroke='#36c' stroke-width='6'/><g font-size='13'><line x1='43' y1='25' x2='177' y2='25' stroke='#999'/><text x='70' y='22'>A</text><text x='140' y='22'>T</text><line x1='43' y1='55' x2='177' y2='55' stroke='#999'/><text x='70' y='52'>G</text><text x='140' y='52'>C</text><line x1='43' y1='85' x2='177' y2='85' stroke='#999'/><text x='70' y='82'>T</text><text x='140' y='82'>A</text><line x1='43' y1='115' x2='177' y2='115' stroke='#999'/><text x='70' y='112'>C</text><text x='140' y='112'>G</text></g></svg></div><p>Düz çizilmiş bir merdivene benzetirsek kenarlar şeker-fosfat, basamaklar baz çiftleridir. Gerçekte merdiven <b>sarmal</b> biçimde kıvrılmıştır (Watson ve Crick, 1953).</p>"
     },
     {
-      "no": 4,
-      "ad": "Genetik mühendisliği ve biyoteknoloji",
-      "ciktilar": ["F.8.2.5.1 Genetik mühendisliğini ve biyoteknolojiyi ilişkilendirir", "F.8.2.5.2 Biyoteknolojik uygulamaların yararlı ve zararlı yönlerini tartışır", "F.8.2.5.3 Gelecekteki uygulamalar hakkında tahminde bulunur"],
-      "anlatim": [
-        {"b": "Tanımlar ve uygulamalar", "h": "<p><b>Genetik mühendisliği:</b> Canlıların genleri üzerinde değişiklik yaparak onlara yeni özellikler kazandırma çalışmaları. <b>Biyoteknoloji:</b> Canlıları ve onların ürünlerini kullanarak insan yaşamına yararlı ürünler üretme teknolojisi.</p><ul><li><b>Gen aktarımı:</b> İnsan insülin geni bakterilere aktarılarak şeker hastaları için insülin üretilir.</li><li><b>Klonlama:</b> Genetik olarak aynı canlıların elde edilmesi (Dolly koyunu, 1996).</li><li><b>GDO (genetiği değiştirilmiş organizmalar):</b> Zararlılara dayanıklı mısır, raf ömrü uzun domates.</li><li><b>Gen tedavisi</b>, DNA parmak izi ile suçlu ve babalık tespiti, aşı üretimi.</li><li>Geleneksel biyoteknoloji: maya ile ekmek, peynir, yoğurt yapımı.</li></ul>"},
-        {"b": "Yararlar ve endişeler", "h": "<p><b>Yararlar:</b> Hastalık tedavisi, ilaç ve aşı üretimi, verimli ve dayanıklı tarım ürünleri.</p><p><b>Endişeler:</b> GDO'ların insan sağlığına uzun vadeli etkilerinin tam bilinmemesi, biyolojik çeşitliliğin azalması, etik sorunlar (klonlama), biyolojik silah riski.</p>"}
-      ],
-      "ornekler": [
-        {"s": "İnsülin üretiminde bakterilerin kullanılmasının avantajı nedir?", "adim": ["İnsan insülin geni bakteriye aktarılır", "Bakteriler çok hızlı çoğalır"], "cevap": "Kısa sürede, ucuz ve bol miktarda insülin üretilir."}
-      ],
-      "test": [
-        {"s": "Hangisi bir biyoteknoloji uygulaması değildir?", "o": ["Bakterilerle insülin üretimi", "Klonlama", "Maya ile ekmek yapımı", "Rüzgârdan elektrik üretimi"], "d": 3, "c": "Canlı kullanılmıyor."},
-        {"s": "Genetiği değiştirilmiş organizmalar GDO olarak kısaltılır.", "dy": true, "c": "Gen aktarımı yapılmış canlılar."},
-        {"s": "Suç mahallindeki kanın kime ait olduğunu belirlemek için hangi yöntem kullanılır?", "o": ["Klonlama", "DNA parmak izi", "Aşılama", "Çaprazlama"], "d": 1, "c": "Her bireyin DNA'sı farklı."},
-        {"s": "Klonlanarak elde edilen ilk memeli hangisidir?", "o": ["Dolly koyunu", "Laika köpeği", "Fare", "İnek"], "d": 0, "c": "1996."},
-        {"s": "Biyoteknoloji uygulamalarının hiçbir olumsuz yönü yoktur.", "dy": false, "c": "Etik ve sağlık endişeleri var."},
-        {"s": "Genetik hastalıkların, hatalı genin sağlamıyla değiştirilerek tedavi edilmesine ne denir?", "o": ["Gen tedavisi", "Modifikasyon", "Aşı", "Doğal seçilim"], "d": 0, "c": "Genetik mühendisliği uygulaması."},
-        {"s": "Zararlı böceklere dayanıklı mısır üretilmesi hangisine örnektir?", "o": ["Mutasyon", "Gen aktarımı", "Adaptasyon", "Modifikasyon"], "d": 1, "c": "GDO."}
-      ]
+     "b": "DNA'nın eşlenmesi",
+     "h": "<p>Hücre bölünmeden önce DNA kendini eşler: Zincirler fermuar gibi açılır; ortamdaki serbest nükleotidler her zincirin karşısına <b>A-T, G-C</b> kuralına göre yerleşir. Sonuçta iki özdeş DNA oluşur ve her birinde bir eski, bir yeni zincir bulunur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>A'nın eşi G değil <b>T</b>'dir; G'nin eşi <b>C</b>'dir.</li><li>Nükleotidler arasındaki fark yalnızca <b>organik bazdadır</b>; fosfat ve şeker aynıdır.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bezelyede uzun boy (U) kısa boya (u) baskındır. Uzun boylu bir bezelyenin genotipini belirlemek için hangi bitkiyle çaprazlanmalıdır? Sonuçları yorumlayınız.", "adim": ["Çekinik (uu) kısa bitkiyle çaprazlanır", "Yavruların hepsi uzunsa bitki UU", "Kısa yavru da çıkarsa bitki Uu"], "cevap": "Kısa (uu) bitkiyle; kısa yavru çıkarsa Uu, çıkmazsa UU."},
-    {"s": "Bir DNA molekülünde toplam 500 nükleotid ve 150 timin vardır. Bu DNA'daki sitozin sayısını bulunuz.", "adim": ["T = A = 150 → 300", "G + C = 200", "C = 100"], "cevap": "100"},
-    {"s": "Yazın güneşte çok kalan bir annenin saçları açılıyor. Bu açık saç rengi çocuklarına geçer mi?", "adim": ["Güneş etkisiyle oluşan renk değişimi DNA'yı değiştirmez"], "cevap": "Hayır, modifikasyondur; çocuklara geçmez."}
-  ],
-  "test": [
-    {"s": "Bir DNA zincirindeki ACGT dizisinin karşısında hangi dizi bulunur?", "o": ["TGCA", "ACGT", "UGCA", "CATG"], "d": 0, "c": "A-T, C-G."},
-    {"s": "Hangisi kalıtsal değildir?", "o": ["Göz rengi", "Albinizm", "Kas gelişimi (spor)", "Kan grubu"], "d": 2, "c": "Modifikasyon."},
-    {"s": "Bir DNA'da 200 adenin ve 300 guanin varsa toplam nükleotid sayısı kaçtır?", "d": ["1000"], "num": true, "c": "A = T = 200, G = C = 300."},
-    {"s": "Siyah tüy (S) beyaza (s) baskındır. Ss × Ss çaprazlamasından 80 yavru oluşursa yaklaşık kaçı beyaz tüylüdür?", "d": ["20"], "num": true, "c": "{{1/4}} · 80."},
-    {"s": "Kromozomlar hücrenin çekirdeğinde bulunur.", "dy": true, "c": "DNA çekirdektedir."},
-    {"s": "Hangisi adaptasyona örnek değildir?", "o": ["Devenin hörgücü", "Kutup ayısının kalın yağ tabakası", "Güneşte bronzlaşma", "Kaktüsün dikenleri"], "d": 2, "c": "Modifikasyon."},
-    {"s": "Heterozigot bireyde iki farklı gen bulunur.", "dy": true, "c": "Aa."},
-    {"s": "DNA'nın sarmal yapısını ortaya koyan bilim insanları kimlerdir?", "o": ["Watson ve Crick", "Mendel ve Darwin", "Newton ve Galileo", "Pasteur ve Koch"], "d": 0, "c": "1953."},
-    {"s": "AA × Aa çaprazlamasında çekinik fenotipli birey oluşma olasılığı kaçtır?", "d": ["0"], "num": true, "c": "aa oluşamaz."},
-    {"s": "Mutasyon ile modifikasyon arasındaki temel fark hangisidir?", "o": ["Mutasyon DNA'yı değiştirir, modifikasyon değiştirmez", "İkisi de kalıtsaldır", "Modifikasyon yalnız bitkilerde görülür", "Mutasyon çevre ile oluşmaz"], "d": 0, "c": "Kalıtsallık farkı buradan gelir."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Bir DNA zincirindeki baz dizisi ATGCCA ise karşı zincirin dizisi nedir?",
+     "adim": [
+      "A↔T, G↔C eşleşir",
+      "A→T, T→A, G→C, C→G, C→G, A→T"
+     ],
+     "cevap": "TACGGT"
+    },
+    {
+     "s": "Bir DNA molekülünde 300 nükleotid vardır ve bunların 80'i adenindir. Kaç guanin vardır?",
+     "adim": [
+      "A = T = 80 → 160",
+      "Kalan 140 nükleotid G + C",
+      "G = C = 70"
+     ],
+     "cevap": "70"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi küçükten büyüğe doğru sıralanmıştır?",
+     "o": [
+      "Gen, nükleotid, DNA, kromozom",
+      "Nükleotid, gen, DNA, kromozom",
+      "Kromozom, DNA, gen, nükleotid",
+      "DNA, gen, kromozom, nükleotid"
+     ],
+     "d": 1,
+     "c": "Yapı biriminden pakete."
+    },
+    {
+     "s": "Nükleotidin yapısında hangisi bulunmaz?",
+     "o": [
+      "Fosfat",
+      "Şeker",
+      "Organik baz",
+      "Protein"
+     ],
+     "d": 3,
+     "c": "Fosfat + şeker + baz."
+    },
+    {
+     "s": "DNA'da adenin karşısına her zaman guanin gelir.",
+     "dy": false,
+     "c": "A-T eşleşir."
+    },
+    {
+     "s": "Bir DNA'da 120 sitozin varsa kaç guanin vardır?",
+     "d": [
+      "120"
+     ],
+     "num": true,
+     "c": "G = C."
+    },
+    {
+     "s": "Bir zincir GGATC ise karşı zincir hangisidir?",
+     "o": [
+      "CCTAG",
+      "GGATC",
+      "CCATG",
+      "TTGCA"
+     ],
+     "d": 0,
+     "c": "G→C, A→T, T→A, C→G."
+    },
+    {
+     "s": "DNA eşlenmesi sonunda oluşan iki DNA birbirinin aynısıdır.",
+     "dy": true,
+     "c": "Kalıp zincirlere göre eşlenir."
+    },
+    {
+     "s": "Bir özelliğin ortaya çıkmasını sağlayan DNA parçasına ne denir?",
+     "o": [
+      "Kromozom",
+      "Gen",
+      "Nükleotid",
+      "Çekirdek"
+     ],
+     "d": 1,
+     "c": "Tanım."
+    },
+    {
+     "s": "İnsanın vücut hücrelerinde kaç kromozom vardır?",
+     "d": [
+      "46"
+     ],
+     "num": true,
+     "c": "23 çift."
+    },
+    {
+     "s": "Bir DNA molekülünde 200 adenin bulunuyorsa kaç timin vardır?",
+     "o": [
+      "200",
+      "100",
+      "400",
+      "Bilinemez"
+     ],
+     "d": 0,
+     "c": "A daima T ile eşleştiği için A sayısı = T sayısı."
+    },
+    {
+     "s": "Gen, kromozomdan daha büyük bir yapıdır.",
+     "dy": false,
+     "c": "Sıralama: nükleotid < gen < DNA < kromozom."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Kalıtım",
+   "ciktilar": [
+    "F.8.2.2.1 Kalıtımla ilgili kavramları tanımlar",
+    "F.8.2.2.2 Tek karakter çaprazlamaları ile ilgili problemler çözer",
+    "F.8.2.2.3 Akraba evliliklerinin genetik sonuçlarını tartışır"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Baskın gen büyük harfle (A), çekinik gen küçük harfle (a) gösterilir.</li><li>Çekinik özellik yalnızca <b>aa</b> olduğunda görülür; Aa bireyde baskın özellik görünür.</li><li>Genotip gen yapısıdır (Aa), fenotip dış görünüştür (sarı tohum).</li><li>Aa × Aa çaprazlamasında fenotip oranı <b>3 baskın : 1 çekinik</b>tir.</li></ul>"
+    },
+    {
+     "b": "Temel kavramlar",
+     "h": "<ul><li><b>Kalıtım:</b> Özelliklerin anne-babadan yavrulara aktarılması. Mendel bezelyelerle çalışarak kuralları ortaya koydu.</li><li><b>Baskın (dominant) gen:</b> Büyük harfle gösterilir (A). Tek başına özelliği gösterir.</li><li><b>Çekinik (resesif) gen:</b> Küçük harfle gösterilir (a). Yalnızca <b>aa</b> olduğunda görülür.</li><li><b>Homozigot (saf döl):</b> AA ya da aa. <b>Heterozigot (melez):</b> Aa.</li><li><b>Genotip:</b> Gen yapısı (Aa). <b>Fenotip:</b> Dış görünüş (sarı tohum).</li></ul>"
+    },
+    {
+     "b": "Çaprazlama ve Punnett karesi",
+     "h": "<p>Bezelyede sarı tohum (S) yeşile (s) baskındır. İki melez sarı (Ss × Ss) çaprazlanırsa:</p><table class='t'><tr><th></th><th>S</th><th>s</th></tr><tr><th>S</th><td>SS</td><td>Ss</td></tr><tr><th>s</th><td>Ss</td><td>ss</td></tr></table><p>Genotip oranı 1 SS : 2 Ss : 1 ss. Fenotip oranı <b>3 sarı : 1 yeşil</b>. Yeşil tohumlu olma olasılığı {{1/4}}.</p>"
+    },
+    {
+     "b": "Akraba evliliği",
+     "h": "<p>Akrabaların gen yapıları birbirine benzer. Çekinik hastalık genini taşıyan iki akrabanın çocuğunda bu genler bir araya gelip (aa) hastalık ortaya çıkma olasılığı <b>artar</b>. Bu nedenle akraba evlilikleri önerilmez.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Homozigot = aynı genler (AA, aa); heterozigot = farklı genler (Aa).</li><li>Punnett karesinde her ebeveynden <b>bir</b> gen gelir; olasılığı 4 kutudan sayarak bul.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Mor çiçek (M) beyaza (m) baskındır. Mm × mm çaprazlamasında beyaz çiçekli bitki oluşma olasılığı nedir?",
+     "adim": [
+      "Gametler: M, m ve m, m",
+      "Mm, Mm, mm, mm",
+      "2 beyaz / 4"
+     ],
+     "cevap": "{{1/2}}"
+    },
+    {
+     "s": "Kahverengi gözlü (baskın) anne ve babanın mavi gözlü (çekinik) bir çocuğu oluyor. Anne ve babanın genotipleri nedir?",
+     "adim": [
+      "Mavi göz kk olmalı: her ebeveynden birer k gelmiş",
+      "Ebeveynler kahverengi: en az bir K taşıyorlar"
+     ],
+     "cevap": "İkisi de Kk (heterozigot)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Çekinik bir özelliğin görülebilmesi için genotip nasıl olmalıdır?",
+     "o": [
+      "AA",
+      "Aa",
+      "aa",
+      "aA"
+     ],
+     "d": 2,
+     "c": "İki çekinik gen."
+    },
+    {
+     "s": "Aa genotipli bireyin özelliği için hangisi doğrudur?",
+     "o": [
+      "Homozigot baskın",
+      "Heterozigot, baskın özelliği gösterir",
+      "Çekinik özelliği gösterir",
+      "Saf döl"
+     ],
+     "d": 1,
+     "c": "Melez."
+    },
+    {
+     "s": "AA × aa çaprazlamasından oluşan bireylerin tamamı Aa'dır.",
+     "dy": true,
+     "c": "Biri A, biri a verir."
+    },
+    {
+     "s": "Aa × Aa çaprazlamasında çekinik fenotipli birey oluşma olasılığı kaçtır?",
+     "o": [
+      "0",
+      "{{1/4}}",
+      "{{1/2}}",
+      "{{3/4}}"
+     ],
+     "d": 1,
+     "c": "aa {{1/4}}."
+    },
+    {
+     "s": "Bir bireyin dış görünüşüne ne ad verilir?",
+     "o": [
+      "Genotip",
+      "Fenotip",
+      "Gen",
+      "Alel"
+     ],
+     "d": 1,
+     "c": "Tanım."
+    },
+    {
+     "s": "Akraba evliliklerinde çekinik genetik hastalıkların görülme olasılığı artar.",
+     "dy": true,
+     "c": "Benzer genler."
+    },
+    {
+     "s": "Kalıtımın temel kurallarını bezelyelerle çalışarak ortaya koyan bilim insanı kimdir?",
+     "o": [
+      "Darwin",
+      "Mendel",
+      "Pasteur",
+      "Newton"
+     ],
+     "d": 1,
+     "c": "Gregor Mendel."
+    },
+    {
+     "s": "Aa × aa çaprazlamasında baskın fenotipli birey oluşma olasılığı yüzde kaçtır?",
+     "d": [
+      "50"
+     ],
+     "num": true,
+     "c": "Aa, Aa, aa, aa."
+    },
+    {
+     "s": "Ss × ss çaprazlamasında çekinik fenotipli birey oluşma olasılığı kaçtır?",
+     "o": [
+      "{{1/2}}",
+      "{{1/4}}",
+      "{{3/4}}",
+      "0"
+     ],
+     "d": 0,
+     "c": "Ss, ss, Ss, ss: 4 kutunun 2'si ss → {{1/2}}."
+    },
+    {
+     "s": "Heterozigot bir bireyde çekinik özellik dış görünüşte görülmez.",
+     "dy": true,
+     "c": "Aa bireyde baskın özellik görülür."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Mutasyon, modifikasyon ve adaptasyon",
+   "ciktilar": [
+    "F.8.2.3.1 Mutasyonu açıklar",
+    "F.8.2.3.2 Modifikasyonu açıklar",
+    "F.8.2.3.3 Mutasyon ile modifikasyon arasındaki farkları çıkarır",
+    "F.8.2.4.1 Canlıların yaşadıkları çevreye uyumlarını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Mutasyon</b>: DNA'daki kalıcı değişiklik; nedenleri radyasyon, X ışını, bazı kimyasallar.</li><li><b>Modifikasyon</b>: çevrenin etkisiyle yalnızca görünüşte olan değişiklik; kalıtsal değildir.</li><li><b>Adaptasyon</b>: canlının ortamda yaşama ve üreme şansını artıran kalıtsal özelliği.</li><li>Ortama uyum sağlayan bireylerin daha çok hayatta kalıp üremesine <b>doğal seçilim</b> denir.</li></ul>"
+    },
+    {
+     "b": "Mutasyon ve modifikasyon",
+     "h": "<table class='t'><tr><th></th><th>Mutasyon</th><th>Modifikasyon</th></tr><tr><td>Ne değişir?</td><td>DNA (gen yapısı)</td><td>Yalnızca görünüş</td></tr><tr><td>Kalıtsal mı?</td><td>Üreme hücresindeyse <b>evet</b></td><td><b>Hayır</b></td></tr><tr><td>Nedeni</td><td>Radyasyon, bazı kimyasallar, X ışınları, aşırı sıcaklık</td><td>Çevre koşulları: sıcaklık, ışık, beslenme</td></tr><tr><td>Örnek</td><td>Albinizm, Down sendromu, dört yapraklı yonca</td><td>Güneşte bronzlaşma, spor yapanın kaslarının gelişmesi, ortanca çiçeğinin toprağa göre renk değiştirmesi</td></tr></table><p>Mutasyonların çoğu zararlıdır; bazıları zararsız ya da yararlı olabilir.</p>"
+    },
+    {
+     "b": "Adaptasyon",
+     "h": "<p>Canlının bulunduğu ortamda yaşama ve üreme şansını artıran kalıtsal özelliklerine <b>adaptasyon</b> denir.</p><ul><li>Kutup ayısının kalın yağ tabakası ve beyaz kürkü</li><li>Kaktüsün diken şeklindeki yaprakları (su kaybını azaltır)</li><li>Devenin hörgücü ve geniş tabanlı ayakları</li><li>Bukalemunun renk değiştirmesi</li></ul><p>Doğada çevreye uyum sağlayan bireylerin hayatta kalıp üreme şansının yüksek olmasına <b>doğal seçilim</b> denir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Güneşte bronzlaşma ve kas gelişimi <b>modifikasyondur</b>, mutasyon değil.</li><li>Mutasyon yavruya ancak <b>üreme hücresinde</b> olursa geçer; vücut hücresindeki mutasyon geçmez.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Aynı genetik yapıdaki iki fasulye tohumundan biri aydınlık, diğeri karanlık ortamda büyütülüyor. Karanlıktaki bitki sarı renkte oluyor. Bu değişim kalıtsal mıdır?",
+     "adim": [
+      "Genler aynı, fark çevreden kaynaklanıyor",
+      "DNA değişmediği için yavrulara aktarılmaz"
+     ],
+     "cevap": "Hayır, bu bir modifikasyondur."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir mutasyon örneğidir?",
+     "o": [
+      "Yazın bronzlaşma",
+      "Albinizm",
+      "Spor yapanın kaslarının gelişmesi",
+      "Az beslenen bitkinin kısa kalması"
+     ],
+     "d": 1,
+     "c": "DNA'da değişim."
+    },
+    {
+     "s": "Modifikasyonlar kalıtsaldır.",
+     "dy": false,
+     "c": "DNA değişmez."
+    },
+    {
+     "s": "Mutasyonun nedenlerinden biri hangisidir?",
+     "o": [
+      "Dengeli beslenme",
+      "Radyasyon",
+      "Spor yapma",
+      "Bol su içme"
+     ],
+     "d": 1,
+     "c": "X ışınları, radyasyon, kimyasallar."
+    },
+    {
+     "s": "Kaktüslerin yapraklarının diken şeklinde olması hangisine örnektir?",
+     "o": [
+      "Modifikasyon",
+      "Adaptasyon",
+      "Mutasyon",
+      "Çaprazlama"
+     ],
+     "d": 1,
+     "c": "Kurak ortama uyum."
+    },
+    {
+     "s": "Üreme hücrelerinde oluşan mutasyonlar yavrulara aktarılabilir.",
+     "dy": true,
+     "c": "Gametle geçer."
+    },
+    {
+     "s": "Ortanca çiçeğinin toprağın pH değerine göre mavi ya da pembe açması hangisidir?",
+     "o": [
+      "Mutasyon",
+      "Modifikasyon",
+      "Adaptasyon",
+      "Kalıtım"
+     ],
+     "d": 1,
+     "c": "Çevreye bağlı, DNA değişmez."
+    },
+    {
+     "s": "Ortama uyum sağlayan bireylerin hayatta kalıp daha çok üremesine ne ad verilir?",
+     "o": [
+      "Doğal seçilim",
+      "Mutasyon",
+      "Modifikasyon",
+      "Klonlama"
+     ],
+     "d": 0,
+     "c": "Tanım."
+    },
+    {
+     "s": "Düzenli spor yapan birinin kaslarının gelişmesi hangisine örnektir?",
+     "o": [
+      "Modifikasyon",
+      "Mutasyon",
+      "Adaptasyon",
+      "Doğal seçilim"
+     ],
+     "d": 0,
+     "c": "Çevreyle oluşan, kalıtsal olmayan değişiklik modifikasyondur."
+    },
+    {
+     "s": "Bütün mutasyonlar canlıya zarar verir.",
+     "dy": false,
+     "c": "Çoğu zararlıdır; bazıları zararsız ya da yararlı olabilir."
+    },
+    {
+     "s": "Kutup ayısının kalın yağ tabakası hangisine örnektir?",
+     "o": [
+      "Adaptasyon",
+      "Modifikasyon",
+      "Mutasyon",
+      "Klonlama"
+     ],
+     "d": 0,
+     "c": "Soğuk ortamda yaşamayı kolaylaştıran kalıtsal özellik: adaptasyon."
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Genetik mühendisliği ve biyoteknoloji",
+   "ciktilar": [
+    "F.8.2.5.1 Genetik mühendisliğini ve biyoteknolojiyi ilişkilendirir",
+    "F.8.2.5.2 Biyoteknolojik uygulamaların yararlı ve zararlı yönlerini tartışır",
+    "F.8.2.5.3 Gelecekteki uygulamalar hakkında tahminde bulunur"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Genetik mühendisliği</b> genler üzerinde değişiklik yaparak canlılara yeni özellik kazandırır.</li><li><b>Biyoteknoloji</b> canlıları kullanarak yararlı ürünler üretir: insülin, aşı, GDO'lu ürünler.</li><li>Klonlama genetik olarak aynı canlı elde etmektir (Dolly koyunu, 1996).</li><li>Maya ile ekmek, yoğurt ve peynir yapımı geleneksel biyoteknolojidir.</li></ul>"
+    },
+    {
+     "b": "Tanımlar ve uygulamalar",
+     "h": "<p><b>Genetik mühendisliği:</b> Canlıların genleri üzerinde değişiklik yaparak onlara yeni özellikler kazandırma çalışmaları. <b>Biyoteknoloji:</b> Canlıları ve onların ürünlerini kullanarak insan yaşamına yararlı ürünler üretme teknolojisi.</p><ul><li><b>Gen aktarımı:</b> İnsan insülin geni bakterilere aktarılarak şeker hastaları için insülin üretilir.</li><li><b>Klonlama:</b> Genetik olarak aynı canlıların elde edilmesi (Dolly koyunu, 1996).</li><li><b>GDO (genetiği değiştirilmiş organizmalar):</b> Zararlılara dayanıklı mısır, raf ömrü uzun domates.</li><li><b>Gen tedavisi</b>, DNA parmak izi ile suçlu ve babalık tespiti, aşı üretimi.</li><li>Geleneksel biyoteknoloji: maya ile ekmek, peynir, yoğurt yapımı.</li></ul>"
+    },
+    {
+     "b": "Yararlar ve endişeler",
+     "h": "<p><b>Yararlar:</b> Hastalık tedavisi, ilaç ve aşı üretimi, verimli ve dayanıklı tarım ürünleri.</p><p><b>Endişeler:</b> GDO'ların insan sağlığına uzun vadeli etkilerinin tam bilinmemesi, biyolojik çeşitliliğin azalması, etik sorunlar (klonlama), biyolojik silah riski.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Biyoteknolojinin yararları yanında <b>etik ve sağlık endişeleri</b> de vardır; \"hiç zararı yok\" demek yanlıştır.</li><li>DNA parmak izi suçlu ve babalık tespitinde kullanılır.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "İnsülin üretiminde bakterilerin kullanılmasının avantajı nedir?",
+     "adim": [
+      "İnsan insülin geni bakteriye aktarılır",
+      "Bakteriler çok hızlı çoğalır"
+     ],
+     "cevap": "Kısa sürede, ucuz ve bol miktarda insülin üretilir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir biyoteknoloji uygulaması değildir?",
+     "o": [
+      "Bakterilerle insülin üretimi",
+      "Klonlama",
+      "Maya ile ekmek yapımı",
+      "Rüzgârdan elektrik üretimi"
+     ],
+     "d": 3,
+     "c": "Canlı kullanılmıyor."
+    },
+    {
+     "s": "Genetiği değiştirilmiş organizmalar GDO olarak kısaltılır.",
+     "dy": true,
+     "c": "Gen aktarımı yapılmış canlılar."
+    },
+    {
+     "s": "Suç mahallindeki kanın kime ait olduğunu belirlemek için hangi yöntem kullanılır?",
+     "o": [
+      "Klonlama",
+      "DNA parmak izi",
+      "Aşılama",
+      "Çaprazlama"
+     ],
+     "d": 1,
+     "c": "Her bireyin DNA'sı farklı."
+    },
+    {
+     "s": "Klonlanarak elde edilen ilk memeli hangisidir?",
+     "o": [
+      "Dolly koyunu",
+      "Laika köpeği",
+      "Fare",
+      "İnek"
+     ],
+     "d": 0,
+     "c": "1996."
+    },
+    {
+     "s": "Biyoteknoloji uygulamalarının hiçbir olumsuz yönü yoktur.",
+     "dy": false,
+     "c": "Etik ve sağlık endişeleri var."
+    },
+    {
+     "s": "Genetik hastalıkların, hatalı genin sağlamıyla değiştirilerek tedavi edilmesine ne denir?",
+     "o": [
+      "Gen tedavisi",
+      "Modifikasyon",
+      "Aşı",
+      "Doğal seçilim"
+     ],
+     "d": 0,
+     "c": "Genetik mühendisliği uygulaması."
+    },
+    {
+     "s": "Zararlı böceklere dayanıklı mısır üretilmesi hangisine örnektir?",
+     "o": [
+      "Mutasyon",
+      "Gen aktarımı",
+      "Adaptasyon",
+      "Modifikasyon"
+     ],
+     "d": 1,
+     "c": "GDO."
+    },
+    {
+     "s": "İnsan insülin geninin bakterilere aktarılmasıyla ne üretilir?",
+     "o": [
+      "Şeker hastaları için insülin",
+      "Antibiyotik",
+      "Kan",
+      "Vitamin"
+     ],
+     "d": 0,
+     "c": "Bakteriler aktarılan genle insülin üretir."
+    },
+    {
+     "s": "Yoğurt yapımı geleneksel bir biyoteknoloji uygulamasıdır.",
+     "dy": true,
+     "c": "Bakteriler kullanılarak yapılır."
+    },
+    {
+     "s": "Genetik olarak birbirinin aynısı canlılar elde etmeye ne denir?",
+     "o": [
+      "Klonlama",
+      "Mutasyon",
+      "Modifikasyon",
+      "Çaprazlama"
+     ],
+     "d": 0,
+     "c": "Klonlama (ör. Dolly koyunu)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bezelyede uzun boy (U) kısa boya (u) baskındır. Uzun boylu bir bezelyenin genotipini belirlemek için hangi bitkiyle çaprazlanmalıdır? Sonuçları yorumlayınız.",
+   "adim": [
+    "Çekinik (uu) kısa bitkiyle çaprazlanır",
+    "Yavruların hepsi uzunsa bitki UU",
+    "Kısa yavru da çıkarsa bitki Uu"
+   ],
+   "cevap": "Kısa (uu) bitkiyle; kısa yavru çıkarsa Uu, çıkmazsa UU."
+  },
+  {
+   "s": "Bir DNA molekülünde toplam 500 nükleotid ve 150 timin vardır. Bu DNA'daki sitozin sayısını bulunuz.",
+   "adim": [
+    "T = A = 150 → 300",
+    "G + C = 200",
+    "C = 100"
+   ],
+   "cevap": "100"
+  },
+  {
+   "s": "Yazın güneşte çok kalan bir annenin saçları açılıyor. Bu açık saç rengi çocuklarına geçer mi?",
+   "adim": [
+    "Güneş etkisiyle oluşan renk değişimi DNA'yı değiştirmez"
+   ],
+   "cevap": "Hayır, modifikasyondur; çocuklara geçmez."
+  }
+ ],
+ "test": [
+  {
+   "s": "Bir DNA zincirindeki ACGT dizisinin karşısında hangi dizi bulunur?",
+   "o": [
+    "TGCA",
+    "ACGT",
+    "UGCA",
+    "CATG"
+   ],
+   "d": 0,
+   "c": "A-T, C-G."
+  },
+  {
+   "s": "Hangisi kalıtsal değildir?",
+   "o": [
+    "Göz rengi",
+    "Albinizm",
+    "Kas gelişimi (spor)",
+    "Kan grubu"
+   ],
+   "d": 2,
+   "c": "Modifikasyon."
+  },
+  {
+   "s": "Bir DNA'da 200 adenin ve 300 guanin varsa toplam nükleotid sayısı kaçtır?",
+   "d": [
+    "1000"
+   ],
+   "num": true,
+   "c": "A = T = 200, G = C = 300."
+  },
+  {
+   "s": "Siyah tüy (S) beyaza (s) baskındır. Ss × Ss çaprazlamasından 80 yavru oluşursa yaklaşık kaçı beyaz tüylüdür?",
+   "d": [
+    "20"
+   ],
+   "num": true,
+   "c": "{{1/4}} · 80."
+  },
+  {
+   "s": "Kromozomlar hücrenin çekirdeğinde bulunur.",
+   "dy": true,
+   "c": "DNA çekirdektedir."
+  },
+  {
+   "s": "Hangisi adaptasyona örnek değildir?",
+   "o": [
+    "Devenin hörgücü",
+    "Kutup ayısının kalın yağ tabakası",
+    "Güneşte bronzlaşma",
+    "Kaktüsün dikenleri"
+   ],
+   "d": 2,
+   "c": "Modifikasyon."
+  },
+  {
+   "s": "Heterozigot bireyde iki farklı gen bulunur.",
+   "dy": true,
+   "c": "Aa."
+  },
+  {
+   "s": "DNA'nın sarmal yapısını ortaya koyan bilim insanları kimlerdir?",
+   "o": [
+    "Watson ve Crick",
+    "Mendel ve Darwin",
+    "Newton ve Galileo",
+    "Pasteur ve Koch"
+   ],
+   "d": 0,
+   "c": "1953."
+  },
+  {
+   "s": "AA × Aa çaprazlamasında çekinik fenotipli birey oluşma olasılığı kaçtır?",
+   "d": [
+    "0"
+   ],
+   "num": true,
+   "c": "aa oluşamaz."
+  },
+  {
+   "s": "Mutasyon ile modifikasyon arasındaki temel fark hangisidir?",
+   "o": [
+    "Mutasyon DNA'yı değiştirir, modifikasyon değiştirmez",
+    "İkisi de kalıtsaldır",
+    "Modifikasyon yalnız bitkilerde görülür",
+    "Mutasyon çevre ile oluşmaz"
+   ],
+   "d": 0,
+   "c": "Kalıtsallık farkı buradan gelir."
+  }
+ ]
 }

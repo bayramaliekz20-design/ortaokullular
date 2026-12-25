@@ -14,12 +14,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Yahudilik</b>: Hz. Musa; Tevrat; sinagog; haham; Şabat (cumartesi).</li><li><b>Hristiyanlık</b>: Hz. İsa; İncil (Kitab-ı Mukaddes); kilise; papaz; pazar günü.</li><li>Hristiyanlığın mezhepleri: Katoliklik, Ortodoksluk, Protestanlık.</li><li>Bayramlar: Pesah ve Yom Kippur (Yahudilik), Noel ve Paskalya (Hristiyanlık).</li></ul>"
+    },
+    {
      "b": "Yahudilik",
      "h": "<table class='t'><tr><th>Konu</th><th>Bilgi</th></tr><tr><td>Peygamber</td><td>Hz. Musa</td></tr><tr><td>Kutsal kitap</td><td>Tevrat (Tanah'ın ilk bölümü)</td></tr><tr><td>İbadet yeri</td><td>Sinagog (havra)</td></tr><tr><td>Din adamı</td><td>Haham</td></tr><tr><td>Kutsal gün</td><td>Şabat (cuma akşamından cumartesi akşamına)</td></tr><tr><td>Bazı bayramlar</td><td>Pesah (Hamursuz), Yom Kippur (Kefaret günü)</td></tr></table><p>Yahudilik tek Tanrı inancına dayanır. Yahudiler, Hz. Musa'ya verilen On Emir'i önemli sayar.</p>"
     },
     {
      "b": "Hristiyanlık",
      "h": "<table class='t'><tr><th>Konu</th><th>Bilgi</th></tr><tr><td>Peygamber</td><td>Hz. İsa</td></tr><tr><td>Kutsal kitap</td><td>Kitab-ı Mukaddes (Eski Ahit ve Yeni Ahit; dört İncil Yeni Ahit'tedir)</td></tr><tr><td>İbadet yeri</td><td>Kilise</td></tr><tr><td>Din adamı</td><td>Papaz, rahip</td></tr><tr><td>Kutsal gün</td><td>Pazar</td></tr><tr><td>Bazı bayramlar</td><td>Noel, Paskalya</td></tr><tr><td>Başlıca mezhepler</td><td>Katolik, Ortodoks, Protestan</td></tr></table><p>Hristiyanlar Tanrı'yı Baba, Oğul ve Kutsal Ruh olarak üçlü bir birlik içinde düşünür; buna <b>teslis</b> denir. İslam ise Hz. İsa'yı Allah'ın peygamberi olarak kabul eder.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yahudilerin kutsal günü <b>cumartesi</b> (Şabat), Hristiyanlarınki <b>pazar</b>dır.</li><li>Sinagog Yahudilerin, kilise Hristiyanların ibadet yeridir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -98,6 +106,44 @@
       "tanah"
      ],
      "c": "Tevrat."
+    },
+    {
+     "s": "Hristiyanların ibadet yerine ne denir?",
+     "o": [
+      "Kilise",
+      "Sinagog",
+      "Tapınak",
+      "Cami"
+     ],
+     "d": 0,
+     "c": "Kilise."
+    },
+    {
+     "s": "Ortodoksluk Hristiyanlığın mezheplerinden biridir.",
+     "dy": true,
+     "c": "Katoliklik, Ortodoksluk, Protestanlık."
+    },
+    {
+     "s": "Yahudiliğin peygamberi kimdir?",
+     "o": [
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Davud",
+      "Hz. İbrahim"
+     ],
+     "d": 0,
+     "c": "Hz. Musa'ya Tevrat verildi."
+    },
+    {
+     "s": "Yom Kippur hangi dinin bayramıdır?",
+     "o": [
+      "Yahudilik",
+      "Hristiyanlık",
+      "Budizm",
+      "Hinduizm"
+     ],
+     "d": 0,
+     "c": "Kefaret günü."
     }
    ]
   },
@@ -107,12 +153,20 @@
    "ciktilar": [],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Hinduizm</b>: Hindistan'da ortaya çıktı; kurucusu yok; Vedalar; Ganj kutsal; karma, samsara, kast.</li><li><b>Budizm</b>: kurucusu Buda (Siddhartha Gautama); kutsal metni Tripitaka.</li><li>Budizmde arzulardan ve acıdan kurtularak ulaşılan huzur hâline <b>nirvana</b> denir.</li></ul>"
+    },
+    {
      "b": "Hinduizm",
      "h": "<p>Hinduizm Hindistan'da ortaya çıkmıştır; belirli bir kurucusu yoktur. Kutsal metinleri <b>Vedalar</b>dır. Ganj Nehri kutsal sayılır.</p><table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Karma</td><td>Kişinin yaptıklarının sonucunu bu ya da sonraki hayatta göreceği inancı</td></tr><tr><td>Samsara (reenkarnasyon)</td><td>Ruhun ölümden sonra başka bir bedende yeniden doğduğu inancı</td></tr><tr><td>Kast sistemi</td><td>Toplumu doğuştan belirlenen sınıflara ayıran düzen</td></tr><tr><td>Diwali</td><td>Işık bayramı</td></tr></table>"
     },
     {
      "b": "Budizm",
      "h": "<p>Budizm, <b>Siddhartha Gautama</b> (Buda, \"aydınlanmış\") tarafından Hindistan'da kurulmuştur. Acıdan kurtulmayı amaçlar.</p><table class='t'><tr><th>Kavram</th><th>Anlamı</th></tr><tr><td>Dört Yüce Gerçek</td><td>Hayatta acı vardır; acının sebebi arzudur; acı sona erdirilebilir; bunun yolu Sekiz Dilimli Yol'dur</td></tr><tr><td>Sekiz Dilimli Yol</td><td>Doğru görüş, doğru söz, doğru davranış gibi sekiz ilke</td></tr><tr><td>Nirvana</td><td>Arzulardan ve acıdan kurtularak ulaşılan huzur hâli</td></tr><tr><td>Kutsal metin</td><td>Tripitaka (Üç Sepet)</td></tr><tr><td>İbadet yeri</td><td>Tapınak (pagoda); din adamı: keşiş</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hinduizmin belirli bir kurucusu yoktur; Budizmin kurucusu <b>Buda</b>'dır.</li><li>Karma yapılanların sonucunu görme, samsara yeniden doğma inancıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -191,6 +245,44 @@
       "üç sepet"
      ],
      "c": "Tripitaka."
+    },
+    {
+     "s": "Budizmin kurucusu kimdir?",
+     "o": [
+      "Buda (Siddhartha Gautama)",
+      "Konfüçyüs",
+      "Zerdüşt",
+      "Lao Tzu"
+     ],
+     "d": 0,
+     "c": "Buda."
+    },
+    {
+     "s": "Ganj Nehri Hinduizmde kutsal sayılır.",
+     "dy": true,
+     "c": "Ganj kutsaldır."
+    },
+    {
+     "s": "Ruhun ölümden sonra başka bir bedende yeniden doğduğu inancına ne denir?",
+     "o": [
+      "Samsara (reenkarnasyon)",
+      "Nirvana",
+      "Karma",
+      "Kast"
+     ],
+     "d": 0,
+     "c": "Samsara."
+    },
+    {
+     "s": "Hinduizm hangi ülkede ortaya çıkmıştır?",
+     "o": [
+      "Hindistan",
+      "Çin",
+      "Japonya",
+      "Mısır"
+     ],
+     "d": 0,
+     "c": "Hindistan."
     }
    ]
   }

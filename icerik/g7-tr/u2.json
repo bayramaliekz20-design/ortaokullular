@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Dilek kipleri zaman bildirmez; dilek anlamı katar.</li><li>İstek <b>-a/-e</b> (gidelim), şart <b>-sa/-se</b> (gelse), gereklilik <b>-malı/-meli</b> (okumalı).</li><li>Emir kipinin 2. tekil kişisinde ek yoktur: Yaz! Gel!</li></ul>"
+    },
+    {
      "b": "Dilek kipleri",
      "h": "<p>Dilek kipleri zaman bildirmez; istek, şart, gereklilik ve emir gibi <b>dilek</b> anlamları katar.</p><table class='t'><tr><th>Kip</th><th>Ek</th><th>Örnek</th></tr><tr><td>İstek</td><td>-a, -e</td><td>Vatanımız için çalış<b>a</b>lım.</td></tr><tr><td>Şart (dilek-koşul)</td><td>-sa, -se</td><td>Birlik olur<b>sa</b>k kazanırız. / Keşke cepheyi gör<b>se</b>m.</td></tr><tr><td>Gereklilik</td><td>-malı, -meli</td><td>Şehitlerimizi unutma<b>malı</b>yız.</td></tr><tr><td>Emir</td><td>Kişiye göre değişir (2. tekilde ek yok)</td><td>Bayrağı yere düşür<b>me</b>! / Dinle<b>yin</b>!</td></tr></table>"
     },
     {
      "b": "Emir kipinin çekimi",
      "h": "<table class='t'><tr><th>Kişi</th><th>Örnek</th></tr><tr><td>2. tekil (sen)</td><td>yaz</td></tr><tr><td>3. tekil (o)</td><td>yaz<b>sın</b></td></tr><tr><td>2. çoğul (siz)</td><td>yaz<b>ın</b> / yaz<b>ınız</b></td></tr><tr><td>3. çoğul (onlar)</td><td>yaz<b>sınlar</b></td></tr></table><p class='not'>Emir kipinin 1. kişisi yoktur; onun yerine istek kipi kullanılır: yaz<b>a</b>yım, yaz<b>a</b>lım.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Emir kipinin <b>1. tekil kişisi yoktur</b>.</li><li>\"-meli\" gereklilik, \"-me\" olumsuzluk ekidir: okumalı ≠ okuma.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -93,6 +101,44 @@
       "istek"
      ],
      "c": "İstek kipi."
+    },
+    {
+     "s": "\"Her gün kitap okumalısın.\" cümlesinde hangi kip vardır?",
+     "o": [
+      "Gereklilik",
+      "İstek",
+      "Şart",
+      "Emir"
+     ],
+     "d": 0,
+     "c": "-malı gereklilik kipi."
+    },
+    {
+     "s": "\"Erken kalkarsan yetişirsin.\" cümlesinde \"kalkarsan\" sözcüğündeki kip hangisidir?",
+     "o": [
+      "Şart",
+      "Gereklilik",
+      "İstek",
+      "Görülen geçmiş"
+     ],
+     "d": 0,
+     "c": "-sa/-se şart kipi."
+    },
+    {
+     "s": "\"Dinleyin!\" sözcüğü emir kipindedir.",
+     "dy": true,
+     "c": "2. çoğul emir."
+    },
+    {
+     "s": "Hangisinde istek kipi vardır?",
+     "o": [
+      "Bahçeye çıkalım.",
+      "Bahçeye çıktık.",
+      "Bahçeye çıkmalıyız.",
+      "Bahçeye çıksak."
+     ],
+     "d": 0,
+     "c": "-a/-e istek kipi: çıkalım."
     }
    ]
   },
@@ -104,12 +150,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İkna teknikleri: kanıt sunma, tanık gösterme, duygulara seslenme, örnekleme, karşılaştırma.</li><li>Medya içeriğini değerlendirirken önce <b>kaynağa</b> bakılır: kim yazdı, ne amaçla?</li><li>Abartılı başlıkla tıklanmayı amaçlayan içeriğe <b>tık tuzağı</b> denir.</li><li>Medya okuryazarlığı içerikleri sorgulayarak değerlendirmektir.</li></ul>"
+    },
+    {
      "b": "İkna teknikleri",
      "h": "<table class='t'><tr><th>Teknik</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Kanıt sunma</td><td>Belge, sayısal veri, araştırma sonucu</td><td>\"Belgelere göre o gün 30 bin kişi cepheye mühimmat taşıdı.\"</td></tr><tr><td>Tanık gösterme</td><td>Güvenilir bir kişinin sözü</td><td>\"Atatürk: Muhtaç olduğun kudret damarlarındaki asil kanda mevcuttur.\"</td></tr><tr><td>Duygulara seslenme</td><td>Okurun duygularını harekete geçirme</td><td>\"Annesine son mektubunu yazan genç askeri düşünün.\"</td></tr><tr><td>Örnekleme</td><td>Somut örnek verme</td><td>\"Kara Fatma gibi kahraman kadınlar...\"</td></tr><tr><td>Karşılaştırma</td><td>Durumları kıyaslama</td><td>\"Düşman ordusu sayıca üstündü ama inanç bizdeydi.\"</td></tr></table>"
     },
     {
      "b": "Medya okuryazarlığı",
      "h": "<p>Bir haber, video veya paylaşımı değerlendirirken:</p><ul><li>Kaynak kim? Güvenilir mi?</li><li>Bilgi başka kaynaklarla doğrulanıyor mu?</li><li>Başlık içerikle uyumlu mu, abartılı mı (tık tuzağı)?</li><li>Görsel gerçek mi, değiştirilmiş mi?</li><li>Amaç bilgilendirmek mi, ikna etmek mi, satış mı?</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Çok paylaşılması bir haberin doğru olduğunu <b>göstermez</b>.</li><li>Sayısal veri ve belge kullanmak <b>kanıt sunma</b>dır; ünlü kişinin sözü tanık göstermedir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "medya okuryazarligi"
      ],
      "c": "Medya okuryazarlığı."
+    },
+    {
+     "s": "\"Okuyan çocukların başarısı %40 daha yüksek.\" ifadesi hangi ikna tekniğine örnektir?",
+     "o": [
+      "Kanıt sunma (sayısal veri)",
+      "Duygulara seslenme",
+      "Tanık gösterme",
+      "Benzetme"
+     ],
+     "d": 0,
+     "c": "Sayısal veri kanıttır."
+    },
+    {
+     "s": "Bir haberi paylaşmadan önce kaynağını kontrol etmek gerekir.",
+     "dy": true,
+     "c": "Doğruluğu araştırılmalıdır."
+    },
+    {
+     "s": "Bir reklamın okurun duygularını harekete geçirmeye çalışması hangi tekniktir?",
+     "o": [
+      "Duygulara seslenme",
+      "Kanıt sunma",
+      "Karşılaştırma",
+      "Tanımlama"
+     ],
+     "d": 0,
+     "c": "Duygusal etki yaratılır."
+    },
+    {
+     "s": "Hangisi güvenilir bir bilgi kaynağının özelliğidir?",
+     "o": [
+      "Yazarı ve kaynağı bellidir",
+      "Başlığı abartılıdır",
+      "Çok beğeni almıştır",
+      "Kaynak göstermez"
+     ],
+     "d": 0,
+     "c": "Güvenilir kaynakta yazar ve kaynak bellidir."
     }
    ]
   }

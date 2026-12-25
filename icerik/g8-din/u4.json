@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kur'an'a göre insan en güzel biçimde yaratılmış, akıl ve irade verilmiş, sorumlu bir varlıktır.</li><li>İnsan hem iyiliğe hem kötülüğe yönelebilir; seçimini kendisi yapar.</li><li>Kur'an'ın insanı doğru yola iletmesine <b>hidayet</b> denir.</li><li>Kur'an inanç, ibadet ve ahlakın yanında insanlar arası ilişkilere (<b>muamelat</b>) de yön verir.</li></ul>"
+    },
+    {
      "b": "Kur'an'da insanın özellikleri",
      "h": "<p>Kur'an'a göre insan, en güzel biçimde yaratılmış, <b>akıl ve irade</b> verilmiş, yaptıklarından <b>sorumlu</b> bir varlıktır. İnsan hem iyiliğe hem kötülüğe yönelebilir; seçimini kendisi yapar.</p><table class='t'><tr><th>Özellik</th><th>Açıklama</th></tr><tr><td>Akıl</td><td>Doğruyu yanlıştan ayırma gücü</td></tr><tr><td>İrade</td><td>Seçme ve karar verme özgürlüğü</td></tr><tr><td>Sorumluluk</td><td>Yaptıklarının hesabını verecek olmak</td></tr><tr><td>Uyarılan zaaflar</td><td>Acelecilik, nankörlük, cimrilik gibi eğilimler</td></tr></table>"
     },
     {
      "b": "Kur'an'ın rehberliği",
      "h": "<p>Kur'an-ı Kerim insanı doğru yola iletir; buna <b>hidayet</b> denir. Kur'an inanç, ibadet ve ahlakın yanında insanlar arası ilişkilere (<b>muamelat</b>) de yön verir: alışverişte dürüstlük, borcun yazılması, komşu hakkı, aile içi sevgi ve saygı gibi.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İnsan yalnızca kötülüğe <b>yatkın</b> yaratılmamıştır; iki yöne de eğilimi vardır.</li><li>Alışveriş, miras ve sözleşme konuları <b>muamelat</b>tır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,38 @@
       "cüzî irade"
      ],
      "c": "İrade."
+    },
+    {
+     "s": "Kur'an'ın uyardığı insan zaaflarından biri hangisidir?",
+     "o": [
+      "Acelecilik",
+      "Merhamet",
+      "Sabır",
+      "Cömertlik"
+     ],
+     "d": 0,
+     "c": "Acelecilik, nankörlük, cimrilik gibi eğilimler uyarılır."
+    },
+    {
+     "s": "Kur'an insanlar arası ilişkilerle ilgili ilkeler de içerir.",
+     "dy": true,
+     "c": "Muamelat alanı."
+    },
+    {
+     "s": "Doğruyu yanlıştan ayırma gücüne ne denir?",
+     "o": [
+      "Akıl",
+      "İrade",
+      "Hidayet",
+      "Muamelat"
+     ],
+     "d": 0,
+     "c": "Akıl ayırt etme gücüdür."
+    },
+    {
+     "s": "Kur'an'a göre insan en güzel biçimde yaratılmıştır.",
+     "dy": true,
+     "c": "Tîn suresinde bu ifade geçer."
     }
    ]
   },
@@ -107,6 +147,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hz. Muhammed hem Allah'ın <b>kulu</b> hem de <b>elçisidir</b>; insanlar için en güzel örnektir (Ahzâb, 21).</li><li>Peygamberlikten önce bile <b>Muhammedü'l-Emin</b> (güvenilir) diye anılırdı.</li><li>Hacerü'l-Esved anlaşmazlığını herkesi memnun ederek çözdü.</li><li>Taif'te kendisini taşlayanlara beddua etmedi: merhametin örneği.</li></ul>"
+    },
+    {
      "b": "En güzel örnek",
      "h": "<p>Kur'an'da şöyle buyrulur: \"Andolsun, Allah'ın Resulünde sizin için <b>güzel bir örnek</b> vardır.\" (Ahzâb, 21). Hz. Muhammed (s.a.v.) hem Allah'ın <b>kulu</b> hem de <b>elçisidir</b>. O da diğer insanlar gibi yer, içer, uyur, hastalanırdı; ancak kendisine vahiy gelmesi yönüyle diğer insanlardan ayrılırdı.</p>"
     },
@@ -117,6 +161,10 @@
     {
      "b": "Merhameti",
      "h": "<ul><li>Kendisini taşlayan <b>Taif</b> halkına beddua etmedi, onlar için hidayet diledi.</li><li>Çocukları sever, onlara selam verirdi.</li><li>Hayvanlara bile merhametli davranılmasını isterdi.</li><li>\"<i>Merhamet etmeyene merhamet olunmaz.</i>\" (Hadis)</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Peygamberimiz de yer, içer, uyurdu; onu diğer insanlardan ayıran <b>vahiy</b> almasıdır.</li><li>Hicrette emanetleri sahiplerine vermek için Hz. Ali'yi görevlendirdi.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -194,6 +242,38 @@
       "guvenilir"
      ],
      "c": "Emin = güvenilir."
+    },
+    {
+     "s": "Hacerü'l-Esved'in yerine konması sırasında Hz. Muhammed'in yaptığı çözüm hangi özelliğini gösterir?",
+     "o": [
+      "Adaletli ve güvenilir olması",
+      "Zengin olması",
+      "Güçlü bir orduya sahip olması",
+      "Şiir yazması"
+     ],
+     "d": 0,
+     "c": "Herkesi memnun eden adil bir çözüm buldu."
+    },
+    {
+     "s": "Hz. Muhammed'i diğer insanlardan ayıran özellik vahiy almasıdır.",
+     "dy": true,
+     "c": "Beşerî özellikleri diğer insanlar gibidir."
+    },
+    {
+     "s": "Hz. Muhammed hicret sırasında emanetleri kime bıraktı?",
+     "o": [
+      "Hz. Ali",
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Hz. Osman"
+     ],
+     "d": 0,
+     "c": "Hz. Ali emanetleri sahiplerine verdi."
+    },
+    {
+     "s": "Hz. Muhammed Taif'te kendisini taşlayanlara beddua etmiştir.",
+     "dy": false,
+     "c": "Beddua etmedi, onlar için dua etti."
     }
    ]
   },
@@ -206,12 +286,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Lokman suresi</b>nde Hz. Lokman oğluna öğütler verir: Allah'a ortak koşma, anne babana iyilik et, namazı kıl.</li><li>İyiliği öğütle, kötülükten sakındır; sabret; kibirlenme; yürüyüşünde ölçülü ol, sesini alçalt.</li><li><b>Ayetelkürsi</b> Bakara suresinin 255. ayetidir; Allah'ın sıfatlarını anlatır.</li><li>Allah diridir (Hay), her şeyi ayakta tutar (Kayyum); O'nu uyuklama ve uyku tutmaz.</li></ul>"
+    },
+    {
      "b": "Hz. Lokman'ın oğluna öğütleri",
      "h": "<p>Lokman suresinde (12-19. ayetler) bilge bir kişi olan Hz. Lokman'ın oğluna verdiği öğütler anlatılır:</p><table class='t'><tr><th>Öğüt</th><th>Alan</th></tr><tr><td>Allah'a ortak koşma</td><td>İnanç</td></tr><tr><td>Anne babana iyilik et, onlara teşekkür et</td><td>Aile</td></tr><tr><td>Namazı kıl</td><td>İbadet</td></tr><tr><td>İyiliği öğütle, kötülükten sakındır</td><td>Toplum</td></tr><tr><td>Başına gelenlere sabret</td><td>Ahlak</td></tr><tr><td>İnsanları küçümseme, kibirlenerek yürüme</td><td>Ahlak</td></tr><tr><td>Yürüyüşünde ölçülü ol, sesini alçalt</td><td>Görgü</td></tr></table>"
     },
     {
      "b": "Ayetel Kürsi (Bakara suresi, 255. ayet)",
      "h": "<p>Ayetel Kürsi, Allah'ın sıfatlarını anlatan önemli bir ayettir. Anlamından bazı bölümler:</p><ul><li>Allah, O'ndan başka ilah yoktur. Diridir (<b>Hay</b>), her şeyi ayakta tutandır (<b>Kayyum</b>).</li><li>O'nu ne uyuklama ne de uyku tutar.</li><li>Göklerde ve yerde ne varsa O'nundur.</li><li>O, kullarının önündekileri ve arkalarındakileri bilir.</li><li>O'nun kürsüsü gökleri ve yeri kaplar; onları korumak O'na ağır gelmez.</li></ul><p>Ana fikir: Allah'ın bilgisi, gücü ve hükümranlığı sınırsızdır; bu durum kader inancıyla ilişkilidir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ayetelkürsi ayrı bir sure değil, Bakara suresinin <b>bir ayetidir</b>.</li><li>\"Sesini alçalt\" öğüdü görgü kurallarıyla ilgilidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -288,6 +376,38 @@
       "255"
      ],
      "c": "255."
+    },
+    {
+     "s": "\"Sesini alçalt\" öğüdü hangi alanla ilgilidir?",
+     "o": [
+      "Görgü",
+      "İbadet",
+      "Ticaret",
+      "Bilim"
+     ],
+     "d": 0,
+     "c": "Konuşma adabıyla ilgili bir görgü kuralıdır."
+    },
+    {
+     "s": "Hz. Lokman oğluna anne babasına iyilik etmesini öğütlemiştir.",
+     "dy": true,
+     "c": "Lokman suresinde geçer."
+    },
+    {
+     "s": "Ayetelkürsi'de Allah'ın her şeyi ayakta tutan olduğunu bildiren ismi hangisidir?",
+     "o": [
+      "Kayyum",
+      "Rahman",
+      "Gaffar",
+      "Vedud"
+     ],
+     "d": 0,
+     "c": "Kayyum: her şeyi ayakta tutan."
+    },
+    {
+     "s": "Ayetelkürsi Lokman suresinin bir ayetidir.",
+     "dy": false,
+     "c": "Bakara suresinin 255. ayetidir."
     }
    ]
   }

@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Afetler: earthquake, flood, landslide, avalanche, tsunami, volcanic eruption, drought, wildfire, hurricane.</li><li>Depremde: <b>Drop, cover and hold on</b> (Çök, kapan, tutun).</li><li>Hazırlık: prepare an emergency kit; acil durum numarası 112.</li></ul>"
+    },
+    {
      "b": "Afet kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>earthquake</td><td>deprem</td></tr><tr><td>flood</td><td>sel</td></tr><tr><td>landslide</td><td>heyelan</td></tr><tr><td>avalanche</td><td>çığ</td></tr><tr><td>tsunami</td><td>tsunami (dev dalga)</td></tr><tr><td>volcanic eruption</td><td>yanardağ patlaması</td></tr><tr><td>drought</td><td>kuraklık</td></tr><tr><td>forest fire / wildfire</td><td>orman yangını</td></tr><tr><td>hurricane / storm</td><td>kasırga / fırtına</td></tr><tr><td>global warming / climate change</td><td>küresel ısınma / iklim değişikliği</td></tr></table>"
     },
     {
      "b": "Afetlerde ne yapmalı?",
      "h": "<ul><li>During an earthquake: <b>Drop, cover and hold on.</b> (Çök, kapan, tutun.)</li><li>You <b>should</b> prepare an emergency kit.</li><li>You <b>shouldn't</b> use the elevator during an earthquake.</li><li>In a flood, you <b>should</b> go to a high place.</li><li>Emergency number in Türkiye: <b>112</b>.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>flood</b> sel, <b>drought</b> kuraklıktır; zıt durumlardır.</li><li><b>avalanche</b> çığ (kar), <b>landslide</b> heyelan (toprak).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -102,6 +110,44 @@
       "112"
      ],
      "c": "Acil çağrı merkezi: 112."
+    },
+    {
+     "s": "\"Snow suddenly fell down the mountain.\" — This is an ____.",
+     "o": [
+      "avalanche",
+      "earthquake",
+      "drought",
+      "flood"
+     ],
+     "d": 0,
+     "c": "Çığ: avalanche."
+    },
+    {
+     "s": "\"You should prepare an emergency ____.\"",
+     "o": [
+      "kit",
+      "party",
+      "tour",
+      "menu"
+     ],
+     "d": 0,
+     "c": "emergency kit = acil durum çantası."
+    },
+    {
+     "s": "\"wildfire\" orman yangını anlamına gelir.",
+     "dy": true,
+     "c": "wildfire = orman yangını."
+    },
+    {
+     "s": "Which disaster is caused by too much rain?",
+     "o": [
+      "flood",
+      "drought",
+      "avalanche",
+      "volcanic eruption"
+     ],
+     "d": 0,
+     "c": "Aşırı yağmur sele yol açar."
     }
    ]
   },
@@ -115,12 +161,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Tahmin: I think … will …; Probably …; I don't think … will …</li><li><b>because</b> sebep, <b>so</b> sonuç bildirir.</li><li>If + geniş zaman, … will + V1: If we cut down trees, there will be more floods.</li></ul>"
+    },
+    {
      "b": "Gelecekle ilgili tahmin",
      "h": "<p><b>will / won't</b> + V1, inanç ve tahmin ifadeleri ile:</p><ul><li>I <b>think</b> there <b>will</b> be more droughts in the future.</li><li><b>Probably</b>, sea levels <b>will</b> rise.</li><li>I <b>don't think</b> people <b>will</b> stop using cars.</li></ul>"
     },
     {
      "b": "Sebep ve sonuç",
      "h": "<table class='t'><tr><th>Bağlaç</th><th>Anlamı</th><th>Örnek</th></tr><tr><td>because</td><td>çünkü (sebep)</td><td>Floods happen because it rains heavily.</td></tr><tr><td>so</td><td>bu yüzden (sonuç)</td><td>It rained heavily, so there was a flood.</td></tr><tr><td>If …, … will …</td><td>eğer … ise … olacak</td><td>If we cut down trees, there will be more floods.</td></tr><tr><td>cause / result in</td><td>neden olmak / sonuçlanmak</td><td>Global warming causes droughts.</td></tr></table><p class='not'>Birinci tür koşul cümlesinde <b>if</b> tarafında geniş zaman, ana cümlede <b>will</b> kullanılır: <i>If the ice melts, sea levels <b>will</b> rise.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>If tarafında <b>will kullanılmaz</b>: If it rains (will rain değil).</li><li>\"so\"dan sonra sonuç, \"because\"dan sonra sebep gelir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -197,6 +251,44 @@
       "causes"
      ],
      "c": "Tekil özne: causes."
+    },
+    {
+     "s": "\"If we ____ water, we will have enough in summer.\"",
+     "o": [
+      "save",
+      "will save",
+      "saved",
+      "saving"
+     ],
+     "d": 0,
+     "c": "If tarafında geniş zaman."
+    },
+    {
+     "s": "\"It didn't rain for months, ____ the crops died.\"",
+     "o": [
+      "so",
+      "because",
+      "if",
+      "but"
+     ],
+     "d": 0,
+     "c": "Sonuç: so."
+    },
+    {
+     "s": "\"because\" sebep bildiren bir bağlaçtır.",
+     "dy": true,
+     "c": "because = çünkü."
+    },
+    {
+     "s": "\"I don't think people ____ stop using plastic soon.\"",
+     "o": [
+      "will",
+      "are",
+      "did",
+      "have"
+     ],
+     "d": 0,
+     "c": "Tahmin: will + V1."
     }
    ]
   }

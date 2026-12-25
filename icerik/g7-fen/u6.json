@@ -18,6 +18,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Elektriklenmede yalnızca <b>elektronlar</b> yer değiştirir.</li><li>Elektron kaybeden pozitif, elektron kazanan negatif yüklenir.</li><li>Aynı cins yükler iter, zıt cins yükler çeker; yüklü cisim nötr cismi çeker.</li><li>Elektroskop cismin yüklü olup olmadığını anlamaya yarar; paratoner yıldırımı toprağa iletir.</li></ul>"
+    },
+    {
      "b": "Yükler",
      "h": "<p>Cisimlerde pozitif (+) ve negatif (−) yükler bulunur. Elektrik yüklenmesinde yer değiştiren yükler <b>elektronlardır</b> (negatif yük); protonlar çekirdekte olduğu için yer değiştirmez.</p><table class='t'><tr><th>Cisim</th><th>Durum</th></tr><tr><td>Nötr</td><td>+ yük sayısı = − yük sayısı</td></tr><tr><td>Pozitif yüklü</td><td>+ yük sayısı > − yük sayısı (elektron kaybetmiş)</td></tr><tr><td>Negatif yüklü</td><td>− yük sayısı > + yük sayısı (elektron kazanmış)</td></tr></table><p>Aynı cins yükler birbirini <b>iter</b>, zıt cins yükler birbirini <b>çeker</b>. Yüklü cisimler nötr cisimleri de çeker (yüklü balonun kâğıt parçalarını çekmesi).</p>"
     },
@@ -28,6 +32,10 @@
     {
      "b": "Elektroskop ve topraklama",
      "h": "<p><b>Elektroskop</b>: Bir cismin yüklü olup olmadığını ve yükün cinsini anlamaya yarar. Yüklü cisim dokundurulunca yapraklar aynı yükle yüklenip birbirini iterek <b>açılır</b>.</p><p><b>Topraklama</b>: Yüklü bir cismin toprakla bağlantısı kurularak nötr hâle getirilmesidir. <b>Paratoner</b> (yıldırımsavar) binaları yıldırımdan korur. <b>Şimşek</b> bulutlar arasında, <b>yıldırım</b> bulut ile yer arasında oluşan elektrik boşalmasıdır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sürtünen iki cisim <b>zıt</b> yükle yüklenir.</li><li>Protonlar çekirdekte olduğu için yer <b>değiştirmez</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -98,6 +106,44 @@
       "elektroskop"
      ],
      "c": "Elektroskop."
+    },
+    {
+     "s": "Elektron kazanan cisim hangi yükle yüklenir?",
+     "o": [
+      "Negatif",
+      "Pozitif",
+      "Nötr kalır",
+      "Hem pozitif hem negatif"
+     ],
+     "d": 0,
+     "c": "Elektron fazlası negatif yük demektir."
+    },
+    {
+     "s": "Yüklü bir balon küçük kâğıt parçalarını çeker.",
+     "dy": true,
+     "c": "Yüklü cisim nötr cismi çeker."
+    },
+    {
+     "s": "Negatif yüklü iki cisim birbirine yaklaştırılırsa ne olur?",
+     "o": [
+      "Birbirlerini iterler",
+      "Birbirlerini çekerler",
+      "Hiçbir şey olmaz",
+      "Nötr olurlar"
+     ],
+     "d": 0,
+     "c": "Aynı cins yükler iter."
+    },
+    {
+     "s": "Saçımızı tarayınca tarağın saçı çekmesinin nedeni hangisidir?",
+     "o": [
+      "Sürtünmeyle elektriklenme",
+      "Manyetizma",
+      "Yer çekimi",
+      "Işığın kırılması"
+     ],
+     "d": 0,
+     "c": "Tarak ve saç zıt yüklenir."
     }
    ]
   }

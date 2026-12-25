@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Mercury en küçük ve Güneş'e en yakın; Venus en sıcak; Mars Kızıl Gezegen; Jupiter en büyük; Saturn halkalarıyla ünlü; Neptune en uzak.</li><li>Earth yaşam olduğu bilinen tek gezegendir.</li><li>Genel gerçekler geniş zamanla anlatılır: The Earth goes around the Sun.</li></ul>"
+    },
+    {
      "b": "Güneş Sistemi",
      "h": "<table class='t'><tr><th>Gezegen</th><th>Bilgi</th></tr><tr><td>Mercury</td><td>the smallest planet; closest to the Sun</td></tr><tr><td>Venus</td><td>the hottest planet</td></tr><tr><td>Earth</td><td>the only planet with known life</td></tr><tr><td>Mars</td><td>the Red Planet</td></tr><tr><td>Jupiter</td><td>the largest planet</td></tr><tr><td>Saturn</td><td>famous for its rings</td></tr><tr><td>Uranus</td><td>rotates on its side</td></tr><tr><td>Neptune</td><td>the farthest planet from the Sun</td></tr></table><p>Genel gerçekler geniş zamanla: <i>The Earth <b>goes</b> around the Sun. The Moon <b>orbits</b> the Earth.</i></p>"
     },
     {
      "b": "Karşılaştırma",
      "h": "<p><i>Jupiter is <b>larger than</b> Saturn. Uranus is <b>cooler than</b> Saturn. Venus is <b>the hottest</b> planet. Neptune is <b>farther</b> from the Sun <b>than</b> Uranus.</i></p><table class='t'><tr><th>Sıfat</th><th>Comparative</th><th>Superlative</th></tr><tr><td>large</td><td>larger</td><td>the largest</td></tr><tr><td>hot</td><td>hotter</td><td>the hottest</td></tr><tr><td>far</td><td>farther</td><td>the farthest</td></tr><tr><td>bright</td><td>brighter</td><td>the brightest</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>En büyük gezegen <b>Jupiter</b>, en küçük <b>Mercury</b>'dir.</li><li>The Moon goes around <b>the Earth</b> (Güneş'in değil).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "mars"
      ],
      "c": "Mars."
+    },
+    {
+     "s": "____ is the closest planet to the Sun.",
+     "o": [
+      "Mercury",
+      "Neptune",
+      "Jupiter",
+      "Saturn"
+     ],
+     "d": 0,
+     "c": "Merkür Güneş'e en yakındır."
+    },
+    {
+     "s": "____ is the hottest planet.",
+     "o": [
+      "Venus",
+      "Mars",
+      "Uranus",
+      "Neptune"
+     ],
+     "d": 0,
+     "c": "Venüs en sıcak gezegendir."
+    },
+    {
+     "s": "Neptune is the farthest planet from the Sun.",
+     "dy": true,
+     "c": "Neptün en uzak gezegendir."
+    },
+    {
+     "s": "\"Jupiter is ____ than Earth.\"",
+     "o": [
+      "bigger",
+      "smaller",
+      "biggest",
+      "more big"
+     ],
+     "d": 0,
+     "c": "Jüpiter Dünya'dan büyüktür."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kelimeler: astronaut, spacecraft, rocket, telescope, discover, launch, surface, evidence, solar system.</li><li>Geçmiş: When did scientists discover Pluto? — In 1930.</li><li>Uzay keşifleri geçmiş zamanla anlatılır.</li></ul>"
+    },
+    {
      "b": "Uzay keşifleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>astronaut</td><td>astronot</td></tr><tr><td>spacecraft / rocket</td><td>uzay aracı / roket</td></tr><tr><td>telescope</td><td>teleskop</td></tr><tr><td>discover</td><td>keşfetmek</td></tr><tr><td>launch</td><td>fırlatmak</td></tr><tr><td>surface</td><td>yüzey</td></tr><tr><td>evidence</td><td>kanıt</td></tr><tr><td>solar system</td><td>güneş sistemi</td></tr></table>"
     },
     {
      "b": "Geçmiş olaylar ve sorular",
      "h": "<p><i>When did scientists discover Pluto? — In 1930. In 2003, the Mars Exploration Mission began. They discovered evidence of water.</i></p><p><i>In 1969, Neil Armstrong <b>walked</b> on the Moon.</i></p><p>Bilgi soruları: <i>Is there any water on the surface of Mars? Is there life on other planets? What do you know about our solar system?</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>evidence</b> kanıt demektir.</li><li>launch fırlatmak, discover keşfetmektir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -182,6 +236,44 @@
       "the solar system"
      ],
      "c": "Solar system."
+    },
+    {
+     "s": "\"NASA ____ a new rocket last month.\"",
+     "o": [
+      "launched",
+      "launches",
+      "launch",
+      "launching"
+     ],
+     "d": 0,
+     "c": "last month → Past Simple."
+    },
+    {
+     "s": "The outside part of a planet is its ____.",
+     "o": [
+      "surface",
+      "telescope",
+      "rocket",
+      "evidence"
+     ],
+     "d": 0,
+     "c": "Yüzey: surface."
+    },
+    {
+     "s": "\"astronaut\" uzaya giden kişidir.",
+     "dy": true,
+     "c": "astronot."
+    },
+    {
+     "s": "\"When did scientists discover Pluto?\" — \"____\"",
+     "o": [
+      "In 1930.",
+      "On Mars.",
+      "With a rocket.",
+      "Because it is small."
+     ],
+     "d": 0,
+     "c": "When → zaman cevabı."
     }
    ]
   }

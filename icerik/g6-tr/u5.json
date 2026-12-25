@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Öneri</b>: bir sorun için çözüm yolu gösterir.</li><li><b>Eleştiri</b>: bir eser ya da durumun olumlu-olumsuz yönlerini değerlendirir.</li><li><b>Varsayım</b>: \"diyelim ki, farz edelim\" ile bir şeyi gerçekmiş gibi düşünür.</li><li><b>Tahmin</b>: geleceğe yönelik olasılık bildirir (\"herhalde, galiba, sanırım\"). <b>Koşul</b>: bir yargı şarta bağlıdır.</li></ul>"
+    },
+    {
      "b": "Anlamına göre cümleler",
      "h": "<table class='t'><tr><th>Anlam</th><th>Özellik</th><th>Örnek (özgün)</th></tr><tr><td>Öneri</td><td>Bir sorunun çözümü için yol gösterir</td><td>Ekran süreni azaltmak için telefonunu başka odada bırakabilirsin.</td></tr><tr><td>Eleştiri</td><td>Olumlu veya olumsuz değerlendirme yapar</td><td>Uygulamanın tasarımı güzel ama çok fazla reklam var.</td></tr><tr><td>Varsayım</td><td>Bir şeyi gerçekmiş gibi düşünür; \"diyelim ki, farz edelim\"</td><td>Diyelim ki internet bir gün tamamen kesildi...</td></tr><tr><td>Tahmin</td><td>Geleceğe yönelik kestirim yapar</td><td>Yakında sürücüsüz otomobiller yaygınlaşacak.</td></tr><tr><td>Koşul</td><td>Bir yargının gerçekleşmesi başka bir şarta bağlıdır</td><td>Şarjın biterse harita çalışmaz.</td></tr><tr><td>Karşılaştırma</td><td>İki varlığı bir yönüyle kıyaslar</td><td>Yeni telefon eskisinden daha hızlı.</td></tr></table>"
     },
     {
      "b": "Açık ve örtük ifade, öznel ve nesnel yargı",
      "h": "<p>Bilimsel metinlerde <b>nesnel</b> yargılar kullanılır: \"Su 100 °C'de kaynar.\" Bilim kurgu ve deneme türlerinde <b>öznel</b> yargılar da yer alır.</p><p><b>Örtük anlam</b>: \"Yapay zekâ <b>artık</b> resim de çizebiliyor.\" → Daha önce çizemiyordu.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Eleştiri yalnızca olumsuz değildir; <b>olumlu yönler</b> de söylenebilir.</li><li>\"Galiba yarın yağmur yağar.\" bir tahmindir, varsayım değildir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -93,6 +101,44 @@
       "kosul"
      ],
      "c": "Koşul cümlesi."
+    },
+    {
+     "s": "\"Bu akşam herhalde misafir gelecek.\" cümlesi neyi bildirir?",
+     "o": [
+      "Tahmin",
+      "Öneri",
+      "Eleştiri",
+      "Varsayım"
+     ],
+     "d": 0,
+     "c": "\"Herhalde\" tahmin bildirir."
+    },
+    {
+     "s": "\"Daha iyi uyumak için yatmadan önce ekrana bakmamalısın.\" cümlesi neyi bildirir?",
+     "o": [
+      "Öneri",
+      "Tahmin",
+      "Varsayım",
+      "Karşılaştırma"
+     ],
+     "d": 0,
+     "c": "Çözüm yolu gösterir."
+    },
+    {
+     "s": "\"Farz edelim ki bir kuşsun.\" cümlesi varsayım bildirir.",
+     "dy": true,
+     "c": "\"Farz edelim\" varsayım ifadesidir."
+    },
+    {
+     "s": "\"Erken yatarsan sabah dinç uyanırsın.\" cümlesinde hangi anlam vardır?",
+     "o": [
+      "Koşul",
+      "Eleştiri",
+      "Tahmin",
+      "Varsayım"
+     ],
+     "d": 0,
+     "c": "Sonuç erken yatma şartına bağlı."
     }
    ]
   },
@@ -104,12 +150,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Edat</b>: tek başına anlamı olmayan, önceki sözcükle anlam kazanan sözcük (gibi, için, kadar, ile, göre).</li><li><b>Bağlaç</b>: eş görevli sözcükleri ya da cümleleri bağlar (ve, ama, çünkü, ya da, ile).</li><li><b>Ünlem</b>: duygu ve heyecanı anlatır (eyvah, yaşasın, of, aferin).</li></ul>"
+    },
+    {
      "b": "Edat (ilgeç)",
      "h": "<p>Tek başına anlamı olmayan, kendinden önceki sözcükle birlikte anlam kazanan sözcüklerdir: <b>gibi, kadar, için, ile, göre, sanki, karşı, doğru, başka, beri, dolayı, rağmen</b>.</p><ul><li>Robot insan <b>gibi</b> konuşuyor.</li><li>Senin <b>için</b> bir uygulama yaptım.</li><li>Sabahtan <b>beri</b> kod yazıyor.</li></ul>"
     },
     {
      "b": "Bağlaç ve ünlem",
      "h": "<p><b>Bağlaç</b>: Eş görevli sözcükleri veya cümleleri bağlar: <b>ve, ile, ama, fakat, çünkü, ya da, veya, hem…hem, ne…ne, ki, de</b>.</p><p class='not'>\"ile\" yerine \"ve\" getirilebiliyorsa bağlaçtır (Ali ile Ayşe → Ali ve Ayşe); getirilemiyorsa edattır (Trenle geldi → \"ve\" olmaz).</p><p><b>Ünlem</b>: Sevinç, korku, şaşkınlık gibi duyguları ya da seslenmeyi anlatır: <b>ah, of, eyvah, yaşasın, hey, aferin, imdat</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"ile\" yerine \"ve\" gelebiliyorsa <b>bağlaç</b>, gelemiyorsa <b>edat</b>tır.</li><li>\"Çünkü\" bir <b>bağlaç</b>tır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "unlem"
      ],
      "c": "Ünlem."
+    },
+    {
+     "s": "\"Annemle babam pazara gitti.\" cümlesinde \"-le\" hangi görevdedir?",
+     "o": [
+      "Bağlaç",
+      "Edat",
+      "Ünlem",
+      "Zamir"
+     ],
+     "d": 0,
+     "c": "Annem ve babam → bağlaç."
+    },
+    {
+     "s": "\"Kalemle yazdı.\" cümlesinde \"-le\" hangi görevdedir?",
+     "o": [
+      "Edat",
+      "Bağlaç",
+      "Ünlem",
+      "Sıfat"
+     ],
+     "d": 0,
+     "c": "\"ve\" gelemez; araç bildiren edat."
+    },
+    {
+     "s": "\"Aferin\" bir ünlemdir.",
+     "dy": true,
+     "c": "Takdir duygusunu anlatır."
+    },
+    {
+     "s": "Hangisinde edat vardır?",
+     "o": [
+      "Kuş gibi uçtu.",
+      "Gel ve otur.",
+      "Eyvah, geç kaldım!",
+      "Ya sen ya ben."
+     ],
+     "d": 0,
+     "c": "\"gibi\" edattır."
     }
    ]
   }

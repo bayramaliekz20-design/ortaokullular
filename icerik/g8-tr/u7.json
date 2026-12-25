@@ -1,65 +1,371 @@
 {
-  "no": 7,
-  "ad": "Doğa ve Evren",
-  "saat": 20,
-  "ciktilar": ["T.8.3.8", "T.8.3.10"],
-  "konular": [
+ "no": 7,
+ "ad": "Doğa ve Evren",
+ "saat": 20,
+ "ciktilar": [
+  "T.8.3.8",
+  "T.8.3.10"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Geçiş ve bağlantı ifadeleri",
+   "ciktilar": [
+    "T.8.3.10 Geçiş ve bağlantı ifadelerinin metnin anlamına olan katkısını değerlendirir"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Geçiş ve bağlantı ifadeleri",
-      "ciktilar": ["T.8.3.10 Geçiş ve bağlantı ifadelerinin metnin anlamına olan katkısını değerlendirir"],
-      "anlatim": [
-        {"b": "Ne işe yarar?", "h": "<p>Geçiş ve bağlantı ifadeleri cümleler ve paragraflar arasında anlam ilişkisi kurar, metnin akışını sağlar.</p><table class='t'><tr><th>İlişki</th><th>İfadeler</th></tr><tr><td>Karşıtlık</td><td>ama, fakat, oysaki, buna rağmen, öte yandan</td></tr><tr><td>Açıklama</td><td>başka bir deyişle, yani, diğer bir ifadeyle</td></tr><tr><td>Örnekleme</td><td>örneğin, söz gelimi, mesela</td></tr><tr><td>Sonuç</td><td>bu yüzden, sonuç olarak, dolayısıyla, bu nedenle</td></tr><tr><td>Ekleme</td><td>ayrıca, üstelik, bunun yanı sıra</td></tr><tr><td>Özetleme</td><td>kısacası, özetle, sözün kısası</td></tr><tr><td>Sıralama</td><td>ilk olarak, ardından, son olarak</td></tr></table>"}
-      ],
-      "ornekler": [
-        {"s": "\"Arılar çiçekleri tozlaştırır; ____ insanlığın beslenmesi büyük ölçüde onlara bağlıdır.\" boşluğa hangi ifade gelmelidir?", "adim": ["İkinci cümle birincinin sonucu"], "cevap": "bu yüzden / dolayısıyla"}
-      ],
-      "test": [
-        {"s": "\"Ormanlar oksijen üretir, ____ iklimi de dengeler.\" boşluğa hangisi gelmelidir?", "o": ["üstelik", "oysaki", "örneğin", "kısacası"], "d": 0, "c": "Ekleme."},
-        {"s": "\"Herkes bu gölün kuruduğunu sanıyordu; ____ yer altı kaynakları onu yeniden doldurdu.\" boşluğa hangisi gelmelidir?", "o": ["bu yüzden", "oysaki", "örneğin", "ayrıca"], "d": 1, "c": "Karşıtlık."},
-        {"s": "\"Başka bir deyişle\" ifadesi açıklama ilişkisi kurar.", "dy": true, "c": "Yeniden anlatır."},
-        {"s": "\"Bazı bitkiler ışığa doğru yönelir; ____ ayçiçeği gün boyu güneşi izler.\" boşluğa hangisi gelmelidir?", "o": ["örneğin", "oysaki", "fakat", "kısacası"], "d": 0, "c": "Örnekleme."},
-        {"s": "\"Sonuç olarak\" ifadesi karşıtlık bildirir.", "dy": false, "c": "Sonuç bildirir."},
-        {"s": "Hangi ifade özetleme amacıyla kullanılır?", "o": ["Kısacası", "Ayrıca", "Ama", "Mesela"], "d": 0, "c": "Toparlar."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bağlantı ifadeleri cümleler arasındaki anlam ilişkisini gösterir.</li><li>Karşıtlık: ama, fakat, oysa. Açıklama: yani, başka bir deyişle. Örnekleme: örneğin, mesela.</li><li>Sonuç: bu yüzden, dolayısıyla. Ekleme: ayrıca, üstelik. Özetleme: kısacası, özetle.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Anlatım bozuklukları",
-      "ciktilar": ["T.8.3.8 Metindeki anlatım bozukluklarını belirler (dil bilgisi yönünden)"],
-      "anlatim": [
-        {"b": "Dil bilgisi kaynaklı bozukluklar", "h": "<table class='t'><tr><th>Bozukluk</th><th>Yanlış</th><th>Doğru</th></tr><tr><td>Özne-yüklem uyumsuzluğu</td><td>Ben ve kardeşim parka gittiler.</td><td>… gittik.</td></tr><tr><td>Özne eksikliği</td><td>Şehrimiz güzeldir ve çok seviyorum.</td><td>… ve onu çok seviyorum.</td></tr><tr><td>Nesne eksikliği</td><td>Doğayı koruyalım, zarar vermeyelim.</td><td>… ona zarar vermeyelim.</td></tr><tr><td>Yüklem eksikliği</td><td>Bu olayı ben değil, o anlattı.</td><td>Bu olayı ben anlatmadım, o anlattı.</td></tr><tr><td>Ek eksikliği/yanlışlığı</td><td>Öğretmenler ve öğrencilere teşekkür ederim.</td><td>Öğretmenlere ve öğrencilere…</td></tr><tr><td>Çatı uyuşmazlığı</td><td>Toplantıya katıldı ve kararlar alındı. (iki farklı çatı)</td><td>Toplantıya katıldı ve kararlar aldı.</td></tr></table>"},
-        {"b": "Anlam kaynaklı bozukluklar (kısaca)", "h": "<ul><li><b>Gereksiz sözcük:</b> \"Kesinlikle eminim\", \"geri iade etti\", \"yaklaşık 50 kadar\".</li><li><b>Yanlış anlamda sözcük:</b> \"Bu fiyatlar çok ucuz.\" (fiyat ucuz olmaz, düşük olur).</li><li><b>Mantık hatası/çelişki:</b> \"Kesinlikle gelecek, belki de gelmez.\"</li></ul>"}
-      ],
-      "ornekler": [
-        {"s": "\"Bu yaz deniz kenarında kamp yaptık ve çok beğendik.\" cümlesindeki anlatım bozukluğunu düzeltiniz.", "adim": ["\"Neyi beğendik?\" sorusunun cevabı yok", "Nesne eksikliği var"], "cevap": "Bu yaz deniz kenarında kamp yaptık ve orayı çok beğendik."}
-      ],
-      "test": [
-        {"s": "Hangi cümlede özne-yüklem uyumsuzluğu vardır?", "o": ["Sen ve ben bu işi başarırız.", "Ali ile Ayşe sinemaya gittiler.", "Ben ve arkadaşım kütüphaneye gittiler.", "Kuşlar göç etti."], "d": 2, "c": "gittik olmalı."},
-        {"s": "\"Yaklaşık 30 kadar kişi geldi.\" cümlesinde gereksiz sözcük kullanılmıştır.", "dy": true, "c": "yaklaşık = kadar."},
-        {"s": "\"Hayvanları sever, onlara her gün su verir.\" cümlesinde anlatım bozukluğu var mıdır?", "o": ["Hayır, yoktur", "Özne eksikliği", "Nesne eksikliği", "Yüklem eksikliği"], "d": 0, "c": "Ögeler tam."},
-        {"s": "\"Ağaçlara bakmalı, korumalıyız.\" cümlesindeki bozukluk hangisidir?", "o": ["Nesne eksikliği", "Özne eksikliği", "Gereksiz sözcük", "Çelişki"], "d": 0, "c": "Ağaçlara bakmalı, onları korumalıyız."},
-        {"s": "\"Bu ürünün fiyatı çok ucuz.\" cümlesinde sözcük yanlış anlamda kullanılmıştır.", "dy": true, "c": "Fiyat düşük olur."},
-        {"s": "\"Müdür ve öğretmenlere teşekkür ettik.\" cümlesindeki bozukluk hangisidir?", "o": ["Ek eksikliği", "Özne eksikliği", "Çatı uyuşmazlığı", "Yüklem eksikliği"], "d": 0, "c": "Müdüre ve öğretmenlere."},
-        {"s": "\"Kesinlikle bu akşam gelecek, belki de gelmez.\" cümlesinde çelişki vardır.", "dy": true, "c": "Kesinlik ve olasılık."}
-      ]
+     "b": "Ne işe yarar?",
+     "h": "<p>Geçiş ve bağlantı ifadeleri cümleler ve paragraflar arasında anlam ilişkisi kurar, metnin akışını sağlar.</p><table class='t'><tr><th>İlişki</th><th>İfadeler</th></tr><tr><td>Karşıtlık</td><td>ama, fakat, oysaki, buna rağmen, öte yandan</td></tr><tr><td>Açıklama</td><td>başka bir deyişle, yani, diğer bir ifadeyle</td></tr><tr><td>Örnekleme</td><td>örneğin, söz gelimi, mesela</td></tr><tr><td>Sonuç</td><td>bu yüzden, sonuç olarak, dolayısıyla, bu nedenle</td></tr><tr><td>Ekleme</td><td>ayrıca, üstelik, bunun yanı sıra</td></tr><tr><td>Özetleme</td><td>kısacası, özetle, sözün kısası</td></tr><tr><td>Sıralama</td><td>ilk olarak, ardından, son olarak</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Boşluğu doldururken boşluktan önceki ve sonraki cümlenin <b>ilişkisini</b> bul: zıtlık mı, ekleme mi, sonuç mu?</li><li>\"Bu yüzden\" sonuç bildirir; karşıtlık bildirmez.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "\"Kar kristalleri altıgen biçimindedir. ____ hiçbir kristal diğerinin tıpatıp aynısı değildir.\" boşluğa uygun ifadeyi yazınız ve nedenini açıklayınız.", "adim": ["İlk cümle ortak özellik, ikinci cümle farklılık söylüyor", "Karşıtlık/ekleme ilişkisi"], "cevap": "Bununla birlikte / ama (karşıtlık)"},
-    {"s": "\"Doğa bize her şeyi verir, fakat biz değerini bilmiyoruz ve kirletiyoruz.\" cümlesinde anlatım bozukluğu var mıdır?", "adim": ["\"Neyi kirletiyoruz?\" sorusunun cevabı yok", "Nesne eksikliği"], "cevap": "Var: \"… değerini bilmiyor ve onu kirletiyoruz.\""},
-    {"s": "\"Bitkiler hareket eder mi? Elbette eder; ____ bunu çok yavaş yaptıkları için fark etmeyiz.\" boşluğa hangi ifade gelir?", "adim": ["Hareket ederler ama fark etmeyiz: karşıtlık"], "cevap": "ama / fakat / yalnız"}
-  ],
-  "test": [
-    {"s": "\"Yağmurlar azaldı, ____ göllerin su seviyesi düştü.\" boşluğa hangisi gelmelidir?", "o": ["bu yüzden", "oysaki", "örneğin", "başka bir deyişle"], "d": 0, "c": "Sonuç."},
-    {"s": "Hangi cümlede anlatım bozukluğu vardır?", "o": ["Kitabı aldım ve okudum.", "Bu konuyu hem sen hem de ben biliyoruz.", "Okula gidiyor, derslerini dinliyor.", "Ödevimi bitirdim ve öğretmenime teslim edildi."], "d": 3, "c": "Çatı uyuşmazlığı."},
-    {"s": "\"Mesela\" ifadesi örnekleme amacıyla kullanılır.", "dy": true, "c": "Örnek verir."},
-    {"s": "\"Geri iade etti\" ifadesindeki bozukluk hangisidir?", "o": ["Gereksiz sözcük", "Özne eksikliği", "Ek eksikliği", "Çelişki"], "d": 0, "c": "İade zaten geri vermek."},
-    {"s": "\"Bu konuda kesin eminim.\" cümlesi anlatım bakımından doğrudur.", "dy": false, "c": "Gereksiz sözcük."},
-    {"s": "\"Volkanlar tehlikelidir; ____ verimli topraklar oluşturur.\" boşluğa hangisi gelmelidir?", "o": ["öte yandan", "bu nedenle", "örneğin", "kısacası"], "d": 0, "c": "Karşıt yön."},
-    {"s": "\"Ben ve sen bu yarışmayı kazanacağız.\" cümlesinde özne-yüklem uyumu vardır.", "dy": true, "c": "ben + sen = biz."},
-    {"s": "Hangisi ekleme ilişkisi kurar?", "o": ["Üstelik", "Oysaki", "Kısacası", "Bu yüzden"], "d": 0, "c": "Bilgi eklenir."},
-    {"s": "\"Herkes bu filmi izledi, ama ben hâlâ izlemedim.\" cümlesinde anlatım bozukluğu vardır.", "dy": true, "c": "\"Herkes\" ile \"ben izlemedim\" çelişir; \"Hemen herkes\" denmeli."},
-    {"s": "\"Çocuklar parkta oynuyor ve çok seviyorlar.\" cümlesindeki bozukluk hangisidir?", "o": ["Nesne eksikliği", "Özne eksikliği", "Gereksiz sözcük", "Ek yanlışlığı"], "d": 0, "c": "Neyi seviyorlar? Orayı."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "\"Arılar çiçekleri tozlaştırır; ____ insanlığın beslenmesi büyük ölçüde onlara bağlıdır.\" boşluğa hangi ifade gelmelidir?",
+     "adim": [
+      "İkinci cümle birincinin sonucu"
+     ],
+     "cevap": "bu yüzden / dolayısıyla"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Ormanlar oksijen üretir, ____ iklimi de dengeler.\" boşluğa hangisi gelmelidir?",
+     "o": [
+      "üstelik",
+      "oysaki",
+      "örneğin",
+      "kısacası"
+     ],
+     "d": 0,
+     "c": "Ekleme."
+    },
+    {
+     "s": "\"Herkes bu gölün kuruduğunu sanıyordu; ____ yer altı kaynakları onu yeniden doldurdu.\" boşluğa hangisi gelmelidir?",
+     "o": [
+      "bu yüzden",
+      "oysaki",
+      "örneğin",
+      "ayrıca"
+     ],
+     "d": 1,
+     "c": "Karşıtlık."
+    },
+    {
+     "s": "\"Başka bir deyişle\" ifadesi açıklama ilişkisi kurar.",
+     "dy": true,
+     "c": "Yeniden anlatır."
+    },
+    {
+     "s": "\"Bazı bitkiler ışığa doğru yönelir; ____ ayçiçeği gün boyu güneşi izler.\" boşluğa hangisi gelmelidir?",
+     "o": [
+      "örneğin",
+      "oysaki",
+      "fakat",
+      "kısacası"
+     ],
+     "d": 0,
+     "c": "Örnekleme."
+    },
+    {
+     "s": "\"Sonuç olarak\" ifadesi karşıtlık bildirir.",
+     "dy": false,
+     "c": "Sonuç bildirir."
+    },
+    {
+     "s": "Hangi ifade özetleme amacıyla kullanılır?",
+     "o": [
+      "Kısacası",
+      "Ayrıca",
+      "Ama",
+      "Mesela"
+     ],
+     "d": 0,
+     "c": "Toparlar."
+    },
+    {
+     "s": "\"Çok çalıştı; ____ sınavı kazandı.\" boşluğa en uygun ifade hangisidir?",
+     "o": [
+      "bu yüzden",
+      "oysa",
+      "örneğin",
+      "buna rağmen"
+     ],
+     "d": 0,
+     "c": "Çalışmanın sonucu: bu yüzden."
+    },
+    {
+     "s": "\"Örneğin\" ifadesi örnekleme yapmak için kullanılır.",
+     "dy": true,
+     "c": "Örnekleme bildirir."
+    },
+    {
+     "s": "\"Çok yorgundu; ____ ödevini bitirmeden uyumadı.\" boşluğa hangisi gelmelidir?",
+     "o": [
+      "buna rağmen",
+      "bu yüzden",
+      "yani",
+      "kısacası"
+     ],
+     "d": 0,
+     "c": "Beklenenin tersi olduğu için karşıtlık: buna rağmen."
+    },
+    {
+     "s": "Hangisi ekleme bildiren bir ifadedir?",
+     "o": [
+      "üstelik",
+      "oysa",
+      "dolayısıyla",
+      "özetle"
+     ],
+     "d": 0,
+     "c": "Üstelik, ayrıca: ekleme."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Anlatım bozuklukları",
+   "ciktilar": [
+    "T.8.3.8 Metindeki anlatım bozukluklarını belirler (dil bilgisi yönünden)"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Anlatım bozukluğu anlamdan (gereksiz sözcük, çelişki, yanlış anlamda sözcük) ya da dil bilgisinden (öge eksikliği, ek yanlışlığı) kaynaklanır.</li><li>Özne-yüklem uyumu: \"Ben ve kardeşim … gittik.\"</li><li>Ortak kullanılan ögenin her iki cümleye de uyması gerekir.</li></ul>"
+    },
+    {
+     "b": "Dil bilgisi kaynaklı bozukluklar",
+     "h": "<table class='t'><tr><th>Bozukluk</th><th>Yanlış</th><th>Doğru</th></tr><tr><td>Özne-yüklem uyumsuzluğu</td><td>Ben ve kardeşim parka gittiler.</td><td>… gittik.</td></tr><tr><td>Özne eksikliği</td><td>Şehrimiz güzeldir ve çok seviyorum.</td><td>… ve onu çok seviyorum.</td></tr><tr><td>Nesne eksikliği</td><td>Doğayı koruyalım, zarar vermeyelim.</td><td>… ona zarar vermeyelim.</td></tr><tr><td>Yüklem eksikliği</td><td>Bu olayı ben değil, o anlattı.</td><td>Bu olayı ben anlatmadım, o anlattı.</td></tr><tr><td>Ek eksikliği/yanlışlığı</td><td>Öğretmenler ve öğrencilere teşekkür ederim.</td><td>Öğretmenlere ve öğrencilere…</td></tr><tr><td>Çatı uyuşmazlığı</td><td>Toplantıya katıldı ve kararlar alındı. (iki farklı çatı)</td><td>Toplantıya katıldı ve kararlar aldı.</td></tr></table>"
+    },
+    {
+     "b": "Anlam kaynaklı bozukluklar (kısaca)",
+     "h": "<ul><li><b>Gereksiz sözcük:</b> \"Kesinlikle eminim\", \"geri iade etti\", \"yaklaşık 50 kadar\".</li><li><b>Yanlış anlamda sözcük:</b> \"Bu fiyatlar çok ucuz.\" (fiyat ucuz olmaz, düşük olur).</li><li><b>Mantık hatası/çelişki:</b> \"Kesinlikle gelecek, belki de gelmez.\"</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"yaklaşık\" ile \"kadar\" aynı anlamdadır; birlikte kullanılmaz.</li><li>\"Fiyat ucuz\" yanlıştır; fiyat <b>düşük</b>, ürün ucuz olur.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Bu yaz deniz kenarında kamp yaptık ve çok beğendik.\" cümlesindeki anlatım bozukluğunu düzeltiniz.",
+     "adim": [
+      "\"Neyi beğendik?\" sorusunun cevabı yok",
+      "Nesne eksikliği var"
+     ],
+     "cevap": "Bu yaz deniz kenarında kamp yaptık ve orayı çok beğendik."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede özne-yüklem uyumsuzluğu vardır?",
+     "o": [
+      "Sen ve ben bu işi başarırız.",
+      "Ali ile Ayşe sinemaya gittiler.",
+      "Ben ve arkadaşım kütüphaneye gittiler.",
+      "Kuşlar göç etti."
+     ],
+     "d": 2,
+     "c": "gittik olmalı."
+    },
+    {
+     "s": "\"Yaklaşık 30 kadar kişi geldi.\" cümlesinde gereksiz sözcük kullanılmıştır.",
+     "dy": true,
+     "c": "yaklaşık = kadar."
+    },
+    {
+     "s": "\"Hayvanları sever, onlara her gün su verir.\" cümlesinde anlatım bozukluğu var mıdır?",
+     "o": [
+      "Hayır, yoktur",
+      "Özne eksikliği",
+      "Nesne eksikliği",
+      "Yüklem eksikliği"
+     ],
+     "d": 0,
+     "c": "Ögeler tam."
+    },
+    {
+     "s": "\"Ağaçlara bakmalı, korumalıyız.\" cümlesindeki bozukluk hangisidir?",
+     "o": [
+      "Nesne eksikliği",
+      "Özne eksikliği",
+      "Gereksiz sözcük",
+      "Çelişki"
+     ],
+     "d": 0,
+     "c": "Ağaçlara bakmalı, onları korumalıyız."
+    },
+    {
+     "s": "\"Bu ürünün fiyatı çok ucuz.\" cümlesinde sözcük yanlış anlamda kullanılmıştır.",
+     "dy": true,
+     "c": "Fiyat düşük olur."
+    },
+    {
+     "s": "\"Müdür ve öğretmenlere teşekkür ettik.\" cümlesindeki bozukluk hangisidir?",
+     "o": [
+      "Ek eksikliği",
+      "Özne eksikliği",
+      "Çatı uyuşmazlığı",
+      "Yüklem eksikliği"
+     ],
+     "d": 0,
+     "c": "Müdüre ve öğretmenlere."
+    },
+    {
+     "s": "\"Kesinlikle bu akşam gelecek, belki de gelmez.\" cümlesinde çelişki vardır.",
+     "dy": true,
+     "c": "Kesinlik ve olasılık."
+    },
+    {
+     "s": "Hangi cümlede gereksiz sözcük kullanılmıştır?",
+     "o": [
+      "Geri iade edilen ürünler depoya kondu.",
+      "İade edilen ürünler depoya kondu.",
+      "Ürünler depoya kondu.",
+      "Ürünler geri gönderildi."
+     ],
+     "d": 0,
+     "c": "\"İade\" zaten geri vermek demektir."
+    },
+    {
+     "s": "\"Ben ve arkadaşım sinemaya gittiler.\" cümlesinde anlatım bozukluğu vardır.",
+     "dy": true,
+     "c": "Doğrusu: gittik."
+    },
+    {
+     "s": "\"Kesinlikle gelecek, belki geç kalır.\" cümlesindeki bozukluk hangisidir?",
+     "o": [
+      "Çelişki",
+      "Yüklem eksikliği",
+      "Ek yanlışlığı",
+      "Nesne eksikliği"
+     ],
+     "d": 0,
+     "c": "\"Kesinlikle\" kesinlik, \"belki\" olasılık bildirir; ikisi birlikte çelişki oluşturur."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Kar kristalleri altıgen biçimindedir. ____ hiçbir kristal diğerinin tıpatıp aynısı değildir.\" boşluğa uygun ifadeyi yazınız ve nedenini açıklayınız.",
+   "adim": [
+    "İlk cümle ortak özellik, ikinci cümle farklılık söylüyor",
+    "Karşıtlık/ekleme ilişkisi"
+   ],
+   "cevap": "Bununla birlikte / ama (karşıtlık)"
+  },
+  {
+   "s": "\"Doğa bize her şeyi verir, fakat biz değerini bilmiyoruz ve kirletiyoruz.\" cümlesinde anlatım bozukluğu var mıdır?",
+   "adim": [
+    "\"Neyi kirletiyoruz?\" sorusunun cevabı yok",
+    "Nesne eksikliği"
+   ],
+   "cevap": "Var: \"… değerini bilmiyor ve onu kirletiyoruz.\""
+  },
+  {
+   "s": "\"Bitkiler hareket eder mi? Elbette eder; ____ bunu çok yavaş yaptıkları için fark etmeyiz.\" boşluğa hangi ifade gelir?",
+   "adim": [
+    "Hareket ederler ama fark etmeyiz: karşıtlık"
+   ],
+   "cevap": "ama / fakat / yalnız"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"Yağmurlar azaldı, ____ göllerin su seviyesi düştü.\" boşluğa hangisi gelmelidir?",
+   "o": [
+    "bu yüzden",
+    "oysaki",
+    "örneğin",
+    "başka bir deyişle"
+   ],
+   "d": 0,
+   "c": "Sonuç."
+  },
+  {
+   "s": "Hangi cümlede anlatım bozukluğu vardır?",
+   "o": [
+    "Kitabı aldım ve okudum.",
+    "Bu konuyu hem sen hem de ben biliyoruz.",
+    "Okula gidiyor, derslerini dinliyor.",
+    "Ödevimi bitirdim ve öğretmenime teslim edildi."
+   ],
+   "d": 3,
+   "c": "Çatı uyuşmazlığı."
+  },
+  {
+   "s": "\"Mesela\" ifadesi örnekleme amacıyla kullanılır.",
+   "dy": true,
+   "c": "Örnek verir."
+  },
+  {
+   "s": "\"Geri iade etti\" ifadesindeki bozukluk hangisidir?",
+   "o": [
+    "Gereksiz sözcük",
+    "Özne eksikliği",
+    "Ek eksikliği",
+    "Çelişki"
+   ],
+   "d": 0,
+   "c": "İade zaten geri vermek."
+  },
+  {
+   "s": "\"Bu konuda kesin eminim.\" cümlesi anlatım bakımından doğrudur.",
+   "dy": false,
+   "c": "Gereksiz sözcük."
+  },
+  {
+   "s": "\"Volkanlar tehlikelidir; ____ verimli topraklar oluşturur.\" boşluğa hangisi gelmelidir?",
+   "o": [
+    "öte yandan",
+    "bu nedenle",
+    "örneğin",
+    "kısacası"
+   ],
+   "d": 0,
+   "c": "Karşıt yön."
+  },
+  {
+   "s": "\"Ben ve sen bu yarışmayı kazanacağız.\" cümlesinde özne-yüklem uyumu vardır.",
+   "dy": true,
+   "c": "ben + sen = biz."
+  },
+  {
+   "s": "Hangisi ekleme ilişkisi kurar?",
+   "o": [
+    "Üstelik",
+    "Oysaki",
+    "Kısacası",
+    "Bu yüzden"
+   ],
+   "d": 0,
+   "c": "Bilgi eklenir."
+  },
+  {
+   "s": "\"Herkes bu filmi izledi, ama ben hâlâ izlemedim.\" cümlesinde anlatım bozukluğu vardır.",
+   "dy": true,
+   "c": "\"Herkes\" ile \"ben izlemedim\" çelişir; \"Hemen herkes\" denmeli."
+  },
+  {
+   "s": "\"Çocuklar parkta oynuyor ve çok seviyorlar.\" cümlesindeki bozukluk hangisidir?",
+   "o": [
+    "Nesne eksikliği",
+    "Özne eksikliği",
+    "Gereksiz sözcük",
+    "Ek yanlışlığı"
+   ],
+   "d": 0,
+   "c": "Neyi seviyorlar? Orayı."
+  }
+ ]
 }

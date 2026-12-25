@@ -23,12 +23,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sindirim, besinlerin kana geçecek kadar küçültülmesidir: <b>mekanik</b> (parçalama) ve <b>kimyasal</b> (enzimlerle).</li><li>Karbonhidrat sindirimi <b>ağızda</b>, protein sindirimi <b>midede</b> başlar.</li><li>Sindirim <b>ince bağırsakta</b> tamamlanır, besinler kana orada geçer.</li><li>Kalın bağırsakta su emilir; karaciğer safra üretir, pankreas enzim salgılar.</li></ul>"
+    },
+    {
      "b": "Sindirim",
      "h": "<p>Besinlerin kana geçebilecek kadar küçük parçalara ayrılmasına <b>sindirim</b> denir.</p><ul><li><b>Mekanik sindirim</b>: Fiziksel parçalama (dişler, midenin kasılması).</li><li><b>Kimyasal sindirim</b>: Enzimlerle küçük yapı birimlerine ayırma.</li></ul><table class='t'><tr><th>Organ</th><th>Görev</th></tr><tr><td>Ağız</td><td>Mekanik sindirim (dişler), kimyasal sindirim başlar (karbonhidrat — tükürük)</td></tr><tr><td>Yutak ve yemek borusu</td><td>Besini mideye iletir (kimyasal sindirim yok)</td></tr><tr><td>Mide</td><td>Protein sindirimi başlar; mide özsuyu</td></tr><tr><td>İnce bağırsak</td><td>Sindirim tamamlanır; besinler kana emilir (bağırsak tüyleri)</td></tr><tr><td>Kalın bağırsak</td><td>Su ve mineral emilimi; posa oluşur</td></tr></table>"
     },
     {
      "b": "Yardımcı organlar ve sağlık",
      "h": "<ul><li><b>Karaciğer</b>: Safra üretir (yağları küçük damlacıklara ayırır); safra kesesinde depolanır.</li><li><b>Pankreas</b>: Sindirim enzimleri üretip ince bağırsağa gönderir.</li></ul><p><b>Sağlık</b>: Lifli besinler, bol su, yavaş yemek ve iyi çiğnemek, el yıkama, ağız ve diş sağlığı, aşırı yağlı ve asitli gıdalardan kaçınma.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yemek borusunda kimyasal sindirim <b>olmaz</b>; besin yalnızca iletilir.</li><li>Safra karaciğerde üretilir, safra kesesinde depolanır; enzim değildir, yağları küçük damlalara ayırır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -100,6 +108,44 @@
       "ince bagirsak"
      ],
      "c": "İnce bağırsak."
+    },
+    {
+     "s": "Karbonhidratların kimyasal sindirimi nerede başlar?",
+     "o": [
+      "Ağız",
+      "Mide",
+      "Kalın bağırsak",
+      "Yemek borusu"
+     ],
+     "d": 0,
+     "c": "Tükürükteki enzimle ağızda başlar."
+    },
+    {
+     "s": "Dişlerle besinlerin parçalanması mekanik sindirimdir.",
+     "dy": true,
+     "c": "Fiziksel parçalama."
+    },
+    {
+     "s": "Hangisi sindirim kanalına enzim salgılayan bir yardımcı organdır?",
+     "o": [
+      "Pankreas",
+      "Böbrek",
+      "Akciğer",
+      "Kalp"
+     ],
+     "d": 0,
+     "c": "Pankreas ince bağırsağa enzim gönderir."
+    },
+    {
+     "s": "Besinlerin kana emilmesini kolaylaştıran yapılar hangileridir?",
+     "o": [
+      "Bağırsak tüyleri",
+      "Alveoller",
+      "Nefronlar",
+      "Kapakçıklar"
+     ],
+     "d": 0,
+     "c": "İnce bağırsaktaki tüyler emilim yüzeyini artırır."
     }
    ]
   },
@@ -113,12 +159,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kalp 4 odacıklıdır: üstte 2 kulakçık, altta 2 karıncık; sağ taraf kirli, sol taraf temiz kan taşır.</li><li>Atardamar kalpten çıkan, toplardamar kalbe gelen kanı taşır; madde alışverişi <b>kılcal damarlarda</b> olur.</li><li>Küçük dolaşım: kalp → akciğer → kalp (kan temizlenir). Büyük dolaşım: kalp → vücut → kalp.</li><li>Alyuvar oksijen taşır, akyuvar mikroplarla savaşır, kan pulcukları pıhtılaşmayı sağlar.</li></ul>"
+    },
+    {
      "b": "Kalp ve damarlar",
      "h": "<p>Kalp <b>4 odacıklıdır</b>: üstte iki <b>kulakçık</b>, altta iki <b>karıncık</b>. Sağ taraf kirli (karbon dioksitçe zengin), sol taraf temiz (oksijence zengin) kan taşır.</p><table class='t'><tr><th>Damar</th><th>Görevi</th></tr><tr><td>Atardamar</td><td>Kalpten çıkan kanı taşır; çeperi kalın ve esnek</td></tr><tr><td>Toplardamar</td><td>Kalbe gelen kanı taşır; kapakçıklı</td></tr><tr><td>Kılcal damar</td><td>Atardamar ile toplardamarı bağlar; madde alışverişi burada olur</td></tr></table>"
     },
     {
      "b": "Kan dolaşımları ve kan",
      "h": "<ul><li><b>Küçük kan dolaşımı</b>: Kalp → akciğer → kalp (kan temizlenir).</li><li><b>Büyük kan dolaşımı</b>: Kalp → vücut → kalp (oksijen ve besin dağıtılır).</li></ul><table class='t'><tr><th>Kan bileşeni</th><th>Görev</th></tr><tr><td>Alyuvar</td><td>Oksijen taşır</td></tr><tr><td>Akyuvar</td><td>Mikroplarla savaşır</td></tr><tr><td>Kan pulcukları</td><td>Pıhtılaşmayı sağlar</td></tr><tr><td>Kan plazması</td><td>Sıvı kısım; besin, su, atık taşır</td></tr></table><p><b>Kan bağışı</b> hayat kurtarır; Türk Kızılay aracılığıyla yapılır. Kan grupları: A, B, AB, 0 ve Rh (+/−). Kan alışverişinde grupların uyumu önemlidir.</p><p><b>Sağlık</b>: Düzenli egzersiz, sigaradan uzak durmak, az tuz ve yağ, dengeli beslenme.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Mikroplarla savaşan <b>akyuvarlardır</b>; kan pulcukları pıhtılaşmayı sağlar.</li><li>Atardamar her zaman temiz kan taşımaz: akciğer atardamarı kirli kan taşır. Tanım kanın <b>yönüne</b> göredir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -190,6 +244,44 @@
      ],
      "c": "İki kulakçık, iki karıncık.",
      "num": true
+    },
+    {
+     "s": "Kanın pıhtılaşmasını sağlayan yapı hangisidir?",
+     "o": [
+      "Kan pulcukları",
+      "Alyuvarlar",
+      "Akyuvarlar",
+      "Kan plazması"
+     ],
+     "d": 0,
+     "c": "Yaralanmada pıhtı oluşturur."
+    },
+    {
+     "s": "Toplardamarlar kanı kalbe getirir.",
+     "dy": true,
+     "c": "Toplardamar kalbe gelen kanı taşır."
+    },
+    {
+     "s": "Büyük kan dolaşımının amacı hangisidir?",
+     "o": [
+      "Vücuda oksijen ve besin taşımak",
+      "Kanı akciğerde temizlemek",
+      "Besinleri sindirmek",
+      "İdrar oluşturmak"
+     ],
+     "d": 0,
+     "c": "Kalpten vücuda temiz kan taşınır."
+    },
+    {
+     "s": "Kalbin alt odacıklarına ne ad verilir?",
+     "o": [
+      "Karıncık",
+      "Kulakçık",
+      "Alveol",
+      "Bronş"
+     ],
+     "d": 0,
+     "c": "Üstte kulakçık, altta karıncık."
     }
    ]
   },
@@ -204,12 +296,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Solunum yolu: burun → yutak → gırtlak → soluk borusu → bronş → bronşçuk → <b>alveol</b>.</li><li>Gaz alışverişi alveollerde olur.</li><li>Soluk alırken diyafram kasılır ve düzleşir; verirken gevşer ve kubbeleşir.</li><li>Boşaltım: böbrekler kanı süzüp <b>idrar</b> oluşturur; deri ter, akciğer karbondioksit atar.</li></ul>"
+    },
+    {
      "b": "Solunum sistemi",
      "h": "<p>Yol: <b>burun → yutak → gırtlak → soluk borusu → bronşlar → bronşçuklar → alveoller</b>. Gaz alışverişi <b>alveollerde</b> (hava kesecikleri) olur: kana oksijen geçer, kandan karbon dioksit alınır.</p><table class='t'><tr><th></th><th>Soluk alma</th><th>Soluk verme</th></tr><tr><td>Diyafram</td><td>Kasılır, düzleşir (aşağı iner)</td><td>Gevşer, kubbeleşir</td></tr><tr><td>Kaburgalar</td><td>Yukarı ve dışa</td><td>Aşağı ve içe</td></tr><tr><td>Göğüs boşluğu</td><td>Genişler</td><td>Daralır</td></tr></table><p>Burnun içindeki kıllar ve mukus havayı süzer, ısıtır ve nemlendirir. <b>Sağlık</b>: sigara dumanından uzak durmak, temiz havada spor, kapalı ortamları havalandırmak.</p>"
     },
     {
      "b": "Boşaltım sistemi",
      "h": "<p>Vücutta oluşan zararlı atıkların uzaklaştırılmasıdır. Boşaltım organları: <b>böbrekler</b> (idrar), <b>akciğerler</b> (karbon dioksit, su buharı), <b>deri</b> (ter).</p><p>Üriner sistem: <b>böbrek → üreter → idrar kesesi → üretra</b>. Böbreğin süzme birimine <b>nefron</b> denir.</p><p><b>Sağlık</b>: Bol su içmek, idrarı tutmamak, aşırı tuzdan kaçınmak, kişisel temizlik. Böbrekleri çalışmayan hastalar <b>diyaliz</b> ile tedavi edilir; <b>organ bağışı</b> hayat kurtarır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Soluk <b>alırken</b> göğüs boşluğu genişler; verirken daralır.</li><li>Mide bir boşaltım organı <b>değildir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -281,6 +381,44 @@
       "diyaliz"
      ],
      "c": "Diyaliz."
+    },
+    {
+     "s": "Soluk alma sırasında diyafram nasıl hareket eder?",
+     "o": [
+      "Kasılır ve düzleşir",
+      "Gevşer ve kubbeleşir",
+      "Hiç hareket etmez",
+      "Yukarı doğru çıkar"
+     ],
+     "d": 0,
+     "c": "Kasılan diyafram aşağı iner."
+    },
+    {
+     "s": "Deri ter yoluyla boşaltıma yardımcı olur.",
+     "dy": true,
+     "c": "Ter ile su ve tuz atılır."
+    },
+    {
+     "s": "İdrar böbrekten idrar kesesine hangi yapıyla taşınır?",
+     "o": [
+      "Üreter",
+      "Üretra",
+      "Soluk borusu",
+      "Toplardamar"
+     ],
+     "d": 0,
+     "c": "Böbrek → üreter → idrar kesesi → üretra."
+    },
+    {
+     "s": "Burundaki kıllar ve mukusun görevi hangisidir?",
+     "o": [
+      "Havayı süzmek, ısıtmak ve nemlendirmek",
+      "Besinleri sindirmek",
+      "İdrar üretmek",
+      "Kanı pompalamak"
+     ],
+     "d": 0,
+     "c": "Solunan hava temizlenir."
     }
    ]
   }

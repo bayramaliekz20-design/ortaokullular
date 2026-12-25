@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bileşke kuvvet, kuvvetlerin etkisini tek başına yapan kuvvettir.</li><li>Aynı yönlü kuvvetler <b>toplanır</b>; zıt yönlü kuvvetlerde büyükten küçük <b>çıkarılır</b>, yön büyüğün yönüdür.</li><li>Bileşke sıfırsa kuvvetler <b>dengelenmiştir</b>: duran cisim durur, hareket eden sabit süratle devam eder.</li></ul>"
+    },
+    {
      "b": "Bileşke kuvvet",
      "h": "<p>Bir cisme etki eden kuvvetlerin yaptığı etkiyi tek başına yapabilen kuvvete <b>bileşke kuvvet</b> denir. Kuvvet ok (vektör) ile gösterilir: okun uzunluğu büyüklüğü, ucu yönü gösterir.</p><table class='t'><tr><th>Durum</th><th>Bileşke</th><th>Örnek</th></tr><tr><td>Aynı yönlü kuvvetler</td><td>Büyüklükler toplanır; yön aynı</td><td>10 N + 15 N → 25 N</td></tr><tr><td>Zıt yönlü kuvvetler</td><td>Büyükten küçük çıkarılır; yön büyüğün yönü</td><td>20 N sağa, 8 N sola → 12 N sağa</td></tr></table>"
     },
     {
      "b": "Dengelenmiş kuvvetler",
      "h": "<table class='t'><tr><th></th><th>Dengelenmiş</th><th>Dengelenmemiş</th></tr><tr><td>Bileşke</td><td>Sıfır</td><td>Sıfırdan farklı</td></tr><tr><td>Duran cisim</td><td>Durmaya devam eder</td><td>Harekete geçer</td></tr><tr><td>Hareketli cisim</td><td>Sabit süratle doğrusal hareketine devam eder</td><td>Sürati veya yönü değişir</td></tr></table><p>Halat çekmede iki takım eşit kuvvet uygularsa halat hareket etmez (dengelenmiş); bir takımın kuvveti büyükse halat o tarafa gider.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Zıt yönlü kuvvetlerde bileşkenin yönü <b>büyük kuvvetin</b> yönüdür.</li><li>Dengelenmiş kuvvetler duran cismi harekete <b>geçiremez</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
      ],
      "c": "Dengelenmiş kuvvetler.",
      "num": true
+    },
+    {
+     "s": "Sağa 30 N, sola 12 N kuvvet uygulanan cismin bileşke kuvveti nedir?",
+     "o": [
+      "18 N sağa",
+      "42 N sağa",
+      "18 N sola",
+      "42 N sola"
+     ],
+     "d": 0,
+     "c": "30 − 12 = 18 N, büyüğün yönü sağ."
+    },
+    {
+     "s": "Aynı yönlü kuvvetlerin bileşkesi kuvvetlerin toplamına eşittir.",
+     "dy": true,
+     "c": "Büyüklükler toplanır."
+    },
+    {
+     "s": "Aynı yönlü 7 N, 8 N ve 5 N'luk kuvvetlerin bileşkesi kaç N'dur?",
+     "o": [
+      "20",
+      "10",
+      "15",
+      "6"
+     ],
+     "d": 0,
+     "c": "7 + 8 + 5 = 20 N."
+    },
+    {
+     "s": "Masada duran kitaba etki eden kuvvetler için ne söylenebilir?",
+     "o": [
+      "Dengelenmiştir",
+      "Dengelenmemiştir",
+      "Kitap hızlanır",
+      "Kitaba hiç kuvvet etki etmez"
+     ],
+     "d": 0,
+     "c": "Yer çekimi ve masanın tepkisi dengelenir."
     }
    ]
   },
@@ -106,6 +152,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Sürat</b> = alınan yol ÷ geçen süre; birimi m/s ya da km/sa.</li><li><b>Hız</b> yönü belirtilmiş sürattir: 60 km/sa doğuya.</li><li>Sabit süratli cisim eşit zamanlarda eşit yollar alır.</li></ul>"
+    },
+    {
      "b": "Sürat",
      "h": "<p>Birim zamanda alınan yola <b>sürat</b> denir:</p><p style='text-align:center'><b>Sürat = alınan yol ÷ geçen süre</b></p><p>Birimi: m/s veya km/sa. 120 km'yi 2 saatte giden aracın sürati 60 km/sa'tir.</p>"
     },
@@ -116,6 +166,10 @@
     {
      "b": "Grafikler",
      "h": "<p><b>Sabit süratli</b> hareket eden bir cisim eşit sürelerde eşit yollar alır. Yol-zaman grafiği başlangıçtan geçen eğik bir doğrudur; sürat-zaman grafiği yatay bir doğrudur.</p><table class='t'><tr><th>Zaman (s)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>Yol (m)</td><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td></tr></table><p>Bu tablodaki cismin sürati 5 m/s'dir ve sabittir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sürat yalnızca büyüklük, hız <b>büyüklük ve yön</b> bildirir.</li><li>Süre = yol ÷ sürat; yol = sürat × süre.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -187,6 +241,44 @@
      ],
      "c": "240 ÷ 60.",
      "num": true
+    },
+    {
+     "s": "Sürati 20 m/s olan bir araba 10 saniyede kaç metre yol alır?",
+     "o": [
+      "200",
+      "2",
+      "30",
+      "10"
+     ],
+     "d": 0,
+     "c": "20 × 10 = 200 m."
+    },
+    {
+     "s": "Hangisi sürat bildirir?",
+     "o": [
+      "50 km/sa",
+      "50 km/sa kuzeye",
+      "50 km",
+      "5 saat"
+     ],
+     "d": 0,
+     "c": "Yön yok: sürat."
+    },
+    {
+     "s": "Hız bildirilirken yön de belirtilir.",
+     "dy": true,
+     "c": "Hız = sürat + yön."
+    },
+    {
+     "s": "360 km yolu 4 saatte alan otobüsün sürati kaç km/sa'tir?",
+     "o": [
+      "90",
+      "60",
+      "120",
+      "80"
+     ],
+     "d": 0,
+     "c": "360 ÷ 4 = 90."
     }
    ]
   }

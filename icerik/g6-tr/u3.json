@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Tanımlama</b>: bir kavramın ne olduğunu açıklar (\"…-dır\").</li><li><b>Örnekleme</b>: düşünceyi somutlaştırır. <b>Karşılaştırma</b>: benzerlik ve farklılıkları gösterir.</li><li><b>Tanık gösterme</b>: ünlü birinin sözünden yararlanma. <b>Sayısal veri</b>: inandırıcılığı artırır.</li></ul>"
+    },
+    {
      "b": "Düşünceyi geliştirme yolları",
      "h": "<table class='t'><tr><th>Yol</th><th>Açıklama</th><th>Örnek (özgün)</th></tr><tr><td>Tanımlama</td><td>Bir kavramın ne olduğunu açıklar; \"... -dir\"</td><td>Eskimo, kutup bölgelerinde yaşayan halklara verilen addır.</td></tr><tr><td>Örnekleme</td><td>Düşünceyi somutlaştırmak için örnek verir</td><td>Bazı ülkelerde okula tekneyle gidilir; örneğin ...</td></tr><tr><td>Karşılaştırma</td><td>İki varlığın benzer/farklı yönlerini ortaya koyar</td><td>Mısır sıcak ve kurak, Norveç ise soğuk ve yağışlıdır.</td></tr><tr><td>Tanık gösterme</td><td>Ünlü birinin sözünden yararlanır</td><td>Mevlana \"Ne olursan ol gel\" der.</td></tr><tr><td>Sayısal veri</td><td>İstatistik ve rakamlarla destekler</td><td>Dünyada 7000'den fazla dil konuşulur.</td></tr><tr><td>Benzetme</td><td>Düşünceyi bir benzetmeyle açıklar</td><td>Dünya, büyük bir ailenin evi gibidir.</td></tr></table>"
     },
     {
      "b": "Örnek metin",
      "h": "<p><i>Örnek (özgün):</i> \"Norveç'te kış aylarında güneş birkaç saat görünür; buna karşın yazın gece yarısı bile hava aydınlıktır. Mısır'da ise yıl boyunca güneş eksik olmaz. Bu farklı yaşam koşulları insanların giyiminden yemeklerine kadar her şeyi etkiler. Örneğin Norveçliler balığı kurutarak saklarken Mısırlılar hurmayı güneşte kurutur.\"</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Sayısal veri metnin inandırıcılığını <b>artırır</b>.</li><li>Ünlü birinin sözü → tanık gösterme; olay ya da durum örneği → örnekleme.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -93,6 +101,44 @@
       "tanik gosterme"
      ],
      "c": "Tanık gösterme."
+    },
+    {
+     "s": "\"Fil, kara hayvanlarının en büyüğüdür; fare ise en küçüklerindendir.\" cümlesinde hangi yol kullanılmıştır?",
+     "o": [
+      "Karşılaştırma",
+      "Tanık gösterme",
+      "Tanımlama",
+      "Sayısal veri"
+     ],
+     "d": 0,
+     "c": "İki varlık karşılaştırılmış."
+    },
+    {
+     "s": "\"Türkiye'de 81 il vardır.\" cümlesi hangi düşünceyi geliştirme yoluna örnektir?",
+     "o": [
+      "Sayısal veri",
+      "Benzetme",
+      "Tanık gösterme",
+      "Örnekleme"
+     ],
+     "d": 0,
+     "c": "Sayı kullanılmıştır."
+    },
+    {
+     "s": "\"Dostluk, insanlar arasındaki sevgi ve güven bağıdır.\" cümlesi tanımlamadır.",
+     "dy": true,
+     "c": "Kavram açıklanmış."
+    },
+    {
+     "s": "\"Birçok hayvan kışın uyur; örneğin ayılar.\" cümlesinde hangi yol kullanılmıştır?",
+     "o": [
+      "Örnekleme",
+      "Karşılaştırma",
+      "Tanımlama",
+      "Tanık gösterme"
+     ],
+     "d": 0,
+     "c": "\"Örneğin\" ile somut örnek verilmiş."
     }
    ]
   },
@@ -104,12 +150,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Zamir ismin yerini tutar.</li><li>Kişi (ben, sen, o…), dönüşlülük (kendi), işaret (bu, şu, o), belgisiz (biri, herkes, hepsi), soru (kim, ne, hangisi), ilgi (-ki).</li><li>Ardından isim gelirse sıfat, gelmezse zamirdir: <b>bu</b> kitap (sıfat) / <b>bu</b> güzel (zamir).</li></ul>"
+    },
+    {
      "b": "Zamir türleri",
      "h": "<p><b>Zamir</b>, ismin yerini tutan sözcüktür.</p><table class='t'><tr><th>Tür</th><th>Örnek</th></tr><tr><td>Kişi (şahıs) zamiri</td><td>ben, sen, o, biz, siz, onlar</td></tr><tr><td>Dönüşlülük zamiri</td><td>kendi (kendim, kendin, kendisi)</td></tr><tr><td>İşaret zamiri</td><td>bu, şu, o, bunlar, şunlar, öteki, beriki</td></tr><tr><td>Belgisiz zamir</td><td>biri, birkaçı, hepsi, kimi, herkes, bazıları</td></tr><tr><td>Soru zamiri</td><td>kim, ne, hangisi, kaçı, neresi</td></tr><tr><td>İlgi zamiri</td><td>-ki (benimki, okulunki)</td></tr></table>"
     },
     {
      "b": "Sıfat mı, zamir mi?",
      "h": "<p>Aynı sözcük ismin önünde onu belirtirse <b>sıfat</b>, ismin yerine geçerse <b>zamir</b>dir.</p><table class='t'><tr><th>Sıfat</th><th>Zamir</th></tr><tr><td><b>Bu</b> kitap çok güzel.</td><td><b>Bu</b> çok güzel.</td></tr><tr><td><b>Bazı</b> öğrenciler geldi.</td><td><b>Bazıları</b> geldi.</td></tr><tr><td><b>Hangi</b> ülke?</td><td><b>Hangisi</b>?</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Hangi kitabı?\" sorusunda \"hangi\" <b>soru sıfatıdır</b>; \"Hangisi?\" soru zamiridir.</li><li>\"Kendi\" dönüşlülük zamiridir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -182,6 +236,44 @@
       "kisi zamiri"
      ],
      "c": "Kişi zamiri."
+    },
+    {
+     "s": "\"Bunu kim yaptı?\" cümlesindeki zamirler hangileridir?",
+     "o": [
+      "Bunu, kim",
+      "kim, yaptı",
+      "Bunu, yaptı",
+      "Yalnız yaptı"
+     ],
+     "d": 0,
+     "c": "Bunu (işaret zamiri), kim (soru zamiri)."
+    },
+    {
+     "s": "\"Benim kalemim kırmızı, seninki mavi.\" cümlesinde \"seninki\" hangi zamirdir?",
+     "o": [
+      "İlgi zamiri",
+      "Kişi zamiri",
+      "Belgisiz zamir",
+      "Soru zamiri"
+     ],
+     "d": 0,
+     "c": "-ki ilgi zamiri."
+    },
+    {
+     "s": "\"Ödevimi kendim yaptım.\" cümlesinde dönüşlülük zamiri vardır.",
+     "dy": true,
+     "c": "kendim."
+    },
+    {
+     "s": "Hangi cümlede \"bu\" sıfat olarak kullanılmıştır?",
+     "o": [
+      "Bu kitap çok güzel.",
+      "Bunu sen mi aldın?",
+      "Bu benim.",
+      "Bundan hoşlanmadım."
+     ],
+     "d": 0,
+     "c": "Ardından isim (kitap) gelmiş."
     }
    ]
   }

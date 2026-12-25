@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Isı alan madde <b>genleşir</b>, ısı veren madde <b>büzülür</b>.</li><li>Genleşme miktarı: gaz > sıvı > katı.</li><li>Saf maddede erime noktası = donma noktası; kaynama sırasında sıcaklık sabittir.</li><li>Erime, donma ve kaynama noktaları saf maddeler için <b>ayırt edicidir</b>.</li></ul>"
+    },
+    {
      "b": "Genleşme ve büzülme",
      "h": "<p>Isı alan maddelerin taneciklerinin hareketi artar, tanecikler arası uzaklık büyür ve hacim artar: <b>genleşme</b>. Isı veren maddelerde hacim azalır: <b>büzülme</b>.</p><p>Genleşme miktarı genellikle <b>gaz &gt; sıvı &gt; katı</b> sıralamasındadır.</p><ul><li>Demiryolu raylarının arasına boşluk bırakılması</li><li>Elektrik tellerinin yazın sarkık, kışın gergin görünmesi</li><li>Sıkışan metal kapağın sıcak suya tutulunca kolay açılması</li><li>Termometredeki sıvının ısınınca yükselmesi</li></ul>"
     },
     {
      "b": "Ayırt edici özellik: erime, donma, kaynama noktası",
      "h": "<p>Saf maddelerin belirli basınçta <b>erime, donma ve kaynama noktaları</b> sabittir ve maddeyi tanımaya yarar (<b>ayırt edici özellik</b>).</p><table class='t'><tr><th>Madde</th><th>Erime/donma noktası</th><th>Kaynama noktası</th></tr><tr><td>Su</td><td>0 °C</td><td>100 °C (deniz seviyesinde)</td></tr><tr><td>Etil alkol</td><td>−114 °C</td><td>78 °C</td></tr></table><p>Saf bir maddenin <b>erime noktası = donma noktasıdır</b>. Hâl değişimi süresince sıcaklık <b>sabit kalır</b>.</p><p>Kütle, hacim, sıcaklık ayırt edici değildir; her maddede bulunabilir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kaynama sırasında sıcaklık <b>artmaz</b>.</li><li>Elektrik telleri yazın genleşip sarkar, kışın büzülüp gerilir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,44 @@
      ],
      "c": "Normal basınçta.",
      "num": true
+    },
+    {
+     "s": "Sıkışan metal kavanoz kapağını açmak için kapak sıcak suya tutulur. Bunun nedeni nedir?",
+     "o": [
+      "Metal kapağın genleşmesi",
+      "Camın büzülmesi",
+      "Kapağın erimesi",
+      "Suyun buharlaşması"
+     ],
+     "d": 0,
+     "c": "Isınan metal genleşir."
+    },
+    {
+     "s": "Elektrik telleri kışın daha gergin görünür.",
+     "dy": true,
+     "c": "Soğuyan tel büzülür."
+    },
+    {
+     "s": "Saf suyun donma noktası kaç °C'dir?",
+     "o": [
+      "0",
+      "100",
+      "4",
+      "−10"
+     ],
+     "d": 0,
+     "c": "Erime = donma = 0 °C."
+    },
+    {
+     "s": "Hangisi ayırt edici özellik değildir?",
+     "o": [
+      "Kütle",
+      "Kaynama noktası",
+      "Erime noktası",
+      "Yoğunluk"
+     ],
+     "d": 0,
+     "c": "Kütle her maddede olabilir; ayırt edici değildir."
     }
    ]
   },
@@ -111,6 +157,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yoğunluk = kütle ÷ hacim (d = m ÷ V); birimi g/cm³.</li><li>Yoğunluk saf maddeler için ayırt edicidir; miktara bağlı değildir.</li><li>Yoğunluğu sıvıdan küçük olan cisim yüzer, büyük olan batar.</li><li>Buz (0,92) suda (1) yüzer.</li></ul>"
+    },
+    {
      "b": "Yoğunluk nedir?",
      "h": "<p>Birim hacimdeki madde miktarına <b>yoğunluk</b> denir:</p><p style='text-align:center'><b>Yoğunluk = kütle ÷ hacim</b> (d = m ÷ V)</p><p>Birimi: <b>g/cm³</b> veya g/mL. Yoğunluk saf maddeler için <b>ayırt edici</b> bir özelliktir.</p><table class='t'><tr><th>Madde</th><th>Yoğunluk (g/cm³)</th></tr><tr><td>Su</td><td>1</td></tr><tr><td>Buz</td><td>0,92</td></tr><tr><td>Zeytinyağı</td><td>0,92</td></tr><tr><td>Demir</td><td>7,9</td></tr><tr><td>Altın</td><td>19,3</td></tr><tr><td>Mantar</td><td>0,24</td></tr></table>"
     },
@@ -121,6 +171,10 @@
     {
      "b": "Suyun özel durumu",
      "h": "<p>Maddelerin çoğunda katı hâlin yoğunluğu sıvıdan büyüktür; ancak <b>buzun yoğunluğu sudan küçüktür</b>. Bu nedenle buz suyun üstünde yüzer.</p><p>Kışın göl ve denizlerin <b>yüzeyi</b> donar, buz tabakası alttaki suyu yalıtır; balıklar ve diğer canlılar buzun altındaki suda yaşamını sürdürür.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Küçük demir çivi ile büyük demir bloğun yoğunluğu <b>aynıdır</b>.</li><li>Kütle = yoğunluk × hacim.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -192,6 +246,44 @@
      ],
      "c": "m = d × V.",
      "num": true
+    },
+    {
+     "s": "Yoğunluğu 3 g/cm³ olan bir maddenin 20 cm³'ünün kütlesi kaç g'dır?",
+     "o": [
+      "23",
+      "60",
+      "17",
+      "6,7"
+     ],
+     "d": 1,
+     "c": "3 × 20 = 60 g."
+    },
+    {
+     "s": "Zeytinyağı suyun üzerinde yüzer.",
+     "dy": true,
+     "c": "Yoğunluğu sudan küçüktür."
+    },
+    {
+     "s": "Kütlesi 50 g, hacmi 10 cm³ olan maddenin yoğunluğu kaç g/cm³'tür?",
+     "o": [
+      "5",
+      "500",
+      "40",
+      "60"
+     ],
+     "d": 0,
+     "c": "50 ÷ 10 = 5."
+    },
+    {
+     "s": "Hangisi suda yüzer?",
+     "o": [
+      "Mantar",
+      "Demir",
+      "Altın",
+      "Taş"
+     ],
+     "d": 0,
+     "c": "Mantarın yoğunluğu sudan küçüktür."
     }
    ]
   }

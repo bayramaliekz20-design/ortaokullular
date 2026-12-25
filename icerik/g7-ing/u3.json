@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Simple Past: was/were ve düzenli fiillerde <b>-ed</b> (moved, died, married).</li><li>Olumsuz: didn't + V1; soru: Did … + V1?</li><li>Tarihlerde edat: <b>in</b> 1990 (yıl), <b>on</b> 19 May 1919 (tam tarih).</li></ul>"
+    },
+    {
      "b": "Simple Past",
      "h": "<p><b>was/were:</b> <i>She <b>was</b> a hardworking person.</i> <b>Düzenli fiiller -ed:</b> <i>move → moved, die → died, graduate → graduated, marry → married</i>.</p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>He moved to Manchester.</td><td>He didn't move …</td><td>Did he move …?</td></tr><tr><td>She was born in 1970.</td><td>She wasn't born …</td><td>Where was she born?</td></tr></table>"
     },
     {
      "b": "Hayat olayları",
      "h": "<table class='t'><tr><th>İfade</th><th>Türkçe</th></tr><tr><td>be born</td><td>doğmak</td></tr><tr><td>grow up</td><td>büyümek</td></tr><tr><td>graduate (from)</td><td>mezun olmak</td></tr><tr><td>get married / engaged</td><td>evlenmek / nişanlanmak</td></tr><tr><td>win an award</td><td>ödül kazanmak</td></tr><tr><td>die</td><td>ölmek</td></tr></table><p>Tarih: <i><b>in</b> 1970, <b>on</b> 5 May 1970, <b>at</b> the age of 20</i>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"born\" ile <b>was/were</b> kullanılır: She <b>was</b> born in 2010.</li><li>didn't'ten sonra fiil yalın gelir: didn't <b>move</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "died"
      ],
      "c": "Died."
+    },
+    {
+     "s": "\"I ____ born in 2012.\"",
+     "o": [
+      "was",
+      "were",
+      "am",
+      "did"
+     ],
+     "d": 0,
+     "c": "I + was."
+    },
+    {
+     "s": "\"Atatürk was born ____ 1881.\"",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "for"
+     ],
+     "d": 0,
+     "c": "Yıl: in."
+    },
+    {
+     "s": "\"She didn't graduated.\" cümlesi doğrudur.",
+     "dy": false,
+     "c": "didn't + V1: didn't graduate."
+    },
+    {
+     "s": "\"They ____ to İzmir last year.\"",
+     "o": [
+      "moved",
+      "move",
+      "moving",
+      "moves"
+     ],
+     "d": 0,
+     "c": "last year → Past Simple."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Düzensiz fiiller: go → went, become → became, write → wrote, win → won, build → built, teach → taught.</li><li>Biyografide olaylar sırayla verilir: doğum → eğitim → kariyer → başarılar → ölüm.</li><li>Biyografiler genellikle <b>geçmiş zamanla</b> yazılır.</li></ul>"
+    },
+    {
      "b": "Düzensiz fiiller",
      "h": "<table class='t'><tr><th>Fiil</th><th>Geçmiş</th><th>Fiil</th><th>Geçmiş</th></tr><tr><td>go</td><td>went</td><td>become</td><td>became</td></tr><tr><td>write</td><td>wrote</td><td>begin</td><td>began</td></tr><tr><td>grow up</td><td>grew up</td><td>win</td><td>won</td></tr><tr><td>leave</td><td>left</td><td>build</td><td>built</td></tr><tr><td>find</td><td>found</td><td>teach</td><td>taught</td></tr></table>"
     },
     {
      "b": "Biyografi okuma",
      "h": "<p>Biyografide olaylar <b>kronolojik</b> sırayla verilir: doğum → eğitim → kariyer → başarılar → ölüm.</p><p><i>Why did s/he move to Manchester? — S/he moved to Manchester <b>to study</b> physics.</i> (amaç: to + fiil)</p><p>Sıralama: <i>first, then, after that, finally</i>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Did\" sorusunda fiil yalın gelir: Did she <b>write</b>…? (wrote değil)</li><li>build → <b>built</b>, find → <b>found</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "began"
      ],
      "c": "Began."
+    },
+    {
+     "s": "\"She ____ a famous novel in 1950.\"",
+     "o": [
+      "wrote",
+      "writes",
+      "write",
+      "written"
+     ],
+     "d": 0,
+     "c": "write → wrote."
+    },
+    {
+     "s": "\"He ____ up in a small village.\"",
+     "o": [
+      "grew",
+      "grow",
+      "grown",
+      "grows"
+     ],
+     "d": 0,
+     "c": "grow up → grew up."
+    },
+    {
+     "s": "\"leave\" fiilinin geçmiş hâli \"left\"tir.",
+     "dy": true,
+     "c": "leave → left."
+    },
+    {
+     "s": "\"Did he find the answer?\" — \"No, he ____.\"",
+     "o": [
+      "didn't",
+      "doesn't",
+      "wasn't",
+      "isn't"
+     ],
+     "d": 0,
+     "c": "Kısa cevap: No, he didn't."
     }
    ]
   }

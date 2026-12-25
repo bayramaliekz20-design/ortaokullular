@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hz. Muhammed 40 yaşında (610) Hira mağarasında ilk vahyi aldı; ilk emir <b>\"Oku!\"</b>dur.</li><li>İlk Müslümanlar: Hz. Hatice (kadın), Hz. Ebû Bekir (yetişkin erkek), Hz. Ali (çocuk), Zeyd b. Hârise (azatlı köle).</li><li>İlk üç yıl davet gizli yapıldı; sonra açıktan davete geçildi.</li><li>Müslümanların ilk hicreti <b>Habeşistan</b>'a oldu; beş vakit namaz Miraç'ta farz kılındı.</li></ul>"
+    },
+    {
      "b": "Peygamberlik",
      "h": "<p>Hz. Muhammed <b>40 yaşında</b> (610), Hira mağarasında tefekkür ederken Cebrail'in getirdiği ilk vahyi aldı. İlk ayetler <b>Alak suresinin ilk beş ayeti</b>dir; ilk emir <b>\"Oku!\"</b>dur.</p><table class='t'><tr><th>İlk Müslümanlar</th><th></th></tr><tr><td>Hz. Hatice</td><td>İlk iman eden kadın</td></tr><tr><td>Hz. Ebû Bekir</td><td>İlk iman eden yetişkin erkek</td></tr><tr><td>Hz. Ali</td><td>İlk iman eden çocuk</td></tr><tr><td>Zeyd b. Hârise</td><td>İlk iman eden azatlı köle</td></tr></table>"
     },
     {
      "b": "Mekke dönemi",
      "h": "<p>İlk üç yıl davet gizli yapıldı; sonra açık davete geçildi. Müşrikler Müslümanlara baskı yaptı. Bazı Müslümanlar <b>Habeşistan</b>'a hicret etti. <b>Boykot</b> yılları ve ardından Hz. Hatice ile Ebû Tâlib'in vefat ettiği <b>Hüzün Yılı</b> yaşandı. Peygamberimiz Taif'e gitti, burada taşlandı ama beddua etmedi. <b>İsra ve Miraç</b> olayı yaşandı; beş vakit namaz farz kılındı.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İlk vahiy <b>Alak</b> suresinin ilk beş ayetidir.</li><li>İlk iman eden çocuk Hz. Ali, ilk iman eden kadın Hz. Hatice'dir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "etiyopya"
      ],
      "c": "Habeşistan."
+    },
+    {
+     "s": "İlk iman eden kadın kimdir?",
+     "o": [
+      "Hz. Hatice",
+      "Hz. Aişe",
+      "Hz. Fatıma",
+      "Hz. Sümeyye"
+     ],
+     "d": 0,
+     "c": "Hz. Hatice."
+    },
+    {
+     "s": "İlk inen ayetler Alak suresindendir.",
+     "dy": true,
+     "c": "Alak suresinin ilk beş ayeti."
+    },
+    {
+     "s": "İlk vahiy hangi mağarada geldi?",
+     "o": [
+      "Hira",
+      "Sevr",
+      "Uhud",
+      "Safa"
+     ],
+     "d": 0,
+     "c": "Hira mağarası."
+    },
+    {
+     "s": "İslam'a davet ilk kaç yıl gizli yapıldı?",
+     "o": [
+      "3",
+      "1",
+      "10",
+      "13"
+     ],
+     "d": 0,
+     "c": "İlk üç yıl gizli davet."
     }
    ]
   },
@@ -108,6 +154,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>622'de Mekke'den Medine'ye göç: <b>hicret</b>; hicri takvim bununla başlar.</li><li>Göç edenler <b>muhacir</b>, onlara kucak açan Medineliler <b>ensar</b>dır.</li><li>Önemli olaylar: Bedir (624), Uhud (625), Hendek (627), Hudeybiye (628), Mekke'nin fethi (630).</li><li>Veda Haccı'nda Veda Hutbesi okundu; Peygamberimiz 632'de vefat etti.</li></ul>"
+    },
+    {
      "b": "Hicret ve Medine",
      "h": "<p><b>622</b>'de Mekke'den Medine'ye yapılan göçe <b>hicret</b> denir; hicri takvim bu olayla başlar. Medine'de <b>Mescid-i Nebevi</b> yapıldı. Mekkeli göçmenlere <b>muhacir</b>, onlara kucak açan Medinelilere <b>ensar</b> denir; aralarında <b>kardeşlik</b> kuruldu. Eğitim için <b>Suffa</b> kuruldu.</p>"
     },
@@ -118,6 +168,10 @@
     {
      "b": "Bir sure öğreniyorum: Nasr suresi",
      "h": "<p><b>Nasr suresi</b> Kur'an-ı Kerim'in 110. suresidir; 3 ayettir ve Medine'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> Allah'ın yardımı ve zafer gelip insanların akın akın Allah'ın dinine girdiğini gördüğünde Rabbini överek tesbih et ve O'ndan bağışlanma dile. O, tövbeleri çok kabul edendir.</p><p><b>Bize öğrettikleri:</b> Başarı ve zaferin Allah'ın yardımıyla geldiğini bilmek; başarıda kibre kapılmayıp şükretmek ve tövbe etmek.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>622 hicret yılıdır; vefat yılı <b>632</b>'dir.</li><li>Suffa Medine'de kurulan ilk eğitim yeridir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -200,6 +254,33 @@
      ],
      "d": 0,
      "c": "Tesbih ve istiğfar."
+    },
+    {
+     "s": "Hicret hangi yıl gerçekleşmiştir?",
+     "o": [
+      "622",
+      "610",
+      "630",
+      "632"
+     ],
+     "d": 0,
+     "c": "622."
+    },
+    {
+     "s": "Bedir Savaşı 624 yılında yapılmıştır.",
+     "dy": true,
+     "c": "Bedir 624."
+    },
+    {
+     "s": "Peygamberimizin Medine'de evinin bitişiğinde inşa ettirdiği mescit hangisidir?",
+     "o": [
+      "Mescid-i Nebevi",
+      "Mescid-i Aksa",
+      "Mescid-i Haram",
+      "Ayasofya"
+     ],
+     "d": 0,
+     "c": "Peygamber Mescidi: Mescid-i Nebevi."
     }
    ]
   }

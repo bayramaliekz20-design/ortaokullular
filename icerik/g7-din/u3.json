@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Din</b> Allah'ın gönderdiği değişmez kurallardır; <b>din anlayışı</b> insanların dini yorumlama biçimidir.</li><li>Farklılığın sebepleri: ayetlerin farklı anlaşılması, hadislere ulaşma farkı, bölge ve kültür, insanların anlayış farkı.</li><li>Farklılıklar daha çok uygulama (ibadet ayrıntıları) alanında görülür.</li><li>Farklı görüşlere saygı (<b>hoşgörü</b>) birliği korur.</li></ul>"
+    },
+    {
      "b": "Din ve din anlayışı",
      "h": "<p><b>Din</b>, Allah'ın gönderdiği ilahi kurallardır; değişmez. <b>Din anlayışı</b> ise insanların dini anlama ve yorumlama biçimidir; farklılık gösterebilir.</p><table class='t'><tr><th>Farklılığın sebebi</th><th>Açıklama</th></tr><tr><td>Kur'an ayetlerinin farklı anlaşılması</td><td>Bazı kelimelerin birden çok anlamı olması</td></tr><tr><td>Hadislere ulaşma farklılığı</td><td>Bazı âlimlere ulaşan hadislerin diğerlerine ulaşmaması</td></tr><tr><td>Bölge ve kültür farkı</td><td>Farklı coğrafya ve geleneklerin etkisi</td></tr><tr><td>İnsanın anlama kapasitesi</td><td>Bilgi, yetenek ve bakış açısı farkları</td></tr></table>"
     },
     {
      "b": "Yorum farklılıkları zenginliktir",
      "h": "<p>Temel inanç ve ibadetlerde (Allah'ın birliği, namaz, oruç, hac, zekât) farklılık yoktur; farklılıklar <b>ayrıntılarda</b>dır. Bu farklılıklar bir <b>zenginlik</b> ve <b>kolaylık</b> olarak görülmüştür. Önemli olan farklılıkların ayrılığa değil, <b>hoşgörü ve kardeşliğe</b> dönüşmesidir.</p><p class='not'>\"Hep birlikte Allah'ın ipine sımsıkı sarılın; parçalanıp bölünmeyin.\" (Âl-i İmrân, 103)</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Namazın farz olduğu gibi temel konularda mezhepler arasında ayrılık <b>yoktur</b>.</li><li>Yorum farklılıkları bir zenginlik olarak görülmelidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "hosgoru"
      ],
      "c": "Hoşgörü."
+    },
+    {
+     "s": "Dinin değişmeyen temel esaslarından biri hangisidir?",
+     "o": [
+      "Allah'ın birliğine inanmak",
+      "Namazda ellerin nerede bağlanacağı",
+      "Bölgesel gelenekler",
+      "Yemek kültürü"
+     ],
+     "d": 0,
+     "c": "İman esasları değişmez."
+    },
+    {
+     "s": "Hoşgörü farklı düşüncelere saygıyla yaklaşmaktır.",
+     "dy": true,
+     "c": "Hoşgörü birlikte yaşamayı kolaylaştırır."
+    },
+    {
+     "s": "Bir kelimenin birden fazla anlamı olması hangi tür farklılığa yol açar?",
+     "o": [
+      "Ayetlerin farklı anlaşılması",
+      "Hadislere ulaşamama",
+      "Coğrafi farklılık",
+      "Dil bilmeme"
+     ],
+     "d": 0,
+     "c": "Farklı anlamlar farklı yorumlar doğurur."
+    },
+    {
+     "s": "Yorum farklılıklarına karşı en doğru tutum hangisidir?",
+     "o": [
+      "Saygı ve hoşgörü",
+      "Düşmanlık",
+      "Alay etme",
+      "Yok sayma"
+     ],
+     "d": 0,
+     "c": "Farklılıklar zenginliktir."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İtikadi mezhepler inançla ilgilidir: <b>Maturidilik, Eş'arilik</b>.</li><li>Fıkhi mezhepler ibadet ve uygulamayla ilgilidir: Hanefilik, Şafiilik, Malikilik, Hanbelilik, Caferilik.</li><li>Türkiye'de çoğunluk itikatta Maturidi, fıkıhta <b>Hanefi</b>'dir.</li><li>Tasavvuf manevi ve ahlaki boyutu öne çıkarır: Ahmet Yesevi (Divan-ı Hikmet), Hacı Bektaş-ı Veli (Makalat), Mevlana (Mesnevi), Yunus Emre.</li></ul>"
+    },
+    {
      "b": "Mezhepler",
      "h": "<table class='t'><tr><th>Tür</th><th>Konusu</th><th>Örnekler</th></tr><tr><td>İtikadi (inançla ilgili)</td><td>İnanç esaslarının yorumu</td><td>Maturidilik (İmam Maturidi), Eş'arilik (İmam Eş'ari)</td></tr><tr><td>Fıkhi (ibadet ve uygulamayla ilgili)</td><td>İbadet ve günlük hayatla ilgili hükümler</td><td>Hanefilik (İmam-ı Azam Ebû Hanife), Şafiilik (İmam Şafii), Malikilik (İmam Malik), Hanbelilik (Ahmed b. Hanbel), Caferilik (Cafer es-Sadık)</td></tr></table><p>Türkiye'de Müslümanların çoğunluğu itikatta <b>Maturidi</b>, fıkıhta <b>Hanefi</b>'dir; Doğu ve Güneydoğu Anadolu'da Şafii mezhebi de yaygındır.</p>"
     },
     {
      "b": "Tasavvufi yorumlar",
      "h": "<p><b>Tasavvuf</b>, İslam'ın manevi ve ahlaki boyutunu öne çıkaran yorumdur. Sevgi, hoşgörü ve güzel ahlakı esas alır. Tasavvufi yoldaki gruplara <b>tarikat</b> denir.</p><table class='t'><tr><th>Temsilci</th><th>Bilgi</th></tr><tr><td>Ahmed Yesevi</td><td>Yesevilik; \"Divan-ı Hikmet\"</td></tr><tr><td>Mevlana Celaleddin-i Rumi</td><td>Mevlevilik; \"Mesnevi\"</td></tr><tr><td>Hacı Bektaş-ı Veli</td><td>Bektaşilik; \"Makâlât\"</td></tr><tr><td>Yunus Emre</td><td>İlahileri ve sevgi dolu şiirleri</td></tr><tr><td>Alevilik</td><td>Hz. Ali sevgisi ve Ehl-i beyt muhabbeti; cem, semah, musahiplik</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hanefilik <b>fıkhi</b>, Maturidilik <b>itikadi</b> mezheptir.</li><li>Mesnevi Mevlana'nın, Divan-ı Hikmet Ahmet Yesevi'nin eseridir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "makalat"
      ],
      "c": "Makâlât."
+    },
+    {
+     "s": "Hangisi fıkhi mezheptir?",
+     "o": [
+      "Şafiilik",
+      "Maturidilik",
+      "Eş'arilik",
+      "Tasavvuf"
+     ],
+     "d": 0,
+     "c": "Şafiilik fıkhi mezheptir."
+    },
+    {
+     "s": "Mesnevi, Mevlana'nın eseridir.",
+     "dy": true,
+     "c": "Mevlana Celaleddin Rumi."
+    },
+    {
+     "s": "Hanefi mezhebinin kurucusu kimdir?",
+     "o": [
+      "İmam-ı Azam Ebû Hanife",
+      "İmam Şafii",
+      "İmam Malik",
+      "İmam Maturidi"
+     ],
+     "d": 0,
+     "c": "Ebû Hanife."
+    },
+    {
+     "s": "Maturidilik mezhebi hangi alanla ilgilidir?",
+     "o": [
+      "İnanç (itikat)",
+      "İbadet ayrıntıları",
+      "Ticaret",
+      "Miras"
+     ],
+     "d": 0,
+     "c": "İtikadi mezheptir."
     }
    ]
   }

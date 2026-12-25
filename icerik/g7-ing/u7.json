@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Tahmin: will / won't + V1.</li><li>Kesinlik: will definitely > will probably > may / might > probably won't > definitely won't.</li><li>Cevaplar: I hope so. / I hope not. / I think so. / I don't think so.</li></ul>"
+    },
+    {
      "b": "Will / won't",
      "h": "<table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>The world will be a more peaceful place.</td><td>People won't use paper money.</td><td>Will they be the champion?</td></tr></table><p>Cevaplar: <i>I hope so. (Umarım öyle olur.) / I hope not. (Umarım olmaz.) / I think so. / I don't think so.</i></p>"
     },
     {
      "b": "Kesinlik dereceleri",
      "h": "<table class='t'><tr><th>İfade</th><th>Kesinlik</th></tr><tr><td>will definitely</td><td>%100 – kesinlikle</td></tr><tr><td>will probably</td><td>%80 – muhtemelen</td></tr><tr><td>may / might</td><td>%50 – belki</td></tr><tr><td>probably won't</td><td>%20</td></tr><tr><td>definitely won't</td><td>%0</td></tr></table><p><i>I will <b>definitely</b> go to university, but I <b>may not</b> live in a big city.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"I will can\" yanlıştır; <b>I will be able to</b> denir.</li><li>Emin değilsen <b>may / might</b> kullan.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "not"
      ],
      "c": "Not."
+    },
+    {
+     "s": "\"People ____ live on Mars in 2100.\" (belki)",
+     "o": [
+      "may",
+      "definitely will",
+      "won't definitely",
+      "did"
+     ],
+     "d": 0,
+     "c": "Belirsizlik: may."
+    },
+    {
+     "s": "\"Will there be a test tomorrow?\" — \"I hope ____. I didn't study!\"",
+     "o": [
+      "not",
+      "so",
+      "yes",
+      "no"
+     ],
+     "d": 0,
+     "c": "Umarım olmaz: I hope not."
+    },
+    {
+     "s": "\"won't\" ifadesi gelecekteki olumsuz tahmin için kullanılır.",
+     "dy": true,
+     "c": "won't = will not."
+    },
+    {
+     "s": "\"I'm sure our team ____ win the match.\"",
+     "o": [
+      "will definitely",
+      "might",
+      "may not",
+      "won't"
+     ],
+     "d": 0,
+     "c": "Eminlik: will definitely."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kelimeler: dream, career, predict / prediction, imagine, peaceful, receive.</li><li>probably = muhtemelen; definitely = kesinlikle.</li><li>What is your dream for the future? — I will be a scientist.</li></ul>"
+    },
+    {
      "b": "Gelecek hayalleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>dream</td><td>hayal</td></tr><tr><td>career</td><td>kariyer</td></tr><tr><td>predict / prediction</td><td>tahmin etmek / tahmin</td></tr><tr><td>imagine</td><td>hayal etmek</td></tr><tr><td>peaceful</td><td>barışçıl</td></tr><tr><td>receive</td><td>almak (ödül, mektup)</td></tr><tr><td>fortune teller</td><td>falcı</td></tr></table><p><i>What is your dream for the future? — I will be a scientist and I will receive a big award.</i></p>"
     },
     {
      "b": "Tahmin metinleri",
      "h": "<p>Geleceğe dair metinlerde <b>will, may, probably, definitely, I think, I believe</b> kalıpları sık geçer. <i>In 2050, the Internet will become more popular. People will probably live longer.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>will'den sonra fiil yalın gelir: will <b>be</b>, will <b>receive</b>.</li><li>predict fiil, prediction isimdir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -181,6 +235,44 @@
       "to predict"
      ],
      "c": "Predict."
+    },
+    {
+     "s": "\"In the future, I will ____ a famous artist.\"",
+     "o": [
+      "be",
+      "am",
+      "being",
+      "was"
+     ],
+     "d": 0,
+     "c": "will + V1."
+    },
+    {
+     "s": "\"Fortune tellers try to ____ the future.\"",
+     "o": [
+      "predict",
+      "receive",
+      "remember",
+      "forget"
+     ],
+     "d": 0,
+     "c": "Geleceği tahmin etmek: predict."
+    },
+    {
+     "s": "\"prediction\" tahmin anlamına gelen bir isimdir.",
+     "dy": true,
+     "c": "predict → prediction."
+    },
+    {
+     "s": "\"I ____ that I am flying over the clouds.\" (hayal etmek)",
+     "o": [
+      "imagine",
+      "receive",
+      "predict",
+      "win"
+     ],
+     "d": 0,
+     "c": "imagine = hayal etmek."
     }
    ]
   }

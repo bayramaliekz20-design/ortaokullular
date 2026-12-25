@@ -1,65 +1,368 @@
 {
-  "no": 6,
-  "ad": "Duygular",
-  "saat": 20,
-  "ciktilar": ["T.8.3.12", "T.8.3.19", "T.8.4"],
-  "konular": [
+ "no": 6,
+ "ad": "Duygular",
+ "saat": 20,
+ "ciktilar": [
+  "T.8.3.12",
+  "T.8.3.19",
+  "T.8.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Başlık bulma ve ana duygu",
+   "ciktilar": [
+    "T.8.3.12 Görsel ve başlıktan hareketle metnin konusunu tahmin eder",
+    "T.8.3.19 Metnin içeriğine uygun başlık belirler"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Başlık bulma ve ana duygu",
-      "ciktilar": ["T.8.3.12 Görsel ve başlıktan hareketle metnin konusunu tahmin eder", "T.8.3.19 Metnin içeriğine uygun başlık belirler"],
-      "anlatim": [
-        {"b": "İyi bir başlık", "h": "<p>Başlık metnin <b>konusunu ya da ana fikrini</b> kısa ve dikkat çekici biçimde yansıtır. Metnin yalnızca bir bölümünü karşılayan başlık uygun değildir.</p><p>Şiirlerde ve duygu yüklü metinlerde ana fikir yerine <b>ana duygu</b> aranır: özlem, yalnızlık, umut, sevgi, hüzün…</p><div class='box key'><b>Yöntem</b>Metindeki anahtar kelimeleri işaretle, tekrar eden duyguyu bul; seçeneği bütün metinle karşılaştır.</div>"}
-      ],
-      "ornekler": [
-        {"s": "\"Köyümün yollarını, tandırdan yayılan ekmek kokusunu, annemin sesini çok özledim. Şehrin kalabalığında her akşam gözlerimi kapatıp o günlere dönüyorum.\" Metindeki ana duygu nedir? Uygun bir başlık öneriniz.", "adim": ["Anahtar kelimeler: özledim, o günlere dönüyorum", "Duygu: geçmişe ve memlekete özlem"], "cevap": "Özlem; başlık: \"Köyümün Kokusu\" gibi"}
-      ],
-      "test": [
-        {"s": "\"Bütün gün yağmur yağdı. Penceremin önünde tek başıma oturdum, kimse kapımı çalmadı. Odadaki saat bile sessizdi sanki.\" Metindeki baskın duygu hangisidir?", "o": ["Yalnızlık", "Sevinç", "Öfke", "Heyecan"], "d": 0, "c": "Tek başıma, kimse çalmadı."},
-        {"s": "Bir başlık metnin yalnız bir bölümünü yansıtıyorsa en uygun başlık değildir.", "dy": true, "c": "Bütünü kapsamalı."},
-        {"s": "\"Kar tanesi gibi umutlarım da eriyordu; ama baharın geleceğini biliyordum.\" cümlesinde hangi duygu ağır basar?", "o": ["Umut", "Kıskançlık", "Korku", "Pişmanlık"], "d": 0, "c": "Bahar gelecek."},
-        {"s": "Şiirlerde \"ana fikir\" yerine çoğunlukla \"ana duygu\" aranır.", "dy": true, "c": "Duygu ön planda."},
-        {"s": "Bir metnin başlığı ile görseline bakarak okumadan önce yapılan işleme ne ad verilir?", "o": ["Konuyu tahmin etme", "Özetleme", "Not alma", "Eleştirme"], "d": 0, "c": "Okuma öncesi strateji."},
-        {"s": "\"Arkadaşımın beni yanlış anlamasına çok üzüldüm. Ona her şeyi anlatmak istiyorum ama cesaret edemiyorum.\" Bu metin için en uygun başlık hangisidir?", "o": ["Söylenemeyen Sözler", "Yaz Tatili", "Okul Gezisi", "Kütüphanede Bir Gün"], "d": 0, "c": "Anlatamama durumu."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Başlık metnin konusunu ya da ana fikrini kısa ve dikkat çekici biçimde verir.</li><li>Metnin yalnız bir bölümünü anlatan başlık uygun değildir.</li><li>Şiirlerde ve duygu yüklü metinlerde <b>ana duygu</b> aranır: özlem, umut, hüzün, sevgi…</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Yazım kuralları",
-      "ciktilar": ["T.8.4 Yazma: yazım kurallarını uygular"],
-      "anlatim": [
-        {"b": "Büyük harfler", "h": "<ul><li>Cümle başı, özel isimler (kişi, yer, kurum, kitap adları): <i>Ahmet, Ankara, Türk Dil Kurumu, Çalıkuşu</i></li><li>Özel isme gelen çekim ekleri <b>kesme işaretiyle</b> ayrılır: <i>Ankara'ya, Atatürk'ün</i>. Kurum adlarına gelen ekler ayrılmaz: <i>Türk Dil Kurumuna</i>.</li><li>Gün ve ay adları belirli bir tarih bildiriyorsa büyük yazılır: <i>29 Ekim 1923 Pazartesi</i>; bildirmiyorsa küçük: <i>Her pazartesi toplanırız.</i></li></ul>"},
-        {"b": "Ayrı ve bitişik yazılanlar", "h": "<table class='t'><tr><th>Kural</th><th>Doğru</th></tr><tr><td>Bağlaç \"de/da\" ayrı yazılır</td><td>Sen <b>de</b> gel.</td></tr><tr><td>Hâl eki \"-de/-da\" bitişik yazılır</td><td>Evde kaldım.</td></tr><tr><td>Bağlaç \"ki\" ayrı yazılır</td><td>Duydum <b>ki</b> gelmişsin.</td></tr><tr><td>Sıfat yapan \"-ki\" bitişik</td><td>Evdeki kitap</td></tr><tr><td>Soru eki \"mi\" ayrı yazılır</td><td>Geldin <b>mi</b>?</td></tr><tr><td>\"etmek, olmak\" ses düşmesi yoksa ayrı</td><td>yardım etmek, sabretmek (ses düşmüş: bitişik)</td></tr><tr><td>Sayılar ayrı yazılır</td><td>iki yüz elli üç</td></tr></table><div class='box key'><b>Kontrol</b>\"de\"yi cümleden çıkar: anlam bozulmuyorsa bağlaçtır, ayrı yazılır.</div>"}
-      ],
-      "ornekler": [
-        {"s": "\"Bende seninle sinemaya geleceğim.\" cümlesindeki yazım yanlışını düzeltiniz.", "adim": ["\"de\" çıkarılınca: \"Ben seninle sinemaya geleceğim.\" anlam korunuyor", "Bağlaçtır, ayrı yazılmalı"], "cevap": "Ben de seninle sinemaya geleceğim."}
-      ],
-      "test": [
-        {"s": "Hangi cümlede yazım yanlışı vardır?", "o": ["Sen de bizimle gel.", "Okulda çok eğlendik.", "Kitabı okudunmu?", "Ankara'ya gidiyoruz."], "d": 2, "c": "okudun mu."},
-        {"s": "\"Evdeki hesap çarşıya uymaz.\" cümlesindeki \"-ki\" bitişik yazılmalıdır.", "dy": true, "c": "Sıfat yapan -ki."},
-        {"s": "Hangisinde kesme işareti yanlış kullanılmıştır?", "o": ["İstanbul'dan geldim.", "Türk Dil Kurumu'na yazdım.", "Atatürk'ün sözleri", "Mehmet'e verdim."], "d": 1, "c": "Kurum adlarında kesme kullanılmaz."},
-        {"s": "\"Her cuma kitap okuruz.\" cümlesinde \"cuma\" küçük harfle doğru yazılmıştır.", "dy": true, "c": "Belirli tarih yok."},
-        {"s": "Hangisi doğru yazılmıştır?", "o": ["yardımetmek", "sabır etmek", "kaybetmek", "affı etmek"], "d": 2, "c": "Ses düşmesi: kaybetmek."},
-        {"s": "\"Öyle yorgundum ki hemen uyudum.\" cümlesinde \"ki\" bağlaçtır ve ayrı yazılmıştır.", "dy": true, "c": "Doğru."},
-        {"s": "Hangi cümlede \"de\" bitişik yazılmalıdır?", "o": ["Okul __ ödev yaptık.", "Ben __ geldim.", "Sen __ mi gidiyorsun?", "O __ çok yorgun."], "d": 0, "c": "Hâl eki: okulda."}
-      ]
+     "b": "İyi bir başlık",
+     "h": "<p>Başlık metnin <b>konusunu ya da ana fikrini</b> kısa ve dikkat çekici biçimde yansıtır. Metnin yalnızca bir bölümünü karşılayan başlık uygun değildir.</p><p>Şiirlerde ve duygu yüklü metinlerde ana fikir yerine <b>ana duygu</b> aranır: özlem, yalnızlık, umut, sevgi, hüzün…</p><div class='box key'><b>Yöntem</b>Metindeki anahtar kelimeleri işaretle, tekrar eden duyguyu bul; seçeneği bütün metinle karşılaştır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Metinde bir kez geçen kelimeye değil, <b>tekrar eden duyguya</b> bak.</li><li>Başlık seçeneklerini bütün metinle karşılaştır.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "\"Annemin gözlerindeki sevinci görünce bende çok mutlu oldum.\" cümlesini yazım bakımından inceleyiniz.", "adim": ["\"gözlerindeki\": sıfat yapan -ki, bitişik → doğru", "\"bende\": çıkarınca \"ben çok mutlu oldum\" → bağlaç, ayrı yazılmalı"], "cevap": "\"ben de\" olmalı"},
-    {"s": "\"Ayrılık, bir kuşun kanadının kırılması gibiydi. Uçmak istiyor ama yapamıyordu.\" Bu metnin ana duygusu ve kullanılan söz sanatı nedir?", "adim": ["Ayrılık kanadı kırık kuşa benzetilmiş → benzetme", "Duygu: çaresizlik, hüzün"], "cevap": "Hüzün/çaresizlik; benzetme"},
-    {"s": "\"10 Kasım 1938 perşembe günü, Atatürk'ü kaybettik.\" cümlesindeki yazım yanlışını bulunuz.", "adim": ["Belirli bir tarih bildirildiği için gün adı büyük harfle yazılır"], "cevap": "\"Perşembe\" olmalı"}
-  ],
-  "test": [
-    {"s": "Hangisinde yazım yanlışı yoktur?", "o": ["Bizde geliyoruz.", "Sende mi duydun?", "Kalem de kâğıt da masada.", "Evde ki kedi uyuyor."], "d": 2, "c": "Bağlaçlar ayrı."},
-    {"s": "\"Seni o kadar özledim ki anlatamam.\" cümlesindeki baskın duygu hangisidir?", "o": ["Özlem", "Öfke", "Kıskançlık", "Şaşkınlık"], "d": 0, "c": "Özledim."},
-    {"s": "Özel isimlere gelen çekim ekleri kesme işaretiyle ayrılır.", "dy": true, "c": "Ankara'da."},
-    {"s": "\"Geliyormusun?\" yazımı doğrudur.", "dy": false, "c": "Geliyor musun?"},
-    {"s": "Hangisi doğru yazılmıştır?", "o": ["ikiyüz", "iki yüz", "ikiyüz elli", "İki yüz"], "d": 1, "c": "Sayılar ayrı, cümle ortasında küçük."},
-    {"s": "Bir metne başlık seçerken hangisine dikkat edilir?", "o": ["Metnin tamamını kapsaması", "En uzun kelimenin seçilmesi", "Yalnızca ilk cümleye bakılması", "Yabancı kelime kullanılması"], "d": 0, "c": "Bütünlük."},
-    {"s": "\"Türkiye Büyük Millet Meclisinde\" yazımı doğrudur.", "dy": true, "c": "Kurum adına gelen ek ayrılmaz."},
-    {"s": "Hangi cümlede soru eki yanlış yazılmıştır?", "o": ["Bu kitap senin mi?", "Okula gittinmi?", "Yarın gelecek misin?", "Hazır mısınız?"], "d": 1, "c": "gittin mi."},
-    {"s": "\"Hastalığından sonra yataktan kalkamadı; her gün pencereden baharın gelişini izledi, umut etti.\" Metindeki duygu geçişi hangisidir?", "o": ["Çaresizlikten umuda", "Sevinçten öfkeye", "Korkudan nefrete", "Umuttan yalnızlığa"], "d": 0, "c": "Kalkamadı → umut etti."},
-    {"s": "\"Hiç bir şey\" yazımı doğrudur.", "dy": false, "c": "Doğrusu \"hiçbir şey\"."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "\"Köyümün yollarını, tandırdan yayılan ekmek kokusunu, annemin sesini çok özledim. Şehrin kalabalığında her akşam gözlerimi kapatıp o günlere dönüyorum.\" Metindeki ana duygu nedir? Uygun bir başlık öneriniz.",
+     "adim": [
+      "Anahtar kelimeler: özledim, o günlere dönüyorum",
+      "Duygu: geçmişe ve memlekete özlem"
+     ],
+     "cevap": "Özlem; başlık: \"Köyümün Kokusu\" gibi"
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Bütün gün yağmur yağdı. Penceremin önünde tek başıma oturdum, kimse kapımı çalmadı. Odadaki saat bile sessizdi sanki.\" Metindeki baskın duygu hangisidir?",
+     "o": [
+      "Yalnızlık",
+      "Sevinç",
+      "Öfke",
+      "Heyecan"
+     ],
+     "d": 0,
+     "c": "Tek başıma, kimse çalmadı."
+    },
+    {
+     "s": "Bir başlık metnin yalnız bir bölümünü yansıtıyorsa en uygun başlık değildir.",
+     "dy": true,
+     "c": "Bütünü kapsamalı."
+    },
+    {
+     "s": "\"Kar tanesi gibi umutlarım da eriyordu; ama baharın geleceğini biliyordum.\" cümlesinde hangi duygu ağır basar?",
+     "o": [
+      "Umut",
+      "Kıskançlık",
+      "Korku",
+      "Pişmanlık"
+     ],
+     "d": 0,
+     "c": "Bahar gelecek."
+    },
+    {
+     "s": "Şiirlerde \"ana fikir\" yerine çoğunlukla \"ana duygu\" aranır.",
+     "dy": true,
+     "c": "Duygu ön planda."
+    },
+    {
+     "s": "Bir metnin başlığı ile görseline bakarak okumadan önce yapılan işleme ne ad verilir?",
+     "o": [
+      "Konuyu tahmin etme",
+      "Özetleme",
+      "Not alma",
+      "Eleştirme"
+     ],
+     "d": 0,
+     "c": "Okuma öncesi strateji."
+    },
+    {
+     "s": "\"Arkadaşımın beni yanlış anlamasına çok üzüldüm. Ona her şeyi anlatmak istiyorum ama cesaret edemiyorum.\" Bu metin için en uygun başlık hangisidir?",
+     "o": [
+      "Söylenemeyen Sözler",
+      "Yaz Tatili",
+      "Okul Gezisi",
+      "Kütüphanede Bir Gün"
+     ],
+     "d": 0,
+     "c": "Anlatamama durumu."
+    },
+    {
+     "s": "\"Yıllardır görmediğim köyümü, annemin sıcak ekmeğini ve dere kenarındaki çınarı her gün düşünüyorum.\" metninin ana duygusu hangisidir?",
+     "o": [
+      "Özlem",
+      "Öfke",
+      "Korku",
+      "Kıskançlık"
+     ],
+     "d": 0,
+     "c": "Uzakta kalan yerleri ve kişileri düşünmek özlemdir."
+    },
+    {
+     "s": "İyi bir başlık metnin bütününü kapsar.",
+     "dy": true,
+     "c": "Bir bölümünü değil, bütününü yansıtmalıdır."
+    },
+    {
+     "s": "\"Yarın her şey daha güzel olacak, biliyorum; karanlık ne kadar sürerse sürsün sabah gelecek.\" cümlelerinde hangi duygu ağır basar?",
+     "o": [
+      "Umut",
+      "Pişmanlık",
+      "Yalnızlık",
+      "Kızgınlık"
+     ],
+     "d": 0,
+     "c": "Geleceğe güven umut duygusudur."
+    },
+    {
+     "s": "Ana duygu sorularında metinde tek bir kez geçen kelimeye göre karar verilir.",
+     "dy": false,
+     "c": "Metnin bütününe yayılan duyguya bakılır."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Yazım kuralları",
+   "ciktilar": [
+    "T.8.4 Yazma: yazım kurallarını uygular"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Özel isimler büyük harfle başlar; özel isme gelen ekler kesmeyle ayrılır (Ankara'ya).</li><li>Bağlaç olan <b>de/da</b> ve <b>ki</b> ayrı; hâl eki -de/-da ve sıfat yapan -ki bitişik yazılır.</li><li>Soru eki <b>mı/mi</b> her zaman ayrı yazılır.</li><li>Belirli bir tarih bildiren gün ve ay adları büyük harfle başlar.</li></ul>"
+    },
+    {
+     "b": "Büyük harfler",
+     "h": "<ul><li>Cümle başı, özel isimler (kişi, yer, kurum, kitap adları): <i>Ahmet, Ankara, Türk Dil Kurumu, Çalıkuşu</i></li><li>Özel isme gelen çekim ekleri <b>kesme işaretiyle</b> ayrılır: <i>Ankara'ya, Atatürk'ün</i>. Kurum adlarına gelen ekler ayrılmaz: <i>Türk Dil Kurumuna</i>.</li><li>Gün ve ay adları belirli bir tarih bildiriyorsa büyük yazılır: <i>29 Ekim 1923 Pazartesi</i>; bildirmiyorsa küçük: <i>Her pazartesi toplanırız.</i></li></ul>"
+    },
+    {
+     "b": "Ayrı ve bitişik yazılanlar",
+     "h": "<table class='t'><tr><th>Kural</th><th>Doğru</th></tr><tr><td>Bağlaç \"de/da\" ayrı yazılır</td><td>Sen <b>de</b> gel.</td></tr><tr><td>Hâl eki \"-de/-da\" bitişik yazılır</td><td>Evde kaldım.</td></tr><tr><td>Bağlaç \"ki\" ayrı yazılır</td><td>Duydum <b>ki</b> gelmişsin.</td></tr><tr><td>Sıfat yapan \"-ki\" bitişik</td><td>Evdeki kitap</td></tr><tr><td>Soru eki \"mi\" ayrı yazılır</td><td>Geldin <b>mi</b>?</td></tr><tr><td>\"etmek, olmak\" ses düşmesi yoksa ayrı</td><td>yardım etmek, sabretmek (ses düşmüş: bitişik)</td></tr><tr><td>Sayılar ayrı yazılır</td><td>iki yüz elli üç</td></tr></table><div class='box key'><b>Kontrol</b>\"de\"yi cümleden çıkar: anlam bozulmuyorsa bağlaçtır, ayrı yazılır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"de\"yi çıkarınca anlam bozulmuyorsa bağlaçtır, <b>ayrı</b> yazılır.</li><li>Kurum adlarına gelen ekler kesmeyle ayrılmaz: Türk Dil Kurumuna.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Bende seninle sinemaya geleceğim.\" cümlesindeki yazım yanlışını düzeltiniz.",
+     "adim": [
+      "\"de\" çıkarılınca: \"Ben seninle sinemaya geleceğim.\" anlam korunuyor",
+      "Bağlaçtır, ayrı yazılmalı"
+     ],
+     "cevap": "Ben de seninle sinemaya geleceğim."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangi cümlede yazım yanlışı vardır?",
+     "o": [
+      "Sen de bizimle gel.",
+      "Okulda çok eğlendik.",
+      "Kitabı okudunmu?",
+      "Ankara'ya gidiyoruz."
+     ],
+     "d": 2,
+     "c": "okudun mu."
+    },
+    {
+     "s": "\"Evdeki hesap çarşıya uymaz.\" cümlesindeki \"-ki\" bitişik yazılmalıdır.",
+     "dy": true,
+     "c": "Sıfat yapan -ki."
+    },
+    {
+     "s": "Hangisinde kesme işareti yanlış kullanılmıştır?",
+     "o": [
+      "İstanbul'dan geldim.",
+      "Türk Dil Kurumu'na yazdım.",
+      "Atatürk'ün sözleri",
+      "Mehmet'e verdim."
+     ],
+     "d": 1,
+     "c": "Kurum adlarında kesme kullanılmaz."
+    },
+    {
+     "s": "\"Her cuma kitap okuruz.\" cümlesinde \"cuma\" küçük harfle doğru yazılmıştır.",
+     "dy": true,
+     "c": "Belirli tarih yok."
+    },
+    {
+     "s": "Hangisi doğru yazılmıştır?",
+     "o": [
+      "yardımetmek",
+      "sabır etmek",
+      "kaybetmek",
+      "affı etmek"
+     ],
+     "d": 2,
+     "c": "Ses düşmesi: kaybetmek."
+    },
+    {
+     "s": "\"Öyle yorgundum ki hemen uyudum.\" cümlesinde \"ki\" bağlaçtır ve ayrı yazılmıştır.",
+     "dy": true,
+     "c": "Doğru."
+    },
+    {
+     "s": "Hangi cümlede \"de\" bitişik yazılmalıdır?",
+     "o": [
+      "Okul __ ödev yaptık.",
+      "Ben __ geldim.",
+      "Sen __ mi gidiyorsun?",
+      "O __ çok yorgun."
+     ],
+     "d": 0,
+     "c": "Hâl eki: okulda."
+    },
+    {
+     "s": "Hangi cümlede soru eki doğru yazılmıştır?",
+     "o": [
+      "Yarın gelecek misin?",
+      "Yarın gelecekmisin?",
+      "Yarın gelecekmi sin?",
+      "Yarın gelecek mi sin?"
+     ],
+     "d": 0,
+     "c": "Soru eki ayrı yazılır."
+    },
+    {
+     "s": "\"Kitabını evde unuttum.\" cümlesindeki \"-de\" bitişik yazılmalıdır.",
+     "dy": true,
+     "c": "Hâl eki bitişik yazılır."
+    },
+    {
+     "s": "Hangisinde kesme işareti doğru kullanılmıştır?",
+     "o": [
+      "İzmir'e gittik.",
+      "Türk Dil Kurumu'na yazdık.",
+      "Kitap'ı aldım.",
+      "Okul'da kaldım."
+     ],
+     "d": 0,
+     "c": "Özel isme gelen çekim eki kesmeyle ayrılır; kurum adlarında ve cins isimlerde kesme kullanılmaz."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "\"Annemin gözlerindeki sevinci görünce bende çok mutlu oldum.\" cümlesini yazım bakımından inceleyiniz.",
+   "adim": [
+    "\"gözlerindeki\": sıfat yapan -ki, bitişik → doğru",
+    "\"bende\": çıkarınca \"ben çok mutlu oldum\" → bağlaç, ayrı yazılmalı"
+   ],
+   "cevap": "\"ben de\" olmalı"
+  },
+  {
+   "s": "\"Ayrılık, bir kuşun kanadının kırılması gibiydi. Uçmak istiyor ama yapamıyordu.\" Bu metnin ana duygusu ve kullanılan söz sanatı nedir?",
+   "adim": [
+    "Ayrılık kanadı kırık kuşa benzetilmiş → benzetme",
+    "Duygu: çaresizlik, hüzün"
+   ],
+   "cevap": "Hüzün/çaresizlik; benzetme"
+  },
+  {
+   "s": "\"10 Kasım 1938 perşembe günü, Atatürk'ü kaybettik.\" cümlesindeki yazım yanlışını bulunuz.",
+   "adim": [
+    "Belirli bir tarih bildirildiği için gün adı büyük harfle yazılır"
+   ],
+   "cevap": "\"Perşembe\" olmalı"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisinde yazım yanlışı yoktur?",
+   "o": [
+    "Bizde geliyoruz.",
+    "Sende mi duydun?",
+    "Kalem de kâğıt da masada.",
+    "Evde ki kedi uyuyor."
+   ],
+   "d": 2,
+   "c": "Bağlaçlar ayrı."
+  },
+  {
+   "s": "\"Seni o kadar özledim ki anlatamam.\" cümlesindeki baskın duygu hangisidir?",
+   "o": [
+    "Özlem",
+    "Öfke",
+    "Kıskançlık",
+    "Şaşkınlık"
+   ],
+   "d": 0,
+   "c": "Özledim."
+  },
+  {
+   "s": "Özel isimlere gelen çekim ekleri kesme işaretiyle ayrılır.",
+   "dy": true,
+   "c": "Ankara'da."
+  },
+  {
+   "s": "\"Geliyormusun?\" yazımı doğrudur.",
+   "dy": false,
+   "c": "Geliyor musun?"
+  },
+  {
+   "s": "Hangisi doğru yazılmıştır?",
+   "o": [
+    "ikiyüz",
+    "iki yüz",
+    "ikiyüz elli",
+    "İki yüz"
+   ],
+   "d": 1,
+   "c": "Sayılar ayrı, cümle ortasında küçük."
+  },
+  {
+   "s": "Bir metne başlık seçerken hangisine dikkat edilir?",
+   "o": [
+    "Metnin tamamını kapsaması",
+    "En uzun kelimenin seçilmesi",
+    "Yalnızca ilk cümleye bakılması",
+    "Yabancı kelime kullanılması"
+   ],
+   "d": 0,
+   "c": "Bütünlük."
+  },
+  {
+   "s": "\"Türkiye Büyük Millet Meclisinde\" yazımı doğrudur.",
+   "dy": true,
+   "c": "Kurum adına gelen ek ayrılmaz."
+  },
+  {
+   "s": "Hangi cümlede soru eki yanlış yazılmıştır?",
+   "o": [
+    "Bu kitap senin mi?",
+    "Okula gittinmi?",
+    "Yarın gelecek misin?",
+    "Hazır mısınız?"
+   ],
+   "d": 1,
+   "c": "gittin mi."
+  },
+  {
+   "s": "\"Hastalığından sonra yataktan kalkamadı; her gün pencereden baharın gelişini izledi, umut etti.\" Metindeki duygu geçişi hangisidir?",
+   "o": [
+    "Çaresizlikten umuda",
+    "Sevinçten öfkeye",
+    "Korkudan nefrete",
+    "Umuttan yalnızlığa"
+   ],
+   "d": 0,
+   "c": "Kalkamadı → umut etti."
+  },
+  {
+   "s": "\"Hiç bir şey\" yazımı doğrudur.",
+   "dy": false,
+   "c": "Doğrusu \"hiçbir şey\"."
+  }
+ ]
 }

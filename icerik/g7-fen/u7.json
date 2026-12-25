@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Besin zinciri her zaman bir <b>üretici</b> ile başlar.</li><li>Tüketiciler otçul, etçil ve hepçil olabilir; ayrıştırıcılar ölü canlıları parçalar.</li><li>Enerji üreticiden tüketiciye aktarılır; her basamakta büyük bölümü harcanır.</li><li>Birbirine bağlı besin zincirleri <b>besin ağını</b> oluşturur.</li></ul>"
+    },
+    {
      "b": "Besin zinciri",
      "h": "<p>Canlılar arasındaki beslenme ilişkisine <b>besin zinciri</b> denir. Zincir her zaman bir <b>üreticiyle</b> başlar.</p><p style='text-align:center'>Ot → Çekirge → Kurbağa → Yılan → Kartal</p><table class='t'><tr><th>Grup</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Üretici</td><td>Fotosentezle kendi besinini üretir</td><td>Bitkiler, algler</td></tr><tr><td>Tüketici</td><td>Besinini dışarıdan hazır alır (otçul, etçil, hepçil)</td><td>Tavşan, kurt, ayı</td></tr><tr><td>Ayrıştırıcı</td><td>Ölü canlıları ve atıkları parçalayarak madde döngüsünü sağlar</td><td>Bakteri, mantar</td></tr></table>"
     },
     {
      "b": "Enerji akışı",
      "h": "<p>Enerji besin zincirinde <b>üreticiden tüketicilere</b> doğru aktarılır; her basamakta enerjinin büyük kısmı canlının yaşamsal faaliyetlerinde kullanılır ve ısı olarak kaybolur. Bu nedenle <b>üst basamaklara çıktıkça aktarılan enerji azalır</b>, canlı sayısı genellikle azalır (besin piramidi).</p><p>Bir halkanın yok olması bütün zinciri etkiler. Birbirine bağlı besin zincirleri <b>besin ağını</b> oluşturur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Üst basamağa çıktıkça aktarılan enerji <b>azalır</b>.</li><li>Ayı ve insan hem bitki hem hayvan yediği için <b>hepçildir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "üreticiler"
      ],
      "c": "Üretici."
+    },
+    {
+     "s": "\"Ot → Tavşan → Tilki\" zincirinde tilki hangi gruptadır?",
+     "o": [
+      "Etçil tüketici",
+      "Üretici",
+      "Otçul tüketici",
+      "Ayrıştırıcı"
+     ],
+     "d": 0,
+     "c": "Tavşanı yiyen tilki etçildir."
+    },
+    {
+     "s": "Bakteri ve mantarlar ayrıştırıcıdır.",
+     "dy": true,
+     "c": "Ölü canlıları parçalarlar."
+    },
+    {
+     "s": "Besin zincirindeki enerjinin kaynağı hangisidir?",
+     "o": [
+      "Güneş",
+      "Toprak",
+      "Su",
+      "Hava"
+     ],
+     "d": 0,
+     "c": "Üreticiler Güneş enerjisini kullanır."
+    },
+    {
+     "s": "Hangisi otçuldur?",
+     "o": [
+      "Tavşan",
+      "Kurt",
+      "Kartal",
+      "Yılan"
+     ],
+     "d": 0,
+     "c": "Tavşan bitkilerle beslenir."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yenilenebilir kaynaklar: güneş, rüzgâr, su, jeotermal, biyokütle.</li><li>Yenilenemez kaynaklar: kömür, petrol, doğal gaz; oluşumu milyonlarca yıl sürer.</li><li>Su, elektrik, yakıt ve besin tasarrufu herkesin sorumluluğudur.</li><li>Toplu taşıma ve yalıtım karbon ayak izini azaltır.</li></ul>"
+    },
+    {
      "b": "Kaynaklar",
      "h": "<table class='t'><tr><th>Kaynak</th><th>Tür</th><th>Örnek</th></tr><tr><td>Yenilenebilir</td><td>Kısa sürede yenilenir, tükenmez</td><td>Güneş, rüzgâr, su, jeotermal, biyokütle</td></tr><tr><td>Yenilenemez</td><td>Oluşumu milyonlarca yıl sürer, tükenebilir</td><td>Kömür, petrol, doğal gaz</td></tr></table>"
     },
     {
      "b": "Tasarruf",
      "h": "<ul><li><b>Su</b>: Dişlerimizi fırçalarken musluğu kapatmak, damlatan muslukları onarmak, damla sulama.</li><li><b>Elektrik</b>: LED ampul, A+++ enerji sınıfı cihazlar, boş odada ışığı kapatmak, cihazları bekleme modunda bırakmamak.</li><li><b>Yakıt</b>: Toplu taşıma, ısı yalıtımı.</li><li><b>Besin</b>: İhtiyaç kadar almak, israf etmemek.</li></ul><p><b>Karbon ayak izi</b>: Bir kişinin faaliyetleriyle atmosfere saldığı sera gazı miktarıdır; tasarruf karbon ayak izini azaltır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Fosil yakıtlar kısa sürede <b>yenilenmez</b>.</li><li>Cihazları bekleme modunda bırakmak da elektrik harcar.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
      ],
      "c": "3 × 5 × 7.",
      "num": true
+    },
+    {
+     "s": "Hangisi yenilenebilir enerji kaynağıdır?",
+     "o": [
+      "Rüzgâr",
+      "Kömür",
+      "Petrol",
+      "Doğal gaz"
+     ],
+     "d": 0,
+     "c": "Rüzgâr tükenmez."
+    },
+    {
+     "s": "Boş odada ışığı kapatmak elektrik tasarrufu sağlar.",
+     "dy": true,
+     "c": "Gereksiz tüketim önlenir."
+    },
+    {
+     "s": "Hangisi elektrik tasarrufu sağlamaz?",
+     "o": [
+      "Televizyonu bekleme modunda bırakmak",
+      "LED ampul kullanmak",
+      "Enerji verimliliği yüksek cihaz almak",
+      "Gün ışığından yararlanmak"
+     ],
+     "d": 0,
+     "c": "Bekleme modu da enerji harcar."
+    },
+    {
+     "s": "Kısa mesafelere arabayla gitmek yerine yürümek neyi azaltır?",
+     "o": [
+      "Karbon ayak izini",
+      "Oksijen miktarını",
+      "Yenilenebilir kaynakları",
+      "Su döngüsünü"
+     ],
+     "d": 0,
+     "c": "Daha az yakıt, daha az karbondioksit."
     }
    ]
   }

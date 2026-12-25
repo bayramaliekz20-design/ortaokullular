@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kendini tanıtma: <b>This is …</b> / … speaking.</li><li>Birini isteme: Can I speak to …? Bekletme: Hold on, please.</li><li>Mesaj: Can I take a message? / Can I leave a message? Geri arama: I'll call back later.</li></ul>"
+    },
+    {
      "b": "Telefonda kullanılan kalıplar",
      "h": "<table class='t'><tr><th>Amaç</th><th>İfade</th></tr><tr><td>Kendini tanıtma</td><td>Hello, this is Ahmet. / Ahmet speaking.</td></tr><tr><td>Birini isteme</td><td>Can I speak to Elif, please? / Is Elif there?</td></tr><tr><td>Bekletme</td><td>Hold on, please. / Hang on a minute.</td></tr><tr><td>Bağlama</td><td>I'll put you through.</td></tr><tr><td>Kişi yoksa</td><td>I'm afraid she isn't here at the moment. / She is out.</td></tr><tr><td>Mesaj</td><td>Can I take a message? / Can I leave a message?</td></tr><tr><td>Geri arama</td><td>I'll call back later. / Could you ask her to call me back?</td></tr><tr><td>Kapatma</td><td>Thanks for calling. Bye.</td></tr></table>"
     },
     {
      "b": "Telefonla ilgili kelimeler",
      "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>dial</td><td>numarayı çevirmek</td></tr><tr><td>hang up</td><td>telefonu kapatmak</td></tr><tr><td>pick up / answer</td><td>telefonu açmak</td></tr><tr><td>call back</td><td>geri aramak</td></tr><tr><td>busy / engaged</td><td>meşgul</td></tr><tr><td>missed call</td><td>cevapsız arama</td></tr><tr><td>text message</td><td>kısa mesaj</td></tr><tr><td>run out of battery</td><td>şarjı bitmek</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Telefonda \"I am Ahmet\" değil, <b>\"This is Ahmet\"</b> denir.</li><li><b>take</b> a message mesajı alan, <b>leave</b> a message mesajı bırakan kişi içindir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -102,6 +110,44 @@
       "back"
      ],
      "c": "call back = geri aramak."
+    },
+    {
+     "s": "\"Can I ____ a message for her?\" (Mesaj bırakabilir miyim?)",
+     "o": [
+      "leave",
+      "take",
+      "make",
+      "do"
+     ],
+     "d": 0,
+     "c": "Mesajı bırakan: leave."
+    },
+    {
+     "s": "\"I'm afraid he isn't here at the ____.\"",
+     "o": [
+      "moment",
+      "time",
+      "minute",
+      "phone"
+     ],
+     "d": 0,
+     "c": "at the moment = şu anda."
+    },
+    {
+     "s": "\"Hang on a minute.\" karşıdakini bekletmek için kullanılır.",
+     "dy": true,
+     "c": "Bir dakika bekle."
+    },
+    {
+     "s": "\"I'll put you ____.\" (Sizi bağlıyorum.)",
+     "o": [
+      "through",
+      "on",
+      "off",
+      "back"
+     ],
+     "d": 0,
+     "c": "put someone through = bağlamak."
     }
    ]
   },
@@ -113,12 +159,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>will + V1</b>: konuşma anındaki karar, teklif ve söz.</li><li><b>be going to + V1</b>: önceden yapılmış plan.</li><li>Olumsuz: won't (will not); isn't / aren't going to.</li></ul>"
+    },
+    {
      "b": "will — anlık karar",
      "h": "<p>Konuşma <b>anında</b> verilen kararlar, teklifler ve sözler için <b>will + V1</b>:</p><ul><li>The phone is ringing. — I<b>'ll</b> answer it.</li><li>I'm hungry. — I<b>'ll</b> make you a sandwich.</li><li>Olumsuz: <b>won't</b> (will not)</li></ul>"
     },
     {
      "b": "be going to — önceden yapılmış plan",
      "h": "<p>Önceden <b>planlanmış</b> işler için <b>am/is/are going to + V1</b>:</p><ul><li>I<b>'m going to</b> visit my aunt this weekend. (Plan önceden yapılmış)</li><li>We <b>are going to</b> have a picnic on Sunday.</li></ul><table class='t'><tr><th>Durum</th><th>Yapı</th></tr><tr><td>Anlık karar / teklif</td><td>will</td></tr><tr><td>Önceden plan / niyet</td><td>be going to</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Bilet aldım, yarın gidiyorum\" gibi önceden plan varsa <b>going to</b> kullan.</li><li>will'den sonra fiil yalın gelir: I will <b>help</b> (helps değil).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -196,6 +250,44 @@
       "get"
      ],
      "c": "will + V1: I'll get."
+    },
+    {
+     "s": "\"The bag looks heavy.\" — \"I ____ carry it for you.\"",
+     "o": [
+      "'ll",
+      "am going to",
+      "was",
+      "did"
+     ],
+     "d": 0,
+     "c": "Anlık teklif: will."
+    },
+    {
+     "s": "\"We ____ visit Antalya in July. We have already booked the hotel.\"",
+     "o": [
+      "are going to",
+      "will",
+      "were",
+      "did"
+     ],
+     "d": 0,
+     "c": "Önceden plan: going to."
+    },
+    {
+     "s": "\"I'm going to\" önceden yapılmış planlar için kullanılır.",
+     "dy": true,
+     "c": "Plan bildirir."
+    },
+    {
+     "s": "\"I promise I ____ tell anyone your secret.\"",
+     "o": [
+      "won't",
+      "am not going",
+      "don't",
+      "wasn't"
+     ],
+     "d": 0,
+     "c": "Söz: will not → won't."
     }
    ]
   }

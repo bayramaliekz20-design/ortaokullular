@@ -1,134 +1,796 @@
 {
-  "no": 4,
-  "ad": "Madde ve Endüstri",
-  "saat": 30,
-  "ciktilar": ["F.8.4.1", "F.8.4.2", "F.8.4.3", "F.8.4.4", "F.8.4.5", "F.8.4.6"],
-  "konular": [
+ "no": 4,
+ "ad": "Madde ve Endüstri",
+ "saat": 30,
+ "ciktilar": [
+  "F.8.4.1",
+  "F.8.4.2",
+  "F.8.4.3",
+  "F.8.4.4",
+  "F.8.4.5",
+  "F.8.4.6"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Periyodik sistem",
+   "ciktilar": [
+    "F.8.4.1.1 Periyodik sistemde grup ve periyotların nasıl oluşturulduğunu açıklar",
+    "F.8.4.1.2 Elementleri metal, yarı metal ve ametal olarak sınıflandırır"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Periyodik sistem",
-      "ciktilar": ["F.8.4.1.1 Periyodik sistemde grup ve periyotların nasıl oluşturulduğunu açıklar", "F.8.4.1.2 Elementleri metal, yarı metal ve ametal olarak sınıflandırır"],
-      "anlatim": [
-        {"b": "Grup ve periyot", "h": "<p>Bugünkü periyodik tablo, elementlerin <b>atom numaralarına</b> (proton sayısı) göre artan sırada dizilmesiyle oluşturulmuştur (Moseley). İlk düzenli tabloyu Mendeleyev atom kütlelerine göre hazırlamıştı.</p><ul><li><b>Periyot:</b> Yatay sıralar. 7 periyot vardır.</li><li><b>Grup:</b> Düşey sütunlar. 18 grup vardır; 8'i A grubu, 10'u B grubudur. <b>Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.</b></li></ul><table class='t'><tr><th>Grup</th><th>Adı</th></tr><tr><td>1A</td><td>Alkali metaller (H hariç)</td></tr><tr><td>2A</td><td>Toprak alkali metaller</td></tr><tr><td>7A</td><td>Halojenler</td></tr><tr><td>8A</td><td>Soy gazlar</td></tr></table>"},
-        {"b": "Metal, ametal, yarı metal", "h": "<table class='t'><tr><th>Metaller</th><th>Ametaller</th><th>Yarı metaller</th></tr><tr><td>Parlak, ısı ve elektriği iyi iletir</td><td>Mat, iletkenliği zayıf (grafit hariç)</td><td>Görünüşü metale, kimyasal özellikleri ametale benzer</td></tr><tr><td>Tel ve levha hâline getirilebilir</td><td>Katı olanlar kırılgan</td><td>Yarı iletken (bilgisayar çipleri)</td></tr><tr><td>Oda sıcaklığında katı (cıva sıvı)</td><td>Katı, sıvı (brom) ya da gaz</td><td>Hepsi katı</td></tr><tr><td>Fe, Cu, Al, Na</td><td>O, N, C, Cl</td><td>B, Si, Ge</td></tr></table><p>Tabloda metaller solda, ametaller sağda, yarı metaller ikisi arasında merdiven gibi bir sınırdadır. Soy gazlar (He, Ne, Ar) ayrı incelenir; tepkimeye girme istekleri çok düşüktür.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Atom numarası 11 olan sodyum ile 19 olan potasyum aynı gruptadır. Bu iki elementin kimyasal özellikleri için ne söylenebilir?", "adim": ["Aynı gruptaki elementlerin kimyasal özellikleri benzerdir", "İkisi de 1A: alkali metal"], "cevap": "Benzerdir; ikisi de suyla hızlı tepkimeye giren alkali metallerdir."}
-      ],
-      "test": [
-        {"s": "Periyodik tablodaki yatay sıralara ne ad verilir?", "o": ["Grup", "Periyot", "Blok", "Sütun"], "d": 1, "c": "7 periyot."},
-        {"s": "Günümüz periyodik tablosu elementlerin neyine göre düzenlenmiştir?", "o": ["Atom kütlesi", "Atom numarası", "Erime noktası", "Keşif tarihi"], "d": 1, "c": "Proton sayısı."},
-        {"s": "Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.", "dy": true, "c": "Grup tanımı."},
-        {"s": "Hangisi metallerin özelliği değildir?", "o": ["Parlak olma", "Elektriği iletme", "Kırılgan olma", "Tel hâline gelebilme"], "d": 2, "c": "Katı ametaller kırılgandır."},
-        {"s": "Silisyum (Si) hangi sınıftadır?", "o": ["Metal", "Ametal", "Yarı metal", "Soy gaz"], "d": 2, "c": "Yarı iletken."},
-        {"s": "8A grubundaki elementlere ne ad verilir?", "o": ["Halojenler", "Soy gazlar", "Alkali metaller", "Toprak alkali metaller"], "d": 1, "c": "He, Ne, Ar…"},
-        {"s": "Oda sıcaklığında sıvı olan metal hangisidir?", "o": ["Demir", "Cıva", "Bakır", "Alüminyum"], "d": 1, "c": "Hg."},
-        {"s": "Periyodik tabloda kaç grup bulunur?", "d": ["18"], "num": true, "c": "8 A + 10 B."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Periyodik tablo elementlerin <b>atom numarasına</b> göre dizilir; 7 periyot (yatay), 18 grup (düşey) vardır.</li><li>Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.</li><li>1A alkali metaller, 2A toprak alkali metaller, 7A halojenler, 8A soy gazlar.</li><li>Elementler metal, ametal ve yarı metal olarak sınıflandırılır.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Fiziksel ve kimyasal değişimler, kimyasal tepkimeler",
-      "ciktilar": ["F.8.4.2.1 Fiziksel ve kimyasal değişim arasındaki farkları açıklar", "F.8.4.3.1 Bileşiklerin kimyasal tepkime sonucunda oluştuğunu bilir"],
-      "anlatim": [
-        {"b": "İki tür değişim", "h": "<table class='t'><tr><th>Fiziksel değişim</th><th>Kimyasal değişim</th></tr><tr><td>Maddenin yalnız dış görünüşü, hâli ya da boyutu değişir</td><td>Maddenin <b>kimlik ve yapısı</b> değişir, yeni madde oluşur</td></tr><tr><td>Buzun erimesi, kâğıdın yırtılması, şekerin suda çözünmesi, camın kırılması</td><td>Odunun yanması, demirin paslanması, sütün ekşimesi, ekmeğin küflenmesi, yemeğin pişmesi</td></tr></table><div class='box key'><b>Kimyasal değişimin ipuçları</b>Gaz çıkışı, renk değişimi, çökelti oluşumu, ısı ve ışık açığa çıkması, koku değişimi.</div>"},
-        {"b": "Kimyasal tepkime", "h": "<p>Kimyasal değişimlere <b>kimyasal tepkime</b> denir. Tepkimeye girenlere <b>girenler</b>, oluşanlara <b>ürünler</b> denir.</p><p>Hidrojen + Oksijen → Su &nbsp; (2H₂ + O₂ → 2H₂O)</p><ul><li>Tepkimede atomların <b>cinsi ve sayısı korunur</b>, yalnızca yeniden düzenlenir.</li><li><b>Kütle korunur:</b> Girenlerin toplam kütlesi = ürünlerin toplam kütlesi (Lavoisier).</li></ul><p>Bileşikler, elementlerin kimyasal tepkimesiyle oluşur ve yeni özellikler kazanır: zehirli klor ile aktif sodyum birleşince sofra tuzu oluşur.</p>"}
-      ],
-      "ornekler": [
-        {"s": "12 g karbon ile 32 g oksijen tamamen tepkimeye girerek karbondioksit oluşturuyor. Kaç gram karbondioksit oluşur?", "adim": ["Kütle korunur", "12 + 32"], "cevap": "44 g"}
-      ],
-      "test": [
-        {"s": "Hangisi kimyasal değişimdir?", "o": ["Buzun erimesi", "Demirin paslanması", "Kâğıdın yırtılması", "Şekerin suda çözünmesi"], "d": 1, "c": "Yeni madde oluşur."},
-        {"s": "Hangisi fiziksel değişimdir?", "o": ["Odunun yanması", "Sütün ekşimesi", "Suyun buharlaşması", "Yumurtanın pişmesi"], "d": 2, "c": "Yalnız hâl değişir."},
-        {"s": "Kimyasal tepkimelerde toplam kütle korunur.", "dy": true, "c": "Lavoisier."},
-        {"s": "Tepkimede hangisi değişmez?", "o": ["Moleküllerin yapısı", "Atomların cinsi ve sayısı", "Maddelerin özellikleri", "Maddelerin renkleri"], "d": 1, "c": "Atomlar yeniden düzenlenir."},
-        {"s": "Hangisi kimyasal değişimin göstergesi değildir?", "o": ["Gaz çıkışı", "Renk değişimi", "Şeklin değişmesi", "Çökelti oluşması"], "d": 2, "c": "Şekil değişimi fizikseldir."},
-        {"s": "20 g kalsiyum karbonat ısıtılınca 11,2 g kalsiyum oksit ve bir miktar karbondioksit oluşuyor. Kaç g karbondioksit oluşmuştur?", "d": ["8,8", "8.8"], "c": "20 − 11,2."},
-        {"s": "Bileşikleri oluşturan elementler, bileşikte kendi özelliklerini korur.", "dy": false, "c": "Yeni özellikler oluşur."}
-      ]
+     "b": "Grup ve periyot",
+     "h": "<p>Bugünkü periyodik tablo, elementlerin <b>atom numaralarına</b> (proton sayısı) göre artan sırada dizilmesiyle oluşturulmuştur (Moseley). İlk düzenli tabloyu Mendeleyev atom kütlelerine göre hazırlamıştı.</p><ul><li><b>Periyot:</b> Yatay sıralar. 7 periyot vardır.</li><li><b>Grup:</b> Düşey sütunlar. 18 grup vardır; 8'i A grubu, 10'u B grubudur. <b>Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.</b></li></ul><table class='t'><tr><th>Grup</th><th>Adı</th></tr><tr><td>1A</td><td>Alkali metaller (H hariç)</td></tr><tr><td>2A</td><td>Toprak alkali metaller</td></tr><tr><td>7A</td><td>Halojenler</td></tr><tr><td>8A</td><td>Soy gazlar</td></tr></table>"
     },
     {
-      "no": 3,
-      "ad": "Asitler ve bazlar",
-      "ciktilar": ["F.8.4.4.1–2 Asit ve bazların genel özelliklerini ifade eder, örnekler verir", "F.8.4.4.3–4 Ayraç kullanır, pH değerlerinden çıkarım yapar", "F.8.4.4.5–7 Asit ve bazların etkilerini, güvenlik önlemlerini ve asit yağmurlarını açıklar"],
-      "anlatim": [
-        {"b": "Özellikler", "h": "<table class='t'><tr><th>Asitler</th><th>Bazlar</th></tr><tr><td>Tatları ekşidir</td><td>Tatları acıdır</td></tr><tr><td>Suda çözündüğünde H⁺ iyonu verir</td><td>Suda çözündüğünde OH⁻ iyonu verir</td></tr><tr><td>Mavi turnusol kâğıdını <b>kırmızıya</b> çevirir</td><td>Kırmızı turnusol kâğıdını <b>maviye</b> çevirir</td></tr><tr><td>Metalleri aşındırır</td><td>Ele kayganlık hissi verir</td></tr><tr><td>Limon, sirke, yoğurt, mide özsuyu</td><td>Sabun, çamaşır suyu, diş macunu, kabartma tozu</td></tr></table><p>Asit ve baz birbirinin etkisini azaltır: <b>nötrleşme</b> tepkimesinde tuz ve su oluşur. Mide ekşimesinde antiasit ilaç kullanmak buna örnektir.</p>"},
-        {"b": "pH ölçeği ve ayraçlar", "h": "<div class='fig'><svg viewBox='0 0 300 60' width='300'><defs><linearGradient id='ph' x1='0' x2='1'><stop offset='0' stop-color='#e53935'/><stop offset='0.5' stop-color='#43a047'/><stop offset='1' stop-color='#3949ab'/></linearGradient></defs><rect x='10' y='10' width='280' height='20' fill='url(#ph)'/><text x='8' y='48'>0</text><text x='145' y='48'>7</text><text x='278' y='48'>14</text><text x='40' y='58' font-size='10'>asit</text><text x='130' y='58' font-size='10'>nötr</text><text x='230' y='58' font-size='10'>baz</text></svg></div><p>pH &lt; 7: <b>asidik</b> (değer küçüldükçe asitlik artar). pH = 7: <b>nötr</b> (saf su). pH &gt; 7: <b>bazik</b> (değer büyüdükçe bazlık artar).</p><p>Doğal ayraçlar: <b>kırmızı lahana suyu</b> asitte kırmızı-pembe, bazda yeşil-sarı olur. Turnusol kâğıdı ve pH kâğıdı da kullanılır.</p><div class='box warn'><b>Güvenlik</b>Çamaşır suyu ile tuz ruhu (ya da başka temizlik ürünleri) asla karıştırılmaz: zehirli klor gazı çıkar. Etiketler okunur, eldiven kullanılır.</div><p><b>Asit yağmurları:</b> Fosil yakıtlardan çıkan kükürt ve azot oksitleri yağmur suyuyla birleşince oluşur; ormanlara, tarihî yapılara ve sulara zarar verir. Önlem: filtre kullanmak, yenilenebilir enerjiye geçmek, toplu taşıma.</p>"}
-      ],
-      "ornekler": [
-        {"s": "pH değerleri K: 2, L: 7, M: 9, N: 13 olan çözeltileri sınıflandırıp en kuvvetli asit ve bazı belirtiniz.", "adim": ["pH < 7 asit: K", "pH = 7 nötr: L", "pH > 7 baz: M, N"], "cevap": "En kuvvetli asit K, en kuvvetli baz N; L nötrdür."}
-      ],
-      "test": [
-        {"s": "pH değeri 3 olan bir çözelti için hangisi doğrudur?", "o": ["Baziktir", "Nötrdür", "Asidiktir", "Turnusolü maviye çevirir"], "d": 2, "c": "pH < 7."},
-        {"s": "Hangisi bazik bir maddedir?", "o": ["Limon suyu", "Sirke", "Sabun", "Yoğurt"], "d": 2, "c": "Kayganlık, acı tat."},
-        {"s": "Asitler mavi turnusol kâğıdını kırmızıya çevirir.", "dy": true, "c": "Turnusol testi."},
-        {"s": "Saf suyun pH değeri kaçtır?", "d": ["7"], "num": true, "c": "Nötr."},
-        {"s": "Kırmızı lahana suyu bazik çözeltide hangi renge döner?", "o": ["Kırmızı", "Pembe", "Yeşil", "Mor kalır"], "d": 2, "c": "Doğal ayraç."},
-        {"s": "Asit ile baz tepkimeye girince hangileri oluşur?", "o": ["Tuz ve su", "Oksijen ve hidrojen", "Asit yağmuru", "Karbon"], "d": 0, "c": "Nötrleşme."},
-        {"s": "Temizlik malzemelerini daha etkili olsun diye karıştırmak güvenlidir.", "dy": false, "c": "Zehirli gaz çıkabilir."},
-        {"s": "Asit yağmurlarına neden olan gazlar en çok nereden kaynaklanır?", "o": ["Fosil yakıtların yanması", "Bitkilerin fotosentezi", "Rüzgâr", "Okyanuslar"], "d": 0, "c": "Kükürt ve azot oksitleri."}
-      ]
+     "b": "Metal, ametal, yarı metal",
+     "h": "<table class='t'><tr><th>Metaller</th><th>Ametaller</th><th>Yarı metaller</th></tr><tr><td>Parlak, ısı ve elektriği iyi iletir</td><td>Mat, iletkenliği zayıf (grafit hariç)</td><td>Görünüşü metale, kimyasal özellikleri ametale benzer</td></tr><tr><td>Tel ve levha hâline getirilebilir</td><td>Katı olanlar kırılgan</td><td>Yarı iletken (bilgisayar çipleri)</td></tr><tr><td>Oda sıcaklığında katı (cıva sıvı)</td><td>Katı, sıvı (brom) ya da gaz</td><td>Hepsi katı</td></tr><tr><td>Fe, Cu, Al, Na</td><td>O, N, C, Cl</td><td>B, Si, Ge</td></tr></table><p>Tabloda metaller solda, ametaller sağda, yarı metaller ikisi arasında merdiven gibi bir sınırdadır. Soy gazlar (He, Ne, Ar) ayrı incelenir; tepkimeye girme istekleri çok düşüktür.</p>"
     },
     {
-      "no": 4,
-      "ad": "Maddenin ısı ile etkileşimi",
-      "ciktilar": ["F.8.4.5.1 Isınmanın maddenin cinsine, kütlesine ve sıcaklık değişimine bağlı olduğunu keşfeder", "F.8.4.5.2 Hâl değiştirmek için gerekli ısının maddenin cinsi ve kütlesiyle ilişkili olduğunu keşfeder", "F.8.4.5.3 Hâl değişimi ve ısınma grafiğini çizerek yorumlar", "F.8.4.5.4 Günlük yaşamdaki hâl değişimlerini ısı alışverişiyle ilişkilendirir"],
-      "anlatim": [
-        {"b": "Isınma", "h": "<p>Bir maddenin sıcaklığını artırmak için gereken ısı miktarı:</p><ul><li><b>Kütlesine</b> (kütle artarsa gereken ısı artar)</li><li><b>Cinsine</b> (öz ısı: 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısı; suyunki büyüktür)</li><li><b>Sıcaklık değişimine</b> bağlıdır.</li></ul><div class='box key'><b>Formül</b>Q = m · c · ΔT &nbsp; (Q: ısı, m: kütle, c: öz ısı, ΔT: sıcaklık değişimi)</div><p>Kumsalda kum sudan çok daha çabuk ısınır, çünkü kumun öz ısısı küçüktür.</p>"},
-        {"b": "Hâl değişimi ve grafik", "h": "<p>Hâl değişimi sırasında maddenin <b>sıcaklığı değişmez</b>; alınan ısı tanecikler arasındaki bağları zayıflatmaya harcanır. Bu nedenle grafikte <b>yatay</b> bölümler oluşur.</p><div class='fig'><svg viewBox='0 0 280 160' width='280'><line x1='30' y1='140' x2='270' y2='140' stroke='#333'/><line x1='30' y1='10' x2='30' y2='140' stroke='#333'/><polyline points='30,130 70,100 130,100 170,50 230,50 260,25' fill='none' stroke='#d33' stroke-width='3'/><text x='72' y='94' font-size='10'>erime</text><text x='175' y='44' font-size='10'>kaynama</text><text x='0' y='104' font-size='10'>0 °C</text><text x='0' y='54' font-size='10'>100</text><text x='200' y='156' font-size='10'>zaman (ısı)</text></svg></div><p>Saf su için erime noktası 0 °C, kaynama noktası (deniz seviyesinde) 100 °C'dir. Erime-donma, kaynama-yoğunlaşma noktaları <b>ayırt edici özelliklerdir</b>.</p><table class='t'><tr><th>Isı alarak</th><th>Isı vererek</th></tr><tr><td>Erime, buharlaşma, süblimleşme</td><td>Donma, yoğunlaşma, kırağılaşma</td></tr></table><p>Örnekler: Terlediğimizde ter buharlaşırken vücuttan ısı alır ve serinleriz. Kışın meyve deposuna su kovası konur: su donarken ısı verir, meyveler donmaz.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Eşit kütlede su ve zeytinyağı aynı ısıtıcıyla eşit süre ısıtılıyor. Hangisinin sıcaklığı daha çok artar? Neden?", "adim": ["Alınan ısı ve kütle eşit", "Zeytinyağının öz ısısı sudan küçük"], "cevap": "Zeytinyağı; öz ısısı küçük olduğu için."},
-        {"s": "100 g suyun sıcaklığını 20 °C'den 50 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g°C)", "adim": ["Q = m · c · ΔT", "100 · 1 · 30"], "cevap": "3 000 cal"}
-      ],
-      "test": [
-        {"s": "Hâl değişimi sırasında saf maddenin sıcaklığı nasıl değişir?", "o": ["Artar", "Azalır", "Değişmez", "Önce artar sonra azalır"], "d": 2, "c": "Isı bağlara harcanır."},
-        {"s": "Hangisi ısı alarak gerçekleşir?", "o": ["Donma", "Yoğunlaşma", "Buharlaşma", "Kırağılaşma"], "d": 2, "c": "Sıvı gaz olur."},
-        {"s": "Aynı maddenin kütlesi artarsa sıcaklığını 1 °C artırmak için gereken ısı da artar.", "dy": true, "c": "Q kütleyle orantılı."},
-        {"s": "50 g suyun sıcaklığı 10 °C artırılmak isteniyor. Kaç kalori gerekir? (c = 1 cal/g°C)", "d": ["500"], "num": true, "c": "50 · 1 · 10."},
-        {"s": "Kumsalda kumun denizden daha çabuk ısınmasının nedeni hangisidir?", "o": ["Kumun öz ısısının küçük olması", "Kumun kütlesinin büyük olması", "Suyun ısıyı yansıtması", "Kumun renginin açık olması"], "d": 0, "c": "Öz ısı."},
-        {"s": "Isınma grafiğinde yatay bölümler neyi gösterir?", "o": ["Soğumayı", "Hâl değişimini", "Kütle artışını", "Isı kaybını"], "d": 1, "c": "Sıcaklık sabit."},
-        {"s": "Terlemenin vücudu serinletmesi hangi olaya dayanır?", "o": ["Terin buharlaşırken vücuttan ısı alması", "Terin donması", "Terin yoğunlaşması", "Terin ısı vermesi"], "d": 0, "c": "Buharlaşma ısı alır."},
-        {"s": "Kaynama noktası maddeler için ayırt edici bir özelliktir.", "dy": true, "c": "Saf maddeye özgü."}
-      ]
-    },
-    {
-      "no": 5,
-      "ad": "Türkiye'de kimya endüstrisi",
-      "ciktilar": ["F.8.4.6.1 Türkiye'deki kimya endüstrisinin gelişimini araştırır", "F.8.4.6.2 Kimya endüstrisindeki meslek dallarını araştırır"],
-      "anlatim": [
-        {"b": "Geçmişten bugüne", "h": "<p>Anadolu'da boyacılık, dericilik, çini ve cam yapımı, sabun ve ilaç üretimi gibi kimyaya dayalı uğraşlar çok eskiye dayanır. Cumhuriyet'in ilk yıllarında sanayileşme hamlesiyle şeker, çimento, kâğıt, cam (Paşabahçe, 1935) ve barut fabrikaları kuruldu. Bugün petrokimya (PETKİM, TÜPRAŞ), ilaç, gübre, boya, plastik ve deterjan sektörleri önemli yer tutar; kimya ürünleri ihracatta ilk sıralardadır. Türkiye dünyanın en büyük <b>bor</b> rezervine sahiptir.</p>"},
-        {"b": "Meslekler", "h": "<p>Kimyager, kimya mühendisi, eczacı, kimya öğretmeni, gıda mühendisi, metalurji ve malzeme mühendisi, biyokimyager, petrol mühendisi, çevre mühendisi, kimya teknikeri. Gelecekte <b>nanoteknoloji, yeşil kimya, akıllı malzemeler ve batarya teknolojisi</b> alanlarında yeni meslekler öne çıkmaktadır.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Bor madeninin ülkemiz için önemini açıklayınız.", "adim": ["Dünya rezervlerinin büyük kısmı Türkiye'dedir", "Cam, seramik, deterjan, roket yakıtı ve enerji depolamada kullanılır"], "cevap": "Stratejik bir hammaddedir; işlenerek ihraç edilirse ekonomiye büyük katkı sağlar."}
-      ],
-      "test": [
-        {"s": "Türkiye dünyanın en büyük rezervine sahip olduğu hangi madenle öne çıkar?", "o": ["Altın", "Bor", "Bakır", "Demir"], "d": 1, "c": "Bor."},
-        {"s": "Hangisi kimya endüstrisiyle doğrudan ilgili bir meslek değildir?", "o": ["Kimya mühendisi", "Eczacı", "Kimyager", "Tarihçi"], "d": 3, "c": "Diğerleri kimyayla ilgili."},
-        {"s": "Petrol ürünlerinden plastik ve benzeri maddelerin üretildiği sektöre petrokimya denir.", "dy": true, "c": "PETKİM örnek."},
-        {"s": "İlaç üretiminde ve kalite kontrolünde görev alan meslek hangisidir?", "o": ["Eczacı", "Mimar", "Pilot", "Avukat"], "d": 0, "c": "Kimya ve sağlık."},
-        {"s": "Çevreye zarar vermeyen, atığı azaltan kimyasal süreçler geliştiren alana ne ad verilir?", "o": ["Yeşil kimya", "Astronomi", "Jeoloji", "Klimatoloji"], "d": 0, "c": "Sürdürülebilir kimya."},
-        {"s": "Anadolu'da kimyaya dayalı üretim yalnızca Cumhuriyet döneminde başlamıştır.", "dy": false, "c": "Boyacılık, çini gibi uğraşlar çok eskidir."}
-      ]
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yatay sıra <b>periyot</b>, düşey sütun <b>grup</b>tur.</li><li>Hidrojen 1A'dadır ama <b>alkali metal değildir</b>; ametaldir.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bir öğrenci evde kırmızı lahana suyuna sırayla sirke ve kabartma tozu çözeltisi ekliyor. Renk değişimlerini ve nedenini açıklayınız.", "adim": ["Sirke asidiktir: lahana suyu kırmızı-pembe olur", "Kabartma tozu baziktir: yeşil-sarıya döner", "Lahana suyu doğal ayraçtır"], "cevap": "Sirkede pembe, kabartma tozunda yeşil; çünkü lahana suyu asit ve bazda farklı renk alan bir ayraçtır."},
-    {"s": "Buz, eritilip kaynatılana kadar sabit kaynakla ısıtılıyor. Grafikteki bölümleri sırayla adlandırınız.", "adim": ["Buzun sıcaklığı artar (katı)", "0 °C'de erime: sıcaklık sabit", "Suyun sıcaklığı artar (sıvı)", "100 °C'de kaynama: sıcaklık sabit"], "cevap": "Isınma – erime – ısınma – kaynama"},
-    {"s": "X elementi parlak, iletken ve tel hâline getirilebiliyor. Y elementi mat, kırılgan ve iletken değil. Periyodik tabloda bu elementler nerededir?", "adim": ["X metal: tablonun solu ve ortası", "Y ametal: tablonun sağı"], "cevap": "X solda (metal), Y sağda (ametal)"}
-  ],
-  "test": [
-    {"s": "Hangisi kimyasal bir değişimdir?", "o": ["Mumun erimesi", "Mumun yanması", "Tuzun suda çözünmesi", "Camın kırılması"], "d": 1, "c": "Yanma yeni madde oluşturur."},
-    {"s": "pH değeri 12 olan bir temizlik ürünü için hangisi doğrudur?", "o": ["Kuvvetli asittir", "Nötrdür", "Baziktir", "Mavi turnusolü kırmızı yapar"], "d": 2, "c": "pH > 7."},
-    {"s": "Periyodik tablonun aynı periyodundaki elementlerin kimyasal özellikleri benzerdir.", "dy": false, "c": "Aynı grup benzerdir."},
-    {"s": "Mide ekşimesinde antiasit ilaç kullanmak hangi tepkimeye örnektir?", "o": ["Nötrleşme", "Yanma", "Paslanma", "Fotosentez"], "d": 0, "c": "Asit + baz."},
-    {"s": "Hangisi ısı vererek gerçekleşir?", "o": ["Erime", "Buharlaşma", "Süblimleşme", "Donma"], "d": 3, "c": "Sıvıdan katıya."},
-    {"s": "Bir tepkimede 10 g A ile 15 g B tamamen harcanıyor. Oluşan ürünün kütlesi kaç gramdır?", "d": ["25"], "num": true, "c": "Kütle korunumu."},
-    {"s": "Soy gazların tepkimeye girme istekleri çok düşüktür.", "dy": true, "c": "Kararlı yapı."},
-    {"s": "Eşit kütledeki iki farklı sıvıya eşit ısı verildiğinde sıcaklık artışlarının farklı olmasının nedeni hangisidir?", "o": ["Öz ısılarının farklı olması", "Kütlelerinin farklı olması", "Hacimlerinin aynı olması", "Renklerinin farklı olması"], "d": 0, "c": "Cins farkı."},
-    {"s": "Hangi madde ikilisi karıştırılırsa zehirli gaz çıkabilir?", "o": ["Su ve sabun", "Çamaşır suyu ve tuz ruhu", "Şeker ve su", "Tuz ve su"], "d": 1, "c": "Klor gazı."},
-    {"s": "Yarı metaller elektronik endüstrisinde yarı iletken olarak kullanılır.", "dy": true, "c": "Silisyum çipler."},
-    {"s": "Kış aylarında meyve depolarına su dolu kovalar konmasının nedeni hangisidir?", "o": ["Suyun donarken çevreye ısı vermesi", "Suyun buharlaşarak serinletmesi", "Nemi azaltmak", "Asitliği dengelemek"], "d": 0, "c": "Donma ısı verir."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Atom numarası 11 olan sodyum ile 19 olan potasyum aynı gruptadır. Bu iki elementin kimyasal özellikleri için ne söylenebilir?",
+     "adim": [
+      "Aynı gruptaki elementlerin kimyasal özellikleri benzerdir",
+      "İkisi de 1A: alkali metal"
+     ],
+     "cevap": "Benzerdir; ikisi de suyla hızlı tepkimeye giren alkali metallerdir."
+    }
+   ],
+   "test": [
+    {
+     "s": "Periyodik tablodaki yatay sıralara ne ad verilir?",
+     "o": [
+      "Grup",
+      "Periyot",
+      "Blok",
+      "Sütun"
+     ],
+     "d": 1,
+     "c": "7 periyot."
+    },
+    {
+     "s": "Günümüz periyodik tablosu elementlerin neyine göre düzenlenmiştir?",
+     "o": [
+      "Atom kütlesi",
+      "Atom numarası",
+      "Erime noktası",
+      "Keşif tarihi"
+     ],
+     "d": 1,
+     "c": "Proton sayısı."
+    },
+    {
+     "s": "Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",
+     "dy": true,
+     "c": "Grup tanımı."
+    },
+    {
+     "s": "Hangisi metallerin özelliği değildir?",
+     "o": [
+      "Parlak olma",
+      "Elektriği iletme",
+      "Kırılgan olma",
+      "Tel hâline gelebilme"
+     ],
+     "d": 2,
+     "c": "Katı ametaller kırılgandır."
+    },
+    {
+     "s": "Silisyum (Si) hangi sınıftadır?",
+     "o": [
+      "Metal",
+      "Ametal",
+      "Yarı metal",
+      "Soy gaz"
+     ],
+     "d": 2,
+     "c": "Yarı iletken."
+    },
+    {
+     "s": "8A grubundaki elementlere ne ad verilir?",
+     "o": [
+      "Halojenler",
+      "Soy gazlar",
+      "Alkali metaller",
+      "Toprak alkali metaller"
+     ],
+     "d": 1,
+     "c": "He, Ne, Ar…"
+    },
+    {
+     "s": "Oda sıcaklığında sıvı olan metal hangisidir?",
+     "o": [
+      "Demir",
+      "Cıva",
+      "Bakır",
+      "Alüminyum"
+     ],
+     "d": 1,
+     "c": "Hg."
+    },
+    {
+     "s": "Periyodik tabloda kaç grup bulunur?",
+     "d": [
+      "18"
+     ],
+     "num": true,
+     "c": "8 A + 10 B."
+    },
+    {
+     "s": "7A grubundaki elementlere ne ad verilir?",
+     "o": [
+      "Halojenler",
+      "Soy gazlar",
+      "Alkali metaller",
+      "Toprak alkali metaller"
+     ],
+     "d": 0,
+     "c": "7A: halojenler (flor, klor...)."
+    },
+    {
+     "s": "Ametaller genellikle ısı ve elektriği iyi iletir.",
+     "dy": false,
+     "c": "Ametallerin iletkenliği zayıftır (grafit hariç)."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Fiziksel ve kimyasal değişimler, kimyasal tepkimeler",
+   "ciktilar": [
+    "F.8.4.2.1 Fiziksel ve kimyasal değişim arasındaki farkları açıklar",
+    "F.8.4.3.1 Bileşiklerin kimyasal tepkime sonucunda oluştuğunu bilir"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Fiziksel değişim</b>: maddenin yalnızca görünüşü ya da hâli değişir (buzun erimesi, kâğıdın yırtılması).</li><li><b>Kimyasal değişim</b>: maddenin kimliği değişir, yeni madde oluşur (yanma, paslanma, ekşime).</li><li>Gaz çıkışı, renk değişimi, çökelti, ısı-ışık açığa çıkması kimyasal değişimin ipuçlarıdır.</li><li>Tepkimede atomların cinsi, sayısı ve toplam kütle <b>korunur</b>.</li></ul>"
+    },
+    {
+     "b": "İki tür değişim",
+     "h": "<table class='t'><tr><th>Fiziksel değişim</th><th>Kimyasal değişim</th></tr><tr><td>Maddenin yalnız dış görünüşü, hâli ya da boyutu değişir</td><td>Maddenin <b>kimlik ve yapısı</b> değişir, yeni madde oluşur</td></tr><tr><td>Buzun erimesi, kâğıdın yırtılması, şekerin suda çözünmesi, camın kırılması</td><td>Odunun yanması, demirin paslanması, sütün ekşimesi, ekmeğin küflenmesi, yemeğin pişmesi</td></tr></table><div class='box key'><b>Kimyasal değişimin ipuçları</b>Gaz çıkışı, renk değişimi, çökelti oluşumu, ısı ve ışık açığa çıkması, koku değişimi.</div>"
+    },
+    {
+     "b": "Kimyasal tepkime",
+     "h": "<p>Kimyasal değişimlere <b>kimyasal tepkime</b> denir. Tepkimeye girenlere <b>girenler</b>, oluşanlara <b>ürünler</b> denir.</p><p>Hidrojen + Oksijen → Su &nbsp; (2H₂ + O₂ → 2H₂O)</p><ul><li>Tepkimede atomların <b>cinsi ve sayısı korunur</b>, yalnızca yeniden düzenlenir.</li><li><b>Kütle korunur:</b> Girenlerin toplam kütlesi = ürünlerin toplam kütlesi (Lavoisier).</li></ul><p>Bileşikler, elementlerin kimyasal tepkimesiyle oluşur ve yeni özellikler kazanır: zehirli klor ile aktif sodyum birleşince sofra tuzu oluşur.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Şekerin suda çözünmesi <b>fiziksel</b>tir; yeni madde oluşmaz.</li><li>Hâl değişimleri (erime, kaynama, donma) her zaman fiziksel değişimdir.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "12 g karbon ile 32 g oksijen tamamen tepkimeye girerek karbondioksit oluşturuyor. Kaç gram karbondioksit oluşur?",
+     "adim": [
+      "Kütle korunur",
+      "12 + 32"
+     ],
+     "cevap": "44 g"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi kimyasal değişimdir?",
+     "o": [
+      "Buzun erimesi",
+      "Demirin paslanması",
+      "Kâğıdın yırtılması",
+      "Şekerin suda çözünmesi"
+     ],
+     "d": 1,
+     "c": "Yeni madde oluşur."
+    },
+    {
+     "s": "Hangisi fiziksel değişimdir?",
+     "o": [
+      "Odunun yanması",
+      "Sütün ekşimesi",
+      "Suyun buharlaşması",
+      "Yumurtanın pişmesi"
+     ],
+     "d": 2,
+     "c": "Yalnız hâl değişir."
+    },
+    {
+     "s": "Kimyasal tepkimelerde toplam kütle korunur.",
+     "dy": true,
+     "c": "Lavoisier."
+    },
+    {
+     "s": "Tepkimede hangisi değişmez?",
+     "o": [
+      "Moleküllerin yapısı",
+      "Atomların cinsi ve sayısı",
+      "Maddelerin özellikleri",
+      "Maddelerin renkleri"
+     ],
+     "d": 1,
+     "c": "Atomlar yeniden düzenlenir."
+    },
+    {
+     "s": "Hangisi kimyasal değişimin göstergesi değildir?",
+     "o": [
+      "Gaz çıkışı",
+      "Renk değişimi",
+      "Şeklin değişmesi",
+      "Çökelti oluşması"
+     ],
+     "d": 2,
+     "c": "Şekil değişimi fizikseldir."
+    },
+    {
+     "s": "20 g kalsiyum karbonat ısıtılınca 11,2 g kalsiyum oksit ve bir miktar karbondioksit oluşuyor. Kaç g karbondioksit oluşmuştur?",
+     "d": [
+      "8,8",
+      "8.8"
+     ],
+     "c": "20 − 11,2."
+    },
+    {
+     "s": "Bileşikleri oluşturan elementler, bileşikte kendi özelliklerini korur.",
+     "dy": false,
+     "c": "Yeni özellikler oluşur."
+    },
+    {
+     "s": "Demirin paslanması hangi tür değişimdir?",
+     "o": [
+      "Kimyasal değişim",
+      "Fiziksel değişim",
+      "Hâl değişimi",
+      "Çözünme"
+     ],
+     "d": 0,
+     "c": "Pas yeni bir maddedir."
+    },
+    {
+     "s": "Camın kırılması kimyasal bir değişimdir.",
+     "dy": false,
+     "c": "Yalnızca boyut değişir: fiziksel değişim."
+    },
+    {
+     "s": "10 g hidrojen ile 80 g oksijen tamamen tepkimeye girerek su oluşturuyor. Kaç gram su oluşur?",
+     "o": [
+      "90",
+      "70",
+      "80",
+      "10"
+     ],
+     "d": 0,
+     "c": "Kütle korunur: 10 + 80 = 90 g."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Asitler ve bazlar",
+   "ciktilar": [
+    "F.8.4.4.1–2 Asit ve bazların genel özelliklerini ifade eder, örnekler verir",
+    "F.8.4.4.3–4 Ayraç kullanır, pH değerlerinden çıkarım yapar",
+    "F.8.4.4.5–7 Asit ve bazların etkilerini, güvenlik önlemlerini ve asit yağmurlarını açıklar"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Asitler ekşi, suda H⁺ verir, mavi turnusolü kırmızıya çevirir.</li><li>Bazlar acı ve kaygan, suda OH⁻ verir, kırmızı turnusolü maviye çevirir.</li><li>pH < 7 asidik, pH = 7 nötr, pH > 7 baziktir.</li><li>Asit + baz → tuz + su (nötrleşme).</li></ul>"
+    },
+    {
+     "b": "Özellikler",
+     "h": "<table class='t'><tr><th>Asitler</th><th>Bazlar</th></tr><tr><td>Tatları ekşidir</td><td>Tatları acıdır</td></tr><tr><td>Suda çözündüğünde H⁺ iyonu verir</td><td>Suda çözündüğünde OH⁻ iyonu verir</td></tr><tr><td>Mavi turnusol kâğıdını <b>kırmızıya</b> çevirir</td><td>Kırmızı turnusol kâğıdını <b>maviye</b> çevirir</td></tr><tr><td>Metalleri aşındırır</td><td>Ele kayganlık hissi verir</td></tr><tr><td>Limon, sirke, yoğurt, mide özsuyu</td><td>Sabun, çamaşır suyu, diş macunu, kabartma tozu</td></tr></table><p>Asit ve baz birbirinin etkisini azaltır: <b>nötrleşme</b> tepkimesinde tuz ve su oluşur. Mide ekşimesinde antiasit ilaç kullanmak buna örnektir.</p>"
+    },
+    {
+     "b": "pH ölçeği ve ayraçlar",
+     "h": "<div class='fig'><svg viewBox='0 0 300 60' width='300'><defs><linearGradient id='ph' x1='0' x2='1'><stop offset='0' stop-color='#e53935'/><stop offset='0.5' stop-color='#43a047'/><stop offset='1' stop-color='#3949ab'/></linearGradient></defs><rect x='10' y='10' width='280' height='20' fill='url(#ph)'/><text x='8' y='48'>0</text><text x='145' y='48'>7</text><text x='278' y='48'>14</text><text x='40' y='58' font-size='10'>asit</text><text x='130' y='58' font-size='10'>nötr</text><text x='230' y='58' font-size='10'>baz</text></svg></div><p>pH &lt; 7: <b>asidik</b> (değer küçüldükçe asitlik artar). pH = 7: <b>nötr</b> (saf su). pH &gt; 7: <b>bazik</b> (değer büyüdükçe bazlık artar).</p><p>Doğal ayraçlar: <b>kırmızı lahana suyu</b> asitte kırmızı-pembe, bazda yeşil-sarı olur. Turnusol kâğıdı ve pH kâğıdı da kullanılır.</p><div class='box warn'><b>Güvenlik</b>Çamaşır suyu ile tuz ruhu (ya da başka temizlik ürünleri) asla karıştırılmaz: zehirli klor gazı çıkar. Etiketler okunur, eldiven kullanılır.</div><p><b>Asit yağmurları:</b> Fosil yakıtlardan çıkan kükürt ve azot oksitleri yağmur suyuyla birleşince oluşur; ormanlara, tarihî yapılara ve sulara zarar verir. Önlem: filtre kullanmak, yenilenebilir enerjiye geçmek, toplu taşıma.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>pH değeri <b>küçüldükçe</b> asitlik artar; pH 2, pH 5'ten daha asidiktir.</li><li>Temizlik malzemelerini karıştırmak zehirli gaz oluşturabilir; tehlikelidir.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "pH değerleri K: 2, L: 7, M: 9, N: 13 olan çözeltileri sınıflandırıp en kuvvetli asit ve bazı belirtiniz.",
+     "adim": [
+      "pH < 7 asit: K",
+      "pH = 7 nötr: L",
+      "pH > 7 baz: M, N"
+     ],
+     "cevap": "En kuvvetli asit K, en kuvvetli baz N; L nötrdür."
+    }
+   ],
+   "test": [
+    {
+     "s": "pH değeri 3 olan bir çözelti için hangisi doğrudur?",
+     "o": [
+      "Baziktir",
+      "Nötrdür",
+      "Asidiktir",
+      "Turnusolü maviye çevirir"
+     ],
+     "d": 2,
+     "c": "pH < 7."
+    },
+    {
+     "s": "Hangisi bazik bir maddedir?",
+     "o": [
+      "Limon suyu",
+      "Sirke",
+      "Sabun",
+      "Yoğurt"
+     ],
+     "d": 2,
+     "c": "Kayganlık, acı tat."
+    },
+    {
+     "s": "Asitler mavi turnusol kâğıdını kırmızıya çevirir.",
+     "dy": true,
+     "c": "Turnusol testi."
+    },
+    {
+     "s": "Saf suyun pH değeri kaçtır?",
+     "d": [
+      "7"
+     ],
+     "num": true,
+     "c": "Nötr."
+    },
+    {
+     "s": "Kırmızı lahana suyu bazik çözeltide hangi renge döner?",
+     "o": [
+      "Kırmızı",
+      "Pembe",
+      "Yeşil",
+      "Mor kalır"
+     ],
+     "d": 2,
+     "c": "Doğal ayraç."
+    },
+    {
+     "s": "Asit ile baz tepkimeye girince hangileri oluşur?",
+     "o": [
+      "Tuz ve su",
+      "Oksijen ve hidrojen",
+      "Asit yağmuru",
+      "Karbon"
+     ],
+     "d": 0,
+     "c": "Nötrleşme."
+    },
+    {
+     "s": "Temizlik malzemelerini daha etkili olsun diye karıştırmak güvenlidir.",
+     "dy": false,
+     "c": "Zehirli gaz çıkabilir."
+    },
+    {
+     "s": "Asit yağmurlarına neden olan gazlar en çok nereden kaynaklanır?",
+     "o": [
+      "Fosil yakıtların yanması",
+      "Bitkilerin fotosentezi",
+      "Rüzgâr",
+      "Okyanuslar"
+     ],
+     "d": 0,
+     "c": "Kükürt ve azot oksitleri."
+    },
+    {
+     "s": "pH değeri 12 olan bir çözelti için hangisi doğrudur?",
+     "o": [
+      "Baziktir",
+      "Asidiktir",
+      "Nötrdür",
+      "Turnusolü değiştirmez"
+     ],
+     "d": 0,
+     "c": "pH > 7 → bazik."
+    },
+    {
+     "s": "Limon suyu asidik bir maddedir.",
+     "dy": true,
+     "c": "Ekşi tadı asitliğinden gelir."
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Maddenin ısı ile etkileşimi",
+   "ciktilar": [
+    "F.8.4.5.1 Isınmanın maddenin cinsine, kütlesine ve sıcaklık değişimine bağlı olduğunu keşfeder",
+    "F.8.4.5.2 Hâl değiştirmek için gerekli ısının maddenin cinsi ve kütlesiyle ilişkili olduğunu keşfeder",
+    "F.8.4.5.3 Hâl değişimi ve ısınma grafiğini çizerek yorumlar",
+    "F.8.4.5.4 Günlük yaşamdaki hâl değişimlerini ısı alışverişiyle ilişkilendirir"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Isıtmak için gereken ısı; <b>kütleye, maddenin cinsine (öz ısı) ve sıcaklık değişimine</b> bağlıdır: Q = m·c·ΔT.</li><li>Hâl değişimi sırasında saf maddenin sıcaklığı <b>değişmez</b>; grafikte yatay çizgi oluşur.</li><li>Erime, buharlaşma, kaynama ve süblimleşme ısı <b>alarak</b>; donma ve yoğuşma ısı <b>vererek</b> olur.</li></ul>"
+    },
+    {
+     "b": "Isınma",
+     "h": "<p>Bir maddenin sıcaklığını artırmak için gereken ısı miktarı:</p><ul><li><b>Kütlesine</b> (kütle artarsa gereken ısı artar)</li><li><b>Cinsine</b> (öz ısı: 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısı; suyunki büyüktür)</li><li><b>Sıcaklık değişimine</b> bağlıdır.</li></ul><div class='box key'><b>Formül</b>Q = m · c · ΔT &nbsp; (Q: ısı, m: kütle, c: öz ısı, ΔT: sıcaklık değişimi)</div><p>Kumsalda kum sudan çok daha çabuk ısınır, çünkü kumun öz ısısı küçüktür.</p>"
+    },
+    {
+     "b": "Hâl değişimi ve grafik",
+     "h": "<p>Hâl değişimi sırasında maddenin <b>sıcaklığı değişmez</b>; alınan ısı tanecikler arasındaki bağları zayıflatmaya harcanır. Bu nedenle grafikte <b>yatay</b> bölümler oluşur.</p><div class='fig'><svg viewBox='0 0 280 160' width='280'><line x1='30' y1='140' x2='270' y2='140' stroke='#333'/><line x1='30' y1='10' x2='30' y2='140' stroke='#333'/><polyline points='30,130 70,100 130,100 170,50 230,50 260,25' fill='none' stroke='#d33' stroke-width='3'/><text x='72' y='94' font-size='10'>erime</text><text x='175' y='44' font-size='10'>kaynama</text><text x='0' y='104' font-size='10'>0 °C</text><text x='0' y='54' font-size='10'>100</text><text x='200' y='156' font-size='10'>zaman (ısı)</text></svg></div><p>Saf su için erime noktası 0 °C, kaynama noktası (deniz seviyesinde) 100 °C'dir. Erime-donma, kaynama-yoğunlaşma noktaları <b>ayırt edici özelliklerdir</b>.</p><table class='t'><tr><th>Isı alarak</th><th>Isı vererek</th></tr><tr><td>Erime, buharlaşma, süblimleşme</td><td>Donma, yoğunlaşma, kırağılaşma</td></tr></table><p>Örnekler: Terlediğimizde ter buharlaşırken vücuttan ısı alır ve serinleriz. Kışın meyve deposuna su kovası konur: su donarken ısı verir, meyveler donmaz.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Isı ile sıcaklık aynı şey değildir: ısı bir enerjidir (kalori, joule), sıcaklık termometreyle ölçülür (°C).</li><li>Öz ısısı küçük olan madde (kum) <b>daha çabuk</b> ısınır ve soğur.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Eşit kütlede su ve zeytinyağı aynı ısıtıcıyla eşit süre ısıtılıyor. Hangisinin sıcaklığı daha çok artar? Neden?",
+     "adim": [
+      "Alınan ısı ve kütle eşit",
+      "Zeytinyağının öz ısısı sudan küçük"
+     ],
+     "cevap": "Zeytinyağı; öz ısısı küçük olduğu için."
+    },
+    {
+     "s": "100 g suyun sıcaklığını 20 °C'den 50 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g°C)",
+     "adim": [
+      "Q = m · c · ΔT",
+      "100 · 1 · 30"
+     ],
+     "cevap": "3 000 cal"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hâl değişimi sırasında saf maddenin sıcaklığı nasıl değişir?",
+     "o": [
+      "Artar",
+      "Azalır",
+      "Değişmez",
+      "Önce artar sonra azalır"
+     ],
+     "d": 2,
+     "c": "Isı bağlara harcanır."
+    },
+    {
+     "s": "Hangisi ısı alarak gerçekleşir?",
+     "o": [
+      "Donma",
+      "Yoğunlaşma",
+      "Buharlaşma",
+      "Kırağılaşma"
+     ],
+     "d": 2,
+     "c": "Sıvı gaz olur."
+    },
+    {
+     "s": "Aynı maddenin kütlesi artarsa sıcaklığını 1 °C artırmak için gereken ısı da artar.",
+     "dy": true,
+     "c": "Q kütleyle orantılı."
+    },
+    {
+     "s": "50 g suyun sıcaklığı 10 °C artırılmak isteniyor. Kaç kalori gerekir? (c = 1 cal/g°C)",
+     "d": [
+      "500"
+     ],
+     "num": true,
+     "c": "50 · 1 · 10."
+    },
+    {
+     "s": "Kumsalda kumun denizden daha çabuk ısınmasının nedeni hangisidir?",
+     "o": [
+      "Kumun öz ısısının küçük olması",
+      "Kumun kütlesinin büyük olması",
+      "Suyun ısıyı yansıtması",
+      "Kumun renginin açık olması"
+     ],
+     "d": 0,
+     "c": "Öz ısı."
+    },
+    {
+     "s": "Isınma grafiğinde yatay bölümler neyi gösterir?",
+     "o": [
+      "Soğumayı",
+      "Hâl değişimini",
+      "Kütle artışını",
+      "Isı kaybını"
+     ],
+     "d": 1,
+     "c": "Sıcaklık sabit."
+    },
+    {
+     "s": "Terlemenin vücudu serinletmesi hangi olaya dayanır?",
+     "o": [
+      "Terin buharlaşırken vücuttan ısı alması",
+      "Terin donması",
+      "Terin yoğunlaşması",
+      "Terin ısı vermesi"
+     ],
+     "d": 0,
+     "c": "Buharlaşma ısı alır."
+    },
+    {
+     "s": "Kaynama noktası maddeler için ayırt edici bir özelliktir.",
+     "dy": true,
+     "c": "Saf maddeye özgü."
+    },
+    {
+     "s": "Hangisi ısı vererek gerçekleşir?",
+     "o": [
+      "Donma",
+      "Erime",
+      "Kaynama",
+      "Buharlaşma"
+     ],
+     "d": 0,
+     "c": "Donma ve yoğuşma ısı vererek olur."
+    },
+    {
+     "s": "Buzun erimesi sırasında sıcaklığı 0 °C'de sabit kalır.",
+     "dy": true,
+     "c": "Hâl değişiminde sıcaklık sabittir."
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Türkiye'de kimya endüstrisi",
+   "ciktilar": [
+    "F.8.4.6.1 Türkiye'deki kimya endüstrisinin gelişimini araştırır",
+    "F.8.4.6.2 Kimya endüstrisindeki meslek dallarını araştırır"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Anadolu'da boyacılık, çini, cam, sabun ve ilaç yapımı çok eskiye dayanır.</li><li>Cumhuriyet'in ilk yıllarında şeker, çimento, cam ve kâğıt fabrikaları kuruldu.</li><li>Bugün petrokimya, ilaç, gübre, boya ve plastik sektörleri önemlidir.</li><li>Türkiye dünyanın en büyük <b>bor</b> rezervine sahiptir.</li></ul>"
+    },
+    {
+     "b": "Geçmişten bugüne",
+     "h": "<p>Anadolu'da boyacılık, dericilik, çini ve cam yapımı, sabun ve ilaç üretimi gibi kimyaya dayalı uğraşlar çok eskiye dayanır. Cumhuriyet'in ilk yıllarında sanayileşme hamlesiyle şeker, çimento, kâğıt, cam (Paşabahçe, 1935) ve barut fabrikaları kuruldu. Bugün petrokimya (PETKİM, TÜPRAŞ), ilaç, gübre, boya, plastik ve deterjan sektörleri önemli yer tutar; kimya ürünleri ihracatta ilk sıralardadır. Türkiye dünyanın en büyük <b>bor</b> rezervine sahiptir.</p>"
+    },
+    {
+     "b": "Meslekler",
+     "h": "<p>Kimyager, kimya mühendisi, eczacı, kimya öğretmeni, gıda mühendisi, metalurji ve malzeme mühendisi, biyokimyager, petrol mühendisi, çevre mühendisi, kimya teknikeri. Gelecekte <b>nanoteknoloji, yeşil kimya, akıllı malzemeler ve batarya teknolojisi</b> alanlarında yeni meslekler öne çıkmaktadır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kimya endüstrisi yalnızca fabrikalar demek değildir; eczacılık ve gıda mühendisliği de kimyayla ilgilidir.</li><li>Yeşil kimya, atığı ve çevreye zararı azaltan süreçler geliştirir.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bor madeninin ülkemiz için önemini açıklayınız.",
+     "adim": [
+      "Dünya rezervlerinin büyük kısmı Türkiye'dedir",
+      "Cam, seramik, deterjan, roket yakıtı ve enerji depolamada kullanılır"
+     ],
+     "cevap": "Stratejik bir hammaddedir; işlenerek ihraç edilirse ekonomiye büyük katkı sağlar."
+    }
+   ],
+   "test": [
+    {
+     "s": "Türkiye dünyanın en büyük rezervine sahip olduğu hangi madenle öne çıkar?",
+     "o": [
+      "Altın",
+      "Bor",
+      "Bakır",
+      "Demir"
+     ],
+     "d": 1,
+     "c": "Bor."
+    },
+    {
+     "s": "Hangisi kimya endüstrisiyle doğrudan ilgili bir meslek değildir?",
+     "o": [
+      "Kimya mühendisi",
+      "Eczacı",
+      "Kimyager",
+      "Tarihçi"
+     ],
+     "d": 3,
+     "c": "Diğerleri kimyayla ilgili."
+    },
+    {
+     "s": "Petrol ürünlerinden plastik ve benzeri maddelerin üretildiği sektöre petrokimya denir.",
+     "dy": true,
+     "c": "PETKİM örnek."
+    },
+    {
+     "s": "İlaç üretiminde ve kalite kontrolünde görev alan meslek hangisidir?",
+     "o": [
+      "Eczacı",
+      "Mimar",
+      "Pilot",
+      "Avukat"
+     ],
+     "d": 0,
+     "c": "Kimya ve sağlık."
+    },
+    {
+     "s": "Çevreye zarar vermeyen, atığı azaltan kimyasal süreçler geliştiren alana ne ad verilir?",
+     "o": [
+      "Yeşil kimya",
+      "Astronomi",
+      "Jeoloji",
+      "Klimatoloji"
+     ],
+     "d": 0,
+     "c": "Sürdürülebilir kimya."
+    },
+    {
+     "s": "Anadolu'da kimyaya dayalı üretim yalnızca Cumhuriyet döneminde başlamıştır.",
+     "dy": false,
+     "c": "Boyacılık, çini gibi uğraşlar çok eskidir."
+    },
+    {
+     "s": "Hangisi kimya endüstrisinin ürünlerinden biri değildir?",
+     "o": [
+      "Taze sebze",
+      "Deterjan",
+      "Plastik",
+      "Gübre"
+     ],
+     "d": 0,
+     "c": "Taze sebze tarım ürünüdür."
+    },
+    {
+     "s": "Türkiye dünyanın en büyük bor rezervine sahiptir.",
+     "dy": true,
+     "c": "Bor, Türkiye'nin önemli bir madenidir."
+    },
+    {
+     "s": "Kimya mühendisinin temel görevi hangisidir?",
+     "o": [
+      "Kimyasal üretim süreçlerini tasarlamak ve yönetmek",
+      "Hastaları muayene etmek",
+      "Bina projesi çizmek",
+      "Mahkemede dava görmek"
+     ],
+     "d": 0,
+     "c": "Kimya mühendisi üretim süreçleriyle ilgilenir."
+    },
+    {
+     "s": "Cumhuriyet'in ilk yıllarında şeker ve çimento fabrikaları kurulmuştur.",
+     "dy": true,
+     "c": "Sanayileşme hamlesi."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci evde kırmızı lahana suyuna sırayla sirke ve kabartma tozu çözeltisi ekliyor. Renk değişimlerini ve nedenini açıklayınız.",
+   "adim": [
+    "Sirke asidiktir: lahana suyu kırmızı-pembe olur",
+    "Kabartma tozu baziktir: yeşil-sarıya döner",
+    "Lahana suyu doğal ayraçtır"
+   ],
+   "cevap": "Sirkede pembe, kabartma tozunda yeşil; çünkü lahana suyu asit ve bazda farklı renk alan bir ayraçtır."
+  },
+  {
+   "s": "Buz, eritilip kaynatılana kadar sabit kaynakla ısıtılıyor. Grafikteki bölümleri sırayla adlandırınız.",
+   "adim": [
+    "Buzun sıcaklığı artar (katı)",
+    "0 °C'de erime: sıcaklık sabit",
+    "Suyun sıcaklığı artar (sıvı)",
+    "100 °C'de kaynama: sıcaklık sabit"
+   ],
+   "cevap": "Isınma – erime – ısınma – kaynama"
+  },
+  {
+   "s": "X elementi parlak, iletken ve tel hâline getirilebiliyor. Y elementi mat, kırılgan ve iletken değil. Periyodik tabloda bu elementler nerededir?",
+   "adim": [
+    "X metal: tablonun solu ve ortası",
+    "Y ametal: tablonun sağı"
+   ],
+   "cevap": "X solda (metal), Y sağda (ametal)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi kimyasal bir değişimdir?",
+   "o": [
+    "Mumun erimesi",
+    "Mumun yanması",
+    "Tuzun suda çözünmesi",
+    "Camın kırılması"
+   ],
+   "d": 1,
+   "c": "Yanma yeni madde oluşturur."
+  },
+  {
+   "s": "pH değeri 12 olan bir temizlik ürünü için hangisi doğrudur?",
+   "o": [
+    "Kuvvetli asittir",
+    "Nötrdür",
+    "Baziktir",
+    "Mavi turnusolü kırmızı yapar"
+   ],
+   "d": 2,
+   "c": "pH > 7."
+  },
+  {
+   "s": "Periyodik tablonun aynı periyodundaki elementlerin kimyasal özellikleri benzerdir.",
+   "dy": false,
+   "c": "Aynı grup benzerdir."
+  },
+  {
+   "s": "Mide ekşimesinde antiasit ilaç kullanmak hangi tepkimeye örnektir?",
+   "o": [
+    "Nötrleşme",
+    "Yanma",
+    "Paslanma",
+    "Fotosentez"
+   ],
+   "d": 0,
+   "c": "Asit + baz."
+  },
+  {
+   "s": "Hangisi ısı vererek gerçekleşir?",
+   "o": [
+    "Erime",
+    "Buharlaşma",
+    "Süblimleşme",
+    "Donma"
+   ],
+   "d": 3,
+   "c": "Sıvıdan katıya."
+  },
+  {
+   "s": "Bir tepkimede 10 g A ile 15 g B tamamen harcanıyor. Oluşan ürünün kütlesi kaç gramdır?",
+   "d": [
+    "25"
+   ],
+   "num": true,
+   "c": "Kütle korunumu."
+  },
+  {
+   "s": "Soy gazların tepkimeye girme istekleri çok düşüktür.",
+   "dy": true,
+   "c": "Kararlı yapı."
+  },
+  {
+   "s": "Eşit kütledeki iki farklı sıvıya eşit ısı verildiğinde sıcaklık artışlarının farklı olmasının nedeni hangisidir?",
+   "o": [
+    "Öz ısılarının farklı olması",
+    "Kütlelerinin farklı olması",
+    "Hacimlerinin aynı olması",
+    "Renklerinin farklı olması"
+   ],
+   "d": 0,
+   "c": "Cins farkı."
+  },
+  {
+   "s": "Hangi madde ikilisi karıştırılırsa zehirli gaz çıkabilir?",
+   "o": [
+    "Su ve sabun",
+    "Çamaşır suyu ve tuz ruhu",
+    "Şeker ve su",
+    "Tuz ve su"
+   ],
+   "d": 1,
+   "c": "Klor gazı."
+  },
+  {
+   "s": "Yarı metaller elektronik endüstrisinde yarı iletken olarak kullanılır.",
+   "dy": true,
+   "c": "Silisyum çipler."
+  },
+  {
+   "s": "Kış aylarında meyve depolarına su dolu kovalar konmasının nedeni hangisidir?",
+   "o": [
+    "Suyun donarken çevreye ısı vermesi",
+    "Suyun buharlaşarak serinletmesi",
+    "Nemi azaltmak",
+    "Asitliği dengelemek"
+   ],
+   "d": 0,
+   "c": "Donma ısı verir."
+  }
+ ]
 }

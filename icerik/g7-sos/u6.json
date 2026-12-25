@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yapay zekâ, robotik, uzay teknolojileri, yenilenebilir enerji ve biyoteknoloji geleceği şekillendiriyor.</li><li>Türkiye'nin ilk astronotu <b>Alper Gezeravcı</b>'dır (2024).</li><li>Teknolojinin faydalarının yanında <b>etik sorunları</b> da vardır.</li><li>Verilere dayanarak geleceğe yönelik tahmin yapmaya <b>öngörü</b> denir.</li></ul>"
+    },
+    {
      "b": "Geleceği şekillendiren teknolojiler",
      "h": "<table class='t'><tr><th>Teknoloji</th><th>Olası etkiler</th></tr><tr><td>Yapay zekâ</td><td>Sağlıkta teşhis, kişiye özel eğitim; bazı mesleklerin değişmesi, etik sorunlar</td></tr><tr><td>Robotik ve otomasyon</td><td>Fabrikalarda verim artışı; insan gücüne ihtiyacın azalması</td></tr><tr><td>Uzay teknolojileri</td><td>Uydu iletişimi, uzay turizmi; Türkiye'nin ilk astronotu Alper Gezeravcı (2024)</td></tr><tr><td>Yenilenebilir enerji</td><td>Temiz enerji, iklim değişikliğiyle mücadele</td></tr><tr><td>Biyoteknoloji</td><td>Yeni ilaçlar, aşı ve tarımda verim</td></tr><tr><td>Akıllı şehirler</td><td>Trafik ve enerji yönetimi</td></tr></table>"
     },
     {
      "b": "Öngörüde bulunmak",
      "h": "<p><b>Öngörü</b>, mevcut verilere ve eğilimlere dayanarak geleceğe yönelik tahminde bulunmaktır. Öngörü yaparken:</p><ul><li>Güvenilir verilere ve uzman görüşlerine dayanılır,</li><li>Olumlu ve olumsuz senaryolar birlikte düşünülür,</li><li>Etik boyutlar (mahremiyet, eşitlik, iş kaybı) göz ardı edilmez.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Otomasyon bazı meslekleri değiştirir; yeni meslekler de ortaya çıkarır.</li><li>Teknolojiyi bilinçli kullanmak gerekir; her yeniliğin olumsuz yönleri de olabilir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "yapay zekâ"
      ],
      "c": "Yapay zekâ."
+    },
+    {
+     "s": "İnsan zekâsını taklit ederek öğrenen ve karar veren bilgisayar sistemlerine ne denir?",
+     "o": [
+      "Yapay zekâ",
+      "Biyoteknoloji",
+      "Yenilenebilir enerji",
+      "Uydu"
+     ],
+     "d": 0,
+     "c": "Yapay zekâ."
+    },
+    {
+     "s": "Rüzgâr türbinleri yenilenebilir enerji teknolojisidir.",
+     "dy": true,
+     "c": "Rüzgârdan elektrik üretir."
+    },
+    {
+     "s": "Alper Gezeravcı hangi yıl uzaya gitmiştir?",
+     "o": [
+      "2024",
+      "2020",
+      "2015",
+      "2010"
+     ],
+     "d": 0,
+     "c": "Ocak 2024'te Uluslararası Uzay İstasyonu'na gitti."
+    },
+    {
+     "s": "Hangisi yapay zekânın olası bir etik sorunudur?",
+     "o": [
+      "Kişisel verilerin izinsiz kullanılması",
+      "Hastalıkların erken teşhisi",
+      "Kişiye özel eğitim",
+      "Trafik akışının düzenlenmesi"
+     ],
+     "d": 0,
+     "c": "Gizlilik ihlali etik bir sorundur."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Tarih geçmişi, coğrafya insan-çevre ilişkisini, sosyoloji toplumu, psikoloji davranışı, ekonomi kaynakları inceler.</li><li>Arkeoloji kazılarla geçmiş toplumların kalıntılarını inceler.</li><li>Bilimsel sorgulama: problem → <b>hipotez</b> → veri toplama → analiz → sonuç.</li><li>Veri toplama yöntemleri: anket, gözlem, görüşme, belge inceleme.</li></ul>"
+    },
+    {
      "b": "Sosyal bilimler",
      "h": "<table class='t'><tr><th>Bilim</th><th>İnceler</th></tr><tr><td>Tarih</td><td>Geçmişteki olayları, yer ve zaman göstererek, belgelere dayanarak</td></tr><tr><td>Coğrafya</td><td>İnsan ile doğal çevre arasındaki etkileşimi</td></tr><tr><td>Sosyoloji</td><td>Toplumu, toplumsal ilişkileri ve kurumları</td></tr><tr><td>Psikoloji</td><td>İnsan davranışlarını ve zihinsel süreçleri</td></tr><tr><td>Ekonomi</td><td>Kaynakların üretim, dağıtım ve tüketimini</td></tr><tr><td>Antropoloji</td><td>İnsanı ve kültürlerini</td></tr><tr><td>Arkeoloji</td><td>Kazılarla geçmiş toplumların kalıntılarını</td></tr><tr><td>Siyaset bilimi</td><td>Devleti, yönetimi ve iktidarı</td></tr><tr><td>Hukuk</td><td>Toplumu düzenleyen kuralları</td></tr></table>"
     },
     {
      "b": "Bilimsel sorgulama",
      "h": "<p>Toplumsal bir problem bilimsel yöntemle şöyle araştırılır:</p><ol><li><b>Problemi belirleme</b>: \"Okulumuzda öğrenciler neden kitap okumuyor?\"</li><li><b>Hipotez kurma</b>: \"Ekran süresi arttıkça okuma süresi azalıyor.\"</li><li><b>Veri toplama</b>: anket, görüşme, gözlem, belge inceleme</li><li><b>Verileri analiz etme</b>: tablo ve grafiklerle</li><li><b>Sonuca ulaşma ve paylaşma</b>: hipotez doğrulandı mı? Öneriler.</li></ol>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>Hipotez</b> test edilmek üzere ileri sürülen geçici çözüm önerisidir.</li><li>Sosyoloji doğal olayları değil, <b>toplumu</b> inceler.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "denence"
      ],
      "c": "Hipotez."
+    },
+    {
+     "s": "Toplumu ve toplumsal ilişkileri inceleyen bilim hangisidir?",
+     "o": [
+      "Sosyoloji",
+      "Psikoloji",
+      "Arkeoloji",
+      "Coğrafya"
+     ],
+     "d": 0,
+     "c": "Sosyoloji toplum bilimidir."
+    },
+    {
+     "s": "Gözlem bir veri toplama yöntemidir.",
+     "dy": true,
+     "c": "Olaylar izlenerek veri toplanır."
+    },
+    {
+     "s": "Kaynakların üretim, dağıtım ve tüketimini inceleyen bilim hangisidir?",
+     "o": [
+      "Ekonomi",
+      "Tarih",
+      "Antropoloji",
+      "Hukuk"
+     ],
+     "d": 0,
+     "c": "Ekonomi."
+    },
+    {
+     "s": "Bilimsel sorgulamada verilerin incelenip yorumlandığı aşama hangisidir?",
+     "o": [
+      "Analiz",
+      "Problemi belirleme",
+      "Hipotez kurma",
+      "Konu seçme"
+     ],
+     "d": 0,
+     "c": "Veriler analiz edilir."
     }
    ]
   }

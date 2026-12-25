@@ -1,72 +1,411 @@
 {
-  "no": 1,
-  "ad": "Mevsimler ve İklim",
-  "saat": 12,
-  "ciktilar": ["F.8.1.1.1", "F.8.1.2.1", "F.8.1.2.2"],
-  "konular": [
+ "no": 1,
+ "ad": "Mevsimler ve İklim",
+ "saat": 12,
+ "ciktilar": [
+  "F.8.1.1.1",
+  "F.8.1.2.1",
+  "F.8.1.2.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Mevsimlerin oluşumu",
+   "ciktilar": [
+    "F.8.1.1.1 Mevsimlerin oluşumuna yönelik tahminlerde bulunur"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Mevsimlerin oluşumu",
-      "ciktilar": ["F.8.1.1.1 Mevsimlerin oluşumuna yönelik tahminlerde bulunur"],
-      "anlatim": [
-        {"b": "Mevsimleri ne oluşturur?", "h": "<p>Dünya'nın dönme ekseni yörünge düzlemine göre yaklaşık <b>23,5° eğiktir</b>. Dünya Güneş etrafında dolanırken eksen eğikliği hep aynı yönü gösterir. Bu yüzden yıl boyunca Güneş ışınlarının bir yere geliş açısı değişir ve <b>mevsimler</b> oluşur.</p><div class='box warn'><b>Yanlış bilinen</b>Mevsimler Dünya'nın Güneş'e yaklaşıp uzaklaşmasından oluşmaz. Kuzey Yarım Küre'de kış yaşanırken Dünya Güneş'e daha yakındır (Ocak başı).</div>"},
-        {"b": "Işınların geliş açısı", "h": "<p>Işınlar yere <b>dik</b> (dike yakın) geldiğinde birim alana düşen enerji <b>fazladır</b>, hava ısınır. <b>Eğik</b> geldiğinde aynı enerji daha geniş alana yayılır, birim alana düşen enerji azalır.</p><div class='fig'><svg viewBox='0 0 260 110' width='260'><rect x='10' y='90' width='240' height='14' fill='#c9b48a'/><g stroke='#e6a700' stroke-width='3'><line x1='40' y1='10' x2='40' y2='90'/><line x1='70' y1='10' x2='70' y2='90'/></g><line x1='40' y1='96' x2='70' y2='96' stroke='#d33' stroke-width='3'/><g stroke='#e6a700' stroke-width='3'><line x1='140' y1='20' x2='180' y2='90'/><line x1='170' y1='20' x2='240' y2='90'/></g><line x1='180' y1='96' x2='240' y2='96' stroke='#36c' stroke-width='3'/><text x='22' y='20' font-size='11'>dik</text><text x='130' y='15' font-size='11'>eğik</text></svg></div><p>Dik gelen ışın küçük alanı (kırmızı), eğik gelen ışın geniş alanı (mavi) aydınlatır.</p>"},
-        {"b": "Önemli tarihler (Kuzey Yarım Küre)", "h": "<table class='t'><tr><th>Tarih</th><th>Işınlar dik gelir</th><th>Sonuç</th></tr><tr><td>21 Haziran</td><td>Yengeç Dönencesi</td><td>En uzun gündüz; yaz başlar</td></tr><tr><td>21 Aralık</td><td>Oğlak Dönencesi</td><td>En uzun gece; kış başlar</td></tr><tr><td>21 Mart</td><td>Ekvator</td><td>Gece-gündüz eşit; ilkbahar başlar</td></tr><tr><td>23 Eylül</td><td>Ekvator</td><td>Gece-gündüz eşit; sonbahar başlar</td></tr></table><p>Güney Yarım Küre'de mevsimler <b>terstir</b>: 21 Haziran'da orada kış başlar.</p>"}
-      ],
-      "ornekler": [
-        {"s": "21 Haziran'da Türkiye'de ve Avustralya'da hangi mevsimler başlar? Nedenini açıklayınız.", "adim": ["21 Haziran'da ışınlar Yengeç Dönencesi'ne (kuzey) dik gelir", "Kuzey Yarım Küre daha çok enerji alır: Türkiye'de yaz", "Güney Yarım Küre'ye ışınlar eğik gelir: Avustralya'da kış"], "cevap": "Türkiye'de yaz, Avustralya'da kış"},
-        {"s": "Dünya'nın ekseni eğik olmasaydı ne olurdu?", "adim": ["Işınlar yıl boyunca hep Ekvator'a dik gelirdi", "Bir yerin aldığı enerji yıl içinde değişmezdi"], "cevap": "Mevsimler oluşmaz, gece-gündüz süreleri her yerde hep eşit olurdu."}
-      ],
-      "test": [
-        {"s": "Mevsimlerin oluşmasının temel nedeni hangisidir?", "o": ["Dünya'nın Güneş'e uzaklığının değişmesi", "Dünya'nın eksen eğikliği ve Güneş etrafında dolanması", "Ay'ın Dünya etrafında dolanması", "Dünya'nın kendi ekseni etrafında dönmesi"], "d": 1, "c": "Eksen eğikliği + dolanma."},
-        {"s": "Kuzey Yarım Küre'de en uzun gece hangi tarihte yaşanır?", "o": ["21 Mart", "21 Haziran", "23 Eylül", "21 Aralık"], "d": 3, "c": "Işınlar Oğlak Dönencesi'ne dik."},
-        {"s": "Güneş ışınları bir yere ne kadar dik gelirse birim alana düşen enerji o kadar artar.", "dy": true, "c": "Enerji dar alanda toplanır."},
-        {"s": "21 Mart ve 23 Eylül'de Güneş ışınları nereye dik gelir?", "o": ["Yengeç Dönencesi", "Oğlak Dönencesi", "Ekvator", "Kutuplar"], "d": 2, "c": "Ekinoks tarihleri."},
-        {"s": "Ocak ayında Dünya Güneş'e yakın olduğu için Türkiye'de kış yaşanır.", "dy": false, "c": "Uzaklık değil, ışınların açısı belirleyicidir."},
-        {"s": "21 Haziran'da Güney Yarım Küre'de hangi mevsim başlar?", "o": ["İlkbahar", "Yaz", "Sonbahar", "Kış"], "d": 3, "c": "Yarım kürelerde mevsimler terstir."},
-        {"s": "Dünya'nın eksen eğikliği yaklaşık kaç derecedir?", "d": ["23,5", "23.5"], "c": "23° 27'."},
-        {"s": "Hangi tarihte Kuzey Yarım Küre'de gece ve gündüz süreleri eşittir?", "o": ["21 Haziran", "21 Mart", "21 Aralık", "1 Ocak"], "d": 1, "c": "Ekinoks."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Mevsimlerin sebebi Dünya'nın <b>eksen eğikliği</b> (23,5°) ve Güneş etrafındaki dolanımıdır.</li><li>Işınlar bir yere ne kadar <b>dik</b> gelirse birim alana düşen enerji o kadar artar, hava ısınır.</li><li>21 Haziran: Kuzey'de yaz başlar, en uzun gündüz. 21 Aralık: Kuzey'de kış başlar, en uzun gece.</li><li>21 Mart ve 23 Eylül'de ışınlar Ekvator'a dik gelir; her yerde gece ve gündüz eşittir.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "İklim ve hava hareketleri",
-      "ciktilar": ["F.8.1.2.1 İklim ve hava olayları arasındaki farkı açıklar", "F.8.1.2.2 İklim biliminin bir bilim dalı olduğunu ve bu alandaki uzmanlara iklim bilimci (klimatolog) denildiğini söyler"],
-      "anlatim": [
-        {"b": "Hava durumu ve iklim", "h": "<table class='t'><tr><th></th><th>Hava durumu</th><th>İklim</th></tr><tr><td>Süre</td><td>Kısa (saat, gün)</td><td>Uzun (en az 30-35 yıl)</td></tr><tr><td>Alan</td><td>Dar bölge</td><td>Geniş bölge</td></tr><tr><td>Değişim</td><td>Hızlı, sık</td><td>Çok yavaş</td></tr><tr><td>İnceleyen</td><td>Meteorolog (meteoroloji)</td><td>Klimatolog (klimatoloji)</td></tr></table><p>\"Yarın Ankara'da kar yağacak\" bir <b>hava durumu</b> bilgisidir. \"Karadeniz kıyıları her mevsim yağışlıdır\" bir <b>iklim</b> bilgisidir.</p>"},
-        {"b": "Hava hareketleri ve rüzgâr", "h": "<p>Isınan hava genleşir, yoğunluğu azalır ve <b>yükselir</b>: o bölgede <b>alçak basınç</b> oluşur. Soğuyan hava <b>alçalır</b>: <b>yüksek basınç</b> oluşur. Hava <b>yüksek basınçtan alçak basınca</b> doğru hareket eder; bu yatay hava hareketine <b>rüzgâr</b> denir.</p><div class='box key'><b>Bilgi</b>Alçak basınç alanlarında yükselen nemli hava soğur, yoğunlaşır: bulut ve yağış görülür. Yüksek basınç alanlarında hava genellikle açık ve kurudur.</div>"}
-      ],
-      "ornekler": [
-        {"s": "\"Antalya'da bugün hava 28 °C ve güneşli\" ile \"Akdeniz ikliminde yazlar sıcak ve kurak geçer\" ifadelerini sınıflandırınız.", "adim": ["Birincisi kısa süreli, belirli bir gün için: hava durumu", "İkincisi uzun yılların ortalaması: iklim"], "cevap": "1. hava durumu, 2. iklim"},
-        {"s": "Gündüz kara denizden hızlı ısınır. Kıyıda rüzgâr hangi yönde eser?", "adim": ["Karada ısınan hava yükselir: alçak basınç", "Deniz üstü daha serin: yüksek basınç", "Rüzgâr yüksekten alçağa eser"], "cevap": "Denizden karaya doğru (meltem)"}
-      ],
-      "test": [
-        {"s": "Hangisi bir iklim özelliğidir?", "o": ["Bugün İzmir'de sağanak yağış bekleniyor", "Yarın İstanbul'da lodos esecek", "İç Anadolu'da kışlar soğuk ve kar yağışlı geçer", "Bu akşam sis olacak"], "d": 2, "c": "Uzun süreli ortalama."},
-        {"s": "İklimi inceleyen bilim dalı hangisidir?", "o": ["Meteoroloji", "Klimatoloji", "Jeoloji", "Astronomi"], "d": 1, "c": "Uzmanı klimatolog."},
-        {"s": "Rüzgâr alçak basınçtan yüksek basınca doğru eser.", "dy": false, "c": "Yüksekten alçağa."},
-        {"s": "Isınan havanın yükseldiği yerlerde hangi basınç oluşur?", "o": ["Yüksek basınç", "Alçak basınç", "Basınç değişmez", "Vakum"], "d": 1, "c": "Hava yükselince yerde basınç azalır."},
-        {"s": "Hava durumu kısa sürede değişebilir; iklimin değişmesi uzun zaman alır.", "dy": true, "c": "İklim uzun yılların ortalamasıdır."},
-        {"s": "Hava durumu tahminlerini hazırlayan uzmana ne ad verilir?", "o": ["Klimatolog", "Meteorolog", "Biyolog", "Jeolog"], "d": 1, "c": "Meteoroloji."},
-        {"s": "Yüksek basınç alanlarında genellikle hangi hava görülür?", "o": ["Bulutlu ve yağışlı", "Açık ve kuru", "Fırtınalı", "Sisli ve yağmurlu"], "d": 1, "c": "Alçalan hava ısınır, nem yoğunlaşmaz."},
-        {"s": "İklim özellikleri belirlenirken en az kaç yıllık veri kullanılır?", "o": ["1", "5", "10", "30"], "d": 3, "c": "En az 30-35 yıl."}
-      ]
+     "b": "Mevsimleri ne oluşturur?",
+     "h": "<p>Dünya'nın dönme ekseni yörünge düzlemine göre yaklaşık <b>23,5° eğiktir</b>. Dünya Güneş etrafında dolanırken eksen eğikliği hep aynı yönü gösterir. Bu yüzden yıl boyunca Güneş ışınlarının bir yere geliş açısı değişir ve <b>mevsimler</b> oluşur.</p><div class='box warn'><b>Yanlış bilinen</b>Mevsimler Dünya'nın Güneş'e yaklaşıp uzaklaşmasından oluşmaz. Kuzey Yarım Küre'de kış yaşanırken Dünya Güneş'e daha yakındır (Ocak başı).</div>"
+    },
+    {
+     "b": "Işınların geliş açısı",
+     "h": "<p>Işınlar yere <b>dik</b> (dike yakın) geldiğinde birim alana düşen enerji <b>fazladır</b>, hava ısınır. <b>Eğik</b> geldiğinde aynı enerji daha geniş alana yayılır, birim alana düşen enerji azalır.</p><div class='fig'><svg viewBox='0 0 260 110' width='260'><rect x='10' y='90' width='240' height='14' fill='#c9b48a'/><g stroke='#e6a700' stroke-width='3'><line x1='40' y1='10' x2='40' y2='90'/><line x1='70' y1='10' x2='70' y2='90'/></g><line x1='40' y1='96' x2='70' y2='96' stroke='#d33' stroke-width='3'/><g stroke='#e6a700' stroke-width='3'><line x1='140' y1='20' x2='180' y2='90'/><line x1='170' y1='20' x2='240' y2='90'/></g><line x1='180' y1='96' x2='240' y2='96' stroke='#36c' stroke-width='3'/><text x='22' y='20' font-size='11'>dik</text><text x='130' y='15' font-size='11'>eğik</text></svg></div><p>Dik gelen ışın küçük alanı (kırmızı), eğik gelen ışın geniş alanı (mavi) aydınlatır.</p>"
+    },
+    {
+     "b": "Önemli tarihler (Kuzey Yarım Küre)",
+     "h": "<table class='t'><tr><th>Tarih</th><th>Işınlar dik gelir</th><th>Sonuç</th></tr><tr><td>21 Haziran</td><td>Yengeç Dönencesi</td><td>En uzun gündüz; yaz başlar</td></tr><tr><td>21 Aralık</td><td>Oğlak Dönencesi</td><td>En uzun gece; kış başlar</td></tr><tr><td>21 Mart</td><td>Ekvator</td><td>Gece-gündüz eşit; ilkbahar başlar</td></tr><tr><td>23 Eylül</td><td>Ekvator</td><td>Gece-gündüz eşit; sonbahar başlar</td></tr></table><p>Güney Yarım Küre'de mevsimler <b>terstir</b>: 21 Haziran'da orada kış başlar.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Mevsimler Dünya'nın Güneş'e <b>yaklaşıp uzaklaşmasından</b> oluşmaz.</li><li>İki yarım kürede mevsimler <b>terstir</b>: Kuzey'de yaz başlarken Güney'de kış başlar.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bir öğrenci 21 Aralık'ta Türkiye'de güneş ışınlarının daha eğik geldiğini söylüyor. Bu durumun gündüz süresine ve sıcaklığa etkisini açıklayınız.", "adim": ["21 Aralık'ta ışınlar Oğlak Dönencesi'ne dik gelir", "Kuzey Yarım Küre'ye eğik gelir: birim alana düşen enerji azalır", "Kuzey Yarım Küre'de gündüz kısa, gece uzundur"], "cevap": "Gündüz en kısa, enerji az: hava soğuk, kış başlar."},
-    {"s": "Ekvator'da yaşayan biri yıl boyunca mevsim farkını neden çok az hisseder?", "adim": ["Işınlar Ekvator'a yıl boyunca dik ya da dike yakın gelir", "Gece-gündüz süreleri yıl boyu yaklaşık 12 saattir"], "cevap": "Aldığı enerji yıl içinde pek değişmediği için hep sıcaktır."},
-    {"s": "Bir şehirde son 35 yılın sıcaklık ortalamasının 2 °C arttığı tespit ediliyor. Bu bir hava olayı mı, iklim değişikliği mi?", "adim": ["Uzun dönem verisi", "Geniş zaman diliminde ortalamanın değişmesi"], "cevap": "İklim değişikliğidir."}
-  ],
-  "test": [
-    {"s": "Hangisi eksen eğikliğinin bir sonucu değildir?", "o": ["Mevsimlerin oluşması", "Gece-gündüz sürelerinin yıl içinde değişmesi", "Güneş ışınlarının geliş açısının değişmesi", "Gece ve gündüzün oluşması"], "d": 3, "c": "Gece-gündüz, Dünya'nın kendi ekseni etrafında dönmesiyle oluşur."},
-    {"s": "23 Eylül'den sonra Kuzey Yarım Küre'de gündüzler kısalmaya başlar.", "dy": true, "c": "Işınlar güneye kayar."},
-    {"s": "Türkiye'de yaz mevsiminde sıcaklığın yüksek olmasının nedeni hangisidir?", "o": ["Dünya'nın Güneş'e en yakın konumda olması", "Işınların dike yakın açıyla gelmesi ve gündüzlerin uzun olması", "Ay'ın Dünya'ya yaklaşması", "Rüzgârların azalması"], "d": 1, "c": "Daha çok ve daha uzun süre enerji."},
-    {"s": "Avustralya'da yeni yıl kutlamaları hangi mevsimde yapılır?", "o": ["Kış", "Yaz", "İlkbahar", "Sonbahar"], "d": 1, "c": "Güney Yarım Küre'de Aralık-Ocak yazdır."},
-    {"s": "\"Hafta sonu fırtına bekleniyor.\" cümlesi iklim ile ilgilidir.", "dy": false, "c": "Kısa süreli: hava durumu."},
-    {"s": "Hava hareketlerinin temel nedeni hangisidir?", "o": ["Yerin farklı ısınması sonucu oluşan basınç farkı", "Ay'ın çekimi", "Bitkilerin fotosentezi", "Dünya'nın manyetik alanı"], "d": 0, "c": "Basınç farkı rüzgâr oluşturur."},
-    {"s": "Kutuplarda 6 ay gece 6 ay gündüz yaşanmasının nedeni eksen eğikliğidir.", "dy": true, "c": "Dolanma sırasında kutuplar sırayla Güneş'e döner."},
-    {"s": "21 Haziran'da hangi yarım kürede en uzun gündüz yaşanır?", "o": ["Kuzey", "Güney", "İkisinde eşit", "Hiçbiri"], "d": 0, "c": "Işınlar Yengeç Dönencesi'ne dik."},
-    {"s": "Bir bölgede 40 yıllık verilere göre yağışın en çok kışın düştüğü belirleniyor. Bu bilgi hangi alana girer?", "o": ["Hava durumu", "İklim", "Deprem", "Astronomi"], "d": 1, "c": "Uzun süreli ortalama."},
-    {"s": "Deniz kenarında gece rüzgâr hangi yönde eser?", "o": ["Denizden karaya", "Karadan denize", "Rüzgâr esmez", "Yukarıdan aşağıya"], "d": 1, "c": "Gece kara hızlı soğur: yüksek basınç karada."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "21 Haziran'da Türkiye'de ve Avustralya'da hangi mevsimler başlar? Nedenini açıklayınız.",
+     "adim": [
+      "21 Haziran'da ışınlar Yengeç Dönencesi'ne (kuzey) dik gelir",
+      "Kuzey Yarım Küre daha çok enerji alır: Türkiye'de yaz",
+      "Güney Yarım Küre'ye ışınlar eğik gelir: Avustralya'da kış"
+     ],
+     "cevap": "Türkiye'de yaz, Avustralya'da kış"
+    },
+    {
+     "s": "Dünya'nın ekseni eğik olmasaydı ne olurdu?",
+     "adim": [
+      "Işınlar yıl boyunca hep Ekvator'a dik gelirdi",
+      "Bir yerin aldığı enerji yıl içinde değişmezdi"
+     ],
+     "cevap": "Mevsimler oluşmaz, gece-gündüz süreleri her yerde hep eşit olurdu."
+    }
+   ],
+   "test": [
+    {
+     "s": "Mevsimlerin oluşmasının temel nedeni hangisidir?",
+     "o": [
+      "Dünya'nın Güneş'e uzaklığının değişmesi",
+      "Dünya'nın eksen eğikliği ve Güneş etrafında dolanması",
+      "Ay'ın Dünya etrafında dolanması",
+      "Dünya'nın kendi ekseni etrafında dönmesi"
+     ],
+     "d": 1,
+     "c": "Eksen eğikliği + dolanma."
+    },
+    {
+     "s": "Kuzey Yarım Küre'de en uzun gece hangi tarihte yaşanır?",
+     "o": [
+      "21 Mart",
+      "21 Haziran",
+      "23 Eylül",
+      "21 Aralık"
+     ],
+     "d": 3,
+     "c": "Işınlar Oğlak Dönencesi'ne dik."
+    },
+    {
+     "s": "Güneş ışınları bir yere ne kadar dik gelirse birim alana düşen enerji o kadar artar.",
+     "dy": true,
+     "c": "Enerji dar alanda toplanır."
+    },
+    {
+     "s": "21 Mart ve 23 Eylül'de Güneş ışınları nereye dik gelir?",
+     "o": [
+      "Yengeç Dönencesi",
+      "Oğlak Dönencesi",
+      "Ekvator",
+      "Kutuplar"
+     ],
+     "d": 2,
+     "c": "Ekinoks tarihleri."
+    },
+    {
+     "s": "Ocak ayında Dünya Güneş'e yakın olduğu için Türkiye'de kış yaşanır.",
+     "dy": false,
+     "c": "Uzaklık değil, ışınların açısı belirleyicidir."
+    },
+    {
+     "s": "21 Haziran'da Güney Yarım Küre'de hangi mevsim başlar?",
+     "o": [
+      "İlkbahar",
+      "Yaz",
+      "Sonbahar",
+      "Kış"
+     ],
+     "d": 3,
+     "c": "Yarım kürelerde mevsimler terstir."
+    },
+    {
+     "s": "Dünya'nın eksen eğikliği yaklaşık kaç derecedir?",
+     "d": [
+      "23,5",
+      "23.5"
+     ],
+     "c": "23° 27'."
+    },
+    {
+     "s": "Hangi tarihte Kuzey Yarım Küre'de gece ve gündüz süreleri eşittir?",
+     "o": [
+      "21 Haziran",
+      "21 Mart",
+      "21 Aralık",
+      "1 Ocak"
+     ],
+     "d": 1,
+     "c": "Ekinoks."
+    },
+    {
+     "s": "21 Aralık'ta Güney Yarım Küre'de yaz mevsimi başlar.",
+     "dy": true,
+     "c": "Yarım kürelerde mevsimler terstir."
+    },
+    {
+     "s": "Eksen eğikliği olmasaydı hangisi olurdu?",
+     "o": [
+      "Mevsimler oluşmazdı",
+      "Gece ve gündüz oluşmazdı",
+      "Dünya Güneş'in çevresinde dolanmazdı",
+      "Yıl 365 günden kısa olurdu"
+     ],
+     "d": 0,
+     "c": "Mevsimler eksen eğikliği ve dolanım birlikte olduğunda oluşur; gece-gündüz ise dönmeyle oluşur."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "İklim ve hava hareketleri",
+   "ciktilar": [
+    "F.8.1.2.1 İklim ve hava olayları arasındaki farkı açıklar",
+    "F.8.1.2.2 İklim biliminin bir bilim dalı olduğunu ve bu alandaki uzmanlara iklim bilimci (klimatolog) denildiğini söyler"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Hava durumu</b> kısa sürede, dar alanda değişir; <b>iklim</b> geniş alanda uzun yıllar boyunca görülen ortalamadır.</li><li>Hava durumunu meteoroloji, iklimi klimatoloji inceler.</li><li>Isınan hava yükselir → <b>alçak basınç</b>; soğuyan hava alçalır → <b>yüksek basınç</b>.</li><li>Rüzgâr yüksek basınçtan alçak basınca doğru eser.</li></ul>"
+    },
+    {
+     "b": "Hava durumu ve iklim",
+     "h": "<table class='t'><tr><th></th><th>Hava durumu</th><th>İklim</th></tr><tr><td>Süre</td><td>Kısa (saat, gün)</td><td>Uzun (en az 30-35 yıl)</td></tr><tr><td>Alan</td><td>Dar bölge</td><td>Geniş bölge</td></tr><tr><td>Değişim</td><td>Hızlı, sık</td><td>Çok yavaş</td></tr><tr><td>İnceleyen</td><td>Meteorolog (meteoroloji)</td><td>Klimatolog (klimatoloji)</td></tr></table><p>\"Yarın Ankara'da kar yağacak\" bir <b>hava durumu</b> bilgisidir. \"Karadeniz kıyıları her mevsim yağışlıdır\" bir <b>iklim</b> bilgisidir.</p>"
+    },
+    {
+     "b": "Hava hareketleri ve rüzgâr",
+     "h": "<p>Isınan hava genleşir, yoğunluğu azalır ve <b>yükselir</b>: o bölgede <b>alçak basınç</b> oluşur. Soğuyan hava <b>alçalır</b>: <b>yüksek basınç</b> oluşur. Hava <b>yüksek basınçtan alçak basınca</b> doğru hareket eder; bu yatay hava hareketine <b>rüzgâr</b> denir.</p><div class='box key'><b>Bilgi</b>Alçak basınç alanlarında yükselen nemli hava soğur, yoğunlaşır: bulut ve yağış görülür. Yüksek basınç alanlarında hava genellikle açık ve kurudur.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Yarın yağmur yağacak\" bir iklim değil, <b>hava durumu</b> bilgisidir.</li><li>Alçak basınçta bulut ve yağış, yüksek basınçta açık ve kuru hava görülür; bunları karıştırma.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "\"Antalya'da bugün hava 28 °C ve güneşli\" ile \"Akdeniz ikliminde yazlar sıcak ve kurak geçer\" ifadelerini sınıflandırınız.",
+     "adim": [
+      "Birincisi kısa süreli, belirli bir gün için: hava durumu",
+      "İkincisi uzun yılların ortalaması: iklim"
+     ],
+     "cevap": "1. hava durumu, 2. iklim"
+    },
+    {
+     "s": "Gündüz kara denizden hızlı ısınır. Kıyıda rüzgâr hangi yönde eser?",
+     "adim": [
+      "Karada ısınan hava yükselir: alçak basınç",
+      "Deniz üstü daha serin: yüksek basınç",
+      "Rüzgâr yüksekten alçağa eser"
+     ],
+     "cevap": "Denizden karaya doğru (meltem)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi bir iklim özelliğidir?",
+     "o": [
+      "Bugün İzmir'de sağanak yağış bekleniyor",
+      "Yarın İstanbul'da lodos esecek",
+      "İç Anadolu'da kışlar soğuk ve kar yağışlı geçer",
+      "Bu akşam sis olacak"
+     ],
+     "d": 2,
+     "c": "Uzun süreli ortalama."
+    },
+    {
+     "s": "İklimi inceleyen bilim dalı hangisidir?",
+     "o": [
+      "Meteoroloji",
+      "Klimatoloji",
+      "Jeoloji",
+      "Astronomi"
+     ],
+     "d": 1,
+     "c": "Uzmanı klimatolog."
+    },
+    {
+     "s": "Rüzgâr alçak basınçtan yüksek basınca doğru eser.",
+     "dy": false,
+     "c": "Yüksekten alçağa."
+    },
+    {
+     "s": "Isınan havanın yükseldiği yerlerde hangi basınç oluşur?",
+     "o": [
+      "Yüksek basınç",
+      "Alçak basınç",
+      "Basınç değişmez",
+      "Vakum"
+     ],
+     "d": 1,
+     "c": "Hava yükselince yerde basınç azalır."
+    },
+    {
+     "s": "Hava durumu kısa sürede değişebilir; iklimin değişmesi uzun zaman alır.",
+     "dy": true,
+     "c": "İklim uzun yılların ortalamasıdır."
+    },
+    {
+     "s": "Hava durumu tahminlerini hazırlayan uzmana ne ad verilir?",
+     "o": [
+      "Klimatolog",
+      "Meteorolog",
+      "Biyolog",
+      "Jeolog"
+     ],
+     "d": 1,
+     "c": "Meteoroloji."
+    },
+    {
+     "s": "Yüksek basınç alanlarında genellikle hangi hava görülür?",
+     "o": [
+      "Bulutlu ve yağışlı",
+      "Açık ve kuru",
+      "Fırtınalı",
+      "Sisli ve yağmurlu"
+     ],
+     "d": 1,
+     "c": "Alçalan hava ısınır, nem yoğunlaşmaz."
+    },
+    {
+     "s": "İklim özellikleri belirlenirken en az kaç yıllık veri kullanılır?",
+     "o": [
+      "1",
+      "5",
+      "10",
+      "30"
+     ],
+     "d": 3,
+     "c": "En az 30-35 yıl."
+    },
+    {
+     "s": "\"Akdeniz kıyılarında yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer.\" ifadesi neyle ilgilidir?",
+     "o": [
+      "İklim",
+      "Hava durumu",
+      "Rüzgâr hızı",
+      "Basınç ölçümü"
+     ],
+     "d": 0,
+     "c": "Uzun yıllar boyunca görülen ortalama özellik iklimdir."
+    },
+    {
+     "s": "İklimi inceleyen uzmana klimatolog denir.",
+     "dy": true,
+     "c": "Klimatoloji iklimi inceler."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir öğrenci 21 Aralık'ta Türkiye'de güneş ışınlarının daha eğik geldiğini söylüyor. Bu durumun gündüz süresine ve sıcaklığa etkisini açıklayınız.",
+   "adim": [
+    "21 Aralık'ta ışınlar Oğlak Dönencesi'ne dik gelir",
+    "Kuzey Yarım Küre'ye eğik gelir: birim alana düşen enerji azalır",
+    "Kuzey Yarım Küre'de gündüz kısa, gece uzundur"
+   ],
+   "cevap": "Gündüz en kısa, enerji az: hava soğuk, kış başlar."
+  },
+  {
+   "s": "Ekvator'da yaşayan biri yıl boyunca mevsim farkını neden çok az hisseder?",
+   "adim": [
+    "Işınlar Ekvator'a yıl boyunca dik ya da dike yakın gelir",
+    "Gece-gündüz süreleri yıl boyu yaklaşık 12 saattir"
+   ],
+   "cevap": "Aldığı enerji yıl içinde pek değişmediği için hep sıcaktır."
+  },
+  {
+   "s": "Bir şehirde son 35 yılın sıcaklık ortalamasının 2 °C arttığı tespit ediliyor. Bu bir hava olayı mı, iklim değişikliği mi?",
+   "adim": [
+    "Uzun dönem verisi",
+    "Geniş zaman diliminde ortalamanın değişmesi"
+   ],
+   "cevap": "İklim değişikliğidir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi eksen eğikliğinin bir sonucu değildir?",
+   "o": [
+    "Mevsimlerin oluşması",
+    "Gece-gündüz sürelerinin yıl içinde değişmesi",
+    "Güneş ışınlarının geliş açısının değişmesi",
+    "Gece ve gündüzün oluşması"
+   ],
+   "d": 3,
+   "c": "Gece-gündüz, Dünya'nın kendi ekseni etrafında dönmesiyle oluşur."
+  },
+  {
+   "s": "23 Eylül'den sonra Kuzey Yarım Küre'de gündüzler kısalmaya başlar.",
+   "dy": true,
+   "c": "Işınlar güneye kayar."
+  },
+  {
+   "s": "Türkiye'de yaz mevsiminde sıcaklığın yüksek olmasının nedeni hangisidir?",
+   "o": [
+    "Dünya'nın Güneş'e en yakın konumda olması",
+    "Işınların dike yakın açıyla gelmesi ve gündüzlerin uzun olması",
+    "Ay'ın Dünya'ya yaklaşması",
+    "Rüzgârların azalması"
+   ],
+   "d": 1,
+   "c": "Daha çok ve daha uzun süre enerji."
+  },
+  {
+   "s": "Avustralya'da yeni yıl kutlamaları hangi mevsimde yapılır?",
+   "o": [
+    "Kış",
+    "Yaz",
+    "İlkbahar",
+    "Sonbahar"
+   ],
+   "d": 1,
+   "c": "Güney Yarım Küre'de Aralık-Ocak yazdır."
+  },
+  {
+   "s": "\"Hafta sonu fırtına bekleniyor.\" cümlesi iklim ile ilgilidir.",
+   "dy": false,
+   "c": "Kısa süreli: hava durumu."
+  },
+  {
+   "s": "Hava hareketlerinin temel nedeni hangisidir?",
+   "o": [
+    "Yerin farklı ısınması sonucu oluşan basınç farkı",
+    "Ay'ın çekimi",
+    "Bitkilerin fotosentezi",
+    "Dünya'nın manyetik alanı"
+   ],
+   "d": 0,
+   "c": "Basınç farkı rüzgâr oluşturur."
+  },
+  {
+   "s": "Kutuplarda 6 ay gece 6 ay gündüz yaşanmasının nedeni eksen eğikliğidir.",
+   "dy": true,
+   "c": "Dolanma sırasında kutuplar sırayla Güneş'e döner."
+  },
+  {
+   "s": "21 Haziran'da hangi yarım kürede en uzun gündüz yaşanır?",
+   "o": [
+    "Kuzey",
+    "Güney",
+    "İkisinde eşit",
+    "Hiçbiri"
+   ],
+   "d": 0,
+   "c": "Işınlar Yengeç Dönencesi'ne dik."
+  },
+  {
+   "s": "Bir bölgede 40 yıllık verilere göre yağışın en çok kışın düştüğü belirleniyor. Bu bilgi hangi alana girer?",
+   "o": [
+    "Hava durumu",
+    "İklim",
+    "Deprem",
+    "Astronomi"
+   ],
+   "d": 1,
+   "c": "Uzun süreli ortalama."
+  },
+  {
+   "s": "Deniz kenarında gece rüzgâr hangi yönde eser?",
+   "o": [
+    "Denizden karaya",
+    "Karadan denize",
+    "Rüzgâr esmez",
+    "Yukarıdan aşağıya"
+   ],
+   "d": 1,
+   "c": "Gece kara hızlı soğur: yüksek basınç karada."
+  }
+ ]
 }

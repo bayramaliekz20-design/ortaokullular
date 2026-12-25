@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>İletken</b>: elektriği iyi iletir (bakır, alüminyum, demir, grafit, tuzlu su).</li><li><b>Yalıtkan</b>: elektriği iletmez (plastik, lastik, tahta, cam, saf su).</li><li>Kablonun içi iletken bakır, dışı yalıtkan plastiktir.</li></ul>"
+    },
+    {
      "b": "İletken ve yalıtkan",
      "h": "<table class='t'><tr><th>Grup</th><th>Özellik</th><th>Örnek</th></tr><tr><td>İletken</td><td>Elektriği iyi iletir</td><td>Bakır, alüminyum, demir, altın, grafit (kurşun kalem ucu), tuzlu su</td></tr><tr><td>Yalıtkan</td><td>Elektriği iletmez</td><td>Plastik, lastik, tahta, cam, kâğıt, saf su, hava</td></tr></table><p>Deney: Devrenin iki ucu arasına madde konur; ampul yanarsa madde <b>iletkendir</b>.</p>"
     },
     {
      "b": "Günlük hayatta",
      "h": "<ul><li>Elektrik kablolarının içi <b>bakır</b> (iletken), dışı <b>plastik</b> (yalıtkan) kaplıdır.</li><li>Elektrik ustaları lastik eldiven ve lastik tabanlı ayakkabı giyer.</li><li>Fiş ve prizlerin dış kısmı yalıtkandır.</li><li>Musluk suyu içindeki tuzlar nedeniyle elektriği iletir; ıslak elle elektrikli araç kullanılmaz.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Saf su yalıtkandır ama musluk suyu içindeki maddeler yüzünden elektriği <b>iletebilir</b>.</li><li>Kurşun kalem ucu (grafit) bir ametal olmasına rağmen iletkendir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -93,6 +101,44 @@
       "yalitkan"
      ],
      "c": "Yalıtkan."
+    },
+    {
+     "s": "Elektrikçilerin kullandığı pense saplarının plastikle kaplanmasının nedeni nedir?",
+     "o": [
+      "Plastiğin yalıtkan olması",
+      "Plastiğin iletken olması",
+      "Plastiğin ağır olması",
+      "Plastiğin parlak olması"
+     ],
+     "d": 0,
+     "c": "Elektrik çarpmasını önler."
+    },
+    {
+     "s": "Bakır iyi bir iletkendir.",
+     "dy": true,
+     "c": "Kablolarda kullanılır."
+    },
+    {
+     "s": "Islak elle prize dokunmak neden tehlikelidir?",
+     "o": [
+      "Su elektriği iletebilir",
+      "Su yalıtkandır",
+      "Priz soğur",
+      "El kurur"
+     ],
+     "d": 0,
+     "c": "Musluk suyu elektriği iletir."
+    },
+    {
+     "s": "Hangisi yalıtkan bir maddedir?",
+     "o": [
+      "Lastik",
+      "Demir",
+      "Bakır",
+      "Tuzlu su"
+     ],
+     "d": 0,
+     "c": "Lastik elektriği iletmez."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İletkenin akıma karşı gösterdiği zorluğa <b>direnç</b> denir.</li><li>Direnç artarsa akım azalır, ampul <b>sönük</b> yanar.</li><li>Tel uzarsa direnç artar; kalınlaşırsa azalır; madde cinsine bağlıdır.</li><li>Ayarlanabilir direnç (reosta): ses ve ışık ayarı.</li></ul>"
+    },
+    {
      "b": "Direnç",
      "h": "<p>İletkenlerin elektrik akımına karşı gösterdiği zorluğa <b>direnç</b> denir. Direnç arttıkça akım azalır, ampul <b>daha sönük</b> yanar.</p><table class='t'><tr><th>Telin özelliği</th><th>Direnç</th></tr><tr><td>Uzunluk artarsa</td><td>Artar</td></tr><tr><td>Kesit alanı (kalınlık) artarsa</td><td>Azalır</td></tr><tr><td>Madde cinsi</td><td>Değişir (bakır az, nikel-krom çok)</td></tr></table>"
     },
     {
      "b": "Ayarlanabilir direnç (reosta)",
      "h": "<p>Direnci istenildiği gibi değiştirilebilen devre elemanıdır. Akımın geçtiği tel uzadıkça direnç artar, ampul sönükleşir.</p><p>Kullanım alanları: ses açma-kısma düğmesi, ışık ayarlı lambalar (dimmer), vantilatör hız ayarı, elektrikli fırınların ısı ayarı.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kalın tel <b>az</b> direnç gösterir; ince tel çok direnç gösterir.</li><li>Direnç arttıkça parlaklık <b>azalır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -182,6 +236,44 @@
       "direnc"
      ],
      "c": "Direnç."
+    },
+    {
+     "s": "Aynı maddeden yapılmış tellerden hangisinin direnci en büyüktür?",
+     "o": [
+      "Uzun ve ince tel",
+      "Kısa ve kalın tel",
+      "Kısa ve ince tel",
+      "Uzun ve kalın tel"
+     ],
+     "d": 0,
+     "c": "Uzunluk artar, kesit azalırsa direnç artar."
+    },
+    {
+     "s": "Ayarlanabilir dirençle ampulün parlaklığı değiştirilebilir.",
+     "dy": true,
+     "c": "Direnç değişince akım değişir."
+    },
+    {
+     "s": "Devredeki telin uzunluğu artırılırsa ampulün parlaklığı nasıl değişir?",
+     "o": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Ampul patlar"
+     ],
+     "d": 0,
+     "c": "Direnç artar, akım azalır."
+    },
+    {
+     "s": "Radyonun ses ayar düğmesinde hangi devre elemanı kullanılır?",
+     "o": [
+      "Ayarlanabilir direnç",
+      "Pil",
+      "Anahtar",
+      "Sigorta"
+     ],
+     "d": 0,
+     "c": "Reosta."
     }
    ]
   }

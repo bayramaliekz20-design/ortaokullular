@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Din bireye anlam, huzur ve umut verir; topluma dayanışma ve barış kazandırır.</li><li>İslam'ın korunmasını istediği <b>beş temel değer</b>: can, akıl, nesil (aile), mal ve din.</li><li>Hırsızlığın yasaklanması malı, alkolün yasaklanması aklı korur.</li></ul>"
+    },
+    {
      "b": "Dinin bireye ve topluma etkisi",
      "h": "<ul><li><b>Bireye</b>: Hayatı anlamlandırır, iç huzur ve güven verir, ahlaklı olmaya yönlendirir, zorluklara karşı sabır ve umut kazandırır.</li><li><b>Topluma</b>: Yardımlaşma ve dayanışmayı artırır, toplumsal barışı güçlendirir; bayramlar, düğünler, cenazeler gibi ortak değerler oluşturur.</li></ul>"
     },
     {
      "b": "Beş temel değer",
      "h": "<p>İslam dini, insanın ve toplumun mutluluğu için beş temel değerin korunmasını ister:</p><table class='t'><tr><th>Değer</th><th>Korunması için örnek davranış</th><th>Zarar veren davranış</th></tr><tr><td>Can</td><td>Sağlığa dikkat etmek, trafik kurallarına uymak</td><td>Cana kıymak, şiddet</td></tr><tr><td>Akıl</td><td>Okumak, öğrenmek</td><td>Alkol, uyuşturucu, kumar</td></tr><tr><td>Nesil (aile)</td><td>Aileyi korumak, evliliğe önem vermek</td><td>Aileyi dağıtan davranışlar</td></tr><tr><td>Mal</td><td>Helal kazanç, israf etmemek</td><td>Hırsızlık, gasp, rüşvet</td></tr><tr><td>Din</td><td>İnanç ve ibadet özgürlüğüne saygı</td><td>İnancından dolayı birini dışlamak</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Beş değerden biri \"şöhret\" ya da \"makam\" <b>değildir</b>.</li><li>Trafik kurallarına uymak <b>canın</b> korunmasıyla ilgilidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -99,6 +107,44 @@
       "5"
      ],
      "c": "Din, can, akıl, nesil, mal."
+    },
+    {
+     "s": "Alkol ve uyuşturucunun yasaklanması öncelikle hangi değeri korur?",
+     "o": [
+      "Akıl",
+      "Mal",
+      "Nesil",
+      "Din"
+     ],
+     "d": 0,
+     "c": "Bunlar aklı ve sağlığı bozar."
+    },
+    {
+     "s": "Trafik kurallarına uymak canın korunmasına katkı sağlar.",
+     "dy": true,
+     "c": "Can güvenliği için önemlidir."
+    },
+    {
+     "s": "Aileyi korumaya yönelik davranışlar hangi değerle ilgilidir?",
+     "o": [
+      "Nesil",
+      "Akıl",
+      "Mal",
+      "Can"
+     ],
+     "d": 0,
+     "c": "Nesil, ailenin ve soyun korunmasıdır."
+    },
+    {
+     "s": "Bayramlarda akrabaların ziyaret edilmesi dinin hangi işlevine örnektir?",
+     "o": [
+      "Toplumsal dayanışmayı güçlendirmek",
+      "Bilimsel bilgi üretmek",
+      "Ekonomik büyüme sağlamak",
+      "Siyasi yönetim kurmak"
+     ],
+     "d": 0,
+     "c": "Ortak değerler toplumu birbirine bağlar."
     }
    ]
   },
@@ -110,12 +156,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hz. Yusuf'un babası Hz. Yakup'tur; kardeşleri onu kıskanıp kuyuya attı.</li><li>Mısır'da haksız yere zindana atıldı ama dürüstlüğünü ve sabrını korudu.</li><li>Hükümdarın rüyasını 7 bolluk ve 7 kıtlık yılı olarak yorumladı; kıtlıkta halkı kurtardı, kardeşlerini affetti.</li><li><b>Asr suresi</b> (103. sure, 3 ayet): iman edip iyi işler yapan, hakkı ve sabrı tavsiye edenler dışında insan ziyandadır.</li></ul>"
+    },
+    {
      "b": "Hz. Yusuf (a.s.)",
      "h": "<ul><li>Babası <b>Hz. Yakup</b>'tur. Kardeşleri onu kıskanıp <b>kuyuya</b> attı.</li><li>Bir kervan onu buldu ve <b>Mısır</b>'a götürdü.</li><li>Haksız yere suçlanarak <b>zindana</b> atıldı; orada da dürüstlüğünü ve sabrını korudu.</li><li><b>Rüya yorumlama</b> yeteneği sayesinde hükümdarın rüyasını yorumladı (7 bolluk, 7 kıtlık yılı).</li><li>Mısır'ın hazinesinden sorumlu yönetici oldu; kıtlık yıllarında halkı açlıktan kurtardı.</li><li>Kardeşlerini <b>affetti</b> ve ailesine kavuştu.</li></ul><p>Kur'an bu kıssayı \"kıssaların en güzeli\" (<b>ahsenü'l-kasas</b>) olarak anar.</p>"
     },
     {
      "b": "Asr suresi (103. sure, 3 ayet)",
      "h": "<p>Anlamı: \"Asra (zamana) yemin olsun ki insan gerçekten ziyandadır. Ancak iman edenler, salih amel işleyenler, birbirlerine <b>hakkı</b> tavsiye edenler ve birbirlerine <b>sabrı</b> tavsiye edenler başka.\"</p><table class='t'><tr><th>Ziyandan kurtulmanın yolları</th></tr><tr><td>İman etmek</td></tr><tr><td>Salih amel (iyi işler) yapmak</td></tr><tr><td>Hakkı tavsiye etmek</td></tr><tr><td>Sabrı tavsiye etmek</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Hz. Yusuf kıssasının dersleri: sabır, iffet, dürüstlük ve <b>affedicilik</b>.</li><li>Asr suresi <b>zamanın</b> değerine dikkat çeker.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -191,6 +245,44 @@
       "3"
      ],
      "c": "Asr suresi 3 ayettir."
+    },
+    {
+     "s": "Hz. Yusuf'un kardeşlerine karşı tutumu hangi erdeme örnektir?",
+     "o": [
+      "Affedicilik",
+      "Kıskançlık",
+      "İntikam",
+      "Cimrilik"
+     ],
+     "d": 0,
+     "c": "Kendisine kötülük eden kardeşlerini affetti."
+    },
+    {
+     "s": "Asr suresine göre iman edip iyi işler yapanlar ziyanda değildir.",
+     "dy": true,
+     "c": "Sure bu kişileri ayrı tutar."
+    },
+    {
+     "s": "Hz. Yusuf hangi ülkede yönetici olmuştur?",
+     "o": [
+      "Mısır",
+      "Medyen",
+      "Yemen",
+      "Habeşistan"
+     ],
+     "d": 0,
+     "c": "Mısır'ın hazinesinden sorumlu oldu."
+    },
+    {
+     "s": "Asr suresinin ana mesajı hangisidir?",
+     "o": [
+      "Zamanı iman ve iyilikle değerlendirmek",
+      "Ticarette ölçüyü tam yapmak",
+      "Hac ibadetini yerine getirmek",
+      "Oruç tutmak"
+     ],
+     "d": 0,
+     "c": "Zaman, iman ve salih amelle değerlendirilmelidir."
     }
    ]
   }

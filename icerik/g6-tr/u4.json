@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Hikâye</b> gerçek ya da gerçeğe uygun olaylar; <b>masal</b> olağanüstü olaylar, belirsiz yer ve zaman; <b>fabl</b> hayvanların konuştuğu, ders veren hikâye.</li><li><b>Anı</b>: yazarın kendi yaşadığı geçmiş olaylar. <b>Günlük</b>: her gün yazılan, tarihli kişisel notlar.</li><li><b>Haber</b>: 5N1K sorularına cevap verir, nesnel dille yazılır. <b>Mektup</b>: tarih, hitap, imza.</li><li><b>Bilgilendirici metin</b> bir konuda bilgi verir; <b>talimat</b> bir işin nasıl yapılacağını adım adım anlatır.</li></ul>"
+    },
+    {
      "b": "Öyküleyici türler",
      "h": "<table class='t'><tr><th>Tür</th><th>Özellik</th></tr><tr><td>Hikâye</td><td>Gerçek ya da gerçeğe uygun olayları anlatır; olay, kişi, yer, zaman</td></tr><tr><td>Masal</td><td>Olağanüstü olaylar, belirsiz yer ve zaman; \"Bir varmış bir yokmuş\" tekerlemesi</td></tr><tr><td>Fabl</td><td>Hayvanların konuşturulduğu, sonunda ders veren kısa hikâye</td></tr><tr><td>Anı (hatıra)</td><td>Yazarın kendi yaşadığı, geçmişte kalmış olayları anlatması; 1. kişi</td></tr></table>"
     },
     {
      "b": "Kişisel ve bilgilendirici türler",
      "h": "<table class='t'><tr><th>Tür</th><th>Özellik</th></tr><tr><td>Günlük</td><td>Günü gününe tutulan, tarih atılan kişisel yazı</td></tr><tr><td>Mektup</td><td>Uzaktaki birine yazılan; tarih, hitap, selamlama, imza bölümleri</td></tr><tr><td>Kılavuz (rehber) metin</td><td>Bir işin nasıl yapılacağını adım adım anlatır</td></tr><tr><td>Haber</td><td>Güncel bir olayı 5N1K sorularına cevap vererek nesnel anlatır</td></tr></table><p class='not'>Anı ile günlük karıştırılmamalıdır: Günlük o günün olaylarını anlatır ve tarih atılır; anı ise yıllar sonra geçmişi hatırlayarak yazılır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Haber metinleri <b>nesnel</b> olmalıdır.</li><li>Anı geçmişte yaşanmış olayları, günlük o günün olaylarını anlatır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -93,6 +101,44 @@
       "5n1k"
      ],
      "c": "5N1K."
+    },
+    {
+     "s": "Hayvanların konuşturulduğu ve sonunda ders verilen kısa hikâyeye ne denir?",
+     "o": [
+      "Fabl",
+      "Anı",
+      "Haber",
+      "Günlük"
+     ],
+     "d": 0,
+     "c": "Fabl."
+    },
+    {
+     "s": "5N1K sorularına cevap veren metin türü hangisidir?",
+     "o": [
+      "Haber",
+      "Masal",
+      "Şiir",
+      "Fabl"
+     ],
+     "d": 0,
+     "c": "Haber metinleri ne, nerede, ne zaman, nasıl, niçin, kim sorularını cevaplar."
+    },
+    {
+     "s": "Günlük, tarih atılarak yazılır.",
+     "dy": true,
+     "c": "Her yazının başında tarih bulunur."
+    },
+    {
+     "s": "Bir yemek tarifi hangi metin türüne örnektir?",
+     "o": [
+      "Talimat",
+      "Masal",
+      "Anı",
+      "Fabl"
+     ],
+     "d": 0,
+     "c": "İşin nasıl yapılacağını adım adım anlatır."
     }
    ]
   },
@@ -104,12 +150,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Belirtili isim tamlaması</b>: tamlayan -ın, tamlanan -ı alır (okulun bahçesi).</li><li><b>Belirtisiz</b>: yalnız tamlanan ek alır (okul bahçesi). <b>Takısız</b>: ikisi de ek almaz (tahta kaşık).</li><li><b>Sıfat tamlaması</b>: sıfat + isim (güzel bahçe).</li><li>İlk isim <b>tamlayan</b>, ikinci isim <b>tamlanan</b>dır.</li></ul>"
+    },
+    {
      "b": "İsim tamlamaları",
      "h": "<p>İki ismin anlamca birbirini tamamlamasıyla oluşan söz grubudur. İlk isim <b>tamlayan</b>, ikinci isim <b>tamlanan</b>dır.</p><table class='t'><tr><th>Tür</th><th>Yapı</th><th>Örnek</th></tr><tr><td>Belirtili</td><td>Tamlayan -ın, tamlanan -ı alır</td><td>mahalle<b>nin</b> park<b>ı</b>, kapı<b>nın</b> kol<b>u</b></td></tr><tr><td>Belirtisiz</td><td>Yalnız tamlanan -ı alır</td><td>mahalle park<b>ı</b>, kapı kol<b>u</b></td></tr><tr><td>Takısız</td><td>İkisi de ek almaz; ilk isim ikincinin neyden yapıldığını bildirir</td><td>tahta kaşık, demir kapı, altın yüzük</td></tr></table>"
     },
     {
      "b": "Sıfat tamlaması",
      "h": "<p>Sıfat + isimden oluşan söz grubudur: <b>güzel</b> mahalle, <b>üç</b> komşu, <b>bu</b> sokak.</p><p class='not'>Takısız isim tamlaması ile sıfat tamlamasını karıştırma: \"tahta kaşık\"ta \"tahta\" bir isimdir (malzeme), \"eski kaşık\"ta \"eski\" bir sıfattır.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Takısız tamlamada ilk isim ikincinin <b>neyden yapıldığını</b> bildirir: demir kapı.</li><li>Belirtisiz tamlamada tamlayan <b>ek almaz</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -180,6 +234,44 @@
       "tamlayan"
      ],
      "c": "Tamlayan."
+    },
+    {
+     "s": "\"Altın yüzük\" hangi tamlamadır?",
+     "o": [
+      "Takısız isim tamlaması",
+      "Belirtili isim tamlaması",
+      "Belirtisiz isim tamlaması",
+      "Sıfat tamlaması"
+     ],
+     "d": 0,
+     "c": "Yüzük altından yapılmış."
+    },
+    {
+     "s": "\"Ayşe'nin çantası\" hangi tamlamadır?",
+     "o": [
+      "Belirtili isim tamlaması",
+      "Belirtisiz isim tamlaması",
+      "Takısız isim tamlaması",
+      "Sıfat tamlaması"
+     ],
+     "d": 0,
+     "c": "Tamlayan -nin, tamlanan -sı almış."
+    },
+    {
+     "s": "\"Kırmızı elma\" bir sıfat tamlamasıdır.",
+     "dy": true,
+     "c": "Sıfat + isim."
+    },
+    {
+     "s": "\"Kapı kolu\" tamlamasında tamlanan hangisidir?",
+     "o": [
+      "kolu",
+      "kapı",
+      "ikisi de",
+      "hiçbiri"
+     ],
+     "d": 0,
+     "c": "İkinci isim tamlanandır."
     }
    ]
   }

@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kur'an'ın ilk inen ayeti <b>\"Oku!\"</b> emriyle başlar; İslam bilime büyük önem verir.</li><li><b>Beytü'l-Hikme</b> (Bağdat, Abbasiler) çeviri ve araştırma merkeziydi.</li><li><b>Nizamiye Medreseleri</b> Selçuklularda kurulan düzenli eğitim kurumlarıydı.</li><li>Rasathaneler: Merağa, Semerkand (Uluğ Bey), İstanbul (Takiyüddin).</li></ul>"
+    },
+    {
      "b": "Bilime verilen önem",
      "h": "<p>Kur'an'ın ilk inen ayeti <b>\"Oku!\"</b> emriyle başlar. Kur'an insanı evreni gözlemlemeye ve düşünmeye çağırır. Peygamberimiz ilim öğrenmeyi her Müslümana görev saymıştır. Bu anlayış Müslümanları bilim yapmaya yöneltmiştir.</p>"
     },
     {
      "b": "Bilim ve kültür kurumları",
      "h": "<table class='t'><tr><th>Kurum</th><th>Yer ve özellik</th></tr><tr><td>Beytü'l-Hikme</td><td>Bağdat (Abbasiler): çeviri, araştırma ve kütüphane merkezi</td></tr><tr><td>Nizamiye Medreseleri</td><td>Selçuklular döneminde kurulan düzenli eğitim kurumları</td></tr><tr><td>Endülüs (Kurtuba)</td><td>Büyük kütüphaneleri ve üniversiteleriyle Avrupa'yı etkileyen merkez</td></tr><tr><td>Rasathaneler</td><td>Merağa, Semerkand (Uluğ Bey), İstanbul (Takiyüddin) gözlemevleri</td></tr><tr><td>Vakıflar</td><td>Medrese, kütüphane, şifahane gibi kurumları ayakta tutan yardım kuruluşları</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Beytü'l-Hikme Abbasilere, Nizamiye Medreseleri <b>Selçuklulara</b> aittir.</li><li>Vakıflar medrese, kütüphane ve hastanelerin yaşamasını sağlamıştır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -100,6 +108,38 @@
       "gözlemevi"
      ],
      "c": "Rasathane."
+    },
+    {
+     "s": "Endülüs'te büyük kütüphaneleriyle Avrupa'yı etkileyen şehir hangisidir?",
+     "o": [
+      "Kurtuba",
+      "Bağdat",
+      "Semerkand",
+      "Merağa"
+     ],
+     "d": 0,
+     "c": "Kurtuba (Córdoba) önemli bir bilim merkeziydi."
+    },
+    {
+     "s": "Uluğ Bey Semerkand'da rasathane kurdurmuştur.",
+     "dy": true,
+     "c": "Uluğ Bey hükümdar ve gök bilimcidir."
+    },
+    {
+     "s": "İstanbul'da rasathane kuran gök bilimci kimdir?",
+     "o": [
+      "Takiyüddin",
+      "Harezmî",
+      "İbn Sina",
+      "Farabi"
+     ],
+     "d": 0,
+     "c": "Takiyüddin 16. yüzyılda İstanbul'da rasathane kurdu."
+    },
+    {
+     "s": "İslam medeniyetinde vakıflar eğitim kurumlarını desteklemiştir.",
+     "dy": true,
+     "c": "Medrese ve kütüphaneler vakıflarla yaşadı."
     }
    ]
   },
@@ -111,8 +151,16 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Harezmî</b>: cebirin kurucusu; \"algoritma\" adından gelir.</li><li><b>İbn Sina</b>: El-Kanun fi't-Tıb; <b>Farabi</b>: Muallim-i Sani; <b>Biruni</b>: Dünya'nın çevresini hesapladı.</li><li><b>İbn Heysem</b>: optik; <b>Cezerî</b>: otomatik makineler; <b>Piri Reis</b>: 1513 dünya haritası, Kitab-ı Bahriye.</li><li><b>Akşemseddin</b>: hastalıklara gözle görülmeyen canlıların yol açtığını söyledi.</li></ul>"
+    },
+    {
      "b": "Bilim insanları ve katkıları",
      "h": "<table class='t'><tr><th>Bilim insanı</th><th>Alan</th><th>Katkısı</th></tr><tr><td>Harezmî</td><td>Matematik</td><td>Cebirin kurucusu; \"algoritma\" kelimesi onun adından gelir</td></tr><tr><td>İbn Sina</td><td>Tıp, felsefe</td><td>El-Kanun fi't-Tıb yüzyıllarca tıp kitabı olarak okutuldu</td></tr><tr><td>Biruni</td><td>Astronomi, coğrafya</td><td>Dünya'nın çevresini hesapladı</td></tr><tr><td>Farabi</td><td>Felsefe, musiki</td><td>\"Muallim-i Sani\" (İkinci Öğretmen) olarak anılır</td></tr><tr><td>İbn Heysem</td><td>Fizik (optik)</td><td>Görmenin ışıkla nasıl oluştuğunu açıkladı</td></tr><tr><td>Cezerî</td><td>Mekanik</td><td>Otomatik çalışan makineler tasarladı; sibernetiğin öncülerinden</td></tr><tr><td>Piri Reis</td><td>Denizcilik, harita</td><td>1513 tarihli dünya haritası ve Kitab-ı Bahriye</td></tr><tr><td>Akşemseddin</td><td>Tıp</td><td>Hastalıklara gözle görülmeyen canlıların yol açtığını ileri sürdü</td></tr><tr><td>Ali Kuşçu</td><td>Astronomi, matematik</td><td>İstanbul'da astronomi ve matematik dersleri verdi</td></tr><tr><td>İbn Haldun</td><td>Tarih, toplum bilimi</td><td>Mukaddime adlı eseriyle sosyolojinin öncüsü sayılır</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Muallim-i Sani (İkinci Öğretmen) <b>Farabi</b>'dir; İbn Sina değildir.</li><li>Kitab-ı Bahriye Piri Reis'in denizcilik kitabıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -188,6 +236,44 @@
       "piri reis"
      ],
      "c": "Piri Reis."
+    },
+    {
+     "s": "\"Algoritma\" kelimesi hangi bilginin adından gelir?",
+     "o": [
+      "Harezmî",
+      "Biruni",
+      "Cezerî",
+      "İbn Heysem"
+     ],
+     "d": 0,
+     "c": "Harezmî'nin Latince adı algoritma kelimesine dönüştü."
+    },
+    {
+     "s": "İbn Heysem optik alanında çalışmıştır.",
+     "dy": true,
+     "c": "Görmenin ışıkla nasıl oluştuğunu açıkladı."
+    },
+    {
+     "s": "Dünya'nın çevresini hesaplayan bilgin kimdir?",
+     "o": [
+      "Biruni",
+      "Farabi",
+      "Akşemseddin",
+      "Piri Reis"
+     ],
+     "d": 0,
+     "c": "Biruni astronomi ve coğrafyada çalıştı."
+    },
+    {
+     "s": "Kitab-ı Bahriye adlı eser kime aittir?",
+     "o": [
+      "Piri Reis",
+      "Cezerî",
+      "Harezmî",
+      "İbn Sina"
+     ],
+     "d": 0,
+     "c": "Piri Reis'in denizcilik kitabıdır."
     }
    ]
   }

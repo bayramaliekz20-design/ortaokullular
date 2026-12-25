@@ -25,6 +25,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Eşeyli üreme</b>: dişi ve erkek üreme hücreleri birleşir; yavrular farklıdır.</li><li><b>Eşeysiz üreme</b>: tek ata; yavrular atasıyla aynıdır (bölünme, tomurcuklanma, vejetatif, rejenerasyon).</li><li>Çiçekte polenler başçıkta üretilir; polenlerin dişi organa taşınmasına <b>tozlaşma</b> denir.</li><li>Kelebek tam başkalaşım (yumurta → tırtıl → pupa → ergin) geçirir.</li></ul>"
+    },
+    {
      "b": "Eşeyli ve eşeysiz üreme",
      "h": "<table class='t'><tr><th>Özellik</th><th>Eşeyli üreme</th><th>Eşeysiz üreme</th></tr><tr><td>Üreme hücresi</td><td>Dişi ve erkek üreme hücreleri birleşir (döllenme)</td><td>Üreme hücresi gerekmez, tek ata</td></tr><tr><td>Yavrular</td><td>Atalarından ve birbirinden farklı</td><td>Atasıyla aynı özellikte</td></tr><tr><td>Örnek</td><td>İnsan, kuş, çiçekli bitkiler</td><td>Bakteri (bölünme), maya (tomurcuklanma), çilek (vegetatif), deniz yıldızı (rejenerasyon)</td></tr></table>"
     },
@@ -35,6 +39,10 @@
     {
      "b": "Hayvanlarda büyüme ve gelişme",
      "h": "<p>Bazı hayvanlar yumurtadan çıktıktan sonra ergine benzemez ve <b>başkalaşım (metamorfoz)</b> geçirir:</p><ul><li><b>Tam başkalaşım</b>: yumurta → larva (tırtıl) → pupa (koza) → ergin (kelebek)</li><li><b>Yarım başkalaşım</b>: yumurta → nimf → ergin (çekirge)</li><li>Kurbağa: yumurta → iribaş → kurbağa</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Eşeysiz üremede yavrular atasının <b>aynısıdır</b>.</li><li>Tohumun çimlenmesi için su, uygun sıcaklık ve oksijen gerekir; <b>ışık zorunlu değildir</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -105,6 +113,44 @@
       "tozlaşma"
      ],
      "c": "Tozlaşma."
+    },
+    {
+     "s": "Bakterilerin ikiye ayrılarak çoğalması hangi üreme şeklidir?",
+     "o": [
+      "Bölünme",
+      "Tomurcuklanma",
+      "Rejenerasyon",
+      "Döllenme"
+     ],
+     "d": 0,
+     "c": "Bölünerek çoğalma."
+    },
+    {
+     "s": "Eşeyli üremede yavrular atalarından farklı özellikler taşıyabilir.",
+     "dy": true,
+     "c": "İki atanın özellikleri karışır."
+    },
+    {
+     "s": "Kurbağanın yumurtadan çıkıp iribaş olarak yaşaması ve sonra kurbağaya dönüşmesine ne denir?",
+     "o": [
+      "Başkalaşım",
+      "Tozlaşma",
+      "Çimlenme",
+      "Bölünme"
+     ],
+     "d": 0,
+     "c": "Kurbağa başkalaşım geçirir."
+    },
+    {
+     "s": "Çiçeğin dişi organında tohumların oluştuğu kısım hangisidir?",
+     "o": [
+      "Yumurtalık",
+      "Başçık",
+      "Taç yaprak",
+      "Çanak yaprak"
+     ],
+     "d": 0,
+     "c": "Döllenme sonrası yumurtalıkta tohum oluşur."
     }
    ]
   },
@@ -117,12 +163,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İnsanda üreme eşeylidir: sperm ve yumurta birleşir (döllenme), <b>zigot</b> oluşur.</li><li>Üreme sisteminin görevi neslin devamını sağlamaktır.</li><li><b>Ergenlik</b> çocukluktan yetişkinliğe geçiştir; değişimleri hormonlar düzenler.</li><li>Ergenlikte bedensel değişimlerin yanında duygusal değişimler de yaşanır.</li></ul>"
+    },
+    {
      "b": "Üreme sistemi",
      "h": "<p>İnsanda üreme <b>eşeylidir</b>. Erkek üreme hücresi <b>sperm</b>, dişi üreme hücresi <b>yumurta</b>dır; bunların birleşmesine <b>döllenme</b> denir. Döllenmiş yumurta (<b>zigot</b>) gelişerek bebeği oluşturur.</p><p>Üreme sisteminin görevi neslin devamını sağlamaktır. Üreme organlarının olgunlaşması <b>ergenlik</b> döneminde gerçekleşir.</p>"
     },
     {
      "b": "Ergenlik",
      "h": "<p><b>Ergenlik</b>, çocukluktan yetişkinliğe geçiş dönemidir. Kızlarda genellikle erkeklerden biraz daha erken başlar.</p><table class='t'><tr><th>Bedensel değişimler</th><th>Ruhsal-duygusal değişimler</th></tr><tr><td>Boy ve kilonun hızla artması</td><td>Duygu durumunun sık değişmesi</td></tr><tr><td>Ses tonunun değişmesi</td><td>Bağımsız olma isteği</td></tr><tr><td>Terlemenin ve sivilcelerin artması</td><td>Arkadaş grubunun önem kazanması</td></tr><tr><td>Vücut şeklinin değişmesi</td><td>Dış görünüşe ilgi</td></tr></table><p>Bu değişimler <b>normaldir</b>; hormonlar tarafından düzenlenir. Dengeli beslenme, uyku, kişisel temizlik ve güvenilir yetişkinlerle konuşmak önemlidir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ergenlik herkeste <b>aynı yaşta</b> başlamaz.</li><li>Duygu değişimleri ergenliğin doğal bir parçasıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -194,6 +248,44 @@
       "ergenlik"
      ],
      "c": "Ergenlik."
+    },
+    {
+     "s": "Ergenlikteki değişimleri düzenleyen yapılar hangileridir?",
+     "o": [
+      "Hormonlar",
+      "Vitaminler",
+      "Kemikler",
+      "Kaslar"
+     ],
+     "d": 0,
+     "c": "Hormonlar."
+    },
+    {
+     "s": "Ergenlikte duygusal değişimler de yaşanabilir.",
+     "dy": true,
+     "c": "Ruhsal değişimler doğaldır."
+    },
+    {
+     "s": "Ergenlik döneminde sağlıklı olmak için hangisi yapılmalıdır?",
+     "o": [
+      "Dengeli beslenmek ve düzenli uyumak",
+      "Kahvaltıyı atlamak",
+      "Hiç hareket etmemek",
+      "Gece geç saatlere kadar ekrana bakmak"
+     ],
+     "d": 0,
+     "c": "Beslenme ve uyku önemlidir."
+    },
+    {
+     "s": "Sperm ve yumurtanın birleşmesine ne denir?",
+     "o": [
+      "Döllenme",
+      "Tozlaşma",
+      "Bölünme",
+      "Ergenlik"
+     ],
+     "d": 0,
+     "c": "Döllenme."
     }
    ]
   },
@@ -207,6 +299,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Beyin düşünme ve istemli hareketleri, <b>beyincik</b> dengeyi, <b>omurilik soğanı</b> kalp atışı ve solunumu yönetir.</li><li>Omurilik refleks merkezidir; refleks düşünmeden verilen hızlı tepkidir.</li><li>Hormonlar iç salgı bezlerinden salgılanır: hipofiz (büyüme), tiroit (iyot gerekir), böbrek üstü (adrenalin), pankreas (insülin).</li></ul>"
+    },
+    {
      "b": "Sinir sistemi",
      "h": "<table class='t'><tr><th>Bölüm</th><th>Yapı</th><th>Görev</th></tr><tr><td>Merkezi sinir sistemi</td><td>Beyin</td><td>Düşünme, öğrenme, hafıza, istemli hareketler</td></tr><tr><td></td><td>Beyincik</td><td>Denge ve hareketlerin uyumu</td></tr><tr><td></td><td>Omurilik soğanı</td><td>Kalp atışı, solunum gibi istemsiz olaylar</td></tr><tr><td></td><td>Omurilik</td><td>Beyinle vücut arasında iletişim; refleksler</td></tr><tr><td>Çevresel sinir sistemi</td><td>Sinirler</td><td>Duyu organlarından bilgi taşır, kaslara emir iletir</td></tr></table><p><b>Refleks</b>: Düşünmeden, çok hızlı verilen tepki (sıcak sobaya değince elin çekilmesi). Refleksin merkezi <b>omurilik</b>tir.</p>"
     },
@@ -217,6 +313,10 @@
     {
      "b": "Sağlık",
      "h": "<ul><li>Yeterli uyku, dengeli beslenme (iyotlu tuz)</li><li>Başı koruyan kask ve emniyet kemeri</li><li>Bağımlılık yapan maddelerden uzak durmak</li><li>Stresle başa çıkma, spor</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Refleksler beyinde düşünülerek <b>verilmez</b>; omurilik yönetir.</li><li>Denge = <b>beyincik</b>; kalp atışı = omurilik soğanı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -287,6 +387,44 @@
       "adrenalin"
      ],
      "c": "Böbrek üstü bezinden adrenalin."
+    },
+    {
+     "s": "Kan şekerini düzenleyen insülin hormonu hangi bezden salgılanır?",
+     "o": [
+      "Pankreas",
+      "Tiroit",
+      "Hipofiz",
+      "Böbrek üstü bezi"
+     ],
+     "d": 0,
+     "c": "İnsülin pankreastan."
+    },
+    {
+     "s": "Sıcak bir yere dokunduğumuzda elimizi hemen çekmemiz bir reflekstir.",
+     "dy": true,
+     "c": "Düşünmeden verilen tepki."
+    },
+    {
+     "s": "Düşünme ve öğrenme hangi yapının görevidir?",
+     "o": [
+      "Beyin",
+      "Beyincik",
+      "Omurilik",
+      "Omurilik soğanı"
+     ],
+     "d": 0,
+     "c": "Beyin."
+    },
+    {
+     "s": "Adrenalin hormonu hangi bezden salgılanır?",
+     "o": [
+      "Böbrek üstü bezi",
+      "Pankreas",
+      "Tiroit",
+      "Hipofiz"
+     ],
+     "d": 0,
+     "c": "Heyecan hormonu adrenalin."
     }
    ]
   }

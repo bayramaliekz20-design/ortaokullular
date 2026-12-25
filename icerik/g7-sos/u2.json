@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Küreselleşme</b>: ulaşım ve iletişimin gelişmesiyle mal, bilgi, insan ve kültür alışverişinin artması.</li><li>Olumlu: bilgiye hızlı erişim, ticaret, bilimsel iş birliği. Olumsuz: yerel kültürlerin zayıflaması, salgınların hızlı yayılması.</li><li>Türkiye BM, NATO, G20 gibi kuruluşlara üyedir; insani yardımda ve arabuluculukta etkindir.</li><li>İklim değişikliği gibi küresel sorunlar ülkelerin iş birliğini gerektirir.</li></ul>"
+    },
+    {
      "b": "Küreselleşme",
      "h": "<p><b>Küreselleşme</b>; ulaşım ve iletişim teknolojilerinin gelişmesiyle ülkeler arasında mal, para, bilgi, insan ve kültür alışverişinin artması, dünyanın birbirine bağlı hâle gelmesidir.</p><table class='t'><tr><th>Olumlu etkiler</th><th>Olumsuz etkiler</th></tr><tr><td>Bilgi ve teknolojiye hızlı erişim</td><td>Yerel kültürlerin ve dillerin zayıflaması</td></tr><tr><td>Ticaretin ve turizmin gelişmesi</td><td>Salgın hastalıkların hızla yayılması</td></tr><tr><td>Bilimsel iş birliği</td><td>Çevre sorunlarının artması</td></tr><tr><td>Ürün çeşitliliği</td><td>Ülkeler arası gelir farkının artması</td></tr></table>"
     },
     {
      "b": "Küresel sorunlar ve Türkiye",
      "h": "<p>Küresel sorunlar: iklim değişikliği, savaşlar, göç ve mülteciler, açlık ve kuraklık, salgın hastalıklar, terör.</p><p>Türkiye'nin rolü:</p><ul><li>Dünyada en çok mülteci barındıran ülkelerden biridir.</li><li><b>İnsani yardım</b>: AFAD, Kızılay, TİKA ile afet ve savaş bölgelerine yardım.</li><li><b>Arabuluculuk</b>: 2022 Karadeniz Tahıl Koridoru anlaşmasında arabuluculuk yaptı.</li><li>BM, NATO, G20, İslam İşbirliği Teşkilatı, Türk Devletleri Teşkilatı gibi kuruluşlara üyedir.</li><li>Sıfır Atık hareketi ile çevre sorunlarına katkı.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Küreselleşmenin <b>hem olumlu hem olumsuz</b> sonuçları vardır.</li><li>İklim değişikliği yerel değil, <b>küresel</b> bir sorundur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "karadeniz"
      ],
      "c": "Karadeniz."
+    },
+    {
+     "s": "Hangisi küreselleşmenin olumlu etkisidir?",
+     "o": [
+      "Bilgiye hızlı erişim",
+      "Yerel dillerin zayıflaması",
+      "Salgınların hızla yayılması",
+      "Çevre kirliliğinin artması"
+     ],
+     "d": 0,
+     "c": "İletişim teknolojileriyle bilgi hızla yayılır."
+    },
+    {
+     "s": "Türkiye NATO üyesidir.",
+     "dy": true,
+     "c": "Türkiye 1952'den beri NATO üyesidir."
+    },
+    {
+     "s": "Bir salgının kısa sürede birçok ülkeye yayılması küreselleşmenin hangi yönünü gösterir?",
+     "o": [
+      "Olumsuz",
+      "Olumlu",
+      "Ekonomik büyüme",
+      "Kültürel zenginlik"
+     ],
+     "d": 0,
+     "c": "Yoğun ulaşım salgınları hızla yayar."
+    },
+    {
+     "s": "Küresel sorunların çözümü için en uygun yol hangisidir?",
+     "o": [
+      "Ülkelerin iş birliği yapması",
+      "Her ülkenin sınırlarını kapatması",
+      "Sorunları görmezden gelmek",
+      "Yalnızca bir ülkenin çalışması"
+     ],
+     "d": 0,
+     "c": "Küresel sorun ortak çözüm ister."
     }
    ]
   }

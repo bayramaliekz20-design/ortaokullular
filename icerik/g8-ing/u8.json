@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>do the dishes / laundry / ironing; make the bed; take out the rubbish.</li><li>tidy the room, vacuum the carpet, dust the furniture, set/clear the table, water the plants, feed the pet.</li><li>make a mess = dağınıklık yapmak.</li></ul>"
+    },
+    {
      "b": "Ev işleri kelimeleri",
      "h": "<table class='t'><tr><th>İfade</th><th>Anlamı</th></tr><tr><td>do the dishes / wash the dishes</td><td>bulaşık yıkamak</td></tr><tr><td>do the laundry</td><td>çamaşır yıkamak</td></tr><tr><td>do the ironing</td><td>ütü yapmak</td></tr><tr><td>make the bed</td><td>yatağı toplamak</td></tr><tr><td>take out the rubbish</td><td>çöpü çıkarmak</td></tr><tr><td>tidy (up) the room</td><td>odayı toplamak</td></tr><tr><td>vacuum the carpet</td><td>halıyı süpürmek</td></tr><tr><td>dust the furniture</td><td>mobilyaların tozunu almak</td></tr><tr><td>set / lay the table</td><td>sofrayı kurmak</td></tr><tr><td>clear the table</td><td>sofrayı kaldırmak</td></tr><tr><td>water the plants</td><td>çiçekleri sulamak</td></tr><tr><td>feed the pet</td><td>evcil hayvanı beslemek</td></tr></table>"
     },
     {
      "b": "do mı make mi?",
      "h": "<ul><li><b>do</b>: the dishes, the laundry, the ironing, the shopping, homework</li><li><b>make</b>: the bed, breakfast, a cake, a mess (dağınıklık)</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yatak toplamak <b>make</b> the bed'dir (do değil).</li><li>Sofrayı kurmak <b>set</b>, kaldırmak <b>clear</b> the table'dır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -100,6 +108,44 @@
       "make"
      ],
      "c": "\"make a mess\" kalıbı (made: geçmiş hali)."
+    },
+    {
+     "s": "\"After dinner, I ____ the table.\" (sofrayı kaldırmak)",
+     "o": [
+      "clear",
+      "set",
+      "make",
+      "do"
+     ],
+     "d": 0,
+     "c": "clear the table."
+    },
+    {
+     "s": "\"I ____ my bed every morning.\"",
+     "o": [
+      "make",
+      "do",
+      "take",
+      "set"
+     ],
+     "d": 0,
+     "c": "make the bed."
+    },
+    {
+     "s": "\"feed the cat\" kediyi beslemek demektir.",
+     "dy": true,
+     "c": "feed = beslemek."
+    },
+    {
+     "s": "Which chore do we do with an <b>iron</b>?",
+     "o": [
+      "do the ironing",
+      "do the dishes",
+      "water the plants",
+      "dust the furniture"
+     ],
+     "d": 0,
+     "c": "Ütü yapmak."
     }
    ]
   },
@@ -112,12 +158,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>have to / has to</b>: zorunda olmak (dışarıdan zorunluluk).</li><li><b>must</b>: kural ya da kişisel karar; <b>mustn't</b>: yasak.</li><li><b>don't have to</b>: zorunda değil, gerek yok.</li></ul>"
+    },
+    {
      "b": "Anlamlar",
      "h": "<table class='t'><tr><th>Yapı</th><th>Anlamı</th><th>Örnek</th></tr><tr><td>have to / has to</td><td>zorunda olmak (dışarıdan zorunluluk)</td><td>I have to tidy my room. Mum says so.</td></tr><tr><td>must</td><td>zorunda olmak (kural, kişisel karar)</td><td>You must wear a seat belt.</td></tr><tr><td>don't have to / doesn't have to</td><td>zorunda değil (gerek yok)</td><td>I don't have to cook. My dad cooks.</td></tr><tr><td>mustn't</td><td>yasak</td><td>You mustn't play with fire.</td></tr></table>"
     },
     {
      "b": "Görev dağılımı ve sıklık",
      "h": "<ul><li>Who <b>is responsible for</b> feeding the cat? — My brother is.</li><li>I <b>help</b> my mother <b>with</b> the dishes.</li><li>I <b>never</b> do the ironing, but I <b>always</b> make my bed.</li></ul><p class='not'>Dikkat: <b>don't have to</b> ile <b>mustn't</b> çok farklıdır: biri \"gerek yok\", öteki \"yasak\" demektir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>mustn't</b> (yasak) ile <b>don't have to</b> (gerek yok) aynı şey değildir.</li><li>He/she ile <b>has to</b> ve <b>doesn't have to</b> kullanılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -193,6 +247,44 @@
       "with"
      ],
      "c": "\"help someone with something\"."
+    },
+    {
+     "s": "\"Tomorrow is Sunday. I ____ get up early.\"",
+     "o": [
+      "don't have to",
+      "mustn't",
+      "must",
+      "has to"
+     ],
+     "d": 0,
+     "c": "Gerek yok: don't have to."
+    },
+    {
+     "s": "\"You ____ run in the corridor. It's dangerous.\"",
+     "o": [
+      "mustn't",
+      "don't have to",
+      "have to",
+      "has to"
+     ],
+     "d": 0,
+     "c": "Yasak: mustn't."
+    },
+    {
+     "s": "\"He has to walk the dog.\" cümlesi doğrudur.",
+     "dy": true,
+     "c": "He ile has to."
+    },
+    {
+     "s": "\"My brother ____ take out the rubbish every evening.\"",
+     "o": [
+      "has to",
+      "have to",
+      "must to",
+      "don't have to"
+     ],
+     "d": 0,
+     "c": "Tekil özne: has to."
     }
    ]
   }

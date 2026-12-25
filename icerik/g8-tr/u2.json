@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Gerçek anlam ilk akla gelen anlamdır; <b>mecaz</b> anlamda kelime gerçek anlamından tamamen uzaklaşır.</li><li>Yan anlam gerçek anlamla bağını korur (masanın ayağı); terim anlam bir bilim dalına özgüdür (açı).</li><li>Benzetme: \"aslan gibi\". Kişileştirme: insana özgü özelliği başka varlığa verme. Konuşturma: insan dışındaki varlığı konuşturma.</li><li>Abartma, karşıtlık ve konuşturma da sık sorulan sanatlardır.</li></ul>"
+    },
+    {
      "b": "Gerçek, mecaz, terim anlam",
      "h": "<ul><li><b>Gerçek anlam:</b> Kelimenin akla gelen ilk anlamı. <i>Keskin bıçak</i></li><li><b>Yan anlam:</b> Gerçek anlamla ilgisi koparılmadan kazanılan anlam. <i>Masanın ayağı</i></li><li><b>Mecaz anlam:</b> Gerçek anlamdan tamamen uzaklaşma. <i>Keskin zekâ</i>, <i>soğuk insan</i></li><li><b>Terim anlam:</b> Bir bilim, sanat ya da meslek dalına özgü anlam. <i>Açı</i> (matematik), <i>perde</i> (tiyatro)</li></ul><p>Bilinmeyen kelimenin anlamı cümledeki ipuçlarından (<b>bağlam</b>) tahmin edilir.</p>"
     },
     {
      "b": "Söz sanatları",
      "h": "<table class='t'><tr><th>Sanat</th><th>Tanım</th><th>Örnek</th></tr><tr><td><b>Benzetme (teşbih)</b></td><td>Bir varlığı, bir yönden daha güçlü olan başka bir varlığa benzetme</td><td>Aslan gibi asker</td></tr><tr><td><b>Kişileştirme (teşhis)</b></td><td>İnsan dışındaki varlıklara insan özelliği verme</td><td>Rüzgâr ağaçlarla fısıldaşıyordu.</td></tr><tr><td><b>Konuşturma (intak)</b></td><td>İnsan dışındaki varlıkları konuşturma</td><td>Dağ dedi ki: \"Ben buradayım.\"</td></tr><tr><td><b>Karşıtlık (tezat)</b></td><td>Zıt kavramları bir arada kullanma</td><td>Ağlarım hatıra geldikçe güldüğüm günler</td></tr></table><div class='box warn'><b>Dikkat</b>Konuşturma varsa kişileştirme de vardır; ama kişileştirmenin olduğu her yerde konuşturma olmaz.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Konuşturmanın olduğu her yerde kişileştirme de vardır; ama her kişileştirmede konuşturma <b>yoktur</b>.</li><li>\"gibi\" ile kurulan söz benzetmedir; benzeyen ve benzetilen ikisi de vardır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -119,6 +127,22 @@
      ],
      "d": 0,
      "c": "Ağaç konuşuyor."
+    },
+    {
+     "s": "\"Bu çocuk bir yıldız gibi parlıyor.\" cümlesinde hangi söz sanatı vardır?",
+     "o": [
+      "Benzetme",
+      "Konuşturma",
+      "Karşıtlık",
+      "Kişileştirme"
+     ],
+     "d": 0,
+     "c": "Çocuk yıldıza \"gibi\" ile benzetilmiştir."
+    },
+    {
+     "s": "\"Bin kere söyledim.\" cümlesinde abartma vardır.",
+     "dy": true,
+     "c": "Söylenen sayı abartılmıştır."
     }
    ]
   },
@@ -130,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Önce <b>yüklem</b> bulunur; öteki ögeler yükleme soru sorularak bulunur.</li><li>Özne: kim? ne? — Belirtili nesne: neyi? kimi? — Belirtisiz nesne: ne?</li><li>Dolaylı tümleç: nereye? nerede? nereden? kime? — Zarf tümleci: nasıl? ne zaman? niçin? ne kadar?</li><li>Gizli özne yüklemin kişi ekinden anlaşılır: \"Geldim\" → (ben).</li></ul>"
+    },
+    {
      "b": "Temel ögeler",
      "h": "<p>Cümle ögeleri bulunurken <b>önce yüklem</b> bulunur, diğer ögeler yükleme soru sorularak belirlenir.</p><ul><li><b>Yüklem:</b> İş, oluş, hareket ya da yargı bildiren temel öge. Genellikle sondadır.</li><li><b>Özne:</b> İşi yapan ya da yargının ilgili olduğu varlık. \"Kim? / Ne?\" Yükleme \"-an, -en\" eki getirilerek sorulur: <i>Gelen kim?</i></li></ul><p><b>Gizli özne:</b> Yüklemin kişi ekinden anlaşılır. <i>Okula erken geldim.</i> → (Ben)</p>"
     },
     {
      "b": "Yardımcı ögeler",
      "h": "<table class='t'><tr><th>Öge</th><th>Soru</th><th>Örnek</th></tr><tr><td>Belirtili nesne</td><td>Neyi? Kimi?</td><td><b>Kitabı</b> okudum.</td></tr><tr><td>Belirtisiz nesne</td><td>Ne?</td><td><b>Kitap</b> okudum.</td></tr><tr><td>Dolaylı tümleç (yer tamlayıcısı)</td><td>Nereye? Nerede? Nereden? Kime? Kimde? Kimden?</td><td><b>Okula</b> gitti.</td></tr><tr><td>Zarf tümleci</td><td>Ne zaman? Nasıl? Niçin? Ne kadar?</td><td><b>Dün akşam</b> geldi.</td></tr></table><div class='box key'><b>İpucu</b>Edat tümleci (ile, için, gibi…) 8. sınıfta zarf tümleci olarak kabul edilir. Ara söz ve cümle dışı unsurlar öge sayılmaz.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"-den\" eki alan kelime genellikle <b>dolaylı tümleçtir</b>; zarf tümleci sanma.</li><li>\"Kitap okudum\" belirtisiz nesne, \"Kitabı okudum\" belirtili nesnedir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -232,6 +264,22 @@
      ],
      "d": 0,
      "c": "Ne okudum? Kitap (eksiz)."
+    },
+    {
+     "s": "\"Annem dün akşam pazardan taze sebze aldı.\" cümlesinde \"pazardan\" hangi ögedir?",
+     "o": [
+      "Dolaylı tümleç",
+      "Zarf tümleci",
+      "Nesne",
+      "Özne"
+     ],
+     "d": 0,
+     "c": "Nereden aldı? → pazardan: dolaylı tümleç."
+    },
+    {
+     "s": "\"Kardeşim okula koşarak gitti.\" cümlesinde \"koşarak\" zarf tümlecidir.",
+     "dy": true,
+     "c": "Nasıl gitti? → koşarak."
     }
    ]
   }

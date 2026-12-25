@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>What does she look like?</b> dış görünüşü sorar: tall, slim, curly hair, green eyes.</li><li><b>What is she like?</b> kişiliği sorar: friendly, generous, shy, honest.</li><li>Görünüş kelimeleri: bald (kel), beard (sakal), moustache (bıyık), medium height.</li></ul>"
+    },
+    {
      "b": "Look like / be like",
      "h": "<table class='t'><tr><th>Soru</th><th>Ne sorar?</th><th>Cevap</th></tr><tr><td>What does she look like?</td><td>Dış görünüş</td><td>She is tall and slim, with curly hair and green eyes.</td></tr><tr><td>What is she like?</td><td>Kişilik</td><td>She is friendly and generous.</td></tr></table><p>Görünüş: <i>slim, overweight, medium height, curly/straight/wavy hair, bald (kel), beard (sakal), moustache (bıyık), freckles (çil)</i>.</p>"
     },
     {
      "b": "Kişilik sıfatları",
      "h": "<table class='t'><tr><th>Olumlu</th><th>Türkçe</th><th>Olumsuz</th><th>Türkçe</th></tr><tr><td>generous</td><td>cömert</td><td>selfish</td><td>bencil</td></tr><tr><td>outgoing</td><td>dışa dönük</td><td>shy</td><td>utangaç</td></tr><tr><td>honest</td><td>dürüst</td><td>mean</td><td>cimri/kaba</td></tr><tr><td>hard-working</td><td>çalışkan</td><td>lazy</td><td>tembel</td></tr><tr><td>easygoing</td><td>uysal, rahat</td><td>stubborn</td><td>inatçı</td></tr><tr><td>funny</td><td>komik</td><td>arrogant</td><td>kibirli</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"What is he like?\" görünüşü değil, <b>kişiliği</b> sorar.</li><li><b>shy</b> utangaç, <b>outgoing</b> dışa dönüktür.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "honest"
      ],
      "c": "Honest."
+    },
+    {
+     "s": "\"What is your brother like?\" — \"____\"",
+     "o": [
+      "He is kind and funny.",
+      "He is tall and slim.",
+      "He has short hair.",
+      "He has a beard."
+     ],
+     "d": 0,
+     "c": "Kişilik sorusu."
+    },
+    {
+     "s": "\"He has hair on his face, under his nose.\" — He has a ____.",
+     "o": [
+      "moustache",
+      "bald",
+      "beard",
+      "curly"
+     ],
+     "d": 0,
+     "c": "Burun altındaki kıl: moustache (bıyık)."
+    },
+    {
+     "s": "\"She has wavy hair.\" bir dış görünüş cümlesidir.",
+     "dy": true,
+     "c": "Saç tipi görünüştür."
+    },
+    {
+     "s": "\"She always tells the truth.\" — She is ____.",
+     "o": [
+      "honest",
+      "lazy",
+      "selfish",
+      "rude"
+     ],
+     "d": 0,
+     "c": "Dürüst."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kısa sıfat: slim → slimmer than; -y ile biten: friendly → friendlier than.</li><li>Uzun sıfat: outgoing → more outgoing than. Düzensiz: good → better, bad → worse.</li><li>Benzerlik: look like (benzemek). Sebep: because.</li></ul>"
+    },
+    {
      "b": "Comparatives",
      "h": "<table class='t'><tr><th>Sıfat</th><th>Comparative</th></tr><tr><td>slim</td><td>slimmer than</td></tr><tr><td>friendly</td><td>friendlier than</td></tr><tr><td>outgoing</td><td>more outgoing than</td></tr><tr><td>good / bad</td><td>better / worse than</td></tr></table><p><i>My cousin is <b>more outgoing than</b> me; she has a lot of friends. He is <b>slimmer than</b> his brother.</i></p>"
     },
     {
      "b": "Sebep bildirme: because",
      "h": "<p>Açıklama yaparken <b>because</b> kullanırız: <i>She can play basketball well <b>because</b> she is tall. He has a lot of friends <b>because</b> he is outgoing.</i></p><p>Benzerlik: <i>She looks like her mother.</i> (Annesine benziyor.) Zıtlık: <i>but</i>: <i>He is clever <b>but</b> lazy.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tek heceli, sessizle biten sıfatlarda son harf ikilenir: slim → sli<b>mm</b>er, big → bi<b>gg</b>er.</li><li>Comparative'den sonra <b>than</b> gelir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "friendlier"
      ],
      "c": "Friendlier."
+    },
+    {
+     "s": "\"My father is ____ than my mother.\" (tall)",
+     "o": [
+      "taller",
+      "more tall",
+      "tallest",
+      "tall"
+     ],
+     "d": 0,
+     "c": "tall → taller than."
+    },
+    {
+     "s": "\"Ali is ____ than Veli.\" (hardworking)",
+     "o": [
+      "more hardworking",
+      "hardworkinger",
+      "most hardworking",
+      "hardworking"
+     ],
+     "d": 0,
+     "c": "Uzun sıfat: more."
+    },
+    {
+     "s": "\"bad\" sıfatının comparative hâli \"worse\"tür.",
+     "dy": true,
+     "c": "Düzensiz: bad → worse."
+    },
+    {
+     "s": "\"She looks ____ her mother. They both have blue eyes.\"",
+     "o": [
+      "like",
+      "as",
+      "than",
+      "for"
+     ],
+     "d": 0,
+     "c": "look like = benzemek."
     }
    ]
   }

@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Fiiller: chop/slice (doğramak), peel (soymak), grate (rendelemek), mix/stir (karıştırmak).</li><li>Pişirme: boil (haşlamak), fry (kızartmak), bake (fırında pişirmek); pour (dökmek), add (eklemek).</li><li>Ölçüler: a cup of, a glass of, a tablespoon of, a teaspoon of, a pinch of salt.</li></ul>"
+    },
+    {
      "b": "Mutfak fiilleri",
      "h": "<table class='t'><tr><th>Fiil</th><th>Anlamı</th></tr><tr><td>chop / slice</td><td>doğramak / dilimlemek</td></tr><tr><td>peel</td><td>kabuğunu soymak</td></tr><tr><td>grate</td><td>rendelemek</td></tr><tr><td>mix / stir</td><td>karıştırmak</td></tr><tr><td>boil</td><td>kaynatmak, haşlamak</td></tr><tr><td>fry</td><td>kızartmak</td></tr><tr><td>bake</td><td>fırında pişirmek</td></tr><tr><td>pour</td><td>dökmek</td></tr><tr><td>add</td><td>eklemek</td></tr><tr><td>serve</td><td>servis etmek</td></tr></table>"
     },
     {
      "b": "Ölçü ve malzemeler",
      "h": "<p>Sayılamayan malzemeler ölçü kelimeleriyle anlatılır:</p><table class='t'><tr><th>Ölçü</th><th>Örnek</th></tr><tr><td>a cup of</td><td>a cup of flour (bir su bardağı un)</td></tr><tr><td>a glass of</td><td>a glass of milk</td></tr><tr><td>a tablespoon of</td><td>a tablespoon of oil (bir yemek kaşığı yağ)</td></tr><tr><td>a teaspoon of</td><td>a teaspoon of salt (bir çay kaşığı tuz)</td></tr><tr><td>a pinch of</td><td>a pinch of pepper (bir tutam biber)</td></tr><tr><td>a slice of</td><td>a slice of bread</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>boil</b> suda haşlamak, <b>fry</b> yağda kızartmaktır.</li><li>Un, süt, şeker gibi sayılamayanlar ölçü kelimesiyle sayılır: a cup of flour.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -102,6 +110,44 @@
       "peel"
      ],
      "c": "peel = kabuğunu soymak."
+    },
+    {
+     "s": "We ____ potatoes in oil to make chips.",
+     "o": [
+      "fry",
+      "boil",
+      "grate",
+      "pour"
+     ],
+     "d": 0,
+     "c": "Yağda kızartmak: fry."
+    },
+    {
+     "s": "\"a ____ of salt\" (bir tutam tuz)",
+     "o": [
+      "pinch",
+      "glass",
+      "cup",
+      "slice"
+     ],
+     "d": 0,
+     "c": "a pinch of salt."
+    },
+    {
+     "s": "\"stir\" karıştırmak anlamına gelir.",
+     "dy": true,
+     "c": "stir = karıştırmak."
+    },
+    {
+     "s": "We ____ the cake in the oven for 30 minutes.",
+     "o": [
+      "bake",
+      "fry",
+      "peel",
+      "chop"
+     ],
+     "d": 0,
+     "c": "Fırında pişirmek: bake."
     }
    ]
   },
@@ -114,12 +160,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sıralama: First → Then / Next / After that → Finally.</li><li>Edilgen (passive): <b>am/is/are + V3</b>. İşi kimin yaptığı önemli değilse kullanılır.</li><li>Örnek: We chop the onions. → The onions <b>are chopped</b>.</li></ul>"
+    },
+    {
      "b": "Sıralama ifadeleri (Sequencing)",
      "h": "<table class='t'><tr><th>Sıra</th><th>İfadeler</th></tr><tr><td>Başlangıç</td><td>First / Firstly / First of all</td></tr><tr><td>Devam</td><td>Second / Then / Next / After that</td></tr><tr><td>Bitiş</td><td>Finally / Lastly / In the end</td></tr></table><p>Tarif örneği: <i><b>First</b>, chop the onions. <b>Then</b>, fry them in oil. <b>After that</b>, add the tomatoes. <b>Finally</b>, serve it hot.</i></p>"
     },
     {
      "b": "Edilgen yapı (Passive voice — simple present)",
      "h": "<p>Bir işi <b>kimin yaptığı önemli değilse</b> edilgen yapı kullanılır: <b>am/is/are + V3</b>.</p><table class='t'><tr><th>Etken</th><th>Edilgen</th></tr><tr><td>We chop the onions.</td><td>The onions <b>are chopped</b>.</td></tr><tr><td>We add the salt.</td><td>The salt <b>is added</b>.</td></tr><tr><td>They bake the cake for 30 minutes.</td><td>The cake <b>is baked</b> for 30 minutes.</td></tr></table><p class='not'>Tekil özne → <b>is</b>, çoğul özne → <b>are</b>. Sık kullanılan V3'ler: chopped, boiled, fried, baked, mixed, poured, added, served, cut, put.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Tekil özneyle <b>is</b>, çoğulla <b>are</b>: Sugar is added / The eggs are boiled.</li><li>Düzensiz fiillerin V3'ünü bil: cut → cut, put → put, fry → fried.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -198,6 +252,44 @@
       "fried"
      ],
      "c": "fry → fried (y → i + ed)."
+    },
+    {
+     "s": "\"The eggs ____ for ten minutes.\"",
+     "o": [
+      "are boiled",
+      "is boiled",
+      "boil",
+      "boiling"
+     ],
+     "d": 0,
+     "c": "Çoğul özne + are + V3."
+    },
+    {
+     "s": "\"The cake ____ in the oven.\"",
+     "o": [
+      "is baked",
+      "are baked",
+      "bakes",
+      "baking"
+     ],
+     "d": 0,
+     "c": "Tekil özne + is + V3."
+    },
+    {
+     "s": "\"After that\" bir sıralama ifadesidir.",
+     "dy": true,
+     "c": "Sonraki adımı gösterir."
+    },
+    {
+     "s": "Which word is used for the <b>first</b> step?",
+     "o": [
+      "First of all",
+      "Finally",
+      "In the end",
+      "Lastly"
+     ],
+     "d": 0,
+     "c": "Başlangıç: First of all."
     }
    ]
   }

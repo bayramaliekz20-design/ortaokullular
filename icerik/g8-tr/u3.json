@@ -16,12 +16,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Deyim</b>: genellikle mecazlı kalıp söz; anlatımı güçlendirir (etekleri zil çalmak).</li><li><b>Atasözü</b>: söyleyeni belli olmayan, öğüt veren, tam yargı bildiren söz.</li><li><b>Özdeyiş</b>: söyleyeni belli olan düşündürücü söz.</li></ul>"
+    },
+    {
      "b": "Farkları",
      "h": "<table class='t'><tr><th></th><th>Deyim</th><th>Atasözü</th><th>Özdeyiş (vecize)</th></tr><tr><td>Söyleyeni</td><td>Belli değil</td><td>Belli değil, halkın ortak malı</td><td><b>Belli</b> bir kişi</td></tr><tr><td>Yapısı</td><td>Genellikle mastar ya da kalıp söz; çoğu mecaz</td><td>Tam bir yargı bildiren cümle</td><td>Yargı bildiren cümle</td></tr><tr><td>Amacı</td><td>Anlatımı güçlendirmek</td><td>Öğüt vermek, ders çıkarmak</td><td>Düşünce aktarmak</td></tr><tr><td>Örnek</td><td>Etekleri zil çalmak</td><td>Damlaya damlaya göl olur.</td><td>\"Hayatta en hakiki mürşit ilimdir.\" (Atatürk)</td></tr></table>"
     },
     {
      "b": "Metne katkısı",
      "h": "<p>Deyim ve atasözleri anlatımı <b>kısaltır, güçlendirir ve etkileyici kılar</b>; yazarın düşüncesini destekleyen bir kanıt işlevi görür. Bir paragrafın ana düşüncesi çoğu zaman bir atasözüyle özetlenebilir.</p><p>Erdemlerle ilgili bazı atasözleri: <i>Doğru söyleyeni dokuz köyden kovarlar.</i> · <i>İyilik eden iyilik bulur.</i> · <i>Komşu komşunun külüne muhtaçtır.</i> · <i>Tatlı dil yılanı deliğinden çıkarır.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Atasözünde tam bir yargı vardır; deyimler çoğunlukla <b>mastarla</b> biter (-mak, -mek).</li><li>Atasözü ile özdeyişi ayırmanın yolu söyleyenin belli olup olmadığıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -117,6 +125,22 @@
      ],
      "d": 3,
      "c": "Atasözü."
+    },
+    {
+     "s": "\"İşini son ana bırakmadan zamanında yapmalısın.\" düşüncesine en uygun atasözü hangisidir?",
+     "o": [
+      "Bugünün işini yarına bırakma.",
+      "Damlaya damlaya göl olur.",
+      "Sakla samanı gelir zamanı.",
+      "Üzüm üzüme baka baka kararır."
+     ],
+     "d": 0,
+     "c": "İşi ertelememe öğüdü."
+    },
+    {
+     "s": "\"Göz atmak\" bir deyimdir.",
+     "dy": true,
+     "c": "\"Kısaca bakmak\" anlamında kalıplaşmış sözdür."
     }
    ]
   },
@@ -129,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Neden-sonuç</b>: eylem gerçekleşmiştir (\"Yağmur yağdığı için maç ertelendi\").</li><li><b>Amaç-sonuç</b>: eylem hedeflenir, henüz gerçekleşmemiştir (\"Kazanmak için çalışıyor\").</li><li><b>Koşul-sonuç</b>: \"-sa/-se\" ile kurulur.</li><li>Nesnel yargı kanıtlanabilir; öznel yargı kişiden kişiye değişir.</li></ul>"
+    },
+    {
      "b": "Anlam ilişkileri",
      "h": "<table class='t'><tr><th>İlişki</th><th>İpucu</th><th>Örnek</th></tr><tr><td><b>Neden-sonuç</b></td><td>-den, için, çünkü, diye, -ınca</td><td>Yağmur yağdığı <b>için</b> maç ertelendi.</td></tr><tr><td><b>Amaç-sonuç</b></td><td>için, diye, -mak üzere (henüz gerçekleşmemiş amaç)</td><td>Sınavı kazanmak <b>için</b> çalışıyor.</td></tr><tr><td><b>Koşul-sonuç</b></td><td>-sa, -se, -dıkça, -madıkça</td><td>Erken yatarsan dinç uyanırsın.</td></tr><tr><td><b>Karşılaştırma</b></td><td>daha, en, -den, gibi, kadar</td><td>Bu kitap ötekinden daha sürükleyici.</td></tr></table><div class='box key'><b>Ayırt etme</b>Neden-sonuçta eylem <b>gerçekleşmiştir</b>, amaç-sonuçta ise <b>hedeflenir</b>. \"Niçin?\" sorusunun cevabı sebepse neden-sonuç, hedefse amaç-sonuçtur.</div>"
     },
     {
      "b": "Öznel ve nesnel yargı",
      "h": "<p><b>Nesnel</b> yargı kanıtlanabilir, kişiden kişiye değişmez: <i>Türkiye'nin başkenti Ankara'dır.</i></p><p><b>Öznel</b> yargı kişisel görüş içerir, tartışılabilir: <i>Ankara en güzel şehirdir.</i></p><p>Cümlede ayrıca <b>örtülü anlam</b> (söylenmeden anlaşılan) olabilir: <i>Bu yıl da kitap fuarına gittik.</i> → Daha önce de gidilmiş.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"için\" hem neden hem amaç bildirebilir; sonucun <b>gerçekleşip gerçekleşmediğine</b> bak.</li><li>\"Bence, güzel, en iyi\" gibi kelimeler cümleyi öznel yapar.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -212,6 +244,33 @@
      ],
      "d": 0,
      "c": "daha, -den."
+    },
+    {
+     "s": "\"Hasta olduğu için okula gelemedi.\" cümlesinde hangi anlam ilişkisi vardır?",
+     "o": [
+      "Neden-sonuç",
+      "Amaç-sonuç",
+      "Koşul-sonuç",
+      "Karşılaştırma"
+     ],
+     "d": 0,
+     "c": "Hastalık gerçekleşmiş bir nedendir."
+    },
+    {
+     "s": "\"Türkiye'nin başkenti Ankara'dır.\" nesnel bir yargıdır.",
+     "dy": true,
+     "c": "Kanıtlanabilir bilgi."
+    },
+    {
+     "s": "Hangisinde amaç-sonuç ilişkisi vardır?",
+     "o": [
+      "Sağlıklı olmak için spor yapıyor.",
+      "Yağmur yağınca yollar ıslandı.",
+      "Çalışırsan başarırsın.",
+      "Yorulduğu için erken yattı."
+     ],
+     "d": 0,
+     "c": "Sağlıklı olmak hedeflenen bir amaçtır."
     }
    ]
   }

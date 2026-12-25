@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>tiger (Asya ormanları), panda (Çin, bambu), polar bear (Kutup), cheetah (savana), koala ve kangaroo (Avustralya).</li><li>carnivore et yiyen, herbivore ot yiyen hayvandır.</li><li>endangered nesli tehlikede, extinct nesli tükenmiş demektir; habitat yaşam alanıdır.</li></ul>"
+    },
+    {
      "b": "Hayvanlar ve özellikleri",
      "h": "<table class='t'><tr><th>Hayvan</th><th>Yaşam alanı</th><th>Beslenme</th></tr><tr><td>tiger</td><td>Asian forests</td><td>meat (carnivore)</td></tr><tr><td>panda</td><td>bamboo forests (China)</td><td>bamboo (herbivore)</td></tr><tr><td>polar bear</td><td>the Arctic</td><td>fish, seals</td></tr><tr><td>cheetah</td><td>savanna (Africa)</td><td>meat</td></tr><tr><td>koala</td><td>Australia</td><td>eucalyptus leaves</td></tr><tr><td>kangaroo</td><td>Australia</td><td>grass</td></tr></table><p><i>Where do tigers live? — They live in Asia. What do pandas eat? — They eat bamboo.</i></p>"
     },
     {
      "b": "Nesli tükenen hayvanlar",
      "h": "<p><b>extinct</b> (nesli tükenmiş), <b>endangered</b> (nesli tehlikede), <i>hunt (avlamak), habitat (yaşam alanı), wildlife (yaban hayatı), poacher (kaçak avcı)</i>.</p><p><i>Dinosaurs are extinct. Pandas are endangered.</i></p><p>Hayvanların alışkanlıkları geniş zamanla anlatılır: <i>Tigers usually hunt during the day.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>extinct</b> (tükenmiş) ile <b>endangered</b> (tehlikede) aynı değildir.</li><li>Kanguru ve koala <b>Avustralya</b>'da yaşar.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "a habitat"
      ],
      "c": "Habitat."
+    },
+    {
+     "s": "Cheetahs live in ____.",
+     "o": [
+      "the savanna",
+      "the Arctic",
+      "bamboo forests",
+      "the ocean"
+     ],
+     "d": 0,
+     "c": "Çita Afrika savanasında yaşar."
+    },
+    {
+     "s": "An animal that eats only plants is a ____.",
+     "o": [
+      "herbivore",
+      "carnivore",
+      "hunter",
+      "poacher"
+     ],
+     "d": 0,
+     "c": "Ot yiyen: herbivore."
+    },
+    {
+     "s": "Koalas eat eucalyptus leaves.",
+     "dy": true,
+     "c": "Koalalar okaliptüs yaprağı yer."
+    },
+    {
+     "s": "Dinosaurs are ____. They don't live today.",
+     "o": [
+      "extinct",
+      "endangered",
+      "wild",
+      "healthy"
+     ],
+     "d": 0,
+     "c": "Nesli tükenmiş."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Tavsiye: <b>should / shouldn't + V1</b>.</li><li>Geçmişteki sebep: Some animals became extinct because people hunted them.</li><li>Önlemler: build national parks, stop poaching, protect habitats.</li></ul>"
+    },
+    {
      "b": "Should / shouldn't",
      "h": "<table class='t'><tr><th>Yapı</th><th>Örnek</th></tr><tr><td>should + fiil</td><td>We should protect wild animals.</td></tr><tr><td>shouldn't + fiil</td><td>We shouldn't hunt them.</td></tr><tr><td>Soru</td><td>What should we do to protect wildlife?</td></tr></table>"
     },
     {
      "b": "Geçmişte ne oldu? (sebep)",
      "h": "<p><i>Some animals <b>became</b> extinct <b>because</b> people <b>hunted</b> them. People <b>destroyed</b> their habitats.</i></p><p>Önlemler: <i>build national parks, stop hunting, plant trees, don't buy animal products like ivory (fildişi)</i>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>should'dan sonra <b>to</b> gelmez: should protect (should to protect değil).</li><li>poacher = kaçak avcı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "a poacher"
      ],
      "c": "Poacher."
+    },
+    {
+     "s": "\"We ____ protect the habitats of wild animals.\"",
+     "o": [
+      "should",
+      "shouldn't",
+      "didn't",
+      "wasn't"
+     ],
+     "d": 0,
+     "c": "Tavsiye: should."
+    },
+    {
+     "s": "\"People ____ forests in the past, so many animals lost their homes.\"",
+     "o": [
+      "destroyed",
+      "destroy",
+      "destroys",
+      "destroying"
+     ],
+     "d": 0,
+     "c": "in the past → Past Simple."
+    },
+    {
+     "s": "\"We shouldn't buy products made from animal fur.\" bir tavsiye cümlesidir.",
+     "dy": true,
+     "c": "shouldn't = yapmamalıyız."
+    },
+    {
+     "s": "Which one helps wildlife?",
+     "o": [
+      "building national parks",
+      "hunting",
+      "cutting down forests",
+      "polluting rivers"
+     ],
+     "d": 0,
+     "c": "Milli parklar yaban hayatını korur."
     }
    ]
   }

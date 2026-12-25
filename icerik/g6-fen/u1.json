@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Güneş sistemi: Güneş, 8 gezegen, uydular, cüce gezegenler, asteroitler, kuyruklu yıldızlar.</li><li>Sıra: Merkür, Venüs, Dünya, Mars | asteroit kuşağı | Jüpiter, Satürn, Uranüs, Neptün.</li><li>İç gezegenler küçük ve kayalık; dış gezegenler büyük ve gazlıdır.</li><li>Gezegenler ışık <b>üretmez</b>, Güneş'ten aldıkları ışığı yansıtır.</li></ul>"
+    },
+    {
      "b": "Gezegenler",
      "h": "<p>Güneş sistemi; merkezde Güneş, onun etrafında dolanan <b>8 gezegen</b>, uydular, cüce gezegenler, asteroitler, kuyruklu yıldızlar ve göktaşlarından oluşur.</p><p>Güneş'e yakından uzağa: <b>Merkür, Venüs, Dünya, Mars</b> | asteroit kuşağı | <b>Jüpiter, Satürn, Uranüs, Neptün</b></p><table class='t'><tr><th>Grup</th><th>Gezegenler</th><th>Özellik</th></tr><tr><td>İç (karasal) gezegenler</td><td>Merkür, Venüs, Dünya, Mars</td><td>Küçük, katı ve kayalık yüzeyli</td></tr><tr><td>Dış (gaz) gezegenler</td><td>Jüpiter, Satürn, Uranüs, Neptün</td><td>Büyük, gazlardan oluşan, halkalı</td></tr></table>"
     },
     {
      "b": "İlginç bilgiler",
      "h": "<ul><li><b>En büyük</b>: Jüpiter. <b>En küçük</b>: Merkür.</li><li><b>En sıcak</b>: Venüs (kalın atmosferi ısıyı tutar).</li><li><b>Kızıl gezegen</b>: Mars (yüzeyindeki demir oksit).</li><li>Belirgin halkalarıyla ünlü: Satürn.</li><li>Gezegenler ışık kaynağı değildir; Güneş'ten aldıkları ışığı yansıtır.</li><li>Güneş'e uzaklık arttıkça dolanma süresi (yıl) uzar.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ay bir gezegen değil, Dünya'nın <b>uydusu</b>dur.</li><li>Asteroit kuşağı Mars ile Jüpiter arasındadır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "neptun"
      ],
      "c": "Neptün."
+    },
+    {
+     "s": "Asteroit kuşağı hangi iki gezegen arasındadır?",
+     "o": [
+      "Mars ve Jüpiter",
+      "Dünya ve Mars",
+      "Jüpiter ve Satürn",
+      "Venüs ve Dünya"
+     ],
+     "d": 0,
+     "c": "Mars ile Jüpiter arası."
+    },
+    {
+     "s": "Güneş kendi ışığını üreten bir yıldızdır.",
+     "dy": true,
+     "c": "Güneş bir yıldızdır."
+    },
+    {
+     "s": "Halkalarıyla en çok bilinen gezegen hangisidir?",
+     "o": [
+      "Satürn",
+      "Mars",
+      "Merkür",
+      "Venüs"
+     ],
+     "d": 0,
+     "c": "Satürn'ün belirgin halkaları vardır."
+    },
+    {
+     "s": "Güneş'e en yakın gezegen hangisidir?",
+     "o": [
+      "Merkür",
+      "Venüs",
+      "Dünya",
+      "Mars"
+     ],
+     "d": 0,
+     "c": "Merkür."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Güneş tutulması</b>: Güneş – Ay – Dünya; Ay'ın gölgesi Dünya'ya düşer; Yeni Ay evresinde, gündüz.</li><li><b>Ay tutulması</b>: Güneş – Dünya – Ay; Dünya'nın gölgesi Ay'a düşer; Dolunay evresinde, gece.</li><li>Güneş tutulması çıplak gözle <b>izlenmemelidir</b>; özel gözlük gerekir.</li></ul>"
+    },
+    {
      "b": "Güneş tutulması",
      "h": "<p>Ay, Güneş ile Dünya'nın <b>arasına</b> girdiğinde Ay'ın gölgesi Dünya'ya düşer ve Güneş Dünya'nın bazı yerlerinden görülemez.</p><p>Sıralama: <b>Güneş – Ay – Dünya</b>. Yalnız <b>Yeni Ay</b> evresinde ve <b>gündüz</b> gerçekleşir. Dünya'nın yalnızca küçük bir bölgesinden tam olarak görülür; birkaç dakika sürer.</p>"
     },
     {
      "b": "Ay tutulması",
      "h": "<p>Dünya, Güneş ile Ay'ın <b>arasına</b> girdiğinde Dünya'nın gölgesi Ay'ın üzerine düşer.</p><p>Sıralama: <b>Güneş – Dünya – Ay</b>. Yalnız <b>Dolunay</b> evresinde ve <b>gece</b> gerçekleşir. Gece yaşanan her yerden görülebilir; saatlerce sürebilir.</p><table class='t'><tr><th>Özellik</th><th>Güneş tutulması</th><th>Ay tutulması</th></tr><tr><td>Sıralama</td><td>Güneş-Ay-Dünya</td><td>Güneş-Dünya-Ay</td></tr><tr><td>Ay'ın evresi</td><td>Yeni Ay</td><td>Dolunay</td></tr><tr><td>Zaman</td><td>Gündüz</td><td>Gece</td></tr><tr><td>Gölgesi düşen</td><td>Ay'ın gölgesi Dünya'ya</td><td>Dünya'nın gölgesi Ay'a</td></tr></table><p>Ay'ın yörüngesi Dünya'nınkine göre biraz <b>eğik</b> olduğundan her ay tutulma olmaz.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Güneş tutulmasında araya giren <b>Ay</b>, Ay tutulmasında araya giren <b>Dünya</b>'dır.</li><li>Ay tutulması Dünya'nın gece yaşanan yarısından görülür.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "ay"
      ],
      "c": "Ay."
+    },
+    {
+     "s": "Ay tutulması sırasında sıralama hangisidir?",
+     "o": [
+      "Güneş – Dünya – Ay",
+      "Güneş – Ay – Dünya",
+      "Ay – Güneş – Dünya",
+      "Dünya – Güneş – Ay"
+     ],
+     "d": 0,
+     "c": "Dünya ortadadır."
+    },
+    {
+     "s": "Güneş tutulması Yeni Ay evresinde olur.",
+     "dy": true,
+     "c": "Ay, Güneş ile Dünya arasındadır."
+    },
+    {
+     "s": "Ay tutulmasında hangi gök cisminin gölgesi Ay'a düşer?",
+     "o": [
+      "Dünya",
+      "Güneş",
+      "Mars",
+      "Venüs"
+     ],
+     "d": 0,
+     "c": "Dünya'nın gölgesi."
+    },
+    {
+     "s": "Güneş tutulmasını güvenle izlemek için ne kullanılmalıdır?",
+     "o": [
+      "Özel tutulma gözlüğü",
+      "Güneş gözlüğü",
+      "Dürbün",
+      "Çıplak göz"
+     ],
+     "d": 0,
+     "c": "Özel filtreli gözlük gerekir."
     }
    ]
   }

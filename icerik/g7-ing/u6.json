@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İkram: Would you like some cake / a sandwich?</li><li>Kabul: Yes, please. / Sure, thanks! Ret: No, thanks. I'm full.</li><li>Parti kelimeleri: host (ev sahibi), guest (misafir), invitation card, decorate, candles.</li></ul>"
+    },
+    {
      "b": "Would you like …?",
      "h": "<table class='t'><tr><th>İkram/teklif</th><th>Kabul</th><th>Ret</th></tr><tr><td>Would you like some cake?</td><td>Yes, please. Just a little.</td><td>No, thanks. I am full.</td></tr><tr><td>Would you like a sandwich?</td><td>Yes, I'd love one.</td><td>No, thank you. I'm not hungry.</td></tr><tr><td>I'll get a juice. Would you like one?</td><td>Sure, thanks!</td><td>No, I'm fine, thanks.</td></tr></table>"
     },
     {
      "b": "Kutlama kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>guest / guest list</td><td>misafir / davetli listesi</td></tr><tr><td>decorate</td><td>süslemek</td></tr><tr><td>balloon</td><td>balon</td></tr><tr><td>candle</td><td>mum</td></tr><tr><td>invitation card</td><td>davetiye</td></tr><tr><td>surprise party</td><td>sürpriz parti</td></tr><tr><td>host</td><td>ev sahibi</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>host</b> partiyi veren ev sahibi, <b>guest</b> misafirdir.</li><li>Sayılamayanlarla <b>some</b>: some juice, some cake.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "invitation card"
      ],
      "c": "Card."
+    },
+    {
+     "s": "\"Would you like a cup of tea?\" — Which answer accepts?",
+     "o": [
+      "Yes, please.",
+      "No, thanks.",
+      "I'm full.",
+      "I'm fine, thanks."
+     ],
+     "d": 0,
+     "c": "Yes, please = kabul."
+    },
+    {
+     "s": "The person who gives the party is the ____.",
+     "o": [
+      "host",
+      "guest",
+      "waiter",
+      "visitor"
+     ],
+     "d": 0,
+     "c": "Ev sahibi: host."
+    },
+    {
+     "s": "\"No, thanks. I'm full.\" bir reddetme cevabıdır.",
+     "dy": true,
+     "c": "Teşekkür edip reddeder."
+    },
+    {
+     "s": "We ____ the room with balloons.",
+     "o": [
+      "decorated",
+      "invited",
+      "baked",
+      "sent"
+     ],
+     "d": 0,
+     "c": "Odayı balonlarla süsledik."
     }
    ]
   },
@@ -107,12 +153,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sıralama: First → Then → After that → Finally.</li><li>How many + sayılabilen (balloons, guests); How much + sayılamayan (milk, juice).</li><li>a few + sayılabilen, a little + sayılamayan; any olumsuz ve soruda.</li></ul>"
+    },
+    {
      "b": "Sıralama",
      "h": "<p>Bir partiyi hazırlamayı sıralı anlatırız: <i><b>First</b>, you should prepare a guest list. <b>Then</b>, you should decorate your place. <b>After that</b>, send the invitation cards. <b>Finally</b>, prepare lots of food.</i></p>"
     },
     {
      "b": "İhtiyaç ve miktar",
      "h": "<table class='t'><tr><th>Sayılabilen</th><th>Sayılamayan</th><th>Her ikisi</th></tr><tr><td>How many balloons do we need?</td><td>How much juice do we need?</td><td>some (olumlu), any (olumsuz/soru)</td></tr><tr><td>a few / many</td><td>a little / much</td><td>a lot of / lots of</td></tr></table><p><i>We need <b>some</b> paper plates. We don't need <b>any</b> candles. How <b>many</b> guests are there? How <b>much</b> cake do you want? — Just a little.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"How many milk\" yanlıştır; <b>How much milk</b> doğrudur.</li><li>a few balloons, a little sugar.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -185,6 +239,44 @@
       "lastly"
      ],
      "c": "Finally."
+    },
+    {
+     "s": "\"How ____ juice do we need?\"",
+     "o": [
+      "much",
+      "many",
+      "few",
+      "any"
+     ],
+     "d": 0,
+     "c": "Sayılamayan: much."
+    },
+    {
+     "s": "\"We need a ____ chairs for the guests.\"",
+     "o": [
+      "few",
+      "little",
+      "much",
+      "any"
+     ],
+     "d": 0,
+     "c": "Sayılabilen: a few."
+    },
+    {
+     "s": "\"How many guests are coming?\" cümlesi doğrudur.",
+     "dy": true,
+     "c": "guests sayılabilir."
+    },
+    {
+     "s": "\"There isn't ____ cake left.\"",
+     "o": [
+      "any",
+      "many",
+      "a few",
+      "some"
+     ],
+     "d": 0,
+     "c": "Olumsuzda any."
     }
    ]
   }

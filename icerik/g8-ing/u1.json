@@ -19,6 +19,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Davet: <b>Would you like to …? / Do you want to …? / Let's … / How about + V-ing?</b></li><li>Kabul: Sure! / That sounds great! / I'd love to.</li><li>Ret: Sorry, I can't. / I'd love to, but … + mazeret (I have to study).</li></ul>"
+    },
+    {
      "b": "Davet etme (Inviting)",
      "h": "<p>Bir arkadaşımızı bir etkinliğe çağırırken kibar kalıplar kullanırız:</p><table class='t'><tr><th>Kalıp</th><th>Örnek</th></tr><tr><td>Would you like to …?</td><td>Would you like to come to my birthday party?</td></tr><tr><td>Do you want to …?</td><td>Do you want to go to the cinema?</td></tr><tr><td>Let's …</td><td>Let's play football after school.</td></tr><tr><td>How about / What about + V-ing?</td><td>How about going to the park?</td></tr><tr><td>Are you free on …?</td><td>Are you free on Saturday?</td></tr></table>"
     },
@@ -29,6 +33,10 @@
     {
      "b": "Reddetme ve özür (Refusing)",
      "h": "<p>Reddederken genellikle önce özür dileriz, sonra bir <b>sebep (excuse)</b> söyleriz:</p><table class='t'><tr><th>İfade</th><th>Sebep örneği</th></tr><tr><td>Sorry, I can't. I have to study for my exam.</td><td>Sınava çalışmam gerekiyor</td></tr><tr><td>I'd love to, but I'm busy.</td><td>Meşgulüm</td></tr><tr><td>Unfortunately, I have other plans.</td><td>Başka planım var</td></tr><tr><td>Maybe another time.</td><td>Belki başka zaman</td></tr></table><p class='not'>İpucu: <b>I'd love to, but …</b> yapısında <i>but</i>'tan sonra mutlaka bir bahane gelir; bu cümle reddetmedir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>How about</b>'tan sonra fiil -ing alır: How about <b>going</b>…</li><li><b>Would you like</b>'tan sonra <b>to</b> + fiil gelir: Would you like <b>to come</b>…</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -107,6 +115,44 @@
       "to"
      ],
      "c": "\"Would you like\" fiilden önce \"to\" alır: would like to + V1."
+    },
+    {
+     "s": "\"Would you like to join us for dinner?\" — Which answer <b>refuses</b> the invitation?",
+     "o": [
+      "I'd love to, but I'm busy.",
+      "Sure, why not?",
+      "That sounds great!",
+      "Of course!"
+     ],
+     "d": 0,
+     "c": "\"but\" ile mazeret söylenerek reddedilir."
+    },
+    {
+     "s": "\"How about ____ to the museum on Sunday?\"",
+     "o": [
+      "going",
+      "go",
+      "to go",
+      "goes"
+     ],
+     "d": 0,
+     "c": "How about + V-ing."
+    },
+    {
+     "s": "\"Let's play tennis.\" bir davet/öneri cümlesidir.",
+     "dy": true,
+     "c": "Let's … öneri ve davet bildirir."
+    },
+    {
+     "s": "\"Are you ____ on Friday evening?\" — \"Yes, I am.\"",
+     "o": [
+      "free",
+      "busy",
+      "late",
+      "sorry"
+     ],
+     "d": 0,
+     "c": "Are you free…? = Boş musun?"
     }
    ]
   },
@@ -119,12 +165,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>İyi arkadaş: honest (dürüst), trustworthy (güvenilir), supportive (destekleyici), generous (cömert), caring (ilgili).</li><li>Olumsuz özellikler: selfish (bencil), rude (kaba), mean.</li><li>Kalıplar: get on well with (iyi geçinmek), have a lot in common (çok ortak yönü olmak).</li></ul>"
+    },
+    {
      "b": "İyi bir arkadaşın özellikleri",
      "h": "<table class='t'><tr><th>Sıfat</th><th>Anlamı</th><th>Örnek</th></tr><tr><td>honest</td><td>dürüst</td><td>She never tells lies. She is honest.</td></tr><tr><td>reliable / trustworthy</td><td>güvenilir</td><td>I can tell him my secrets. He is trustworthy.</td></tr><tr><td>supportive</td><td>destekleyici</td><td>She always helps me with my problems.</td></tr><tr><td>generous</td><td>cömert</td><td>He shares everything with his friends.</td></tr><tr><td>funny</td><td>komik</td><td>He tells jokes all the time.</td></tr><tr><td>caring</td><td>ilgili, şefkatli</td><td>She always asks how I feel.</td></tr><tr><td>selfish</td><td>bencil (olumsuz)</td><td>He only thinks about himself.</td></tr><tr><td>rude</td><td>kaba (olumsuz)</td><td>She never says \"please\".</td></tr></table>"
     },
     {
      "b": "Arkadaşı tanıtma ve sebep bildirme",
      "h": "<p>Birini anlatırken <b>because</b> (çünkü) ile sebep veririz:</p><ul><li><b>My best friend is Zeynep.</b> I like her <b>because</b> she is supportive.</li><li>We have a lot in common. We <b>both</b> like reading.</li><li>We have known each other <b>since</b> primary school.</li></ul><p>Faydalı ifadeler: <i>have a lot in common</i> (çok ortak yönü olmak), <i>get on well with</i> (iyi geçinmek), <i>keep a secret</i> (sır tutmak), <i>make friends</i> (arkadaş edinmek).</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>generous</b> cömert, <b>selfish</b> bencildir; zıt anlamlıdır.</li><li>\"in common\" kalıbında edat <b>in</b>'dir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -202,6 +256,44 @@
       "get"
      ],
      "c": "\"get on well with\" = iyi geçinmek."
+    },
+    {
+     "s": "\"He shares his lunch with everyone.\" — He is ____.",
+     "o": [
+      "generous",
+      "selfish",
+      "rude",
+      "lazy"
+     ],
+     "d": 0,
+     "c": "Paylaşan kişi cömerttir."
+    },
+    {
+     "s": "\"She always helps me when I have a problem.\" — She is ____.",
+     "o": [
+      "supportive",
+      "boring",
+      "mean",
+      "selfish"
+     ],
+     "d": 0,
+     "c": "Destekleyici."
+    },
+    {
+     "s": "\"rude\" kelimesi olumlu bir kişilik özelliğidir.",
+     "dy": false,
+     "c": "rude = kaba (olumsuz)."
+    },
+    {
+     "s": "Which one is the <b>opposite</b> of \"honest\"?",
+     "o": [
+      "dishonest",
+      "caring",
+      "funny",
+      "reliable"
+     ],
+     "d": 0,
+     "c": "dis- öneki zıt anlam verir."
     }
    ]
   }

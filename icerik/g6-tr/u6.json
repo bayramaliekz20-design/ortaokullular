@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Biyografi</b> başka bir kişinin hayatını 3. kişi ağzından anlatır; belgelere dayanır.</li><li><b>Otobiyografi</b> yazarın kendi hayatını 1. kişi ağzından anlatmasıdır.</li><li>İkisinde de olaylar genellikle doğumdan başlayarak kronolojik sırayla verilir.</li></ul>"
+    },
+    {
      "b": "Biyografi ve otobiyografi",
      "h": "<table class='t'><tr><th></th><th>Biyografi (yaşam öyküsü)</th><th>Otobiyografi (öz yaşam öyküsü)</th></tr><tr><td>Kimin hayatı?</td><td>Başka bir kişinin</td><td>Yazarın kendisinin</td></tr><tr><td>Anlatıcı</td><td>3. kişi (o)</td><td>1. kişi (ben)</td></tr><tr><td>Dayanak</td><td>Belgeler, mektuplar, tanıklıklar</td><td>Kendi anıları ve belgeleri</td></tr><tr><td>Örnek konu</td><td>Piri Reis'in hayatı</td><td>Bir sporcunun kendi hayatını yazması</td></tr></table>"
     },
     {
      "b": "Örnek ve değerlendirme",
      "h": "<p><i>Örnek (özgün):</i> \"Piri Reis 15. yüzyılın ikinci yarısında Gelibolu'da doğdu. Gençliğinde amcası Kemal Reis'in yanında denizciliği öğrendi. 1513'te çizdiği dünya haritasında Amerika kıyılarını da gösterdi. Kitab-ı Bahriye adlı eseri, denizcilere yol gösteren önemli bir kılavuzdur.\"</p><p><b>Değerlendirme</b>: Okuduğumuz metindeki kişinin <b>liderlik özelliklerini</b> (azim, cesaret, merak, iş birliği, sorumluluk) belirleyip örneklerle göstermek; metnin güvenilir kaynaklara dayanıp dayanmadığını sorgulamak.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Otobiyografi <b>1. kişi</b> (ben) ağzından yazılır.</li><li>Biyografide yazar anlatılan kişiden farklıdır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "yaşam öyküsü"
      ],
      "c": "Biyografi."
+    },
+    {
+     "s": "\"Ben 1990'da Ankara'da doğdum.\" cümlesiyle başlayan metin hangi türe örnek olabilir?",
+     "o": [
+      "Otobiyografi",
+      "Biyografi",
+      "Masal",
+      "Haber"
+     ],
+     "d": 0,
+     "c": "Yazar kendi hayatını anlatıyor."
+    },
+    {
+     "s": "Biyografi yazarken hangisinden yararlanılmaz?",
+     "o": [
+      "Hayal ürünü olaylardan",
+      "Mektuplardan",
+      "Belgelerden",
+      "Tanıkların anlattıklarından"
+     ],
+     "d": 0,
+     "c": "Biyografi gerçeğe dayanır."
+    },
+    {
+     "s": "Biyografide olaylar genellikle kronolojik sırayla anlatılır.",
+     "dy": true,
+     "c": "Doğumdan itibaren sırayla."
+    },
+    {
+     "s": "Bir yazarın Mimar Sinan'ın hayatını anlattığı eser hangi türdür?",
+     "o": [
+      "Biyografi",
+      "Otobiyografi",
+      "Günlük",
+      "Fabl"
+     ],
+     "d": 0,
+     "c": "Başkasının hayatı: biyografi."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Noktalı virgül</b>: ögeleri virgülle ayrılmış cümleleri ayırır.</li><li><b>Üç nokta</b>: tamamlanmamış cümle, sayılabilecek örneklerin devamı.</li><li><b>Yay ayraç</b>: açıklama, doğum-ölüm tarihleri. <b>Kısa çizgi</b>: \"arasında\" anlamı (Ankara-İstanbul).</li><li>Ölçü kısaltmalarına nokta konmaz: km, kg, cm.</li></ul>"
+    },
+    {
      "b": "Noktalama",
      "h": "<table class='t'><tr><th>İşaret</th><th>Kullanımı</th><th>Örnek</th></tr><tr><td>Noktalı virgül (;)</td><td>Ögeleri virgülle ayrılmış cümleleri birbirinden ayırır; tür ayırır</td><td>Sporcular: Naim, Halil; bilim insanları: Aziz Sancar, Cahit Arf.</td></tr><tr><td>Üç nokta (...)</td><td>Tamamlanmamış cümle, sayılabilecek örneklerin devamı</td><td>Kitap, defter, kalem...</td></tr><tr><td>Yay ayraç ( )</td><td>Açıklama, doğum-ölüm tarihleri</td><td>Mimar Sinan (1490-1588)</td></tr><tr><td>Kısa çizgi (-)</td><td>Arasında anlamı, satır sonu bölme</td><td>Ankara-İstanbul seferi</td></tr></table>"
     },
     {
      "b": "Kısaltmalar",
      "h": "<ul><li>Kurum adları büyük harflerle: TBMM, TDK, TSE, MEB</li><li>Kısaltmalara gelen ekler <b>son harfin okunuşuna</b> göre ve kesmeyle: TBMM'ye (me), TDK'nin (ke), TSE'ye</li><li>Ölçü birimleri: km, cm, kg (nokta konmaz); km'den</li><li>Unvanlar: Dr., Prof., Av. (nokta konur)</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Ankara-İstanbul\" ifadesindeki işaret <b>kısa çizgidir</b>.</li><li>Kurum kısaltmaları büyük harfle yazılır: TBMM, TDK.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "noktali virgul"
      ],
      "c": "Noktalı virgül."
+    },
+    {
+     "s": "\"Yunus Emre ( ) 1240-1321 ( ) büyük bir halk şairidir.\" boşluklara hangi işaret gelir?",
+     "o": [
+      "Yay ayraç",
+      "Tırnak işareti",
+      "Üç nokta",
+      "Noktalı virgül"
+     ],
+     "d": 0,
+     "c": "Doğum-ölüm tarihleri ayraç içinde yazılır."
+    },
+    {
+     "s": "Kısa çizgi \"arasında\" anlamı vermek için kullanılabilir.",
+     "dy": true,
+     "c": "Ankara-İzmir yolu."
+    },
+    {
+     "s": "\"Masada kitap, defter, kalem( )\" boşluğa hangi işaret gelir?",
+     "o": [
+      "Üç nokta",
+      "Noktalı virgül",
+      "Yay ayraç",
+      "Kısa çizgi"
+     ],
+     "d": 0,
+     "c": "Sayılabilecek örneklerin devamı."
+    },
+    {
+     "s": "\"Türkiye Büyük Millet Meclisi\" ifadesinin doğru kısaltması hangisidir?",
+     "o": [
+      "TBMM",
+      "T.B.M.M",
+      "Tbmm",
+      "tbmm."
+     ],
+     "d": 0,
+     "c": "Kurum kısaltmaları büyük harfle, noktasız yazılır."
     }
    ]
   }

@@ -22,12 +22,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kelimeler: download/upload, log in/log out, sign up, password, search engine, attachment.</li><li>Tavsiye: <b>should / shouldn't</b>; kural: <b>must / mustn't</b>.</li><li>Güvenlik: şifreni paylaşma, tanımadığın kişilerle buluşma, şüpheli bağlantıya tıklama.</li></ul>"
+    },
+    {
      "b": "İnternet kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>download / upload</td><td>indirmek / yüklemek</td></tr><tr><td>log in / log out</td><td>giriş yapmak / çıkış yapmak</td></tr><tr><td>sign up / register</td><td>kaydolmak</td></tr><tr><td>password</td><td>şifre</td></tr><tr><td>browse / surf the net</td><td>internette gezinmek</td></tr><tr><td>search engine</td><td>arama motoru</td></tr><tr><td>social media / post / share</td><td>sosyal medya / gönderi / paylaşmak</td></tr><tr><td>attachment</td><td>e-posta eki</td></tr><tr><td>cyberbullying</td><td>siber zorbalık</td></tr><tr><td>online / offline</td><td>çevrim içi / çevrim dışı</td></tr></table>"
     },
     {
      "b": "Güvenli internet kuralları",
      "h": "<p>Tavsiye ve kurallar için <b>should / shouldn't</b> ve <b>must / mustn't</b> kullanılır:</p><ul><li>You <b>should</b> use a strong password.</li><li>You <b>shouldn't</b> share your password with anyone.</li><li>You <b>mustn't</b> meet strangers you met online.</li><li>You <b>should</b> log out after using a shared computer.</li><li>You <b>shouldn't</b> open attachments from unknown people.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>log out</b> çıkış yapmak, <b>log in</b> giriş yapmaktır.</li><li>cyberbullying (siber zorbalık) gördüğünde bir yetişkine söylemelisin.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -105,6 +113,44 @@
       "sign"
      ],
      "c": "sign up = kaydolmak."
+    },
+    {
+     "s": "\"You ____ open emails from strangers.\"",
+     "o": [
+      "shouldn't",
+      "should",
+      "must",
+      "have to"
+     ],
+     "d": 0,
+     "c": "Tavsiye: tanımadık kişilerin e-postalarını açmamalısın."
+    },
+    {
+     "s": "\"I want to ____ this song to my phone.\" (indirmek)",
+     "o": [
+      "download",
+      "upload",
+      "log out",
+      "post"
+     ],
+     "d": 0,
+     "c": "download = indirmek."
+    },
+    {
+     "s": "\"password\" şifre anlamına gelir.",
+     "dy": true,
+     "c": "password = şifre."
+    },
+    {
+     "s": "Which one is <b>unsafe</b> online behaviour?",
+     "o": [
+      "Sharing your home address with strangers",
+      "Using a strong password",
+      "Logging out after use",
+      "Telling an adult about cyberbullying"
+     ],
+     "d": 0,
+     "c": "Ev adresini yabancılarla paylaşmak güvenli değildir."
     }
    ]
   },
@@ -116,12 +162,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Teklif: Let's … / Why don't we …? / Shall we …?</li><li>Kabul: Great idea! / OK, let's do it. / Sure.</li><li>Ret ve mazeret: Sorry, I can't. I have to … / I need to … / My computer doesn't work.</li></ul>"
+    },
+    {
      "b": "Teklif etme ve cevap verme",
      "h": "<table class='t'><tr><th>Teklif</th><th>Kabul</th><th>Ret + mazeret</th></tr><tr><td>Let's video chat tonight.</td><td>Great idea!</td><td>Sorry, I can't. My internet connection is down.</td></tr><tr><td>Why don't we play an online game?</td><td>OK, let's do it.</td><td>I'd like to, but I have to finish my project.</td></tr><tr><td>Shall we watch the tutorial together?</td><td>Sure.</td><td>No, thanks. I'm too tired.</td></tr></table>"
     },
     {
      "b": "Mazeret kalıpları",
      "h": "<ul><li>I <b>have to</b> + V1: I have to clean my room.</li><li>I <b>need to</b> + V1: I need to study.</li><li>My computer <b>is broken</b> / doesn't work.</li><li>I'm not allowed to + V1: I'm not allowed to play games on weekdays.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"I'd like to, <b>but</b> …\" kalıbında bağlaç but'tır.</li><li>have to'dan sonra fiil yalın gelir: I have to <b>study</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -199,6 +253,44 @@
       "but"
      ],
      "c": "Zıtlık/mazeret: but."
+    },
+    {
+     "s": "\"Shall we play an online game?\" — \"____ I have to clean my room.\"",
+     "o": [
+      "Sorry, I can't.",
+      "Great idea!",
+      "Sure.",
+      "Let's do it."
+     ],
+     "d": 0,
+     "c": "Mazeretle ret."
+    },
+    {
+     "s": "\"I ____ to go to bed early. I have an exam tomorrow.\"",
+     "o": [
+      "need",
+      "want not",
+      "can",
+      "must"
+     ],
+     "d": 0,
+     "c": "need to + V1."
+    },
+    {
+     "s": "\"Why don't we…?\" öneri yapmak için kullanılır.",
+     "dy": true,
+     "c": "Neden … yapmıyoruz? = öneri."
+    },
+    {
+     "s": "\"Let's watch the tutorial together.\" — Which answer <b>accepts</b>?",
+     "o": [
+      "OK, let's do it.",
+      "No, thanks.",
+      "Sorry, I'm busy.",
+      "I can't."
+     ],
+     "d": 0,
+     "c": "Kabul."
     }
    ]
   }

@@ -20,6 +20,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Teleskop uzak gök cisimlerini gözlemler; uydu iletişim, hava durumu ve GPS sağlar.</li><li>Uzay sondası insansız olarak gezegenleri inceler; gezgin (rover) gezegen yüzeyinde dolaşır.</li><li>Uzay istasyonunda uzun süreli araştırma yapılır.</li><li>Görevini bitiren uydular ve roket parçaları <b>uzay kirliliği</b> oluşturur.</li></ul>"
+    },
+    {
      "b": "Uzay teknolojileri",
      "h": "<table class='t'><tr><th>Teknoloji</th><th>Görevi</th></tr><tr><td>Teleskop</td><td>Uzak gök cisimlerini gözlemler (yer teleskopları, uzay teleskopları: Hubble, James Webb)</td></tr><tr><td>Uydu</td><td>İletişim, hava durumu, GPS, gözlem (Türksat, Göktürk)</td></tr><tr><td>Uzay mekiği/roket</td><td>Uzaya araç ve insan taşır</td></tr><tr><td>Uzay istasyonu</td><td>Uzayda uzun süreli araştırma (Uluslararası Uzay İstasyonu)</td></tr><tr><td>Uzay sondası</td><td>İnsansız olarak gezegenleri inceler (Voyager)</td></tr><tr><td>Gezgin (rover)</td><td>Gezegen yüzeyinde dolaşır (Mars gezginleri)</td></tr></table>"
     },
@@ -30,6 +34,10 @@
     {
      "b": "Uzay kirliliği",
      "h": "<p>Görevini tamamlamış uydular, roket parçaları ve çarpışma parçaları <b>uzay çöpü</b> oluşturur. Bu parçalar çok hızlı hareket ettiği için çalışan uydulara ve uzay istasyonuna zarar verebilir.</p><p>Çözüm önerileri: görev sonunda uydunun atmosfere çekilerek yakılması, uzay çöplerini toplayan araçlar, uluslararası kurallar.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Mercekli teleskop ışığı mercekle, aynalı teleskop <b>çukur ayna</b> ile toplar.</li><li>Uzay çöpleri çalışan uydular ve astronotlar için tehlikelidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -102,6 +110,44 @@
       "uzay aracı"
      ],
      "c": "Gezgin (rover)."
+    },
+    {
+     "s": "Uzayda uzun süre kalınarak araştırma yapılan yapıya ne denir?",
+     "o": [
+      "Uzay istasyonu",
+      "Uydu",
+      "Teleskop",
+      "Gezgin"
+     ],
+     "d": 0,
+     "c": "Uluslararası Uzay İstasyonu gibi."
+    },
+    {
+     "s": "Türksat bir iletişim uydusudur.",
+     "dy": true,
+     "c": "Türksat Türkiye'nin iletişim uydusudur."
+    },
+    {
+     "s": "Hubble ve James Webb hangi teknolojiye örnektir?",
+     "o": [
+      "Uzay teleskobu",
+      "Uzay sondası",
+      "Roket",
+      "Gezgin"
+     ],
+     "d": 0,
+     "c": "Uzaya yerleştirilmiş teleskoplardır."
+    },
+    {
+     "s": "Uzay kirliliğini azaltmak için hangisi yapılabilir?",
+     "o": [
+      "Görevini bitiren uyduları kontrollü olarak yörüngeden çıkarmak",
+      "Daha çok roket parçası bırakmak",
+      "Uyduları rastgele fırlatmak",
+      "Teleskop sayısını azaltmak"
+     ],
+     "d": 0,
+     "c": "Ömrü biten uydular kontrollü biçimde yörüngeden çıkarılmalıdır."
     }
    ]
   },
@@ -114,12 +160,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Yıldızlar gaz ve toz bulutlarında (<b>bulutsu</b>) doğar; yaşam süreleri kütlelerine bağlıdır.</li><li>Yıldızın rengi sıcaklığını gösterir: <b>mavi en sıcak</b>, kırmızı en soğuk; Güneş sarıdır.</li><li>Galaksi milyarlarca yıldızdan oluşur; Güneş sistemi <b>Samanyolu</b> galaksisindedir.</li><li>Işık yılı, ışığın bir yılda aldığı yoldur; bir <b>uzaklık</b> birimidir.</li></ul>"
+    },
+    {
      "b": "Yıldızların yaşamı",
      "h": "<p>Yıldızlar uzaydaki büyük gaz ve toz bulutlarında (<b>bulutsu / nebula</b>) doğar. Yaşam süreleri kütlelerine bağlıdır.</p><table class='t'><tr><th>Yıldız kütlesi</th><th>Yaşamının sonu</th></tr><tr><td>Güneş gibi orta kütleli</td><td>Kırmızı dev → gezegenimsi bulutsu → beyaz cüce</td></tr><tr><td>Çok büyük kütleli</td><td>Süper dev → süpernova patlaması → nötron yıldızı veya kara delik</td></tr></table><p>Yıldızların rengi sıcaklığı hakkında bilgi verir: <b>mavi</b> en sıcak, <b>kırmızı</b> en soğuk; Güneş <b>sarı</b> bir yıldızdır.</p>"
     },
     {
      "b": "Galaksi ve evren",
      "h": "<ul><li><b>Galaksi</b>: Milyarlarca yıldız, gaz ve tozdan oluşan dev sistem. Güneş sistemi <b>Samanyolu</b> galaksisindedir (sarmal galaksi). En yakın büyük komşu: <b>Andromeda</b>.</li><li>Galaksi türleri: sarmal, eliptik, düzensiz.</li><li><b>Evren</b>: Tüm galaksileri, maddeyi ve enerjiyi içeren uzay.</li><li><b>Takımyıldız</b>: Gökyüzünde belli bir şekil oluşturan yıldız grupları (Büyükayı, Kuğu).</li><li><b>Işık yılı</b>: Işığın bir yılda aldığı yol (uzaklık birimi).</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Işık yılı zaman değil, <b>uzaklık</b> birimidir.</li><li>Takımyıldızdaki yıldızlar bize yan yana görünür ama aslında farklı uzaklıklardadır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -191,6 +245,44 @@
       "isik yili"
      ],
      "c": "Işık yılı."
+    },
+    {
+     "s": "Işık yılı neyi ölçmek için kullanılır?",
+     "o": [
+      "Uzaklık",
+      "Zaman",
+      "Sıcaklık",
+      "Kütle"
+     ],
+     "d": 0,
+     "c": "Işığın bir yılda aldığı yoldur."
+    },
+    {
+     "s": "Güneş sarı renkli bir yıldızdır.",
+     "dy": true,
+     "c": "Orta sıcaklıkta sarı bir yıldızdır."
+    },
+    {
+     "s": "Güneş gibi orta kütleli bir yıldız yaşamının sonunda neye dönüşür?",
+     "o": [
+      "Beyaz cüce",
+      "Kara delik",
+      "Nötron yıldızı",
+      "Galaksi"
+     ],
+     "d": 0,
+     "c": "Kırmızı dev → gezegenimsi bulutsu → beyaz cüce."
+    },
+    {
+     "s": "Kırmızı ve mavi yıldızları karşılaştırırsak hangisi doğrudur?",
+     "o": [
+      "Mavi yıldızlar daha sıcaktır",
+      "Kırmızı yıldızlar daha sıcaktır",
+      "İkisinin sıcaklığı aynıdır",
+      "Renk sıcaklıkla ilgili değildir"
+     ],
+     "d": 0,
+     "c": "Mavi en sıcak, kırmızı en soğuk."
     }
    ]
   }

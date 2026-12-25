@@ -1,71 +1,410 @@
 {
-  "no": 3,
-  "ad": "Basınç",
-  "saat": 12,
-  "ciktilar": ["F.8.3.1.1", "F.8.3.1.2", "F.8.3.1.3"],
-  "konular": [
+ "no": 3,
+ "ad": "Basınç",
+ "saat": 12,
+ "ciktilar": [
+  "F.8.3.1.1",
+  "F.8.3.1.2",
+  "F.8.3.1.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Katı basıncı",
+   "ciktilar": [
+    "F.8.3.1.1 Katı basıncını etkileyen değişkenleri deneyerek keşfeder"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Katı basıncı",
-      "ciktilar": ["F.8.3.1.1 Katı basıncını etkileyen değişkenleri deneyerek keşfeder"],
-      "anlatim": [
-        {"b": "Basınç nedir?", "h": "<p>Birim yüzeye dik olarak etki eden kuvvete <b>basınç</b> denir.</p><div class='box key'><b>Katı basıncı</b>P = {{F/A}} · Kuvvet (ağırlık) N, yüzey alanı m², basınç <b>pascal (Pa)</b> = N/m².</div><ul><li>Ağırlık (kuvvet) artarsa basınç <b>artar</b>.</li><li>Yüzey alanı artarsa basınç <b>azalır</b>.</li></ul>"},
-        {"b": "Günlük hayattan örnekler", "h": "<p><b>Basıncı artırmak için yüzeyi küçültürüz:</b> bıçağın keskin ağzı, çivinin sivri ucu, raptiye, kramponlar.</p><p><b>Basıncı azaltmak için yüzeyi büyütürüz:</b> kar ayakkabısı, palet, tır tekerleklerinin çok olması, deve ayağının geniş tabanı, çanta askısının geniş olması.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Ağırlığı 600 N olan bir öğrenci, toplam alanı 0,04 m² olan iki ayağı üzerinde duruyor. Zemine uyguladığı basınç kaç Pa'dır? Tek ayak üzerinde durursa ne olur?", "adim": ["P = {{600/0,04}} = 15 000 Pa", "Tek ayakta alan yarıya iner (0,02 m²)", "P = 30 000 Pa"], "cevap": "15 000 Pa; tek ayakta 2 katına (30 000 Pa) çıkar"},
-        {"s": "Aynı tuğla yere farklı yüzeyleri üzerine konuyor. Hangi durumda basınç en büyüktür?", "adim": ["Ağırlık her durumda aynı", "Basınç yüzey alanıyla ters orantılı"], "cevap": "En küçük yüzeyi üzerine konduğunda"}
-      ],
-      "test": [
-        {"s": "Katı basıncı hangi iki değişkene bağlıdır?", "o": ["Kütle ve sıcaklık", "Ağırlık ve yüzey alanı", "Hacim ve yoğunluk", "Derinlik ve yoğunluk"], "d": 1, "c": "P = {{F/A}}."},
-        {"s": "Kar ayakkabısı yüzeyi büyüterek basıncı azaltır.", "dy": true, "c": "Kara gömülmeyi önler."},
-        {"s": "200 N ağırlığındaki kutunun yere temas alanı 2 m² ise basınç kaç Pa'dır?", "d": ["100"], "num": true, "c": "{{200/2}}."},
-        {"s": "Hangisinde basınç artırılmak istenmiştir?", "o": ["Tır tekerleklerinin çok olması", "Çivinin ucunun sivri olması", "Paletli araç", "Geniş çanta askısı"], "d": 1, "c": "Yüzey küçültülmüş."},
-        {"s": "Ağırlık aynı kalıp yüzey alanı yarıya inerse basınç ne olur?", "o": ["Yarıya iner", "Değişmez", "2 katına çıkar", "4 katına çıkar"], "d": 2, "c": "Ters orantı."},
-        {"s": "Basıncın birimi pascal (Pa)'dır.", "dy": true, "c": "N/m²."},
-        {"s": "Devenin ayak tabanının geniş olması hangi amaca yöneliktir?", "o": ["Hızlı koşmak", "Kuma batmamak için basıncı azaltmak", "Su depolamak", "Isı kaybetmek"], "d": 1, "c": "Geniş yüzey, az basınç."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Basınç = Kuvvet ÷ Yüzey alanı (P = F/A); birimi pascal (Pa).</li><li>Kuvvet artarsa basınç <b>artar</b>; yüzey alanı artarsa basınç <b>azalır</b>.</li><li>Basıncı artırmak için yüzey küçültülür (bıçak, çivi); azaltmak için büyütülür (kar ayakkabısı, palet).</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Sıvı ve gaz basıncı",
-      "ciktilar": ["F.8.3.1.2 Sıvı basıncını etkileyen değişkenleri tahmin eder ve test eder", "F.8.3.1.3 Katı, sıvı ve gazların basınç özelliklerinin günlük yaşam ve teknolojideki uygulamalarına örnekler verir"],
-      "anlatim": [
-        {"b": "Sıvı basıncı", "h": "<p>Sıvılar bulundukları kabın tabanına ve yan yüzeylerine, yani <b>her yöne</b> basınç uygular. Sıvı basıncı:</p><ul><li><b>Derinlik</b> arttıkça artar.</li><li>Sıvının <b>yoğunluğu</b> arttıkça artar.</li><li>Kabın şekline, genişliğine ve sıvı miktarına <b>bağlı değildir</b>.</li></ul><div class='fig'><svg viewBox='0 0 200 150' width='200'><rect x='40' y='10' width='80' height='130' fill='#cfe8ff' stroke='#333'/><g stroke='#36c' stroke-width='2'><line x1='120' y1='40' x2='140' y2='42'/><line x1='120' y1='80' x2='155' y2='95'/><line x1='120' y1='120' x2='170' y2='145'/></g><text x='145' y='38' font-size='10'>az</text><text x='160' y='90' font-size='10'>orta</text><text x='160' y='130' font-size='10'>çok</text></svg></div><p>Delikli şişede alttaki delikten su daha uzağa fışkırır: derinlik arttıkça basınç artar. Barajların alt kısmı bu yüzden daha kalın yapılır.</p>"},
-        {"b": "Pascal prensibi ve uygulamaları", "h": "<p>Kapalı kaptaki sıvıya uygulanan basınç, sıvı tarafından <b>her yöne aynen iletilir</b>. Hidrolik fren, hidrolik kriko, berber koltuğu ve iş makineleri bu ilkeyle çalışır: küçük kuvvetle büyük yükler kaldırılır.</p>"},
-        {"b": "Gaz basıncı", "h": "<p>Gaz tanecikleri kabın çeperlerine çarparak her yöne basınç uygular. Kapalı kapta gaz miktarı ya da sıcaklık artarsa basınç artar.</p><p><b>Açık hava basıncı:</b> Atmosferi oluşturan gazların uyguladığı basınç. Yükseklik arttıkça hava seyrekleşir ve açık hava basıncı <b>azalır</b>. Torricelli, deniz seviyesinde açık hava basıncının 76 cm cıva sütununa eşit olduğunu ölçtü.</p><p>Örnekler: pipetle içecek içmek, vantuz, enjektöre ilaç çekmek, yüksek yerlerde kulak tıkanması, düdüklü tencere.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Aynı derinlikte olan iki noktadan biri su, diğeri tuzlu su içindedir. Hangisinde basınç daha büyüktür?", "adim": ["Derinlik eşit", "Tuzlu suyun yoğunluğu daha büyük"], "cevap": "Tuzlu sudaki noktada"},
-        {"s": "Dağa tırmanan birinin kulaklarının tıkanmasını açıklayınız.", "adim": ["Yükseldikçe açık hava basıncı azalır", "Kulak içindeki basınç dıştakinden büyük kalır, zar dışa itilir"], "cevap": "İç ve dış basınç farkı kulak zarını etkiler."}
-      ],
-      "test": [
-        {"s": "Sıvı basıncı hangisine bağlı değildir?", "o": ["Derinlik", "Sıvının yoğunluğu", "Kabın şekli", "Sıvının cinsi"], "d": 2, "c": "Şekil ve miktar etkilemez."},
-        {"s": "Barajların alt kısmının kalın yapılmasının nedeni hangisidir?", "o": ["Derinlik arttıkça sıvı basıncının artması", "Suyun ısınması", "Açık hava basıncı", "Estetik"], "d": 0, "c": "Tabanda basınç en büyük."},
-        {"s": "Sıvılar yalnızca kabın tabanına basınç uygular.", "dy": false, "c": "Her yöne uygular."},
-        {"s": "Hidrolik fren hangi ilkeyle çalışır?", "o": ["Pascal prensibi", "Torricelli deneyi", "Kaldıraç ilkesi", "Eksen eğikliği"], "d": 0, "c": "Basıncın sıvıyla iletilmesi."},
-        {"s": "Yükseklere çıkıldıkça açık hava basıncı azalır.", "dy": true, "c": "Hava seyrekleşir."},
-        {"s": "Hangisi açık hava basıncıyla ilgili değildir?", "o": ["Vantuzun cama yapışması", "Pipetle meyve suyu içmek", "Enjektöre ilaç çekmek", "Bıçağın keskin olması"], "d": 3, "c": "Katı basıncı."},
-        {"s": "Dalgıçlar derine indikçe üzerlerindeki sıvı basıncı nasıl değişir?", "o": ["Azalır", "Artar", "Değişmez", "Önce artar sonra azalır"], "d": 1, "c": "Derinlik artar."},
-        {"s": "Açık hava basıncını ilk kez ölçen bilim insanı kimdir?", "o": ["Pascal", "Torricelli", "Newton", "Arşimet"], "d": 1, "c": "76 cmHg."}
-      ]
+     "b": "Basınç nedir?",
+     "h": "<p>Birim yüzeye dik olarak etki eden kuvvete <b>basınç</b> denir.</p><div class='box key'><b>Katı basıncı</b>P = {{F/A}} · Kuvvet (ağırlık) N, yüzey alanı m², basınç <b>pascal (Pa)</b> = N/m².</div><ul><li>Ağırlık (kuvvet) artarsa basınç <b>artar</b>.</li><li>Yüzey alanı artarsa basınç <b>azalır</b>.</li></ul>"
+    },
+    {
+     "b": "Günlük hayattan örnekler",
+     "h": "<p><b>Basıncı artırmak için yüzeyi küçültürüz:</b> bıçağın keskin ağzı, çivinin sivri ucu, raptiye, kramponlar.</p><p><b>Basıncı azaltmak için yüzeyi büyütürüz:</b> kar ayakkabısı, palet, tır tekerleklerinin çok olması, deve ayağının geniş tabanı, çanta askısının geniş olması.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Yüzey alanı yarıya inerse basınç <b>iki katına</b> çıkar; yarıya inmez.</li><li>Aynı cisim hangi yüzü üstüne konursa konsun <b>ağırlığı</b> değişmez, yalnızca basıncı değişir.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Ağırlıkları eşit iki kutudan K'nin taban alanı 0,5 m², L'nin taban alanı 2 m²'dir. K'nin yere uyguladığı basınç 400 Pa ise L'ninki kaç Pa'dır?", "adim": ["K: F = 400 · 0,5 = 200 N", "L: P = {{200/2}} = 100 Pa"], "cevap": "100 Pa"},
-    {"s": "Farklı şekillerdeki üç kaba aynı yüksekliğe kadar su konuyor. Tabanlardaki sıvı basınçlarını karşılaştırınız.", "adim": ["Sıvı cinsi ve derinlik aynı", "Kabın şekli ve su miktarı basıncı etkilemez"], "cevap": "Üçü eşittir."},
-    {"s": "Düdüklü tencerede yemeklerin daha çabuk pişmesini açıklayınız.", "adim": ["Kapalı kapta ısınan buharın basıncı artar", "Basınç artınca suyun kaynama noktası yükselir", "Yemek daha yüksek sıcaklıkta pişer"], "cevap": "Artan gaz basıncı kaynama sıcaklığını yükseltir."}
-  ],
-  "test": [
-    {"s": "Ağırlığı 1 200 N olan bir dolabın dört ayağının her birinin yere temas alanı 0,01 m²'dir. Yere uygulanan basınç kaç Pa'dır?", "d": ["30000"], "num": true, "c": "{{1200/0,04}}."},
-    {"s": "Bir kabın yan yüzeyinde farklı yüksekliklerde üç delik var. Su en uzağa hangisinden fışkırır?", "o": ["En üstteki", "Ortadaki", "En alttaki", "Üçü eşit"], "d": 2, "c": "Derinlik en fazla."},
-    {"s": "Kapalı bir kaptaki gaza ısı verilirse basıncı artar.", "dy": true, "c": "Tanecikler hızlanır."},
-    {"s": "Hangisinde yüzey alanı küçültülerek basınç artırılmıştır?", "o": ["Raptiye", "Kayak", "Palet", "Geniş tabanlı ayakkabı"], "d": 0, "c": "Sivri uç."},
-    {"s": "Aynı derinlikte zeytinyağı ve su içindeki noktalardan hangisinde basınç daha azdır?", "o": ["Zeytinyağı", "Su", "Eşittir", "Belirlenemez"], "d": 0, "c": "Zeytinyağı daha az yoğun."},
-    {"s": "Deniz seviyesinde açık hava basıncı kaç cm cıva sütununa eşittir?", "d": ["76"], "num": true, "c": "Torricelli."},
-    {"s": "Kabın genişliği artırılırsa aynı derinlikteki sıvı basıncı artar.", "dy": false, "c": "Genişlik etkisizdir."},
-    {"s": "Berber koltuğunun pedala basılarak yükselmesi hangi ilkeye dayanır?", "o": ["Sıvıların basıncı her yöne iletmesi", "Gaz basıncının yükseklikle azalması", "Katı basıncının alanla azalması", "Işığın kırılması"], "d": 0, "c": "Hidrolik sistem."},
-    {"s": "Uçak yolculuğunda dolu bir pet şişenin yüksekte şişkinleşmesinin nedeni hangisidir?", "o": ["Dış basıncın azalması", "Dış basıncın artması", "Sıcaklığın düşmesi", "Şişenin genleşmemesi"], "d": 0, "c": "İçerideki basınç dıştakinden büyük kalır."},
-    {"s": "Bir tuğla yere dik ve yatay konduğunda hangi büyüklük değişir?", "o": ["Ağırlığı", "Kütlesi", "Yere uyguladığı basınç", "Hacmi"], "d": 2, "c": "Yüzey alanı değişir."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Ağırlığı 600 N olan bir öğrenci, toplam alanı 0,04 m² olan iki ayağı üzerinde duruyor. Zemine uyguladığı basınç kaç Pa'dır? Tek ayak üzerinde durursa ne olur?",
+     "adim": [
+      "P = {{600/0,04}} = 15 000 Pa",
+      "Tek ayakta alan yarıya iner (0,02 m²)",
+      "P = 30 000 Pa"
+     ],
+     "cevap": "15 000 Pa; tek ayakta 2 katına (30 000 Pa) çıkar"
+    },
+    {
+     "s": "Aynı tuğla yere farklı yüzeyleri üzerine konuyor. Hangi durumda basınç en büyüktür?",
+     "adim": [
+      "Ağırlık her durumda aynı",
+      "Basınç yüzey alanıyla ters orantılı"
+     ],
+     "cevap": "En küçük yüzeyi üzerine konduğunda"
+    }
+   ],
+   "test": [
+    {
+     "s": "Katı basıncı hangi iki değişkene bağlıdır?",
+     "o": [
+      "Kütle ve sıcaklık",
+      "Ağırlık ve yüzey alanı",
+      "Hacim ve yoğunluk",
+      "Derinlik ve yoğunluk"
+     ],
+     "d": 1,
+     "c": "P = {{F/A}}."
+    },
+    {
+     "s": "Kar ayakkabısı yüzeyi büyüterek basıncı azaltır.",
+     "dy": true,
+     "c": "Kara gömülmeyi önler."
+    },
+    {
+     "s": "200 N ağırlığındaki kutunun yere temas alanı 2 m² ise basınç kaç Pa'dır?",
+     "d": [
+      "100"
+     ],
+     "num": true,
+     "c": "{{200/2}}."
+    },
+    {
+     "s": "Hangisinde basınç artırılmak istenmiştir?",
+     "o": [
+      "Tır tekerleklerinin çok olması",
+      "Çivinin ucunun sivri olması",
+      "Paletli araç",
+      "Geniş çanta askısı"
+     ],
+     "d": 1,
+     "c": "Yüzey küçültülmüş."
+    },
+    {
+     "s": "Ağırlık aynı kalıp yüzey alanı yarıya inerse basınç ne olur?",
+     "o": [
+      "Yarıya iner",
+      "Değişmez",
+      "2 katına çıkar",
+      "4 katına çıkar"
+     ],
+     "d": 2,
+     "c": "Ters orantı."
+    },
+    {
+     "s": "Basıncın birimi pascal (Pa)'dır.",
+     "dy": true,
+     "c": "N/m²."
+    },
+    {
+     "s": "Devenin ayak tabanının geniş olması hangi amaca yöneliktir?",
+     "o": [
+      "Hızlı koşmak",
+      "Kuma batmamak için basıncı azaltmak",
+      "Su depolamak",
+      "Isı kaybetmek"
+     ],
+     "d": 1,
+     "c": "Geniş yüzey, az basınç."
+    },
+    {
+     "s": "300 N ağırlığındaki bir cismin yere temas alanı 3 m² ise yere uyguladığı basınç kaç Pa'dır?",
+     "o": [
+      "100",
+      "900",
+      "300",
+      "30"
+     ],
+     "d": 0,
+     "c": "P = 300 ÷ 3 = 100 Pa."
+    },
+    {
+     "s": "Tırlarda çok sayıda tekerlek bulunması yere uygulanan basıncı azaltır.",
+     "dy": true,
+     "c": "Temas alanı büyür, basınç azalır."
+    },
+    {
+     "s": "Çivinin ucunun sivri yapılmasının nedeni hangisidir?",
+     "o": [
+      "Yüzeyi küçültüp basıncı artırmak",
+      "Ağırlığı artırmak",
+      "Yüzeyi büyütüp basıncı azaltmak",
+      "Sürtünmeyi artırmak"
+     ],
+     "d": 0,
+     "c": "Küçük yüzey → büyük basınç."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Sıvı ve gaz basıncı",
+   "ciktilar": [
+    "F.8.3.1.2 Sıvı basıncını etkileyen değişkenleri tahmin eder ve test eder",
+    "F.8.3.1.3 Katı, sıvı ve gazların basınç özelliklerinin günlük yaşam ve teknolojideki uygulamalarına örnekler verir"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Sıvı basıncı <b>derinliğe</b> ve <b>sıvının yoğunluğuna</b> bağlıdır; kabın şekline ve sıvı miktarına bağlı değildir.</li><li>Sıvılar kabın tabanına ve yan yüzeylerine, yani her yöne basınç uygular.</li><li><b>Pascal prensibi</b>: kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir (hidrolik fren, kriko).</li><li>Yükseklere çıkıldıkça açık hava basıncı azalır; Torricelli ilk kez ölçmüştür.</li></ul>"
+    },
+    {
+     "b": "Sıvı basıncı",
+     "h": "<p>Sıvılar bulundukları kabın tabanına ve yan yüzeylerine, yani <b>her yöne</b> basınç uygular. Sıvı basıncı:</p><ul><li><b>Derinlik</b> arttıkça artar.</li><li>Sıvının <b>yoğunluğu</b> arttıkça artar.</li><li>Kabın şekline, genişliğine ve sıvı miktarına <b>bağlı değildir</b>.</li></ul><div class='fig'><svg viewBox='0 0 200 150' width='200'><rect x='40' y='10' width='80' height='130' fill='#cfe8ff' stroke='#333'/><g stroke='#36c' stroke-width='2'><line x1='120' y1='40' x2='140' y2='42'/><line x1='120' y1='80' x2='155' y2='95'/><line x1='120' y1='120' x2='170' y2='145'/></g><text x='145' y='38' font-size='10'>az</text><text x='160' y='90' font-size='10'>orta</text><text x='160' y='130' font-size='10'>çok</text></svg></div><p>Delikli şişede alttaki delikten su daha uzağa fışkırır: derinlik arttıkça basınç artar. Barajların alt kısmı bu yüzden daha kalın yapılır.</p>"
+    },
+    {
+     "b": "Pascal prensibi ve uygulamaları",
+     "h": "<p>Kapalı kaptaki sıvıya uygulanan basınç, sıvı tarafından <b>her yöne aynen iletilir</b>. Hidrolik fren, hidrolik kriko, berber koltuğu ve iş makineleri bu ilkeyle çalışır: küçük kuvvetle büyük yükler kaldırılır.</p>"
+    },
+    {
+     "b": "Gaz basıncı",
+     "h": "<p>Gaz tanecikleri kabın çeperlerine çarparak her yöne basınç uygular. Kapalı kapta gaz miktarı ya da sıcaklık artarsa basınç artar.</p><p><b>Açık hava basıncı:</b> Atmosferi oluşturan gazların uyguladığı basınç. Yükseklik arttıkça hava seyrekleşir ve açık hava basıncı <b>azalır</b>. Torricelli, deniz seviyesinde açık hava basıncının 76 cm cıva sütununa eşit olduğunu ölçtü.</p><p>Örnekler: pipetle içecek içmek, vantuz, enjektöre ilaç çekmek, yüksek yerlerde kulak tıkanması, düdüklü tencere.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Geniş bir kapta ile dar bir kapta aynı derinlikteki noktaların basıncı <b>eşittir</b>.</li><li>Dağın tepesinde hava basıncı <b>azdır</b>, deniz seviyesinde fazladır.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Aynı derinlikte olan iki noktadan biri su, diğeri tuzlu su içindedir. Hangisinde basınç daha büyüktür?",
+     "adim": [
+      "Derinlik eşit",
+      "Tuzlu suyun yoğunluğu daha büyük"
+     ],
+     "cevap": "Tuzlu sudaki noktada"
+    },
+    {
+     "s": "Dağa tırmanan birinin kulaklarının tıkanmasını açıklayınız.",
+     "adim": [
+      "Yükseldikçe açık hava basıncı azalır",
+      "Kulak içindeki basınç dıştakinden büyük kalır, zar dışa itilir"
+     ],
+     "cevap": "İç ve dış basınç farkı kulak zarını etkiler."
+    }
+   ],
+   "test": [
+    {
+     "s": "Sıvı basıncı hangisine bağlı değildir?",
+     "o": [
+      "Derinlik",
+      "Sıvının yoğunluğu",
+      "Kabın şekli",
+      "Sıvının cinsi"
+     ],
+     "d": 2,
+     "c": "Şekil ve miktar etkilemez."
+    },
+    {
+     "s": "Barajların alt kısmının kalın yapılmasının nedeni hangisidir?",
+     "o": [
+      "Derinlik arttıkça sıvı basıncının artması",
+      "Suyun ısınması",
+      "Açık hava basıncı",
+      "Estetik"
+     ],
+     "d": 0,
+     "c": "Tabanda basınç en büyük."
+    },
+    {
+     "s": "Sıvılar yalnızca kabın tabanına basınç uygular.",
+     "dy": false,
+     "c": "Her yöne uygular."
+    },
+    {
+     "s": "Hidrolik fren hangi ilkeyle çalışır?",
+     "o": [
+      "Pascal prensibi",
+      "Torricelli deneyi",
+      "Kaldıraç ilkesi",
+      "Eksen eğikliği"
+     ],
+     "d": 0,
+     "c": "Basıncın sıvıyla iletilmesi."
+    },
+    {
+     "s": "Yükseklere çıkıldıkça açık hava basıncı azalır.",
+     "dy": true,
+     "c": "Hava seyrekleşir."
+    },
+    {
+     "s": "Hangisi açık hava basıncıyla ilgili değildir?",
+     "o": [
+      "Vantuzun cama yapışması",
+      "Pipetle meyve suyu içmek",
+      "Enjektöre ilaç çekmek",
+      "Bıçağın keskin olması"
+     ],
+     "d": 3,
+     "c": "Katı basıncı."
+    },
+    {
+     "s": "Dalgıçlar derine indikçe üzerlerindeki sıvı basıncı nasıl değişir?",
+     "o": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Önce artar sonra azalır"
+     ],
+     "d": 1,
+     "c": "Derinlik artar."
+    },
+    {
+     "s": "Açık hava basıncını ilk kez ölçen bilim insanı kimdir?",
+     "o": [
+      "Pascal",
+      "Torricelli",
+      "Newton",
+      "Arşimet"
+     ],
+     "d": 1,
+     "c": "76 cmHg."
+    },
+    {
+     "s": "Aynı derinlikte, yoğunluğu daha büyük sıvıdaki basınç için ne söylenebilir?",
+     "o": [
+      "Daha büyüktür",
+      "Daha küçüktür",
+      "Eşittir",
+      "Sıfırdır"
+     ],
+     "d": 0,
+     "c": "Yoğunluk arttıkça sıvı basıncı artar."
+    },
+    {
+     "s": "Pipetle meyve suyu içmek açık hava basıncıyla ilgilidir.",
+     "dy": true,
+     "c": "Pipetteki hava çekilince açık hava basıncı sıvıyı iter."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Ağırlıkları eşit iki kutudan K'nin taban alanı 0,5 m², L'nin taban alanı 2 m²'dir. K'nin yere uyguladığı basınç 400 Pa ise L'ninki kaç Pa'dır?",
+   "adim": [
+    "K: F = 400 · 0,5 = 200 N",
+    "L: P = {{200/2}} = 100 Pa"
+   ],
+   "cevap": "100 Pa"
+  },
+  {
+   "s": "Farklı şekillerdeki üç kaba aynı yüksekliğe kadar su konuyor. Tabanlardaki sıvı basınçlarını karşılaştırınız.",
+   "adim": [
+    "Sıvı cinsi ve derinlik aynı",
+    "Kabın şekli ve su miktarı basıncı etkilemez"
+   ],
+   "cevap": "Üçü eşittir."
+  },
+  {
+   "s": "Düdüklü tencerede yemeklerin daha çabuk pişmesini açıklayınız.",
+   "adim": [
+    "Kapalı kapta ısınan buharın basıncı artar",
+    "Basınç artınca suyun kaynama noktası yükselir",
+    "Yemek daha yüksek sıcaklıkta pişer"
+   ],
+   "cevap": "Artan gaz basıncı kaynama sıcaklığını yükseltir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Ağırlığı 1 200 N olan bir dolabın dört ayağının her birinin yere temas alanı 0,01 m²'dir. Yere uygulanan basınç kaç Pa'dır?",
+   "d": [
+    "30000"
+   ],
+   "num": true,
+   "c": "{{1200/0,04}}."
+  },
+  {
+   "s": "Bir kabın yan yüzeyinde farklı yüksekliklerde üç delik var. Su en uzağa hangisinden fışkırır?",
+   "o": [
+    "En üstteki",
+    "Ortadaki",
+    "En alttaki",
+    "Üçü eşit"
+   ],
+   "d": 2,
+   "c": "Derinlik en fazla."
+  },
+  {
+   "s": "Kapalı bir kaptaki gaza ısı verilirse basıncı artar.",
+   "dy": true,
+   "c": "Tanecikler hızlanır."
+  },
+  {
+   "s": "Hangisinde yüzey alanı küçültülerek basınç artırılmıştır?",
+   "o": [
+    "Raptiye",
+    "Kayak",
+    "Palet",
+    "Geniş tabanlı ayakkabı"
+   ],
+   "d": 0,
+   "c": "Sivri uç."
+  },
+  {
+   "s": "Aynı derinlikte zeytinyağı ve su içindeki noktalardan hangisinde basınç daha azdır?",
+   "o": [
+    "Zeytinyağı",
+    "Su",
+    "Eşittir",
+    "Belirlenemez"
+   ],
+   "d": 0,
+   "c": "Zeytinyağı daha az yoğun."
+  },
+  {
+   "s": "Deniz seviyesinde açık hava basıncı kaç cm cıva sütununa eşittir?",
+   "d": [
+    "76"
+   ],
+   "num": true,
+   "c": "Torricelli."
+  },
+  {
+   "s": "Kabın genişliği artırılırsa aynı derinlikteki sıvı basıncı artar.",
+   "dy": false,
+   "c": "Genişlik etkisizdir."
+  },
+  {
+   "s": "Berber koltuğunun pedala basılarak yükselmesi hangi ilkeye dayanır?",
+   "o": [
+    "Sıvıların basıncı her yöne iletmesi",
+    "Gaz basıncının yükseklikle azalması",
+    "Katı basıncının alanla azalması",
+    "Işığın kırılması"
+   ],
+   "d": 0,
+   "c": "Hidrolik sistem."
+  },
+  {
+   "s": "Uçak yolculuğunda dolu bir pet şişenin yüksekte şişkinleşmesinin nedeni hangisidir?",
+   "o": [
+    "Dış basıncın azalması",
+    "Dış basıncın artması",
+    "Sıcaklığın düşmesi",
+    "Şişenin genleşmemesi"
+   ],
+   "d": 0,
+   "c": "İçerideki basınç dıştakinden büyük kalır."
+  },
+  {
+   "s": "Bir tuğla yere dik ve yatay konduğunda hangi büyüklük değişir?",
+   "o": [
+    "Ağırlığı",
+    "Kütlesi",
+    "Yere uyguladığı basınç",
+    "Hacmi"
+   ],
+   "d": 2,
+   "c": "Yüzey alanı değişir."
+  }
+ ]
 }

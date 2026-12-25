@@ -22,12 +22,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>invent → invention → inventor; discover → discovery.</li><li>experiment (deney), laboratory, scientist, research, observe.</li><li>Bell telefonu icat etti; Marie Curie radyumu keşfetti; Aziz Sancar Nobel Kimya Ödülü aldı (2015).</li></ul>"
+    },
+    {
      "b": "Bilim kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>invent / invention / inventor</td><td>icat etmek / icat / mucit</td></tr><tr><td>discover / discovery</td><td>keşfetmek / keşif</td></tr><tr><td>experiment</td><td>deney</td></tr><tr><td>laboratory</td><td>laboratuvar</td></tr><tr><td>scientist</td><td>bilim insanı</td></tr><tr><td>research</td><td>araştırma</td></tr><tr><td>observe</td><td>gözlemlemek</td></tr><tr><td>achievement</td><td>başarı</td></tr></table>"
     },
     {
      "b": "Ünlü bilim insanları ve buluşlar",
      "h": "<table class='t'><tr><th>Kişi</th><th>Buluş / katkı</th></tr><tr><td>Alexander Graham Bell</td><td>invented the telephone</td></tr><tr><td>Thomas Edison</td><td>developed the light bulb</td></tr><tr><td>Marie Curie</td><td>discovered radium and polonium</td></tr><tr><td>Aziz Sancar</td><td>won the Nobel Prize for DNA repair research (2015)</td></tr><tr><td>Cahit Arf</td><td>Turkish mathematician, \"Arf invariant\"</td></tr><tr><td>Al-Jazari (El-Cezeri)</td><td>designed robots and automatic machines in the 12th century</td></tr></table><p>Geçmişteki buluşlar <b>past simple</b> ile anlatılır; edilgen yapıda <b>was/were + V3</b>: <i>The telephone <b>was invented</b> by Bell.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>invent</b> olmayan bir şeyi icat etmek, <b>discover</b> var olanı keşfetmektir.</li><li>\"do an experiment\" denir; \"make an experiment\" değil.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -105,6 +113,44 @@
       "discovery"
      ],
      "c": "discover → discovery."
+    },
+    {
+     "s": "\"Alexander Graham Bell ____ the telephone.\"",
+     "o": [
+      "invented",
+      "discovered",
+      "observed",
+      "researched"
+     ],
+     "d": 0,
+     "c": "Telefon icat edilmiştir."
+    },
+    {
+     "s": "\"Scientists ____ experiments to test their ideas.\"",
+     "o": [
+      "do",
+      "make",
+      "take",
+      "have"
+     ],
+     "d": 0,
+     "c": "do an experiment."
+    },
+    {
+     "s": "\"discovery\" keşif anlamına gelir.",
+     "dy": true,
+     "c": "discover → discovery."
+    },
+    {
+     "s": "\"invention\" kelimesinin Türkçesi hangisidir?",
+     "o": [
+      "icat",
+      "mucit",
+      "deney",
+      "keşif"
+     ],
+     "d": 0,
+     "c": "invention = icat; inventor = mucit."
     }
    ]
   },
@@ -117,12 +163,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Present Continuous</b> (am/is/are + V-ing): şu anda olan eylem; now, at the moment, Look!, Listen!</li><li><b>Past Simple</b> (V2 / was-were): geçmişte bitmiş eylem; yesterday, last week, ago, in 1876.</li><li>Olumsuz geçmiş: didn't + V1.</li></ul>"
+    },
+    {
      "b": "Present Continuous (am/is/are + V-ing)",
      "h": "<p>Şu anda olan eylemler: <i>The scientists <b>are doing</b> an experiment now. She <b>is observing</b> the cells.</i></p><p>İşaret kelimeleri: <b>now, at the moment, right now, Look!, Listen!</b></p>"
     },
     {
      "b": "Past Simple (V2 / was-were)",
      "h": "<p>Geçmişte bitmiş eylemler: <i>He <b>did</b> an experiment yesterday. They <b>discovered</b> a new planet in 2020.</i></p><p>İşaret kelimeleri: <b>yesterday, last week, in 1876, ago</b></p><table class='t'><tr><th>Şimdi</th><th>Geçmiş</th></tr><tr><td>She is working in the lab now.</td><td>She worked in the lab yesterday.</td></tr><tr><td>They are testing a robot.</td><td>They tested a robot last month.</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Look!\" ve \"Listen!\" şimdiki zamanın işaretidir.</li><li>didn't'ten sonra fiil yalın gelir: didn't <b>work</b> (worked değil).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -199,6 +253,44 @@
       "is"
      ],
      "c": "The teacher → is + V-ing."
+    },
+    {
+     "s": "\"Look! The children ____ in the garden.\"",
+     "o": [
+      "are playing",
+      "played",
+      "play",
+      "plays"
+     ],
+     "d": 0,
+     "c": "Look! → Present Continuous."
+    },
+    {
+     "s": "\"They ____ the experiment two days ago.\"",
+     "o": [
+      "finished",
+      "are finishing",
+      "finish",
+      "finishes"
+     ],
+     "d": 0,
+     "c": "ago → Past Simple."
+    },
+    {
+     "s": "\"She didn't went to the lab.\" cümlesi doğrudur.",
+     "dy": false,
+     "c": "didn't + V1: didn't go."
+    },
+    {
+     "s": "\"Edison's team ____ the light bulb in 1879.\"",
+     "o": [
+      "developed",
+      "is developing",
+      "develops",
+      "develop"
+     ],
+     "d": 0,
+     "c": "in 1879 → Past Simple."
     }
    ]
   }

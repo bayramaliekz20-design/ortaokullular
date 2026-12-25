@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>How often …?</b> sıklık sorar: once / twice / three times + a day / week / month.</li><li>always > usually > often > sometimes > rarely > never.</li><li>Spor fiilleri: go swimming, play football, do yoga.</li></ul>"
+    },
+    {
      "b": "How often?",
      "h": "<table class='t'><tr><th>Soru</th><th>Cevap</th></tr><tr><td>How often do you exercise?</td><td>Twice a week.</td></tr><tr><td>How often does he train?</td><td>Every day.</td></tr><tr><td>How often do they play tennis?</td><td>Once a month.</td></tr></table><p><i>once (bir kez), twice (iki kez), three times (üç kez) + a day/week/month/year</i>.</p>"
     },
     {
      "b": "Sıklık zarfları",
      "h": "<p><b>always > usually > often > sometimes > rarely/seldom > never</b></p><p><i>He <b>usually</b> goes jogging in the park. I <b>never</b> go on a diet.</i></p><table class='t'><tr><th>Spor</th><th>Fiil</th></tr><tr><td>football, basketball, tennis, chess</td><td>play</td></tr><tr><td>swimming, jogging, skiing, cycling</td><td>go</td></tr><tr><td>karate, judo, gymnastics, yoga</td><td>do</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>once = bir kez, <b>twice</b> = iki kez, three times = üç kez.</li><li>Top oyunları <b>play</b>, -ing ile biten etkinlikler <b>go</b>, bireysel çalışmalar <b>do</b> ile kullanılır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "once"
      ],
      "c": "Once."
+    },
+    {
+     "s": "\"How often do you go to the gym?\" — \"____\"",
+     "o": [
+      "Three times a week.",
+      "At the gym.",
+      "By bus.",
+      "With my father."
+     ],
+     "d": 0,
+     "c": "Sıklık cevabı."
+    },
+    {
+     "s": "\"She ____ karate on Fridays.\"",
+     "o": [
+      "does",
+      "plays",
+      "goes",
+      "makes"
+     ],
+     "d": 0,
+     "c": "do karate / do yoga."
+    },
+    {
+     "s": "\"twice a month\" ayda iki kez demektir.",
+     "dy": true,
+     "c": "twice = iki kez."
+    },
+    {
+     "s": "Which one means \"neredeyse hiç\"?",
+     "o": [
+      "rarely",
+      "usually",
+      "always",
+      "often"
+     ],
+     "d": 0,
+     "c": "rarely = nadiren."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kelimeler: train (antrenman yapmak), tournament, champion, score a goal, win / lose.</li><li>Sebep: because + cümle; amaç: to + fiil (He trains every day <b>to</b> win).</li><li>Sağlık: healthy diet, go on a diet, be fit.</li></ul>"
+    },
+    {
      "b": "Spor kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>train</td><td>antrenman yapmak</td></tr><tr><td>tournament</td><td>turnuva</td></tr><tr><td>champion</td><td>şampiyon</td></tr><tr><td>score a goal</td><td>gol atmak</td></tr><tr><td>win / lose</td><td>kazanmak / kaybetmek</td></tr><tr><td>healthy diet</td><td>sağlıklı beslenme</td></tr><tr><td>go on a diet</td><td>diyet yapmak</td></tr></table>"
     },
     {
      "b": "Sebep ve açıklama",
      "h": "<p><i>She eats healthy food <b>because</b> she wants to be fit. He trains every day <b>to</b> win the tournament.</i></p><p>Tercih: <i>I <b>prefer</b> swimming <b>to</b> running.</i></p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>win'in geçmişi <b>won</b>, lose'un geçmişi <b>lost</b>'tur.</li><li>Tercih: prefer A <b>to</b> B (than değil).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -182,6 +236,44 @@
       "score"
      ],
      "c": "Score."
+    },
+    {
+     "s": "\"Our team ____ the final and became the champion.\"",
+     "o": [
+      "won",
+      "lost",
+      "wins",
+      "lose"
+     ],
+     "d": 0,
+     "c": "Şampiyon olduysa kazandı."
+    },
+    {
+     "s": "\"He trains hard ____ he wants to be a champion.\"",
+     "o": [
+      "because",
+      "so",
+      "but",
+      "or"
+     ],
+     "d": 0,
+     "c": "Sebep: because."
+    },
+    {
+     "s": "\"score a goal\" gol atmak demektir.",
+     "dy": true,
+     "c": "score a goal."
+    },
+    {
+     "s": "\"She eats healthy food ____ stay fit.\"",
+     "o": [
+      "to",
+      "for",
+      "because",
+      "so"
+     ],
+     "d": 0,
+     "c": "Amaç: to + fiil."
     }
    ]
   }

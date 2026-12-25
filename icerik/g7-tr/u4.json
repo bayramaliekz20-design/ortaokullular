@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Basit fiil</b> yapım eki almamış köktür: yaz-, çiz-.</li><li><b>Türemiş fiil</b> köke yapım eki gelerek oluşur: süs-le-, düşün-dür-.</li><li><b>Birleşik fiil</b>: isim + etmek/olmak (yardım etmek), kurallı birleşik fiil (okuyabilmek), deyimleşmiş (kulak vermek).</li></ul>"
+    },
+    {
      "b": "Basit ve türemiş fiil",
      "h": "<table class='t'><tr><th>Tür</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Basit fiil</td><td>Yapım eki almamış, kök hâlindeki fiil</td><td>yaz-, çiz-, boya-, ör-</td></tr><tr><td>Türemiş fiil</td><td>İsim veya fiil köküne yapım eki gelerek oluşan fiil</td><td>süs-le-, renk-len-, kurşun-la-, düşün-dür-</td></tr></table>"
     },
     {
      "b": "Birleşik fiil",
      "h": "<ul><li><b>Yardımcı fiille kurulan</b>: isim + etmek, olmak, eylemek, kılmak: yardım et-, kaybol-, hasta ol-, namaz kıl-. Ses olayı varsa bitişik yazılır: hissetmek, kaybolmak; yoksa ayrı: yardım etmek.</li><li><b>Kurallı birleşik fiil</b>: iki fiil -a, -e, -ı, -i ile birleşir. Yeterlilik (-ebil-): <b>yapabilmek</b>; tezlik (-ıver-): <b>yapıvermek</b>; sürerlik (-adur-, -agel-, -akal-): <b>bakakalmak</b>; yaklaşma (-ayaz-): <b>düşeyazmak</b>.</li><li><b>Anlamca kaynaşmış</b>: deyim niteliğinde, gerçek anlamından uzaklaşmış: göz atmak, kulak vermek, el uzatmak.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Ses olayı varsa birleşik fiil <b>bitişik</b> yazılır: hissetmek, kaybolmak; yoksa ayrı: yardım etmek.</li><li>Kurallı birleşik fiiller: yeterlilik (-abil), tezlik (-ivermek), süreklilik (-adurmak), yaklaşma (-ayazmak).</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "yaklasma"
      ],
      "c": "Yaklaşma."
+    },
+    {
+     "s": "\"Bitiriverdi\" sözcüğü hangi kurallı birleşik fiildir?",
+     "o": [
+      "Tezlik",
+      "Yeterlilik",
+      "Süreklilik",
+      "Yaklaşma"
+     ],
+     "d": 0,
+     "c": "-iver: çabukluk (tezlik)."
+    },
+    {
+     "s": "\"Yardım etmek\" ayrı yazılan bir birleşik fiildir.",
+     "dy": true,
+     "c": "Ses olayı yoktur."
+    },
+    {
+     "s": "\"Göz atmak\" hangi tür fiildir?",
+     "o": [
+      "Deyimleşmiş birleşik fiil",
+      "Basit fiil",
+      "Türemiş fiil",
+      "Kurallı birleşik fiil"
+     ],
+     "d": 0,
+     "c": "Mecazlı kalıp: deyim."
+    },
+    {
+     "s": "\"Yazabilmek\" hangi kurallı birleşik fiildir?",
+     "o": [
+      "Yeterlilik",
+      "Tezlik",
+      "Süreklilik",
+      "Yaklaşma"
+     ],
+     "d": 0,
+     "c": "-abil: yeterlilik."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Görsellerde anlam renk, sembol, figür yerleşimi, yazı ve ışık-gölge ile iletilir.</li><li>Görsel okuma: 1) Betimle 2) Yorumla 3) Duyguyu bul 4) Mesajı çıkar.</li><li>Minyatürlerde derinlik yoktur; önemli kişiler büyük çizilir.</li><li>Karikatür çoğunlukla mizahla <b>eleştiri</b> yapar; infografik bilgiyi görselle özetler.</li></ul>"
+    },
+    {
      "b": "Görsel okuma",
      "h": "<p>Afiş, fotoğraf, karikatür, minyatür, infografik gibi görsellerde anlam şu unsurlarla iletilir: <b>renkler, semboller, figürlerin yerleşimi, yazılar ve başlıklar, ışık-gölge</b>.</p><p>Bir görseli yorumlarken: <b>1)</b> Ne görüyorum? (betimle) <b>2)</b> Ne anlatıyor? (yorumla) <b>3)</b> Hangi duyguyu uyandırıyor? <b>4)</b> Hangi mesajı veriyor?</p><p class='not'>Minyatürlerde derinlik (perspektif) yoktur; önemli kişiler daha büyük çizilir. Bu, sanatçının dünyayı nasıl gördüğünü yansıtır.</p>"
     },
     {
      "b": "Sanat metinlerinde açık ve örtük anlam",
      "h": "<p><i>Örnek (özgün):</i> \"Kilimdeki her desen bir dilekti: koçboynuzu güç, elibelinde bereket, yıldız mutluluk. Dokuyan kadın konuşmazdı belki ama ilmekleri onun yerine konuşurdu.\"</p><p><b>Açık anlam</b>: Desenlerin anlamları. <b>Örtük anlam</b>: Kadınlar duygu ve dileklerini kilim aracılığıyla ifade ederdi; kilim sessiz bir dildir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Görsel yorumlarken <b>önce gördüğünü betimle</b>, sonra yorum yap.</li><li>Doğrudan söylenmeyip sezdirilen anlam <b>örtülü anlamdır</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "bilgi grafiği"
      ],
      "c": "İnfografik."
+    },
+    {
+     "s": "Bilgileri simge, grafik ve kısa yazılarla özetleyen tasarıma ne denir?",
+     "o": [
+      "İnfografik",
+      "Minyatür",
+      "Karikatür",
+      "Roman"
+     ],
+     "d": 0,
+     "c": "Bilgi + grafik = infografik."
+    },
+    {
+     "s": "Karikatürler mizahi bir dille eleştiri yapabilir.",
+     "dy": true,
+     "c": "Karikatürün temel işlevlerinden biridir."
+    },
+    {
+     "s": "Bir afişte koyu ve soluk renklerin kullanılması genellikle hangi duyguyu destekler?",
+     "o": [
+      "Hüzün",
+      "Neşe",
+      "Heyecan",
+      "Coşku"
+     ],
+     "d": 0,
+     "c": "Koyu renkler hüzünlü bir hava yaratır."
+    },
+    {
+     "s": "Minyatürlerde kişilerin büyüklüğü neyi gösterir?",
+     "o": [
+      "Kişinin önemini",
+      "Kişinin yakınlığını",
+      "Kişinin yaşını",
+      "Resmin tarihini"
+     ],
+     "d": 0,
+     "c": "Önemli kişiler büyük çizilir."
     }
    ]
   }

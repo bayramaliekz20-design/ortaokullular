@@ -17,12 +17,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bir sözcüğün gerçek, yan ve mecaz anlamlar kazanmasına <b>çok anlamlılık</b> denir (göz, ağız, tutmak).</li><li><b>İkileme</b>: anlamı güçlendirmek için sözcüklerin tekrar edilmesi (yavaş yavaş, er geç, eski püskü).</li><li><b>Yansıma</b>: doğadaki seslerin taklidiyle oluşan sözcükler (şırıl, hışır, miyav).</li></ul>"
+    },
+    {
      "b": "Çok anlamlılık",
      "h": "<p>Bir sözcüğün gerçek anlamının yanı sıra yan ve mecaz anlamlar kazanmasına <b>çok anlamlılık</b> denir. Bu, Türkçenin anlatım gücünü gösterir.</p><table class='t'><tr><th>Sözcük</th><th>Anlamlar</th></tr><tr><td>göz</td><td>görme organı · masanın gözü (çekmece) · iğnenin gözü (delik) · göz kulak olmak</td></tr><tr><td>ağız</td><td>ağzını aç · şişenin ağzı · Karadeniz ağzı (yöresel konuşma)</td></tr><tr><td>tutmak</td><td>elini tutmak · yağmur tuttu · sözünü tutmak · bu ilaç beni tuttu</td></tr></table>"
     },
     {
      "b": "İkileme ve yansıma",
      "h": "<p><b>İkileme</b>: Anlamı güçlendirmek için aynı, eş, zıt ya da yakın anlamlı sözcüklerin yan yana kullanılmasıdır. Ayrı yazılır, araya virgül konmaz.</p><ul><li>Aynı sözcük: yavaş yavaş, güle güle</li><li>Eş anlamlı: eğri büğrü, yorgun argın</li><li>Zıt anlamlı: az çok, aşağı yukarı, er geç</li><li>Biri anlamsız: kitap mitap, çoluk çocuk</li><li>Yansıma ikileme: şırıl şırıl, hışır hışır</li></ul><p><b>Yansıma sözcükler</b>: Doğadaki seslerin taklidiyle oluşan sözcüklerdir: miyav, hav, çıtırtı, gürültü, şırıltı, vızıldamak.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İkilemelerin arasına <b>virgül konmaz</b>: güzel güzel ✔.</li><li>\"Er geç\" zıt anlamlı sözcüklerle kurulmuş bir ikilemedir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "yansima"
      ],
      "c": "Yansıma sözcük."
+    },
+    {
+     "s": "Hangisi zıt anlamlı sözcüklerle kurulmuş bir ikilemedir?",
+     "o": [
+      "az çok",
+      "yavaş yavaş",
+      "eski püskü",
+      "ev bark"
+     ],
+     "d": 0,
+     "c": "az ve çok zıt anlamlıdır."
+    },
+    {
+     "s": "\"Derenin şırıl şırıl akışı beni dinlendirdi.\" cümlesindeki yansıma sözcük hangisidir?",
+     "o": [
+      "şırıl şırıl",
+      "derenin",
+      "akışı",
+      "dinlendirdi"
+     ],
+     "d": 0,
+     "c": "Su sesinin taklidi."
+    },
+    {
+     "s": "\"İğnenin gözü\" ifadesinde \"göz\" yan anlamdadır.",
+     "dy": true,
+     "c": "Gerçek anlamla ilgisi koparılmadan delik anlamı kazanmıştır."
+    },
+    {
+     "s": "\"Sözünü tuttu.\" cümlesinde \"tutmak\" hangi anlamdadır?",
+     "o": [
+      "Sözüne bağlı kalmak",
+      "Elle kavramak",
+      "Yağmurun yağması",
+      "Hastalanmak"
+     ],
+     "d": 0,
+     "c": "Mecaz anlam: verdiği sözü yerine getirmek."
     }
    ]
   },
@@ -106,12 +152,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Özel isim</b> tek olan varlığın adıdır, büyük harfle başlar; <b>cins isim</b> aynı türden varlıkların ortak adıdır.</li><li>Tekil (kitap), çoğul (kitaplar), topluluk ismi (ordu, sürü, orman).</li><li><b>Somut</b> isim beş duyuyla algılanır; <b>soyut</b> isim algılanamaz (sevgi, umut).</li></ul>"
+    },
+    {
      "b": "Varlıklara verilişine göre",
      "h": "<table class='t'><tr><th>Tür</th><th>Açıklama</th><th>Örnek</th></tr><tr><td>Özel isim</td><td>Tek olan varlıklara verilen ad; büyük harfle başlar</td><td>Türkçe, Ankara, Kızılırmak, Yunus Emre</td></tr><tr><td>Cins (tür) isim</td><td>Aynı türden varlıkların ortak adı</td><td>dil, şehir, ırmak, şair</td></tr></table><p class='not'>Dil, din, millet, ırk adları özel isimdir: Türkçe, Türk.</p>"
     },
     {
      "b": "Sayı ve varlık bakımından",
      "h": "<table class='t'><tr><th>Tür</th><th>Örnek</th></tr><tr><td>Tekil</td><td>kitap, ağaç</td></tr><tr><td>Çoğul (-ler/-lar)</td><td>kitaplar, ağaçlar</td></tr><tr><td>Topluluk</td><td>ordu, sürü, orman, millet, takım (tekil hâlde birden çok varlık)</td></tr><tr><td>Somut</td><td>Beş duyu ile algılanır: su, rüzgâr, ses, koku</td></tr><tr><td>Soyut</td><td>Duyularla algılanamaz: sevgi, umut, cesaret, düşünce</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Ses\" duyuyla (kulakla) algılandığı için <b>somuttur</b>.</li><li>Topluluk ismi çoğul eki almadan topluluğu bildirir: <b>ordu</b>, sürü.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -184,6 +238,44 @@
       "soyut"
      ],
      "c": "Soyut isim."
+    },
+    {
+     "s": "\"Kızılırmak\" bir özel isimdir.",
+     "dy": true,
+     "c": "Tek olan bir ırmağın adıdır."
+    },
+    {
+     "s": "\"Türkçe\" sözcüğü hangi isim türüdür?",
+     "o": [
+      "Özel isim",
+      "Cins isim",
+      "Topluluk ismi",
+      "Soyut isim"
+     ],
+     "d": 0,
+     "c": "Dil adları özel isimdir."
+    },
+    {
+     "s": "\"Orman yangını hızla büyüdü.\" cümlesinde topluluk ismi hangisidir?",
+     "o": [
+      "orman",
+      "yangını",
+      "hızla",
+      "büyüdü"
+     ],
+     "d": 0,
+     "c": "Orman, ağaçlar topluluğudur."
+    },
+    {
+     "s": "\"Mutluluk paylaştıkça artar.\" cümlesindeki \"mutluluk\" ne tür bir isimdir?",
+     "o": [
+      "Soyut isim",
+      "Somut isim",
+      "Özel isim",
+      "Topluluk ismi"
+     ],
+     "d": 0,
+     "c": "Duyularla algılanamaz."
     }
    ]
   }

@@ -18,12 +18,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Hac</b>, gücü yeten Müslümanın ömründe bir kez Zilhicce ayında Kâbe ve çevresini ziyaret etmesidir.</li><li>Haccın farzları: ihram, Arafat vakfesi, ziyaret tavafı.</li><li>Terimler: tavaf (Kâbe çevresinde 7 dönüş), sa'y (Safa-Merve arası), mikat (ihram sınırı).</li><li><b>Umre</b> yılın herhangi bir zamanında yapılabilir; Arafat vakfesi yoktur.</li></ul>"
+    },
+    {
      "b": "Hac nedir?",
      "h": "<p><b>Hac</b>; gücü yeten Müslümanın ömründe bir kez, belirli günlerde (Zilhicce ayı) Kâbe'yi ve çevresindeki kutsal yerleri ziyaret etmesidir. İslam'ın beş şartından biridir.</p><table class='t'><tr><th>Haccın farzları</th><th>Açıklama</th></tr><tr><td>İhram</td><td>Hacca niyet edip belirli kıyafete bürünmek</td></tr><tr><td>Arafat vakfesi</td><td>Arefe günü Arafat'ta bulunmak</td></tr><tr><td>Ziyaret tavafı</td><td>Kâbe'nin etrafında yedi kez dönmek</td></tr></table>"
     },
     {
      "b": "Hac terimleri ve umre",
      "h": "<table class='t'><tr><th>Terim</th><th>Anlamı</th></tr><tr><td>Sa'y</td><td>Safa ile Merve tepeleri arasında yedi kez gidip gelmek</td></tr><tr><td>Şeytan taşlama</td><td>Mina'da cemrelere taş atmak</td></tr><tr><td>Telbiye</td><td>\"Lebbeyk Allahümme lebbeyk…\" diye dua etmek</td></tr><tr><td>Umre</td><td>Belirli günlerle sınırlı olmadan yapılan Kâbe ziyareti; ihram, tavaf ve sa'y ile yapılır</td></tr><tr><td>Mikat</td><td>Hacıların ihrama girdiği sınır noktaları</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Umrede <b>Arafat vakfesi yapılmaz</b>.</li><li>Safa ile Merve arasında gidip gelmek <b>sa'y</b>dir; tavaf ile karıştırma.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -95,6 +103,44 @@
       "mîkat"
      ],
      "c": "Mikat."
+    },
+    {
+     "s": "Safa ile Merve tepeleri arasında yedi kez gidip gelmeye ne denir?",
+     "o": [
+      "Sa'y",
+      "Tavaf",
+      "Vakfe",
+      "İhram"
+     ],
+     "d": 0,
+     "c": "Sa'y."
+    },
+    {
+     "s": "Umre yılın herhangi bir zamanında yapılabilir.",
+     "dy": true,
+     "c": "Belirli bir zamanı yoktur."
+    },
+    {
+     "s": "Arefe günü Arafat'ta bir süre bulunmaya ne denir?",
+     "o": [
+      "Vakfe",
+      "Tavaf",
+      "Sa'y",
+      "Mikat"
+     ],
+     "d": 0,
+     "c": "Arafat vakfesi haccın farzıdır."
+    },
+    {
+     "s": "Hacca niyet edip belirli kıyafete bürünmeye ne denir?",
+     "o": [
+      "İhram",
+      "Tavaf",
+      "Sa'y",
+      "Umre"
+     ],
+     "d": 0,
+     "c": "İhram."
     }
    ]
   },
@@ -107,6 +153,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kurban, Allah'a yaklaşmak amacıyla Kurban Bayramı'nda belirli hayvanları kesmektir.</li><li>Kurbanın tarihi <b>Hz. İbrahim ve Hz. İsmail</b>'e dayanır.</li><li>Koyun ve keçi bir kişi, sığır ve deve <b>yedi kişiye kadar</b> ortak kesilebilir.</li><li>Kurban paylaşma, yardımlaşma ve şükür bilinci kazandırır.</li></ul>"
+    },
+    {
      "b": "Kurban",
      "h": "<p><b>Kurban</b>; Allah'a yaklaşmak amacıyla, Kurban Bayramı günlerinde belirli hayvanları kesmektir. Hanefi mezhebine göre dinen zengin sayılan Müslümana <b>vaciptir</b>. Kurbanın tarihi <b>Hz. İbrahim ve Hz. İsmail</b>'e dayanır.</p><table class='t'><tr><th>Hayvan</th><th>Kaç kişi adına?</th></tr><tr><td>Koyun, keçi</td><td>1 kişi</td></tr><tr><td>Sığır, deve</td><td>7 kişiye kadar ortak</td></tr></table>"
     },
@@ -117,6 +167,10 @@
     {
      "b": "Bir sure öğreniyorum: Kâfirûn suresi",
      "h": "<p><b>Kâfirûn suresi</b> Kur'an-ı Kerim'in 109. suresidir; 6 ayettir ve Mekke'de inmiştir.</p><p class='not'><b>Anlamı (özet):</b> De ki: Ey inkâr edenler! Ben sizin taptıklarınıza tapmam; siz de benim kulluk ettiğime kulluk etmiyorsunuz. Sizin dininiz size, benim dinim banadır.</p><p><b>Bize öğrettikleri:</b> İnançta zorlama olmaması; kendi inancına bağlı kalırken başkalarıyla saygı içinde yaşamak.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Kurban yalnızca <b>bayram günlerinde</b> kesilir.</li><li>Etin bir bölümünü ihtiyaç sahiplerine vermek tavsiye edilir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -199,6 +253,33 @@
      ],
      "d": 0,
      "c": "Kâfirûn."
+    },
+    {
+     "s": "Bir sığır en fazla kaç kişi adına kurban edilebilir?",
+     "o": [
+      "7",
+      "1",
+      "3",
+      "10"
+     ],
+     "d": 0,
+     "c": "Sığır ve deve 7 kişiye kadar."
+    },
+    {
+     "s": "Kurban, Kurban Bayramı günlerinde kesilir.",
+     "dy": true,
+     "c": "Bayram günlerinde kesilir."
+    },
+    {
+     "s": "Kurban ibadetinin kazandırdığı değerlerden biri hangisidir?",
+     "o": [
+      "Paylaşma ve yardımlaşma",
+      "Bencillik",
+      "İsraf",
+      "Kibir"
+     ],
+     "d": 0,
+     "c": "Etin paylaşılması yardımlaşmayı artırır."
     }
    ]
   }

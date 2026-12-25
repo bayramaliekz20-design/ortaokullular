@@ -1,110 +1,656 @@
 {
-  "no": 6,
-  "ad": "Enerji Dönüşümleri ve Çevre Bilimi",
-  "saat": 21,
-  "ciktilar": ["F.8.6.1", "F.8.6.2", "F.8.6.3", "F.8.6.4"],
-  "konular": [
+ "no": 6,
+ "ad": "Enerji Dönüşümleri ve Çevre Bilimi",
+ "saat": 21,
+ "ciktilar": [
+  "F.8.6.1",
+  "F.8.6.2",
+  "F.8.6.3",
+  "F.8.6.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Besin zinciri ve enerji akışı",
+   "ciktilar": [
+    "F.8.6.1.1 Besin zincirindeki üretici, tüketici ve ayrıştırıcılara örnekler verir"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Besin zinciri ve enerji akışı",
-      "ciktilar": ["F.8.6.1.1 Besin zincirindeki üretici, tüketici ve ayrıştırıcılara örnekler verir"],
-      "anlatim": [
-        {"b": "Üretici, tüketici, ayrıştırıcı", "h": "<ul><li><b>Üreticiler:</b> Kendi besinini üreten canlılar: yeşil bitkiler, algler, bazı bakteriler.</li><li><b>Tüketiciler:</b> Besinini dışarıdan hazır alan canlılar. Otçul (tavşan), etçil (kurt), hem etçil hem otçul (insan, ayı).</li><li><b>Ayrıştırıcılar:</b> Ölü canlıları ve atıkları parçalayıp madde döngüsüne katan bakteri ve mantarlar.</li></ul>"},
-        {"b": "Besin zinciri ve enerji piramidi", "h": "<p>Ot → Çekirge → Kurbağa → Yılan → Kartal</p><p>Enerji her basamakta canlının yaşamsal faaliyetleri ve ısı olarak büyük oranda <b>harcanır</b>; bir üst basamağa yaklaşık <b>%10</b>'u aktarılır. Bu yüzden basamak sayısı sınırlıdır ve üst basamaklardaki canlı sayısı azdır.</p><div class='fig'><svg viewBox='0 0 220 130' width='220'><polygon points='110,10 140,40 80,40' fill='#e57373'/><polygon points='80,40 140,40 165,70 55,70' fill='#ffb74d'/><polygon points='55,70 165,70 190,100 30,100' fill='#fff176'/><polygon points='30,100 190,100 215,128 5,128' fill='#81c784'/><text x='100' y='34' font-size='9'>kartal</text><text x='92' y='62' font-size='9'>yılan</text><text x='84' y='92' font-size='9'>çekirge</text><text x='100' y='120' font-size='9'>ot</text></svg></div><div class='box key'><b>Bilgi</b>Besin zincirinin tabanında her zaman üreticiler bulunur. Enerjinin asıl kaynağı Güneş'tir. Zincirdeki bir halka yok olursa denge bozulur.</div>"}
-      ],
-      "ornekler": [
-        {"s": "Bir ekosistemde yılanlar avlanarak yok edilirse fare ve kartal sayısı nasıl değişir? (Ot → Fare → Yılan → Kartal)", "adim": ["Fareyi yiyen yılan kalmaz: fare sayısı artar", "Kartal besinsiz kalır: kartal sayısı azalır", "Fareler artınca ot azalır"], "cevap": "Fare artar, kartal azalır, ot azalır."}
-      ],
-      "test": [
-        {"s": "Besin zincirinin ilk halkasında hangi canlılar bulunur?", "o": ["Otçullar", "Etçiller", "Üreticiler", "Ayrıştırıcılar"], "d": 2, "c": "Bitkiler."},
-        {"s": "Ölü canlıları parçalayan bakteri ve mantarlara ne denir?", "o": ["Üretici", "Ayrıştırıcı", "Otçul", "Etçil"], "d": 1, "c": "Madde döngüsüne katarlar."},
-        {"s": "Besin zincirinde üst basamağa geçtikçe aktarılan enerji artar.", "dy": false, "c": "Azalır."},
-        {"s": "Hangisi hem etçil hem otçul bir canlıdır?", "o": ["Tavşan", "Ayı", "Aslan", "Koyun"], "d": 1, "c": "Her ikisini de yer."},
-        {"s": "Besin zincirindeki enerjinin asıl kaynağı hangisidir?", "o": ["Toprak", "Su", "Güneş", "Hava"], "d": 2, "c": "Fotosentez."},
-        {"s": "Üreticinin 10 000 birim enerjisinin yaklaşık kaç birimi birinci tüketiciye aktarılır?", "d": ["1000"], "num": true, "c": "%10."},
-        {"s": "Ayrıştırıcılar olmasaydı madde döngüleri aksardı.", "dy": true, "c": "Atıklar toprağa dönmezdi."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Üreticiler (bitkiler) besinini kendisi üretir; tüketiciler hazır alır; ayrıştırıcılar ölü canlıları parçalar.</li><li>Besin zinciri her zaman bir <b>üretici</b> ile başlar.</li><li>Enerjinin asıl kaynağı <b>Güneş</b>'tir.</li><li>Her basamakta enerjinin büyük kısmı harcanır; bir üst basamağa yaklaşık <b>%10</b>'u geçer.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Fotosentez ve solunum",
-      "ciktilar": ["F.8.6.2.1 Bitkilerde besin üretiminde fotosentezin önemini fark eder", "F.8.6.2.2 Fotosentez hızını etkileyen faktörlerle ilgili çıkarım yapar", "F.8.6.2.3 Canlılarda solunumun önemini belirtir"],
-      "anlatim": [
-        {"b": "Fotosentez", "h": "<div class='box key'><b>Denklem</b>Karbondioksit + Su <i>(ışık, klorofil)</i> → Besin (glikoz) + Oksijen</div><p>Yeşil bitkiler kloroplastlarındaki klorofil sayesinde ışık enerjisini besindeki <b>kimyasal enerjiye</b> dönüştürür. Fotosentez sayesinde besin ve atmosferdeki oksijen sağlanır.</p><p><b>Fotosentez hızını etkileyenler:</b> ışık şiddeti, karbondioksit miktarı, sıcaklık, su, klorofil miktarı ve ışığın rengi. Belirli bir sınıra kadar ışık ve CO₂ arttıkça hız artar; aşırı sıcaklıkta azalır. Işığın rengi olarak en etkili <b>kırmızı ve mor</b>, en az etkili <b>yeşil</b> ışıktır.</p>"},
-        {"b": "Solunum", "h": "<p>Canlıların besinlerdeki kimyasal enerjiyi kullanılabilir enerjiye (ATP) dönüştürmesidir. Bütün canlılar, gece-gündüz demeden solunum yapar.</p><table class='t'><tr><th>Oksijenli solunum</th><th>Oksijensiz solunum (fermantasyon)</th></tr><tr><td>Besin + Oksijen → CO₂ + Su + çok enerji</td><td>Besin → daha az enerji + ürünler</td></tr><tr><td>Mitokondride</td><td>Oksijen yokken: maya ile ekmek, yoğurt, turşu; yorgun kasta laktik asit</td></tr></table><p>Fotosentez ve oksijenli solunum birbirinin tersi gibidir: birinin ürünleri diğerinin girenleridir.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Aynı tür üç bitki farklı ışık şiddetlerinde tutuluyor. Hangi bitkide daha çok oksijen kabarcığı gözlenir? Neden?", "adim": ["Oksijen fotosentez ürünüdür", "Işık şiddeti arttıkça (belli sınıra kadar) fotosentez hızlanır"], "cevap": "En güçlü ışıktaki bitkide."},
-        {"s": "Uzun süre koşan bir sporcunun kaslarında ağrı oluşmasını açıklayınız.", "adim": ["Kaslara yeterli oksijen ulaşmaz", "Oksijensiz solunum başlar", "Laktik asit birikir"], "cevap": "Oksijensiz solunumla oluşan laktik asit yorgunluk ve ağrı yapar."}
-      ],
-      "test": [
-        {"s": "Fotosentezde kullanılan maddeler hangileridir?", "o": ["Oksijen ve besin", "Karbondioksit ve su", "Azot ve su", "Oksijen ve su"], "d": 1, "c": "Girenler."},
-        {"s": "Fotosentez sonucunda açığa çıkan gaz hangisidir?", "o": ["Karbondioksit", "Azot", "Oksijen", "Hidrojen"], "d": 2, "c": "Ürün."},
-        {"s": "Bitkiler yalnızca geceleri solunum yapar.", "dy": false, "c": "Her zaman."},
-        {"s": "Fotosentezde en az etkili ışık rengi hangisidir?", "o": ["Kırmızı", "Mor", "Mavi", "Yeşil"], "d": 3, "c": "Yansıtılır."},
-        {"s": "Ekmeğin mayalanması hangi olaya örnektir?", "o": ["Fotosentez", "Oksijensiz solunum", "Terleme", "Sindirim"], "d": 1, "c": "Fermantasyon."},
-        {"s": "Oksijenli solunum hücrenin hangi organelinde gerçekleşir?", "o": ["Kloroplast", "Mitokondri", "Çekirdek", "Hücre zarı"], "d": 1, "c": "Enerji santrali."},
-        {"s": "Fotosentez ışık enerjisini kimyasal enerjiye dönüştürür.", "dy": true, "c": "Besinde depolanır."},
-        {"s": "Hangisi fotosentez hızını etkilemez?", "o": ["Işık şiddeti", "Karbondioksit miktarı", "Sıcaklık", "Bitkinin saksı rengi"], "d": 3, "c": "Etkisiz."}
-      ]
+     "b": "Üretici, tüketici, ayrıştırıcı",
+     "h": "<ul><li><b>Üreticiler:</b> Kendi besinini üreten canlılar: yeşil bitkiler, algler, bazı bakteriler.</li><li><b>Tüketiciler:</b> Besinini dışarıdan hazır alan canlılar. Otçul (tavşan), etçil (kurt), hem etçil hem otçul (insan, ayı).</li><li><b>Ayrıştırıcılar:</b> Ölü canlıları ve atıkları parçalayıp madde döngüsüne katan bakteri ve mantarlar.</li></ul>"
     },
     {
-      "no": 3,
-      "ad": "Madde döngüleri ve küresel iklim değişikliği",
-      "ciktilar": ["F.8.6.3.1 Madde döngülerini şema üzerinde açıklar", "F.8.6.3.2 Madde döngülerinin yaşam açısından önemini sorgular", "F.8.6.3.3 Küresel iklim değişikliklerinin nedenlerini ve olası sonuçlarını tartışır"],
-      "anlatim": [
-        {"b": "Su, karbon, oksijen ve azot döngüleri", "h": "<ul><li><b>Su döngüsü:</b> Buharlaşma (deniz, göl) ve terleme (bitki) → yoğunlaşma (bulut) → yağış → yüzey ve yer altı suları.</li><li><b>Karbon döngüsü:</b> Bitkiler fotosentezle CO₂'yi besine bağlar; solunum, yanma ve ayrıştırma ile CO₂ atmosfere döner. Fosil yakıtlar uzun süre karbon depolar.</li><li><b>Oksijen döngüsü:</b> Fotosentezle atmosfere verilir; solunum ve yanmada kullanılır.</li><li><b>Azot döngüsü:</b> Havadaki azotu canlılar doğrudan kullanamaz. Yıldırımlar ve baklagillerin köklerindeki bakteriler azotu toprağa bağlar; bitkiler alır, besin zinciriyle aktarılır; ayrıştırıcılar geri döndürür.</li></ul>"},
-        {"b": "Küresel ısınma ve iklim değişikliği", "h": "<p>Fosil yakıtların yanması ve ormanların yok edilmesiyle atmosferde CO₂ gibi <b>sera gazları</b> artar. Bu gazlar ısının uzaya kaçmasını engeller, ortalama sıcaklık yükselir (<b>küresel ısınma</b>).</p><p><b>Olası sonuçlar:</b> Buzulların erimesi, deniz seviyesinin yükselmesi, kuraklık ve aşırı yağışlar, bazı türlerin yok olması, tarımda verim kaybı.</p><p><b>Önlemler:</b> Yenilenebilir enerji, ağaçlandırma, enerji tasarrufu, toplu taşıma, Paris İklim Anlaşması gibi uluslararası iş birlikleri.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Bir bölgede ormanlar kesilirse karbon döngüsü nasıl etkilenir?", "adim": ["Fotosentezle bağlanan CO₂ azalır", "Kesilen ağaçlar yakılırsa CO₂ atmosfere geçer"], "cevap": "Atmosferdeki CO₂ artar, küresel ısınma hızlanır."}
-      ],
-      "test": [
-        {"s": "Havadaki azotu toprağa bağlayan canlılar hangileridir?", "o": ["Mantarlar", "Bazı bakteriler", "Kuşlar", "Böcekler"], "d": 1, "c": "Baklagil köklerindeki bakteriler."},
-        {"s": "Hangisi atmosfere karbondioksit vermez?", "o": ["Solunum", "Yanma", "Fotosentez", "Ayrıştırma"], "d": 2, "c": "CO₂ kullanır."},
-        {"s": "Bitkilerin yapraklarından su buharı çıkmasına terleme denir.", "dy": true, "c": "Su döngüsüne katkı."},
-        {"s": "Küresel ısınmanın temel nedeni hangisidir?", "o": ["Sera gazlarının artması", "Ozon tabakasının kalınlaşması", "Yağışların artması", "Ayın Dünya'ya yaklaşması"], "d": 0, "c": "CO₂ vb."},
-        {"s": "Hangisi küresel iklim değişikliğinin olası sonuçlarından değildir?", "o": ["Buzulların erimesi", "Deniz seviyesinin yükselmesi", "Kuraklık", "Dünya'nın eksen eğikliğinin değişmesi"], "d": 3, "c": "İlgisiz."},
-        {"s": "Yıldırımlar havadaki azotun toprağa bağlanmasına katkı sağlar.", "dy": true, "c": "Azot döngüsü."},
-        {"s": "Fosil yakıtlar hangi döngüde uzun süreli depo görevi görür?", "o": ["Su", "Karbon", "Azot", "Oksijen"], "d": 1, "c": "Karbon bileşikleri."}
-      ]
+     "b": "Besin zinciri ve enerji piramidi",
+     "h": "<p>Ot → Çekirge → Kurbağa → Yılan → Kartal</p><p>Enerji her basamakta canlının yaşamsal faaliyetleri ve ısı olarak büyük oranda <b>harcanır</b>; bir üst basamağa yaklaşık <b>%10</b>'u aktarılır. Bu yüzden basamak sayısı sınırlıdır ve üst basamaklardaki canlı sayısı azdır.</p><div class='fig'><svg viewBox='0 0 220 130' width='220'><polygon points='110,10 140,40 80,40' fill='#e57373'/><polygon points='80,40 140,40 165,70 55,70' fill='#ffb74d'/><polygon points='55,70 165,70 190,100 30,100' fill='#fff176'/><polygon points='30,100 190,100 215,128 5,128' fill='#81c784'/><text x='100' y='34' font-size='9'>kartal</text><text x='92' y='62' font-size='9'>yılan</text><text x='84' y='92' font-size='9'>çekirge</text><text x='100' y='120' font-size='9'>ot</text></svg></div><div class='box key'><b>Bilgi</b>Besin zincirinin tabanında her zaman üreticiler bulunur. Enerjinin asıl kaynağı Güneş'tir. Zincirdeki bir halka yok olursa denge bozulur.</div>"
     },
     {
-      "no": 4,
-      "ad": "Sürdürülebilir kalkınma ve geri dönüşüm",
-      "ciktilar": ["F.8.6.4.1–2 Kaynakların tasarruflu kullanımına özen gösterir, proje tasarlar", "F.8.6.4.3–4 Atıkların ayrıştırılmasının ve geri dönüşümün önemini açıklar", "F.8.6.4.5 Tasarruf edilmezse karşılaşılacak problemleri belirtir"],
-      "anlatim": [
-        {"b": "Sürdürülebilirlik", "h": "<p>Bugünün ihtiyaçlarını, gelecek nesillerin ihtiyaçlarını tehlikeye atmadan karşılamaya <b>sürdürülebilir kalkınma</b> denir. Su, enerji, toprak ve maden kaynakları sınırlıdır.</p><p>Tasarruf örnekleri: Dişlerimizi fırçalarken musluğu kapatmak, LED ampul kullanmak, damla sulama, yalıtım, gereksiz ışıkları söndürmek.</p>"},
-        {"b": "Geri dönüşüm", "h": "<p>Kullanılmış malzemelerin işlenerek yeniden hammadde olarak kullanılmasıdır. Önce atıklar <b>kaynağında ayrıştırılmalıdır</b>: kâğıt (mavi), plastik (sarı), cam (yeşil), metal (gri), pil ve elektronik atıklar ayrı toplanır. Organik atıklardan <b>kompost</b> (gübre) yapılabilir.</p><p>Yararları: Doğal kaynaklar ve enerji korunur, çöp alanları küçülür, ekonomiye katkı sağlanır. 1 ton kâğıdın geri dönüşümüyle yaklaşık 17 ağacın kesilmesi önlenir.</p><div class='box warn'><b>Dikkat</b>Atık piller toprağa ve suya ağır metal bulaştırır; mutlaka pil toplama kutularına atılmalıdır.</div>"}
-      ],
-      "ornekler": [
-        {"s": "Bir okulda atıklar ayrı toplanmadan tek konteynere atılıyor. Bu durumun geri dönüşüme etkisi nedir?", "adim": ["Karışan atıklar kirlenir", "Ayrıştırma maliyeti artar, birçok atık geri dönüştürülemez"], "cevap": "Geri dönüşüm verimi düşer; kaynak ve enerji kaybı olur."}
-      ],
-      "test": [
-        {"s": "Cam atıklar genellikle hangi renk kutuya atılır?", "o": ["Mavi", "Sarı", "Yeşil", "Kırmızı"], "d": 2, "c": "Cam: yeşil."},
-        {"s": "Hangisi geri dönüşümün yararlarından değildir?", "o": ["Doğal kaynakları korur", "Enerji tasarrufu sağlar", "Çöp miktarını artırır", "Ekonomiye katkı sağlar"], "d": 2, "c": "Azaltır."},
-        {"s": "Atık piller evsel çöple birlikte atılabilir.", "dy": false, "c": "Ağır metal kirliliği."},
-        {"s": "Organik mutfak atıklarından gübre elde edilmesine ne denir?", "o": ["Kompost", "Fotosentez", "Fermantasyon", "Damıtma"], "d": 0, "c": "Kompost."},
-        {"s": "Gelecek nesillerin ihtiyaçlarını tehlikeye atmadan bugünün ihtiyaçlarını karşılamaya ne denir?", "o": ["Sanayileşme", "Sürdürülebilir kalkınma", "Küresel ısınma", "Kentleşme"], "d": 1, "c": "Tanım."},
-        {"s": "Tarımda damla sulama yöntemi su tasarrufu sağlar.", "dy": true, "c": "Su doğrudan köke verilir."}
-      ]
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Üst basamağa çıktıkça aktarılan enerji ve canlı sayısı <b>azalır</b>.</li><li>Ayrıştırıcılar besin zincirinin dışında değildir; her basamaktan gelen ölü maddeleri parçalar.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Kapalı bir cam fanusa bir bitki ve bir fare konup aydınlık ortamda bırakılıyor. Farenin daha uzun yaşamasının nedenini açıklayınız.", "adim": ["Fare solunumla CO₂ verir", "Bitki ışıkta CO₂ kullanarak fotosentez yapar ve O₂ üretir", "Fare bu oksijeni kullanır"], "cevap": "Fotosentez ve solunum birbirini tamamlar; bitki oksijen sağlar."},
-    {"s": "Ot → Tavşan → Tilki zincirinde tilkilerin sayısının neden tavşanlardan az olduğunu açıklayınız.", "adim": ["Her basamakta enerjinin yaklaşık %90'ı harcanır", "Tilkilere ulaşan enerji çok azdır"], "cevap": "Üst basamaklara az enerji ulaştığı için az sayıda canlı beslenebilir."},
-    {"s": "Toprağı azotça fakirleşmiş bir tarlada çiftçinin baklagil ekmesinin nedeni nedir?", "adim": ["Baklagil köklerindeki bakteriler havadaki azotu toprağa bağlar"], "cevap": "Toprağı doğal yolla azotça zenginleştirmek."}
-  ],
-  "test": [
-    {"s": "Hangisi bir üreticidir?", "o": ["Mantar", "Alg", "Kurbağa", "Fare"], "d": 1, "c": "Fotosentez yapar."},
-    {"s": "Fotosentez ve oksijenli solunum için hangisi doğrudur?", "o": ["İkisi de yalnız bitkilerde olur", "Birinin ürünleri diğerinin girenleridir", "İkisinde de oksijen kullanılır", "İkisinde de ışık gerekir"], "d": 1, "c": "Ters süreçler."},
-    {"s": "Ot → Çekirge → Kurbağa → Yılan zincirinde kurbağalar azalırsa çekirge sayısı ilk başta artar.", "dy": true, "c": "Avcısı azalır."},
-    {"s": "Hangisi sera gazı değildir?", "o": ["Karbondioksit", "Metan", "Su buharı", "Oksijen"], "d": 3, "c": "O₂ sera gazı değildir."},
-    {"s": "Bitkiler havadaki azotu doğrudan kullanabilir.", "dy": false, "c": "Bakteriler aracılığıyla."},
-    {"s": "Fotosentez hangi organelde gerçekleşir?", "o": ["Mitokondri", "Kloroplast", "Ribozom", "Koful"], "d": 1, "c": "Klorofil içerir."},
-    {"s": "Yoğurt yapımında hangi olaydan yararlanılır?", "o": ["Fotosentez", "Oksijenli solunum", "Fermantasyon", "Terleme"], "d": 2, "c": "Bakteriler oksijensiz solunum yapar."},
-    {"s": "Hangisi enerji tasarrufu sağlamaz?", "o": ["LED ampul kullanmak", "Evleri yalıtmak", "Boş odalarda ışığı açık bırakmak", "Toplu taşıma kullanmak"], "d": 2, "c": "İsraf."},
-    {"s": "Besin zincirinin son halkasındaki canlılar öldüğünde onları ayrıştırıcılar parçalar.", "dy": true, "c": "Her basamaktaki ölüleri."},
-    {"s": "Bir ekosistemde üreticilerin tamamı yok olursa ne olur?", "o": ["Yalnız otçullar etkilenir", "Bütün besin zinciri çöker", "Etçiller çoğalır", "Hiçbir şey değişmez"], "d": 1, "c": "Enerji girişi durur."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Bir ekosistemde yılanlar avlanarak yok edilirse fare ve kartal sayısı nasıl değişir? (Ot → Fare → Yılan → Kartal)",
+     "adim": [
+      "Fareyi yiyen yılan kalmaz: fare sayısı artar",
+      "Kartal besinsiz kalır: kartal sayısı azalır",
+      "Fareler artınca ot azalır"
+     ],
+     "cevap": "Fare artar, kartal azalır, ot azalır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Besin zincirinin ilk halkasında hangi canlılar bulunur?",
+     "o": [
+      "Otçullar",
+      "Etçiller",
+      "Üreticiler",
+      "Ayrıştırıcılar"
+     ],
+     "d": 2,
+     "c": "Bitkiler."
+    },
+    {
+     "s": "Ölü canlıları parçalayan bakteri ve mantarlara ne denir?",
+     "o": [
+      "Üretici",
+      "Ayrıştırıcı",
+      "Otçul",
+      "Etçil"
+     ],
+     "d": 1,
+     "c": "Madde döngüsüne katarlar."
+    },
+    {
+     "s": "Besin zincirinde üst basamağa geçtikçe aktarılan enerji artar.",
+     "dy": false,
+     "c": "Azalır."
+    },
+    {
+     "s": "Hangisi hem etçil hem otçul bir canlıdır?",
+     "o": [
+      "Tavşan",
+      "Ayı",
+      "Aslan",
+      "Koyun"
+     ],
+     "d": 1,
+     "c": "Her ikisini de yer."
+    },
+    {
+     "s": "Besin zincirindeki enerjinin asıl kaynağı hangisidir?",
+     "o": [
+      "Toprak",
+      "Su",
+      "Güneş",
+      "Hava"
+     ],
+     "d": 2,
+     "c": "Fotosentez."
+    },
+    {
+     "s": "Üreticinin 10 000 birim enerjisinin yaklaşık kaç birimi birinci tüketiciye aktarılır?",
+     "d": [
+      "1000"
+     ],
+     "num": true,
+     "c": "%10."
+    },
+    {
+     "s": "Ayrıştırıcılar olmasaydı madde döngüleri aksardı.",
+     "dy": true,
+     "c": "Atıklar toprağa dönmezdi."
+    },
+    {
+     "s": "\"Ot → Çekirge → Kurbağa → Yılan\" zincirinde birincil tüketici hangisidir?",
+     "o": [
+      "Çekirge",
+      "Ot",
+      "Kurbağa",
+      "Yılan"
+     ],
+     "d": 0,
+     "c": "Üreticiyi yiyen ilk tüketici çekirgedir."
+    },
+    {
+     "s": "Besin piramidinde en altta en çok enerjiye sahip olan üreticiler bulunur.",
+     "dy": true,
+     "c": "Enerji tabanda en fazladır."
+    },
+    {
+     "s": "Mantarlar besin zincirinde hangi grupta yer alır?",
+     "o": [
+      "Ayrıştırıcılar",
+      "Üreticiler",
+      "Otçullar",
+      "Etçiller"
+     ],
+     "d": 0,
+     "c": "Mantarlar ölü maddeleri ayrıştırır."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Fotosentez ve solunum",
+   "ciktilar": [
+    "F.8.6.2.1 Bitkilerde besin üretiminde fotosentezin önemini fark eder",
+    "F.8.6.2.2 Fotosentez hızını etkileyen faktörlerle ilgili çıkarım yapar",
+    "F.8.6.2.3 Canlılarda solunumun önemini belirtir"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Fotosentez: karbondioksit + su → (ışık, klorofil) → besin + oksijen.</li><li>Fotosentez ışık enerjisini besindeki kimyasal enerjiye dönüştürür.</li><li>Solunum besindeki enerjiyi kullanılabilir enerjiye (ATP) çevirir; bütün canlılar gece gündüz solunum yapar.</li><li>Oksijenli solunum mitokondride olur; oksijensiz solunum (mayalanma) maya ve bazı bakterilerde görülür.</li></ul>"
+    },
+    {
+     "b": "Fotosentez",
+     "h": "<div class='box key'><b>Denklem</b>Karbondioksit + Su <i>(ışık, klorofil)</i> → Besin (glikoz) + Oksijen</div><p>Yeşil bitkiler kloroplastlarındaki klorofil sayesinde ışık enerjisini besindeki <b>kimyasal enerjiye</b> dönüştürür. Fotosentez sayesinde besin ve atmosferdeki oksijen sağlanır.</p><p><b>Fotosentez hızını etkileyenler:</b> ışık şiddeti, karbondioksit miktarı, sıcaklık, su, klorofil miktarı ve ışığın rengi. Belirli bir sınıra kadar ışık ve CO₂ arttıkça hız artar; aşırı sıcaklıkta azalır. Işığın rengi olarak en etkili <b>kırmızı ve mor</b>, en az etkili <b>yeşil</b> ışıktır.</p>"
+    },
+    {
+     "b": "Solunum",
+     "h": "<p>Canlıların besinlerdeki kimyasal enerjiyi kullanılabilir enerjiye (ATP) dönüştürmesidir. Bütün canlılar, gece-gündüz demeden solunum yapar.</p><table class='t'><tr><th>Oksijenli solunum</th><th>Oksijensiz solunum (fermantasyon)</th></tr><tr><td>Besin + Oksijen → CO₂ + Su + çok enerji</td><td>Besin → daha az enerji + ürünler</td></tr><tr><td>Mitokondride</td><td>Oksijen yokken: maya ile ekmek, yoğurt, turşu; yorgun kasta laktik asit</td></tr></table><p>Fotosentez ve oksijenli solunum birbirinin tersi gibidir: birinin ürünleri diğerinin girenleridir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bitkiler <b>gündüz de</b> solunum yapar; fotosentez yalnızca ışıkta olur.</li><li>Fotosentezde en az etkili ışık <b>yeşil</b>dir; yaprak yeşili yansıttığı için yeşil görünür.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Aynı tür üç bitki farklı ışık şiddetlerinde tutuluyor. Hangi bitkide daha çok oksijen kabarcığı gözlenir? Neden?",
+     "adim": [
+      "Oksijen fotosentez ürünüdür",
+      "Işık şiddeti arttıkça (belli sınıra kadar) fotosentez hızlanır"
+     ],
+     "cevap": "En güçlü ışıktaki bitkide."
+    },
+    {
+     "s": "Uzun süre koşan bir sporcunun kaslarında ağrı oluşmasını açıklayınız.",
+     "adim": [
+      "Kaslara yeterli oksijen ulaşmaz",
+      "Oksijensiz solunum başlar",
+      "Laktik asit birikir"
+     ],
+     "cevap": "Oksijensiz solunumla oluşan laktik asit yorgunluk ve ağrı yapar."
+    }
+   ],
+   "test": [
+    {
+     "s": "Fotosentezde kullanılan maddeler hangileridir?",
+     "o": [
+      "Oksijen ve besin",
+      "Karbondioksit ve su",
+      "Azot ve su",
+      "Oksijen ve su"
+     ],
+     "d": 1,
+     "c": "Girenler."
+    },
+    {
+     "s": "Fotosentez sonucunda açığa çıkan gaz hangisidir?",
+     "o": [
+      "Karbondioksit",
+      "Azot",
+      "Oksijen",
+      "Hidrojen"
+     ],
+     "d": 2,
+     "c": "Ürün."
+    },
+    {
+     "s": "Bitkiler yalnızca geceleri solunum yapar.",
+     "dy": false,
+     "c": "Her zaman."
+    },
+    {
+     "s": "Fotosentezde en az etkili ışık rengi hangisidir?",
+     "o": [
+      "Kırmızı",
+      "Mor",
+      "Mavi",
+      "Yeşil"
+     ],
+     "d": 3,
+     "c": "Yansıtılır."
+    },
+    {
+     "s": "Ekmeğin mayalanması hangi olaya örnektir?",
+     "o": [
+      "Fotosentez",
+      "Oksijensiz solunum",
+      "Terleme",
+      "Sindirim"
+     ],
+     "d": 1,
+     "c": "Fermantasyon."
+    },
+    {
+     "s": "Oksijenli solunum hücrenin hangi organelinde gerçekleşir?",
+     "o": [
+      "Kloroplast",
+      "Mitokondri",
+      "Çekirdek",
+      "Hücre zarı"
+     ],
+     "d": 1,
+     "c": "Enerji santrali."
+    },
+    {
+     "s": "Fotosentez ışık enerjisini kimyasal enerjiye dönüştürür.",
+     "dy": true,
+     "c": "Besinde depolanır."
+    },
+    {
+     "s": "Hangisi fotosentez hızını etkilemez?",
+     "o": [
+      "Işık şiddeti",
+      "Karbondioksit miktarı",
+      "Sıcaklık",
+      "Bitkinin saksı rengi"
+     ],
+     "d": 3,
+     "c": "Etkisiz."
+    },
+    {
+     "s": "Oksijenli solunum sonucunda hangileri oluşur?",
+     "o": [
+      "Karbondioksit, su ve enerji",
+      "Oksijen ve glikoz",
+      "Yalnızca oksijen",
+      "Azot ve su"
+     ],
+     "d": 0,
+     "c": "Besin + oksijen → karbondioksit + su + enerji."
+    },
+    {
+     "s": "Fotosentez yalnızca ışıklı ortamda gerçekleşir.",
+     "dy": true,
+     "c": "Işık enerjisi gerekir."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Madde döngüleri ve küresel iklim değişikliği",
+   "ciktilar": [
+    "F.8.6.3.1 Madde döngülerini şema üzerinde açıklar",
+    "F.8.6.3.2 Madde döngülerinin yaşam açısından önemini sorgular",
+    "F.8.6.3.3 Küresel iklim değişikliklerinin nedenlerini ve olası sonuçlarını tartışır"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Su döngüsü</b>: buharlaşma ve terleme → yoğuşma → yağış.</li><li><b>Karbon döngüsü</b>: fotosentez CO₂'yi bağlar; solunum, yanma ve ayrışma geri verir.</li><li><b>Azot döngüsü</b>: azotu yıldırımlar ve baklagil köklerindeki bakteriler toprağa bağlar.</li><li>Fosil yakıt kullanımı ve ormansızlaşma sera gazlarını artırarak küresel ısınmaya yol açar.</li></ul>"
+    },
+    {
+     "b": "Su, karbon, oksijen ve azot döngüleri",
+     "h": "<ul><li><b>Su döngüsü:</b> Buharlaşma (deniz, göl) ve terleme (bitki) → yoğunlaşma (bulut) → yağış → yüzey ve yer altı suları.</li><li><b>Karbon döngüsü:</b> Bitkiler fotosentezle CO₂'yi besine bağlar; solunum, yanma ve ayrıştırma ile CO₂ atmosfere döner. Fosil yakıtlar uzun süre karbon depolar.</li><li><b>Oksijen döngüsü:</b> Fotosentezle atmosfere verilir; solunum ve yanmada kullanılır.</li><li><b>Azot döngüsü:</b> Havadaki azotu canlılar doğrudan kullanamaz. Yıldırımlar ve baklagillerin köklerindeki bakteriler azotu toprağa bağlar; bitkiler alır, besin zinciriyle aktarılır; ayrıştırıcılar geri döndürür.</li></ul>"
+    },
+    {
+     "b": "Küresel ısınma ve iklim değişikliği",
+     "h": "<p>Fosil yakıtların yanması ve ormanların yok edilmesiyle atmosferde CO₂ gibi <b>sera gazları</b> artar. Bu gazlar ısının uzaya kaçmasını engeller, ortalama sıcaklık yükselir (<b>küresel ısınma</b>).</p><p><b>Olası sonuçlar:</b> Buzulların erimesi, deniz seviyesinin yükselmesi, kuraklık ve aşırı yağışlar, bazı türlerin yok olması, tarımda verim kaybı.</p><p><b>Önlemler:</b> Yenilenebilir enerji, ağaçlandırma, enerji tasarrufu, toplu taşıma, Paris İklim Anlaşması gibi uluslararası iş birlikleri.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Fotosentez atmosfere CO₂ <b>vermez</b>, atmosferden alır.</li><li>Canlılar havadaki azotu <b>doğrudan</b> kullanamaz.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir bölgede ormanlar kesilirse karbon döngüsü nasıl etkilenir?",
+     "adim": [
+      "Fotosentezle bağlanan CO₂ azalır",
+      "Kesilen ağaçlar yakılırsa CO₂ atmosfere geçer"
+     ],
+     "cevap": "Atmosferdeki CO₂ artar, küresel ısınma hızlanır."
+    }
+   ],
+   "test": [
+    {
+     "s": "Havadaki azotu toprağa bağlayan canlılar hangileridir?",
+     "o": [
+      "Mantarlar",
+      "Bazı bakteriler",
+      "Kuşlar",
+      "Böcekler"
+     ],
+     "d": 1,
+     "c": "Baklagil köklerindeki bakteriler."
+    },
+    {
+     "s": "Hangisi atmosfere karbondioksit vermez?",
+     "o": [
+      "Solunum",
+      "Yanma",
+      "Fotosentez",
+      "Ayrıştırma"
+     ],
+     "d": 2,
+     "c": "CO₂ kullanır."
+    },
+    {
+     "s": "Bitkilerin yapraklarından su buharı çıkmasına terleme denir.",
+     "dy": true,
+     "c": "Su döngüsüne katkı."
+    },
+    {
+     "s": "Küresel ısınmanın temel nedeni hangisidir?",
+     "o": [
+      "Sera gazlarının artması",
+      "Ozon tabakasının kalınlaşması",
+      "Yağışların artması",
+      "Ayın Dünya'ya yaklaşması"
+     ],
+     "d": 0,
+     "c": "CO₂ vb."
+    },
+    {
+     "s": "Hangisi küresel iklim değişikliğinin olası sonuçlarından değildir?",
+     "o": [
+      "Buzulların erimesi",
+      "Deniz seviyesinin yükselmesi",
+      "Kuraklık",
+      "Dünya'nın eksen eğikliğinin değişmesi"
+     ],
+     "d": 3,
+     "c": "İlgisiz."
+    },
+    {
+     "s": "Yıldırımlar havadaki azotun toprağa bağlanmasına katkı sağlar.",
+     "dy": true,
+     "c": "Azot döngüsü."
+    },
+    {
+     "s": "Fosil yakıtlar hangi döngüde uzun süreli depo görevi görür?",
+     "o": [
+      "Su",
+      "Karbon",
+      "Azot",
+      "Oksijen"
+     ],
+     "d": 1,
+     "c": "Karbon bileşikleri."
+    },
+    {
+     "s": "Hangisi atmosferdeki karbondioksiti azaltır?",
+     "o": [
+      "Fotosentez",
+      "Solunum",
+      "Fosil yakıt kullanımı",
+      "Orman yangını"
+     ],
+     "d": 0,
+     "c": "Fotosentezde CO₂ kullanılır."
+    },
+    {
+     "s": "Ormanların yok edilmesi küresel ısınmayı artırır.",
+     "dy": true,
+     "c": "CO₂ bağlayan bitkiler azalır."
+    },
+    {
+     "s": "Su döngüsünde bulutların oluşmasını sağlayan olay hangisidir?",
+     "o": [
+      "Yoğuşma",
+      "Buharlaşma",
+      "Erime",
+      "Süblimleşme"
+     ],
+     "d": 0,
+     "c": "Su buharı soğuyunca yoğuşup bulut oluşturur."
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Sürdürülebilir kalkınma ve geri dönüşüm",
+   "ciktilar": [
+    "F.8.6.4.1–2 Kaynakların tasarruflu kullanımına özen gösterir, proje tasarlar",
+    "F.8.6.4.3–4 Atıkların ayrıştırılmasının ve geri dönüşümün önemini açıklar",
+    "F.8.6.4.5 Tasarruf edilmezse karşılaşılacak problemleri belirtir"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Sürdürülebilir kalkınma</b>: bugünün ihtiyaçlarını gelecek nesillerinkini tehlikeye atmadan karşılamak.</li><li>Kaynaklar sınırlıdır; su ve enerji tasarrufu herkesin görevidir.</li><li>Geri dönüşüm için atıklar kaynağında ayrılır: kâğıt mavi, plastik sarı, cam yeşil, metal gri kutuya.</li><li>Organik atıklardan kompost (gübre) yapılabilir.</li></ul>"
+    },
+    {
+     "b": "Sürdürülebilirlik",
+     "h": "<p>Bugünün ihtiyaçlarını, gelecek nesillerin ihtiyaçlarını tehlikeye atmadan karşılamaya <b>sürdürülebilir kalkınma</b> denir. Su, enerji, toprak ve maden kaynakları sınırlıdır.</p><p>Tasarruf örnekleri: Dişlerimizi fırçalarken musluğu kapatmak, LED ampul kullanmak, damla sulama, yalıtım, gereksiz ışıkları söndürmek.</p>"
+    },
+    {
+     "b": "Geri dönüşüm",
+     "h": "<p>Kullanılmış malzemelerin işlenerek yeniden hammadde olarak kullanılmasıdır. Önce atıklar <b>kaynağında ayrıştırılmalıdır</b>: kâğıt (mavi), plastik (sarı), cam (yeşil), metal (gri), pil ve elektronik atıklar ayrı toplanır. Organik atıklardan <b>kompost</b> (gübre) yapılabilir.</p><p>Yararları: Doğal kaynaklar ve enerji korunur, çöp alanları küçülür, ekonomiye katkı sağlanır. 1 ton kâğıdın geri dönüşümüyle yaklaşık 17 ağacın kesilmesi önlenir.</p><div class='box warn'><b>Dikkat</b>Atık piller toprağa ve suya ağır metal bulaştırır; mutlaka pil toplama kutularına atılmalıdır.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Pil ve elektronik atıklar <b>ayrı</b> toplanır; çöpe atılırsa toprağı ve suyu kirletir.</li><li>Geri dönüşüm enerji ve hammadde tasarrufu sağlar; çöp miktarını azaltır.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir okulda atıklar ayrı toplanmadan tek konteynere atılıyor. Bu durumun geri dönüşüme etkisi nedir?",
+     "adim": [
+      "Karışan atıklar kirlenir",
+      "Ayrıştırma maliyeti artar, birçok atık geri dönüştürülemez"
+     ],
+     "cevap": "Geri dönüşüm verimi düşer; kaynak ve enerji kaybı olur."
+    }
+   ],
+   "test": [
+    {
+     "s": "Cam atıklar genellikle hangi renk kutuya atılır?",
+     "o": [
+      "Mavi",
+      "Sarı",
+      "Yeşil",
+      "Kırmızı"
+     ],
+     "d": 2,
+     "c": "Cam: yeşil."
+    },
+    {
+     "s": "Hangisi geri dönüşümün yararlarından değildir?",
+     "o": [
+      "Doğal kaynakları korur",
+      "Enerji tasarrufu sağlar",
+      "Çöp miktarını artırır",
+      "Ekonomiye katkı sağlar"
+     ],
+     "d": 2,
+     "c": "Azaltır."
+    },
+    {
+     "s": "Atık piller evsel çöple birlikte atılabilir.",
+     "dy": false,
+     "c": "Ağır metal kirliliği."
+    },
+    {
+     "s": "Organik mutfak atıklarından gübre elde edilmesine ne denir?",
+     "o": [
+      "Kompost",
+      "Fotosentez",
+      "Fermantasyon",
+      "Damıtma"
+     ],
+     "d": 0,
+     "c": "Kompost."
+    },
+    {
+     "s": "Gelecek nesillerin ihtiyaçlarını tehlikeye atmadan bugünün ihtiyaçlarını karşılamaya ne denir?",
+     "o": [
+      "Sanayileşme",
+      "Sürdürülebilir kalkınma",
+      "Küresel ısınma",
+      "Kentleşme"
+     ],
+     "d": 1,
+     "c": "Tanım."
+    },
+    {
+     "s": "Tarımda damla sulama yöntemi su tasarrufu sağlar.",
+     "dy": true,
+     "c": "Su doğrudan köke verilir."
+    },
+    {
+     "s": "Kâğıt atıklar genellikle hangi renk kutuya atılır?",
+     "o": [
+      "Mavi",
+      "Yeşil",
+      "Sarı",
+      "Gri"
+     ],
+     "d": 0,
+     "c": "Kâğıt: mavi kutu."
+    },
+    {
+     "s": "LED ampul kullanmak enerji tasarrufu sağlar.",
+     "dy": true,
+     "c": "LED daha az enerji harcar."
+    },
+    {
+     "s": "Hangisi su tasarrufu sağlamaz?",
+     "o": [
+      "Dişleri fırçalarken musluğu açık bırakmak",
+      "Damla sulama",
+      "Bulaşığı makinede tam dolu yıkamak",
+      "Sızdıran musluğu tamir etmek"
+     ],
+     "d": 0,
+     "c": "Açık bırakılan musluk su israfıdır."
+    },
+    {
+     "s": "Geri dönüşüm doğal kaynakların korunmasına katkı sağlar.",
+     "dy": true,
+     "c": "Hammadde ihtiyacı azalır."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Kapalı bir cam fanusa bir bitki ve bir fare konup aydınlık ortamda bırakılıyor. Farenin daha uzun yaşamasının nedenini açıklayınız.",
+   "adim": [
+    "Fare solunumla CO₂ verir",
+    "Bitki ışıkta CO₂ kullanarak fotosentez yapar ve O₂ üretir",
+    "Fare bu oksijeni kullanır"
+   ],
+   "cevap": "Fotosentez ve solunum birbirini tamamlar; bitki oksijen sağlar."
+  },
+  {
+   "s": "Ot → Tavşan → Tilki zincirinde tilkilerin sayısının neden tavşanlardan az olduğunu açıklayınız.",
+   "adim": [
+    "Her basamakta enerjinin yaklaşık %90'ı harcanır",
+    "Tilkilere ulaşan enerji çok azdır"
+   ],
+   "cevap": "Üst basamaklara az enerji ulaştığı için az sayıda canlı beslenebilir."
+  },
+  {
+   "s": "Toprağı azotça fakirleşmiş bir tarlada çiftçinin baklagil ekmesinin nedeni nedir?",
+   "adim": [
+    "Baklagil köklerindeki bakteriler havadaki azotu toprağa bağlar"
+   ],
+   "cevap": "Toprağı doğal yolla azotça zenginleştirmek."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi bir üreticidir?",
+   "o": [
+    "Mantar",
+    "Alg",
+    "Kurbağa",
+    "Fare"
+   ],
+   "d": 1,
+   "c": "Fotosentez yapar."
+  },
+  {
+   "s": "Fotosentez ve oksijenli solunum için hangisi doğrudur?",
+   "o": [
+    "İkisi de yalnız bitkilerde olur",
+    "Birinin ürünleri diğerinin girenleridir",
+    "İkisinde de oksijen kullanılır",
+    "İkisinde de ışık gerekir"
+   ],
+   "d": 1,
+   "c": "Ters süreçler."
+  },
+  {
+   "s": "Ot → Çekirge → Kurbağa → Yılan zincirinde kurbağalar azalırsa çekirge sayısı ilk başta artar.",
+   "dy": true,
+   "c": "Avcısı azalır."
+  },
+  {
+   "s": "Hangisi sera gazı değildir?",
+   "o": [
+    "Karbondioksit",
+    "Metan",
+    "Su buharı",
+    "Oksijen"
+   ],
+   "d": 3,
+   "c": "O₂ sera gazı değildir."
+  },
+  {
+   "s": "Bitkiler havadaki azotu doğrudan kullanabilir.",
+   "dy": false,
+   "c": "Bakteriler aracılığıyla."
+  },
+  {
+   "s": "Fotosentez hangi organelde gerçekleşir?",
+   "o": [
+    "Mitokondri",
+    "Kloroplast",
+    "Ribozom",
+    "Koful"
+   ],
+   "d": 1,
+   "c": "Klorofil içerir."
+  },
+  {
+   "s": "Yoğurt yapımında hangi olaydan yararlanılır?",
+   "o": [
+    "Fotosentez",
+    "Oksijenli solunum",
+    "Fermantasyon",
+    "Terleme"
+   ],
+   "d": 2,
+   "c": "Bakteriler oksijensiz solunum yapar."
+  },
+  {
+   "s": "Hangisi enerji tasarrufu sağlamaz?",
+   "o": [
+    "LED ampul kullanmak",
+    "Evleri yalıtmak",
+    "Boş odalarda ışığı açık bırakmak",
+    "Toplu taşıma kullanmak"
+   ],
+   "d": 2,
+   "c": "İsraf."
+  },
+  {
+   "s": "Besin zincirinin son halkasındaki canlılar öldüğünde onları ayrıştırıcılar parçalar.",
+   "dy": true,
+   "c": "Her basamaktaki ölüleri."
+  },
+  {
+   "s": "Bir ekosistemde üreticilerin tamamı yok olursa ne olur?",
+   "o": [
+    "Yalnız otçullar etkilenir",
+    "Bütün besin zinciri çöker",
+    "Etçiller çoğalır",
+    "Hiçbir şey değişmez"
+   ],
+   "d": 1,
+   "c": "Enerji girişi durur."
+  }
+ ]
 }

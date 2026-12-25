@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Etkinlikler: rafting (nehirde bot), paragliding (yamaç paraşütü), scuba diving (tüplü dalış), rock climbing, skydiving, canoeing, hiking.</li><li>Sıfatlar: exciting/thrilling, dangerous/risky, safe, scary, boring, challenging.</li><li>Cesaret: brave; korkmak: be scared of / be afraid of.</li></ul>"
+    },
+    {
      "b": "Macera etkinlikleri",
      "h": "<table class='t'><tr><th>Etkinlik</th><th>Anlamı</th></tr><tr><td>rafting</td><td>akarsuda botla iniş</td></tr><tr><td>paragliding</td><td>yamaç paraşütü</td></tr><tr><td>bungee jumping</td><td>bungee jumping (ipe bağlı atlama)</td></tr><tr><td>scuba diving</td><td>tüplü dalış</td></tr><tr><td>rock climbing</td><td>kaya tırmanışı</td></tr><tr><td>skydiving</td><td>serbest paraşüt</td></tr><tr><td>canoeing</td><td>kano</td></tr><tr><td>hiking / trekking</td><td>doğa yürüyüşü</td></tr></table>"
     },
     {
      "b": "Duygu ve nitelik sıfatları",
      "h": "<table class='t'><tr><th>Sıfat</th><th>Anlamı</th></tr><tr><td>exciting / thrilling</td><td>heyecan verici</td></tr><tr><td>dangerous / risky</td><td>tehlikeli / riskli</td></tr><tr><td>safe</td><td>güvenli</td></tr><tr><td>scary / frightening</td><td>korkutucu</td></tr><tr><td>boring</td><td>sıkıcı</td></tr><tr><td>challenging</td><td>zorlayıcı</td></tr><tr><td>adventurous</td><td>maceracı (kişi)</td></tr><tr><td>brave</td><td>cesur</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Havada yapılanlar: paragliding, skydiving. Suda yapılanlar: rafting, canoeing, scuba diving.</li><li><b>boring</b> sıkıcı, <b>exciting</b> heyecan vericidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -103,6 +111,44 @@
       "risky"
      ],
      "c": "dangerous / risky."
+    },
+    {
+     "s": "Which activity takes place <b>under water</b>?",
+     "o": [
+      "scuba diving",
+      "paragliding",
+      "hiking",
+      "rock climbing"
+     ],
+     "d": 0,
+     "c": "Tüplü dalış su altında yapılır."
+    },
+    {
+     "s": "\"Hiking isn't exciting for me. It's ____.\"",
+     "o": [
+      "boring",
+      "thrilling",
+      "scary",
+      "dangerous"
+     ],
+     "d": 0,
+     "c": "Heyecan verici değil → sıkıcı."
+    },
+    {
+     "s": "\"brave\" cesur anlamına gelir.",
+     "dy": true,
+     "c": "brave = cesur."
+    },
+    {
+     "s": "\"I'm afraid ____ heights, so I won't try paragliding.\"",
+     "o": [
+      "of",
+      "on",
+      "at",
+      "with"
+     ],
+     "d": 0,
+     "c": "be afraid of."
     }
    ]
   },
@@ -115,12 +161,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kısa sıfat: safe → safer → the safest; big → bigger → the biggest.</li><li>-y ile biten: risky → riskier → the riskiest. Uzun: more / the most dangerous.</li><li>Düzensiz: good → better → the best; bad → worse → the worst. Eşitlik: as … as.</li></ul>"
+    },
+    {
      "b": "Kurallar",
      "h": "<table class='t'><tr><th>Sıfat türü</th><th>Comparative (daha)</th><th>Superlative (en)</th></tr><tr><td>Kısa: safe</td><td>safer than</td><td>the safest</td></tr><tr><td>Kısa: big</td><td>bigger than</td><td>the biggest</td></tr><tr><td>-y ile biten: risky</td><td>riskier than</td><td>the riskiest</td></tr><tr><td>Uzun: dangerous</td><td>more dangerous than</td><td>the most dangerous</td></tr><tr><td>Düzensiz: good</td><td>better than</td><td>the best</td></tr><tr><td>Düzensiz: bad</td><td>worse than</td><td>the worst</td></tr></table>"
     },
     {
      "b": "Kullanım",
      "h": "<ul><li>Paragliding is <b>more exciting than</b> hiking.</li><li>Bungee jumping is <b>the scariest</b> activity for me.</li><li>Hiking is <b>not as</b> dangerous <b>as</b> skydiving. (… kadar … değil)</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Comparative ile <b>than</b>, superlative ile <b>the</b> kullanılır.</li><li>\"more safer\" yanlıştır; <b>safer</b> yeterlidir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -197,6 +251,44 @@
       "bigger"
      ],
      "c": "Tek heceli, ünsüz-ünlü-ünsüz → son harf ikilenir: bigger."
+    },
+    {
+     "s": "\"Skydiving is ____ activity of all.\"",
+     "o": [
+      "the most dangerous",
+      "more dangerous",
+      "dangerous",
+      "most dangerous than"
+     ],
+     "d": 0,
+     "c": "Superlative: the most + uzun sıfat."
+    },
+    {
+     "s": "\"good\" sıfatının superlative hâli hangisidir?",
+     "o": [
+      "the best",
+      "the goodest",
+      "better",
+      "the better"
+     ],
+     "d": 0,
+     "c": "Düzensiz: good → better → the best."
+    },
+    {
+     "s": "\"Hiking is safer than rock climbing.\" cümlesi doğru kurulmuştur.",
+     "dy": true,
+     "c": "safe → safer than."
+    },
+    {
+     "s": "\"Rafting is as ____ as canoeing.\"",
+     "o": [
+      "exciting",
+      "more exciting",
+      "most exciting",
+      "excitinger"
+     ],
+     "d": 0,
+     "c": "as + sıfat + as."
     }
    ]
   }

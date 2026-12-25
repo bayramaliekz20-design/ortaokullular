@@ -19,12 +19,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>air / water / soil pollution, global warming, deforestation, waste, natural resources.</li><li>Zorunluluk: <b>have to / has to</b>; yasak: mustn't.</li><li>Çözümler: recycle, use public transportation, save energy, renewable energy.</li></ul>"
+    },
+    {
      "b": "Çevre kelimeleri",
      "h": "<table class='t'><tr><th>Kelime</th><th>Türkçe</th></tr><tr><td>air / water / soil pollution</td><td>hava / su / toprak kirliliği</td></tr><tr><td>global warming</td><td>küresel ısınma</td></tr><tr><td>deforestation</td><td>ormansızlaşma</td></tr><tr><td>waste</td><td>atık</td></tr><tr><td>natural resources</td><td>doğal kaynaklar</td></tr><tr><td>public transportation</td><td>toplu taşıma</td></tr><tr><td>rain forest</td><td>yağmur ormanı</td></tr><tr><td>renewable energy</td><td>yenilenebilir enerji</td></tr></table>"
     },
     {
      "b": "Have to / must / should",
      "h": "<table class='t'><tr><th>Yapı</th><th>Örnek</th></tr><tr><td>have to / has to</td><td>We have to start using public transportation.</td></tr><tr><td>must</td><td>We must stop destroying forests.</td></tr><tr><td>should</td><td>We should save water.</td></tr><tr><td>Emir</td><td>Stop polluting the rivers! Turn off the lights!</td></tr></table><p><i>What should we do for our environment?</i> sorusuna bu kalıplarla cevap veririz.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>deforestation</b> ormansızlaşma, <b>waste</b> atıktır.</li><li>He/she ile <b>has to</b>: She has to recycle.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -96,6 +104,44 @@
       "rainforest"
      ],
      "c": "Rain forest."
+    },
+    {
+     "s": "Cutting down too many trees causes ____.",
+     "o": [
+      "deforestation",
+      "renewable energy",
+      "recycling",
+      "public transportation"
+     ],
+     "d": 0,
+     "c": "Ormansızlaşma."
+    },
+    {
+     "s": "\"We ____ save water. It is very important.\"",
+     "o": [
+      "have to",
+      "has to",
+      "don't have",
+      "mustn't to"
+     ],
+     "d": 0,
+     "c": "We + have to."
+    },
+    {
+     "s": "Solar energy is a renewable energy source.",
+     "dy": true,
+     "c": "Güneş enerjisi yenilenebilir."
+    },
+    {
+     "s": "Which one reduces air pollution?",
+     "o": [
+      "using public transportation",
+      "burning rubbish",
+      "driving old cars",
+      "cutting trees"
+     ],
+     "d": 0,
+     "c": "Toplu taşıma hava kirliliğini azaltır."
     }
    ]
   },
@@ -108,12 +154,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Süreç anlatımı: emir cümleleri + First, Then, Next, Finally.</li><li>3R: <b>Reduce</b> (azalt), <b>Reuse</b> (yeniden kullan), <b>Recycle</b> (geri dönüştür).</li><li>Sebep: because …</li></ul>"
+    },
+    {
      "b": "Süreç anlatma",
      "h": "<p>Bir işin adımlarını <b>emir cümleleri</b> ve sıralama kelimeleriyle anlatırız:</p><p><i><b>First</b>, get the seeds. <b>Then</b>, plant them. <b>Next</b>, water them. <b>Finally</b>, wait for them to grow.</i></p><table class='t'><tr><th>Geri dönüşüm adımları</th></tr><tr><td>First, collect the waste.</td></tr><tr><td>Then, separate glass, paper and plastic.</td></tr><tr><td>Next, put them into recycling bins.</td></tr><tr><td>Finally, the factory recycles them.</td></tr></table>"
     },
     {
      "b": "Sebep bildirme",
      "h": "<p><i>Rain forests are important <b>because</b> they are necessary for oxygen. We should protect wild animals <b>because</b> they are important for the ecosystem.</i></p><p>3R: <b>Reduce</b> (azalt), <b>Reuse</b> (yeniden kullan), <b>Recycle</b> (geri dönüştür).</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Bir eşyayı tekrar tekrar kullanmak <b>reuse</b>, işleyip yeniden üretmek <b>recycle</b>'dır.</li><li>Süreçte fiil emir kipinde ve yalındır: Collect…, Separate…</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -186,6 +240,44 @@
       "recycle"
      ],
      "c": "Recycle."
+    },
+    {
+     "s": "Using less plastic is an example of ____.",
+     "o": [
+      "reduce",
+      "recycle",
+      "reuse",
+      "waste"
+     ],
+     "d": 0,
+     "c": "Daha az kullanmak: reduce."
+    },
+    {
+     "s": "\"____, collect the bottles. Then, wash them.\"",
+     "o": [
+      "First",
+      "Finally",
+      "Lastly",
+      "In the end"
+     ],
+     "d": 0,
+     "c": "İlk adım: First."
+    },
+    {
+     "s": "\"Recycle\" geri dönüştürmek demektir.",
+     "dy": true,
+     "c": "recycle = geri dönüştürmek."
+    },
+    {
+     "s": "We should plant trees ____ they clean the air.",
+     "o": [
+      "because",
+      "so",
+      "but",
+      "or"
+     ],
+     "d": 0,
+     "c": "Sebep: because."
     }
    ]
   }

@@ -17,8 +17,16 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Nokta: cümle sonu, kısaltma, sıra sayısı (8. sınıf).</li><li>Virgül: eş görevli kelimeler, hitaplar, sıralı cümleler. Noktalı virgül: içinde virgül olan grupları ayırır.</li><li>İki nokta: açıklama ve örnekten önce. Üç nokta: tamamlanmamış cümle.</li><li>Kısa çizgi: \"İstanbul-Ankara treni\" gibi arasında anlamında.</li></ul>"
+    },
+    {
      "b": "Temel işaretler",
      "h": "<table class='t'><tr><th>İşaret</th><th>Kullanım</th><th>Örnek</th></tr><tr><td>Nokta (.)</td><td>Tamamlanmış cümle sonu, kısaltma, sıra sayısı</td><td>8. sınıf, Dr.</td></tr><tr><td>Virgül (,)</td><td>Eş görevli kelimeler, sıralı cümleler, hitaplar, ara sözler</td><td>Elma, armut, kiraz aldım.</td></tr><tr><td>Noktalı virgül (;)</td><td>Ögeleri virgülle ayrılmış sıralı cümleleri ayırmak; virgülle ayrılmış grupları ayırmak</td><td>Kızlar, koşuda; erkekler, yüzmede yarıştı.</td></tr><tr><td>İki nokta (:)</td><td>Açıklama ve örnek öncesi, alıntıdan önce</td><td>Üç spor sevdim: yüzme, koşu, voleybol.</td></tr><tr><td>Üç nokta (…)</td><td>Tamamlanmamış cümle, sayılabilecek örneklerin devamı</td><td>Meyve, sebze, tahıl…</td></tr><tr><td>Soru işareti (?)</td><td>Soru cümlesi; bilinmeyen bilgi (parantez içinde)</td><td>Yunus Emre (1240?-1320)</td></tr><tr><td>Ünlem (!)</td><td>Sevinç, korku, şaşkınlık, seslenme</td><td>Eyvah!</td></tr><tr><td>Tırnak (\" \")</td><td>Başkasının sözü, eser adı vurgusu</td><td>\"Spor sağlıktır.\" dedi.</td></tr><tr><td>Kısa çizgi (-)</td><td>Satır sonunda bölme, arasında, ile anlamı</td><td>Ankara-İstanbul maçı</td></tr></table>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Soru eki varsa sonuna soru işareti konur; içinde \"-mı\" olmayan ama soru anlamı taşıyan cümleler de soru işareti alır.</li><li>İki noktadan sonra açıklama gelir; noktalı virgülle karıştırma.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -97,6 +105,33 @@
      ],
      "d": 0,
      "c": "Korku-şaşkınlık."
+    },
+    {
+     "s": "\"Sevgili dostum( ) seni çok özledim.\" boşluğa hangi işaret gelir?",
+     "o": [
+      "Virgül",
+      "Nokta",
+      "İki nokta",
+      "Noktalı virgül"
+     ],
+     "d": 0,
+     "c": "Hitaptan sonra virgül konur."
+    },
+    {
+     "s": "Kısaltmalardan sonra nokta konabilir: Dr.",
+     "dy": true,
+     "c": "Dr., Prof. gibi."
+    },
+    {
+     "s": "\"Sınıfa yeni kitaplar geldi( ) roman, hikâye, şiir.\" boşluğa hangi işaret gelir?",
+     "o": [
+      "İki nokta",
+      "Virgül",
+      "Üç nokta",
+      "Soru işareti"
+     ],
+     "d": 0,
+     "c": "Açıklama (örnek) öncesi iki nokta."
     }
    ]
   },
@@ -108,8 +143,16 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bilgileri kısaltarak tabloya ya da sıraya aktar.</li><li>Önce kesin bilgileri yerleştir, sonra koşullu bilgileri dene.</li><li>\"Kesinlikle\" sorusunda bütün olasılıklarda doğru olanı seç; \"olabilir\" sorusunda bir olasılık yeter.</li></ul>"
+    },
+    {
      "b": "Nasıl çözülür?",
      "h": "<ol><li>Bilgileri tek tek, kısaltmalarla <b>tabloya ya da sıraya</b> aktar.</li><li>Önce <b>kesin</b> bilgileri (\"en başta\", \"3. sırada\") yerleştir.</li><li>Sonra koşullu bilgileri (\"hemen sağında\", \"ondan önce\") dene; çelişki çıkan olasılığı ele.</li><li>Soruda \"kesinlikle\" mi, \"olabilir\" mi sorulduğuna dikkat et.</li></ol><div class='box key'><b>Örnek</b>A, B, C, D dört koşucu. C birinci; A, B'den hemen sonra geldi; D sonuncu değil. → C 1, D 2, B 3, A 4.</div>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Hemen sağında\" ile \"sağında bir yerde\" aynı değildir.</li><li>Çelişki çıkan olasılığı ele; kalan tek durum cevaptır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -175,6 +218,44 @@
      "s": "Soruda \"kesinlikle doğrudur\" ifadesi varsa, yalnızca bazı durumlarda doğru olan seçenek doğru cevap olabilir.",
      "dy": false,
      "c": "Her durumda doğru olmalı."
+    },
+    {
+     "s": "A, B, C üç kardeştir. A, B'den büyük; C, A'dan büyüktür. En küçük kardeş kimdir?",
+     "o": [
+      "B",
+      "A",
+      "C",
+      "Bilinemez"
+     ],
+     "d": 0,
+     "c": "C > A > B; en küçük B."
+    },
+    {
+     "s": "Aynı kardeşlerden en büyük olan kimdir?",
+     "o": [
+      "C",
+      "A",
+      "B",
+      "Bilinemez"
+     ],
+     "d": 0,
+     "c": "C > A > B."
+    },
+    {
+     "s": "Bir yarışta Deniz, Ece'den önce; Ece, Fırat'tan önce bitirdiyse Deniz, Fırat'tan önce bitirmiştir.",
+     "dy": true,
+     "c": "Sıra: Deniz → Ece → Fırat."
+    },
+    {
+     "s": "Üç arkadaştan biri kırmızı, biri mavi, biri yeşil şapka takıyor. Can mavi takmıyor, Ela yeşil takıyor. Can hangi rengi takıyor?",
+     "o": [
+      "Kırmızı",
+      "Mavi",
+      "Yeşil",
+      "Bilinemez"
+     ],
+     "d": 0,
+     "c": "Yeşil Ela'da; Can mavi değil → kırmızı."
     }
    ]
   }

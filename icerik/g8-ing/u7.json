@@ -22,12 +22,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Kelimeler: sightseeing, historical site, landmark, accommodation, souvenir, guided tour, local food.</li><li>Sıfatlar: crowded (kalabalık), breathtaking (nefes kesici), unforgettable (unutulmaz).</li><li>Türkiye: Cappadocia (fairy chimneys), Ephesus (ancient city), Pamukkale (white travertines).</li></ul>"
+    },
+    {
      "b": "Kelimeler",
      "h": "<table class='t'><tr><th>Kelime</th><th>Anlamı</th></tr><tr><td>sightseeing</td><td>gezip görme</td></tr><tr><td>historical site / ancient city</td><td>tarihî yer / antik kent</td></tr><tr><td>landmark</td><td>simge yapı</td></tr><tr><td>accommodation</td><td>konaklama</td></tr><tr><td>souvenir</td><td>hediyelik eşya</td></tr><tr><td>guided tour</td><td>rehberli tur</td></tr><tr><td>local food / cuisine</td><td>yöresel yemek / mutfak</td></tr><tr><td>crowded</td><td>kalabalık</td></tr><tr><td>breathtaking</td><td>nefes kesici</td></tr><tr><td>unforgettable</td><td>unutulmaz</td></tr></table>"
     },
     {
      "b": "Türkiye'den örnekler",
      "h": "<ul><li><b>Cappadocia</b> is famous for its fairy chimneys and hot-air balloons.</li><li><b>Ephesus</b> is an ancient city near İzmir.</li><li><b>Pamukkale</b> has white travertines.</li><li><b>Mount Nemrut</b> has huge stone heads.</li><li><b>Hagia Sophia</b> is a famous landmark in İstanbul.</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li><b>souvenir</b> hediyelik eşya, <b>accommodation</b> konaklamadır.</li><li>\"famous for\" kalıbında edat <b>for</b>'dur.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -103,6 +111,44 @@
       "breathtaking"
      ],
      "c": "breathtaking = nefes kesici."
+    },
+    {
+     "s": "\"Ephesus is an ____ city near İzmir.\"",
+     "o": [
+      "ancient",
+      "modern",
+      "crowded",
+      "new"
+     ],
+     "d": 0,
+     "c": "Efes antik bir kenttir."
+    },
+    {
+     "s": "\"We stayed in a small hotel. The ____ was cheap.\"",
+     "o": [
+      "accommodation",
+      "souvenir",
+      "landmark",
+      "sightseeing"
+     ],
+     "d": 0,
+     "c": "Konaklama ucuzdu."
+    },
+    {
+     "s": "\"unforgettable\" unutulmaz anlamına gelir.",
+     "dy": true,
+     "c": "un- + forget + -able."
+    },
+    {
+     "s": "\"Istanbul is famous ____ its historical sites.\"",
+     "o": [
+      "for",
+      "of",
+      "with",
+      "at"
+     ],
+     "d": 0,
+     "c": "famous for."
     }
    ]
   },
@@ -115,12 +161,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Present Perfect: <b>have/has + V3</b>; zamanı belirtmeden deneyim anlatır.</li><li>ever soruda, never olumlu cümlede kullanılır: Have you ever…? / I have never…</li><li>Zaman belirtilirse (last summer, in 2023) <b>Past Simple</b> kullanılır.</li></ul>"
+    },
+    {
      "b": "Yapı",
      "h": "<p>Hayatımızdaki <b>deneyimleri</b> (zamanı belirtmeden) anlatırken: <b>have/has + V3</b></p><table class='t'><tr><th>Olumlu</th><th>Olumsuz</th><th>Soru</th></tr><tr><td>I have visited Rome.</td><td>I haven't visited Rome.</td><td>Have you ever visited Rome?</td></tr><tr><td>She has been to Paris.</td><td>She hasn't been to Paris.</td><td>Has she ever been to Paris?</td></tr></table><p><b>ever</b> (hiç) soruda, <b>never</b> (hiç … -medi) olumlu cümlede kullanılır: <i>I have <b>never</b> seen the sea.</i></p>"
     },
     {
      "b": "Zaman belirtilirse: Past Simple",
      "h": "<ul><li>Have you ever been to Antalya? — Yes, I have. I went there <b>last summer</b>.</li><li>Belli zaman (<i>last year, in 2023, two days ago</i>) varsa geçmiş zaman (V2) kullanılır.</li></ul><p>Sık V3'ler: be → <b>been</b>, see → <b>seen</b>, go → <b>gone/been</b>, eat → <b>eaten</b>, visit → <b>visited</b>, try → <b>tried</b>, take → <b>taken</b>.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>He/she/it ile <b>has</b>: She <b>has</b> visited…</li><li>\"I have visited Rome last year\" yanlıştır; zaman varsa: I <b>visited</b> Rome last year.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -198,6 +252,44 @@
       "taken"
      ],
      "c": "take → took → taken."
+    },
+    {
+     "s": "\"She ____ never eaten sushi.\"",
+     "o": [
+      "has",
+      "have",
+      "is",
+      "did"
+     ],
+     "d": 0,
+     "c": "She ile has."
+    },
+    {
+     "s": "\"Have you ever ____ a horse?\"",
+     "o": [
+      "ridden",
+      "rode",
+      "ride",
+      "riding"
+     ],
+     "d": 0,
+     "c": "ride → rode → ridden."
+    },
+    {
+     "s": "\"I visited Pamukkale in 2022.\" cümlesinde Past Simple doğru kullanılmıştır.",
+     "dy": true,
+     "c": "Zaman belirtildiği için Past Simple."
+    },
+    {
+     "s": "\"Have you ever been to Mardin?\" — \"Yes, I ____.\"",
+     "o": [
+      "have",
+      "do",
+      "am",
+      "did"
+     ],
+     "d": 0,
+     "c": "Kısa cevap: Yes, I have."
     }
    ]
   }

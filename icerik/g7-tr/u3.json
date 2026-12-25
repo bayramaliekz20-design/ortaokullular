@@ -15,12 +15,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Bir kip ekinin başka bir kipin anlamında kullanılmasına <b>kipte anlam kayması</b> denir.</li><li>\"Yarın gidiyoruz\" → şimdiki zaman eki, gelecek anlamında.</li><li>\"Burada çöp atılmaz\" → geniş zaman eki, emir/yasak anlamında.</li><li>Bulmak için: önce eki bul, sonra cümlenin <b>gerçek anlamını</b> düşün.</li></ul>"
+    },
+    {
      "b": "Anlam kayması nedir?",
      "h": "<p>Bir kip ekinin, kendi anlamı dışında başka bir kipin anlamında kullanılmasına <b>kipte anlam kayması</b> denir.</p><table class='t'><tr><th>Cümle</th><th>Kullanılan kip</th><th>Taşıdığı anlam</th></tr><tr><td>Yarın sinemaya <b>gidiyoruz</b>.</td><td>Şimdiki zaman</td><td>Gelecek zaman</td></tr><tr><td>Her sabah erkenden <b>kalkıyorum</b>.</td><td>Şimdiki zaman</td><td>Geniş zaman</td></tr><tr><td>Ödevini hemen <b>yapacaksın</b>!</td><td>Gelecek zaman</td><td>Emir</td></tr><tr><td>Atatürk 1881'de Selanik'te <b>doğar</b>.</td><td>Geniş zaman</td><td>Geçmiş zaman</td></tr><tr><td>Burada çöp <b>atılmaz</b>.</td><td>Geniş zaman</td><td>Emir/yasak</td></tr></table>"
     },
     {
      "b": "Nasıl bulunur?",
      "h": "<p>Önce fiildeki eki bul, sonra cümlenin <b>zaman ifadesine</b> ve <b>anlamına</b> bak. \"Yarın, gelecek hafta\" gibi sözcükler gelecek; \"her gün, her sabah\" geniş zaman; emir tonu emir anlamı verir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Anlam kaymasında ek değişmez, <b>anlam</b> değişir.</li><li>\"Şu an ders çalışıyorum\" cümlesinde kayma yoktur; ek de anlam da şimdiki zamandır.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -94,6 +102,44 @@
       "kip kayması"
      ],
      "c": "Kipte anlam kayması."
+    },
+    {
+     "s": "\"Gelecek hafta tatile çıkıyoruz.\" cümlesinde şimdiki zaman eki hangi anlamda kullanılmıştır?",
+     "o": [
+      "Gelecek zaman",
+      "Geniş zaman",
+      "Geçmiş zaman",
+      "Emir"
+     ],
+     "d": 0,
+     "c": "Gelecek hafta: gelecek anlamı."
+    },
+    {
+     "s": "\"Hemen odanı toplayacaksın!\" cümlesinde gelecek zaman eki hangi anlamdadır?",
+     "o": [
+      "Emir",
+      "Geçmiş zaman",
+      "Şart",
+      "İstek"
+     ],
+     "d": 0,
+     "c": "Buyurma anlamı taşır."
+    },
+    {
+     "s": "\"Fatih 1453'te İstanbul'u fetheder.\" cümlesinde geniş zaman, geçmiş zaman anlamında kullanılmıştır.",
+     "dy": true,
+     "c": "Tarihî olay geniş zamanla anlatılmış."
+    },
+    {
+     "s": "Hangi cümlede anlam kayması yoktur?",
+     "o": [
+      "Dün akşam film izledik.",
+      "Yarın okula gidiyorum.",
+      "Her sabah koşuyorum.",
+      "Bu parkta top oynanmaz."
+     ],
+     "d": 0,
+     "c": "-dı ekiyle geçmiş anlamı uyumludur."
     }
    ]
   },
@@ -105,12 +151,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Ek fiil</b> isim soylu sözcükleri yüklem yapar: nazik-tir, iyi-ydi, sessiz-miş, güzel-se.</li><li>Çekimli fiile gelerek <b>birleşik zaman</b> oluşturur.</li><li>Hikâye (-dı): yazıyordu. Rivayet (-mış): gelecekmiş. Şart (-sa): okursa.</li></ul>"
+    },
+    {
      "b": "Ek fiilin birinci görevi",
      "h": "<p><b>Ek fiil</b> (i- fiili): İsim soylu sözcükleri (isim, sıfat, zamir) cümlede <b>yüklem</b> yapar.</p><table class='t'><tr><th>Ek</th><th>Örnek</th></tr><tr><td>Geniş zaman (-dır)</td><td>Komşumuz çok nazik<b>tir</b>.</td></tr><tr><td>Görülen geçmiş (-dı)</td><td>Eskici iyi bir insan<b>dı</b>.</td></tr><tr><td>Öğrenilen geçmiş (-mış)</td><td>Mahalle eskiden sessiz<b>miş</b>.</td></tr><tr><td>Şart (-sa)</td><td>Hava güzel<b>se</b> pikniğe gideriz.</td></tr></table>"
     },
     {
      "b": "Ek fiilin ikinci görevi: birleşik zaman",
      "h": "<p>Ek fiil, çekimli fiillere gelerek <b>birleşik zamanlı fiil</b> oluşturur:</p><table class='t'><tr><th>Birleşik zaman</th><th>Ek</th><th>Örnek</th></tr><tr><td>Hikâye</td><td>-dı</td><td>gel<b>iyor</b><b>du</b>, gel<b>ecek</b><b>ti</b></td></tr><tr><td>Rivayet</td><td>-mış</td><td>gel<b>ir</b><b>miş</b>, gel<b>ecek</b><b>miş</b></td></tr><tr><td>Şart</td><td>-sa</td><td>gel<b>iyor</b><b>sa</b>, gel<b>di</b><b>yse</b></td></tr></table><p class='not'>\"gelmişti\": -miş (öğrenilen geçmiş) + -ti (hikâye) → öğrenilen geçmiş zamanın hikâyesi.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>\"Öğretmendir\" sözcüğündeki -dir <b>ek fiildir</b>, yapım eki değildir.</li><li>\"Yazıyordu\" = şimdiki zamanın <b>hikâyesi</b>.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -183,6 +237,44 @@
       "birlesik zaman"
      ],
      "c": "Birleşik zamanlı fiil."
+    },
+    {
+     "s": "\"Dedem eskiden çok güçlüymüş.\" cümlesinde ek fiil hangi görevdedir?",
+     "o": [
+      "İsim soylu sözcüğü yüklem yapmış",
+      "Birleşik zaman oluşturmuş",
+      "Yapım eki olmuş",
+      "Fiilimsi yapmış"
+     ],
+     "d": 0,
+     "c": "güçlü (sıfat) + -ymüş → yüklem."
+    },
+    {
+     "s": "\"Gelmişti\" sözcüğü hangi birleşik zamandır?",
+     "o": [
+      "Öğrenilen geçmiş zamanın hikâyesi",
+      "Şimdiki zamanın rivayeti",
+      "Gelecek zamanın şartı",
+      "Geniş zamanın hikâyesi"
+     ],
+     "d": 0,
+     "c": "-miş + -ti → miş'li geçmişin hikâyesi."
+    },
+    {
+     "s": "\"Hava güzelse pikniğe gideriz.\" cümlesinde ek fiil vardır.",
+     "dy": true,
+     "c": "güzel + -se."
+    },
+    {
+     "s": "\"Okuyormuş\" sözcüğü hangi birleşik zamandır?",
+     "o": [
+      "Şimdiki zamanın rivayeti",
+      "Şimdiki zamanın hikâyesi",
+      "Geniş zamanın şartı",
+      "Gelecek zamanın hikâyesi"
+     ],
+     "d": 0,
+     "c": "-yor + -muş."
     }
    ]
   }
