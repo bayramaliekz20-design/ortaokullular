@@ -90,6 +90,50 @@
      ],
      "c": "Nokta kendisine yansır.",
      "num": true
+    },
+    {
+     "s": "Sayı doğrusu üzerinde −1 noktası, x = 3 doğrusuna göre yansıtılıyor.<br>Görüntü hangi noktadır?",
+     "o": [
+      "7",
+      "3",
+      "6",
+      "1"
+     ],
+     "d": 0,
+     "c": "−1 noktasının 3'e uzaklığı 4. Görüntü diğer tarafta aynı uzaklıkta: 3 + 4 = 7."
+    },
+    {
+     "s": "Koordinat düzlemindeki A(−7, −1) noktasının x eksenine göre yansıması olan noktanın koordinatları hangisidir?",
+     "o": [
+      "(7, −1)",
+      "(−7, 1)",
+      "(−1, −7)",
+      "(7, 1)"
+     ],
+     "d": 1,
+     "c": "X eksenine göre yansımada x değişmez, y işaret değiştirir: (−7, 1)."
+    },
+    {
+     "s": "Sayı doğrusu üzerinde −3 noktası, x = 1 doğrusuna göre yansıtılıyor.<br>Görüntü hangi noktadır?",
+     "o": [
+      "1",
+      "5",
+      "3",
+      "2"
+     ],
+     "d": 1,
+     "c": "−3 noktasının 1'e uzaklığı 4. Görüntü diğer tarafta aynı uzaklıkta: 1 + 4 = 5."
+    },
+    {
+     "s": "Koordinat düzlemindeki A(−5, −6) noktasının x eksenine göre yansıması olan noktanın koordinatları hangisidir?",
+     "o": [
+      "(5, 6)",
+      "(−6, −5)",
+      "(−5, 6)",
+      "(5, −6)"
+     ],
+     "d": 2,
+     "c": "X eksenine göre yansımada x değişmez, y işaret değiştirir: (−5, 6)."
     }
    ]
   },
@@ -174,6 +218,50 @@
      ],
      "c": "18 ÷ 2.",
      "num": true
+    },
+    {
+     "s": "[OC, AOB açısının açıortayıdır. m(AOC) = (5x + 15)° ve m(COB) = (6x + 4)°'dir.<br>m(AOB) kaç derecedir?",
+     "o": [
+      "11°",
+      "140°",
+      "70°",
+      "150°"
+     ],
+     "d": 1,
+     "c": "Açıortay açıyı iki eş parçaya böler: 5x + 15 = 6x + 4 ⇒ x = 11. m(AOC) = 70°, m(AOB) = 2 · 70 = 140°."
+    },
+    {
+     "s": "P noktası [AB]'nin orta dikmesi üzerindedir. |PA| = 4x + 5 cm ve |PB| = 7x − 19 cm'dir.<br>|PA| kaç cm'dir?",
+     "o": [
+      "32",
+      "74",
+      "37",
+      "8"
+     ],
+     "d": 2,
+     "c": "Orta dikme üzerindeki her nokta A ve B'ye eşit uzaklıktadır: 4x + 5 = 7x − 19 ⇒ x = 8. |PA| = 4·8 + 5 = 37 cm."
+    },
+    {
+     "s": "P noktası [AB]'nin orta dikmesi üzerindedir. |PA| = 3x + 6 cm ve |PB| = 5x − 6 cm'dir.<br>|PA| kaç cm'dir?",
+     "o": [
+      "48",
+      "6",
+      "24",
+      "18"
+     ],
+     "d": 2,
+     "c": "Orta dikme üzerindeki her nokta A ve B'ye eşit uzaklıktadır: 3x + 6 = 5x − 6 ⇒ x = 6. |PA| = 3·6 + 6 = 24 cm."
+    },
+    {
+     "s": "[OC, AOB açısının açıortayıdır. m(AOC) = (3x + 5)° ve m(COB) = (4x − 15)°'dir.<br>m(AOB) kaç derecedir?",
+     "o": [
+      "130°",
+      "140°",
+      "65°",
+      "20°"
+     ],
+     "d": 0,
+     "c": "Açıortay açıyı iki eş parçaya böler: 3x + 5 = 4x − 15 ⇒ x = 20. m(AOC) = 65°, m(AOB) = 2 · 65 = 130°."
     }
    ]
   }

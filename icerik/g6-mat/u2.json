@@ -96,6 +96,50 @@
      ],
      "c": "50 × 0,3 = 15.",
      "num": true
+    },
+    {
+     "s": "Bir madeni para 25 kez atılmış ve 5 kez yazı gelmiştir. Bu deneyde tura gelmesinin deneysel olasılığı yüzde kaçtır?",
+     "o": [
+      "%80",
+      "%20",
+      "%90",
+      "%50"
+     ],
+     "d": 0,
+     "c": "Tura 25 − 5 = 20 kez gelmiştir. 20 ÷ 25 = {{4/5}} = %80."
+    },
+    {
+     "s": "Bir çarkıfelek 35 kez çevrilmiş ve sonuçlar tabloya yazılmıştır:<table class='t'><tr><th>Renk</th><th>mavi</th><th>mor</th><th>sarı</th></tr><tr><td>Gelme sayısı</td><td>6</td><td>10</td><td>19</td></tr></table>Bu deneye göre sarı gelmesinin deneysel olasılığı kaçtır?",
+     "o": [
+      "{{16/35}}",
+      "{{19/16}}",
+      "{{1/3}}",
+      "{{19/35}}"
+     ],
+     "d": 3,
+     "c": "Deneysel olasılık = olayın gerçekleşme sayısı ÷ deneme sayısı = 19 ÷ 35 = {{19/35}}."
+    },
+    {
+     "s": "Bir madeni para 100 kez atılmış ve 77 kez yazı gelmiştir. Bu deneyde tura gelmesinin deneysel olasılığı yüzde kaçtır?",
+     "o": [
+      "%33",
+      "%50",
+      "%23",
+      "%77"
+     ],
+     "d": 2,
+     "c": "Tura 100 − 77 = 23 kez gelmiştir. 23 ÷ 100 = {{23/100}} = %23."
+    },
+    {
+     "s": "Bir çarkıfelek 34 kez çevrilmiş ve sonuçlar tabloya yazılmıştır:<table class='t'><tr><th>Renk</th><th>yeşil</th><th>beyaz</th><th>kırmızı</th></tr><tr><td>Gelme sayısı</td><td>11</td><td>3</td><td>20</td></tr></table>Bu deneye göre kırmızı gelmesinin deneysel olasılığı kaçtır?",
+     "o": [
+      "{{10/17}}",
+      "{{10/7}}",
+      "{{7/17}}",
+      "{{1/3}}"
+     ],
+     "d": 0,
+     "c": "Deneysel olasılık = olayın gerçekleşme sayısı ÷ deneme sayısı = 20 ÷ 34 = {{10/17}}."
     }
    ]
   }

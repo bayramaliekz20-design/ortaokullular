@@ -98,6 +98,50 @@
      ],
      "c": "15 + 2.",
      "num": true
+    },
+    {
+     "s": "2x − 14 cebirsel ifadesinin x = 10 için değeri kaçtır?",
+     "o": [
+      "5",
+      "6",
+      "7",
+      "196"
+     ],
+     "d": 1,
+     "c": "x yerine 10 yaz: 2 · 10 − 14 = 20 − 14 = 6."
+    },
+    {
+     "s": "\"Bir sayının 7 katının 9 fazlası\" ifadesinin cebirsel gösterimi hangisidir? (Sayı x ile gösterilsin.)",
+     "o": [
+      "7x + 9",
+      "7(x + 9)",
+      "7x − 9",
+      "9x + 7"
+     ],
+     "d": 0,
+     "c": "Önce sayının 7 katı: 7x. Sonra 9 fazlası: 7x + 9."
+    },
+    {
+     "s": "4x + 4 cebirsel ifadesinin x = 10 için değeri kaçtır?",
+     "o": [
+      "414",
+      "18",
+      "44",
+      "56"
+     ],
+     "d": 2,
+     "c": "x yerine 10 yaz: 4 · 10 + 4 = 40 + 4 = 44."
+    },
+    {
+     "s": "\"Bir sayının 5 katının 14 eksiği\" ifadesinin cebirsel gösterimi hangisidir? (Sayı x ile gösterilsin.)",
+     "o": [
+      "5(x − 14)",
+      "5x + 14",
+      "5x − 14",
+      "14x − 5"
+     ],
+     "d": 2,
+     "c": "Önce sayının 5 katı: 5x. Sonra 14 eksiği: 5x − 14."
     }
    ]
   },
@@ -192,6 +236,50 @@
      ],
      "c": "4n = 60.",
      "num": true
+    },
+    {
+     "s": "n. adımındaki kare sayısı 2n + 5 ile bulunan bir şekil örüntüsünün 12. adımında kaç kare vardır?",
+     "o": [
+      "31",
+      "34",
+      "19",
+      "29"
+     ],
+     "d": 3,
+     "c": "n yerine 12 yaz: 2 · 12 + 5 = 29."
+    },
+    {
+     "s": "15, 24, 33, 42, … sayı örüntüsünün genel terimi (n. terimi) hangisidir?",
+     "o": [
+      "9n + 6",
+      "n + 9",
+      "9n + 15",
+      "15n + 9"
+     ],
+     "d": 0,
+     "c": "Her terim bir öncekinden 9 fazla, bu yüzden ifade 9n ile başlar. n = 1 için 9 · 1 + 6 = 15 olmalıdır. Genel terim 9n + 6."
+    },
+    {
+     "s": "n. adımındaki kare sayısı 2n + 1 ile bulunan bir şekil örüntüsünün 12. adımında kaç kare vardır?",
+     "o": [
+      "27",
+      "15",
+      "26",
+      "25"
+     ],
+     "d": 3,
+     "c": "n yerine 12 yaz: 2 · 12 + 1 = 25."
+    },
+    {
+     "s": "3, 8, 13, 18, … sayı örüntüsünün genel terimi (n. terimi) hangisidir?",
+     "o": [
+      "5n − 2",
+      "3n + 5",
+      "5n + 3",
+      "n + 5"
+     ],
+     "d": 0,
+     "c": "Her terim bir öncekinden 5 fazla, bu yüzden ifade 5n ile başlar. n = 1 için 5 · 1 − 2 = 3 olmalıdır. Genel terim 5n − 2."
     }
    ]
   },
@@ -284,6 +372,50 @@
      ],
      "c": "7 + 8.",
      "num": true
+    },
+    {
+     "s": "Algoritma: 1) Başla. 2) x'i al. 3) x'e 1 ekle. 4) Sonucu 6 ile çarp. 5) Sonucu yaz. 6) Bitir.<br>Bu algoritmanın cebirsel ifadesi 6(x + 1) biçimindedir. x = 11 için sonuç kaçtır?",
+     "o": [
+      "72",
+      "66",
+      "12",
+      "67"
+     ],
+     "d": 0,
+     "c": "11 + 1 = 12; 12 · 6 = 72."
+    },
+    {
+     "s": "3x + 2 + 8x cebirsel ifadesinin en sade biçimi hangisidir?",
+     "o": [
+      "11x + 2",
+      "24x + 2",
+      "13x",
+      "11x + 5"
+     ],
+     "d": 0,
+     "c": "Benzer terimler toplanır: 3x + 8x = 11x. Sabit terim 2 aynen kalır: 11x + 2."
+    },
+    {
+     "s": "Algoritma: 1) Başla. 2) x'i al. 3) x'e 5 ekle. 4) Sonucu 4 ile çarp. 5) Sonucu yaz. 6) Bitir.<br>Bu algoritmanın cebirsel ifadesi 4(x + 5) biçimindedir. x = 6 için sonuç kaçtır?",
+     "o": [
+      "44",
+      "29",
+      "24",
+      "11"
+     ],
+     "d": 0,
+     "c": "6 + 5 = 11; 11 · 4 = 44."
+    },
+    {
+     "s": "9x + 1 + 8x cebirsel ifadesinin en sade biçimi hangisidir?",
+     "o": [
+      "17x + 1",
+      "72x + 1",
+      "17x + 10",
+      "18x"
+     ],
+     "d": 0,
+     "c": "Benzer terimler toplanır: 9x + 8x = 17x. Sabit terim 1 aynen kalır: 17x + 1."
     }
    ]
   }

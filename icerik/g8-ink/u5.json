@@ -1,46 +1,250 @@
 {
-  "no": 5,
-  "ad": "Demokratikleşme Çabaları",
-  "saat": 6,
-  "ciktilar": ["İTA.8.5.1", "İTA.8.5.2", "İTA.8.5.3"],
-  "konular": [
+ "no": 5,
+ "ad": "Demokratikleşme Çabaları",
+ "saat": 6,
+ "ciktilar": [
+  "İTA.8.5.1",
+  "İTA.8.5.2",
+  "İTA.8.5.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Çok partili hayata geçiş denemeleri ve tehditler",
+   "ciktilar": [
+    "İTA.8.5.1 Atatürk Dönemi'nde demokratikleşme yolunda atılan adımları açıklar",
+    "İTA.8.5.2 Mustafa Kemal'e suikast girişimini analiz eder",
+    "İTA.8.5.3 Cumhuriyetin ilk yıllarında Türkiye Cumhuriyeti'ne yönelik tehditleri analiz eder"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Çok partili hayata geçiş denemeleri ve tehditler",
-      "ciktilar": ["İTA.8.5.1 Atatürk Dönemi'nde demokratikleşme yolunda atılan adımları açıklar", "İTA.8.5.2 Mustafa Kemal'e suikast girişimini analiz eder", "İTA.8.5.3 Cumhuriyetin ilk yıllarında Türkiye Cumhuriyeti'ne yönelik tehditleri analiz eder"],
-      "anlatim": [
-        {"b": "Partiler", "h": "<table class='t'><tr><th>Parti</th><th>Kuruluş</th><th>Not</th></tr><tr><td><b>Cumhuriyet Halk Fırkası</b></td><td>1923</td><td>Mustafa Kemal'in kurduğu ilk siyasi parti</td></tr><tr><td><b>Terakkiperver Cumhuriyet Fırkası</b></td><td>1924</td><td>İlk muhalefet partisi (Kazım Karabekir, Rauf Orbay). Şeyh Sait İsyanı'nda parti üyelerinin isyancılarla ilişkisi olduğu gerekçesiyle 1925'te kapatıldı</td></tr><tr><td><b>Serbest Cumhuriyet Fırkası</b></td><td>1930</td><td>Atatürk'ün isteğiyle Fethi Okyar kurdu. Rejim karşıtlarının partiye yönelmesi ve Menemen olayları ortamında kurucuları tarafından kapatıldı</td></tr></table><p>Bu denemeler, Atatürk'ün demokrasiye ve muhalefetin varlığına önem verdiğini gösterir. Ancak halkın bir kısmı cumhuriyet karşıtı çevrelerin etkisinde kaldığı için çok partili hayat bu dönemde sürdürülemedi.</p>"},
-        {"b": "Tehditler ve suikast girişimi", "h": "<ul><li><b>Şeyh Sait İsyanı</b> (1925): Dini kullanarak çıkarılan, laik cumhuriyete karşı ayaklanma. Takrir-i Sükûn Kanunu çıkarıldı, İstiklal Mahkemeleri yeniden kuruldu.</li><li><b>İzmir Suikast Girişimi</b> (1926): Atatürk'ün İzmir ziyareti sırasında öldürülmesi planlandı; girişim önceden ortaya çıkarıldı. Atatürk: \"Benim naciz vücudum bir gün elbet toprak olacaktır, fakat Türkiye Cumhuriyeti ilelebet payidar kalacaktır.\"</li><li><b>Menemen Olayı</b> (1930): Yedek subay öğretmen <b>Mustafa Fehmi Kubilay</b> rejim karşıtları tarafından şehit edildi.</li></ul><p>Bu tehditler, yeni rejimin korunması için alınan önlemleri ve inkılapların halka benimsetilmesi gereğini ortaya koydu.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Atatürk'ün Serbest Cumhuriyet Fırkası'nın kurulmasını istemesinin amacı nedir?", "adim": ["Tek parti yönetiminde denetim zayıftı", "Atatürk meclisin içinde bir muhalefet olmasını istedi"], "cevap": "Çok partili demokratik hayata geçmek ve hükûmeti denetleyecek bir muhalefet oluşturmak."},
-        {"s": "\"Benim naciz vücudum bir gün elbet toprak olacaktır...\" sözü hangi olay üzerine söylenmiştir ve neyi vurgular?", "adim": ["1926 İzmir Suikast Girişimi'nden sonra", "Cumhuriyetin bir kişiye bağlı olmadığını vurgular"], "cevap": "İzmir Suikastı; Cumhuriyetin kalıcılığını."}
-      ],
-      "test": [
-        {"s": "Türkiye Cumhuriyeti'nin ilk muhalefet partisi hangisidir?", "o": ["Cumhuriyet Halk Fırkası", "Terakkiperver Cumhuriyet Fırkası", "Serbest Cumhuriyet Fırkası", "Demokrat Parti"], "d": 1, "c": "1924."},
-        {"s": "Serbest Cumhuriyet Fırkası'nı kim kurmuştur?", "o": ["Fethi Okyar", "Kazım Karabekir", "Celal Bayar", "Rauf Orbay"], "d": 0, "c": "1930."},
-        {"s": "Terakkiperver Cumhuriyet Fırkası, Şeyh Sait İsyanı ile ilişkilendirilerek kapatılmıştır.", "dy": true, "c": "1925."},
-        {"s": "Menemen Olayı'nda şehit edilen öğretmen kimdir?", "o": ["Kubilay", "Hasan Tahsin", "Şahin Bey", "Ömer Naci"], "d": 0, "c": "1930."},
-        {"s": "Atatürk'e yönelik suikast girişimi hangi şehirde planlanmıştır?", "o": ["Ankara", "İstanbul", "İzmir", "Bursa"], "d": 2, "c": "1926."},
-        {"s": "Cumhuriyet Halk Fırkası'nın kurucusu Mustafa Kemal'dir.", "dy": true, "c": "1923."},
-        {"s": "Şeyh Sait İsyanı'ndan sonra çıkarılan ve hükûmete geniş yetki veren kanun hangisidir?", "o": ["Takrir-i Sükûn Kanunu", "Soyadı Kanunu", "Tevhid-i Tedrisat", "Hıyanet-i Vataniye"], "d": 0, "c": "1925."},
-        {"s": "Çok partili hayata geçiş denemeleri Atatürk'ün hangi ilkesiyle en çok ilgilidir?", "o": ["Cumhuriyetçilik", "Devletçilik", "Laiklik", "Milliyetçilik"], "d": 0, "c": "Demokrasi ve millî egemenlik."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Atatürk demokrasiye önem verdi; çok partili hayata geçmek için iki deneme yapıldı.</li><li><b>Terakkiperver Cumhuriyet Fırkası</b> (1924) ilk muhalefet partisidir; Şeyh Sait İsyanı'ndan sonra kapatıldı.</li><li><b>Serbest Cumhuriyet Fırkası</b> (1930) Fethi Okyar tarafından kuruldu ve kurucularınca kapatıldı.</li><li>Şeyh Sait İsyanı, Menemen Olayı ve İzmir Suikast Girişimi cumhuriyete yönelik tehditlerdir.</li></ul>"
+    },
+    {
+     "b": "Partiler",
+     "h": "<table class='t'><tr><th>Parti</th><th>Kuruluş</th><th>Not</th></tr><tr><td><b>Cumhuriyet Halk Fırkası</b></td><td>1923</td><td>Mustafa Kemal'in kurduğu ilk siyasi parti</td></tr><tr><td><b>Terakkiperver Cumhuriyet Fırkası</b></td><td>1924</td><td>İlk muhalefet partisi (Kazım Karabekir, Rauf Orbay). Şeyh Sait İsyanı'nda parti üyelerinin isyancılarla ilişkisi olduğu gerekçesiyle 1925'te kapatıldı</td></tr><tr><td><b>Serbest Cumhuriyet Fırkası</b></td><td>1930</td><td>Atatürk'ün isteğiyle Fethi Okyar kurdu. Rejim karşıtlarının partiye yönelmesi ve Menemen olayları ortamında kurucuları tarafından kapatıldı</td></tr></table><p>Bu denemeler, Atatürk'ün demokrasiye ve muhalefetin varlığına önem verdiğini gösterir. Ancak halkın bir kısmı cumhuriyet karşıtı çevrelerin etkisinde kaldığı için çok partili hayat bu dönemde sürdürülemedi.</p>"
+    },
+    {
+     "b": "Tehditler ve suikast girişimi",
+     "h": "<ul><li><b>Şeyh Sait İsyanı</b> (1925): Dini kullanarak çıkarılan, laik cumhuriyete karşı ayaklanma. Takrir-i Sükûn Kanunu çıkarıldı, İstiklal Mahkemeleri yeniden kuruldu.</li><li><b>İzmir Suikast Girişimi</b> (1926): Atatürk'ün İzmir ziyareti sırasında öldürülmesi planlandı; girişim önceden ortaya çıkarıldı. Atatürk: \"Benim naciz vücudum bir gün elbet toprak olacaktır, fakat Türkiye Cumhuriyeti ilelebet payidar kalacaktır.\"</li><li><b>Menemen Olayı</b> (1930): Yedek subay öğretmen <b>Mustafa Fehmi Kubilay</b> rejim karşıtları tarafından şehit edildi.</li></ul><p>Bu tehditler, yeni rejimin korunması için alınan önlemleri ve inkılapların halka benimsetilmesi gereğini ortaya koydu.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>İlk muhalefet partisi Serbest Cumhuriyet değil, <b>Terakkiperver</b>'dir.</li><li>Takrir-i Sükûn Kanunu Menemen'den değil, <b>Şeyh Sait İsyanı</b>'ndan sonra çıkarıldı.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Şeyh Sait İsyanı ve Menemen Olayı'nın ortak özelliği nedir?", "adim": ["İkisinde de din istismar edildi", "İkisi de laik cumhuriyet rejimine karşıydı"], "cevap": "Din istismarıyla laik cumhuriyete karşı çıkmaları."},
-    {"s": "İki muhalefet partisinin de kısa sürede kapanmasından nasıl bir sonuç çıkarılabilir?", "adim": ["Partiler rejim karşıtlarının sığınağı hâline geldi", "Toplum çok partili hayata henüz hazır değildi"], "cevap": "Çok partili hayat için toplumsal ve siyasi koşullar henüz olgunlaşmamıştı."},
-    {"s": "Atatürk döneminde demokratikleşme yolunda atılan adımlara üç örnek veriniz.", "adim": ["Muhalefet partilerinin kurulmasına izin verilmesi", "Kadınlara seçme ve seçilme hakkı", "Cumhuriyetin ilanı ve millî egemenlik"], "cevap": "Muhalefet partileri, kadınların siyasi hakları, cumhuriyetin ilanı."}
-  ],
-  "test": [
-    {"s": "Hangisi Cumhuriyete yönelik iç tehditlerden biri değildir?", "o": ["Şeyh Sait İsyanı", "Menemen Olayı", "İzmir Suikast Girişimi", "Montrö Sözleşmesi"], "d": 3, "c": "Dış politikada başarı."},
-    {"s": "Serbest Cumhuriyet Fırkası kurucuları tarafından kapatılmıştır.", "dy": true, "c": "1930."},
-    {"s": "Terakkiperver Cumhuriyet Fırkası'nın kurucularından biri kimdir?", "o": ["Kazım Karabekir", "Fethi Okyar", "İsmet İnönü", "Refik Saydam"], "d": 0, "c": "Rauf Orbay ile."},
-    {"s": "Atatürk'ün \"Türkiye Cumhuriyeti ilelebet payidar kalacaktır\" sözü hangi olayla ilgilidir?", "o": ["İzmir Suikastı", "Menemen Olayı", "Şeyh Sait İsyanı", "Lozan"], "d": 0, "c": "1926."},
-    {"s": "Muhalefet partilerinin kurulması demokrasinin gelişmesi için önemlidir.", "dy": true, "c": "Denetim ve çoğulculuk."},
-    {"s": "Türkiye'de kalıcı olarak çok partili hayata hangi yıl geçilmiştir?", "o": ["1923", "1930", "1946", "1950"], "d": 2, "c": "Demokrat Parti 1946; 7. ünitede işlenecek."},
-    {"s": "Cumhuriyete yönelik tehditlerin ortak amacı hangisidir?", "o": ["İnkılapları ve laik rejimi ortadan kaldırmak", "Ekonomiyi güçlendirmek", "Eğitimi yaygınlaştırmak", "Dış borçları ödemek"], "d": 0, "c": "Rejim karşıtlığı."},
-    {"s": "Menemen Olayı İstanbul'da yaşanmıştır.", "dy": false, "c": "İzmir'in Menemen ilçesi."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Atatürk'ün Serbest Cumhuriyet Fırkası'nın kurulmasını istemesinin amacı nedir?",
+     "adim": [
+      "Tek parti yönetiminde denetim zayıftı",
+      "Atatürk meclisin içinde bir muhalefet olmasını istedi"
+     ],
+     "cevap": "Çok partili demokratik hayata geçmek ve hükûmeti denetleyecek bir muhalefet oluşturmak."
+    },
+    {
+     "s": "\"Benim naciz vücudum bir gün elbet toprak olacaktır...\" sözü hangi olay üzerine söylenmiştir ve neyi vurgular?",
+     "adim": [
+      "1926 İzmir Suikast Girişimi'nden sonra",
+      "Cumhuriyetin bir kişiye bağlı olmadığını vurgular"
+     ],
+     "cevap": "İzmir Suikastı; Cumhuriyetin kalıcılığını."
+    }
+   ],
+   "test": [
+    {
+     "s": "Türkiye Cumhuriyeti'nin ilk muhalefet partisi hangisidir?",
+     "o": [
+      "Cumhuriyet Halk Fırkası",
+      "Terakkiperver Cumhuriyet Fırkası",
+      "Serbest Cumhuriyet Fırkası",
+      "Demokrat Parti"
+     ],
+     "d": 1,
+     "c": "1924."
+    },
+    {
+     "s": "Serbest Cumhuriyet Fırkası'nı kim kurmuştur?",
+     "o": [
+      "Fethi Okyar",
+      "Kazım Karabekir",
+      "Celal Bayar",
+      "Rauf Orbay"
+     ],
+     "d": 0,
+     "c": "1930."
+    },
+    {
+     "s": "Terakkiperver Cumhuriyet Fırkası, Şeyh Sait İsyanı ile ilişkilendirilerek kapatılmıştır.",
+     "dy": true,
+     "c": "1925."
+    },
+    {
+     "s": "Menemen Olayı'nda şehit edilen öğretmen kimdir?",
+     "o": [
+      "Kubilay",
+      "Hasan Tahsin",
+      "Şahin Bey",
+      "Ömer Naci"
+     ],
+     "d": 0,
+     "c": "1930."
+    },
+    {
+     "s": "Atatürk'e yönelik suikast girişimi hangi şehirde planlanmıştır?",
+     "o": [
+      "Ankara",
+      "İstanbul",
+      "İzmir",
+      "Bursa"
+     ],
+     "d": 2,
+     "c": "1926."
+    },
+    {
+     "s": "Cumhuriyet Halk Fırkası'nın kurucusu Mustafa Kemal'dir.",
+     "dy": true,
+     "c": "1923."
+    },
+    {
+     "s": "Şeyh Sait İsyanı'ndan sonra çıkarılan ve hükûmete geniş yetki veren kanun hangisidir?",
+     "o": [
+      "Takrir-i Sükûn Kanunu",
+      "Soyadı Kanunu",
+      "Tevhid-i Tedrisat",
+      "Hıyanet-i Vataniye"
+     ],
+     "d": 0,
+     "c": "1925."
+    },
+    {
+     "s": "Çok partili hayata geçiş denemeleri Atatürk'ün hangi ilkesiyle en çok ilgilidir?",
+     "o": [
+      "Cumhuriyetçilik",
+      "Devletçilik",
+      "Laiklik",
+      "Milliyetçilik"
+     ],
+     "d": 0,
+     "c": "Demokrasi ve millî egemenlik."
+    },
+    {
+     "s": "İzmir Suikast Girişimi hangi yıl ortaya çıkarılmıştır?",
+     "o": [
+      "1926",
+      "1923",
+      "1930",
+      "1938"
+     ],
+     "d": 0,
+     "c": "İzmir Suikast Girişimi 1926'dadır."
+    },
+    {
+     "s": "Serbest Cumhuriyet Fırkası Atatürk'ün isteğiyle kurulmuştur.",
+     "dy": true,
+     "c": "Atatürk'ün isteğiyle Fethi Okyar kurdu."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Şeyh Sait İsyanı ve Menemen Olayı'nın ortak özelliği nedir?",
+   "adim": [
+    "İkisinde de din istismar edildi",
+    "İkisi de laik cumhuriyet rejimine karşıydı"
+   ],
+   "cevap": "Din istismarıyla laik cumhuriyete karşı çıkmaları."
+  },
+  {
+   "s": "İki muhalefet partisinin de kısa sürede kapanmasından nasıl bir sonuç çıkarılabilir?",
+   "adim": [
+    "Partiler rejim karşıtlarının sığınağı hâline geldi",
+    "Toplum çok partili hayata henüz hazır değildi"
+   ],
+   "cevap": "Çok partili hayat için toplumsal ve siyasi koşullar henüz olgunlaşmamıştı."
+  },
+  {
+   "s": "Atatürk döneminde demokratikleşme yolunda atılan adımlara üç örnek veriniz.",
+   "adim": [
+    "Muhalefet partilerinin kurulmasına izin verilmesi",
+    "Kadınlara seçme ve seçilme hakkı",
+    "Cumhuriyetin ilanı ve millî egemenlik"
+   ],
+   "cevap": "Muhalefet partileri, kadınların siyasi hakları, cumhuriyetin ilanı."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi Cumhuriyete yönelik iç tehditlerden biri değildir?",
+   "o": [
+    "Şeyh Sait İsyanı",
+    "Menemen Olayı",
+    "İzmir Suikast Girişimi",
+    "Montrö Sözleşmesi"
+   ],
+   "d": 3,
+   "c": "Dış politikada başarı."
+  },
+  {
+   "s": "Serbest Cumhuriyet Fırkası kurucuları tarafından kapatılmıştır.",
+   "dy": true,
+   "c": "1930."
+  },
+  {
+   "s": "Terakkiperver Cumhuriyet Fırkası'nın kurucularından biri kimdir?",
+   "o": [
+    "Kazım Karabekir",
+    "Fethi Okyar",
+    "İsmet İnönü",
+    "Refik Saydam"
+   ],
+   "d": 0,
+   "c": "Rauf Orbay ile."
+  },
+  {
+   "s": "Atatürk'ün \"Türkiye Cumhuriyeti ilelebet payidar kalacaktır\" sözü hangi olayla ilgilidir?",
+   "o": [
+    "İzmir Suikastı",
+    "Menemen Olayı",
+    "Şeyh Sait İsyanı",
+    "Lozan"
+   ],
+   "d": 0,
+   "c": "1926."
+  },
+  {
+   "s": "Muhalefet partilerinin kurulması demokrasinin gelişmesi için önemlidir.",
+   "dy": true,
+   "c": "Denetim ve çoğulculuk."
+  },
+  {
+   "s": "Türkiye'de kalıcı olarak çok partili hayata hangi yıl geçilmiştir?",
+   "o": [
+    "1923",
+    "1930",
+    "1946",
+    "1950"
+   ],
+   "d": 2,
+   "c": "Demokrat Parti 1946; 7. ünitede işlenecek."
+  },
+  {
+   "s": "Cumhuriyete yönelik tehditlerin ortak amacı hangisidir?",
+   "o": [
+    "İnkılapları ve laik rejimi ortadan kaldırmak",
+    "Ekonomiyi güçlendirmek",
+    "Eğitimi yaygınlaştırmak",
+    "Dış borçları ödemek"
+   ],
+   "d": 0,
+   "c": "Rejim karşıtlığı."
+  },
+  {
+   "s": "Menemen Olayı İstanbul'da yaşanmıştır.",
+   "dy": false,
+   "c": "İzmir'in Menemen ilçesi."
+  }
+ ]
 }

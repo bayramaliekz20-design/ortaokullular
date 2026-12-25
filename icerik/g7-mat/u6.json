@@ -96,6 +96,50 @@
      ],
      "c": "7 · 5.",
      "num": true
+    },
+    {
+     "s": "Birinci pakette 6 kalem 24 TL'ye, ikinci pakette 8 kalem 56 TL'ye satılıyor.<br>Bir kalemin fiyatına göre hangisi daha ucuzdur ve kalem başına fark kaç TL'dir?",
+     "o": [
+      "Birinci paket, 4 TL",
+      "Birinci paket, 3 TL",
+      "İkinci paket, 3 TL",
+      "Birinci paket, 32 TL"
+     ],
+     "d": 1,
+     "c": "Birim fiyatlar: 24 ÷ 6 = 4 TL, 56 ÷ 8 = 7 TL. Fark 3 TL; birinci paket daha ucuz."
+    },
+    {
+     "s": "1890 TL, iki kardeş arasında 2'ye 5 oranında paylaştırılıyor.<br>Büyük payı alan kaç TL alır?",
+     "o": [
+      "540",
+      "1350",
+      "378",
+      "945"
+     ],
+     "d": 1,
+     "c": "Toplam 2 + 5 = 7 pay; bir pay 1890 ÷ 7 = 270 TL. Büyük pay 5 · 270 = 1350 TL."
+    },
+    {
+     "s": "Birinci pakette 6 kalem 36 TL'ye, ikinci pakette 10 kalem 56 TL'ye satılıyor.<br>Bir kalemin fiyatına göre hangisi daha ucuzdur ve kalem başına fark kaç TL'dir?",
+     "o": [
+      "İkinci paket, 1,4 TL",
+      "İkinci paket, 0,4 TL",
+      "Birinci paket, 0,4 TL",
+      "İkinci paket, 20 TL"
+     ],
+     "d": 1,
+     "c": "Birim fiyatlar: 36 ÷ 6 = 6 TL, 56 ÷ 10 = 5,6 TL. Fark 0,4 TL; ikinci paket daha ucuz."
+    },
+    {
+     "s": "4420 TL, iki kardeş arasında 7'ye 6 oranında paylaştırılıyor.<br>Büyük payı alan kaç TL alır?",
+     "o": [
+      "1473",
+      "2380",
+      "2210",
+      "2040"
+     ],
+     "d": 1,
+     "c": "Toplam 7 + 6 = 13 pay; bir pay 4420 ÷ 13 = 340 TL. Büyük pay 7 · 340 = 2380 TL."
     }
    ]
   },
@@ -189,6 +233,50 @@
      ],
      "c": "2x = 70.",
      "num": true
+    },
+    {
+     "s": "{{2/6}} = {{12/x}} orantısında x kaçtır?",
+     "o": [
+      "36",
+      "4",
+      "12",
+      "18"
+     ],
+     "d": 0,
+     "c": "İçler dışlar çarpımı: 2 · x = 6 · 12 ⇒ x = 72 ÷ 2 = 36."
+    },
+    {
+     "s": "2 kg elma 100 TL'dir.<br>Aynı fiyattan 15 kg elma kaç TL'dir?",
+     "o": [
+      "1500",
+      "750",
+      "650",
+      "115"
+     ],
+     "d": 1,
+     "c": "1 kg = 100 ÷ 2 = 50 TL. 15 kg = 15 · 50 = 750 TL (doğru orantı)."
+    },
+    {
+     "s": "{{3/4}} = {{15/x}} orantısında x kaçtır?",
+     "o": [
+      "19",
+      "9",
+      "25",
+      "20"
+     ],
+     "d": 3,
+     "c": "İçler dışlar çarpımı: 3 · x = 4 · 15 ⇒ x = 60 ÷ 3 = 20."
+    },
+    {
+     "s": "2 kg elma 50 TL'dir.<br>Aynı fiyattan 13 kg elma kaç TL'dir?",
+     "o": [
+      "275",
+      "650",
+      "325",
+      "63"
+     ],
+     "d": 2,
+     "c": "1 kg = 50 ÷ 2 = 25 TL. 13 kg = 13 · 25 = 325 TL (doğru orantı)."
     }
    ]
   }

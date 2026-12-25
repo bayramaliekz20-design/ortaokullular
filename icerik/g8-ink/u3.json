@@ -20,12 +20,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Doğu'da Ermenilere karşı <b>Kâzım Karabekir</b> komutasındaki düzenli ordu savaştı ve kazandı.</li><li><b>Gümrü Antlaşması</b> (1920) TBMM'nin uluslararası alanda imzaladığı ilk antlaşma ve ilk askerî başarısıdır.</li><li>Güney'de Fransızlara karşı düzenli ordu yoktu; mücadeleyi <b>Kuvâ-yı Millîye ve halk</b> yürüttü.</li><li>Maraş'a Kahraman, Urfa'ya Şanlı, Antep'e Gazi unvanı verildi; Güney Cephesi 1921 Ankara Antlaşması ile kapandı.</li></ul>"
+    },
+    {
      "b": "Doğu Cephesi",
      "h": "<p>Ermeniler Doğu Anadolu'da bir devlet kurmak amacıyla saldırılara giriştiler. TBMM'nin ilk düzenli ordusu olan <b>Kazım Karabekir</b> komutasındaki kuvvetler Ermenileri yendi. <b>Gümrü Antlaşması</b> (3 Aralık 1920) imzalandı.</p><ul><li>TBMM'nin <b>uluslararası alanda imzaladığı ilk antlaşma</b>dır; bir devlet tarafından ilk kez tanındı.</li><li>TBMM'nin <b>askerî alanda kazandığı ilk başarı</b>dır.</li><li>Doğu sınırı büyük ölçüde güvenceye alındı; buradaki kuvvetler Batı'ya kaydırıldı.</li></ul>"
     },
     {
      "b": "Güney Cephesi",
      "h": "<p>Fransızlar Adana, Maraş, Antep ve Urfa'yı işgal etti. Bu cephede düzenli ordu yoktu; mücadeleyi <b>Kuvâ-yı Millîye</b> ve halk yürüttü. Kahramanlıkları nedeniyle TBMM, Maraş'a <b>\"Kahraman\"</b>, Urfa'ya <b>\"Şanlı\"</b>, Antep'e <b>\"Gazi\"</b> unvanlarını verdi. Sütçü İmam, Şahin Bey ve Ali Saip Bey bu cephenin kahramanlarıdır. Cephe, Sakarya'dan sonra imzalanan <b>Ankara Antlaşması</b> (1921) ile kapandı.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Unvanları karıştırma: <b>K</b>ahraman<b>M</b>araş, <b>Ş</b>anlı<b>U</b>rfa, <b>G</b>azi<b>A</b>ntep.</li><li>Güney Cephesi'ni Gümrü değil, <b>Ankara Antlaşması (1921)</b> kapattı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -109,6 +117,33 @@
      ],
      "d": 2,
      "c": "Fransızlar ve onlarla iş birliği yapan Ermeni birlikleri."
+    },
+    {
+     "s": "Gümrü Antlaşması'nın TBMM için önemi hangisidir?",
+     "o": [
+      "Uluslararası alanda imzaladığı ilk antlaşmadır",
+      "Kurtuluş Savaşı'nı bitiren antlaşmadır",
+      "Fransa ile imzalanmıştır",
+      "Lozan'dan sonra imzalanmıştır"
+     ],
+     "d": 0,
+     "c": "Gümrü, TBMM'nin imzaladığı ilk uluslararası antlaşma ve ilk askerî başarısıdır."
+    },
+    {
+     "s": "Urfa'ya TBMM tarafından \"Şanlı\" unvanı verilmiştir.",
+     "dy": true,
+     "c": "Şanlıurfa."
+    },
+    {
+     "s": "Doğu Cephesi'nde kazanılan başarının Batı Cephesi'ne etkisi hangisidir?",
+     "o": [
+      "Doğudaki kuvvetler Batı'ya kaydırıldı",
+      "Batı Cephesi kapandı",
+      "Yunanlar barış istedi",
+      "Fransa Anadolu'dan çekildi"
+     ],
+     "d": 0,
+     "c": "Doğu sınırı güvenceye alınınca buradaki kuvvetler Batı'ya gönderilebildi."
     }
    ]
   },
@@ -123,6 +158,10 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>I. ve II. İnönü zaferleri düzenli ordunun Yunanlara karşı ilk başarılarıdır.</li><li>Kütahya-Eskişehir yenilgisinden sonra Mustafa Kemal <b>Başkomutan</b> oldu ve <b>Tekâlif-i Millîye</b> emirlerini yayımladı.</li><li>Sakarya Meydan Muharebesi (1921) 22 gün 22 gece sürdü; Türk ordusunun geri çekilmesi sona erdi.</li><li>26 Ağustos 1922'de Büyük Taarruz başladı; Mudanya Ateşkesi ile savaşın askerî safhası bitti.</li></ul>"
+    },
+    {
      "b": "İnönü muharebeleri",
      "h": "<table class='t'><tr><th>Muharebe</th><th>Sonuç ve önemi</th></tr><tr><td>I. İnönü (Ocak 1921)</td><td>Düzenli ordunun Yunanlara karşı ilk zaferi. <b>Teşkilat-ı Esasiye</b> (ilk anayasa) kabul edildi. İtilaf Devletleri Londra Konferansı'nı topladı. <b>İstiklal Marşı</b> 12 Mart 1921'de kabul edildi.</td></tr><tr><td>II. İnönü (Mart-Nisan 1921)</td><td>Zafer. Mustafa Kemal: \"Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz.\" Fransa ve İtalya Anadolu'dan çekilmeye başladı.</td></tr></table>"
     },
@@ -133,6 +172,10 @@
     {
      "b": "Büyük Taarruz ve Mudanya",
      "h": "<p><b>Büyük Taarruz</b> 26 Ağustos 1922'de başladı; <b>30 Ağustos</b>'ta Dumlupınar'da Başkomutanlık Meydan Muharebesi kazanıldı (Zafer Bayramı). \"Ordular! İlk hedefiniz Akdeniz'dir. İleri!\" emriyle 9 Eylül 1922'de İzmir kurtarıldı.</p><p><b>Mudanya Ateşkes Antlaşması</b> (11 Ekim 1922): Kurtuluş Savaşı'nın askerî safhası bitti; İstanbul, Boğazlar ve Doğu Trakya savaş yapılmadan kurtarıldı.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Mareşallik ve gazilik unvanı <b>Sakarya</b>'dan sonra verildi; Büyük Taarruz'dan sonra değil.</li><li>Maarif Kongresi savaşın <b>en zor günlerinde</b> (Temmuz 1921) toplandı.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -229,6 +272,22 @@
      ],
      "d": 1,
      "c": "İsmet Paşa'ya telgraf."
+    },
+    {
+     "s": "Ordunun ihtiyaçlarını karşılamak için halkın elindeki gıda, giyim ve silahın bir kısmını orduya vermesini düzenleyen emirler hangisidir?",
+     "o": [
+      "Tekâlif-i Millîye Emirleri",
+      "Takrir-i Sükûn Kanunu",
+      "Hıyanet-i Vataniye Kanunu",
+      "Teşkilat-ı Esasiye"
+     ],
+     "d": 0,
+     "c": "Tekâlif-i Millîye, millî dayanışmanın en güzel örneğidir."
+    },
+    {
+     "s": "Teşkilat-ı Esasiye Kanunu I. İnönü Muharebesi'nden sonra kabul edilmiştir.",
+     "dy": true,
+     "c": "I. İnönü'den sonra ilk anayasa kabul edildi."
     }
    ]
   },
@@ -241,12 +300,20 @@
    ],
    "anlatim": [
     {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li><b>Lozan</b> (24 Temmuz 1923) yeni Türk devletinin bağımsızlığını uluslararası alanda tanıttı; Türk heyetinin başkanı İsmet Paşa'dır.</li><li>Kapitülasyonlar kaldırıldı; Boğazlar ve Musul sorunu sonraya kaldı; Türk-Rum nüfus mübadelesi kararlaştırıldı.</li><li>Millî Mücadele edebiyata, müziğe ve anıtlara yansıdı: İstiklal Marşı, Ateşten Gömlek, Yaban, Kuvâyi Milliye Destanı.</li></ul>"
+    },
+    {
      "b": "Lozan Barış Antlaşması (24 Temmuz 1923)",
      "h": "<p>Türk heyetine <b>İsmet Paşa</b> başkanlık etti. Antlaşmayla:</p><ul><li>Yeni Türk devletinin bağımsızlığı uluslararası alanda tanındı.</li><li><b>Kapitülasyonlar kaldırıldı.</b></li><li>Osmanlı borçları paylaştırıldı; taksitle ödenmesine karar verildi.</li><li>Boğazlar uluslararası bir komisyona bırakıldı (eksik kalan konu; 1936 Montrö ile çözüldü).</li><li><b>Musul</b> sorunu ve Irak sınırı İngiltere ile sonraya bırakıldı. Hatay sınır dışında kaldı.</li><li>Türk ve Rum nüfusun <b>mübadelesi</b> kararlaştırıldı.</li></ul><p>Lozan, Sevr'i geçersiz kılmış ve Misak-ı Millî büyük ölçüde gerçekleşmiştir.</p>"
     },
     {
      "b": "Sanat ve edebiyata yansıması",
      "h": "<ul><li><b>İstiklal Marşı</b> (Mehmet Âkif Ersoy, 1921)</li><li>Romanlar: <b>Ateşten Gömlek</b> ve <b>Vurun Kahpeye</b> (Halide Edip Adıvar), <b>Yaban</b> (Yakup Kadri Karaosmanoğlu)</li><li>Şiir: <b>Kuvâyi Milliye / Kurtuluş Savaşı Destanı</b> (Nâzım Hikmet)</li><li>Anıtlar ve müzeler: Ankara'daki <b>Zafer Anıtı</b>, Afyonkarahisar'daki <b>Zafer Anıtı</b>, Kocatepe, Dumlupınar Şehitliği</li><li>Halk türküleri: \"Ankara'nın taşına bak\", Birinci Dünya Savaşı'ndan \"Yemen Türküsü\" ve \"Çanakkale İçinde\"</li></ul>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Lozan'da Boğazlar Türkiye'ye <b>bırakılmadı</b>; uluslararası komisyona verildi (1936 Montrö ile çözüldü).</li><li>Yaban'ın yazarı Yakup Kadri, Ateşten Gömlek'in yazarı Halide Edip'tir.</li></ul></div>"
     }
    ],
    "ornekler": [
@@ -324,6 +391,33 @@
      ],
      "d": 0,
      "c": "İsviçre."
+    },
+    {
+     "s": "Yaban romanının yazarı kimdir?",
+     "o": [
+      "Yakup Kadri Karaosmanoğlu",
+      "Halide Edip Adıvar",
+      "Nâzım Hikmet",
+      "Mehmet Âkif Ersoy"
+     ],
+     "d": 0,
+     "c": "Yaban, Yakup Kadri Karaosmanoğlu'nun romanıdır."
+    },
+    {
+     "s": "Lozan Antlaşması ile Türk ve Rum nüfusun mübadelesi kararlaştırılmıştır.",
+     "dy": true,
+     "c": "Nüfus mübadelesi Lozan'da kararlaştırıldı."
+    },
+    {
+     "s": "Lozan Antlaşması'nda Osmanlı borçları ile ilgili hangi karar alınmıştır?",
+     "o": [
+      "Borçlar paylaştırıldı ve taksitle ödenmesine karar verildi",
+      "Borçların hepsi silindi",
+      "Borçların tamamını Yunanistan üstlendi",
+      "Borçlar konuşulmadı"
+     ],
+     "d": 0,
+     "c": "Osmanlı borçları paylaştırıldı; Türkiye payını taksitlerle ödedi."
     }
    ]
   }

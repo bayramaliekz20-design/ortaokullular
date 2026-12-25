@@ -100,6 +100,50 @@
      ],
      "c": "700 ÷ 100.",
      "num": true
+    },
+    {
+     "s": "27 hektarlık bir orman alanı kaç m²'dir?",
+     "o": [
+      "2 700",
+      "270 000",
+      "27 000",
+      "2 700 000"
+     ],
+     "d": 1,
+     "c": "1 hektar = 10 000 m². 27 · 10 000 = 270 000 m²."
+    },
+    {
+     "s": "9 hektarlık bir orman alanı kaç m²'dir?",
+     "o": [
+      "9 000",
+      "900 000",
+      "900",
+      "90 000"
+     ],
+     "d": 3,
+     "c": "1 hektar = 10 000 m². 9 · 10 000 = 90 000 m²."
+    },
+    {
+     "s": "31 hektarlık bir orman alanı kaç m²'dir?",
+     "o": [
+      "310 000",
+      "3 100 000",
+      "3 100",
+      "31 000"
+     ],
+     "d": 0,
+     "c": "1 hektar = 10 000 m². 31 · 10 000 = 310 000 m²."
+    },
+    {
+     "s": "47 dekarlık bir tarla kaç m²'dir?",
+     "o": [
+      "470 000",
+      "47 000",
+      "470",
+      "4 700"
+     ],
+     "d": 1,
+     "c": "1 dekar = 1 000 m². 47 · 1 000 = 47 000 m²."
     }
    ]
   },
@@ -193,6 +237,50 @@
      ],
      "c": "45 ÷ 2.",
      "num": true
+    },
+    {
+     "s": "Alanı 136 cm² olan bir paralelkenarın taban uzunluğu 17 cm'dir. Bu tabana ait yükseklik kaç cm'dir?",
+     "o": [
+      "16",
+      "8",
+      "25",
+      "119"
+     ],
+     "d": 1,
+     "c": "Yükseklik = alan ÷ taban = 136 ÷ 17 = 8 cm."
+    },
+    {
+     "s": "Taban uzunluğu 9 cm ve bu tabana ait yüksekliği 14 cm olan paralelkenarın alanı kaç cm²'dir?",
+     "o": [
+      "46",
+      "63",
+      "126",
+      "23"
+     ],
+     "d": 2,
+     "c": "Paralelkenarın alanı = taban · yükseklik = 9 · 14 = 126 cm²."
+    },
+    {
+     "s": "Alanı 75 cm² olan bir paralelkenarın taban uzunluğu 15 cm'dir. Bu tabana ait yükseklik kaç cm'dir?",
+     "o": [
+      "60",
+      "20",
+      "10",
+      "5"
+     ],
+     "d": 3,
+     "c": "Yükseklik = alan ÷ taban = 75 ÷ 15 = 5 cm."
+    },
+    {
+     "s": "Taban uzunluğu 10 cm ve bu tabana ait yüksekliği 9 cm olan paralelkenarın alanı kaç cm²'dir?",
+     "o": [
+      "19",
+      "90",
+      "38",
+      "45"
+     ],
+     "d": 1,
+     "c": "Paralelkenarın alanı = taban · yükseklik = 10 · 9 = 90 cm²."
     }
    ]
   },
@@ -286,6 +374,50 @@
      ],
      "c": "Bir tur 120 cm.",
      "num": true
+    },
+    {
+     "s": "Yarıçapı 30 cm olan bir bisiklet tekerleği 3 tam tur dönüyor. Bisiklet kaç cm yol alır? (π = 3 alınız.)",
+     "o": [
+      "540",
+      "270",
+      "183",
+      "180"
+     ],
+     "d": 0,
+     "c": "Bir tur = çember uzunluğu = 2 · 3 · 30 = 180 cm. 3 tur: 180 · 3 = 540 cm."
+    },
+    {
+     "s": "Uzunluğu 174 cm olan çemberin yarıçapı kaç cm'dir? (π = 3 alınız.)",
+     "o": [
+      "58",
+      "30",
+      "29",
+      "87"
+     ],
+     "d": 2,
+     "c": "2 · 3 · r = 174 ⇒ r = 174 ÷ 6 = 29 cm."
+    },
+    {
+     "s": "Yarıçapı 36 cm olan bir bisiklet tekerleği 16 tam tur dönüyor. Bisiklet kaç cm yol alır? (π = 3 alınız.)",
+     "o": [
+      "3 456",
+      "1 152",
+      "1 728",
+      "232"
+     ],
+     "d": 0,
+     "c": "Bir tur = çember uzunluğu = 2 · 3 · 36 = 216 cm. 16 tur: 216 · 16 = 3 456 cm."
+    },
+    {
+     "s": "Yarıçapı 19 cm olan çemberin uzunluğu kaç cm'dir? (π = 3 alınız.)",
+     "o": [
+      "38",
+      "1 083",
+      "114",
+      "57"
+     ],
+     "d": 2,
+     "c": "Çevre = 2 · π · r = 2 · 3 · 19 = 114 cm."
     }
    ]
   },
@@ -378,6 +510,50 @@
      ],
      "c": "10/40 = 1/4.",
      "num": true
+    },
+    {
+     "s": "Bir çember 2 eş yaya bölünüyor. Her bir yayı gören merkez açının ölçüsü kaç derecedir?",
+     "o": [
+      "90",
+      "180",
+      "360",
+      "181"
+     ],
+     "d": 1,
+     "c": "Tam açı 360°: 360 ÷ 2 = 180°."
+    },
+    {
+     "s": "Yarıçapı 14 cm olan bir çemberde ölçüsü 90° olan merkez açının gördüğü yayın uzunluğu kaç cm'dir? (π = 3 alınız.)",
+     "o": [
+      "21",
+      "84",
+      "6",
+      "63"
+     ],
+     "d": 0,
+     "c": "Çember uzunluğu 2 · 3 · 14 = 84 cm. Yay, çemberin {{1/4}} kadarıdır: 84 · {{1/4}} = 21 cm."
+    },
+    {
+     "s": "Bir çember 5 eş yaya bölünüyor. Her bir yayı gören merkez açının ölçüsü kaç derecedir?",
+     "o": [
+      "72",
+      "36",
+      "144",
+      "288"
+     ],
+     "d": 0,
+     "c": "Tam açı 360°: 360 ÷ 5 = 72°."
+    },
+    {
+     "s": "Yarıçapı 20 cm olan bir çemberde ölçüsü 120° olan merkez açının gördüğü yayın uzunluğu kaç cm'dir? (π = 3 alınız.)",
+     "o": [
+      "80",
+      "40",
+      "6",
+      "120"
+     ],
+     "d": 1,
+     "c": "Çember uzunluğu 2 · 3 · 20 = 120 cm. Yay, çemberin {{1/3}} kadarıdır: 120 · {{1/3}} = 40 cm."
     }
    ]
   }

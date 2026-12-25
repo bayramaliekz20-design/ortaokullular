@@ -90,6 +90,50 @@
      ],
      "c": "2 · 28.",
      "num": true
+    },
+    {
+     "s": "Alanı 63 cm² olan ABC üçgeninde |BC| = 18 cm'dir.<br>A köşesinden [BC]'ye çizilen yüksekliğin uzunluğu kaç cm'dir?",
+     "o": [
+      "18",
+      "7",
+      "126",
+      "10"
+     ],
+     "d": 1,
+     "c": "Alan = taban · yükseklik ÷ 2 ⇒ 63 = 18 · h ÷ 2 ⇒ h = 126 ÷ 18 = 7 cm."
+    },
+    {
+     "s": "ABC üçgeninde [AD] kenarortaydır (D, [BC] üzerindedir). |BD| = 4x + 5 cm ve |DC| = 5x − 3 cm'dir.<br>|BC| kaç cm'dir?",
+     "o": [
+      "8",
+      "74",
+      "111",
+      "37"
+     ],
+     "d": 1,
+     "c": "Kenarortay karşı kenarı iki eş parçaya ayırır: 4x + 5 = 5x − 3 ⇒ x = 8. |BD| = 37, |BC| = 2 · 37 = 74 cm."
+    },
+    {
+     "s": "Alanı 26 cm² olan ABC üçgeninde |BC| = 4 cm'dir.<br>A köşesinden [BC]'ye çizilen yüksekliğin uzunluğu kaç cm'dir?",
+     "o": [
+      "13",
+      "52",
+      "4",
+      "16"
+     ],
+     "d": 0,
+     "c": "Alan = taban · yükseklik ÷ 2 ⇒ 26 = 4 · h ÷ 2 ⇒ h = 52 ÷ 4 = 13 cm."
+    },
+    {
+     "s": "Alanı 105 cm² olan ABC üçgeninde |BC| = 14 cm'dir.<br>A köşesinden [BC]'ye çizilen yüksekliğin uzunluğu kaç cm'dir?",
+     "o": [
+      "18",
+      "15",
+      "14",
+      "210"
+     ],
+     "d": 1,
+     "c": "Alan = taban · yükseklik ÷ 2 ⇒ 105 = 14 · h ÷ 2 ⇒ h = 210 ÷ 14 = 15 cm."
     }
    ]
   }

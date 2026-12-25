@@ -1,70 +1,366 @@
 {
-  "no": 4,
-  "ad": "Veri Analizi",
-  "saat": 6,
-  "ciktilar": ["M.8.4.1.1", "M.8.4.1.2"],
-  "konular": [
+ "no": 4,
+ "ad": "Veri Analizi",
+ "saat": 6,
+ "ciktilar": [
+  "M.8.4.1.1",
+  "M.8.4.1.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Çizgi ve sütun grafikleri",
+   "ciktilar": [
+    "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Çizgi ve sütun grafikleri",
-      "ciktilar": ["M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar"],
-      "anlatim": [
-        {"b": "Çizgi grafiği", "h": "<p>Bir verinin <b>zamana bağlı değişimini</b> göstermek için kullanılır. Noktalar çizgiyle birleştirilir; çizginin yükselmesi artışı, alçalması azalmayı gösterir.</p><div class='fig'><svg viewBox='0 0 360 220' width='360'><g stroke='currentColor' stroke-width='1.5'><path d='M40 20 V180 H340'/></g><g stroke='var(--line)'><path d='M40 140 H340M40 100 H340M40 60 H340M40 20 H340'/></g><polyline points='70,140 130,100 190,120 250,40 310,20' fill='none' stroke='var(--c)' stroke-width='3'/><polyline points='70,160 130,140 190,100 250,100 310,80' fill='none' stroke='#2f63d6' stroke-width='3' stroke-dasharray='7 5'/><g font-family='Lexend' font-size='12' fill='currentColor'><text x='22' y='184'>0</text><text x='16' y='144'>10</text><text x='16' y='104'>20</text><text x='16' y='64'>30</text><text x='16' y='24'>40</text><text x='60' y='200'>Oca</text><text x='120' y='200'>Şub</text><text x='180' y='200'>Mar</text><text x='240' y='200'>Nis</text><text x='298' y='200'>May</text><text x='96' y='72' fill='var(--c)'>A mağazası</text><text x='254' y='118' fill='#2f63d6'>B mağazası</text></g></svg></div><p>Grafikte iki mağazanın aylık satışları (bin TL) var. Mart'ta A'nın satışı düşmüş, B'ninki artmıştır. Fark en çok Nisan ve Mayıs'tadır: 35 − 20 = 40 − 25 = 15 bin TL.</p>"},
-        {"b": "Sütun grafiği ve ikili sütun", "h": "<p>Kategorileri karşılaştırmak için kullanılır. İki ya da üç veri grubu yan yana sütunlarla gösterilebilir (ör. her sınıfta kız ve erkek öğrenci sayısı). Renk açıklaması mutlaka okunmalıdır.</p><div class='box key'><b>Okurken</b>Önce başlığı, eksenlerin neyi ve hangi birimi gösterdiğini, ölçek aralığını oku. Soruyu cevaplamak için hangi grubun hangi değere karşılık geldiğini tabloya dökmek hatayı azaltır.</div>"}
-      ],
-      "ornekler": [
-        {"s": "Yukarıdaki çizgi grafiğine göre A mağazasının 5 aylık toplam satışı kaç bin TL'dir?", "adim": ["Oca 10, Şub 20, Mar 15, Nis 35, May 40", "10 + 20 + 15 + 35 + 40"], "cevap": "120 bin TL"},
-        {"s": "Grafiğe göre B mağazasının satışlarının bir önceki aya göre azaldığı ay var mıdır?", "adim": ["B: Oca 5, Şub 10, Mar 20, Nis 20, May 25", "Hiçbir ayda azalma yok; Nisan'da değişmemiş."], "cevap": "Hayır"}
-      ],
-      "test": [
-        {"s": "Bir şehrin bir yıl boyunca aylık sıcaklık değişimini göstermek için en uygun grafik hangisidir?", "o": ["Daire grafiği", "Çizgi grafiği", "Resim grafiği", "Ağaç şeması"], "d": 1, "c": "Zamana bağlı değişim çizgi grafiğiyle gösterilir."},
-        {"s": "Yukarıdaki grafikte A mağazasının satışlarının en çok arttığı iki ay arası hangisidir?", "o": ["Oca–Şub", "Şub–Mar", "Mar–Nis", "Nis–May"], "d": 2, "c": "Mar 15 → Nis 35: 20 bin artış."},
-        {"s": "Grafiğe göre Mayıs'ta iki mağazanın satışları farkı kaç bin TL'dir?", "d": ["15"], "num": true, "c": "40 − 25 = 15."},
-        {"s": "Grafiğe göre Mart'ta hangi mağazanın satışı daha fazladır?", "o": ["A", "B", "Eşit", "Bilinemez"], "d": 1, "c": "A 15, B 20."},
-        {"s": "Çizgi grafiğinde çizginin yatay olması değerin değişmediğini gösterir.", "dy": true, "c": "Yatay çizgi aynı değeri gösterir."},
-        {"s": "Grafiğe göre B mağazasının Ocak–Mayıs arası ortalama aylık satışı kaç bin TL'dir?", "d": ["16"], "num": true, "c": "(5 + 10 + 20 + 20 + 25) ÷ 5 = 80 ÷ 5 = 16."},
-        {"s": "Sütun grafiğinde dikey eksen 5'er 5'er artıyor. Bir sütun 7. çizgiye kadar uzanıyorsa değeri kaçtır?", "d": ["35"], "num": true, "c": "7 × 5 = 35."},
-        {"s": "Grafiğe göre A ve B'nin satışlarının eşit olduğu bir ay vardır.", "dy": false, "c": "Hiçbir ayda değerler eşit değil."}
-      ]
+     "b": "Çizgi grafiği",
+     "h": "<p>Bir verinin <b>zamana bağlı değişimini</b> göstermek için kullanılır. Noktalar çizgiyle birleştirilir; çizginin yükselmesi artışı, alçalması azalmayı gösterir.</p><div class='fig'><svg viewBox='0 0 360 220' width='360'><g stroke='currentColor' stroke-width='1.5'><path d='M40 20 V180 H340'/></g><g stroke='var(--line)'><path d='M40 140 H340M40 100 H340M40 60 H340M40 20 H340'/></g><polyline points='70,140 130,100 190,120 250,40 310,20' fill='none' stroke='var(--c)' stroke-width='3'/><polyline points='70,160 130,140 190,100 250,100 310,80' fill='none' stroke='#2f63d6' stroke-width='3' stroke-dasharray='7 5'/><g font-family='Lexend' font-size='12' fill='currentColor'><text x='22' y='184'>0</text><text x='16' y='144'>10</text><text x='16' y='104'>20</text><text x='16' y='64'>30</text><text x='16' y='24'>40</text><text x='60' y='200'>Oca</text><text x='120' y='200'>Şub</text><text x='180' y='200'>Mar</text><text x='240' y='200'>Nis</text><text x='298' y='200'>May</text><text x='96' y='72' fill='var(--c)'>A mağazası</text><text x='254' y='118' fill='#2f63d6'>B mağazası</text></g></svg></div><p>Grafikte iki mağazanın aylık satışları (bin TL) var. Mart'ta A'nın satışı düşmüş, B'ninki artmıştır. Fark en çok Nisan ve Mayıs'tadır: 35 − 20 = 40 − 25 = 15 bin TL.</p>"
     },
     {
-      "no": 2,
-      "ad": "Grafikler arası dönüşümler",
-      "ciktilar": ["M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir, uygun dönüşümleri yapar"],
-      "anlatim": [
-        {"b": "Daire grafiği ve merkez açı", "h": "<p>Daire grafiğinde bütün 360°'dir. Her kategorinin merkez açısı:</p><p><b>Merkez açı = {{kategori değeri/toplam}} × 360°</b></p><p>Örnek: 40 kişinin 10'u futbol seçtiyse futbol dilimi {{10/40}} × 360° = 90° olur.</p>"},
-        {"b": "Hangi grafik ne zaman?", "h": "<div class='scroll'><table class='t'><tr><th>Grafik</th><th>Güçlü yanı</th><th>Zayıf yanı</th></tr><tr><td>Sütun</td><td>Kategorileri karşılaştırmak</td><td>Bütüne göre oranı görmek zor</td></tr><tr><td>Daire</td><td>Parçanın bütüne oranı</td><td>Değerler birbirine yakınsa fark görünmez, zaman gösteremez</td></tr><tr><td>Çizgi</td><td>Zamana bağlı değişim, eğilim</td><td>Kategorik karşılaştırma için uygun değil</td></tr></table></div><p>Sütun grafiğindeki veriler daire grafiğine dönüştürülebilir (her değer için merkez açı hesaplanır). Ancak \"aylara göre sıcaklık\" gibi bir bütünün parçası olmayan veriler daire grafiğiyle gösterilmez.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Bir sınıfta 36 öğrencinin 9'u mavi, 15'i yeşil, 12'si kırmızı rengi seçmiştir. Daire grafiğinde yeşil dilimin merkez açısı kaç derecedir?", "adim": ["{{15/36}} × 360°", "360 ÷ 36 = 10, 15 × 10 = 150"], "cevap": "150°"},
-        {"s": "Daire grafiğinde bir dilimin açısı 72°'dir. Toplam 250 kişi varsa bu dilim kaç kişiyi gösterir?", "adim": ["{{72/360}} = {{1/5}}", "250 ÷ 5 = 50"], "cevap": "50 kişi"}
-      ],
-      "test": [
-        {"s": "60 kişilik bir ankette 15 kişinin seçtiği seçeneğin daire grafiğindeki merkez açısı kaç derecedir?", "d": ["90"], "num": true, "c": "{{15/60}} × 360 = 90°."},
-        {"s": "Daire grafiğinde 120°'lik dilim, toplam 90 kişiden kaç kişiyi gösterir?", "d": ["30"], "num": true, "c": "{{120/360}} = {{1/3}}; 90 ÷ 3 = 30."},
-        {"s": "Hangi veri daire grafiğiyle gösterilmeye uygun değildir?", "o": ["Bir ailenin bütçesinin harcama kalemlerine dağılımı", "Bir sınıftaki öğrencilerin en sevdiği spor", "Bir bebeğin aylara göre kilosu", "Bir tarladaki ürünlerin oranları"], "d": 2, "c": "Zamana bağlı değişim çizgi grafiğiyle gösterilir."},
-        {"s": "Daire grafiğindeki bütün merkez açıların toplamı kaç derecedir?", "d": ["360"], "num": true, "c": "Tam açı 360°."},
-        {"s": "Bir daire grafiğinde dilimler 90°, 150° ve x'tir. x kaç derecedir?", "d": ["120"], "num": true, "c": "360 − 240 = 120°."},
-        {"s": "Sütun grafiğindeki veriler her zaman daire grafiğine dönüştürülebilir.", "dy": false, "c": "Yalnızca bir bütünün parçalarını gösteren veriler dönüştürülebilir."},
-        {"s": "Bir ankette 'Evet' diyenler 'Hayır' diyenlerin 2 katıdır; başka seçenek yoktur. 'Evet' diliminin açısı kaçtır?", "d": ["240"], "num": true, "c": "3 parça = 360°, 'Evet' 2 parça = 240°."},
-        {"s": "Değerleri birbirine çok yakın kategorileri karşılaştırmak için hangisi daha uygundur?", "o": ["Daire grafiği", "Sütun grafiği", "Hiçbiri", "Pasta grafiği"], "d": 1, "c": "Sütun yükseklikleri küçük farkları daha iyi gösterir."}
-      ]
+     "b": "Sütun grafiği ve ikili sütun",
+     "h": "<p>Kategorileri karşılaştırmak için kullanılır. İki ya da üç veri grubu yan yana sütunlarla gösterilebilir (ör. her sınıfta kız ve erkek öğrenci sayısı). Renk açıklaması mutlaka okunmalıdır.</p><div class='box key'><b>Okurken</b>Önce başlığı, eksenlerin neyi ve hangi birimi gösterdiğini, ölçek aralığını oku. Soruyu cevaplamak için hangi grubun hangi değere karşılık geldiğini tabloya dökmek hatayı azaltır.</div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bir okulun 5, 6, 7 ve 8. sınıflarındaki öğrenci sayıları sırasıyla 80, 100, 60 ve 120'dir. Bu veriler daire grafiğinde gösterilirse 8. sınıfların merkez açısı kaç derece olur?", "adim": ["Toplam: 80 + 100 + 60 + 120 = 360", "{{120/360}} × 360° = 120°"], "cevap": "120°"},
-    {"s": "Bir öğrencinin 4 denemedeki net sayıları 42, 48, 45 ve 55'tir. Bu veriyi göstermek için hangi grafik uygundur, ilk ve son deneme arasındaki artış kaç nettir?", "adim": ["Denemeler zamana göre sıralı: çizgi grafiği uygundur.", "55 − 42 = 13"], "cevap": "Çizgi grafiği, 13 net"}
-  ],
-  "test": [
-    {"s": "120 öğrenciden %25'i basketbolu seçmiştir. Daire grafiğinde basketbol diliminin açısı kaçtır?", "d": ["90"], "num": true, "c": "%25 = {{1/4}}; 360 ÷ 4 = 90°."},
-    {"s": "Daire grafiğinde 45°'lik dilim 30 kişiyi gösteriyorsa toplam kaç kişi vardır?", "d": ["240"], "num": true, "c": "360 ÷ 45 = 8; 8 × 30 = 240."},
-    {"s": "Bir öğrencinin haftalık ders çalışma sürelerinin günlere göre değişimini göstermek için hangisi en uygundur?", "o": ["Daire grafiği", "Çizgi grafiği", "Venn şeması", "Pasta dilimi"], "d": 1, "c": "Zamana bağlı değişim."},
-    {"s": "Sütun grafiğinde iki veri grubu (kız/erkek) gösterilmiştir. 7/A'da 14 kız, 16 erkek; 7/B'de 18 kız, 12 erkek vardır. Kız öğrencilerin toplamı erkeklerinkinden kaç fazladır?", "d": ["4"], "num": true, "c": "Kız 32, erkek 28; fark 4."},
-    {"s": "Daire grafiğinde açısı 180° olan dilim, verinin yarısını gösterir.", "dy": true, "c": "{{180/360}} = {{1/2}}."},
-    {"s": "Bir ailenin aylık 30 000 TL gelirinin 12 000 TL'si kiraya gidiyor. Daire grafiğinde kira diliminin açısı kaçtır?", "d": ["144"], "num": true, "c": "{{12/30}} × 360 = 144°."},
-    {"s": "Bir çizgi grafiğinde değerler sırasıyla 20, 25, 25, 18, 30'dur. Kaç kez azalma olmuştur?", "d": ["1"], "num": true, "c": "Yalnızca 25 → 18 arasında azalma var."},
-    {"s": "Daire grafiğinde dilimler 3 : 4 : 5 oranındadır. En büyük dilimin açısı kaç derecedir?", "d": ["150"], "num": true, "c": "12 parça = 360°, 1 parça 30°; 5 × 30 = 150°."},
-    {"s": "Hangisi daire grafiğinin zayıf yanıdır?", "o": ["Parçanın bütüne oranını göstermesi", "Zamana bağlı değişimi gösterememesi", "Renkli olması", "Az sayıda kategoriyle çalışması"], "d": 1, "c": "Zaman serilerini göstermez."},
-    {"s": "Bir sütun grafiğinde A: 12, B: 18, C: 30 değerleri var. Bu veriler daire grafiğine dönüştürülürse A'nın açısı kaç derece olur?", "d": ["72"], "num": true, "c": "Toplam 60; {{12/60}} × 360 = 72°."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Yukarıdaki çizgi grafiğine göre A mağazasının 5 aylık toplam satışı kaç bin TL'dir?",
+     "adim": [
+      "Oca 10, Şub 20, Mar 15, Nis 35, May 40",
+      "10 + 20 + 15 + 35 + 40"
+     ],
+     "cevap": "120 bin TL"
+    },
+    {
+     "s": "Grafiğe göre B mağazasının satışlarının bir önceki aya göre azaldığı ay var mıdır?",
+     "adim": [
+      "B: Oca 5, Şub 10, Mar 20, Nis 20, May 25",
+      "Hiçbir ayda azalma yok; Nisan'da değişmemiş."
+     ],
+     "cevap": "Hayır"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir şehrin bir yıl boyunca aylık sıcaklık değişimini göstermek için en uygun grafik hangisidir?",
+     "o": [
+      "Daire grafiği",
+      "Çizgi grafiği",
+      "Resim grafiği",
+      "Ağaç şeması"
+     ],
+     "d": 1,
+     "c": "Zamana bağlı değişim çizgi grafiğiyle gösterilir."
+    },
+    {
+     "s": "Yukarıdaki grafikte A mağazasının satışlarının en çok arttığı iki ay arası hangisidir?",
+     "o": [
+      "Oca–Şub",
+      "Şub–Mar",
+      "Mar–Nis",
+      "Nis–May"
+     ],
+     "d": 2,
+     "c": "Mar 15 → Nis 35: 20 bin artış."
+    },
+    {
+     "s": "Grafiğe göre Mayıs'ta iki mağazanın satışları farkı kaç bin TL'dir?",
+     "d": [
+      "15"
+     ],
+     "num": true,
+     "c": "40 − 25 = 15."
+    },
+    {
+     "s": "Grafiğe göre Mart'ta hangi mağazanın satışı daha fazladır?",
+     "o": [
+      "A",
+      "B",
+      "Eşit",
+      "Bilinemez"
+     ],
+     "d": 1,
+     "c": "A 15, B 20."
+    },
+    {
+     "s": "Çizgi grafiğinde çizginin yatay olması değerin değişmediğini gösterir.",
+     "dy": true,
+     "c": "Yatay çizgi aynı değeri gösterir."
+    },
+    {
+     "s": "Grafiğe göre B mağazasının Ocak–Mayıs arası ortalama aylık satışı kaç bin TL'dir?",
+     "d": [
+      "16"
+     ],
+     "num": true,
+     "c": "(5 + 10 + 20 + 20 + 25) ÷ 5 = 80 ÷ 5 = 16."
+    },
+    {
+     "s": "Sütun grafiğinde dikey eksen 5'er 5'er artıyor. Bir sütun 7. çizgiye kadar uzanıyorsa değeri kaçtır?",
+     "d": [
+      "35"
+     ],
+     "num": true,
+     "c": "7 × 5 = 35."
+    },
+    {
+     "s": "Grafiğe göre A ve B'nin satışlarının eşit olduğu bir ay vardır.",
+     "dy": false,
+     "c": "Hiçbir ayda değerler eşit değil."
+    },
+    {
+     "s": "<div class='fig'><b>Bir kütüphaneden ödünç alınan kitap sayısı</b><svg viewBox='0 0 320 190' width='320' role='img' aria-label='Bir kütüphaneden ödünç alınan kitap sayısı'><line x1='34' y1='160.0' x2='314' y2='160.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='164.0' font-size='10' text-anchor='end' fill='currentColor'>0</text><line x1='34' y1='130.8' x2='314' y2='130.8' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='134.8' font-size='10' text-anchor='end' fill='currentColor'>20</text><line x1='34' y1='101.6' x2='314' y2='101.6' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='105.6' font-size='10' text-anchor='end' fill='currentColor'>40</text><line x1='34' y1='72.4' x2='314' y2='72.4' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='76.4' font-size='10' text-anchor='end' fill='currentColor'>60</text><line x1='34' y1='43.2' x2='314' y2='43.2' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='47.2' font-size='10' text-anchor='end' fill='currentColor'>80</text><line x1='34' y1='14.0' x2='314' y2='14.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='18.0' font-size='10' text-anchor='end' fill='currentColor'>100</text><polyline fill='none' stroke='var(--c)' stroke-width='2.5' points='42.0,116.2 108.5,50.5 175.0,43.2 241.5,87.0 308.0,123.5'/><circle cx='42.0' cy='116.2' r='3.5' fill='var(--c)'/><text x='42.0' y='109.2' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>30</text><text x='42.0' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Oca</text><circle cx='108.5' cy='50.5' r='3.5' fill='var(--c)'/><text x='108.5' y='43.5' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>75</text><text x='108.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Şub</text><circle cx='175.0' cy='43.2' r='3.5' fill='var(--c)'/><text x='175.0' y='36.2' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>80</text><text x='175.0' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Mar</text><circle cx='241.5' cy='87.0' r='3.5' fill='var(--c)'/><text x='241.5' y='80.0' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>50</text><text x='241.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Nis</text><circle cx='308.0' cy='123.5' r='3.5' fill='var(--c)'/><text x='308.0' y='116.5' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>25</text><text x='308.0' y='174' font-size='10' text-anchor='middle' fill='currentColor'>May</text><line x1='34' y1='160' x2='314' y2='160' stroke='currentColor'/></svg></div>Grafiğe göre Şubat ayından Mayıs ayına ödünç alınan kitap sayısı nasıl değişmiştir?",
+     "o": [
+      "50 azaldı",
+      "100 azaldı",
+      "50 arttı",
+      "55 azaldı"
+     ],
+     "d": 0,
+     "c": "Şubat: 75, Mayıs: 25. Fark 25 − 75 = −50."
+    },
+    {
+     "s": "<div class='fig'><b>Bir kütüphaneden ödünç alınan kitap sayısı</b><svg viewBox='0 0 320 190' width='320' role='img' aria-label='Bir kütüphaneden ödünç alınan kitap sayısı'><line x1='34' y1='160.0' x2='314' y2='160.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='164.0' font-size='10' text-anchor='end' fill='currentColor'>0</text><line x1='34' y1='130.8' x2='314' y2='130.8' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='134.8' font-size='10' text-anchor='end' fill='currentColor'>20</text><line x1='34' y1='101.6' x2='314' y2='101.6' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='105.6' font-size='10' text-anchor='end' fill='currentColor'>40</text><line x1='34' y1='72.4' x2='314' y2='72.4' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='76.4' font-size='10' text-anchor='end' fill='currentColor'>60</text><line x1='34' y1='43.2' x2='314' y2='43.2' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='47.2' font-size='10' text-anchor='end' fill='currentColor'>80</text><line x1='34' y1='14.0' x2='314' y2='14.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='18.0' font-size='10' text-anchor='end' fill='currentColor'>100</text><polyline fill='none' stroke='var(--c)' stroke-width='2.5' points='42.0,79.7 108.5,43.2 175.0,123.5 241.5,57.8 308.0,87.0'/><circle cx='42.0' cy='79.7' r='3.5' fill='var(--c)'/><text x='42.0' y='72.7' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>55</text><text x='42.0' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Oca</text><circle cx='108.5' cy='43.2' r='3.5' fill='var(--c)'/><text x='108.5' y='36.2' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>80</text><text x='108.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Şub</text><circle cx='175.0' cy='123.5' r='3.5' fill='var(--c)'/><text x='175.0' y='116.5' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>25</text><text x='175.0' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Mar</text><circle cx='241.5' cy='57.8' r='3.5' fill='var(--c)'/><text x='241.5' y='50.8' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>70</text><text x='241.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Nis</text><circle cx='308.0' cy='87.0' r='3.5' fill='var(--c)'/><text x='308.0' y='80.0' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>50</text><text x='308.0' y='174' font-size='10' text-anchor='middle' fill='currentColor'>May</text><line x1='34' y1='160' x2='314' y2='160' stroke='currentColor'/></svg></div>Grafiğe göre Nisan ayından Mayıs ayına ödünç alınan kitap sayısı nasıl değişmiştir?",
+     "o": [
+      "20 azaldı",
+      "20 arttı",
+      "120 azaldı",
+      "25 azaldı"
+     ],
+     "d": 0,
+     "c": "Nisan: 70, Mayıs: 50. Fark 50 − 70 = −20."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Grafikler arası dönüşümler",
+   "ciktilar": [
+    "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir, uygun dönüşümleri yapar"
+   ],
+   "anlatim": [
+    {
+     "b": "Daire grafiği ve merkez açı",
+     "h": "<p>Daire grafiğinde bütün 360°'dir. Her kategorinin merkez açısı:</p><p><b>Merkez açı = {{kategori değeri/toplam}} × 360°</b></p><p>Örnek: 40 kişinin 10'u futbol seçtiyse futbol dilimi {{10/40}} × 360° = 90° olur.</p>"
+    },
+    {
+     "b": "Hangi grafik ne zaman?",
+     "h": "<div class='scroll'><table class='t'><tr><th>Grafik</th><th>Güçlü yanı</th><th>Zayıf yanı</th></tr><tr><td>Sütun</td><td>Kategorileri karşılaştırmak</td><td>Bütüne göre oranı görmek zor</td></tr><tr><td>Daire</td><td>Parçanın bütüne oranı</td><td>Değerler birbirine yakınsa fark görünmez, zaman gösteremez</td></tr><tr><td>Çizgi</td><td>Zamana bağlı değişim, eğilim</td><td>Kategorik karşılaştırma için uygun değil</td></tr></table></div><p>Sütun grafiğindeki veriler daire grafiğine dönüştürülebilir (her değer için merkez açı hesaplanır). Ancak \"aylara göre sıcaklık\" gibi bir bütünün parçası olmayan veriler daire grafiğiyle gösterilmez.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir sınıfta 36 öğrencinin 9'u mavi, 15'i yeşil, 12'si kırmızı rengi seçmiştir. Daire grafiğinde yeşil dilimin merkez açısı kaç derecedir?",
+     "adim": [
+      "{{15/36}} × 360°",
+      "360 ÷ 36 = 10, 15 × 10 = 150"
+     ],
+     "cevap": "150°"
+    },
+    {
+     "s": "Daire grafiğinde bir dilimin açısı 72°'dir. Toplam 250 kişi varsa bu dilim kaç kişiyi gösterir?",
+     "adim": [
+      "{{72/360}} = {{1/5}}",
+      "250 ÷ 5 = 50"
+     ],
+     "cevap": "50 kişi"
+    }
+   ],
+   "test": [
+    {
+     "s": "60 kişilik bir ankette 15 kişinin seçtiği seçeneğin daire grafiğindeki merkez açısı kaç derecedir?",
+     "d": [
+      "90"
+     ],
+     "num": true,
+     "c": "{{15/60}} × 360 = 90°."
+    },
+    {
+     "s": "Daire grafiğinde 120°'lik dilim, toplam 90 kişiden kaç kişiyi gösterir?",
+     "d": [
+      "30"
+     ],
+     "num": true,
+     "c": "{{120/360}} = {{1/3}}; 90 ÷ 3 = 30."
+    },
+    {
+     "s": "Hangi veri daire grafiğiyle gösterilmeye uygun değildir?",
+     "o": [
+      "Bir ailenin bütçesinin harcama kalemlerine dağılımı",
+      "Bir sınıftaki öğrencilerin en sevdiği spor",
+      "Bir bebeğin aylara göre kilosu",
+      "Bir tarladaki ürünlerin oranları"
+     ],
+     "d": 2,
+     "c": "Zamana bağlı değişim çizgi grafiğiyle gösterilir."
+    },
+    {
+     "s": "Daire grafiğindeki bütün merkez açıların toplamı kaç derecedir?",
+     "d": [
+      "360"
+     ],
+     "num": true,
+     "c": "Tam açı 360°."
+    },
+    {
+     "s": "Bir daire grafiğinde dilimler 90°, 150° ve x'tir. x kaç derecedir?",
+     "d": [
+      "120"
+     ],
+     "num": true,
+     "c": "360 − 240 = 120°."
+    },
+    {
+     "s": "Sütun grafiğindeki veriler her zaman daire grafiğine dönüştürülebilir.",
+     "dy": false,
+     "c": "Yalnızca bir bütünün parçalarını gösteren veriler dönüştürülebilir."
+    },
+    {
+     "s": "Bir ankette 'Evet' diyenler 'Hayır' diyenlerin 2 katıdır; başka seçenek yoktur. 'Evet' diliminin açısı kaçtır?",
+     "d": [
+      "240"
+     ],
+     "num": true,
+     "c": "3 parça = 360°, 'Evet' 2 parça = 240°."
+    },
+    {
+     "s": "Değerleri birbirine çok yakın kategorileri karşılaştırmak için hangisi daha uygundur?",
+     "o": [
+      "Daire grafiği",
+      "Sütun grafiği",
+      "Hiçbiri",
+      "Pasta grafiği"
+     ],
+     "d": 1,
+     "c": "Sütun yükseklikleri küçük farkları daha iyi gösterir."
+    },
+    {
+     "s": "<table class='t'><tr><th>Spor dalı</th><th>Öğrenci sayısı</th></tr><tr><td>Futbol</td><td>16</td></tr><tr><td>Basketbol</td><td>28</td></tr><tr><td>Voleybol</td><td>12</td></tr><tr><td>Yüzme</td><td>28</td></tr></table>Bu tablo daire grafiğine dönüştürülürse Yüzme dilimine ait merkez açı kaç derece olur?",
+     "o": [
+      "28°",
+      "120°",
+      "130°",
+      "33°"
+     ],
+     "d": 1,
+     "c": "Toplam 84 öğrenci 360°'ye karşılık gelir. Yüzme: 28 / 84 · 360° = 120°."
+    },
+    {
+     "s": "<table class='t'><tr><th>Spor dalı</th><th>Öğrenci sayısı</th></tr><tr><td>Futbol</td><td>10</td></tr><tr><td>Basketbol</td><td>6</td></tr><tr><td>Voleybol</td><td>6</td></tr><tr><td>Yüzme</td><td>28</td></tr></table>Bu tablo daire grafiğine dönüştürülürse Futbol dilimine ait merkez açı kaç derece olur?",
+     "o": [
+      "72°",
+      "20°",
+      "82°",
+      "10°"
+     ],
+     "d": 0,
+     "c": "Toplam 50 öğrenci 360°'ye karşılık gelir. Futbol: 10 / 50 · 360° = 72°."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir okulun 5, 6, 7 ve 8. sınıflarındaki öğrenci sayıları sırasıyla 80, 100, 60 ve 120'dir. Bu veriler daire grafiğinde gösterilirse 8. sınıfların merkez açısı kaç derece olur?",
+   "adim": [
+    "Toplam: 80 + 100 + 60 + 120 = 360",
+    "{{120/360}} × 360° = 120°"
+   ],
+   "cevap": "120°"
+  },
+  {
+   "s": "Bir öğrencinin 4 denemedeki net sayıları 42, 48, 45 ve 55'tir. Bu veriyi göstermek için hangi grafik uygundur, ilk ve son deneme arasındaki artış kaç nettir?",
+   "adim": [
+    "Denemeler zamana göre sıralı: çizgi grafiği uygundur.",
+    "55 − 42 = 13"
+   ],
+   "cevap": "Çizgi grafiği, 13 net"
+  }
+ ],
+ "test": [
+  {
+   "s": "120 öğrenciden %25'i basketbolu seçmiştir. Daire grafiğinde basketbol diliminin açısı kaçtır?",
+   "d": [
+    "90"
+   ],
+   "num": true,
+   "c": "%25 = {{1/4}}; 360 ÷ 4 = 90°."
+  },
+  {
+   "s": "Daire grafiğinde 45°'lik dilim 30 kişiyi gösteriyorsa toplam kaç kişi vardır?",
+   "d": [
+    "240"
+   ],
+   "num": true,
+   "c": "360 ÷ 45 = 8; 8 × 30 = 240."
+  },
+  {
+   "s": "Bir öğrencinin haftalık ders çalışma sürelerinin günlere göre değişimini göstermek için hangisi en uygundur?",
+   "o": [
+    "Daire grafiği",
+    "Çizgi grafiği",
+    "Venn şeması",
+    "Pasta dilimi"
+   ],
+   "d": 1,
+   "c": "Zamana bağlı değişim."
+  },
+  {
+   "s": "Sütun grafiğinde iki veri grubu (kız/erkek) gösterilmiştir. 7/A'da 14 kız, 16 erkek; 7/B'de 18 kız, 12 erkek vardır. Kız öğrencilerin toplamı erkeklerinkinden kaç fazladır?",
+   "d": [
+    "4"
+   ],
+   "num": true,
+   "c": "Kız 32, erkek 28; fark 4."
+  },
+  {
+   "s": "Daire grafiğinde açısı 180° olan dilim, verinin yarısını gösterir.",
+   "dy": true,
+   "c": "{{180/360}} = {{1/2}}."
+  },
+  {
+   "s": "Bir ailenin aylık 30 000 TL gelirinin 12 000 TL'si kiraya gidiyor. Daire grafiğinde kira diliminin açısı kaçtır?",
+   "d": [
+    "144"
+   ],
+   "num": true,
+   "c": "{{12/30}} × 360 = 144°."
+  },
+  {
+   "s": "Bir çizgi grafiğinde değerler sırasıyla 20, 25, 25, 18, 30'dur. Kaç kez azalma olmuştur?",
+   "d": [
+    "1"
+   ],
+   "num": true,
+   "c": "Yalnızca 25 → 18 arasında azalma var."
+  },
+  {
+   "s": "Daire grafiğinde dilimler 3 : 4 : 5 oranındadır. En büyük dilimin açısı kaç derecedir?",
+   "d": [
+    "150"
+   ],
+   "num": true,
+   "c": "12 parça = 360°, 1 parça 30°; 5 × 30 = 150°."
+  },
+  {
+   "s": "Hangisi daire grafiğinin zayıf yanıdır?",
+   "o": [
+    "Parçanın bütüne oranını göstermesi",
+    "Zamana bağlı değişimi gösterememesi",
+    "Renkli olması",
+    "Az sayıda kategoriyle çalışması"
+   ],
+   "d": 1,
+   "c": "Zaman serilerini göstermez."
+  },
+  {
+   "s": "Bir sütun grafiğinde A: 12, B: 18, C: 30 değerleri var. Bu veriler daire grafiğine dönüştürülürse A'nın açısı kaç derece olur?",
+   "d": [
+    "72"
+   ],
+   "num": true,
+   "c": "Toplam 60; {{12/60}} × 360 = 72°."
+  }
+ ]
 }

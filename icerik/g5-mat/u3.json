@@ -1,99 +1,554 @@
 {
-  "no": 3,
-  "ad": "Geometrik Nicelikler",
-  "saat": 20,
-  "ciktilar": ["MAT.5.4.1", "MAT.5.4.2", "MAT.5.4.3", "MAT.5.4.4"],
-  "konular": [
+ "no": 3,
+ "ad": "Geometrik Nicelikler",
+ "saat": 20,
+ "ciktilar": [
+  "MAT.5.4.1",
+  "MAT.5.4.2",
+  "MAT.5.4.3",
+  "MAT.5.4.4"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Dikdörtgenin çevre uzunluğu",
+   "ciktilar": [
+    "MAT.5.4.1 Çevre uzunluğu verilen dikdörtgenin kenar uzunluklarını yorumlama"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Dikdörtgenin çevre uzunluğu",
-      "ciktilar": ["MAT.5.4.1 Çevre uzunluğu verilen dikdörtgenin kenar uzunluklarını yorumlama"],
-      "anlatim": [
-        {"b": "Çevre nedir?", "h": "<p>Bir şeklin bütün kenar uzunluklarının toplamına <b>çevre uzunluğu</b> denir. Bahçenin etrafına çekilecek tel, resim çerçevesinin kenarlığı çevre uzunluğuna örnektir.</p><div class='fig'><svg viewBox='0 0 300 170' width='300'><rect x='40' y='30' width='220' height='100' fill='none' stroke='currentColor' stroke-width='2.5'/><g font-family='Lexend' font-size='15' fill='currentColor'><text x='135' y='22'>8 cm</text><text x='135' y='152'>8 cm</text><text x='2' y='86'>3 cm</text><text x='266' y='86'>3 cm</text><text x='30' y='24'>A</text><text x='262' y='24'>B</text><text x='262' y='146'>C</text><text x='26' y='146'>D</text></g></svg></div><p>Dikdörtgenin karşılıklı kenarları eşittir. Ç(ABCD) = 8 + 3 + 8 + 3 = 22 cm ya da kısaca <b>Ç = 2 × (uzun kenar + kısa kenar)</b> = 2 × 11 = 22 cm.</p>"},
-        {"b": "Aynı çevreye sahip farklı dikdörtgenler", "h": "<p>Çevre uzunluğu 20 cm olan, kenarları doğal sayı olan dikdörtgenleri bulalım. İki farklı kenarın toplamı 20 ÷ 2 = 10 cm olmalıdır:</p><div class='scroll'><table class='t'><tr><th>Uzun kenar</th><td>9</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><th>Kısa kenar</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></table></div><div class='box key'><b>Genelleme</b>Aynı çevre uzunluğuna sahip birden çok dikdörtgen vardır. Kenarlar toplamı her zaman çevrenin yarısıdır. Son durumda (5 ve 5) dikdörtgen bir karedir.</div>"}
-      ],
-      "ornekler": [
-        {"s": "Kısa kenarı 7 m, uzun kenarı 12 m olan dikdörtgen biçimindeki bahçenin etrafı 3 sıra tel ile çevrilecektir. Kaç metre tel gerekir?", "adim": ["Çevre = 2 × (12 + 7) = 2 × 19 = 38 m", "3 sıra tel: 3 × 38 = 114 m"], "cevap": "114 m"},
-        {"s": "Çevresi 36 cm olan bir dikdörtgenin uzun kenarı 11 cm'dir. Kısa kenarı kaç cm'dir?", "adim": ["Kenarlar toplamı = 36 ÷ 2 = 18 cm", "Kısa kenar = 18 − 11 = 7 cm"], "cevap": "7 cm"},
-        {"s": "Çevresi 16 cm olan ve kenar uzunlukları doğal sayı olan kaç farklı dikdörtgen çizilebilir? (Kare de dahil.)", "adim": ["Kenarlar toplamı 8 cm.", "(7,1), (6,2), (5,3), (4,4)", "Toplam 4 farklı dikdörtgen."], "cevap": "4"}
-      ],
-      "test": [
-        {"s": "Kenarları 9 cm ve 4 cm olan dikdörtgenin çevresi kaç cm'dir?", "d": ["26"], "num": true, "c": "2 × (9 + 4) = 26 cm."},
-        {"s": "Bir kenarı 6 cm olan karenin çevresi kaç cm'dir?", "d": ["24"], "num": true, "c": "4 × 6 = 24 cm."},
-        {"s": "Çevresi 30 cm olan dikdörtgenin kısa kenarı 5 cm ise uzun kenarı kaç cm'dir?", "o": ["10 cm", "15 cm", "20 cm", "25 cm"], "d": 0, "c": "Kenarlar toplamı 15; 15 − 5 = 10 cm."},
-        {"s": "Çevresi 24 cm olan, kenarları doğal sayı olan dikdörtgenlerden hangisi olamaz?", "o": ["11 cm ve 1 cm", "8 cm ve 4 cm", "9 cm ve 4 cm", "6 cm ve 6 cm"], "d": 2, "c": "9 + 4 = 13, oysa kenarlar toplamı 12 olmalı."},
-        {"s": "Aynı çevre uzunluğuna sahip iki dikdörtgenin kenar uzunlukları da kesinlikle aynıdır.", "dy": false, "c": "Örneğin 7×3 ve 6×4 dikdörtgenlerinin ikisinin de çevresi 20 cm'dir."},
-        {"s": "Uzun kenarı kısa kenarının 2 katı olan bir dikdörtgenin çevresi 42 cm'dir. Kısa kenar kaç cm'dir?", "d": ["7"], "num": true, "c": "Kenarlar toplamı 21 = 3 parça, 1 parça = 7 cm."},
-        {"s": "Kare biçimindeki bir tarlanın çevresi 120 m'dir. Bir kenarı kaç m'dir?", "d": ["30"], "num": true, "c": "120 ÷ 4 = 30 m."},
-        {"s": "Kenarları 15 m ve 10 m olan bahçeye 2 m genişliğinde bir kapı bırakılarak tel çekiliyor. Kaç metre tel gerekir?", "d": ["48"], "num": true, "c": "Çevre 50 m, kapı için 2 m çıkarılır: 48 m."}
-      ]
+     "b": "Çevre nedir?",
+     "h": "<p>Bir şeklin bütün kenar uzunluklarının toplamına <b>çevre uzunluğu</b> denir. Bahçenin etrafına çekilecek tel, resim çerçevesinin kenarlığı çevre uzunluğuna örnektir.</p><div class='fig'><svg viewBox='0 0 300 170' width='300'><rect x='40' y='30' width='220' height='100' fill='none' stroke='currentColor' stroke-width='2.5'/><g font-family='Lexend' font-size='15' fill='currentColor'><text x='135' y='22'>8 cm</text><text x='135' y='152'>8 cm</text><text x='2' y='86'>3 cm</text><text x='266' y='86'>3 cm</text><text x='30' y='24'>A</text><text x='262' y='24'>B</text><text x='262' y='146'>C</text><text x='26' y='146'>D</text></g></svg></div><p>Dikdörtgenin karşılıklı kenarları eşittir. Ç(ABCD) = 8 + 3 + 8 + 3 = 22 cm ya da kısaca <b>Ç = 2 × (uzun kenar + kısa kenar)</b> = 2 × 11 = 22 cm.</p>"
     },
     {
-      "no": 2,
-      "ad": "Alan ve dikdörtgenin alanı",
-      "ciktilar": ["MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirme", "MAT.5.4.3 Alan verildiğinde çevreyi, çevre verildiğinde alanı yorumlama"],
-      "anlatim": [
-        {"b": "Birim kare ile alan ölçme", "h": "<p>Bir yüzeyin kapladığı yerin büyüklüğüne <b>alan</b> denir. Alanı ölçmek için yüzeyi eş karelerle kaplarız ve kare sayısını sayarız.</p><div class='fig'><svg viewBox='0 0 260 130' width='260'><g fill='light-dark(#ffe3df,#3a1f1b)' stroke='var(--c)' stroke-width='1.5'><rect x='20' y='20' width='200' height='80'/></g><g stroke='var(--c)' stroke-width='1.2'><path d='M60 20v80M100 20v80M140 20v80M180 20v80M20 60h200'/></g><g font-family='Lexend' font-size='14' fill='currentColor'><text x='100' y='122'>5 birim</text><text x='226' y='66'>2 birim</text></g></svg></div><p>Bu dikdörtgen 5 × 2 = 10 birim kare ile kaplanır. Kenarı 1 cm olan kareye <b>1 santimetrekare (1 cm²)</b>, kenarı 1 m olan kareye <b>1 metrekare (1 m²)</b> denir.</p><div class='box key'><b>Genelleme</b>Dikdörtgenin alanı, iki ardışık kenarının uzunlukları çarpımıdır: A = uzun kenar × kısa kenar. Karenin alanı = kenar × kenar.</div><p>Farklı büyüklükte birim kareler seçersen ölçüm sonucu değişir. Bu yüzden herkesin aynı birimi (cm², m²) kullanması gerekir.</p>"},
-        {"b": "Alan ile çevre arasındaki ilişki", "h": "<p>Alanı 12 cm² olan dikdörtgenler: 12 × 1, 6 × 2, 4 × 3. Çevreleri sırasıyla 26 cm, 16 cm ve 14 cm'dir.</p><div class='box key'><b>Önemli</b>Aynı alana sahip dikdörtgenlerin çevreleri farklı olabilir. Aynı çevreye sahip dikdörtgenlerin alanları da farklı olabilir. Aynı çevreye sahip dikdörtgenlerden en büyük alanlı olanı kenarları birbirine en yakın olandır.</div>"}
-      ],
-      "ornekler": [
-        {"s": "Kenarları 8 m ve 5 m olan bir odanın tabanı 1 m² fayanslarla kaplanacaktır. Kaç fayans gerekir?", "adim": ["Alan = 8 × 5 = 40 m²", "Her fayans 1 m²: 40 fayans"], "cevap": "40 fayans"},
-        {"s": "Alanı 36 cm² olan ve kenar uzunlukları doğal sayı olan dikdörtgenlerden çevresi en küçük olanın çevresi kaç cm'dir?", "adim": ["Çarpımı 36 olan çiftler: 36×1, 18×2, 12×3, 9×4, 6×6", "Çevreler: 74, 40, 30, 26, 24", "En küçüğü 6 × 6 kare: 24 cm"], "cevap": "24 cm"},
-        {"s": "Çevresi 20 cm olan bir karenin alanı kaç cm²'dir?", "adim": ["Bir kenar: 20 ÷ 4 = 5 cm", "Alan: 5 × 5 = 25 cm²"], "cevap": "25 cm²"}
-      ],
-      "test": [
-        {"s": "Kenarları 7 cm ve 6 cm olan dikdörtgenin alanı kaç cm²'dir?", "d": ["42"], "num": true, "c": "7 × 6 = 42 cm²."},
-        {"s": "Bir kenarı 9 m olan kare biçimindeki bir odanın alanı kaç m²'dir?", "d": ["81"], "num": true, "c": "9 × 9 = 81 m²."},
-        {"s": "Alanı 48 cm², bir kenarı 8 cm olan dikdörtgenin diğer kenarı kaç cm'dir?", "d": ["6"], "num": true, "c": "48 ÷ 8 = 6 cm."},
-        {"s": "Alanı 18 cm² olan dikdörtgenlerden hangisinin çevresi en büyüktür?", "o": ["18 × 1", "9 × 2", "6 × 3", "Hepsinin çevresi eşit"], "d": 0, "c": "Çevreler 38, 22 ve 18 cm: en büyüğü 18 × 1."},
-        {"s": "Alanı ölçmek için hangi birim kullanılır?", "o": ["cm", "m", "cm²", "kg"], "d": 2, "c": "Alan birim kare ile ölçülür: cm², m²."},
-        {"s": "Aynı çevreye sahip iki dikdörtgenin alanları farklı olabilir.", "dy": true, "c": "Çevresi 20 olan 9×1 (alan 9) ve 5×5 (alan 25) dikdörtgenleri buna örnektir."},
-        {"s": "Çevresi 28 cm olan dikdörtgenin bir kenarı 10 cm ise alanı kaç cm²'dir?", "d": ["40"], "num": true, "c": "Kenarlar toplamı 14, diğer kenar 4 cm; alan 10 × 4 = 40 cm²."},
-        {"s": "Çevresi 24 cm olan dikdörtgenlerden (kenarlar doğal sayı) alanı en büyük olanın alanı kaç cm²'dir?", "d": ["36"], "num": true, "c": "Kenarlar toplamı 12; en büyük alan 6 × 6 = 36 cm²."}
-      ]
-    },
-    {
-      "no": 3,
-      "ad": "Çevre ve alan problemleri",
-      "ciktilar": ["MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözme"],
-      "anlatim": [
-        {"b": "Çevre mi, alan mı?", "h": "<p>Problemi çözmeden önce ne istendiğine karar ver:</p><ul><li>Kenar boyunca bir şey dizilecek, çekilecek ya da yürünecekse (çit, kurdele, şerit, yürüyüş yolu) <b>çevre</b> sorulur.</li><li>Yüzey kaplanacak ya da boyanacaksa (halı, fayans, boya, çim) <b>alan</b> sorulur.</li></ul>"},
-        {"b": "Birleşik şekiller", "h": "<p>Karmaşık şekilleri dikdörtgenlere ayırıp alanları toplayabiliriz. Bir dikdörtgenden bir parça kesilmişse büyük alandan kesilen parçanın alanını çıkarırız.</p><div class='fig'><svg viewBox='0 0 260 175' width='260'><path d='M20 20 H140 V94 H230 V150 H20 Z' fill='light-dark(#ffe3df,#3a1f1b)' stroke='currentColor' stroke-width='2.5'/><path d='M140 94 V150' stroke='var(--c)' stroke-dasharray='5 4' stroke-width='2'/><g font-family='Lexend' font-size='14' fill='currentColor'><text x='70' y='14'>6 m</text><text x='0' y='90'>7 m</text><text x='170' y='88'>5 m</text><text x='236' y='126'>3 m</text></g></svg></div><p>Şekli kesikli çizgiden iki dikdörtgene ayır: soldaki 6 × 7 = 42 m², sağdaki 5 × 3 = 15 m². Toplam alan 42 + 15 = <b>57 m²</b>.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Kenarları 12 m ve 9 m olan bir salonun tabanı, 1 m²'si 250 TL olan parkeyle kaplanacak. Toplam maliyet kaç TL'dir?", "adim": ["Alan isteniyor (yüzey kaplanıyor): 12 × 9 = 108 m²", "Maliyet: 108 × 250 = 27 000 TL"], "cevap": "27 000 TL"},
-        {"s": "Kenarları 20 m ve 15 m olan dikdörtgen bir parkın içinde, kenarları 5 m ve 4 m olan dikdörtgen bir havuz var. Havuz dışında kalan alan çimle kaplanacak. Kaç m² çim gerekir?", "adim": ["Park alanı: 20 × 15 = 300 m²", "Havuz alanı: 5 × 4 = 20 m²", "Çim: 300 − 20 = 280 m²"], "cevap": "280 m²"},
-        {"s": "Alanı 60 m² olan dikdörtgen bir bahçenin bir kenarı 12 m'dir. Bahçenin etrafına 1 metresi 15 TL olan çit çekmek kaç TL tutar?", "adim": ["Diğer kenar: 60 ÷ 12 = 5 m", "Çevre: 2 × (12 + 5) = 34 m", "Maliyet: 34 × 15 = 510 TL"], "cevap": "510 TL"}
-      ],
-      "test": [
-        {"s": "Bir odanın duvar dibine süpürgelik takılacak. Bunun için hangisini bilmek gerekir?", "o": ["Odanın alanını", "Odanın çevre uzunluğunu", "Odanın yüksekliğini", "Kapının rengini"], "d": 1, "c": "Süpürgelik kenar boyunca takılır: çevre gerekir."},
-        {"s": "Kenarları 6 m ve 4 m olan bir duvarın bir yüzü boyanacak. 1 kutu boya 8 m² boyuyorsa kaç kutu gerekir?", "d": ["3"], "num": true, "c": "Alan 24 m²; 24 ÷ 8 = 3 kutu."},
-        {"s": "Kare biçimindeki bir masa örtüsünün bir kenarı 2 m'dir. Etrafına dantel dikilecek. Kaç metre dantel gerekir?", "d": ["8"], "num": true, "c": "4 × 2 = 8 m."},
-        {"s": "Kenarları 10 cm ve 8 cm olan dikdörtgen bir kartonun köşesinden kenarı 2 cm olan bir kare kesiliyor. Kalan kartonun alanı kaç cm²'dir?", "d": ["76"], "num": true, "c": "80 − 4 = 76 cm²."},
-        {"s": "Bir dikdörtgenin kenarları 2 katına çıkarılırsa alanı kaç katına çıkar?", "o": ["2", "3", "4", "8"], "d": 2, "c": "Örnek: 3×2 = 6; 6×4 = 24. 24 ÷ 6 = 4 kat."},
-        {"s": "Kenarları 30 m ve 20 m olan tarlanın etrafında bir kez koşan Elif kaç metre koşmuş olur?", "d": ["100"], "num": true, "c": "2 × (30 + 20) = 100 m."},
-        {"s": "Alanı 100 m² olan kare biçimindeki bir bahçenin çevresi 40 m'dir.", "dy": true, "c": "Kenar 10 m (10 × 10 = 100), çevre 4 × 10 = 40 m."},
-        {"s": "Kenarları 8 m ve 6 m olan oda, kenarı 2 m olan kare halılarla tamamen kaplanacak. Kaç halı gerekir?", "d": ["12"], "num": true, "c": "Oda 48 m², bir halı 4 m²; 48 ÷ 4 = 12. (Uzun kenara 4, kısa kenara 3 halı sığar.)"}
-      ]
+     "b": "Aynı çevreye sahip farklı dikdörtgenler",
+     "h": "<p>Çevre uzunluğu 20 cm olan, kenarları doğal sayı olan dikdörtgenleri bulalım. İki farklı kenarın toplamı 20 ÷ 2 = 10 cm olmalıdır:</p><div class='scroll'><table class='t'><tr><th>Uzun kenar</th><td>9</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><th>Kısa kenar</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></table></div><div class='box key'><b>Genelleme</b>Aynı çevre uzunluğuna sahip birden çok dikdörtgen vardır. Kenarlar toplamı her zaman çevrenin yarısıdır. Son durumda (5 ve 5) dikdörtgen bir karedir.</div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Çevresi 32 m olan dikdörtgen bir bahçenin uzun kenarı kısa kenarından 6 m fazladır. Bahçenin alanı kaç m²'dir?", "adim": ["Kenarlar toplamı: 32 ÷ 2 = 16 m", "Kısa kenar + (kısa kenar + 6) = 16 → 2 × kısa = 10 → kısa = 5 m", "Uzun kenar = 11 m", "Alan = 11 × 5 = 55 m²"], "cevap": "55 m²"},
-    {"s": "Bir kenarı 6 cm olan iki kare yan yana birleştirilerek bir dikdörtgen oluşturuluyor. Dikdörtgenin çevresi kaç cm'dir?", "adim": ["Dikdörtgenin kenarları: 12 cm ve 6 cm", "Çevre = 2 × (12 + 6) = 36 cm", "Not: İki karenin çevreleri toplamı 48 cm'dir; birleşen kenarlar içte kaldığı için 12 cm azalır."], "cevap": "36 cm"},
-    {"s": "Alanları eşit olan bir kare ile bir dikdörtgen var. Karenin bir kenarı 8 cm, dikdörtgenin bir kenarı 16 cm'dir. Hangisinin çevresi daha büyüktür?", "adim": ["Ortak alan: 8 × 8 = 64 cm²", "Dikdörtgenin diğer kenarı: 64 ÷ 16 = 4 cm", "Karenin çevresi: 32 cm, dikdörtgenin çevresi: 2 × (16 + 4) = 40 cm"], "cevap": "Dikdörtgenin (40 cm)"}
-  ],
-  "test": [
-    {"s": "Kenarları 14 cm ve 6 cm olan dikdörtgenin çevresi kaç cm'dir?", "d": ["40"], "num": true, "c": "2 × (14 + 6) = 40 cm."},
-    {"s": "Kenarları 14 cm ve 6 cm olan dikdörtgenin alanı kaç cm²'dir?", "d": ["84"], "num": true, "c": "14 × 6 = 84 cm²."},
-    {"s": "Çevresi 44 cm olan karenin bir kenarı kaç cm'dir?", "d": ["11"], "num": true, "c": "44 ÷ 4 = 11 cm."},
-    {"s": "Alanı 64 cm² olan karenin çevresi kaç cm'dir?", "o": ["16 cm", "32 cm", "64 cm", "8 cm"], "d": 1, "c": "Kenar 8 cm, çevre 32 cm."},
-    {"s": "Alanı 20 cm² olan dikdörtgenlerden (kenarlar doğal sayı) hangisinin çevresi en küçüktür?", "o": ["20 × 1", "10 × 2", "5 × 4", "Hepsi eşit"], "d": 2, "c": "Çevreler 42, 24, 18: en küçüğü 5 × 4."},
-    {"s": "Bahçeye çim ekmek için hangisi hesaplanır?", "o": ["Alan", "Çevre", "Köşegen", "Açı"], "d": 0, "c": "Yüzey kaplanır: alan."},
-    {"s": "Kenarları 25 m ve 12 m olan dikdörtgen bir tarlanın etrafına 2 sıra tel çekiliyor. Kaç m tel gerekir?", "d": ["148"], "num": true, "c": "Çevre 74 m, 2 sıra: 148 m."},
-    {"s": "Kenarları 5 cm ve 3 cm olan dikdörtgenin kenarları 1'er cm uzatılırsa alanı kaç cm² artar?", "d": ["9"], "num": true, "c": "Yeni alan 6 × 4 = 24, eski 15; artış 9 cm²."},
-    {"s": "Çevresi aynı olan dikdörtgenlerin alanları her zaman eşittir.", "dy": false, "c": "Çevresi 12 olan 5×1 (alan 5) ile 3×3 (alan 9) farklıdır."},
-    {"s": "Bir duvarın 4 m × 3 m'lik bölümüne 20 cm × 20 cm'lik fayans döşenecek. Kaç fayans gerekir?", "d": ["300"], "num": true, "c": "400 cm × 300 cm. Uzun kenara 20, kısa kenara 15 fayans: 20 × 15 = 300."},
-    {"s": "Bir kenarı 10 m olan kare bir bahçenin tam ortasında kenarı 2 m olan kare bir kuyu var. Kuyu dışındaki alan kaç m²'dir?", "d": ["96"], "num": true, "c": "100 − 4 = 96 m²."},
-    {"s": "Kenarları 9 cm ve 4 cm olan dikdörtgen ile alanı eşit olan karenin bir kenarı kaç cm'dir?", "d": ["6"], "num": true, "c": "Alan 36 cm²; 6 × 6 = 36, kenar 6 cm."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Kısa kenarı 7 m, uzun kenarı 12 m olan dikdörtgen biçimindeki bahçenin etrafı 3 sıra tel ile çevrilecektir. Kaç metre tel gerekir?",
+     "adim": [
+      "Çevre = 2 × (12 + 7) = 2 × 19 = 38 m",
+      "3 sıra tel: 3 × 38 = 114 m"
+     ],
+     "cevap": "114 m"
+    },
+    {
+     "s": "Çevresi 36 cm olan bir dikdörtgenin uzun kenarı 11 cm'dir. Kısa kenarı kaç cm'dir?",
+     "adim": [
+      "Kenarlar toplamı = 36 ÷ 2 = 18 cm",
+      "Kısa kenar = 18 − 11 = 7 cm"
+     ],
+     "cevap": "7 cm"
+    },
+    {
+     "s": "Çevresi 16 cm olan ve kenar uzunlukları doğal sayı olan kaç farklı dikdörtgen çizilebilir? (Kare de dahil.)",
+     "adim": [
+      "Kenarlar toplamı 8 cm.",
+      "(7,1), (6,2), (5,3), (4,4)",
+      "Toplam 4 farklı dikdörtgen."
+     ],
+     "cevap": "4"
+    }
+   ],
+   "test": [
+    {
+     "s": "Kenarları 9 cm ve 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+     "d": [
+      "26"
+     ],
+     "num": true,
+     "c": "2 × (9 + 4) = 26 cm."
+    },
+    {
+     "s": "Bir kenarı 6 cm olan karenin çevresi kaç cm'dir?",
+     "d": [
+      "24"
+     ],
+     "num": true,
+     "c": "4 × 6 = 24 cm."
+    },
+    {
+     "s": "Çevresi 30 cm olan dikdörtgenin kısa kenarı 5 cm ise uzun kenarı kaç cm'dir?",
+     "o": [
+      "10 cm",
+      "15 cm",
+      "20 cm",
+      "25 cm"
+     ],
+     "d": 0,
+     "c": "Kenarlar toplamı 15; 15 − 5 = 10 cm."
+    },
+    {
+     "s": "Çevresi 24 cm olan, kenarları doğal sayı olan dikdörtgenlerden hangisi olamaz?",
+     "o": [
+      "11 cm ve 1 cm",
+      "8 cm ve 4 cm",
+      "9 cm ve 4 cm",
+      "6 cm ve 6 cm"
+     ],
+     "d": 2,
+     "c": "9 + 4 = 13, oysa kenarlar toplamı 12 olmalı."
+    },
+    {
+     "s": "Aynı çevre uzunluğuna sahip iki dikdörtgenin kenar uzunlukları da kesinlikle aynıdır.",
+     "dy": false,
+     "c": "Örneğin 7×3 ve 6×4 dikdörtgenlerinin ikisinin de çevresi 20 cm'dir."
+    },
+    {
+     "s": "Uzun kenarı kısa kenarının 2 katı olan bir dikdörtgenin çevresi 42 cm'dir. Kısa kenar kaç cm'dir?",
+     "d": [
+      "7"
+     ],
+     "num": true,
+     "c": "Kenarlar toplamı 21 = 3 parça, 1 parça = 7 cm."
+    },
+    {
+     "s": "Kare biçimindeki bir tarlanın çevresi 120 m'dir. Bir kenarı kaç m'dir?",
+     "d": [
+      "30"
+     ],
+     "num": true,
+     "c": "120 ÷ 4 = 30 m."
+    },
+    {
+     "s": "Kenarları 15 m ve 10 m olan bahçeye 2 m genişliğinde bir kapı bırakılarak tel çekiliyor. Kaç metre tel gerekir?",
+     "d": [
+      "48"
+     ],
+     "num": true,
+     "c": "Çevre 50 m, kapı için 2 m çıkarılır: 48 m."
+    },
+    {
+     "s": "Çevre uzunluğu 60 cm olan bir dikdörtgenin bir kenarı 27 cm'dir. Diğer kenarı kaç cm'dir?",
+     "o": [
+      "30",
+      "33",
+      "3",
+      "6"
+     ],
+     "d": 2,
+     "c": "İki farklı kenarın toplamı çevrenin yarısıdır: 60 ÷ 2 = 30. Diğer kenar: 30 − 27 = 3 cm."
+    },
+    {
+     "s": "Bir kenarı 3 cm olan karenin çevre uzunluğu kaç cm'dir?",
+     "o": [
+      "9",
+      "12",
+      "7",
+      "6"
+     ],
+     "d": 1,
+     "c": "Karenin dört kenarı eşittir: 4 · 3 = 12 cm."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Alan ve dikdörtgenin alanı",
+   "ciktilar": [
+    "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirme",
+    "MAT.5.4.3 Alan verildiğinde çevreyi, çevre verildiğinde alanı yorumlama"
+   ],
+   "anlatim": [
+    {
+     "b": "Birim kare ile alan ölçme",
+     "h": "<p>Bir yüzeyin kapladığı yerin büyüklüğüne <b>alan</b> denir. Alanı ölçmek için yüzeyi eş karelerle kaplarız ve kare sayısını sayarız.</p><div class='fig'><svg viewBox='0 0 260 130' width='260'><g fill='light-dark(#ffe3df,#3a1f1b)' stroke='var(--c)' stroke-width='1.5'><rect x='20' y='20' width='200' height='80'/></g><g stroke='var(--c)' stroke-width='1.2'><path d='M60 20v80M100 20v80M140 20v80M180 20v80M20 60h200'/></g><g font-family='Lexend' font-size='14' fill='currentColor'><text x='100' y='122'>5 birim</text><text x='226' y='66'>2 birim</text></g></svg></div><p>Bu dikdörtgen 5 × 2 = 10 birim kare ile kaplanır. Kenarı 1 cm olan kareye <b>1 santimetrekare (1 cm²)</b>, kenarı 1 m olan kareye <b>1 metrekare (1 m²)</b> denir.</p><div class='box key'><b>Genelleme</b>Dikdörtgenin alanı, iki ardışık kenarının uzunlukları çarpımıdır: A = uzun kenar × kısa kenar. Karenin alanı = kenar × kenar.</div><p>Farklı büyüklükte birim kareler seçersen ölçüm sonucu değişir. Bu yüzden herkesin aynı birimi (cm², m²) kullanması gerekir.</p>"
+    },
+    {
+     "b": "Alan ile çevre arasındaki ilişki",
+     "h": "<p>Alanı 12 cm² olan dikdörtgenler: 12 × 1, 6 × 2, 4 × 3. Çevreleri sırasıyla 26 cm, 16 cm ve 14 cm'dir.</p><div class='box key'><b>Önemli</b>Aynı alana sahip dikdörtgenlerin çevreleri farklı olabilir. Aynı çevreye sahip dikdörtgenlerin alanları da farklı olabilir. Aynı çevreye sahip dikdörtgenlerden en büyük alanlı olanı kenarları birbirine en yakın olandır.</div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kenarları 8 m ve 5 m olan bir odanın tabanı 1 m² fayanslarla kaplanacaktır. Kaç fayans gerekir?",
+     "adim": [
+      "Alan = 8 × 5 = 40 m²",
+      "Her fayans 1 m²: 40 fayans"
+     ],
+     "cevap": "40 fayans"
+    },
+    {
+     "s": "Alanı 36 cm² olan ve kenar uzunlukları doğal sayı olan dikdörtgenlerden çevresi en küçük olanın çevresi kaç cm'dir?",
+     "adim": [
+      "Çarpımı 36 olan çiftler: 36×1, 18×2, 12×3, 9×4, 6×6",
+      "Çevreler: 74, 40, 30, 26, 24",
+      "En küçüğü 6 × 6 kare: 24 cm"
+     ],
+     "cevap": "24 cm"
+    },
+    {
+     "s": "Çevresi 20 cm olan bir karenin alanı kaç cm²'dir?",
+     "adim": [
+      "Bir kenar: 20 ÷ 4 = 5 cm",
+      "Alan: 5 × 5 = 25 cm²"
+     ],
+     "cevap": "25 cm²"
+    }
+   ],
+   "test": [
+    {
+     "s": "Kenarları 7 cm ve 6 cm olan dikdörtgenin alanı kaç cm²'dir?",
+     "d": [
+      "42"
+     ],
+     "num": true,
+     "c": "7 × 6 = 42 cm²."
+    },
+    {
+     "s": "Bir kenarı 9 m olan kare biçimindeki bir odanın alanı kaç m²'dir?",
+     "d": [
+      "81"
+     ],
+     "num": true,
+     "c": "9 × 9 = 81 m²."
+    },
+    {
+     "s": "Alanı 48 cm², bir kenarı 8 cm olan dikdörtgenin diğer kenarı kaç cm'dir?",
+     "d": [
+      "6"
+     ],
+     "num": true,
+     "c": "48 ÷ 8 = 6 cm."
+    },
+    {
+     "s": "Alanı 18 cm² olan dikdörtgenlerden hangisinin çevresi en büyüktür?",
+     "o": [
+      "18 × 1",
+      "9 × 2",
+      "6 × 3",
+      "Hepsinin çevresi eşit"
+     ],
+     "d": 0,
+     "c": "Çevreler 38, 22 ve 18 cm: en büyüğü 18 × 1."
+    },
+    {
+     "s": "Alanı ölçmek için hangi birim kullanılır?",
+     "o": [
+      "cm",
+      "m",
+      "cm²",
+      "kg"
+     ],
+     "d": 2,
+     "c": "Alan birim kare ile ölçülür: cm², m²."
+    },
+    {
+     "s": "Aynı çevreye sahip iki dikdörtgenin alanları farklı olabilir.",
+     "dy": true,
+     "c": "Çevresi 20 olan 9×1 (alan 9) ve 5×5 (alan 25) dikdörtgenleri buna örnektir."
+    },
+    {
+     "s": "Çevresi 28 cm olan dikdörtgenin bir kenarı 10 cm ise alanı kaç cm²'dir?",
+     "d": [
+      "40"
+     ],
+     "num": true,
+     "c": "Kenarlar toplamı 14, diğer kenar 4 cm; alan 10 × 4 = 40 cm²."
+    },
+    {
+     "s": "Çevresi 24 cm olan dikdörtgenlerden (kenarlar doğal sayı) alanı en büyük olanın alanı kaç cm²'dir?",
+     "d": [
+      "36"
+     ],
+     "num": true,
+     "c": "Kenarlar toplamı 12; en büyük alan 6 × 6 = 36 cm²."
+    },
+    {
+     "s": "Çevre uzunluğu 72 cm olan karenin alanı kaç cm²'dir?",
+     "o": [
+      "72",
+      "36",
+      "288",
+      "324"
+     ],
+     "d": 3,
+     "c": "Bir kenar: 72 ÷ 4 = 18 cm. Alan: 18 · 18 = 324 cm²."
+    },
+    {
+     "s": "Alanı 144 m² olan dikdörtgen şeklindeki bir odanın bir kenarı 24 m'dir. Diğer kenarı kaç m'dir?",
+     "o": [
+      "120",
+      "12",
+      "24",
+      "6"
+     ],
+     "d": 3,
+     "c": "Alan = kenar · kenar ⇒ diğer kenar = 144 ÷ 24 = 6 m."
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Çevre ve alan problemleri",
+   "ciktilar": [
+    "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözme"
+   ],
+   "anlatim": [
+    {
+     "b": "Çevre mi, alan mı?",
+     "h": "<p>Problemi çözmeden önce ne istendiğine karar ver:</p><ul><li>Kenar boyunca bir şey dizilecek, çekilecek ya da yürünecekse (çit, kurdele, şerit, yürüyüş yolu) <b>çevre</b> sorulur.</li><li>Yüzey kaplanacak ya da boyanacaksa (halı, fayans, boya, çim) <b>alan</b> sorulur.</li></ul>"
+    },
+    {
+     "b": "Birleşik şekiller",
+     "h": "<p>Karmaşık şekilleri dikdörtgenlere ayırıp alanları toplayabiliriz. Bir dikdörtgenden bir parça kesilmişse büyük alandan kesilen parçanın alanını çıkarırız.</p><div class='fig'><svg viewBox='0 0 260 175' width='260'><path d='M20 20 H140 V94 H230 V150 H20 Z' fill='light-dark(#ffe3df,#3a1f1b)' stroke='currentColor' stroke-width='2.5'/><path d='M140 94 V150' stroke='var(--c)' stroke-dasharray='5 4' stroke-width='2'/><g font-family='Lexend' font-size='14' fill='currentColor'><text x='70' y='14'>6 m</text><text x='0' y='90'>7 m</text><text x='170' y='88'>5 m</text><text x='236' y='126'>3 m</text></g></svg></div><p>Şekli kesikli çizgiden iki dikdörtgene ayır: soldaki 6 × 7 = 42 m², sağdaki 5 × 3 = 15 m². Toplam alan 42 + 15 = <b>57 m²</b>.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Kenarları 12 m ve 9 m olan bir salonun tabanı, 1 m²'si 250 TL olan parkeyle kaplanacak. Toplam maliyet kaç TL'dir?",
+     "adim": [
+      "Alan isteniyor (yüzey kaplanıyor): 12 × 9 = 108 m²",
+      "Maliyet: 108 × 250 = 27 000 TL"
+     ],
+     "cevap": "27 000 TL"
+    },
+    {
+     "s": "Kenarları 20 m ve 15 m olan dikdörtgen bir parkın içinde, kenarları 5 m ve 4 m olan dikdörtgen bir havuz var. Havuz dışında kalan alan çimle kaplanacak. Kaç m² çim gerekir?",
+     "adim": [
+      "Park alanı: 20 × 15 = 300 m²",
+      "Havuz alanı: 5 × 4 = 20 m²",
+      "Çim: 300 − 20 = 280 m²"
+     ],
+     "cevap": "280 m²"
+    },
+    {
+     "s": "Alanı 60 m² olan dikdörtgen bir bahçenin bir kenarı 12 m'dir. Bahçenin etrafına 1 metresi 15 TL olan çit çekmek kaç TL tutar?",
+     "adim": [
+      "Diğer kenar: 60 ÷ 12 = 5 m",
+      "Çevre: 2 × (12 + 5) = 34 m",
+      "Maliyet: 34 × 15 = 510 TL"
+     ],
+     "cevap": "510 TL"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir odanın duvar dibine süpürgelik takılacak. Bunun için hangisini bilmek gerekir?",
+     "o": [
+      "Odanın alanını",
+      "Odanın çevre uzunluğunu",
+      "Odanın yüksekliğini",
+      "Kapının rengini"
+     ],
+     "d": 1,
+     "c": "Süpürgelik kenar boyunca takılır: çevre gerekir."
+    },
+    {
+     "s": "Kenarları 6 m ve 4 m olan bir duvarın bir yüzü boyanacak. 1 kutu boya 8 m² boyuyorsa kaç kutu gerekir?",
+     "d": [
+      "3"
+     ],
+     "num": true,
+     "c": "Alan 24 m²; 24 ÷ 8 = 3 kutu."
+    },
+    {
+     "s": "Kare biçimindeki bir masa örtüsünün bir kenarı 2 m'dir. Etrafına dantel dikilecek. Kaç metre dantel gerekir?",
+     "d": [
+      "8"
+     ],
+     "num": true,
+     "c": "4 × 2 = 8 m."
+    },
+    {
+     "s": "Kenarları 10 cm ve 8 cm olan dikdörtgen bir kartonun köşesinden kenarı 2 cm olan bir kare kesiliyor. Kalan kartonun alanı kaç cm²'dir?",
+     "d": [
+      "76"
+     ],
+     "num": true,
+     "c": "80 − 4 = 76 cm²."
+    },
+    {
+     "s": "Bir dikdörtgenin kenarları 2 katına çıkarılırsa alanı kaç katına çıkar?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "8"
+     ],
+     "d": 2,
+     "c": "Örnek: 3×2 = 6; 6×4 = 24. 24 ÷ 6 = 4 kat."
+    },
+    {
+     "s": "Kenarları 30 m ve 20 m olan tarlanın etrafında bir kez koşan Elif kaç metre koşmuş olur?",
+     "d": [
+      "100"
+     ],
+     "num": true,
+     "c": "2 × (30 + 20) = 100 m."
+    },
+    {
+     "s": "Alanı 100 m² olan kare biçimindeki bir bahçenin çevresi 40 m'dir.",
+     "dy": true,
+     "c": "Kenar 10 m (10 × 10 = 100), çevre 4 × 10 = 40 m."
+    },
+    {
+     "s": "Kenarları 8 m ve 6 m olan oda, kenarı 2 m olan kare halılarla tamamen kaplanacak. Kaç halı gerekir?",
+     "d": [
+      "12"
+     ],
+     "num": true,
+     "c": "Oda 48 m², bir halı 4 m²; 48 ÷ 4 = 12. (Uzun kenara 4, kısa kenara 3 halı sığar.)"
+    },
+    {
+     "s": "Kenarları 6 m ve 10 m olan dikdörtgen şeklindeki bir odanın tabanı parke ile kaplanacaktır. Parkenin metrekaresi 21 TL ise kaç TL ödenir?",
+     "o": [
+      "1 260",
+      "336",
+      "81",
+      "672"
+     ],
+     "d": 0,
+     "c": "Alan: 6 · 10 = 60 m². Ücret: 60 · 21 = 1260 TL."
+    },
+    {
+     "s": "Kenarları 7 cm ve 2 cm olan bir dikdörtgenin her iki kenarı 4 katına çıkarılıyor. Yeni dikdörtgenin alanı kaç cm²'dir?",
+     "o": [
+      "18",
+      "56",
+      "72",
+      "224"
+     ],
+     "d": 3,
+     "c": "Yeni kenarlar 28 cm ve 8 cm. Alan: 28 · 8 = 224 cm² (eski alanın 16 katı)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Çevresi 32 m olan dikdörtgen bir bahçenin uzun kenarı kısa kenarından 6 m fazladır. Bahçenin alanı kaç m²'dir?",
+   "adim": [
+    "Kenarlar toplamı: 32 ÷ 2 = 16 m",
+    "Kısa kenar + (kısa kenar + 6) = 16 → 2 × kısa = 10 → kısa = 5 m",
+    "Uzun kenar = 11 m",
+    "Alan = 11 × 5 = 55 m²"
+   ],
+   "cevap": "55 m²"
+  },
+  {
+   "s": "Bir kenarı 6 cm olan iki kare yan yana birleştirilerek bir dikdörtgen oluşturuluyor. Dikdörtgenin çevresi kaç cm'dir?",
+   "adim": [
+    "Dikdörtgenin kenarları: 12 cm ve 6 cm",
+    "Çevre = 2 × (12 + 6) = 36 cm",
+    "Not: İki karenin çevreleri toplamı 48 cm'dir; birleşen kenarlar içte kaldığı için 12 cm azalır."
+   ],
+   "cevap": "36 cm"
+  },
+  {
+   "s": "Alanları eşit olan bir kare ile bir dikdörtgen var. Karenin bir kenarı 8 cm, dikdörtgenin bir kenarı 16 cm'dir. Hangisinin çevresi daha büyüktür?",
+   "adim": [
+    "Ortak alan: 8 × 8 = 64 cm²",
+    "Dikdörtgenin diğer kenarı: 64 ÷ 16 = 4 cm",
+    "Karenin çevresi: 32 cm, dikdörtgenin çevresi: 2 × (16 + 4) = 40 cm"
+   ],
+   "cevap": "Dikdörtgenin (40 cm)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Kenarları 14 cm ve 6 cm olan dikdörtgenin çevresi kaç cm'dir?",
+   "d": [
+    "40"
+   ],
+   "num": true,
+   "c": "2 × (14 + 6) = 40 cm."
+  },
+  {
+   "s": "Kenarları 14 cm ve 6 cm olan dikdörtgenin alanı kaç cm²'dir?",
+   "d": [
+    "84"
+   ],
+   "num": true,
+   "c": "14 × 6 = 84 cm²."
+  },
+  {
+   "s": "Çevresi 44 cm olan karenin bir kenarı kaç cm'dir?",
+   "d": [
+    "11"
+   ],
+   "num": true,
+   "c": "44 ÷ 4 = 11 cm."
+  },
+  {
+   "s": "Alanı 64 cm² olan karenin çevresi kaç cm'dir?",
+   "o": [
+    "16 cm",
+    "32 cm",
+    "64 cm",
+    "8 cm"
+   ],
+   "d": 1,
+   "c": "Kenar 8 cm, çevre 32 cm."
+  },
+  {
+   "s": "Alanı 20 cm² olan dikdörtgenlerden (kenarlar doğal sayı) hangisinin çevresi en küçüktür?",
+   "o": [
+    "20 × 1",
+    "10 × 2",
+    "5 × 4",
+    "Hepsi eşit"
+   ],
+   "d": 2,
+   "c": "Çevreler 42, 24, 18: en küçüğü 5 × 4."
+  },
+  {
+   "s": "Bahçeye çim ekmek için hangisi hesaplanır?",
+   "o": [
+    "Alan",
+    "Çevre",
+    "Köşegen",
+    "Açı"
+   ],
+   "d": 0,
+   "c": "Yüzey kaplanır: alan."
+  },
+  {
+   "s": "Kenarları 25 m ve 12 m olan dikdörtgen bir tarlanın etrafına 2 sıra tel çekiliyor. Kaç m tel gerekir?",
+   "d": [
+    "148"
+   ],
+   "num": true,
+   "c": "Çevre 74 m, 2 sıra: 148 m."
+  },
+  {
+   "s": "Kenarları 5 cm ve 3 cm olan dikdörtgenin kenarları 1'er cm uzatılırsa alanı kaç cm² artar?",
+   "d": [
+    "9"
+   ],
+   "num": true,
+   "c": "Yeni alan 6 × 4 = 24, eski 15; artış 9 cm²."
+  },
+  {
+   "s": "Çevresi aynı olan dikdörtgenlerin alanları her zaman eşittir.",
+   "dy": false,
+   "c": "Çevresi 12 olan 5×1 (alan 5) ile 3×3 (alan 9) farklıdır."
+  },
+  {
+   "s": "Bir duvarın 4 m × 3 m'lik bölümüne 20 cm × 20 cm'lik fayans döşenecek. Kaç fayans gerekir?",
+   "d": [
+    "300"
+   ],
+   "num": true,
+   "c": "400 cm × 300 cm. Uzun kenara 20, kısa kenara 15 fayans: 20 × 15 = 300."
+  },
+  {
+   "s": "Bir kenarı 10 m olan kare bir bahçenin tam ortasında kenarı 2 m olan kare bir kuyu var. Kuyu dışındaki alan kaç m²'dir?",
+   "d": [
+    "96"
+   ],
+   "num": true,
+   "c": "100 − 4 = 96 m²."
+  },
+  {
+   "s": "Kenarları 9 cm ve 4 cm olan dikdörtgen ile alanı eşit olan karenin bir kenarı kaç cm'dir?",
+   "d": [
+    "6"
+   ],
+   "num": true,
+   "c": "Alan 36 cm²; 6 × 6 = 36, kenar 6 cm."
+  }
+ ]
 }

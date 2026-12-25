@@ -92,6 +92,50 @@
      ],
      "c": "5 − (−4).",
      "num": true
+    },
+    {
+     "s": "Bir kentte sabah hava sıcaklığı −5 °C'dir. Öğlene kadar 11 °C düşen sıcaklık akşama doğru 4 °C yükselmiştir.<br>Akşamki hava sıcaklığı kaç °C'dir?",
+     "o": [
+      "2",
+      "12",
+      "−20",
+      "−12"
+     ],
+     "d": 3,
+     "c": "−5 − 11 + 4 = −12 °C."
+    },
+    {
+     "s": "−{{9/5}} rasyonel sayısı sayı doğrusunda hangi iki ardışık tam sayı arasındadır?",
+     "o": [
+      "−1 ile 0",
+      "0 ile 1",
+      "−2 ile −1",
+      "−3 ile −2"
+     ],
+     "d": 2,
+     "c": "−{{9/5}} = −1 tam {{4/5}} demektir; −1 ile −2 arasındadır. Küçük olan −2, büyük olan −1."
+    },
+    {
+     "s": "Bir kentte sabah hava sıcaklığı −1 °C'dir. Öğlene kadar 10 °C düşen sıcaklık akşama doğru 9 °C yükselmiştir.<br>Akşamki hava sıcaklığı kaç °C'dir?",
+     "o": [
+      "−20",
+      "0",
+      "−2",
+      "2"
+     ],
+     "d": 2,
+     "c": "−1 − 10 + 9 = −2 °C."
+    },
+    {
+     "s": "−{{5/2}} rasyonel sayısı sayı doğrusunda hangi iki ardışık tam sayı arasındadır?",
+     "o": [
+      "−2 ile −1",
+      "−3 ile −2",
+      "−4 ile −3",
+      "−1 ile 0"
+     ],
+     "d": 1,
+     "c": "−{{5/2}} = −2 tam {{1/2}} demektir; −2 ile −3 arasındadır. Küçük olan −3, büyük olan −2."
     }
    ]
   },
@@ -184,6 +228,50 @@
      ],
      "c": "{{36/100}}.",
      "num": true
+    },
+    {
+     "s": "{{5/9}} kesrinin ondalık gösterimi hangisidir?",
+     "o": [
+      "5,<span class='ovl'>9</span>",
+      "0,<span class='ovl'>5</span>",
+      "0,0<span class='ovl'>5</span>",
+      "0,5"
+     ],
+     "d": 1,
+     "c": "Payı paydaya bölünce 5 sürekli tekrar eder: 5 ÷ 9 = 0,555… = 0,5 (devirli)."
+    },
+    {
+     "s": "{{9/25}} kesrinin ondalık gösterimi hangisidir?",
+     "o": [
+      "0,9",
+      "0,36",
+      "3,6",
+      "0,027778"
+     ],
+     "d": 1,
+     "c": "Paydayı 10'un kuvvetine genişlet ya da payı paydaya böl: 9 ÷ 25 = 0,36."
+    },
+    {
+     "s": "{{1/4}} kesrinin ondalık gösterimi hangisidir?",
+     "o": [
+      "0,04",
+      "0,25",
+      "0,5",
+      "2,5"
+     ],
+     "d": 1,
+     "c": "Paydayı 10'un kuvvetine genişlet ya da payı paydaya böl: 1 ÷ 4 = 0,25."
+    },
+    {
+     "s": "{{73/99}} kesrinin ondalık gösterimi hangisidir?",
+     "o": [
+      "0,7<span class='ovl'>3</span>",
+      "0,<span class='ovl'>73</span>",
+      "0,73",
+      "0,0<span class='ovl'>73</span>"
+     ],
+     "d": 1,
+     "c": "Paydası 99 olan kesirde pay iki basamaklı olarak devreder: 73 ÷ 99 = 0,7373… ."
     }
    ]
   },
@@ -278,6 +366,50 @@
       "0,7"
      ],
      "c": "0,7 > 0,666…"
+    },
+    {
+     "s": "Zeynep, Ada ve Mert aynı uzunluktaki yolun sırasıyla {{5/6}}, {{1/12}} ve {{2/3}} kadarını yürümüştür.<br>En fazla yolu kim yürümüştür?",
+     "o": [
+      "Mert",
+      "Zeynep",
+      "Ada",
+      "Hepsi eşit yol yürümüştür"
+     ],
+     "d": 1,
+     "c": "Hepsini aynı biçime çevir: 0,833333, 0,083333, 0,666667. En büyük değer 0,833333, yani Zeynep."
+    },
+    {
+     "s": "a = −{{11/6}}, b = {{10/7}}, c = {{5/6}} sayılarının doğru sıralanışı hangisidir?",
+     "o": [
+      "c &lt; a &lt; b",
+      "a &lt; c &lt; b",
+      "b &lt; c &lt; a",
+      "a &lt; b &lt; c"
+     ],
+     "d": 1,
+     "c": "Ondalık değerler: a ≈ −1,833, b ≈ 1,429, c ≈ 0,833. Negatif sayılarda mutlak değeri büyük olan daha küçüktür. Sıralama: a &lt; c &lt; b."
+    },
+    {
+     "s": "Elif, Ece ve Deniz aynı uzunluktaki yolun sırasıyla {{13/16}}, 0,25 ve {{7/16}} kadarını yürümüştür.<br>En fazla yolu kim yürümüştür?",
+     "o": [
+      "Deniz",
+      "Ece",
+      "Elif",
+      "Hepsi eşit yol yürümüştür"
+     ],
+     "d": 2,
+     "c": "Hepsini aynı biçime çevir: 0,8125, 0,25, 0,4375. En büyük değer 0,8125, yani Elif."
+    },
+    {
+     "s": "a = {{6/5}}, b = −{{2/9}}, c = −{{9/8}} sayılarının doğru sıralanışı hangisidir?",
+     "o": [
+      "a &lt; b &lt; c",
+      "c &lt; b &lt; a",
+      "c &lt; a &lt; b",
+      "a &lt; c &lt; b"
+     ],
+     "d": 1,
+     "c": "Ondalık değerler: a ≈ 1,2, b ≈ −0,222, c ≈ −1,125. Negatif sayılarda mutlak değeri büyük olan daha küçüktür. Sıralama: c &lt; b &lt; a."
     }
    ]
   },
@@ -369,6 +501,50 @@
      ],
      "c": "120 − 175,5 = −55,5.",
      "num": true
+    },
+    {
+     "s": "60 litre su alan bir deponun {{1/4}}'i sabah kullanılmıştır. Kalan suyun {{1/3}}'i öğleden sonra kullanılmıştır.<br>Depoda kaç litre su kalmıştır?",
+     "o": [
+      "25",
+      "15",
+      "45",
+      "30"
+     ],
+     "d": 3,
+     "c": "Sabah: 60 · {{1/4}} = 15 L, kalan 45 L. Öğleden sonra: 45 · {{1/3}} = 15 L. Kalan: 45 − 15 = 30 L. İkinci kesir, ilk kalan miktarın kesridir; deponun tamamının değil."
+    },
+    {
+     "s": "{{3/4}} + {{4/3}} · 3 işleminin sonucu kaçtır?",
+     "o": [
+      "4",
+      "{{19/4}}",
+      "{{25/4}}",
+      "{{61/12}}"
+     ],
+     "d": 1,
+     "c": "Önce çarpma: {{4/3}} · 3 = 4. Sonra toplama: {{3/4}} + 4 = {{19/4}}. Soldan sağa yapılırsa yanlış olarak {{25/4}} bulunur."
+    },
+    {
+     "s": "60 litre su alan bir deponun {{3/4}}'ü sabah kullanılmıştır. Kalan suyun {{1/3}}'i öğleden sonra kullanılmıştır.<br>Depoda kaç litre su kalmıştır?",
+     "o": [
+      "15",
+      "20",
+      "5",
+      "10"
+     ],
+     "d": 3,
+     "c": "Sabah: 60 · {{3/4}} = 45 L, kalan 15 L. Öğleden sonra: 15 · {{1/3}} = 5 L. Kalan: 15 − 5 = 10 L. İkinci kesir, ilk kalan miktarın kesridir; deponun tamamının değil."
+    },
+    {
+     "s": "1 + {{5/2}} · {{2/5}} işleminin sonucu kaçtır?",
+     "o": [
+      "{{7/5}}",
+      "2",
+      "{{39/10}}",
+      "{{29/10}}"
+     ],
+     "d": 1,
+     "c": "Önce çarpma: {{5/2}} · {{2/5}} = 1. Sonra toplama: 1 + 1 = 2. Soldan sağa yapılırsa yanlış olarak {{7/5}} bulunur."
     }
    ]
   }

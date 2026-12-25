@@ -1,74 +1,423 @@
 {
-  "no": 9,
-  "ad": "Üçgenler",
-  "saat": 15,
-  "ciktilar": ["M.8.3.1.1", "M.8.3.1.2", "M.8.3.1.3", "M.8.3.1.4", "M.8.3.1.5"],
-  "konular": [
+ "no": 9,
+ "ad": "Üçgenler",
+ "saat": 15,
+ "ciktilar": [
+  "M.8.3.1.1",
+  "M.8.3.1.2",
+  "M.8.3.1.3",
+  "M.8.3.1.4",
+  "M.8.3.1.5"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Yardımcı elemanlar, kenar ve açı ilişkileri",
+   "ciktilar": [
+    "M.8.3.1.1 Üçgende kenarortay, açıortay ve yüksekliği inşa eder",
+    "M.8.3.1.2 Üçgenin iki kenar uzunluğunun toplamı veya farkı ile üçüncü kenarın uzunluğunu ilişkilendirir",
+    "M.8.3.1.3 Üçgenin kenar uzunlukları ile bu kenarların karşısındaki açıların ölçülerini ilişkilendirir"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Yardımcı elemanlar, kenar ve açı ilişkileri",
-      "ciktilar": ["M.8.3.1.1 Üçgende kenarortay, açıortay ve yüksekliği inşa eder", "M.8.3.1.2 Üçgenin iki kenar uzunluğunun toplamı veya farkı ile üçüncü kenarın uzunluğunu ilişkilendirir", "M.8.3.1.3 Üçgenin kenar uzunlukları ile bu kenarların karşısındaki açıların ölçülerini ilişkilendirir"],
-      "anlatim": [
-        {"b": "Kenarortay, açıortay, yükseklik", "h": "<ul><li><b>Kenarortay:</b> Bir köşeyi karşı kenarın <b>orta noktasına</b> birleştiren doğru parçası.</li><li><b>Açıortay:</b> Bir açıyı <b>iki eş parçaya</b> bölen ışının üçgen içindeki parçası.</li><li><b>Yükseklik:</b> Bir köşeden karşı kenara (ya da uzantısına) <b>dik</b> inen doğru parçası.</li></ul><div class='fig'><svg viewBox='0 0 220 140' width='220'><polygon points='20,120 200,120 80,20' fill='#eef6ff' stroke='#333'/><line x1='80' y1='20' x2='80' y2='120' stroke='#d33' stroke-dasharray='4'/><rect x='80' y='110' width='10' height='10' fill='none' stroke='#d33'/><line x1='80' y1='20' x2='110' y2='120' stroke='#0a7'/><text x='60' y='80' fill='#d33'>h</text><text x='100' y='80' fill='#0a7'>k</text><text x='12' y='134'>B</text><text x='196' y='134'>C</text><text x='75' y='14'>A</text><text x='104' y='134'>D</text></svg></div><p>Şekilde h yükseklik, k ise kenarortaydır (D, BC'nin orta noktası). Eşkenar üçgende üçü aynı doğru parçasıdır.</p>"},
-        {"b": "Üçgen eşitsizliği", "h": "<p>Bir üçgen çizilebilmesi için her kenar, diğer iki kenarın <b>farkından büyük, toplamından küçük</b> olmalıdır.</p><div class='box key'><b>Kural</b>Kenarlar a, b, c ise |a − b| &lt; c &lt; a + b</div><p>Kenarları 4 ve 9 cm olan üçgende üçüncü kenar: 5 &lt; c &lt; 13 → tam sayı değerleri 6, 7, …, 12 (7 tane).</p><p>3, 4, 8 ile üçgen çizilemez: 3 + 4 = 7 &lt; 8.</p>"},
-        {"b": "Kenar-açı ilişkisi", "h": "<p>Bir üçgende <b>büyük açının karşısında büyük kenar</b>, küçük açının karşısında küçük kenar bulunur. Eş açıların karşısındaki kenarlar eştir.</p><p>m(Â) = 70°, m(B̂) = 50° ise m(Ĉ) = 60°. Sıralama: Â &gt; Ĉ &gt; B̂ → <b>a &gt; c &gt; b</b>.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Kenar uzunlukları 6 cm ve 10 cm olan bir üçgenin üçüncü kenarı kaç farklı tam sayı değeri alabilir?", "adim": ["10 − 6 < x < 10 + 6", "4 < x < 16", "5, 6, …, 15 → 11 değer"], "cevap": "11"},
-        {"s": "ABC üçgeninde m(Â) = 40°, m(B̂) = 75° ise en uzun kenar hangisidir?", "adim": ["m(Ĉ) = 180 − 115 = 65°", "En büyük açı B̂", "Karşısındaki kenar AC"], "cevap": "AC (b)"}
-      ],
-      "test": [
-        {"s": "Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçasına ne denir?", "o": ["Yükseklik", "Açıortay", "Kenarortay", "Köşegen"], "d": 2, "c": "Tanım."},
-        {"s": "Hangi uzunluklarla üçgen çizilebilir?", "o": ["2, 3, 6", "5, 5, 10", "4, 6, 9", "1, 2, 3"], "d": 2, "c": "4 + 6 > 9."},
-        {"s": "Kenarları 7 ve 3 cm olan üçgenin üçüncü kenarı en çok kaç cm (tam sayı) olabilir?", "d": ["9"], "num": true, "c": "4 < x < 10."},
-        {"s": "Bir üçgende en küçük açının karşısında en kısa kenar vardır.", "dy": true, "c": "Kenar-açı ilişkisi."},
-        {"s": "ABC üçgeninde a = 8, b = 5, c = 7 ise açıların sıralaması hangisidir?", "o": ["Â > Ĉ > B̂", "B̂ > Ĉ > Â", "Ĉ > Â > B̂", "Â > B̂ > Ĉ"], "d": 0, "c": "Uzun kenar karşısı büyük açı."},
-        {"s": "Dik üçgende dik kenarlar aynı zamanda yüksekliktir.", "dy": true, "c": "Birbirine diktirler."},
-        {"s": "İkizkenar bir üçgenin iki kenarı 4 ve 9 cm'dir. Çevresi kaç cm'dir?", "d": ["22"], "num": true, "c": "4, 4, 9 olamaz (8 < 9); 9, 9, 4 → 22."},
-        {"s": "m(Â) = 90° olan ABC üçgeninde en uzun kenar hangisidir?", "o": ["AB", "AC", "BC", "Belirlenemez"], "d": 2, "c": "Dik açının karşısı."}
-      ]
+     "b": "Kenarortay, açıortay, yükseklik",
+     "h": "<ul><li><b>Kenarortay:</b> Bir köşeyi karşı kenarın <b>orta noktasına</b> birleştiren doğru parçası.</li><li><b>Açıortay:</b> Bir açıyı <b>iki eş parçaya</b> bölen ışının üçgen içindeki parçası.</li><li><b>Yükseklik:</b> Bir köşeden karşı kenara (ya da uzantısına) <b>dik</b> inen doğru parçası.</li></ul><div class='fig'><svg viewBox='0 0 220 140' width='220'><polygon points='20,120 200,120 80,20' fill='#eef6ff' stroke='#333'/><line x1='80' y1='20' x2='80' y2='120' stroke='#d33' stroke-dasharray='4'/><rect x='80' y='110' width='10' height='10' fill='none' stroke='#d33'/><line x1='80' y1='20' x2='110' y2='120' stroke='#0a7'/><text x='60' y='80' fill='#d33'>h</text><text x='100' y='80' fill='#0a7'>k</text><text x='12' y='134'>B</text><text x='196' y='134'>C</text><text x='75' y='14'>A</text><text x='104' y='134'>D</text></svg></div><p>Şekilde h yükseklik, k ise kenarortaydır (D, BC'nin orta noktası). Eşkenar üçgende üçü aynı doğru parçasıdır.</p>"
     },
     {
-      "no": 2,
-      "ad": "Üçgen inşası ve Pisagor bağıntısı",
-      "ciktilar": ["M.8.3.1.4 Yeterli sayıda elemanın ölçüsü verilen bir üçgeni çizer", "M.8.3.1.5 Pisagor bağıntısını oluşturur, ilgili problemleri çözer"],
-      "anlatim": [
-        {"b": "Ne zaman tek bir üçgen çizilir?", "h": "<ul><li>Üç kenar uzunluğu (K, K, K)</li><li>İki kenar ve aralarındaki açı (K, A, K)</li><li>İki açı ve aralarındaki kenar (A, K, A)</li></ul><p>Yalnızca üç açı verilirse aynı biçimde fakat farklı büyüklükte sonsuz üçgen çizilebilir.</p>"},
-        {"b": "Pisagor bağıntısı", "h": "<p>Dik üçgende dik kenarlar a ve b, hipotenüs (dik açının karşısı) c ise:</p><div class='box key'><b>a² + b² = c²</b></div><div class='fig'><svg viewBox='0 0 200 150' width='200'><polygon points='30,130 150,130 30,40' fill='#fff7d6' stroke='#333'/><rect x='30' y='120' width='10' height='10' fill='none' stroke='#333'/><text x='12' y='90'>3</text><text x='85' y='145'>4</text><text x='95' y='80'>5</text></svg></div><p>3² + 4² = 9 + 16 = 25 = 5². Sık görülen üçlüler: <b>3-4-5, 6-8-10, 5-12-13, 8-15-17</b>.</p><p>Kenarları verilen üçgenin dik olup olmadığı da bu bağıntıyla anlaşılır: en büyük kenarın karesi diğer ikisinin kareleri toplamına eşitse diktir.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Dik kenarları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm'dir?", "adim": ["c² = 81 + 144 = 225", "c = √225"], "cevap": "15 cm"},
-        {"s": "13 m uzunluğundaki merdiven duvara yaslanmıştır. Merdivenin alt ucu duvardan 5 m uzakta ise üst ucu yerden kaç m yüksektedir?", "adim": ["5² + h² = 13²", "h² = 169 − 25 = 144", "h = 12"], "cevap": "12 m"},
-        {"s": "Koordinat düzleminde A(1, 2) ve B(7, 10) noktaları arasındaki uzaklığı bulunuz.", "adim": ["Yatay fark 6, dikey fark 8", "AB² = 36 + 64 = 100"], "cevap": "10 birim"}
-      ],
-      "test": [
-        {"s": "Dik kenarları 6 ve 8 cm olan dik üçgenin hipotenüsü kaç cm'dir?", "d": ["10"], "num": true, "c": "36 + 64 = 100."},
-        {"s": "Hipotenüsü 17 cm, bir dik kenarı 8 cm olan dik üçgenin diğer dik kenarı kaç cm'dir?", "d": ["15"], "num": true, "c": "289 − 64 = 225."},
-        {"s": "Hangi kenar uzunlukları bir dik üçgen oluşturur?", "o": ["4, 5, 6", "5, 12, 13", "6, 7, 9", "2, 3, 4"], "d": 1, "c": "25 + 144 = 169."},
-        {"s": "Yalnızca üç açısı verilen bir üçgen tek türlü çizilir.", "dy": false, "c": "Benzer sonsuz üçgen çizilir."},
-        {"s": "Bir kenarı 5 cm olan karenin köşegeni yaklaşık kaç cm'dir? (√2 ≈ 1,4)", "o": ["5", "6", "7", "10"], "d": 2, "c": "√50 = 5√2 ≈ 7."},
-        {"s": "Kenarları 6 ve 8 cm olan dikdörtgenin köşegeni kaç cm'dir?", "d": ["10"], "num": true, "c": "Pisagor."},
-        {"s": "Dik kenarları 1 ve 2 birim olan dik üçgenin hipotenüsü kaç birimdir?", "o": ["3", "√3", "√5", "5"], "d": 2, "c": "1 + 4 = 5."},
-        {"s": "Hangisi tek bir üçgen çizmek için yeterli değildir?", "o": ["3 kenar", "2 kenar ve aradaki açı", "2 açı ve aradaki kenar", "3 açı"], "d": 3, "c": "Boyut belirsiz kalır."}
-      ]
+     "b": "Üçgen eşitsizliği",
+     "h": "<p>Bir üçgen çizilebilmesi için her kenar, diğer iki kenarın <b>farkından büyük, toplamından küçük</b> olmalıdır.</p><div class='box key'><b>Kural</b>Kenarlar a, b, c ise |a − b| &lt; c &lt; a + b</div><p>Kenarları 4 ve 9 cm olan üçgende üçüncü kenar: 5 &lt; c &lt; 13 → tam sayı değerleri 6, 7, …, 12 (7 tane).</p><p>3, 4, 8 ile üçgen çizilemez: 3 + 4 = 7 &lt; 8.</p>"
+    },
+    {
+     "b": "Kenar-açı ilişkisi",
+     "h": "<p>Bir üçgende <b>büyük açının karşısında büyük kenar</b>, küçük açının karşısında küçük kenar bulunur. Eş açıların karşısındaki kenarlar eştir.</p><p>m(Â) = 70°, m(B̂) = 50° ise m(Ĉ) = 60°. Sıralama: Â &gt; Ĉ &gt; B̂ → <b>a &gt; c &gt; b</b>.</p>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bir gemi limandan 12 km kuzeye, sonra 16 km doğuya gidiyor. Limana kuş uçuşu uzaklığı kaç km'dir?", "adim": ["Yollar dik: 12² + 16² = 144 + 256 = 400", "√400"], "cevap": "20 km"},
-    {"s": "Kenarları x, 5 ve 12 cm olan bir üçgende x'in en büyük kenar olduğu biliniyor. x kaç farklı tam sayı değeri alabilir?", "adim": ["Üçgen eşitsizliği: 7 < x < 17", "En büyük kenar: x > 12", "13, 14, 15, 16"], "cevap": "4"},
-    {"s": "Eşkenar üçgenin bir kenarı 10 cm'dir. Yüksekliği kaç cm'dir?", "adim": ["Yükseklik tabanı ikiye böler: 5 cm", "h² + 25 = 100 → h² = 75", "h = √75 = 5√3"], "cevap": "5√3 cm"}
-  ],
-  "test": [
-    {"s": "Bir televizyonun ekranı 48 cm × 36 cm'dir. Köşegeni kaç cm'dir?", "d": ["60"], "num": true, "c": "12 · (4, 3, 5)."},
-    {"s": "Kenarları 5 ve 11 cm olan üçgenin üçüncü kenarının alabileceği tam sayı değerlerinin toplamı kaçtır?", "o": ["99", "88", "77", "110"], "d": 0, "c": "7, 8, …, 15 → 9 sayı, toplam 99."},
-    {"s": "ABC üçgeninde m(Â) = m(B̂) = 50° ise hangisi doğrudur?", "o": ["AB = BC", "AC = BC", "AB = AC", "AB en kısadır"], "d": 1, "c": "Eş açıların karşısındaki kenarlar eş: BC = AC. m(Ĉ) = 80° en büyük açı, AB en uzun kenar."},
-    {"s": "Açıortay, açıyı iki eş açıya ayırır.", "dy": true, "c": "Tanım."},
-    {"s": "Bir uçurtma ipi 25 m'dir. Uçurtmanın tam altındaki nokta ipin tutulduğu yerden 7 m uzaktaysa uçurtma kaç m yüksektedir?", "d": ["24"], "num": true, "c": "625 − 49 = 576."},
-    {"s": "Kenarları 9, 12 ve 15 cm olan üçgen için hangisi doğrudur?", "o": ["Dar açılı", "Dik üçgen", "Geniş açılı", "Üçgen olamaz"], "d": 1, "c": "81 + 144 = 225."},
-    {"s": "Bir üçgende kenarortay her zaman üçgenin iç bölgesindedir.", "dy": true, "c": "Orta noktaya gider."},
-    {"s": "Koordinat düzleminde (0, 0) ile (5, 12) arasındaki uzaklık kaç birimdir?", "d": ["13"], "num": true, "c": "25 + 144."},
-    {"s": "Dikdörtgen bir parkın kenarları 40 m ve 30 m'dir. Köşegen boyunca yürüyen biri, kenarlardan yürüyene göre kaç m az yol yürür?", "o": ["10", "20", "30", "50"], "d": 2, "c": "70 − 50."},
-    {"s": "Dik kenarları eşit ve 4 cm olan dik üçgenin hipotenüsü hangisidir?", "o": ["4√2", "8", "2√2", "16"], "d": 0, "c": "√32."},
-    {"s": "Hangisinde yükseklik üçgenin dışına düşebilir?", "o": ["Eşkenar üçgen", "Dar açılı üçgen", "Geniş açılı üçgen", "Hiçbiri"], "d": 2, "c": "Dar açılardan inen yükseklikler kenar uzantısına düşer."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Kenar uzunlukları 6 cm ve 10 cm olan bir üçgenin üçüncü kenarı kaç farklı tam sayı değeri alabilir?",
+     "adim": [
+      "10 − 6 < x < 10 + 6",
+      "4 < x < 16",
+      "5, 6, …, 15 → 11 değer"
+     ],
+     "cevap": "11"
+    },
+    {
+     "s": "ABC üçgeninde m(Â) = 40°, m(B̂) = 75° ise en uzun kenar hangisidir?",
+     "adim": [
+      "m(Ĉ) = 180 − 115 = 65°",
+      "En büyük açı B̂",
+      "Karşısındaki kenar AC"
+     ],
+     "cevap": "AC (b)"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçasına ne denir?",
+     "o": [
+      "Yükseklik",
+      "Açıortay",
+      "Kenarortay",
+      "Köşegen"
+     ],
+     "d": 2,
+     "c": "Tanım."
+    },
+    {
+     "s": "Hangi uzunluklarla üçgen çizilebilir?",
+     "o": [
+      "2, 3, 6",
+      "5, 5, 10",
+      "4, 6, 9",
+      "1, 2, 3"
+     ],
+     "d": 2,
+     "c": "4 + 6 > 9."
+    },
+    {
+     "s": "Kenarları 7 ve 3 cm olan üçgenin üçüncü kenarı en çok kaç cm (tam sayı) olabilir?",
+     "d": [
+      "9"
+     ],
+     "num": true,
+     "c": "4 < x < 10."
+    },
+    {
+     "s": "Bir üçgende en küçük açının karşısında en kısa kenar vardır.",
+     "dy": true,
+     "c": "Kenar-açı ilişkisi."
+    },
+    {
+     "s": "ABC üçgeninde a = 8, b = 5, c = 7 ise açıların sıralaması hangisidir?",
+     "o": [
+      "Â > Ĉ > B̂",
+      "B̂ > Ĉ > Â",
+      "Ĉ > Â > B̂",
+      "Â > B̂ > Ĉ"
+     ],
+     "d": 0,
+     "c": "Uzun kenar karşısı büyük açı."
+    },
+    {
+     "s": "Dik üçgende dik kenarlar aynı zamanda yüksekliktir.",
+     "dy": true,
+     "c": "Birbirine diktirler."
+    },
+    {
+     "s": "İkizkenar bir üçgenin iki kenarı 4 ve 9 cm'dir. Çevresi kaç cm'dir?",
+     "d": [
+      "22"
+     ],
+     "num": true,
+     "c": "4, 4, 9 olamaz (8 < 9); 9, 9, 4 → 22."
+    },
+    {
+     "s": "m(Â) = 90° olan ABC üçgeninde en uzun kenar hangisidir?",
+     "o": [
+      "AB",
+      "AC",
+      "BC",
+      "Belirlenemez"
+     ],
+     "d": 2,
+     "c": "Dik açının karşısı."
+    },
+    {
+     "s": "ABC üçgeninde m(A) = 53° ve m(B) = 55°'dir. a, b, c sırasıyla A, B, C köşelerinin karşısındaki kenarlardır.<br>Kenar uzunluklarının sıralaması hangisidir?",
+     "o": [
+      "b &lt; a &lt; c",
+      "a &lt; b &lt; c",
+      "a &lt; c &lt; b",
+      "b &lt; c &lt; a"
+     ],
+     "d": 1,
+     "c": "m(C) = 180 − 53 − 55 = 72°. Büyük açının karşısında büyük kenar bulunur: a &lt; b &lt; c."
+    },
+    {
+     "s": "Bir üçgenin iki kenarının uzunlukları 7 cm ve 3 cm'dir. Üçüncü kenarın uzunluğu bir tam sayıdır.<br>Üçüncü kenar kaç farklı değer alabilir?",
+     "o": [
+      "10",
+      "6",
+      "7",
+      "5"
+     ],
+     "d": 3,
+     "c": "Üçgen eşitsizliği: 4 &lt; x &lt; 10. Tam sayılar 5'ten 9'a kadar: 5 değer."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Üçgen inşası ve Pisagor bağıntısı",
+   "ciktilar": [
+    "M.8.3.1.4 Yeterli sayıda elemanın ölçüsü verilen bir üçgeni çizer",
+    "M.8.3.1.5 Pisagor bağıntısını oluşturur, ilgili problemleri çözer"
+   ],
+   "anlatim": [
+    {
+     "b": "Ne zaman tek bir üçgen çizilir?",
+     "h": "<ul><li>Üç kenar uzunluğu (K, K, K)</li><li>İki kenar ve aralarındaki açı (K, A, K)</li><li>İki açı ve aralarındaki kenar (A, K, A)</li></ul><p>Yalnızca üç açı verilirse aynı biçimde fakat farklı büyüklükte sonsuz üçgen çizilebilir.</p>"
+    },
+    {
+     "b": "Pisagor bağıntısı",
+     "h": "<p>Dik üçgende dik kenarlar a ve b, hipotenüs (dik açının karşısı) c ise:</p><div class='box key'><b>a² + b² = c²</b></div><div class='fig'><svg viewBox='0 0 200 150' width='200'><polygon points='30,130 150,130 30,40' fill='#fff7d6' stroke='#333'/><rect x='30' y='120' width='10' height='10' fill='none' stroke='#333'/><text x='12' y='90'>3</text><text x='85' y='145'>4</text><text x='95' y='80'>5</text></svg></div><p>3² + 4² = 9 + 16 = 25 = 5². Sık görülen üçlüler: <b>3-4-5, 6-8-10, 5-12-13, 8-15-17</b>.</p><p>Kenarları verilen üçgenin dik olup olmadığı da bu bağıntıyla anlaşılır: en büyük kenarın karesi diğer ikisinin kareleri toplamına eşitse diktir.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Dik kenarları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+     "adim": [
+      "c² = 81 + 144 = 225",
+      "c = √225"
+     ],
+     "cevap": "15 cm"
+    },
+    {
+     "s": "13 m uzunluğundaki merdiven duvara yaslanmıştır. Merdivenin alt ucu duvardan 5 m uzakta ise üst ucu yerden kaç m yüksektedir?",
+     "adim": [
+      "5² + h² = 13²",
+      "h² = 169 − 25 = 144",
+      "h = 12"
+     ],
+     "cevap": "12 m"
+    },
+    {
+     "s": "Koordinat düzleminde A(1, 2) ve B(7, 10) noktaları arasındaki uzaklığı bulunuz.",
+     "adim": [
+      "Yatay fark 6, dikey fark 8",
+      "AB² = 36 + 64 = 100"
+     ],
+     "cevap": "10 birim"
+    }
+   ],
+   "test": [
+    {
+     "s": "Dik kenarları 6 ve 8 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+     "d": [
+      "10"
+     ],
+     "num": true,
+     "c": "36 + 64 = 100."
+    },
+    {
+     "s": "Hipotenüsü 17 cm, bir dik kenarı 8 cm olan dik üçgenin diğer dik kenarı kaç cm'dir?",
+     "d": [
+      "15"
+     ],
+     "num": true,
+     "c": "289 − 64 = 225."
+    },
+    {
+     "s": "Hangi kenar uzunlukları bir dik üçgen oluşturur?",
+     "o": [
+      "4, 5, 6",
+      "5, 12, 13",
+      "6, 7, 9",
+      "2, 3, 4"
+     ],
+     "d": 1,
+     "c": "25 + 144 = 169."
+    },
+    {
+     "s": "Yalnızca üç açısı verilen bir üçgen tek türlü çizilir.",
+     "dy": false,
+     "c": "Benzer sonsuz üçgen çizilir."
+    },
+    {
+     "s": "Bir kenarı 5 cm olan karenin köşegeni yaklaşık kaç cm'dir? (√2 ≈ 1,4)",
+     "o": [
+      "5",
+      "6",
+      "7",
+      "10"
+     ],
+     "d": 2,
+     "c": "√50 = 5√2 ≈ 7."
+    },
+    {
+     "s": "Kenarları 6 ve 8 cm olan dikdörtgenin köşegeni kaç cm'dir?",
+     "d": [
+      "10"
+     ],
+     "num": true,
+     "c": "Pisagor."
+    },
+    {
+     "s": "Dik kenarları 1 ve 2 birim olan dik üçgenin hipotenüsü kaç birimdir?",
+     "o": [
+      "3",
+      "√3",
+      "√5",
+      "5"
+     ],
+     "d": 2,
+     "c": "1 + 4 = 5."
+    },
+    {
+     "s": "Hangisi tek bir üçgen çizmek için yeterli değildir?",
+     "o": [
+      "3 kenar",
+      "2 kenar ve aradaki açı",
+      "2 açı ve aradaki kenar",
+      "3 açı"
+     ],
+     "d": 3,
+     "c": "Boyut belirsiz kalır."
+    },
+    {
+     "s": "Dik kenarları 7 cm ve 7 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+     "o": [
+      "14",
+      "√98",
+      "√2",
+      "√14"
+     ],
+     "d": 1,
+     "c": "Hipotenüs² = 7² + 7² = 49 + 49 = 98 ⇒ hipotenüs = √98 cm."
+    },
+    {
+     "s": "Boyu 20 m olan bir merdiven duvara dayanmıştır. Merdivenin alt ucu duvardan 12 m uzaklıktadır.<br>Merdivenin üst ucu yerden kaç m yüksektedir?",
+     "o": [
+      "16",
+      "32",
+      "8",
+      "18"
+     ],
+     "d": 0,
+     "c": "Pisagor: 12² + h² = 20² ⇒ h² = 400 − 144 = 256 ⇒ h = 16 m."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir gemi limandan 12 km kuzeye, sonra 16 km doğuya gidiyor. Limana kuş uçuşu uzaklığı kaç km'dir?",
+   "adim": [
+    "Yollar dik: 12² + 16² = 144 + 256 = 400",
+    "√400"
+   ],
+   "cevap": "20 km"
+  },
+  {
+   "s": "Kenarları x, 5 ve 12 cm olan bir üçgende x'in en büyük kenar olduğu biliniyor. x kaç farklı tam sayı değeri alabilir?",
+   "adim": [
+    "Üçgen eşitsizliği: 7 < x < 17",
+    "En büyük kenar: x > 12",
+    "13, 14, 15, 16"
+   ],
+   "cevap": "4"
+  },
+  {
+   "s": "Eşkenar üçgenin bir kenarı 10 cm'dir. Yüksekliği kaç cm'dir?",
+   "adim": [
+    "Yükseklik tabanı ikiye böler: 5 cm",
+    "h² + 25 = 100 → h² = 75",
+    "h = √75 = 5√3"
+   ],
+   "cevap": "5√3 cm"
+  }
+ ],
+ "test": [
+  {
+   "s": "Bir televizyonun ekranı 48 cm × 36 cm'dir. Köşegeni kaç cm'dir?",
+   "d": [
+    "60"
+   ],
+   "num": true,
+   "c": "12 · (4, 3, 5)."
+  },
+  {
+   "s": "Kenarları 5 ve 11 cm olan üçgenin üçüncü kenarının alabileceği tam sayı değerlerinin toplamı kaçtır?",
+   "o": [
+    "99",
+    "88",
+    "77",
+    "110"
+   ],
+   "d": 0,
+   "c": "7, 8, …, 15 → 9 sayı, toplam 99."
+  },
+  {
+   "s": "ABC üçgeninde m(Â) = m(B̂) = 50° ise hangisi doğrudur?",
+   "o": [
+    "AB = BC",
+    "AC = BC",
+    "AB = AC",
+    "AB en kısadır"
+   ],
+   "d": 1,
+   "c": "Eş açıların karşısındaki kenarlar eş: BC = AC. m(Ĉ) = 80° en büyük açı, AB en uzun kenar."
+  },
+  {
+   "s": "Açıortay, açıyı iki eş açıya ayırır.",
+   "dy": true,
+   "c": "Tanım."
+  },
+  {
+   "s": "Bir uçurtma ipi 25 m'dir. Uçurtmanın tam altındaki nokta ipin tutulduğu yerden 7 m uzaktaysa uçurtma kaç m yüksektedir?",
+   "d": [
+    "24"
+   ],
+   "num": true,
+   "c": "625 − 49 = 576."
+  },
+  {
+   "s": "Kenarları 9, 12 ve 15 cm olan üçgen için hangisi doğrudur?",
+   "o": [
+    "Dar açılı",
+    "Dik üçgen",
+    "Geniş açılı",
+    "Üçgen olamaz"
+   ],
+   "d": 1,
+   "c": "81 + 144 = 225."
+  },
+  {
+   "s": "Bir üçgende kenarortay her zaman üçgenin iç bölgesindedir.",
+   "dy": true,
+   "c": "Orta noktaya gider."
+  },
+  {
+   "s": "Koordinat düzleminde (0, 0) ile (5, 12) arasındaki uzaklık kaç birimdir?",
+   "d": [
+    "13"
+   ],
+   "num": true,
+   "c": "25 + 144."
+  },
+  {
+   "s": "Dikdörtgen bir parkın kenarları 40 m ve 30 m'dir. Köşegen boyunca yürüyen biri, kenarlardan yürüyene göre kaç m az yol yürür?",
+   "o": [
+    "10",
+    "20",
+    "30",
+    "50"
+   ],
+   "d": 2,
+   "c": "70 − 50."
+  },
+  {
+   "s": "Dik kenarları eşit ve 4 cm olan dik üçgenin hipotenüsü hangisidir?",
+   "o": [
+    "4√2",
+    "8",
+    "2√2",
+    "16"
+   ],
+   "d": 0,
+   "c": "√32."
+  },
+  {
+   "s": "Hangisinde yükseklik üçgenin dışına düşebilir?",
+   "o": [
+    "Eşkenar üçgen",
+    "Dar açılı üçgen",
+    "Geniş açılı üçgen",
+    "Hiçbiri"
+   ],
+   "d": 2,
+   "c": "Dar açılardan inen yükseklikler kenar uzantısına düşer."
+  }
+ ]
 }

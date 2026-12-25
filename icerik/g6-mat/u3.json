@@ -97,6 +97,50 @@
      ],
      "c": "Virgülden sonraki ilk rakam.",
      "num": true
+    },
+    {
+     "s": "50,808 sayısı yüzde birler basamağına yuvarlanırsa hangi sayı elde edilir?",
+     "o": [
+      "6,081",
+      "50,8",
+      "50,81",
+      "50,82"
+     ],
+     "d": 2,
+     "c": "Yuvarlanacak basamağın sağındaki rakam 5 veya daha büyükse yukarı, değilse aşağı yuvarlanır: 50,81."
+    },
+    {
+     "s": "7,37 + 3,8 işleminin sonucu kaçtır?",
+     "o": [
+      "12,17",
+      "11,17",
+      "11,16",
+      "11,27"
+     ],
+     "d": 1,
+     "c": "Virgüller alt alta gelecek şekilde topla: 7,37 + 3,8 = 11,17."
+    },
+    {
+     "s": "35,120 sayısında 2 rakamının basamak değeri kaçtır?",
+     "o": [
+      "0,02",
+      "0,002",
+      "0,2",
+      "2"
+     ],
+     "d": 0,
+     "c": "2 rakamı virgülden sonra yüzde birler basamağındadır: 2 · 0,01 = 0,02."
+    },
+    {
+     "s": "39,887 sayısı yüzde birler basamağına yuvarlanırsa hangi sayı elde edilir?",
+     "o": [
+      "39,89",
+      "4,989",
+      "39,88",
+      "39,9"
+     ],
+     "d": 0,
+     "c": "Yuvarlanacak basamağın sağındaki rakam 5 veya daha büyükse yukarı, değilse aşağı yuvarlanır: 39,89."
     }
    ]
   },
@@ -190,6 +234,50 @@
      ],
      "c": "{{9/20}} = {{45/100}}.",
      "num": true
+    },
+    {
+     "s": "{{19/9}} kesri hangi bölme işleminin sonucuna eşittir?",
+     "o": [
+      "19 − 9",
+      "9 ÷ 19",
+      "19 · 9",
+      "19 ÷ 9"
+     ],
+     "d": 3,
+     "c": "Kesir çizgisi bölme anlamına gelir: {{19/9}} = 19 ÷ 9."
+    },
+    {
+     "s": "7 pide 9 kişiye eşit olarak paylaştırılırsa kişi başına kaç pide düşer?",
+     "o": [
+      "1{{2/7}}",
+      "{{7/10}}",
+      "1{{7/9}}",
+      "{{7/9}}"
+     ],
+     "d": 3,
+     "c": "Paylaştırma bir bölmedir: 7 ÷ 9 = {{7/9}}."
+    },
+    {
+     "s": "{{5/6}} kesri hangi bölme işleminin sonucuna eşittir?",
+     "o": [
+      "6 − 5",
+      "5 ÷ 6",
+      "6 ÷ 5",
+      "5 · 6"
+     ],
+     "d": 1,
+     "c": "Kesir çizgisi bölme anlamına gelir: {{5/6}} = 5 ÷ 6."
+    },
+    {
+     "s": "6 karpuz 5 kişiye eşit olarak paylaştırılırsa kişi başına kaç karpuz düşer?",
+     "o": [
+      "1",
+      "1{{1/5}}",
+      "2{{1/5}}",
+      "{{5/6}}"
+     ],
+     "d": 1,
+     "c": "Paylaştırma bir bölmedir: 6 ÷ 5 = {{6/5}} = 1{{1/5}}."
     }
    ]
   },
@@ -284,6 +372,50 @@
      ],
      "c": "Kız: 36 ÷ 9 × 5 = 20; erkek: 16.",
      "num": true
+    },
+    {
+     "s": "Arda harçlığı olan 40 TL'nin {{1/4}} kadarıyla kitap, kalan paranın {{1/2}} kadarıyla defter alıyor. Geriye kaç TL parası kalır?",
+     "o": [
+      "10",
+      "16",
+      "15",
+      "30"
+     ],
+     "d": 2,
+     "c": "Kitap: 40 · {{1/4}} = 10, kalan 30. Defter: 30 · {{1/2}} = 15. Geriye 30 − 15 = 15 TL."
+    },
+    {
+     "s": "20 soruluk bir sınavda 1 soruyu doğru cevaplayan öğrenci soruların yüzde kaçını doğru cevaplamıştır?",
+     "o": [
+      "%10",
+      "%5",
+      "%1",
+      "%95"
+     ],
+     "d": 1,
+     "c": "1 ÷ 20 = {{1/20}} = 0,05 = %5."
+    },
+    {
+     "s": "Etiket fiyatı 1 340 TL olan bir ayakkabıda %30 indirim yapılıyor. İndirimli fiyat kaç TL'dir?",
+     "o": [
+      "402",
+      "1 310",
+      "1 742",
+      "938"
+     ],
+     "d": 3,
+     "c": "İndirim tutarı: 1 340 · {{3/10}} = 402 TL. İndirimli fiyat: 1 340 − 402 = 938 TL."
+    },
+    {
+     "s": "Selin harçlığı olan 75 TL'nin {{2/5}} kadarıyla kitap, kalan paranın {{1/3}} kadarıyla defter alıyor. Geriye kaç TL parası kalır?",
+     "o": [
+      "15",
+      "45",
+      "20",
+      "30"
+     ],
+     "d": 3,
+     "c": "Kitap: 75 · {{2/5}} = 30, kalan 45. Defter: 45 · {{1/3}} = 15. Geriye 45 − 15 = 30 TL."
     }
    ]
   },
@@ -375,6 +507,50 @@
      ],
      "c": "1250 ÷ 1000.",
      "num": true
+    },
+    {
+     "s": "Mert sabah 6 km, akşam 861 m yürüyüş yapıyor. Bir günde toplam kaç metre yürür?",
+     "o": [
+      "6 861",
+      "867",
+      "5 139",
+      "1 461"
+     ],
+     "d": 0,
+     "c": "6 km = 6 000 m. 6 000 + 861 = 6 861 m."
+    },
+    {
+     "s": "Ada sabah 8 km, akşam 179 m yürüyüş yapıyor. Bir günde toplam kaç metre yürür?",
+     "o": [
+      "7 821",
+      "8 179",
+      "187",
+      "979"
+     ],
+     "d": 1,
+     "c": "8 km = 8 000 m. 8 000 + 179 = 8 179 m."
+    },
+    {
+     "s": "91,6 m kaç cm eder?",
+     "o": [
+      "916",
+      "91600",
+      "9160",
+      "0,916"
+     ],
+     "d": 2,
+     "c": "1 m = 100 cm. 91,6 · 100 = 9160 cm."
+    },
+    {
+     "s": "Arda sabah 2 km, akşam 877 m yürüyüş yapıyor. Bir günde toplam kaç metre yürür?",
+     "o": [
+      "879",
+      "1 123",
+      "2 877",
+      "1 077"
+     ],
+     "d": 2,
+     "c": "2 km = 2 000 m. 2 000 + 877 = 2 877 m."
     }
    ]
   }

@@ -98,6 +98,50 @@
      ],
      "c": "45 − 18.",
      "num": true
+    },
+    {
+     "s": "Bir koşu kulübündeki 5 sporcunun bir haftada koştuğu mesafeler (km): 43, 41, 45, 49, 48.<br>Bu verinin açıklığı kaçtır?",
+     "o": [
+      "8",
+      "49",
+      "5",
+      "90"
+     ],
+     "d": 0,
+     "c": "Açıklık = en büyük − en küçük = 49 − 41 = 8."
+    },
+    {
+     "s": "Bir koşu kulübündeki 7 sporcunun bir haftada koştuğu mesafeler (km): 45, 50, 12, 28, 51, 30, 53.<br>Bu verinin ortancası kaçtır?",
+     "o": [
+      "45",
+      "28",
+      "50",
+      "38"
+     ],
+     "d": 0,
+     "c": "Önce sırala: 12, 28, 30, 45, 50, 51, 53. Ortadaki (4.) değer 45."
+    },
+    {
+     "s": "Bir koşu kulübündeki 5 sporcunun bir haftada koştuğu mesafeler (km): 17, 14, 11, 40, 24.<br>Bu verinin açıklığı kaçtır?",
+     "o": [
+      "29",
+      "40",
+      "51",
+      "7"
+     ],
+     "d": 0,
+     "c": "Açıklık = en büyük − en küçük = 40 − 11 = 29."
+    },
+    {
+     "s": "Bir koşu kulübündeki 5 sporcunun bir haftada koştuğu mesafeler (km): 18, 32, 45, 50, 49.<br>Bu verinin açıklığı kaçtır?",
+     "o": [
+      "50",
+      "68",
+      "32",
+      "31"
+     ],
+     "d": 2,
+     "c": "Açıklık = en büyük − en küçük = 50 − 18 = 32."
     }
    ]
   },
@@ -187,6 +231,50 @@
      ],
      "c": "Ortadaki değer.",
      "num": true
+    },
+    {
+     "s": "Bir sınıftaki 7 öğrencinin bir haftalık harçlıkları (TL): 20, 21, 23, 29, 31, 35, 156.<br>Aritmetik ortalama ile ortanca arasındaki fark kaçtır ve hangisi sınıfın tipik harçlığını daha iyi temsil eder?",
+     "o": [
+      "25; aritmetik ortalama",
+      "26; ortanca",
+      "16; aritmetik ortalama",
+      "16; ortanca"
+     ],
+     "d": 3,
+     "c": "Ortalama = 315 ÷ 7 = 45, ortanca = 29. Fark 16. 156 TL aykırı değer ortalamayı büyütür; ortanca aykırı değerden etkilenmediği için tipik değeri daha iyi gösterir."
+    },
+    {
+     "s": "Bir sınıftaki 7 öğrencinin bir haftalık harçlıkları (TL): 21, 22, 24, 31, 34, 39, 284.<br>Aritmetik ortalama ile ortanca arasındaki fark kaçtır ve hangisi sınıfın tipik harçlığını daha iyi temsil eder?",
+     "o": [
+      "44; ortanca",
+      "34; ortanca",
+      "44; aritmetik ortalama",
+      "34; aritmetik ortalama"
+     ],
+     "d": 1,
+     "c": "Ortalama = 455 ÷ 7 = 65, ortanca = 31. Fark 34. 284 TL aykırı değer ortalamayı büyütür; ortanca aykırı değerden etkilenmediği için tipik değeri daha iyi gösterir."
+    },
+    {
+     "s": "Bir sınıftaki 7 öğrencinin bir haftalık harçlıkları (TL): 21, 23, 30, 33, 34, 37, 165.<br>Aritmetik ortalama ile ortanca arasındaki fark kaçtır ve hangisi sınıfın tipik harçlığını daha iyi temsil eder?",
+     "o": [
+      "16; aritmetik ortalama",
+      "28; aritmetik ortalama",
+      "16; ortanca",
+      "26; ortanca"
+     ],
+     "d": 2,
+     "c": "Ortalama = 343 ÷ 7 = 49, ortanca = 33. Fark 16. 165 TL aykırı değer ortalamayı büyütür; ortanca aykırı değerden etkilenmediği için tipik değeri daha iyi gösterir."
+    },
+    {
+     "s": "Bir sınıftaki 7 öğrencinin bir haftalık harçlıkları (TL): 21, 25, 26, 34, 37, 39, 266.<br>Aritmetik ortalama ile ortanca arasındaki fark kaçtır ve hangisi sınıfın tipik harçlığını daha iyi temsil eder?",
+     "o": [
+      "43; aritmetik ortalama",
+      "30; aritmetik ortalama",
+      "40; ortanca",
+      "30; ortanca"
+     ],
+     "d": 3,
+     "c": "Ortalama = 448 ÷ 7 = 64, ortanca = 34. Fark 30. 266 TL aykırı değer ortalamayı büyütür; ortanca aykırı değerden etkilenmediği için tipik değeri daha iyi gösterir."
     }
    ]
   }

@@ -1,70 +1,382 @@
 {
-  "no": 11,
-  "ad": "Dönüşüm Geometrisi",
-  "saat": 9,
-  "ciktilar": ["M.8.3.2.1", "M.8.3.2.2", "M.8.3.2.3"],
-  "konular": [
+ "no": 11,
+ "ad": "Dönüşüm Geometrisi",
+ "saat": 9,
+ "ciktilar": [
+  "M.8.3.2.1",
+  "M.8.3.2.2",
+  "M.8.3.2.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Öteleme ve yansıma",
+   "ciktilar": [
+    "M.8.3.2.1 Nokta, doğru parçası ve diğer şekillerin öteleme altındaki görüntülerini çizer",
+    "M.8.3.2.2 Nokta, doğru parçası ve diğer şekillerin eksenlere göre yansımalarını belirler ve çizer"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Öteleme ve yansıma",
-      "ciktilar": ["M.8.3.2.1 Nokta, doğru parçası ve diğer şekillerin öteleme altındaki görüntülerini çizer", "M.8.3.2.2 Nokta, doğru parçası ve diğer şekillerin eksenlere göre yansımalarını belirler ve çizer"],
-      "anlatim": [
-        {"b": "Öteleme", "h": "<p>Bir şeklin biçimi, boyutu ve yönü değişmeden belli bir doğrultuda kaydırılmasına <b>öteleme</b> denir. Öteleme sonunda şekil kendisine <b>eştir</b>.</p><div class='box key'><b>Kural</b>Sağa a birim: x + a · Sola a birim: x − a<br>Yukarı b birim: y + b · Aşağı b birim: y − b</div><p>A(2, −1) noktası 3 birim sola, 4 birim yukarı ötelenirse A'(−1, 3) olur.</p>"},
-        {"b": "Yansıma", "h": "<p>Bir şeklin bir doğruya (aynaya) göre simetriğine <b>yansıma</b> denir. Nokta ve görüntüsü, yansıma doğrusuna <b>eşit uzaklıktadır</b>; aralarındaki doğru parçası yansıma doğrusuna diktir.</p><table class='t'><tr><th>Yansıma doğrusu</th><th>A(x, y)'nin görüntüsü</th></tr><tr><td>x ekseni</td><td>(x, <b>−y</b>)</td></tr><tr><td>y ekseni</td><td>(<b>−x</b>, y)</td></tr></table><div class='fig'><svg viewBox='0 0 200 200' width='200'><line x1='100' y1='10' x2='100' y2='190' stroke='#333'/><line x1='10' y1='100' x2='190' y2='100' stroke='#333'/><polygon points='120,80 160,80 120,40' fill='#cfe8ff' stroke='#36c'/><polygon points='80,80 40,80 80,40' fill='#ffe9a8' stroke='#c90'/><polygon points='120,120 160,120 120,160' fill='#d7f5d0' stroke='#0a7'/><text x='140' y='35' font-size='11'>şekil</text><text x='20' y='35' font-size='11'>y'ye göre</text><text x='130' y='180' font-size='11'>x'e göre</text></svg></div><p>Yansımada şeklin <b>yönü ters döner</b> (sağ-sol ya da alt-üst), ama boyutu değişmez.</p>"}
-      ],
-      "ornekler": [
-        {"s": "K(−4, 3) noktasının x eksenine göre yansımasını bulunuz.", "adim": ["x eksenine göre: apsis aynı kalır, ordinatın işareti değişir"], "cevap": "K'(−4, −3)"},
-        {"s": "Köşeleri A(1, 1), B(4, 1), C(1, 3) olan üçgen 2 birim aşağı, 5 birim sola ötelenirse C noktasının görüntüsü nedir?", "adim": ["x − 5: 1 − 5 = −4", "y − 2: 3 − 2 = 1"], "cevap": "C'(−4, 1)"}
-      ],
-      "test": [
-        {"s": "P(3, 5) noktası 4 birim sağa ötelenirse görüntüsü hangisidir?", "o": ["(7, 5)", "(3, 9)", "(−1, 5)", "(3, 1)"], "d": 0, "c": "x + 4."},
-        {"s": "A(−2, 6) noktasının y eksenine göre yansıması hangisidir?", "o": ["(2, 6)", "(−2, −6)", "(2, −6)", "(6, −2)"], "d": 0, "c": "x'in işareti değişir."},
-        {"s": "Öteleme şeklin boyutunu değiştirmez.", "dy": true, "c": "Görüntü eştir."},
-        {"s": "B(5, −3) noktasının x eksenine göre yansımasının ordinatı kaçtır?", "d": ["3"], "num": true, "c": "(5, 3)."},
-        {"s": "M(1, 2) noktası ötelenerek M'(−3, 7) oluyor. Öteleme hangisidir?", "o": ["4 sol, 5 yukarı", "4 sağ, 5 aşağı", "3 sol, 7 yukarı", "2 sol, 5 yukarı"], "d": 0, "c": "x: 1 → −3, y: 2 → 7."},
-        {"s": "Yansıma sonucu şeklin yönü değişebilir.", "dy": true, "c": "Ayna görüntüsü ters döner."},
-        {"s": "(0, 4) noktasının y eksenine göre yansıması kendisidir.", "dy": true, "c": "−0 = 0."},
-        {"s": "D(−3, −2) noktası önce 5 birim sağa sonra x eksenine göre yansıtılıyor. Son görüntü hangisidir?", "o": ["(2, 2)", "(2, −2)", "(−8, 2)", "(−2, 2)"], "d": 0, "c": "(2, −2) → (2, 2)."}
-      ]
+     "b": "Öteleme",
+     "h": "<p>Bir şeklin biçimi, boyutu ve yönü değişmeden belli bir doğrultuda kaydırılmasına <b>öteleme</b> denir. Öteleme sonunda şekil kendisine <b>eştir</b>.</p><div class='box key'><b>Kural</b>Sağa a birim: x + a · Sola a birim: x − a<br>Yukarı b birim: y + b · Aşağı b birim: y − b</div><p>A(2, −1) noktası 3 birim sola, 4 birim yukarı ötelenirse A'(−1, 3) olur.</p>"
     },
     {
-      "no": 2,
-      "ad": "Ardışık dönüşümler",
-      "ciktilar": ["M.8.3.2.3 Çokgenlerin öteleme ve eksenlere göre ardışık yansımalar sonucunda ortaya çıkan görüntüsünü oluşturur"],
-      "anlatim": [
-        {"b": "Dönüşümleri sırayla uygulama", "h": "<p>Birden çok dönüşüm verildiğinde her biri <b>bir öncekinin görüntüsüne</b> uygulanır.</p><p>A(2, 3) → x eksenine göre yansıma → (2, −3) → y eksenine göre yansıma → <b>(−2, −3)</b>.</p><div class='box key'><b>Bilgi</b>Önce x'e sonra y'ye göre (ya da tersi) yansıma, noktanın iki koordinatının da işaretini değiştirir: (x, y) → (−x, −y). Bu, orijin etrafında 180° dönmeyle aynıdır.</div><p>Öteleme ile yansımanın sırası değişirse sonuç değişebilir. Bu yüzden verilen sırayı izle.</p>"}
-      ],
-      "ornekler": [
-        {"s": "A(3, 1) noktası önce y eksenine göre yansıtılıp sonra 2 birim yukarı ötelenirse görüntü nedir? Sıra değişirse sonuç değişir mi?", "adim": ["Yansıma: (−3, 1) → öteleme: (−3, 3)", "Ters sıra: (3, 3) → yansıma: (−3, 3)", "Bu örnekte aynı çıkar çünkü öteleme düşey, yansıma y eksenine göre."], "cevap": "(−3, 3); bu durumda değişmez"},
-        {"s": "B(1, 4) noktası önce 3 birim sağa ötelenip sonra y eksenine göre yansıtılıyor. Görüntüyü bulunuz.", "adim": ["Öteleme: (4, 4)", "y eksenine göre: (−4, 4)"], "cevap": "(−4, 4)"}
-      ],
-      "test": [
-        {"s": "(4, −5) noktası önce x eksenine, sonra y eksenine göre yansıtılıyor. Görüntü hangisidir?", "o": ["(−4, 5)", "(4, 5)", "(−4, −5)", "(5, −4)"], "d": 0, "c": "İki işaret de değişir."},
-        {"s": "(2, 1) noktası 3 birim sola ötelenip y eksenine göre yansıtılırsa görüntünün apsisi kaçtır?", "d": ["1"], "num": true, "c": "(−1, 1) → (1, 1)."},
-        {"s": "(2, 1) noktası önce y eksenine göre yansıtılıp sonra 3 birim sola ötelenirse görüntünün apsisi kaçtır?", "d": ["-5"], "num": true, "c": "(−2, 1) → (−5, 1). Sıra değişince sonuç değişti."},
-        {"s": "Ardışık iki yansıma sonunda şekil başlangıçtaki şekle eş olur.", "dy": true, "c": "Yansıma boyutu korur."},
-        {"s": "(x, y) noktası x eksenine göre iki kez yansıtılırsa görüntü hangisidir?", "o": ["(x, y)", "(x, −y)", "(−x, y)", "(−x, −y)"], "d": 0, "c": "Kendisine döner."},
-        {"s": "Köşesi A(−1, 2) olan bir üçgen 4 birim sağa, 1 birim aşağı ötelenip x eksenine göre yansıtılıyor. A'nın son görüntüsü hangisidir?", "o": ["(3, −1)", "(3, 1)", "(−3, −1)", "(−5, 1)"], "d": 0, "c": "(3, 1) → (3, −1)."},
-        {"s": "Bir şekil öteleme ve yansıma sonrası hangi özelliğini kaybedebilir?", "o": ["Alanını", "Kenar uzunluklarını", "Yönünü", "Açı ölçülerini"], "d": 2, "c": "Yansıma yönü çevirir."},
-        {"s": "(−3, 0) noktasının x eksenine göre yansıması kendisidir.", "dy": true, "c": "y = 0."}
-      ]
+     "b": "Yansıma",
+     "h": "<p>Bir şeklin bir doğruya (aynaya) göre simetriğine <b>yansıma</b> denir. Nokta ve görüntüsü, yansıma doğrusuna <b>eşit uzaklıktadır</b>; aralarındaki doğru parçası yansıma doğrusuna diktir.</p><table class='t'><tr><th>Yansıma doğrusu</th><th>A(x, y)'nin görüntüsü</th></tr><tr><td>x ekseni</td><td>(x, <b>−y</b>)</td></tr><tr><td>y ekseni</td><td>(<b>−x</b>, y)</td></tr></table><div class='fig'><svg viewBox='0 0 200 200' width='200'><line x1='100' y1='10' x2='100' y2='190' stroke='#333'/><line x1='10' y1='100' x2='190' y2='100' stroke='#333'/><polygon points='120,80 160,80 120,40' fill='#cfe8ff' stroke='#36c'/><polygon points='80,80 40,80 80,40' fill='#ffe9a8' stroke='#c90'/><polygon points='120,120 160,120 120,160' fill='#d7f5d0' stroke='#0a7'/><text x='140' y='35' font-size='11'>şekil</text><text x='20' y='35' font-size='11'>y'ye göre</text><text x='130' y='180' font-size='11'>x'e göre</text></svg></div><p>Yansımada şeklin <b>yönü ters döner</b> (sağ-sol ya da alt-üst), ama boyutu değişmez.</p>"
     }
-  ],
-  "ornekler": [
-    {"s": "Köşeleri A(1, 1), B(3, 1), C(3, 4) olan dik üçgen y eksenine göre yansıtılıyor. Görüntünün köşelerini ve alanını bulunuz.", "adim": ["A'(−1, 1), B'(−3, 1), C'(−3, 4)", "Dik kenarlar 2 ve 3 birim", "Alan = {{2 · 3/2}} = 3"], "cevap": "A'(−1, 1), B'(−3, 1), C'(−3, 4); alan 3 birimkare"},
-    {"s": "P(a + 1, 4) noktasının y eksenine göre yansıması P'(5, b − 2) ise a + b kaçtır?", "adim": ["−(a + 1) = 5 → a = −6", "b − 2 = 4 → b = 6"], "cevap": "0"},
-    {"s": "Bir noktanın 2 birim sağa ötelenip x eksenine göre yansıtılmasıyla (1, −3) elde ediliyor. Başlangıç noktası nedir?", "adim": ["Geriye doğru: x eksenine göre yansıt → (1, 3)", "2 birim sola ötele → (−1, 3)"], "cevap": "(−1, 3)"}
-  ],
-  "test": [
-    {"s": "Hangi dönüşümde şeklin yönü değişmez?", "o": ["Öteleme", "x eksenine göre yansıma", "y eksenine göre yansıma", "Hiçbiri"], "d": 0, "c": "Öteleme yalnız kaydırır."},
-    {"s": "Q(−6, 2) noktası 6 birim sağa ötelenirse hangi eksen üzerinde olur?", "o": ["x ekseni", "y ekseni", "Orijin", "Hiçbiri"], "d": 1, "c": "(0, 2)."},
-    {"s": "(3, 7) noktasının x eksenine göre yansımasının y eksenine göre yansıması (−3, −7)'dir.", "dy": true, "c": "İki işaret değişir."},
-    {"s": "Bir şeklin yansımasının alanı, şeklin alanına eşittir.", "dy": true, "c": "Eşlik korunur."},
-    {"s": "A(2, 5) noktası ötelenerek A'(2, −1)'e taşınıyor. Kaç birim aşağı ötelenmiştir?", "d": ["6"], "num": true, "c": "5 − (−1)."},
-    {"s": "K(m, 3) noktasının y eksenine göre yansıması (−4, n) ise m + n kaçtır?", "d": ["7"], "num": true, "c": "m = 4, n = 3."},
-    {"s": "Kenar uzunluğu 3 birim olan bir kare 5 birim yukarı ötelenirse çevresi kaç birim olur?", "d": ["12"], "num": true, "c": "Boyut değişmez."},
-    {"s": "Hangi harf dikey bir doğruya göre yansıtıldığında aynı görünür?", "o": ["F", "A", "R", "J"], "d": 1, "c": "A dikey simetriktir."},
-    {"s": "(−2, −4) noktası hangi dönüşümle (2, −4) olur?", "o": ["x eksenine göre yansıma", "y eksenine göre yansıma", "4 birim yukarı öteleme", "İki eksene göre yansıma"], "d": 1, "c": "x'in işareti değişti."},
-    {"s": "B(0, −3) noktası 2 birim sola ötelenip x eksenine göre yansıtılıyor. Görüntü hangi bölgededir?", "o": ["I", "II", "III", "IV"], "d": 1, "c": "(−2, −3) → (−2, 3)."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "K(−4, 3) noktasının x eksenine göre yansımasını bulunuz.",
+     "adim": [
+      "x eksenine göre: apsis aynı kalır, ordinatın işareti değişir"
+     ],
+     "cevap": "K'(−4, −3)"
+    },
+    {
+     "s": "Köşeleri A(1, 1), B(4, 1), C(1, 3) olan üçgen 2 birim aşağı, 5 birim sola ötelenirse C noktasının görüntüsü nedir?",
+     "adim": [
+      "x − 5: 1 − 5 = −4",
+      "y − 2: 3 − 2 = 1"
+     ],
+     "cevap": "C'(−4, 1)"
+    }
+   ],
+   "test": [
+    {
+     "s": "P(3, 5) noktası 4 birim sağa ötelenirse görüntüsü hangisidir?",
+     "o": [
+      "(7, 5)",
+      "(3, 9)",
+      "(−1, 5)",
+      "(3, 1)"
+     ],
+     "d": 0,
+     "c": "x + 4."
+    },
+    {
+     "s": "A(−2, 6) noktasının y eksenine göre yansıması hangisidir?",
+     "o": [
+      "(2, 6)",
+      "(−2, −6)",
+      "(2, −6)",
+      "(6, −2)"
+     ],
+     "d": 0,
+     "c": "x'in işareti değişir."
+    },
+    {
+     "s": "Öteleme şeklin boyutunu değiştirmez.",
+     "dy": true,
+     "c": "Görüntü eştir."
+    },
+    {
+     "s": "B(5, −3) noktasının x eksenine göre yansımasının ordinatı kaçtır?",
+     "d": [
+      "3"
+     ],
+     "num": true,
+     "c": "(5, 3)."
+    },
+    {
+     "s": "M(1, 2) noktası ötelenerek M'(−3, 7) oluyor. Öteleme hangisidir?",
+     "o": [
+      "4 sol, 5 yukarı",
+      "4 sağ, 5 aşağı",
+      "3 sol, 7 yukarı",
+      "2 sol, 5 yukarı"
+     ],
+     "d": 0,
+     "c": "x: 1 → −3, y: 2 → 7."
+    },
+    {
+     "s": "Yansıma sonucu şeklin yönü değişebilir.",
+     "dy": true,
+     "c": "Ayna görüntüsü ters döner."
+    },
+    {
+     "s": "(0, 4) noktasının y eksenine göre yansıması kendisidir.",
+     "dy": true,
+     "c": "−0 = 0."
+    },
+    {
+     "s": "D(−3, −2) noktası önce 5 birim sağa sonra x eksenine göre yansıtılıyor. Son görüntü hangisidir?",
+     "o": [
+      "(2, 2)",
+      "(2, −2)",
+      "(−8, 2)",
+      "(−2, 2)"
+     ],
+     "d": 0,
+     "c": "(2, −2) → (2, 2)."
+    },
+    {
+     "s": "K(−5, −3) noktası 4 birim sola ve 3 birim yukarı ötelenirse görüntüsü hangi nokta olur?",
+     "o": [
+      "(−1, −6)",
+      "(−9, 0)",
+      "(−2, −7)",
+      "(−9, −6)"
+     ],
+     "d": 1,
+     "c": "Sağa/sola öteleme apsisi, yukarı/aşağı öteleme ordinatı değiştirir: (−5 − 4, −3 + 3) = (−9, 0)."
+    },
+    {
+     "s": "K(1, 3) noktası 4 birim sola ve 1 birim yukarı ötelenirse görüntüsü hangi nokta olur?",
+     "o": [
+      "(−3, 2)",
+      "(−3, 4)",
+      "(2, −1)",
+      "(5, 2)"
+     ],
+     "d": 1,
+     "c": "Sağa/sola öteleme apsisi, yukarı/aşağı öteleme ordinatı değiştirir: (1 − 4, 3 + 1) = (−3, 4)."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Ardışık dönüşümler",
+   "ciktilar": [
+    "M.8.3.2.3 Çokgenlerin öteleme ve eksenlere göre ardışık yansımalar sonucunda ortaya çıkan görüntüsünü oluşturur"
+   ],
+   "anlatim": [
+    {
+     "b": "Dönüşümleri sırayla uygulama",
+     "h": "<p>Birden çok dönüşüm verildiğinde her biri <b>bir öncekinin görüntüsüne</b> uygulanır.</p><p>A(2, 3) → x eksenine göre yansıma → (2, −3) → y eksenine göre yansıma → <b>(−2, −3)</b>.</p><div class='box key'><b>Bilgi</b>Önce x'e sonra y'ye göre (ya da tersi) yansıma, noktanın iki koordinatının da işaretini değiştirir: (x, y) → (−x, −y). Bu, orijin etrafında 180° dönmeyle aynıdır.</div><p>Öteleme ile yansımanın sırası değişirse sonuç değişebilir. Bu yüzden verilen sırayı izle.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "A(3, 1) noktası önce y eksenine göre yansıtılıp sonra 2 birim yukarı ötelenirse görüntü nedir? Sıra değişirse sonuç değişir mi?",
+     "adim": [
+      "Yansıma: (−3, 1) → öteleme: (−3, 3)",
+      "Ters sıra: (3, 3) → yansıma: (−3, 3)",
+      "Bu örnekte aynı çıkar çünkü öteleme düşey, yansıma y eksenine göre."
+     ],
+     "cevap": "(−3, 3); bu durumda değişmez"
+    },
+    {
+     "s": "B(1, 4) noktası önce 3 birim sağa ötelenip sonra y eksenine göre yansıtılıyor. Görüntüyü bulunuz.",
+     "adim": [
+      "Öteleme: (4, 4)",
+      "y eksenine göre: (−4, 4)"
+     ],
+     "cevap": "(−4, 4)"
+    }
+   ],
+   "test": [
+    {
+     "s": "(4, −5) noktası önce x eksenine, sonra y eksenine göre yansıtılıyor. Görüntü hangisidir?",
+     "o": [
+      "(−4, 5)",
+      "(4, 5)",
+      "(−4, −5)",
+      "(5, −4)"
+     ],
+     "d": 0,
+     "c": "İki işaret de değişir."
+    },
+    {
+     "s": "(2, 1) noktası 3 birim sola ötelenip y eksenine göre yansıtılırsa görüntünün apsisi kaçtır?",
+     "d": [
+      "1"
+     ],
+     "num": true,
+     "c": "(−1, 1) → (1, 1)."
+    },
+    {
+     "s": "(2, 1) noktası önce y eksenine göre yansıtılıp sonra 3 birim sola ötelenirse görüntünün apsisi kaçtır?",
+     "d": [
+      "-5"
+     ],
+     "num": true,
+     "c": "(−2, 1) → (−5, 1). Sıra değişince sonuç değişti."
+    },
+    {
+     "s": "Ardışık iki yansıma sonunda şekil başlangıçtaki şekle eş olur.",
+     "dy": true,
+     "c": "Yansıma boyutu korur."
+    },
+    {
+     "s": "(x, y) noktası x eksenine göre iki kez yansıtılırsa görüntü hangisidir?",
+     "o": [
+      "(x, y)",
+      "(x, −y)",
+      "(−x, y)",
+      "(−x, −y)"
+     ],
+     "d": 0,
+     "c": "Kendisine döner."
+    },
+    {
+     "s": "Köşesi A(−1, 2) olan bir üçgen 4 birim sağa, 1 birim aşağı ötelenip x eksenine göre yansıtılıyor. A'nın son görüntüsü hangisidir?",
+     "o": [
+      "(3, −1)",
+      "(3, 1)",
+      "(−3, −1)",
+      "(−5, 1)"
+     ],
+     "d": 0,
+     "c": "(3, 1) → (3, −1)."
+    },
+    {
+     "s": "Bir şekil öteleme ve yansıma sonrası hangi özelliğini kaybedebilir?",
+     "o": [
+      "Alanını",
+      "Kenar uzunluklarını",
+      "Yönünü",
+      "Açı ölçülerini"
+     ],
+     "d": 2,
+     "c": "Yansıma yönü çevirir."
+    },
+    {
+     "s": "(−3, 0) noktasının x eksenine göre yansıması kendisidir.",
+     "dy": true,
+     "c": "y = 0."
+    },
+    {
+     "s": "M(−4, −2) noktası önce 3 birim sola ötelenip sonra x eksenine göre yansıtılıyor.<br>Son görüntünün koordinatları hangisidir?",
+     "o": [
+      "(−7, 2)",
+      "(7, −2)",
+      "(−7, −2)",
+      "(−1, 2)"
+     ],
+     "d": 0,
+     "c": "Öteleme: (−7, −2). Sonra x eksenine göre yansıma: (−7, 2)."
+    },
+    {
+     "s": "M(1, −1) noktası önce 3 birim sola ötelenip sonra y eksenine göre yansıtılıyor.<br>Son görüntünün koordinatları hangisidir?",
+     "o": [
+      "(−2, −1)",
+      "(2, −1)",
+      "(−2, 1)",
+      "(−4, −1)"
+     ],
+     "d": 1,
+     "c": "Öteleme: (−2, −1). Sonra y eksenine göre yansıma: (2, −1)."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Köşeleri A(1, 1), B(3, 1), C(3, 4) olan dik üçgen y eksenine göre yansıtılıyor. Görüntünün köşelerini ve alanını bulunuz.",
+   "adim": [
+    "A'(−1, 1), B'(−3, 1), C'(−3, 4)",
+    "Dik kenarlar 2 ve 3 birim",
+    "Alan = {{2 · 3/2}} = 3"
+   ],
+   "cevap": "A'(−1, 1), B'(−3, 1), C'(−3, 4); alan 3 birimkare"
+  },
+  {
+   "s": "P(a + 1, 4) noktasının y eksenine göre yansıması P'(5, b − 2) ise a + b kaçtır?",
+   "adim": [
+    "−(a + 1) = 5 → a = −6",
+    "b − 2 = 4 → b = 6"
+   ],
+   "cevap": "0"
+  },
+  {
+   "s": "Bir noktanın 2 birim sağa ötelenip x eksenine göre yansıtılmasıyla (1, −3) elde ediliyor. Başlangıç noktası nedir?",
+   "adim": [
+    "Geriye doğru: x eksenine göre yansıt → (1, 3)",
+    "2 birim sola ötele → (−1, 3)"
+   ],
+   "cevap": "(−1, 3)"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangi dönüşümde şeklin yönü değişmez?",
+   "o": [
+    "Öteleme",
+    "x eksenine göre yansıma",
+    "y eksenine göre yansıma",
+    "Hiçbiri"
+   ],
+   "d": 0,
+   "c": "Öteleme yalnız kaydırır."
+  },
+  {
+   "s": "Q(−6, 2) noktası 6 birim sağa ötelenirse hangi eksen üzerinde olur?",
+   "o": [
+    "x ekseni",
+    "y ekseni",
+    "Orijin",
+    "Hiçbiri"
+   ],
+   "d": 1,
+   "c": "(0, 2)."
+  },
+  {
+   "s": "(3, 7) noktasının x eksenine göre yansımasının y eksenine göre yansıması (−3, −7)'dir.",
+   "dy": true,
+   "c": "İki işaret değişir."
+  },
+  {
+   "s": "Bir şeklin yansımasının alanı, şeklin alanına eşittir.",
+   "dy": true,
+   "c": "Eşlik korunur."
+  },
+  {
+   "s": "A(2, 5) noktası ötelenerek A'(2, −1)'e taşınıyor. Kaç birim aşağı ötelenmiştir?",
+   "d": [
+    "6"
+   ],
+   "num": true,
+   "c": "5 − (−1)."
+  },
+  {
+   "s": "K(m, 3) noktasının y eksenine göre yansıması (−4, n) ise m + n kaçtır?",
+   "d": [
+    "7"
+   ],
+   "num": true,
+   "c": "m = 4, n = 3."
+  },
+  {
+   "s": "Kenar uzunluğu 3 birim olan bir kare 5 birim yukarı ötelenirse çevresi kaç birim olur?",
+   "d": [
+    "12"
+   ],
+   "num": true,
+   "c": "Boyut değişmez."
+  },
+  {
+   "s": "Hangi harf dikey bir doğruya göre yansıtıldığında aynı görünür?",
+   "o": [
+    "F",
+    "A",
+    "R",
+    "J"
+   ],
+   "d": 1,
+   "c": "A dikey simetriktir."
+  },
+  {
+   "s": "(−2, −4) noktası hangi dönüşümle (2, −4) olur?",
+   "o": [
+    "x eksenine göre yansıma",
+    "y eksenine göre yansıma",
+    "4 birim yukarı öteleme",
+    "İki eksene göre yansıma"
+   ],
+   "d": 1,
+   "c": "x'in işareti değişti."
+  },
+  {
+   "s": "B(0, −3) noktası 2 birim sola ötelenip x eksenine göre yansıtılıyor. Görüntü hangi bölgededir?",
+   "o": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "d": 1,
+   "c": "(−2, −3) → (−2, 3)."
+  }
+ ]
 }

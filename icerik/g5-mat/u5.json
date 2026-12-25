@@ -1,74 +1,412 @@
 {
-  "no": 5,
-  "ad": "İstatistiksel Araştırma Süreci",
-  "saat": 24,
-  "ciktilar": ["MAT.5.5.1", "MAT.5.5.2"],
-  "konular": [
+ "no": 5,
+ "ad": "İstatistiksel Araştırma Süreci",
+ "saat": 24,
+ "ciktilar": [
+  "MAT.5.5.1",
+  "MAT.5.5.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Araştırma sorusu ve veri toplama",
+   "ciktilar": [
+    "MAT.5.5.1 Kategorik veri ile çalışma ve veriye dayalı karar verme"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Araştırma sorusu ve veri toplama",
-      "ciktilar": ["MAT.5.5.1 Kategorik veri ile çalışma ve veriye dayalı karar verme"],
-      "anlatim": [
-        {"b": "İstatistiksel araştırma süreci", "h": "<ol><li><b>Soru oluştur:</b> Verilerle cevaplanabilecek bir araştırma sorusu yaz. \"Sınıfımızda en çok sevilen meyve hangisidir?\"</li><li><b>Veri topla:</b> Anket, gözlem ya da hazır kaynaklar (TÜİK gibi) kullan.</li><li><b>Veriyi düzenle ve görselleştir:</b> Sıklık tablosu ya da grafik hazırla.</li><li><b>Yorumla:</b> Sonuçlar soruna cevap veriyor mu? Karar ver.</li></ol><div class='box key'><b>İyi bir araştırma sorusu</b>Cevabı tek bir kişiden öğrenilemez; birçok veriye bakmayı gerektirir. \"Ahmet'in en sevdiği renk ne?\" istatistiksel bir soru değildir. \"Sınıfımızdaki öğrencilerin en sevdiği renk hangisi?\" istatistiksel bir sorudur.</div>"},
-        {"b": "Kategorik veri", "h": "<p>Sayı değil, grup ya da isim bildiren verilere <b>kategorik veri</b> denir: en sevilen spor, göz rengi, okula geliş şekli, doğduğu mevsim. Her cevap bir kategoriye yerleştirilir.</p><p>Anket sorusunda seçenekler açık ve eksiksiz olmalıdır. Örneğin \"Okula nasıl geliyorsun? ☐ Yürüyerek ☐ Servisle ☐ Toplu taşımayla ☐ Aile aracıyla ☐ Diğer\".</p>"},
-        {"b": "Sıklık tablosu", "h": "<p>Her kategoride kaç veri olduğunu gösteren tabloya <b>sıklık tablosu</b>, her kategorideki veri sayısına <b>sıklık</b> denir. Önce çetele tutulur (çentikler beşerli gruplanır), sonra sayılır.</p><div class='scroll'><table class='t'><tr><th>Okula geliş</th><th>Çetele</th><th>Sıklık</th></tr><tr><td>Yürüyerek</td><td>||||| ||||| ||</td><td>12</td></tr><tr><td>Servisle</td><td>||||| |||</td><td>8</td></tr><tr><td>Toplu taşıma</td><td>||||</td><td>4</td></tr><tr><td>Aile aracı</td><td>||||</td><td>4</td></tr><tr><th>Toplam</th><td></td><th>28</th></tr></table></div><p>Bu sınıfta en çok yürüyerek gelinmektedir. Sıklıkların toplamı, veri sayısına (28 öğrenci) eşittir.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Aşağıdakilerden hangisi istatistiksel bir araştırma sorusudur? A) Okulumuzun kaç kapısı var? B) Okulumuzdaki öğrenciler en çok hangi tür kitabı okuyor? C) Müdürümüzün adı nedir?", "adim": ["A ve C'nin cevabı tek bir bilgidir, veri toplamayı gerektirmez.", "B'de birçok öğrenciden veri toplanmalı ve cevaplar farklı olabilir."], "cevap": "B"},
-        {"s": "25 kişilik bir sınıfta en sevilen mevsim sorulmuş: İlkbahar 6, Yaz 11, Sonbahar ?, Kış 3. Sonbaharı seçen kaç kişidir ve en az tercih edilen mevsim hangisidir?", "adim": ["Sıklıklar toplamı 25 olmalıdır: 6 + 11 + 3 = 20", "Sonbahar: 25 − 20 = 5", "En küçük sıklık 3: Kış"], "cevap": "Sonbahar 5 kişi, en az tercih edilen Kış"}
-      ],
-      "test": [
-        {"s": "Hangisi kategorik veridir?", "o": ["Boy uzunluğu", "En sevilen renk", "Yaş", "Ağırlık"], "d": 1, "c": "Renk bir kategoriyi bildirir; diğerleri sayısal ölçümlerdir."},
-        {"s": "Hangisi istatistiksel bir araştırma sorusudur?", "o": ["Bugün hava kaç derece?", "Sınıfımızdaki öğrencilerin en sevdiği ders hangisi?", "Ayşe kaç yaşında?", "Okulumuz kaç katlı?"], "d": 1, "c": "Birçok kişiden veri toplanmasını gerektirir ve cevaplar değişkendir."},
-        {"s": "Bir sıklık tablosunda sıklıkların toplamı neye eşittir?", "o": ["En büyük sıklığa", "Kategori sayısına", "Toplam veri sayısına", "En küçük sıklığa"], "d": 2, "c": "Her veri bir kategoriye girdiği için toplam veri sayısını verir."},
-        {"s": "32 öğrenciden 9'u kırmızı, 12'si mavi, geri kalanı yeşil rengi seçmiştir. Yeşili seçen kaç öğrencidir?", "d": ["11"], "num": true, "c": "32 − (9 + 12) = 11."},
-        {"s": "Çetelede çentikler beşerli gruplanıyor. 3 tam grup ve 1 çentik hangi sıklığı gösterir?", "d": ["16"], "num": true, "c": "3 × 5 + 1 = 16."},
-        {"s": "Anketteki seçenekler, verilebilecek bütün cevapları kapsamalıdır; gerekirse \"Diğer\" seçeneği eklenir.", "dy": true, "c": "Böylece her katılımcı bir kategoriye yerleşebilir."},
-        {"s": "Bir araştırmanın ilk adımı hangisidir?", "o": ["Grafik çizmek", "Araştırma sorusu oluşturmak", "Sonuçları sunmak", "Sıklık tablosu yapmak"], "d": 1, "c": "Önce cevaplanacak soru belirlenir."},
-        {"s": "Sıklık tablosuna göre: Futbol 14, Basketbol 9, Voleybol 9, Yüzme 6. Hangisi doğrudur?", "o": ["En çok basketbol seviliyor", "Basketbol ve voleybolun sıklığı eşit", "Toplam 30 öğrenci var", "Yüzme en çok seviliyor"], "d": 1, "c": "İkisi de 9. Toplam 38 öğrenci, en çok futbol."}
-      ]
+     "b": "İstatistiksel araştırma süreci",
+     "h": "<ol><li><b>Soru oluştur:</b> Verilerle cevaplanabilecek bir araştırma sorusu yaz. \"Sınıfımızda en çok sevilen meyve hangisidir?\"</li><li><b>Veri topla:</b> Anket, gözlem ya da hazır kaynaklar (TÜİK gibi) kullan.</li><li><b>Veriyi düzenle ve görselleştir:</b> Sıklık tablosu ya da grafik hazırla.</li><li><b>Yorumla:</b> Sonuçlar soruna cevap veriyor mu? Karar ver.</li></ol><div class='box key'><b>İyi bir araştırma sorusu</b>Cevabı tek bir kişiden öğrenilemez; birçok veriye bakmayı gerektirir. \"Ahmet'in en sevdiği renk ne?\" istatistiksel bir soru değildir. \"Sınıfımızdaki öğrencilerin en sevdiği renk hangisi?\" istatistiksel bir sorudur.</div>"
     },
     {
-      "no": 2,
-      "ad": "Veriyi görselleştirme ve yorumlama",
-      "ciktilar": ["MAT.5.5.1 Veriyi uygun görselleştirme aracıyla analiz etme", "MAT.5.5.2 Başkalarının oluşturduğu istatistiksel sonuç ve yorumları tartışma"],
-      "anlatim": [
-        {"b": "Sütun grafiği", "h": "<p>Her kategorinin sıklığı bir sütunun yüksekliğiyle gösterilir. Sütunlar eşit genişlikte ve eşit aralıklıdır; dikey eksen 0'dan başlar ve eşit aralıklarla bölünür.</p><div class='fig'><svg viewBox='0 0 340 210' width='340'><g stroke='currentColor' stroke-width='1.5'><path d='M40 20 V170 H330'/></g><g stroke='var(--line)' stroke-width='1'><path d='M40 140 H330M40 110 H330M40 80 H330M40 50 H330'/></g><g fill='var(--c)'><rect x='60' y='50' width='44' height='120'/><rect x='130' y='90' width='44' height='80'/><rect x='200' y='130' width='44' height='40'/><rect x='270' y='130' width='44' height='40'/></g><g font-family='Lexend' font-size='12' fill='currentColor'><text x='24' y='174'>0</text><text x='24' y='144'>3</text><text x='24' y='114'>6</text><text x='24' y='84'>9</text><text x='18' y='54'>12</text><text x='56' y='190'>Yürüme</text><text x='130' y='190'>Servis</text><text x='196' y='190'>Toplu t.</text><text x='272' y='190'>Araba</text><text x='120' y='206'>Okula geliş şekli</text></g></svg></div>"},
-        {"b": "Nokta grafiği ve daire grafiği", "h": "<ul><li><b>Nokta grafiği:</b> Her veri bir nokta (ya da ×) ile kategori üzerine üst üste konur. Az veride hızlı ve anlaşılırdır.</li><li><b>Daire grafiği:</b> Bütün daire tüm veriyi gösterir; her dilim bir kategorinin bütün içindeki payıdır. \"Yarısı\", \"çeyreği\" gibi oranları görmek için uygundur.</li></ul><div class='fig'><svg viewBox='0 0 220 200' width='220'><g transform='translate(110 100)'><path d='M0 0 L0 -80 A80 80 0 0 1 0 80 Z' fill='var(--c)'/><path d='M0 0 L0 80 A80 80 0 0 1 -80 0 Z' fill='#0e8f7e'/><path d='M0 0 L-80 0 A80 80 0 0 1 0 -80 Z' fill='#ffd84a'/></g><g font-family='Lexend' font-size='13' fill='#fff'><text x='136' y='104'>Yaz</text></g><g font-family='Lexend' font-size='13'><text x='44' y='140' fill='#fff'>Kış</text><text x='50' y='76' fill='#1b2321'>Bahar</text></g></svg></div><p>Bu grafikte öğrencilerin yarısı yazı, çeyreği kışı, çeyreği baharı seçmiştir.</p>"},
-        {"b": "Grafikleri eleştirel okumak", "h": "<p>Başkalarının hazırladığı grafik ve yorumları sorgulamalıyız:</p><ul><li>Dikey eksen 0'dan başlıyor mu? Başlamıyorsa küçük farklar çok büyük görünebilir.</li><li>Veriler kimden, kaç kişiden toplandı? 10 kişiye sorup \"Türkiye'deki çocuklar…\" diye genelleme yapmak yanlıştır (<b>yanlılık</b>).</li><li>Sonuç, grafikteki verilerle gerçekten destekleniyor mu?</li></ul><div class='box warn'><b>Örnek hata</b>Bir reklamda A marka 52, B marka 48 oy almış; eksen 45'ten başlatılınca A'nın sütunu B'ninkinin iki katı gibi görünüyor. Oysa fark yalnızca 4 oydur.</div>"}
-      ],
-      "ornekler": [
-        {"s": "Yukarıdaki sütun grafiğine göre servisle gelen öğrenci sayısı, toplu taşımayla gelenlerin kaç katıdır?", "adim": ["Servis sütunu 6 ile 9 çizgileri arasında, 9'un bir birim altında: 8.", "Toplu taşıma sütunu 4.", "8 ÷ 4 = 2"], "cevap": "2 katı"},
-        {"s": "40 öğrenciyle yapılan bir ankette daire grafiğinin yarısı \"futbol\", çeyreği \"basketbol\", kalan çeyreği \"voleybol\" olarak boyanmıştır. Kaç öğrenci basketbolu seçmiştir?", "adim": ["Çeyrek = {{1/4}}", "40 ÷ 4 = 10"], "cevap": "10 öğrenci"},
-        {"s": "Bir öğrenci, 5 arkadaşına sorduğu ankete dayanarak \"Okulumuzdaki öğrencilerin hepsi en çok matematiği seviyor.\" diyor. Bu yorumu değerlendiriniz.", "adim": ["Okulun tamamı hakkında sonuç çıkarılmış ama yalnızca 5 kişiye sorulmuş.", "Örneklem çok küçük ve okulu temsil etmeyebilir.", "\"Hepsi\" ifadesi verilerle desteklenmiyor."], "cevap": "Yorum hatalıdır (yanlı ve aşırı genelleme)."}
-      ],
-      "test": [
-        {"s": "Bir bütünün parçalarını oran olarak göstermek için en uygun grafik hangisidir?", "o": ["Sütun grafiği", "Daire grafiği", "Nokta grafiği", "Çetele"], "d": 1, "c": "Daire grafiği her kategorinin bütün içindeki payını gösterir."},
-        {"s": "Sütun grafiğinde sütunun yüksekliği neyi gösterir?", "o": ["Kategorinin adını", "Kategorinin sıklığını", "Toplam veri sayısını", "Grafiğin başlığını"], "d": 1, "c": "Yükseklik, o kategorideki veri sayısıdır."},
-        {"s": "Daire grafiğinde bir dilim dairenin yarısını kaplıyor. 60 kişilik bir ankette bu dilim kaç kişiyi gösterir?", "d": ["30"], "num": true, "c": "60'ın yarısı 30."},
-        {"s": "Dikey ekseni 0'dan başlamayan sütun grafikleri farkları olduğundan büyük gösterebilir.", "dy": true, "c": "Eksen kesildiğinde küçük farklar büyük görünür."},
-        {"s": "Nokta grafiğinde \"Kedi\" kategorisinde 7, \"Köpek\" kategorisinde 5, \"Kuş\" kategorisinde 3 nokta var. Toplam kaç kişiye sorulmuştur?", "d": ["15"], "num": true, "c": "7 + 5 + 3 = 15."},
-        {"s": "Bir okulun en sevilen yemeğini bulmak için hangi veri toplama yolu daha az yanlıdır?", "o": ["Yalnızca kendi sınıfındaki 5 kişiye sormak", "Yalnızca futbol takımındakilere sormak", "Her sınıftan rastgele seçilen öğrencilere sormak", "Yalnızca öğretmenlere sormak"], "d": 2, "c": "Farklı sınıflardan rastgele seçilen öğrenciler okulu daha iyi temsil eder."},
-        {"s": "Sütun grafiğinde A: 12, B: 18, C: 6. B kategorisi C'nin kaç katıdır?", "d": ["3"], "num": true, "c": "18 ÷ 6 = 3."},
-        {"s": "Daire grafiğinde dilimlerin tamamı birleşince bütün veriyi gösterir.", "dy": true, "c": "Daire bütünü, yani %100'ü gösterir."}
-      ]
+     "b": "Kategorik veri",
+     "h": "<p>Sayı değil, grup ya da isim bildiren verilere <b>kategorik veri</b> denir: en sevilen spor, göz rengi, okula geliş şekli, doğduğu mevsim. Her cevap bir kategoriye yerleştirilir.</p><p>Anket sorusunda seçenekler açık ve eksiksiz olmalıdır. Örneğin \"Okula nasıl geliyorsun? ☐ Yürüyerek ☐ Servisle ☐ Toplu taşımayla ☐ Aile aracıyla ☐ Diğer\".</p>"
+    },
+    {
+     "b": "Sıklık tablosu",
+     "h": "<p>Her kategoride kaç veri olduğunu gösteren tabloya <b>sıklık tablosu</b>, her kategorideki veri sayısına <b>sıklık</b> denir. Önce çetele tutulur (çentikler beşerli gruplanır), sonra sayılır.</p><div class='scroll'><table class='t'><tr><th>Okula geliş</th><th>Çetele</th><th>Sıklık</th></tr><tr><td>Yürüyerek</td><td>||||| ||||| ||</td><td>12</td></tr><tr><td>Servisle</td><td>||||| |||</td><td>8</td></tr><tr><td>Toplu taşıma</td><td>||||</td><td>4</td></tr><tr><td>Aile aracı</td><td>||||</td><td>4</td></tr><tr><th>Toplam</th><td></td><th>28</th></tr></table></div><p>Bu sınıfta en çok yürüyerek gelinmektedir. Sıklıkların toplamı, veri sayısına (28 öğrenci) eşittir.</p>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bir kütüphanede bir hafta boyunca ödünç alınan kitaplar: Roman 24, Hikâye 18, Bilim 12, Şiir 6. Bu veriler daire grafiğiyle gösterilirse romanın dilimi dairenin kaçta kaçı olur?", "adim": ["Toplam: 24 + 18 + 12 + 6 = 60", "Roman: {{24/60}}", "Sadeleştir (12'ye böl): {{2/5}}"], "cevap": "{{2/5}}"},
-    {"s": "Bir araştırmacı \"Şehrimizdeki insanlar en çok basketbolu seviyor.\" sonucuna, bir basketbol maçının çıkışında yaptığı ankete dayanarak ulaşmıştır. Bu sonuç güvenilir midir?", "adim": ["Anket yalnızca basketbol maçına gelenlerle yapılmış.", "Bu kişiler basketbolu sevme eğilimindedir: örneklem yanlıdır.", "Şehrin geneli hakkında güvenilir sonuç çıkarılamaz."], "cevap": "Hayır, örneklem yanlıdır."},
-    {"s": "Bir sınıfta yapılan ankette sıklıklar şöyle: Elma 9, Muz ?, Çilek 12, Portakal 4. Muzu seçenler, elma ve portakalı seçenlerin toplamından 2 eksiktir. Sınıfta kaç öğrenci vardır?", "adim": ["Elma + Portakal = 9 + 4 = 13", "Muz = 13 − 2 = 11", "Toplam = 9 + 11 + 12 + 4 = 36"], "cevap": "36 öğrenci"}
-  ],
-  "test": [
-    {"s": "Hangisi kategorik veri değildir?", "o": ["Doğduğu ay", "Göz rengi", "Ayakkabı numarası", "En sevdiği hayvan"], "d": 2, "c": "Ayakkabı numarası sayısal bir ölçümdür."},
-    {"s": "Bir ankette 50 kişiye soru sorulmuştur. Sıklıklar 18, 14, ? ve 7'dir. Eksik sıklık kaçtır?", "d": ["11"], "num": true, "c": "50 − (18 + 14 + 7) = 11."},
-    {"s": "Bir daire grafiğinde dilimlerden biri dairenin çeyreğidir. 80 kişilik ankette bu dilim kaç kişidir?", "d": ["20"], "num": true, "c": "80 ÷ 4 = 20."},
-    {"s": "Hangisi istatistiksel araştırma sürecinin adımlarının doğru sırasıdır?", "o": ["Grafik – soru – veri – yorum", "Soru – veri toplama – görselleştirme – yorum", "Veri – soru – yorum – grafik", "Yorum – soru – grafik – veri"], "d": 1, "c": "Önce soru, sonra veri, düzenleme ve yorum gelir."},
-    {"s": "Sütun grafiğinin dikey ekseni 3'er 3'er artıyor. Bir sütun 4. çizgiye kadar uzanıyorsa sıklığı kaçtır?", "d": ["12"], "num": true, "c": "4 × 3 = 12."},
-    {"s": "Bir okul gazetesi, yalnızca 6. sınıflara sorduğu ankete dayanarak \"Okulumuzun en sevilen dersi Fen'dir.\" yazmıştır. Bu yorumdaki sorun nedir?", "o": ["Grafik yanlış çizilmiş", "Veri tüm okulu temsil etmiyor", "Fen dersi yok", "Anket çok uzun"], "d": 1, "c": "Yalnızca bir sınıf düzeyine sorulduğu için sonuç okulun geneline yayılamaz."},
-    {"s": "Sıklık tablosunda en büyük sıklığa sahip kategori, en çok tercih edilen kategoridir.", "dy": true, "c": "Sıklık, tercih sayısını gösterir."},
-    {"s": "A markası 50, B markası 46 oy almıştır. Dikey ekseni 44'ten başlayan grafikte A'nın sütunu B'nin sütunundan yaklaşık kaç kat uzun görünür?", "o": ["Yaklaşık aynı", "3 kat", "10 kat", "50 kat"], "d": 1, "c": "Görünen yükseklikler 50 − 44 = 6 ve 46 − 44 = 2: 3 kat gibi görünür. Gerçekte fark yalnızca 4 oydur."},
-    {"s": "Bir sınıftaki öğrencilerin evcil hayvan tercihleri nokta grafiğinde gösterilmiştir: Kedi ••••••, Köpek ••••, Balık ••. Kediyi seçenler balığı seçenlerden kaç fazladır?", "d": ["4"], "num": true, "c": "6 − 2 = 4."},
-    {"s": "120 kişilik bir ankette daire grafiğinin yarısı \"Evet\", geri kalanının yarısı \"Hayır\" ve kalanı \"Fikrim yok\" olarak gösterilmiştir. \"Fikrim yok\" diyen kaç kişidir?", "d": ["30"], "num": true, "c": "Evet 60, kalan 60'ın yarısı Hayır 30, Fikrim yok 30."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Aşağıdakilerden hangisi istatistiksel bir araştırma sorusudur? A) Okulumuzun kaç kapısı var? B) Okulumuzdaki öğrenciler en çok hangi tür kitabı okuyor? C) Müdürümüzün adı nedir?",
+     "adim": [
+      "A ve C'nin cevabı tek bir bilgidir, veri toplamayı gerektirmez.",
+      "B'de birçok öğrenciden veri toplanmalı ve cevaplar farklı olabilir."
+     ],
+     "cevap": "B"
+    },
+    {
+     "s": "25 kişilik bir sınıfta en sevilen mevsim sorulmuş: İlkbahar 6, Yaz 11, Sonbahar ?, Kış 3. Sonbaharı seçen kaç kişidir ve en az tercih edilen mevsim hangisidir?",
+     "adim": [
+      "Sıklıklar toplamı 25 olmalıdır: 6 + 11 + 3 = 20",
+      "Sonbahar: 25 − 20 = 5",
+      "En küçük sıklık 3: Kış"
+     ],
+     "cevap": "Sonbahar 5 kişi, en az tercih edilen Kış"
+    }
+   ],
+   "test": [
+    {
+     "s": "Hangisi kategorik veridir?",
+     "o": [
+      "Boy uzunluğu",
+      "En sevilen renk",
+      "Yaş",
+      "Ağırlık"
+     ],
+     "d": 1,
+     "c": "Renk bir kategoriyi bildirir; diğerleri sayısal ölçümlerdir."
+    },
+    {
+     "s": "Hangisi istatistiksel bir araştırma sorusudur?",
+     "o": [
+      "Bugün hava kaç derece?",
+      "Sınıfımızdaki öğrencilerin en sevdiği ders hangisi?",
+      "Ayşe kaç yaşında?",
+      "Okulumuz kaç katlı?"
+     ],
+     "d": 1,
+     "c": "Birçok kişiden veri toplanmasını gerektirir ve cevaplar değişkendir."
+    },
+    {
+     "s": "Bir sıklık tablosunda sıklıkların toplamı neye eşittir?",
+     "o": [
+      "En büyük sıklığa",
+      "Kategori sayısına",
+      "Toplam veri sayısına",
+      "En küçük sıklığa"
+     ],
+     "d": 2,
+     "c": "Her veri bir kategoriye girdiği için toplam veri sayısını verir."
+    },
+    {
+     "s": "32 öğrenciden 9'u kırmızı, 12'si mavi, geri kalanı yeşil rengi seçmiştir. Yeşili seçen kaç öğrencidir?",
+     "d": [
+      "11"
+     ],
+     "num": true,
+     "c": "32 − (9 + 12) = 11."
+    },
+    {
+     "s": "Çetelede çentikler beşerli gruplanıyor. 3 tam grup ve 1 çentik hangi sıklığı gösterir?",
+     "d": [
+      "16"
+     ],
+     "num": true,
+     "c": "3 × 5 + 1 = 16."
+    },
+    {
+     "s": "Anketteki seçenekler, verilebilecek bütün cevapları kapsamalıdır; gerekirse \"Diğer\" seçeneği eklenir.",
+     "dy": true,
+     "c": "Böylece her katılımcı bir kategoriye yerleşebilir."
+    },
+    {
+     "s": "Bir araştırmanın ilk adımı hangisidir?",
+     "o": [
+      "Grafik çizmek",
+      "Araştırma sorusu oluşturmak",
+      "Sonuçları sunmak",
+      "Sıklık tablosu yapmak"
+     ],
+     "d": 1,
+     "c": "Önce cevaplanacak soru belirlenir."
+    },
+    {
+     "s": "Sıklık tablosuna göre: Futbol 14, Basketbol 9, Voleybol 9, Yüzme 6. Hangisi doğrudur?",
+     "o": [
+      "En çok basketbol seviliyor",
+      "Basketbol ve voleybolun sıklığı eşit",
+      "Toplam 30 öğrenci var",
+      "Yüzme en çok seviliyor"
+     ],
+     "d": 1,
+     "c": "İkisi de 9. Toplam 38 öğrenci, en çok futbol."
+    },
+    {
+     "s": "Bir grup öğrenciye en sevdikleri meyve sorulmuş ve cevaplar şöyle not edilmiştir:<br><i>çilek, portakal, muz, elma, portakal, muz, muz, çilek, elma, çilek, muz, portakal, muz, çilek, portakal, muz</i><br>En çok tercih edilen cevap hangisidir?",
+     "o": [
+      "elma",
+      "çilek",
+      "portakal",
+      "muz"
+     ],
+     "d": 3,
+     "c": "Sıklık tablosu: portakal 4, elma 2, muz 6, çilek 4. En büyük sıklık 6: muz."
+    },
+    {
+     "s": "\"Ekran süresi\" konusunda araştırma yapmak isteyen bir öğrenci için hangisi uygun bir istatistiksel araştırma sorusudur?",
+     "o": [
+      "Türkiye'nin başkenti neresidir?",
+      "Sınıfımızdaki öğrenciler günde kaç dakika ekran başında geçiriyor?",
+      "Telefonumun ekranı kaç inçtir?",
+      "Okulumuzun adı nedir?"
+     ],
+     "d": 1,
+     "c": "İstatistiksel araştırma sorusu, cevabı kişiden kişiye değişen ve veri toplanarak cevaplanan sorudur. Tek bir cevabı olan sorular bu türden değildir."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Veriyi görselleştirme ve yorumlama",
+   "ciktilar": [
+    "MAT.5.5.1 Veriyi uygun görselleştirme aracıyla analiz etme",
+    "MAT.5.5.2 Başkalarının oluşturduğu istatistiksel sonuç ve yorumları tartışma"
+   ],
+   "anlatim": [
+    {
+     "b": "Sütun grafiği",
+     "h": "<p>Her kategorinin sıklığı bir sütunun yüksekliğiyle gösterilir. Sütunlar eşit genişlikte ve eşit aralıklıdır; dikey eksen 0'dan başlar ve eşit aralıklarla bölünür.</p><div class='fig'><svg viewBox='0 0 340 210' width='340'><g stroke='currentColor' stroke-width='1.5'><path d='M40 20 V170 H330'/></g><g stroke='var(--line)' stroke-width='1'><path d='M40 140 H330M40 110 H330M40 80 H330M40 50 H330'/></g><g fill='var(--c)'><rect x='60' y='50' width='44' height='120'/><rect x='130' y='90' width='44' height='80'/><rect x='200' y='130' width='44' height='40'/><rect x='270' y='130' width='44' height='40'/></g><g font-family='Lexend' font-size='12' fill='currentColor'><text x='24' y='174'>0</text><text x='24' y='144'>3</text><text x='24' y='114'>6</text><text x='24' y='84'>9</text><text x='18' y='54'>12</text><text x='56' y='190'>Yürüme</text><text x='130' y='190'>Servis</text><text x='196' y='190'>Toplu t.</text><text x='272' y='190'>Araba</text><text x='120' y='206'>Okula geliş şekli</text></g></svg></div>"
+    },
+    {
+     "b": "Nokta grafiği ve daire grafiği",
+     "h": "<ul><li><b>Nokta grafiği:</b> Her veri bir nokta (ya da ×) ile kategori üzerine üst üste konur. Az veride hızlı ve anlaşılırdır.</li><li><b>Daire grafiği:</b> Bütün daire tüm veriyi gösterir; her dilim bir kategorinin bütün içindeki payıdır. \"Yarısı\", \"çeyreği\" gibi oranları görmek için uygundur.</li></ul><div class='fig'><svg viewBox='0 0 220 200' width='220'><g transform='translate(110 100)'><path d='M0 0 L0 -80 A80 80 0 0 1 0 80 Z' fill='var(--c)'/><path d='M0 0 L0 80 A80 80 0 0 1 -80 0 Z' fill='#0e8f7e'/><path d='M0 0 L-80 0 A80 80 0 0 1 0 -80 Z' fill='#ffd84a'/></g><g font-family='Lexend' font-size='13' fill='#fff'><text x='136' y='104'>Yaz</text></g><g font-family='Lexend' font-size='13'><text x='44' y='140' fill='#fff'>Kış</text><text x='50' y='76' fill='#1b2321'>Bahar</text></g></svg></div><p>Bu grafikte öğrencilerin yarısı yazı, çeyreği kışı, çeyreği baharı seçmiştir.</p>"
+    },
+    {
+     "b": "Grafikleri eleştirel okumak",
+     "h": "<p>Başkalarının hazırladığı grafik ve yorumları sorgulamalıyız:</p><ul><li>Dikey eksen 0'dan başlıyor mu? Başlamıyorsa küçük farklar çok büyük görünebilir.</li><li>Veriler kimden, kaç kişiden toplandı? 10 kişiye sorup \"Türkiye'deki çocuklar…\" diye genelleme yapmak yanlıştır (<b>yanlılık</b>).</li><li>Sonuç, grafikteki verilerle gerçekten destekleniyor mu?</li></ul><div class='box warn'><b>Örnek hata</b>Bir reklamda A marka 52, B marka 48 oy almış; eksen 45'ten başlatılınca A'nın sütunu B'ninkinin iki katı gibi görünüyor. Oysa fark yalnızca 4 oydur.</div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Yukarıdaki sütun grafiğine göre servisle gelen öğrenci sayısı, toplu taşımayla gelenlerin kaç katıdır?",
+     "adim": [
+      "Servis sütunu 6 ile 9 çizgileri arasında, 9'un bir birim altında: 8.",
+      "Toplu taşıma sütunu 4.",
+      "8 ÷ 4 = 2"
+     ],
+     "cevap": "2 katı"
+    },
+    {
+     "s": "40 öğrenciyle yapılan bir ankette daire grafiğinin yarısı \"futbol\", çeyreği \"basketbol\", kalan çeyreği \"voleybol\" olarak boyanmıştır. Kaç öğrenci basketbolu seçmiştir?",
+     "adim": [
+      "Çeyrek = {{1/4}}",
+      "40 ÷ 4 = 10"
+     ],
+     "cevap": "10 öğrenci"
+    },
+    {
+     "s": "Bir öğrenci, 5 arkadaşına sorduğu ankete dayanarak \"Okulumuzdaki öğrencilerin hepsi en çok matematiği seviyor.\" diyor. Bu yorumu değerlendiriniz.",
+     "adim": [
+      "Okulun tamamı hakkında sonuç çıkarılmış ama yalnızca 5 kişiye sorulmuş.",
+      "Örneklem çok küçük ve okulu temsil etmeyebilir.",
+      "\"Hepsi\" ifadesi verilerle desteklenmiyor."
+     ],
+     "cevap": "Yorum hatalıdır (yanlı ve aşırı genelleme)."
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir bütünün parçalarını oran olarak göstermek için en uygun grafik hangisidir?",
+     "o": [
+      "Sütun grafiği",
+      "Daire grafiği",
+      "Nokta grafiği",
+      "Çetele"
+     ],
+     "d": 1,
+     "c": "Daire grafiği her kategorinin bütün içindeki payını gösterir."
+    },
+    {
+     "s": "Sütun grafiğinde sütunun yüksekliği neyi gösterir?",
+     "o": [
+      "Kategorinin adını",
+      "Kategorinin sıklığını",
+      "Toplam veri sayısını",
+      "Grafiğin başlığını"
+     ],
+     "d": 1,
+     "c": "Yükseklik, o kategorideki veri sayısıdır."
+    },
+    {
+     "s": "Daire grafiğinde bir dilim dairenin yarısını kaplıyor. 60 kişilik bir ankette bu dilim kaç kişiyi gösterir?",
+     "d": [
+      "30"
+     ],
+     "num": true,
+     "c": "60'ın yarısı 30."
+    },
+    {
+     "s": "Dikey ekseni 0'dan başlamayan sütun grafikleri farkları olduğundan büyük gösterebilir.",
+     "dy": true,
+     "c": "Eksen kesildiğinde küçük farklar büyük görünür."
+    },
+    {
+     "s": "Nokta grafiğinde \"Kedi\" kategorisinde 7, \"Köpek\" kategorisinde 5, \"Kuş\" kategorisinde 3 nokta var. Toplam kaç kişiye sorulmuştur?",
+     "d": [
+      "15"
+     ],
+     "num": true,
+     "c": "7 + 5 + 3 = 15."
+    },
+    {
+     "s": "Bir okulun en sevilen yemeğini bulmak için hangi veri toplama yolu daha az yanlıdır?",
+     "o": [
+      "Yalnızca kendi sınıfındaki 5 kişiye sormak",
+      "Yalnızca futbol takımındakilere sormak",
+      "Her sınıftan rastgele seçilen öğrencilere sormak",
+      "Yalnızca öğretmenlere sormak"
+     ],
+     "d": 2,
+     "c": "Farklı sınıflardan rastgele seçilen öğrenciler okulu daha iyi temsil eder."
+    },
+    {
+     "s": "Sütun grafiğinde A: 12, B: 18, C: 6. B kategorisi C'nin kaç katıdır?",
+     "d": [
+      "3"
+     ],
+     "num": true,
+     "c": "18 ÷ 6 = 3."
+    },
+    {
+     "s": "Daire grafiğinde dilimlerin tamamı birleşince bütün veriyi gösterir.",
+     "dy": true,
+     "c": "Daire bütünü, yani %100'ü gösterir."
+    },
+    {
+     "s": "<div class='fig'><b>En sevilen meyve (öğrenci sayısı)</b><svg viewBox='0 0 320 190' width='320' role='img' aria-label='En sevilen meyve (öğrenci sayısı)'><line x1='34' y1='160.0' x2='314' y2='160.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='164.0' font-size='10' text-anchor='end' fill='currentColor'>0</text><line x1='34' y1='111.3' x2='314' y2='111.3' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='115.3' font-size='10' text-anchor='end' fill='currentColor'>5</text><line x1='34' y1='62.7' x2='314' y2='62.7' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='66.7' font-size='10' text-anchor='end' fill='currentColor'>10</text><line x1='34' y1='14.0' x2='314' y2='14.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='18.0' font-size='10' text-anchor='end' fill='currentColor'>15</text><rect x='47.8' y='140.5' width='41.4' height='19.5' fill='var(--c)' rx='2'/><text x='68.5' y='136.5' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>2</text><text x='68.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>çilek</text><rect x='116.8' y='62.7' width='41.4' height='97.3' fill='var(--c)' rx='2'/><text x='137.5' y='58.7' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>10</text><text x='137.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>elma</text><rect x='185.8' y='23.7' width='41.4' height='136.3' fill='var(--c)' rx='2'/><text x='206.5' y='19.7' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>14</text><text x='206.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>kiraz</text><rect x='254.8' y='72.4' width='41.4' height='87.6' fill='var(--c)' rx='2'/><text x='275.5' y='68.4' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>9</text><text x='275.5' y='174' font-size='10' text-anchor='middle' fill='currentColor'>muz</text><line x1='34' y1='160' x2='314' y2='160' stroke='currentColor'/></svg></div>Grafiğe göre kiraz seçen öğrenci sayısı, muz seçenlerden kaç fazladır?",
+     "o": [
+      "5",
+      "23",
+      "14",
+      "9"
+     ],
+     "d": 0,
+     "c": "14 − 9 = 5."
+    },
+    {
+     "s": "<div class='fig'><b>Kütüphaneden ödünç alınan kitap sayısı</b><svg viewBox='0 0 320 190' width='320' role='img' aria-label='Kütüphaneden ödünç alınan kitap sayısı'><line x1='34' y1='160.0' x2='314' y2='160.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='164.0' font-size='10' text-anchor='end' fill='currentColor'>0</text><line x1='34' y1='111.3' x2='314' y2='111.3' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='115.3' font-size='10' text-anchor='end' fill='currentColor'>5</text><line x1='34' y1='62.7' x2='314' y2='62.7' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='66.7' font-size='10' text-anchor='end' fill='currentColor'>10</text><line x1='34' y1='14.0' x2='314' y2='14.0' stroke='currentColor' stroke-opacity='.15'/><text x='30' y='18.0' font-size='10' text-anchor='end' fill='currentColor'>15</text><rect x='45.0' y='91.9' width='33.1' height='68.1' fill='var(--c)' rx='2'/><text x='61.6' y='87.9' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>7</text><text x='61.6' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Pzt</text><rect x='100.2' y='111.3' width='33.1' height='48.7' fill='var(--c)' rx='2'/><text x='116.8' y='107.3' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>5</text><text x='116.8' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Salı</text><rect x='155.4' y='23.7' width='33.1' height='136.3' fill='var(--c)' rx='2'/><text x='172.0' y='19.7' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>14</text><text x='172.0' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Çrş</text><rect x='210.6' y='33.5' width='33.1' height='126.5' fill='var(--c)' rx='2'/><text x='227.2' y='29.5' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>13</text><text x='227.2' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Prş</text><rect x='265.8' y='52.9' width='33.1' height='107.1' fill='var(--c)' rx='2'/><text x='282.4' y='48.9' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>11</text><text x='282.4' y='174' font-size='10' text-anchor='middle' fill='currentColor'>Cuma</text><line x1='34' y1='160' x2='314' y2='160' stroke='currentColor'/></svg></div>Grafiğe göre en büyük değer ile en küçük değer arasındaki fark kaçtır?",
+     "o": [
+      "14",
+      "19",
+      "50",
+      "9"
+     ],
+     "d": 3,
+     "c": "En büyük 14, en küçük 5: 14 − 5 = 9."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir kütüphanede bir hafta boyunca ödünç alınan kitaplar: Roman 24, Hikâye 18, Bilim 12, Şiir 6. Bu veriler daire grafiğiyle gösterilirse romanın dilimi dairenin kaçta kaçı olur?",
+   "adim": [
+    "Toplam: 24 + 18 + 12 + 6 = 60",
+    "Roman: {{24/60}}",
+    "Sadeleştir (12'ye böl): {{2/5}}"
+   ],
+   "cevap": "{{2/5}}"
+  },
+  {
+   "s": "Bir araştırmacı \"Şehrimizdeki insanlar en çok basketbolu seviyor.\" sonucuna, bir basketbol maçının çıkışında yaptığı ankete dayanarak ulaşmıştır. Bu sonuç güvenilir midir?",
+   "adim": [
+    "Anket yalnızca basketbol maçına gelenlerle yapılmış.",
+    "Bu kişiler basketbolu sevme eğilimindedir: örneklem yanlıdır.",
+    "Şehrin geneli hakkında güvenilir sonuç çıkarılamaz."
+   ],
+   "cevap": "Hayır, örneklem yanlıdır."
+  },
+  {
+   "s": "Bir sınıfta yapılan ankette sıklıklar şöyle: Elma 9, Muz ?, Çilek 12, Portakal 4. Muzu seçenler, elma ve portakalı seçenlerin toplamından 2 eksiktir. Sınıfta kaç öğrenci vardır?",
+   "adim": [
+    "Elma + Portakal = 9 + 4 = 13",
+    "Muz = 13 − 2 = 11",
+    "Toplam = 9 + 11 + 12 + 4 = 36"
+   ],
+   "cevap": "36 öğrenci"
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi kategorik veri değildir?",
+   "o": [
+    "Doğduğu ay",
+    "Göz rengi",
+    "Ayakkabı numarası",
+    "En sevdiği hayvan"
+   ],
+   "d": 2,
+   "c": "Ayakkabı numarası sayısal bir ölçümdür."
+  },
+  {
+   "s": "Bir ankette 50 kişiye soru sorulmuştur. Sıklıklar 18, 14, ? ve 7'dir. Eksik sıklık kaçtır?",
+   "d": [
+    "11"
+   ],
+   "num": true,
+   "c": "50 − (18 + 14 + 7) = 11."
+  },
+  {
+   "s": "Bir daire grafiğinde dilimlerden biri dairenin çeyreğidir. 80 kişilik ankette bu dilim kaç kişidir?",
+   "d": [
+    "20"
+   ],
+   "num": true,
+   "c": "80 ÷ 4 = 20."
+  },
+  {
+   "s": "Hangisi istatistiksel araştırma sürecinin adımlarının doğru sırasıdır?",
+   "o": [
+    "Grafik – soru – veri – yorum",
+    "Soru – veri toplama – görselleştirme – yorum",
+    "Veri – soru – yorum – grafik",
+    "Yorum – soru – grafik – veri"
+   ],
+   "d": 1,
+   "c": "Önce soru, sonra veri, düzenleme ve yorum gelir."
+  },
+  {
+   "s": "Sütun grafiğinin dikey ekseni 3'er 3'er artıyor. Bir sütun 4. çizgiye kadar uzanıyorsa sıklığı kaçtır?",
+   "d": [
+    "12"
+   ],
+   "num": true,
+   "c": "4 × 3 = 12."
+  },
+  {
+   "s": "Bir okul gazetesi, yalnızca 6. sınıflara sorduğu ankete dayanarak \"Okulumuzun en sevilen dersi Fen'dir.\" yazmıştır. Bu yorumdaki sorun nedir?",
+   "o": [
+    "Grafik yanlış çizilmiş",
+    "Veri tüm okulu temsil etmiyor",
+    "Fen dersi yok",
+    "Anket çok uzun"
+   ],
+   "d": 1,
+   "c": "Yalnızca bir sınıf düzeyine sorulduğu için sonuç okulun geneline yayılamaz."
+  },
+  {
+   "s": "Sıklık tablosunda en büyük sıklığa sahip kategori, en çok tercih edilen kategoridir.",
+   "dy": true,
+   "c": "Sıklık, tercih sayısını gösterir."
+  },
+  {
+   "s": "A markası 50, B markası 46 oy almıştır. Dikey ekseni 44'ten başlayan grafikte A'nın sütunu B'nin sütunundan yaklaşık kaç kat uzun görünür?",
+   "o": [
+    "Yaklaşık aynı",
+    "3 kat",
+    "10 kat",
+    "50 kat"
+   ],
+   "d": 1,
+   "c": "Görünen yükseklikler 50 − 44 = 6 ve 46 − 44 = 2: 3 kat gibi görünür. Gerçekte fark yalnızca 4 oydur."
+  },
+  {
+   "s": "Bir sınıftaki öğrencilerin evcil hayvan tercihleri nokta grafiğinde gösterilmiştir: Kedi ••••••, Köpek ••••, Balık ••. Kediyi seçenler balığı seçenlerden kaç fazladır?",
+   "d": [
+    "4"
+   ],
+   "num": true,
+   "c": "6 − 2 = 4."
+  },
+  {
+   "s": "120 kişilik bir ankette daire grafiğinin yarısı \"Evet\", geri kalanının yarısı \"Hayır\" ve kalanı \"Fikrim yok\" olarak gösterilmiştir. \"Fikrim yok\" diyen kaç kişidir?",
+   "d": [
+    "30"
+   ],
+   "num": true,
+   "c": "Evet 60, kalan 60'ın yarısı Hayır 30, Fikrim yok 30."
+  }
+ ]
 }

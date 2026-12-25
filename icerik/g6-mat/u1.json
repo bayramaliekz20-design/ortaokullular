@@ -102,6 +102,50 @@
      ],
      "c": "En büyük çarpan sayının kendisidir: 20.",
      "num": true
+    },
+    {
+     "s": "39 ile 81 arasında (39 ve 81 dahil) 11'in kaç tane katı vardır?",
+     "o": [
+      "3",
+      "5",
+      "6",
+      "4"
+     ],
+     "d": 3,
+     "c": "81 ÷ 11 = 7 ve 38 ÷ 11 = 3 (tam kısımlar). 7 − 3 = 4."
+    },
+    {
+     "s": "24 sayısının kaç tane çarpanı (pozitif böleni) vardır?",
+     "o": [
+      "6",
+      "4",
+      "9",
+      "8"
+     ],
+     "d": 3,
+     "c": "Çarpanlar: 1, 2, 3, 4, 6, 8, 12, 24. Toplam 8 tane."
+    },
+    {
+     "s": "59 ile 124 arasında (59 ve 124 dahil) 8'in kaç tane katı vardır?",
+     "o": [
+      "9",
+      "7",
+      "8",
+      "10"
+     ],
+     "d": 2,
+     "c": "124 ÷ 8 = 15 ve 58 ÷ 8 = 7 (tam kısımlar). 15 − 7 = 8."
+    },
+    {
+     "s": "30 sayısının kaç tane çarpanı (pozitif böleni) vardır?",
+     "o": [
+      "4",
+      "8",
+      "9",
+      "6"
+     ],
+     "d": 1,
+     "c": "Çarpanlar: 1, 2, 3, 5, 6, 10, 15, 30. Toplam 8 tane."
     }
    ]
   },
@@ -195,6 +239,50 @@
      ],
      "c": "3 + A + 4 = 9 → A = 2.",
      "num": true
+    },
+    {
+     "s": "84□5 sayısı 3 ile tam bölünebildiğine göre □ yerine kaç farklı rakam yazılabilir?",
+     "o": [
+      "3",
+      "4",
+      "7",
+      "2"
+     ],
+     "d": 0,
+     "c": "Rakamlar toplamı 3'ün katı olmalı. Bilinenlerin toplamı 17; uygun rakamlar: 1, 4, 7 (3 tane)."
+    },
+    {
+     "s": "Aşağıdaki sayılardan hangisi 2 ile tam bölünür?",
+     "o": [
+      "8 796",
+      "9 667",
+      "6 591",
+      "8 355"
+     ],
+     "d": 0,
+     "c": "2 ile bölünebilen sayının birler basamağı çift olmalıdır. 8 796 bu kurala uyar."
+    },
+    {
+     "s": "Dört basamaklı 454□ sayısı 9 ile tam bölünebildiğine göre □ yerine hangi rakam gelmelidir?",
+     "o": [
+      "2",
+      "8",
+      "5",
+      "4"
+     ],
+     "d": 2,
+     "c": "9 ile bölünebilmek için rakamlar toplamı 9'un katı olmalı. Bilinen rakamlar toplamı 13; 13 + 5 = 18."
+    },
+    {
+     "s": "78□3 sayısı 3 ile tam bölünebildiğine göre □ yerine kaç farklı rakam yazılabilir?",
+     "o": [
+      "5",
+      "6",
+      "3",
+      "4"
+     ],
+     "d": 3,
+     "c": "Rakamlar toplamı 3'ün katı olmalı. Bilinenlerin toplamı 18; uygun rakamlar: 0, 3, 6, 9 (4 tane)."
     }
    ]
   },
@@ -288,6 +376,50 @@
      ],
      "c": "45 = 3² × 5; 3 + 5 = 8.",
      "num": true
+    },
+    {
+     "s": "216 sayısının asal çarpanlarına ayrılmış biçimi hangisidir?",
+     "o": [
+      "2<sup>3</sup> · 3<sup>3</sup>",
+      "2<sup>3</sup> · 3<sup>4</sup>",
+      "2<sup>2</sup> · 3<sup>4</sup>",
+      "2<sup>4</sup> · 3<sup>3</sup>"
+     ],
+     "d": 0,
+     "c": "216 sayısını sırayla asal sayılara böl: 2'ye 3 kez, 3'e 3 kez. 216 = 2<sup>3</sup> · 3<sup>3</sup>."
+    },
+    {
+     "s": "30 sayısının farklı asal çarpanlarının toplamı kaçtır?",
+     "o": [
+      "3",
+      "9",
+      "10",
+      "11"
+     ],
+     "d": 2,
+     "c": "30 sayısının asal çarpanları: 2, 3, 5. Toplam 10."
+    },
+    {
+     "s": "Aşağıdakilerden hangisi asal sayıdır?",
+     "o": [
+      "57",
+      "91",
+      "81",
+      "53"
+     ],
+     "d": 3,
+     "c": "Asal sayının yalnızca iki çarpanı vardır: 1 ve kendisi. 53 böyledir. 81 = 3 · 27, 91 = 7 · 13, 57 = 3 · 19."
+    },
+    {
+     "s": "432 sayısının asal çarpanlarına ayrılmış biçimi hangisidir?",
+     "o": [
+      "2<sup>4</sup> · 3<sup>3</sup>",
+      "2<sup>5</sup> · 3<sup>3</sup>",
+      "2<sup>3</sup> · 3<sup>4</sup>",
+      "2<sup>4</sup> · 3<sup>4</sup>"
+     ],
+     "d": 0,
+     "c": "432 sayısını sırayla asal sayılara böl: 2'ye 4 kez, 3'e 3 kez. 432 = 2<sup>4</sup> · 3<sup>3</sup>."
     }
    ]
   },
@@ -382,6 +514,50 @@
      ],
      "c": "8: 8, 16, 24, 32, 40; 10: 10, 20, 30, 40.",
      "num": true
+    },
+    {
+     "s": "Bir duraktan A otobüsü 19 dakikada bir, B otobüsü 12 dakikada bir kalkıyor. İki otobüs saat 9.00'da birlikte kalktıktan sonra ilk kez kaç dakika sonra yine birlikte kalkar?",
+     "o": [
+      "228",
+      "19",
+      "31",
+      "247"
+     ],
+     "d": 0,
+     "c": "Birlikte kalkış süresi EKOK(19, 12) = 228 dakikadır."
+    },
+    {
+     "s": "EBOB(48, 41) kaçtır?",
+     "o": [
+      "1 968",
+      "2",
+      "41",
+      "1"
+     ],
+     "d": 3,
+     "c": "EBOB(48, 41) = 1, EKOK(48, 41) = 1968. (EBOB · EKOK = 48 · 41 = 1968.)"
+    },
+    {
+     "s": "Uzunlukları 49 cm ve 56 cm olan iki tahta, hiç artmayacak şekilde eşit uzunlukta parçalara ayrılacaktır. Parçalar mümkün olan en uzun boyda olursa toplam kaç parça elde edilir?",
+     "o": [
+      "15",
+      "392",
+      "7",
+      "17"
+     ],
+     "d": 0,
+     "c": "Parça boyu EBOB(49, 56) = 7 cm. Parça sayısı: 49 ÷ 7 + 56 ÷ 7 = 7 + 8 = 15."
+    },
+    {
+     "s": "Bir duraktan A otobüsü 9 dakikada bir, B otobüsü 19 dakikada bir kalkıyor. İki otobüs saat 10.00'da birlikte kalktıktan sonra ilk kez kaç dakika sonra yine birlikte kalkar?",
+     "o": [
+      "171",
+      "28",
+      "19",
+      "190"
+     ],
+     "d": 0,
+     "c": "Birlikte kalkış süresi EKOK(9, 19) = 171 dakikadır."
     }
    ]
   }

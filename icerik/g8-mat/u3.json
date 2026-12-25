@@ -124,6 +124,28 @@
      ],
      "num": true,
      "c": "16 < x < 25, en büyük x = 24."
+    },
+    {
+     "s": "Alanı 529 m² olan kare biçimindeki bir odanın çevresi kaç metredir?",
+     "o": [
+      "23",
+      "96",
+      "46",
+      "92"
+     ],
+     "d": 3,
+     "c": "Kenar = √529 = 23 m. Çevre = 4 · 23 = 92 m."
+    },
+    {
+     "s": "√77 hangi iki ardışık doğal sayı arasındadır?",
+     "o": [
+      "8 ile 9",
+      "38 ile 39",
+      "7 ile 8",
+      "9 ile 10"
+     ],
+     "d": 0,
+     "c": "8² = 64 &lt; 77 &lt; 81 = 9² olduğundan 8 &lt; √77 &lt; 9."
     }
    ]
   },
@@ -255,6 +277,28 @@
      ],
      "num": true,
      "c": "4 × 3 = 12."
+    },
+    {
+     "s": "√5 + √80 − √20 işleminin sonucu hangisidir?",
+     "o": [
+      "7√5",
+      "4√5",
+      "3√5",
+      "√65"
+     ],
+     "d": 2,
+     "c": "Her terimi sadeleştir: √5 + 4√5 − 2√5. Kökler aynı olduğu için katsayılar toplanır: 3√5. Kökün içleri toplanamaz."
+    },
+    {
+     "s": "√252 ifadesi a√b biçiminde yazıldığında a + b kaçtır? (b en küçük doğal sayı)",
+     "o": [
+      "252",
+      "13",
+      "42",
+      "43"
+     ],
+     "d": 1,
+     "c": "√252 = √(36 · 7) = 6√7. a + b = 6 + 7 = 13."
     }
    ]
   },
@@ -375,6 +419,28 @@
      "s": "0,4 sayısının karekökü rasyonel bir sayıdır.",
      "dy": false,
      "c": "0,4 = {{40/100}}; 40 tam kare değil, √0,4 irrasyoneldir."
+    },
+    {
+     "s": "Aşağıdakilerden hangisi <b>irrasyonel</b> bir sayıdır?",
+     "o": [
+      "√0,36",
+      "√3",
+      "−{{64/7}}",
+      "√16"
+     ],
+     "d": 1,
+     "c": "√16 = 4, √0,36 = 0,6 ve −{{64/7}} kesir olarak yazılabilir (rasyonel). 3 tam kare olmadığından √3 irrasyoneldir."
+    },
+    {
+     "s": "√0,0004 ifadesinin değeri kaçtır?",
+     "o": [
+      "0,0002",
+      "0,02",
+      "0,2",
+      "0,002"
+     ],
+     "d": 1,
+     "c": "0,0004 = 4/10000 ⇒ √0,0004 = √4 / √10000 = 2/100 = 0,02."
     }
    ]
   }

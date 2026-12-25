@@ -100,6 +100,50 @@
      ],
      "c": "180 − 55.",
      "num": true
+    },
+    {
+     "s": "d₁ ∥ d₂ doğrularını bir kesen kesiyor. Yöndeş iki açının ölçüleri (2x + 36)° ve (3x − 25)° olduğuna göre x kaçtır?",
+     "o": [
+      "66",
+      "11",
+      "61",
+      "158"
+     ],
+     "d": 2,
+     "c": "Yöndeş açılar eşittir: 2x + 36 = 3x − 25 ⇒ x = 36 + 25 = 61."
+    },
+    {
+     "s": "d₁ ∥ d₂ doğrularını bir k doğrusu kesiyor. Oluşan açılardan biri 40° ise bu açının dış ters açısı kaç derecedir?",
+     "o": [
+      "41",
+      "50",
+      "40",
+      "140"
+     ],
+     "d": 2,
+     "c": "Paralel iki doğru bir kesenle kesildiğinde yöndeş, iç ters ve dış ters açılar eşittir; karşı durumlu açılar bütünlerdir (toplamı 180°). Dış ters açı: 40°."
+    },
+    {
+     "s": "d₁ ∥ d₂ doğrularını bir kesen kesiyor. Yöndeş iki açının ölçüleri (2x + 19)° ve (3x − 30)° olduğuna göre x kaçtır?",
+     "o": [
+      "54",
+      "49",
+      "117",
+      "11"
+     ],
+     "d": 1,
+     "c": "Yöndeş açılar eşittir: 2x + 19 = 3x − 30 ⇒ x = 19 + 30 = 49."
+    },
+    {
+     "s": "d₁ ∥ d₂ doğrularını bir k doğrusu kesiyor. Oluşan açılardan biri 35° ise bu açının yöndeş açısı kaç derecedir?",
+     "o": [
+      "55",
+      "145",
+      "45",
+      "35"
+     ],
+     "d": 3,
+     "c": "Paralel iki doğru bir kesenle kesildiğinde yöndeş, iç ters ve dış ters açılar eşittir; karşı durumlu açılar bütünlerdir (toplamı 180°). Yöndeş açı: 35°."
     }
    ]
   },
@@ -186,6 +230,50 @@
      ],
      "c": "Dikdörtgenin köşegenleri eşittir.",
      "num": true
+    },
+    {
+     "s": "Bir paralelkenarın bir iç açısının ölçüsü 55° olarak verilmiştir. Bu açının komşusu olan açı kaç derecedir?",
+     "o": [
+      "90",
+      "55",
+      "305",
+      "125"
+     ],
+     "d": 3,
+     "c": "Paralelkenarda karşılıklı açılar eşit, komşu açılar bütünlerdir (toplamı 180°)."
+    },
+    {
+     "s": "Bir paralelkenarin köşegenleri için en doğru ifade hangisidir?",
+     "o": [
+      "Köşegenleri eşit uzunlukta ve birbirine diktir.",
+      "Köşegenleri birbirine diktir.",
+      "Köşegenleri eşit uzunluktadır.",
+      "Köşegenleri birbirini ortalar."
+     ],
+     "d": 3,
+     "c": "Paralelkenarın köşegenleri birbirini ortalar; dikdörtgende ayrıca eşittir; eşkenar dörtgende diktir; karede hem eşit hem diktir."
+    },
+    {
+     "s": "Bir dörtgenin üç iç açısının ölçüleri 93°, 127° ve 105° olarak verilmiştir. Dördüncü açının ölçüsü kaç derecedir?",
+     "o": [
+      "55",
+      "36",
+      "25",
+      "35"
+     ],
+     "d": 3,
+     "c": "Dörtgenin iç açıları toplamı 360°'dir: 360 − (93 + 127 + 105) = 35°."
+    },
+    {
+     "s": "Bir paralelkenarın bir iç açısının ölçüsü 85° olarak verilmiştir. Bu açının komşusu olan açı kaç derecedir?",
+     "o": [
+      "275",
+      "95",
+      "85",
+      "90"
+     ],
+     "d": 1,
+     "c": "Paralelkenarda karşılıklı açılar eşit, komşu açılar bütünlerdir (toplamı 180°)."
     }
    ]
   },
@@ -278,6 +366,50 @@
      ],
      "c": "(180 − 100) ÷ 2.",
      "num": true
+    },
+    {
+     "s": "İkizkenar bir üçgenin tepe açısı 92° olarak verilmiştir. Taban açılarından biri kaç derecedir?",
+     "o": [
+      "44",
+      "88",
+      "54",
+      "92"
+     ],
+     "d": 0,
+     "c": "Taban açıları eşittir: (180 − 92) ÷ 2 = 44°."
+    },
+    {
+     "s": "Bir üçgenin iki iç açısı 50° ve 76° olarak verilmiştir. Üçüncü köşedeki dış açı kaç derecedir?",
+     "o": [
+      "126",
+      "234",
+      "54",
+      "26"
+     ],
+     "d": 0,
+     "c": "Dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir: 50 + 76 = 126°."
+    },
+    {
+     "s": "Bir üçgenin iki iç açısı 80° ve 50° olarak verilmiştir. Üçüncü açısı kaç derecedir?",
+     "o": [
+      "50",
+      "230",
+      "130",
+      "40"
+     ],
+     "d": 0,
+     "c": "Üçgenin iç açıları toplamı 180°: 180 − (80 + 50) = 50°."
+    },
+    {
+     "s": "İkizkenar bir üçgenin tepe açısı 88° olarak verilmiştir. Taban açılarından biri kaç derecedir?",
+     "o": [
+      "46",
+      "88",
+      "92",
+      "56"
+     ],
+     "d": 0,
+     "c": "Taban açıları eşittir: (180 − 88) ÷ 2 = 46°."
     }
    ]
   }

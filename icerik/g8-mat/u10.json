@@ -1,49 +1,252 @@
 {
-  "no": 10,
-  "ad": "Eşlik ve Benzerlik",
-  "saat": 6,
-  "ciktilar": ["M.8.3.3.1", "M.8.3.3.2"],
-  "konular": [
+ "no": 10,
+ "ad": "Eşlik ve Benzerlik",
+ "saat": 6,
+ "ciktilar": [
+  "M.8.3.3.1",
+  "M.8.3.3.2"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Eş ve benzer şekiller",
+   "ciktilar": [
+    "M.8.3.3.1 Eş ve benzer şekillerin kenar ve açı özelliklerini belirler",
+    "M.8.3.3.2 Benzer çokgenlerin benzerlik oranını belirler, bir çokgene eş ve benzer çokgenler oluşturur"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Eş ve benzer şekiller",
-      "ciktilar": ["M.8.3.3.1 Eş ve benzer şekillerin kenar ve açı özelliklerini belirler", "M.8.3.3.2 Benzer çokgenlerin benzerlik oranını belirler, bir çokgene eş ve benzer çokgenler oluşturur"],
-      "anlatim": [
-        {"b": "Eşlik", "h": "<p>Biçimleri ve boyutları aynı olan şekillere <b>eş</b> denir (≅). Eş şekillerde karşılıklı kenarlar eşit uzunlukta, karşılıklı açılar eşit ölçüdedir. Biri diğerinin üzerine tam olarak kapanır.</p>"},
-        {"b": "Benzerlik ve benzerlik oranı", "h": "<p>Biçimleri aynı, boyutları farklı olabilen şekillere <b>benzer</b> denir (∼). İki çokgenin benzer olması için:</p><ol><li>Karşılıklı açıları <b>eşit</b>,</li><li>Karşılıklı kenarları <b>orantılı</b> olmalıdır.</li></ol><div class='fig'><svg viewBox='0 0 260 110' width='260'><polygon points='10,100 70,100 10,60' fill='#cfe8ff' stroke='#333'/><text x='35' y='108' font-size='10'>3</text><text x='0' y='84' font-size='10'>2</text><polygon points='110,100 230,100 110,20' fill='#ffe9a8' stroke='#333'/><text x='165' y='108' font-size='10'>6</text><text x='98' y='64' font-size='10'>4</text></svg></div><p>Küçük üçgenin kenarları 2 ve 3, büyüğünkü 4 ve 6 → oran {{4/2}} = {{6/3}} = <b>2</b>. Bu orana <b>benzerlik oranı</b> denir.</p><div class='box key'><b>Bilgi</b>Eş şekiller aynı zamanda benzerdir (oran 1). Tüm kareler, tüm eşkenar üçgenler ve tüm daireler birbirine benzerdir. Dikdörtgenler her zaman benzer değildir.</div>"},
-        {"b": "Benzer şekillerde çevre", "h": "<p>Benzerlik oranı k ise çevrelerin oranı da <b>k</b>'dir. Kenarı 3 cm olan kareyle kenarı 6 cm olan kare benzerdir (k = 2); çevreleri 12 ve 24 cm.</p>"}
-      ],
-      "ornekler": [
-        {"s": "ABC ∼ DEF ve AB = 4, BC = 6, DE = 10 ise EF kaçtır?", "adim": ["Benzerlik oranı {{DE/AB}} = {{10/4}} = 2,5", "EF = 6 · 2,5"], "cevap": "15"},
-        {"s": "Boyutları 4 cm × 6 cm olan fotoğraf, benzerliği bozulmadan büyütülüyor. Kısa kenarı 10 cm olursa uzun kenarı kaç cm olur?", "adim": ["Oran {{10/4}} = 2,5", "6 · 2,5"], "cevap": "15 cm"}
-      ],
-      "test": [
-        {"s": "Benzer iki üçgende karşılıklı açılar için hangisi doğrudur?", "o": ["Eşittir", "Orantılıdır ama farklıdır", "Toplamları 180°'dir", "İlişkisizdir"], "d": 0, "c": "Açılar korunur."},
-        {"s": "Bütün dikdörtgenler birbirine benzerdir.", "dy": false, "c": "2×3 ile 2×5 benzer değil."},
-        {"s": "Kenarları 3, 4, 5 olan üçgene benzer bir üçgenin en kısa kenarı 9 ise en uzun kenarı kaçtır?", "d": ["15"], "num": true, "c": "Oran 3."},
-        {"s": "İki kare için benzerlik oranı 3 ise çevreleri oranı kaçtır?", "d": ["3"], "num": true, "c": "Çevre oranı = benzerlik oranı."},
-        {"s": "Eş şekillerin benzerlik oranı kaçtır?", "o": ["0", "1", "2", "Belirlenemez"], "d": 1, "c": "Kenarlar aynı."},
-        {"s": "Hangileri her zaman benzerdir?", "o": ["İki dikdörtgen", "İki ikizkenar üçgen", "İki eşkenar üçgen", "İki paralelkenar"], "d": 2, "c": "Açıları hep 60°."},
-        {"s": "1 : 50 ölçekli bir maketteki 8 cm'lik duvarın gerçek uzunluğu kaç metredir?", "d": ["4"], "num": true, "c": "400 cm."},
-        {"s": "Benzer iki çokgenden birinin kenarları 2 katına çıkarsa açıları da 2 katına çıkar.", "dy": false, "c": "Açılar değişmez."}
-      ]
+     "b": "Eşlik",
+     "h": "<p>Biçimleri ve boyutları aynı olan şekillere <b>eş</b> denir (≅). Eş şekillerde karşılıklı kenarlar eşit uzunlukta, karşılıklı açılar eşit ölçüdedir. Biri diğerinin üzerine tam olarak kapanır.</p>"
+    },
+    {
+     "b": "Benzerlik ve benzerlik oranı",
+     "h": "<p>Biçimleri aynı, boyutları farklı olabilen şekillere <b>benzer</b> denir (∼). İki çokgenin benzer olması için:</p><ol><li>Karşılıklı açıları <b>eşit</b>,</li><li>Karşılıklı kenarları <b>orantılı</b> olmalıdır.</li></ol><div class='fig'><svg viewBox='0 0 260 110' width='260'><polygon points='10,100 70,100 10,60' fill='#cfe8ff' stroke='#333'/><text x='35' y='108' font-size='10'>3</text><text x='0' y='84' font-size='10'>2</text><polygon points='110,100 230,100 110,20' fill='#ffe9a8' stroke='#333'/><text x='165' y='108' font-size='10'>6</text><text x='98' y='64' font-size='10'>4</text></svg></div><p>Küçük üçgenin kenarları 2 ve 3, büyüğünkü 4 ve 6 → oran {{4/2}} = {{6/3}} = <b>2</b>. Bu orana <b>benzerlik oranı</b> denir.</p><div class='box key'><b>Bilgi</b>Eş şekiller aynı zamanda benzerdir (oran 1). Tüm kareler, tüm eşkenar üçgenler ve tüm daireler birbirine benzerdir. Dikdörtgenler her zaman benzer değildir.</div>"
+    },
+    {
+     "b": "Benzer şekillerde çevre",
+     "h": "<p>Benzerlik oranı k ise çevrelerin oranı da <b>k</b>'dir. Kenarı 3 cm olan kareyle kenarı 6 cm olan kare benzerdir (k = 2); çevreleri 12 ve 24 cm.</p>"
     }
-  ],
-  "ornekler": [
-    {"s": "Boyu 1,5 m olan bir öğrencinin gölgesi 2 m iken aynı anda bir ağacın gölgesi 12 m'dir. Ağacın boyu kaç metredir?", "adim": ["Güneş ışınları aynı açıyla gelir: üçgenler benzer", "{{h/12}} = {{1,5/2}}", "h = 9"], "cevap": "9 m"},
-    {"s": "Bir dikdörtgenin kenarları 6 ve 9 cm'dir. Buna benzer dikdörtgenin çevresi 75 cm ise kısa kenarı kaç cm'dir?", "adim": ["İlk çevre 30 cm", "Oran {{75/30}} = 2,5", "6 · 2,5"], "cevap": "15 cm"},
-    {"s": "ABC ∼ KLM, m(Â) = 50° ve m(L̂) = 70° ise m(M̂) kaçtır?", "adim": ["Karşılıklı açılar eşit: m(K̂) = 50°", "m(M̂) = 180 − 50 − 70"], "cevap": "60°"}
-  ],
-  "test": [
-    {"s": "ABC ∼ DEF, benzerlik oranı {{1/3}} ve ABC'nin çevresi 14 cm ise DEF'nin çevresi kaç cm'dir?", "d": ["42"], "num": true, "c": "14 · 3."},
-    {"s": "Boyu 2 m olan direğin gölgesi 3 m'dir. Aynı anda gölgesi 18 m olan binanın yüksekliği kaç m'dir?", "o": ["9", "12", "15", "27"], "d": 1, "c": "{{2/3}} · 18."},
-    {"s": "Kenarları 5 ve 8 cm olan dikdörtgen ile 10 ve 16 cm olan dikdörtgen benzerdir.", "dy": true, "c": "Oran 2."},
-    {"s": "Hangisi eşliğin şartıdır?", "o": ["Yalnız açıların eşit olması", "Yalnız çevrelerin eşit olması", "Karşılıklı kenar ve açıların eşit olması", "Alanların eşit olması"], "d": 2, "c": "Biçim ve boyut aynı."},
-    {"s": "Bir haritada 1 cm 5 km'yi gösteriyor. İki şehir arası haritada 7,2 cm ise gerçek uzaklık kaç km'dir?", "d": ["36"], "num": true, "c": "7,2 · 5."},
-    {"s": "Kenarları 4, 6, 8 olan üçgene benzer üçgenin kenarları hangisi olabilir?", "o": ["6, 8, 10", "2, 3, 4", "4, 5, 6", "8, 10, 12"], "d": 1, "c": "Oran {{1/2}}."},
-    {"s": "Bütün daireler birbirine benzerdir.", "dy": true, "c": "Biçimleri aynı."},
-    {"s": "Benzer iki üçgenin karşılıklı kenarları 6 ile 15 cm'dir. Küçük üçgende 4 cm olan kenarın büyük üçgendeki karşılığı kaç cm'dir?", "d": ["10"], "num": true, "c": "Oran 2,5."},
-    {"s": "İki eşkenar dörtgenin kenarları eşit ise bu dörtgenler kesinlikle eştir.", "dy": false, "c": "Açıları farklı olabilir."},
-    {"s": "Bir fotokopi makinesi şekli benzerliği bozmadan 1,5 katına büyütüyor. 8 cm'lik kenar kaç cm olur?", "d": ["12"], "num": true, "c": "8 · 1,5."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "ABC ∼ DEF ve AB = 4, BC = 6, DE = 10 ise EF kaçtır?",
+     "adim": [
+      "Benzerlik oranı {{DE/AB}} = {{10/4}} = 2,5",
+      "EF = 6 · 2,5"
+     ],
+     "cevap": "15"
+    },
+    {
+     "s": "Boyutları 4 cm × 6 cm olan fotoğraf, benzerliği bozulmadan büyütülüyor. Kısa kenarı 10 cm olursa uzun kenarı kaç cm olur?",
+     "adim": [
+      "Oran {{10/4}} = 2,5",
+      "6 · 2,5"
+     ],
+     "cevap": "15 cm"
+    }
+   ],
+   "test": [
+    {
+     "s": "Benzer iki üçgende karşılıklı açılar için hangisi doğrudur?",
+     "o": [
+      "Eşittir",
+      "Orantılıdır ama farklıdır",
+      "Toplamları 180°'dir",
+      "İlişkisizdir"
+     ],
+     "d": 0,
+     "c": "Açılar korunur."
+    },
+    {
+     "s": "Bütün dikdörtgenler birbirine benzerdir.",
+     "dy": false,
+     "c": "2×3 ile 2×5 benzer değil."
+    },
+    {
+     "s": "Kenarları 3, 4, 5 olan üçgene benzer bir üçgenin en kısa kenarı 9 ise en uzun kenarı kaçtır?",
+     "d": [
+      "15"
+     ],
+     "num": true,
+     "c": "Oran 3."
+    },
+    {
+     "s": "İki kare için benzerlik oranı 3 ise çevreleri oranı kaçtır?",
+     "d": [
+      "3"
+     ],
+     "num": true,
+     "c": "Çevre oranı = benzerlik oranı."
+    },
+    {
+     "s": "Eş şekillerin benzerlik oranı kaçtır?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "Belirlenemez"
+     ],
+     "d": 1,
+     "c": "Kenarlar aynı."
+    },
+    {
+     "s": "Hangileri her zaman benzerdir?",
+     "o": [
+      "İki dikdörtgen",
+      "İki ikizkenar üçgen",
+      "İki eşkenar üçgen",
+      "İki paralelkenar"
+     ],
+     "d": 2,
+     "c": "Açıları hep 60°."
+    },
+    {
+     "s": "1 : 50 ölçekli bir maketteki 8 cm'lik duvarın gerçek uzunluğu kaç metredir?",
+     "d": [
+      "4"
+     ],
+     "num": true,
+     "c": "400 cm."
+    },
+    {
+     "s": "Benzer iki çokgenden birinin kenarları 2 katına çıkarsa açıları da 2 katına çıkar.",
+     "dy": false,
+     "c": "Açılar değişmez."
+    },
+    {
+     "s": "Güneşli bir günde boyu 2 m olan bir çubuğun gölgesi 4 m'dir. Aynı anda bir ağacın gölgesi 23 m'dir.<br>Ağacın boyu kaç metredir? (Güneş ışınları paralel kabul edilir.)",
+     "o": [
+      "25",
+      "11,5",
+      "46",
+      "19"
+     ],
+     "d": 1,
+     "c": "Çubuk ve ağaç, gölgeleriyle benzer dik üçgenler oluşturur: boy / gölge oranı aynıdır. 2 / 4 = x / 23 ⇒ x = 2 · 23 ÷ 4 = 11,5 m."
+    },
+    {
+     "s": "ABC ile DEF üçgenleri benzerdir (A↔D, B↔E, C↔F). |AB| = 6 cm, |BC| = 5 cm, |AC| = 6 cm ve |DE| = 12 cm'dir.<br>DEF üçgeninin çevresi kaç cm'dir?",
+     "o": [
+      "34",
+      "68",
+      "36",
+      "17"
+     ],
+     "d": 0,
+     "c": "Benzerlik oranı 12/6 = 2. Çevreler de aynı oranda: (6 + 5 + 6) · 2 = 34 cm."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Boyu 1,5 m olan bir öğrencinin gölgesi 2 m iken aynı anda bir ağacın gölgesi 12 m'dir. Ağacın boyu kaç metredir?",
+   "adim": [
+    "Güneş ışınları aynı açıyla gelir: üçgenler benzer",
+    "{{h/12}} = {{1,5/2}}",
+    "h = 9"
+   ],
+   "cevap": "9 m"
+  },
+  {
+   "s": "Bir dikdörtgenin kenarları 6 ve 9 cm'dir. Buna benzer dikdörtgenin çevresi 75 cm ise kısa kenarı kaç cm'dir?",
+   "adim": [
+    "İlk çevre 30 cm",
+    "Oran {{75/30}} = 2,5",
+    "6 · 2,5"
+   ],
+   "cevap": "15 cm"
+  },
+  {
+   "s": "ABC ∼ KLM, m(Â) = 50° ve m(L̂) = 70° ise m(M̂) kaçtır?",
+   "adim": [
+    "Karşılıklı açılar eşit: m(K̂) = 50°",
+    "m(M̂) = 180 − 50 − 70"
+   ],
+   "cevap": "60°"
+  }
+ ],
+ "test": [
+  {
+   "s": "ABC ∼ DEF, benzerlik oranı {{1/3}} ve ABC'nin çevresi 14 cm ise DEF'nin çevresi kaç cm'dir?",
+   "d": [
+    "42"
+   ],
+   "num": true,
+   "c": "14 · 3."
+  },
+  {
+   "s": "Boyu 2 m olan direğin gölgesi 3 m'dir. Aynı anda gölgesi 18 m olan binanın yüksekliği kaç m'dir?",
+   "o": [
+    "9",
+    "12",
+    "15",
+    "27"
+   ],
+   "d": 1,
+   "c": "{{2/3}} · 18."
+  },
+  {
+   "s": "Kenarları 5 ve 8 cm olan dikdörtgen ile 10 ve 16 cm olan dikdörtgen benzerdir.",
+   "dy": true,
+   "c": "Oran 2."
+  },
+  {
+   "s": "Hangisi eşliğin şartıdır?",
+   "o": [
+    "Yalnız açıların eşit olması",
+    "Yalnız çevrelerin eşit olması",
+    "Karşılıklı kenar ve açıların eşit olması",
+    "Alanların eşit olması"
+   ],
+   "d": 2,
+   "c": "Biçim ve boyut aynı."
+  },
+  {
+   "s": "Bir haritada 1 cm 5 km'yi gösteriyor. İki şehir arası haritada 7,2 cm ise gerçek uzaklık kaç km'dir?",
+   "d": [
+    "36"
+   ],
+   "num": true,
+   "c": "7,2 · 5."
+  },
+  {
+   "s": "Kenarları 4, 6, 8 olan üçgene benzer üçgenin kenarları hangisi olabilir?",
+   "o": [
+    "6, 8, 10",
+    "2, 3, 4",
+    "4, 5, 6",
+    "8, 10, 12"
+   ],
+   "d": 1,
+   "c": "Oran {{1/2}}."
+  },
+  {
+   "s": "Bütün daireler birbirine benzerdir.",
+   "dy": true,
+   "c": "Biçimleri aynı."
+  },
+  {
+   "s": "Benzer iki üçgenin karşılıklı kenarları 6 ile 15 cm'dir. Küçük üçgende 4 cm olan kenarın büyük üçgendeki karşılığı kaç cm'dir?",
+   "d": [
+    "10"
+   ],
+   "num": true,
+   "c": "Oran 2,5."
+  },
+  {
+   "s": "İki eşkenar dörtgenin kenarları eşit ise bu dörtgenler kesinlikle eştir.",
+   "dy": false,
+   "c": "Açıları farklı olabilir."
+  },
+  {
+   "s": "Bir fotokopi makinesi şekli benzerliği bozmadan 1,5 katına büyütüyor. 8 cm'lik kenar kaç cm olur?",
+   "d": [
+    "12"
+   ],
+   "num": true,
+   "c": "8 · 1,5."
+  }
+ ]
 }

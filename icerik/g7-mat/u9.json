@@ -98,6 +98,50 @@
      ],
      "c": "108 ÷ 3.",
      "num": true
+    },
+    {
+     "s": "Yarıçapı 6 cm olan bir dairenin merkez açısı 30° olan diliminin alanı kaç cm²'dir? (π = 3)",
+     "o": [
+      "99",
+      "108",
+      "9",
+      "3"
+     ],
+     "d": 2,
+     "c": "Dilim alanı = π r² · (a/360) = 3 · 36 · 30/360 = 9 cm²."
+    },
+    {
+     "s": "Yarıçapı 15 cm olan dairenin alanı kaç cm²'dir? (π yerine 3 alınız.)",
+     "o": [
+      "2025",
+      "90",
+      "675",
+      "45"
+     ],
+     "d": 2,
+     "c": "Alan = π · r² = 3 · 15² = 3 · 225 = 675 cm². (2πr çevre formülüdür.)"
+    },
+    {
+     "s": "Yarıçapı 2 cm olan bir dairenin merkez açısı 60° olan diliminin alanı kaç cm²'dir? (π = 3)",
+     "o": [
+      "3",
+      "12",
+      "2",
+      "10"
+     ],
+     "d": 2,
+     "c": "Dilim alanı = π r² · (a/360) = 3 · 4 · 60/360 = 2 cm²."
+    },
+    {
+     "s": "Yarıçapı 14 cm olan dairenin alanı kaç cm²'dir? (π yerine 3 alınız.)",
+     "o": [
+      "1764",
+      "42",
+      "84",
+      "588"
+     ],
+     "d": 3,
+     "c": "Alan = π · r² = 3 · 14² = 3 · 196 = 588 cm². (2πr çevre formülüdür.)"
     }
    ]
   },
@@ -190,6 +234,50 @@
      ],
      "c": "Taban × yükseklik.",
      "num": true
+    },
+    {
+     "s": "Paralel kenarları 11 m ve 9 m, bu kenarlar arasındaki uzaklık 5 m olan yamuk biçimindeki bahçenin alanı kaç m²'dir?",
+     "o": [
+      "55",
+      "50",
+      "51",
+      "100"
+     ],
+     "d": 1,
+     "c": "Yamuğun alanı = (alt taban + üst taban) · yükseklik ÷ 2 = (11 + 9) · 5 ÷ 2 = 50 m²."
+    },
+    {
+     "s": "Köşegen uzunlukları 6 cm ve 10 cm olan eşkenar dörtgenin alanı kaç cm²'dir?",
+     "o": [
+      "30",
+      "60",
+      "16",
+      "32"
+     ],
+     "d": 0,
+     "c": "Eşkenar dörtgende alan = köşegenlerin çarpımı ÷ 2 = 6 · 10 ÷ 2 = 30 cm²."
+    },
+    {
+     "s": "Paralel kenarları 20 m ve 3 m, bu kenarlar arasındaki uzaklık 12 m olan yamuk biçimindeki bahçenin alanı kaç m²'dir?",
+     "o": [
+      "360",
+      "240",
+      "138",
+      "276"
+     ],
+     "d": 2,
+     "c": "Yamuğun alanı = (alt taban + üst taban) · yükseklik ÷ 2 = (20 + 3) · 12 ÷ 2 = 138 m²."
+    },
+    {
+     "s": "Köşegen uzunlukları 15 cm ve 20 cm olan eşkenar dörtgenin alanı kaç cm²'dir?",
+     "o": [
+      "70",
+      "35",
+      "300",
+      "150"
+     ],
+     "d": 3,
+     "c": "Eşkenar dörtgende alan = köşegenlerin çarpımı ÷ 2 = 15 · 20 ÷ 2 = 150 cm²."
     }
    ]
   }

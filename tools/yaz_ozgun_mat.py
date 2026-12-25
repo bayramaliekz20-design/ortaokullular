@@ -7,7 +7,7 @@ import json, os, random, math
 from fractions import Fraction as Fr
 
 kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = f'{kok}/data/ozgun'
+OUT = os.environ.get('OZGUN_OUT', f'{kok}/data/ozgun')
 ADET = int(os.environ.get('ADET', 20))  # konu başına soru (haftalık yenilemede 30)
 TOHUM = os.environ.get('TOHUM', '')  # haftalık yenileme: yıl-hafta (ör. 2027-W01); boşsa sabit
 
@@ -927,4 +927,4 @@ for g, G in (('5', G5), ('6', G6), ('7', G7), ('8', G8)):
     print(g, idx[-1]['soru'], 'soru,', len(k), 'konu', [(x['ad'][:20], len(x['qs'])) for x in k if len(x['qs']) < ADET])
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from yaz_ozgun_bilgi import index_yaz  # bütün özgün havuzlardan (matematik + bilgi dersleri) index.json
-index_yaz()
+if 'OZGUN_OUT' not in os.environ: index_yaz()

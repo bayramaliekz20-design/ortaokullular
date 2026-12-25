@@ -96,6 +96,50 @@
      ],
      "c": "3 · 4 + 2.",
      "num": true
+    },
+    {
+     "s": "5(4x + 3) − 2(3x − 3) ifadesinin en sade hâli hangisidir?",
+     "o": [
+      "26x + 21",
+      "14x + 21",
+      "17x + 18",
+      "14x + 9"
+     ],
+     "d": 1,
+     "c": "Dağıt: 20x + 15 − 6x + 6. (−2 ile −3'ün çarpımı +6.) Benzer terimler: 14x + 21."
+    },
+    {
+     "s": "5(3x + 1) − 2(6x − 1) ifadesinin en sade hâli hangisidir?",
+     "o": [
+      "9x + 6",
+      "3x + 7",
+      "27x + 7",
+      "3x + 3"
+     ],
+     "d": 1,
+     "c": "Dağıt: 15x + 5 − 12x + 2. (−2 ile −1'in çarpımı +2.) Benzer terimler: 3x + 7."
+    },
+    {
+     "s": "5(3x + 4) − 3(6x − 4) ifadesinin en sade hâli hangisidir?",
+     "o": [
+      "−3x + 8",
+      "9x + 24",
+      "33x + 32",
+      "−3x + 32"
+     ],
+     "d": 3,
+     "c": "Dağıt: 15x + 20 − 18x + 12. (−3 ile −4'ün çarpımı +12.) Benzer terimler: −3x + 32."
+    },
+    {
+     "s": "3(2x + 2) − 3(4x − 2) ifadesinin en sade hâli hangisidir?",
+     "o": [
+      "2x + 8",
+      "18x + 12",
+      "−6x + 12",
+      "−6x"
+     ],
+     "d": 2,
+     "c": "Dağıt: 6x + 6 − 12x + 6. (−3 ile −2'nin çarpımı +6.) Benzer terimler: −6x + 12."
     }
    ]
   },
@@ -189,6 +233,50 @@
      ],
      "c": "x + x + 1 + x + 2 = 48.",
      "num": true
+    },
+    {
+     "s": "Bir annenin yaşı kızının yaşının 4 katıdır. 5 yıl sonra yaşlarının toplamı 65 olacaktır.<br>Kızın şimdiki yaşı kaçtır?",
+     "o": [
+      "11",
+      "12",
+      "13",
+      "16"
+     ],
+     "d": 0,
+     "c": "Kız x, anne 4x. 5 yıl sonra (x + 5) + (4x + 5) = 65 ⇒ 5x = 55 ⇒ x = 11. Her ikisinin yaşı 5 artar; toplam 10 artar."
+    },
+    {
+     "s": "6x − 7 = 4x + 9 denkleminin çözümü kaçtır?",
+     "o": [
+      "9",
+      "8",
+      "11",
+      "1"
+     ],
+     "d": 1,
+     "c": "Bilinmeyenleri bir tarafa, sayıları diğer tarafa topla: 6x − 4x = 9 − (−7) ⇒ 2x = 16 ⇒ x = 8."
+    },
+    {
+     "s": "Bir annenin yaşı kızının yaşının 4 katıdır. 4 yıl sonra yaşlarının toplamı 43 olacaktır.<br>Kızın şimdiki yaşı kaçtır?",
+     "o": [
+      "10",
+      "5",
+      "7",
+      "11"
+     ],
+     "d": 2,
+     "c": "Kız x, anne 4x. 4 yıl sonra (x + 4) + (4x + 4) = 43 ⇒ 5x = 35 ⇒ x = 7. Her ikisinin yaşı 4 artar; toplam 8 artar."
+    },
+    {
+     "s": "5x + 13 = 4x + 19 denkleminin çözümü kaçtır?",
+     "o": [
+      "9",
+      "32",
+      "7",
+      "6"
+     ],
+     "d": 3,
+     "c": "Bilinmeyenleri bir tarafa, sayıları diğer tarafa topla: 5x − 4x = 19 − 13 ⇒ x = 6 ⇒ x = 6."
     }
    ]
   },
@@ -282,6 +370,50 @@
      ],
      "c": "2a · (2b + 1) = 2 · a(2b + 1).",
      "num": true
+    },
+    {
+     "s": "İlk n pozitif çift sayının toplamı n · (n + 1) formülüyle bulunabilir. Örneğin ilk 6 çift sayının toplamı 6 · 7 = 42.<br>2 + 4 + 6 + … + 60 toplamı kaçtır?",
+     "o": [
+      "3660",
+      "900",
+      "930",
+      "1830"
+     ],
+     "d": 2,
+     "c": "Son terim 60 olduğundan 30 çift sayı toplanıyor: 30 · 31 = 930."
+    },
+    {
+     "s": "İlk n pozitif çift sayının toplamı n · (n + 1) formülüyle bulunabilir. Örneğin ilk 4 çift sayının toplamı 4 · 5 = 20.<br>2 + 4 + 6 + … + 16 toplamı kaçtır?",
+     "o": [
+      "72",
+      "136",
+      "272",
+      "64"
+     ],
+     "d": 0,
+     "c": "Son terim 16 olduğundan 8 çift sayı toplanıyor: 8 · 9 = 72."
+    },
+    {
+     "s": "Bir algoritmanın adımları: <br>1) Sayıyı 3 ile çarp. 2) Sonuca 3 ekle. 3) Sonucu 2'ye böl. 4) Sonucu yaz.<br>Algoritmanın yazdığı sayı 21 ise başlangıçtaki sayı kaçtır?",
+     "o": [
+      "15",
+      "42",
+      "13",
+      "6"
+     ],
+     "d": 2,
+     "c": "Adımları tersten uygula: 21 · 2 = 42; 42 − 3 = 39; 39 ÷ 3 = 13."
+    },
+    {
+     "s": "İlk n pozitif çift sayının toplamı n · (n + 1) formülüyle bulunabilir. Örneğin ilk 5 çift sayının toplamı 5 · 6 = 30.<br>2 + 4 + 6 + … + 42 toplamı kaçtır?",
+     "o": [
+      "903",
+      "1806",
+      "462",
+      "441"
+     ],
+     "d": 2,
+     "c": "Son terim 42 olduğundan 21 çift sayı toplanıyor: 21 · 22 = 462."
     }
    ]
   }

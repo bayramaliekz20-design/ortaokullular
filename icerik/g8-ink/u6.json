@@ -1,67 +1,385 @@
 {
-  "no": 6,
-  "ad": "Atatürk Dönemi Türk Dış Politikası",
-  "saat": 8,
-  "ciktilar": ["İTA.8.6.1", "İTA.8.6.2", "İTA.8.6.3"],
-  "konular": [
+ "no": 6,
+ "ad": "Atatürk Dönemi Türk Dış Politikası",
+ "saat": 8,
+ "ciktilar": [
+  "İTA.8.6.1",
+  "İTA.8.6.2",
+  "İTA.8.6.3"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Dış politikanın ilkeleri ve sorunlar",
+   "ciktilar": [
+    "İTA.8.6.1 Atatürk Dönemi Türk dış politikasının temel ilkelerini ve amaçlarını açıklar",
+    "İTA.8.6.2 Atatürk Dönemi Türk dış politikasındaki gelişmeleri analiz eder"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Dış politikanın ilkeleri ve sorunlar",
-      "ciktilar": ["İTA.8.6.1 Atatürk Dönemi Türk dış politikasının temel ilkelerini ve amaçlarını açıklar", "İTA.8.6.2 Atatürk Dönemi Türk dış politikasındaki gelişmeleri analiz eder"],
-      "anlatim": [
-        {"b": "Temel ilkeler", "h": "<p>Atatürk dönemi dış politikasının temel ilkeleri: <b>tam bağımsızlık</b>, gerçekçilik, akılcılık, <b>mütekabiliyet</b> (karşılıklılık), barışçılık, millî menfaatleri esas alma ve Türk ve dünya kamuoyunu dikkate alma. Özeti: <b>\"Yurtta sulh, cihanda sulh.\"</b></p><p>Amaç; Lozan'da çözülemeyen sorunları barışçı yollarla çözmek, bölgesel barışı korumak ve Türkiye'nin uluslararası alanda saygın bir yer edinmesidir.</p>"},
-        {"b": "Lozan'dan kalan sorunlar", "h": "<table class='t'><tr><th>Sorun</th><th>Çözüm</th></tr><tr><td><b>Yabancı okullar</b></td><td>Türk kanunlarına ve Millî Eğitim denetimine bağlandı</td></tr><tr><td><b>Dış borçlar</b></td><td>Osmanlı borçları paylaştırıldı; Türkiye payını 1954'te ödeyip bitirdi</td></tr><tr><td><b>Nüfus mübadelesi</b></td><td>Yunanistan ile anlaşmalar; Etabli sorunu 1930 Ankara Antlaşması ile çözüldü</td></tr><tr><td><b>Musul</b></td><td>Milletler Cemiyeti Irak lehine karar verdi; <b>1926 Ankara Antlaşması</b> ile Musul Irak'a bırakıldı, petrol gelirinin %10'u 25 yıl Türkiye'ye verilecekti</td></tr><tr><td><b>Boğazlar</b></td><td><b>Montrö Boğazlar Sözleşmesi</b> (1936): Boğazlar üzerinde Türk egemenliği tam olarak sağlandı; komisyon kaldırıldı</td></tr></table>"},
-        {"b": "Barışı koruma çabaları", "h": "<ul><li><b>Milletler Cemiyeti</b>'ne üyelik (1932)</li><li><b>Balkan Antantı</b> (1934): Türkiye, Yunanistan, Yugoslavya, Romanya</li><li><b>Sadabat Paktı</b> (1937): Türkiye, İran, Irak, Afganistan</li></ul><p>Bu ittifaklar, İtalya ve Almanya'nın yayılmacı politikalarına karşı bölgesel güvenliği amaçlıyordu.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Musul sorununun savaşla değil antlaşmayla çözülmesi hangi ilkelerle açıklanabilir?", "adim": ["Ülke savaştan yeni çıkmıştı; ekonomik ve askerî durum ortadaydı: gerçekçilik", "Barış yoluyla sorun çözme: barışçılık"], "cevap": "Gerçekçilik ve barışçılık."}
-      ],
-      "test": [
-        {"s": "\"Yurtta sulh, cihanda sulh\" sözü hangi ilkeyi özetler?", "o": ["Barışçılık", "Devletçilik", "Halkçılık", "Laiklik"], "d": 0, "c": "Dış politika."},
-        {"s": "Boğazlar üzerinde Türk egemenliğini sağlayan sözleşme hangisidir?", "o": ["Lozan", "Montrö", "Ankara", "Sadabat"], "d": 1, "c": "1936."},
-        {"s": "Musul sorunu 1926 Ankara Antlaşması ile çözülmüş ve Musul Irak'a bırakılmıştır.", "dy": true, "c": "İngiltere ve Irak ile."},
-        {"s": "Türkiye Milletler Cemiyeti'ne hangi yıl üye olmuştur?", "o": ["1923", "1926", "1932", "1936"], "d": 2, "c": "Davet üzerine."},
-        {"s": "Balkan Antantı'nda hangi ülke yoktur?", "o": ["Yunanistan", "Romanya", "Yugoslavya", "İran"], "d": 3, "c": "İran Sadabat'ta."},
-        {"s": "Mütekabiliyet ilkesi ne anlama gelir?", "o": ["Karşılıklılık", "Tarafsızlık", "Bağımlılık", "Saldırganlık"], "d": 0, "c": "Karşılıklı eşit davranış."},
-        {"s": "Sadabat Paktı Balkan devletleriyle imzalanmıştır.", "dy": false, "c": "Doğu komşularıyla."},
-        {"s": "Yabancı okullar sorunu nasıl çözülmüştür?", "o": ["Okullar Türk kanunlarına bağlandı", "Hepsi kapatıldı", "Yabancı devletlere bırakıldı", "Milletler Cemiyeti'ne verildi"], "d": 0, "c": "Denetim."}
-      ]
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Atatürk dönemi dış politikası tam bağımsızlık, barışçılık ve gerçekçiliğe dayanır: <b>\"Yurtta sulh, cihanda sulh.\"</b></li><li>Lozan'dan kalan sorunlar barışçı yollarla çözüldü: Musul (1926), mübadele (1930), Boğazlar (Montrö, 1936).</li><li>Türkiye 1932'de Milletler Cemiyeti'ne girdi; Balkan Antantı (1934) ve Sadabat Paktı (1937) ile bölgesel barışı korudu.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Hatay'ın anavatana katılması",
-      "ciktilar": ["İTA.8.6.3 Atatürk'ün Hatay'ı ülkemize katmak için yaptıklarına ve özveriye kanıt gösterir"],
-      "anlatim": [
-        {"b": "Hatay meselesi", "h": "<p>Hatay, 1921 Ankara Antlaşması ile Fransız mandası altındaki Suriye'ye bırakılmış, ancak özel yönetim ve Türklere kültürel haklar tanınmıştı. 1936'da Fransa Suriye'den çekileceğini açıklayınca Atatürk sorunu gündeme getirdi: \"Hatay benim şahsi meselemdir.\"</p><ul><li>Milletler Cemiyeti'nin kararıyla Hatay, iç işlerinde bağımsız bir sancak oldu (1937).</li><li><b>1938</b>'de <b>Hatay Devleti</b> kuruldu; Tayfur Sökmen cumhurbaşkanı oldu.</li><li><b>29 Haziran 1939</b>'da Hatay Meclisi Türkiye'ye katılma kararı aldı.</li></ul><p>Atatürk hasta olmasına rağmen Hatay için çalıştı; Hatay'ın katılmasını göremeden vefat etti. Hatay, Misak-ı Millî'den taviz verilmeyeceğinin ve barışçı yollarla sonuç alınabileceğinin göstergesidir.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Hatay'ın anavatana katılması hangi dış politika ilkeleriyle ilişkilidir?", "adim": ["Savaş yerine diplomasi ve Milletler Cemiyeti kullanıldı: barışçılık", "Misak-ı Millî hedefi korundu: millî menfaatleri esas alma"], "cevap": "Barışçılık ve millî menfaatleri esas alma."}
-      ],
-      "test": [
-        {"s": "Hatay Türkiye'ye hangi yıl katılmıştır?", "o": ["1936", "1937", "1938", "1939"], "d": 3, "c": "29 Haziran 1939."},
-        {"s": "\"Hatay benim şahsi meselemdir.\" sözü kime aittir?", "o": ["Atatürk", "İsmet İnönü", "Tayfur Sökmen", "Fevzi Çakmak"], "d": 0, "c": "Hatay davası."},
-        {"s": "Hatay Devleti'nin ilk ve tek cumhurbaşkanı Tayfur Sökmen'dir.", "dy": true, "c": "1938-1939."},
-        {"s": "Hatay sorunu hangi devletle yaşanmıştır?", "o": ["İngiltere", "Fransa", "İtalya", "Yunanistan"], "d": 1, "c": "Suriye'deki manda yönetimi."},
-        {"s": "Atatürk Hatay'ın anavatana katılışını görmüştür.", "dy": false, "c": "10 Kasım 1938'de vefat etti."},
-        {"s": "Hatay sorununun çözümünde başvurulan uluslararası kuruluş hangisidir?", "o": ["Milletler Cemiyeti", "NATO", "Birleşmiş Milletler", "Avrupa Birliği"], "d": 0, "c": "1937."}
-      ]
+     "b": "Temel ilkeler",
+     "h": "<p>Atatürk dönemi dış politikasının temel ilkeleri: <b>tam bağımsızlık</b>, gerçekçilik, akılcılık, <b>mütekabiliyet</b> (karşılıklılık), barışçılık, millî menfaatleri esas alma ve Türk ve dünya kamuoyunu dikkate alma. Özeti: <b>\"Yurtta sulh, cihanda sulh.\"</b></p><p>Amaç; Lozan'da çözülemeyen sorunları barışçı yollarla çözmek, bölgesel barışı korumak ve Türkiye'nin uluslararası alanda saygın bir yer edinmesidir.</p>"
+    },
+    {
+     "b": "Lozan'dan kalan sorunlar",
+     "h": "<table class='t'><tr><th>Sorun</th><th>Çözüm</th></tr><tr><td><b>Yabancı okullar</b></td><td>Türk kanunlarına ve Millî Eğitim denetimine bağlandı</td></tr><tr><td><b>Dış borçlar</b></td><td>Osmanlı borçları paylaştırıldı; Türkiye payını 1954'te ödeyip bitirdi</td></tr><tr><td><b>Nüfus mübadelesi</b></td><td>Yunanistan ile anlaşmalar; Etabli sorunu 1930 Ankara Antlaşması ile çözüldü</td></tr><tr><td><b>Musul</b></td><td>Milletler Cemiyeti Irak lehine karar verdi; <b>1926 Ankara Antlaşması</b> ile Musul Irak'a bırakıldı, petrol gelirinin %10'u 25 yıl Türkiye'ye verilecekti</td></tr><tr><td><b>Boğazlar</b></td><td><b>Montrö Boğazlar Sözleşmesi</b> (1936): Boğazlar üzerinde Türk egemenliği tam olarak sağlandı; komisyon kaldırıldı</td></tr></table>"
+    },
+    {
+     "b": "Barışı koruma çabaları",
+     "h": "<ul><li><b>Milletler Cemiyeti</b>'ne üyelik (1932)</li><li><b>Balkan Antantı</b> (1934): Türkiye, Yunanistan, Yugoslavya, Romanya</li><li><b>Sadabat Paktı</b> (1937): Türkiye, İran, Irak, Afganistan</li></ul><p>Bu ittifaklar, İtalya ve Almanya'nın yayılmacı politikalarına karşı bölgesel güvenliği amaçlıyordu.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Musul sorunu Türkiye lehine çözülmedi; Musul <b>Irak'a</b> bırakıldı.</li><li>Balkan Antantı'nda Bulgaristan yoktur; Sadabat Paktı doğudaki komşularla (İran, Irak, Afganistan) imzalandı.</li></ul></div>"
     }
-  ],
-  "ornekler": [
-    {"s": "Lozan'da Boğazlar için verilen karar ile Montrö'yü karşılaştırınız.", "adim": ["Lozan: Boğazlar başkanı Türk olan uluslararası bir komisyona bırakıldı, kıyılar silahsızlandırıldı", "Montrö: Komisyon kaldırıldı, egemenlik ve asker bulundurma hakkı Türkiye'ye geçti"], "cevap": "Lozan'daki eksiklik Montrö ile giderildi; Boğazlarda tam Türk egemenliği sağlandı."},
-    {"s": "Balkan Antantı ve Sadabat Paktı'nın kurulmasının ortak nedeni nedir?", "adim": ["1930'larda İtalya ve Almanya saldırgan politikalar izliyordu", "Türkiye batıda ve doğuda bölgesel güvenliği sağlamak istedi"], "cevap": "Bölgesel barış ve güvenliği korumak."},
-    {"s": "Türkiye'nin dış borçların ödenmesini kabul etmesi hangi ilkeyle açıklanabilir?", "adim": ["Uluslararası yükümlülükleri yerine getirmek güvenilirlik sağlar", "Ödeme kendi koşullarıyla yapıldı"], "cevap": "Gerçekçilik ve uluslararası saygınlık; tam bağımsızlık hedefi."}
-  ],
-  "test": [
-    {"s": "Hangisi Lozan'dan sonra çözülen sorunlardan biri değildir?", "o": ["Musul", "Boğazlar", "Kapitülasyonlar", "Yabancı okullar"], "d": 2, "c": "Lozan'da kaldırıldı."},
-    {"s": "Montrö Boğazlar Sözleşmesi hangi yıl imzalanmıştır?", "o": ["1923", "1932", "1936", "1939"], "d": 2, "c": "Montrö, İsviçre."},
-    {"s": "Musul meselesinde Milletler Cemiyeti Türkiye'nin lehine karar vermiştir.", "dy": false, "c": "Irak lehine."},
-    {"s": "Hatay, 1921 Ankara Antlaşması ile hangi yönetimin sınırları içinde kalmıştır?", "o": ["Fransız mandasındaki Suriye", "İngiliz mandasındaki Irak", "Yunanistan", "İtalya"], "d": 0, "c": "Özel statüyle."},
-    {"s": "Türkiye'nin Milletler Cemiyeti'ne üye olması dünya barışına verdiği önemi gösterir.", "dy": true, "c": "1932."},
-    {"s": "Atatürk dönemi dış politikasında hangisi ilke olarak benimsenmemiştir?", "o": ["Tam bağımsızlık", "Yayılmacılık", "Barışçılık", "Gerçekçilik"], "d": 1, "c": "Toprak genişletme hedefi yoktu."},
-    {"s": "Nüfus mübadelesi sorunu hangi ülkeyle yaşanmıştır?", "o": ["Yunanistan", "Bulgaristan", "İran", "Irak"], "d": 0, "c": "Etabli sorunu."},
-    {"s": "Musul'un petrol gelirinin bir kısmının Türkiye'ye verilmesi 1926 Ankara Antlaşması'nda kararlaştırılmıştır.", "dy": true, "c": "%10, 25 yıl."},
-    {"s": "Hatay Meclisi Türkiye'ye katılma kararını hangi tarihte almıştır?", "o": ["29 Haziran 1939", "10 Kasım 1938", "29 Ekim 1923", "20 Temmuz 1936"], "d": 0, "c": "Hatay'ın anavatana katılışı."},
-    {"s": "Osmanlı'dan kalan dış borçların son taksiti hangi yıl ödenmiştir?", "o": ["1929", "1938", "1946", "1954"], "d": 3, "c": "1954."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "Musul sorununun savaşla değil antlaşmayla çözülmesi hangi ilkelerle açıklanabilir?",
+     "adim": [
+      "Ülke savaştan yeni çıkmıştı; ekonomik ve askerî durum ortadaydı: gerçekçilik",
+      "Barış yoluyla sorun çözme: barışçılık"
+     ],
+     "cevap": "Gerçekçilik ve barışçılık."
+    }
+   ],
+   "test": [
+    {
+     "s": "\"Yurtta sulh, cihanda sulh\" sözü hangi ilkeyi özetler?",
+     "o": [
+      "Barışçılık",
+      "Devletçilik",
+      "Halkçılık",
+      "Laiklik"
+     ],
+     "d": 0,
+     "c": "Dış politika."
+    },
+    {
+     "s": "Boğazlar üzerinde Türk egemenliğini sağlayan sözleşme hangisidir?",
+     "o": [
+      "Lozan",
+      "Montrö",
+      "Ankara",
+      "Sadabat"
+     ],
+     "d": 1,
+     "c": "1936."
+    },
+    {
+     "s": "Musul sorunu 1926 Ankara Antlaşması ile çözülmüş ve Musul Irak'a bırakılmıştır.",
+     "dy": true,
+     "c": "İngiltere ve Irak ile."
+    },
+    {
+     "s": "Türkiye Milletler Cemiyeti'ne hangi yıl üye olmuştur?",
+     "o": [
+      "1923",
+      "1926",
+      "1932",
+      "1936"
+     ],
+     "d": 2,
+     "c": "Davet üzerine."
+    },
+    {
+     "s": "Balkan Antantı'nda hangi ülke yoktur?",
+     "o": [
+      "Yunanistan",
+      "Romanya",
+      "Yugoslavya",
+      "İran"
+     ],
+     "d": 3,
+     "c": "İran Sadabat'ta."
+    },
+    {
+     "s": "Mütekabiliyet ilkesi ne anlama gelir?",
+     "o": [
+      "Karşılıklılık",
+      "Tarafsızlık",
+      "Bağımlılık",
+      "Saldırganlık"
+     ],
+     "d": 0,
+     "c": "Karşılıklı eşit davranış."
+    },
+    {
+     "s": "Sadabat Paktı Balkan devletleriyle imzalanmıştır.",
+     "dy": false,
+     "c": "Doğu komşularıyla."
+    },
+    {
+     "s": "Yabancı okullar sorunu nasıl çözülmüştür?",
+     "o": [
+      "Okullar Türk kanunlarına bağlandı",
+      "Hepsi kapatıldı",
+      "Yabancı devletlere bırakıldı",
+      "Milletler Cemiyeti'ne verildi"
+     ],
+     "d": 0,
+     "c": "Denetim."
+    },
+    {
+     "s": "Sadabat Paktı'na katılan devletlerden biri hangisidir?",
+     "o": [
+      "İran",
+      "Romanya",
+      "Yunanistan",
+      "Yugoslavya"
+     ],
+     "d": 0,
+     "c": "Sadabat: Türkiye, İran, Irak, Afganistan."
+    },
+    {
+     "s": "Türkiye, Osmanlı'dan kalan dış borç payını 1954'te ödeyip bitirmiştir.",
+     "dy": true,
+     "c": "Son taksit 1954'te ödendi."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Hatay'ın anavatana katılması",
+   "ciktilar": [
+    "İTA.8.6.3 Atatürk'ün Hatay'ı ülkemize katmak için yaptıklarına ve özveriye kanıt gösterir"
+   ],
+   "anlatim": [
+    {
+     "b": "Kısaca",
+     "h": "<ul class='ozet'><li>Hatay, 1921 Ankara Antlaşması ile Fransız mandasındaki Suriye'ye bırakıldı.</li><li>Atatürk \"Hatay benim şahsi meselemdir\" diyerek sorunu Milletler Cemiyeti'ne taşıdı.</li><li>1938'de Hatay Devleti kuruldu; 29 Haziran 1939'da Hatay Meclisi Türkiye'ye katılma kararı aldı.</li></ul>"
+    },
+    {
+     "b": "Hatay meselesi",
+     "h": "<p>Hatay, 1921 Ankara Antlaşması ile Fransız mandası altındaki Suriye'ye bırakılmış, ancak özel yönetim ve Türklere kültürel haklar tanınmıştı. 1936'da Fransa Suriye'den çekileceğini açıklayınca Atatürk sorunu gündeme getirdi: \"Hatay benim şahsi meselemdir.\"</p><ul><li>Milletler Cemiyeti'nin kararıyla Hatay, iç işlerinde bağımsız bir sancak oldu (1937).</li><li><b>1938</b>'de <b>Hatay Devleti</b> kuruldu; Tayfur Sökmen cumhurbaşkanı oldu.</li><li><b>29 Haziran 1939</b>'da Hatay Meclisi Türkiye'ye katılma kararı aldı.</li></ul><p>Atatürk hasta olmasına rağmen Hatay için çalıştı; Hatay'ın katılmasını göremeden vefat etti. Hatay, Misak-ı Millî'den taviz verilmeyeceğinin ve barışçı yollarla sonuç alınabileceğinin göstergesidir.</p>"
+    },
+    {
+     "b": "Dikkat: sık yapılan hatalar",
+     "h": "<div class='box warn'><ul><li>Atatürk Hatay'ın katılışını <b>göremeden</b> vefat etti (1938).</li><li>Hatay sorunu İngiltere ile değil, <b>Fransa</b> ile yaşandı.</li></ul></div>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Hatay'ın anavatana katılması hangi dış politika ilkeleriyle ilişkilidir?",
+     "adim": [
+      "Savaş yerine diplomasi ve Milletler Cemiyeti kullanıldı: barışçılık",
+      "Misak-ı Millî hedefi korundu: millî menfaatleri esas alma"
+     ],
+     "cevap": "Barışçılık ve millî menfaatleri esas alma."
+    }
+   ],
+   "test": [
+    {
+     "s": "Hatay Türkiye'ye hangi yıl katılmıştır?",
+     "o": [
+      "1936",
+      "1937",
+      "1938",
+      "1939"
+     ],
+     "d": 3,
+     "c": "29 Haziran 1939."
+    },
+    {
+     "s": "\"Hatay benim şahsi meselemdir.\" sözü kime aittir?",
+     "o": [
+      "Atatürk",
+      "İsmet İnönü",
+      "Tayfur Sökmen",
+      "Fevzi Çakmak"
+     ],
+     "d": 0,
+     "c": "Hatay davası."
+    },
+    {
+     "s": "Hatay Devleti'nin ilk ve tek cumhurbaşkanı Tayfur Sökmen'dir.",
+     "dy": true,
+     "c": "1938-1939."
+    },
+    {
+     "s": "Hatay sorunu hangi devletle yaşanmıştır?",
+     "o": [
+      "İngiltere",
+      "Fransa",
+      "İtalya",
+      "Yunanistan"
+     ],
+     "d": 1,
+     "c": "Suriye'deki manda yönetimi."
+    },
+    {
+     "s": "Atatürk Hatay'ın anavatana katılışını görmüştür.",
+     "dy": false,
+     "c": "10 Kasım 1938'de vefat etti."
+    },
+    {
+     "s": "Hatay sorununun çözümünde başvurulan uluslararası kuruluş hangisidir?",
+     "o": [
+      "Milletler Cemiyeti",
+      "NATO",
+      "Birleşmiş Milletler",
+      "Avrupa Birliği"
+     ],
+     "d": 0,
+     "c": "1937."
+    },
+    {
+     "s": "Hatay hangi antlaşma ile Fransız mandası altındaki Suriye'ye bırakılmıştır?",
+     "o": [
+      "Ankara Antlaşması (1921)",
+      "Lozan Antlaşması",
+      "Mondros Ateşkes Antlaşması",
+      "Gümrü Antlaşması"
+     ],
+     "d": 0,
+     "c": "1921 Ankara Antlaşması ile Hatay Suriye'ye bırakıldı, Türklere özel haklar tanındı."
+    },
+    {
+     "s": "Hatay Devleti hangi yıl kurulmuştur?",
+     "o": [
+      "1938",
+      "1936",
+      "1939",
+      "1923"
+     ],
+     "d": 0,
+     "c": "1938'de Hatay Devleti kuruldu; 1939'da Türkiye'ye katıldı."
+    },
+    {
+     "s": "Hatay'ın anavatana katılması sorunun barışçı yollarla çözülebileceğini göstermiştir.",
+     "dy": true,
+     "c": "Hatay, savaş olmadan diplomasiyle katıldı."
+    },
+    {
+     "s": "Hatay Meclisi Türkiye'ye katılma kararını 29 Haziran 1939'da almıştır.",
+     "dy": true,
+     "c": "29 Haziran 1939."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Lozan'da Boğazlar için verilen karar ile Montrö'yü karşılaştırınız.",
+   "adim": [
+    "Lozan: Boğazlar başkanı Türk olan uluslararası bir komisyona bırakıldı, kıyılar silahsızlandırıldı",
+    "Montrö: Komisyon kaldırıldı, egemenlik ve asker bulundurma hakkı Türkiye'ye geçti"
+   ],
+   "cevap": "Lozan'daki eksiklik Montrö ile giderildi; Boğazlarda tam Türk egemenliği sağlandı."
+  },
+  {
+   "s": "Balkan Antantı ve Sadabat Paktı'nın kurulmasının ortak nedeni nedir?",
+   "adim": [
+    "1930'larda İtalya ve Almanya saldırgan politikalar izliyordu",
+    "Türkiye batıda ve doğuda bölgesel güvenliği sağlamak istedi"
+   ],
+   "cevap": "Bölgesel barış ve güvenliği korumak."
+  },
+  {
+   "s": "Türkiye'nin dış borçların ödenmesini kabul etmesi hangi ilkeyle açıklanabilir?",
+   "adim": [
+    "Uluslararası yükümlülükleri yerine getirmek güvenilirlik sağlar",
+    "Ödeme kendi koşullarıyla yapıldı"
+   ],
+   "cevap": "Gerçekçilik ve uluslararası saygınlık; tam bağımsızlık hedefi."
+  }
+ ],
+ "test": [
+  {
+   "s": "Hangisi Lozan'dan sonra çözülen sorunlardan biri değildir?",
+   "o": [
+    "Musul",
+    "Boğazlar",
+    "Kapitülasyonlar",
+    "Yabancı okullar"
+   ],
+   "d": 2,
+   "c": "Lozan'da kaldırıldı."
+  },
+  {
+   "s": "Montrö Boğazlar Sözleşmesi hangi yıl imzalanmıştır?",
+   "o": [
+    "1923",
+    "1932",
+    "1936",
+    "1939"
+   ],
+   "d": 2,
+   "c": "Montrö, İsviçre."
+  },
+  {
+   "s": "Musul meselesinde Milletler Cemiyeti Türkiye'nin lehine karar vermiştir.",
+   "dy": false,
+   "c": "Irak lehine."
+  },
+  {
+   "s": "Hatay, 1921 Ankara Antlaşması ile hangi yönetimin sınırları içinde kalmıştır?",
+   "o": [
+    "Fransız mandasındaki Suriye",
+    "İngiliz mandasındaki Irak",
+    "Yunanistan",
+    "İtalya"
+   ],
+   "d": 0,
+   "c": "Özel statüyle."
+  },
+  {
+   "s": "Türkiye'nin Milletler Cemiyeti'ne üye olması dünya barışına verdiği önemi gösterir.",
+   "dy": true,
+   "c": "1932."
+  },
+  {
+   "s": "Atatürk dönemi dış politikasında hangisi ilke olarak benimsenmemiştir?",
+   "o": [
+    "Tam bağımsızlık",
+    "Yayılmacılık",
+    "Barışçılık",
+    "Gerçekçilik"
+   ],
+   "d": 1,
+   "c": "Toprak genişletme hedefi yoktu."
+  },
+  {
+   "s": "Nüfus mübadelesi sorunu hangi ülkeyle yaşanmıştır?",
+   "o": [
+    "Yunanistan",
+    "Bulgaristan",
+    "İran",
+    "Irak"
+   ],
+   "d": 0,
+   "c": "Etabli sorunu."
+  },
+  {
+   "s": "Musul'un petrol gelirinin bir kısmının Türkiye'ye verilmesi 1926 Ankara Antlaşması'nda kararlaştırılmıştır.",
+   "dy": true,
+   "c": "%10, 25 yıl."
+  },
+  {
+   "s": "Hatay Meclisi Türkiye'ye katılma kararını hangi tarihte almıştır?",
+   "o": [
+    "29 Haziran 1939",
+    "10 Kasım 1938",
+    "29 Ekim 1923",
+    "20 Temmuz 1936"
+   ],
+   "d": 0,
+   "c": "Hatay'ın anavatana katılışı."
+  },
+  {
+   "s": "Osmanlı'dan kalan dış borçların son taksiti hangi yıl ödenmiştir?",
+   "o": [
+    "1929",
+    "1938",
+    "1946",
+    "1954"
+   ],
+   "d": 3,
+   "c": "1954."
+  }
+ ]
 }

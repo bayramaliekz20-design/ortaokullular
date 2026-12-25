@@ -1,72 +1,410 @@
 {
-  "no": 5,
-  "ad": "Basit Olayların Olma Olasılığı",
-  "saat": 9,
-  "ciktilar": ["M.8.5.1.1", "M.8.5.1.2", "M.8.5.1.3", "M.8.5.1.4", "M.8.5.1.5"],
-  "konular": [
+ "no": 5,
+ "ad": "Basit Olayların Olma Olasılığı",
+ "saat": 9,
+ "ciktilar": [
+  "M.8.5.1.1",
+  "M.8.5.1.2",
+  "M.8.5.1.3",
+  "M.8.5.1.4",
+  "M.8.5.1.5"
+ ],
+ "konular": [
+  {
+   "no": 1,
+   "ad": "Olası durumlar ve eşit şans",
+   "ciktilar": [
+    "M.8.5.1.1 Bir olaya ait olası durumları belirler",
+    "M.8.5.1.2 Daha fazla, eşit, daha az olasılıklı olayları ayırt eder",
+    "M.8.5.1.3 Eşit şanslı olaylarda her çıktının olasılığının 1/n olduğunu açıklar"
+   ],
+   "anlatim": [
     {
-      "no": 1,
-      "ad": "Olası durumlar ve eşit şans",
-      "ciktilar": ["M.8.5.1.1 Bir olaya ait olası durumları belirler", "M.8.5.1.2 Daha fazla, eşit, daha az olasılıklı olayları ayırt eder", "M.8.5.1.3 Eşit şanslı olaylarda her çıktının olasılığının 1/n olduğunu açıklar"],
-      "anlatim": [
-        {"b": "Deney, çıktı, olay", "h": "<ul><li><b>Deney:</b> Sonucu önceden kesin bilinmeyen işlem: zar atmak, torbadan top çekmek.</li><li><b>Olası durumlar (çıktılar):</b> Deneyin bütün sonuçları. Zar: 1, 2, 3, 4, 5, 6 → 6 olası durum.</li><li><b>Olay:</b> Olası durumların bir kısmı. \"Zarda çift sayı gelmesi\" olayının istenen durumları: 2, 4, 6.</li></ul>"},
-        {"b": "Eşit şansa sahip olaylar", "h": "<p>Bütün çıktıların gelme şansı aynıysa <b>eşit şanslı</b>dır: hilesiz zar, hilesiz para, eş dilimli çark. n olası durum varsa her birinin olasılığı <b>{{1/n}}</b>'dir.</p><p>Torbada 3 kırmızı, 1 mavi top varsa \"kırmızı\" ve \"mavi\" renkleri eşit şanslı değildir; kırmızı gelme olasılığı daha fazladır.</p>"}
-      ],
-      "ornekler": [
-        {"s": "İçinde 1'den 12'ye kadar numaralandırılmış eş kartlar bulunan bir torbadan çekilen kartın asal sayı olması olayının istenen durumlarını yazınız.", "adim": ["1-12 arası asal sayılar: 2, 3, 5, 7, 11"], "cevap": "2, 3, 5, 7, 11 (5 durum)"},
-        {"s": "8 eş dilimli bir çarkta dilimler 1'den 8'e numaralıdır. Okun 3 numarada durma olasılığı kaçtır?", "adim": ["8 eşit şanslı olası durum", "Her birinin olasılığı {{1/8}}"], "cevap": "{{1/8}}"}
-      ],
-      "test": [
-        {"s": "Bir madeni para ile bir zar birlikte atılıyor. Kaç olası durum vardır?", "d": ["12"], "num": true, "c": "2 × 6 = 12."},
-        {"s": "\"ANKARA\" kelimesinin harfleri ayrı kartlara yazılıp torbaya atılıyor. Hangi olay eşit şanslı değildir?", "o": ["A ile N çekme olasılığı", "N ile K çekme olasılığı", "K ile R çekme olasılığı", "N ile R çekme olasılığı"], "d": 0, "c": "6 kartın 3'ü A; A çekme olasılığı N'den fazladır."},
-        {"s": "Hilesiz bir zar atıldığında 4 gelme olasılığı kaçtır?", "o": ["{{1/4}}", "{{1/6}}", "{{4/6}}", "{{1/2}}"], "d": 1, "c": "6 eşit şanslı durumdan biri."},
-        {"s": "Bir sınıftaki 30 öğrencinin isimleri kartlara yazılmıştır. Rastgele seçilen bir kartın belirli bir öğrenciye ait olma olasılığının paydası kaçtır?", "d": ["30"], "num": true, "c": "{{1/30}}."},
-        {"s": "Hilesiz bir parada yazı ve tura gelme olayları eşit şanslıdır.", "dy": true, "c": "Her biri {{1/2}}."},
-        {"s": "Torbada 5 sarı, 2 yeşil, 2 mavi top var. Hangisi doğrudur?", "o": ["Yeşil ile mavi eşit olasılıklı", "Sarı en az olasılıklı", "Mavi, sarıdan daha olasılıklı", "Üç renk eşit olasılıklı"], "d": 0, "c": "Yeşil ve mavi 2'şer tane."},
-        {"s": "1'den 20'ye kadar numaralı kartlardan çekilen kartın 3'ün katı olmasının kaç istenen durumu vardır?", "d": ["6"], "num": true, "c": "3, 6, 9, 12, 15, 18."},
-        {"s": "Eş dilimli bir çarkta dilim sayısı arttıkça okun belirli bir dilimde durma olasılığı artar.", "dy": false, "c": "{{1/n}} küçülür."}
-      ]
+     "b": "Deney, çıktı, olay",
+     "h": "<ul><li><b>Deney:</b> Sonucu önceden kesin bilinmeyen işlem: zar atmak, torbadan top çekmek.</li><li><b>Olası durumlar (çıktılar):</b> Deneyin bütün sonuçları. Zar: 1, 2, 3, 4, 5, 6 → 6 olası durum.</li><li><b>Olay:</b> Olası durumların bir kısmı. \"Zarda çift sayı gelmesi\" olayının istenen durumları: 2, 4, 6.</li></ul>"
     },
     {
-      "no": 2,
-      "ad": "Basit bir olayın olasılığını hesaplama",
-      "ciktilar": ["M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında olduğunu anlar", "M.8.5.1.5 Basit bir olayın olma olasılığını hesaplar"],
-      "anlatim": [
-        {"b": "Olasılık formülü", "h": "<p><b>P(olay) = {{istenen durum sayısı/tüm olası durum sayısı}}</b></p><p>Torbada 4 kırmızı, 6 mavi top var. P(kırmızı) = {{4/10}} = {{2/5}}, P(mavi) = {{6/10}} = {{3/5}}.</p><div class='box key'><b>Kurallar</b>0 ≤ P ≤ 1. İmkânsız olay 0, kesin olay 1. Bir olayın olma ve olmama olasılıklarının toplamı 1'dir: P(kırmızı değil) = 1 − {{2/5}} = {{3/5}}.</div>"},
-        {"b": "Değişen durumlar", "h": "<p>Torbaya top eklenir ya da çıkarılırsa hem istenen hem toplam durum sayısı değişebilir. Her seferinde yeni sayılarla yeniden hesapla. Örneğin yukarıdaki torbaya 2 kırmızı eklenirse P(kırmızı) = {{6/12}} = {{1/2}} olur.</p>"}
-      ],
-      "ornekler": [
-        {"s": "Bir torbada 3 beyaz, 5 siyah, 4 gri bilye var. Çekilen bilyenin siyah olmama olasılığı kaçtır?", "adim": ["Toplam 12 bilye", "Siyah olmayan: 3 + 4 = 7", "P = {{7/12}}"], "cevap": "{{7/12}}"},
-        {"s": "Torbada 6 kırmızı ve bir miktar mavi top var. Kırmızı çekme olasılığı {{2/5}} ise kaç mavi top vardır?", "adim": ["{{6/toplam}} = {{2/5}} → toplam = 15", "Mavi = 15 − 6"], "cevap": "9"},
-        {"s": "Torbada 4 sarı, 4 mor top var. Sarı çekme olasılığının {{2/3}} olması için torbaya kaç sarı top eklenmelidir?", "adim": ["x sarı eklensin: {{(4 + x)/(8 + x)}} = {{2/3}}", "3(4 + x) = 2(8 + x) → 12 + 3x = 16 + 2x", "x = 4 (kontrol: {{8/12}} = {{2/3}})"], "cevap": "4"}
-      ],
-      "test": [
-        {"s": "Bir zar atıldığında 2'den büyük bir sayı gelme olasılığı kaçtır?", "o": ["{{1/3}}", "{{1/2}}", "{{2/3}}", "{{5/6}}"], "d": 2, "c": "3, 4, 5, 6 → {{4/6}} = {{2/3}}."},
-        {"s": "Torbada 7 kırmızı, 3 yeşil top var. Yeşil çekme olasılığı yüzde kaçtır? (Yalnızca sayıyı yaz)", "d": ["30"], "num": true, "c": "{{3/10}} = %30."},
-        {"s": "Bir olayın olma olasılığı {{5/8}} ise olmama olasılığı kaçtır?", "o": ["{{3/8}}", "{{5/8}}", "{{8/5}}", "1"], "d": 0, "c": "1 − {{5/8}}."},
-        {"s": "Hangisi bir olasılık değeri olamaz?", "o": ["0", "{{7/7}}", "0,95", "{{9/8}}"], "d": 3, "c": "1'den büyük olamaz."},
-        {"s": "1'den 30'a kadar numaralı kartlardan çekilen kartın 5'in katı olma olasılığının paydası (sadeleşmiş) kaçtır?", "d": ["5"], "num": true, "c": "6 kart: {{6/30}} = {{1/5}}."},
-        {"s": "Torbada yalnızca mavi toplar varsa mavi top çekme olasılığı 1'dir.", "dy": true, "c": "Kesin olay."},
-        {"s": "Bir torbada 5 kırmızı top var. Kırmızı çekme olasılığının {{1/3}} olması için kaç beyaz top eklenmelidir?", "d": ["10"], "num": true, "c": "Toplam 15 olmalı: 15 − 5 = 10."},
-        {"s": "Sınıftaki 24 öğrencinin 9'u gözlüklüdür. Rastgele seçilen öğrencinin gözlüksüz olma olasılığı kaçtır?", "o": ["{{3/8}}", "{{5/8}}", "{{9/15}}", "{{15/9}}"], "d": 1, "c": "{{15/24}} = {{5/8}}."}
-      ]
+     "b": "Eşit şansa sahip olaylar",
+     "h": "<p>Bütün çıktıların gelme şansı aynıysa <b>eşit şanslı</b>dır: hilesiz zar, hilesiz para, eş dilimli çark. n olası durum varsa her birinin olasılığı <b>{{1/n}}</b>'dir.</p><p>Torbada 3 kırmızı, 1 mavi top varsa \"kırmızı\" ve \"mavi\" renkleri eşit şanslı değildir; kırmızı gelme olasılığı daha fazladır.</p>"
     }
-  ],
-  "ornekler": [
-    {"s": "Bir kutuda 1'den 50'ye kadar numaralı eş toplar var. Çekilen topun numarasının tam kare olma olasılığı kaçtır?", "adim": ["Tam kareler: 1, 4, 9, 16, 25, 36, 49 → 7 tane", "P = {{7/50}}"], "cevap": "{{7/50}}"},
-    {"s": "Bir torbadaki kırmızı topların sayısı mavilerin 3 katıdır. Torbadan mavi çekme olasılığı kaçtır?", "adim": ["Mavi x, kırmızı 3x, toplam 4x", "P(mavi) = {{x/4x}} = {{1/4}}"], "cevap": "{{1/4}}"},
-    {"s": "Torbada 5 kırmızı, 3 beyaz top var. Bir top çekilip kırmızı olduğu görülüyor ve torbaya geri konmuyor. İkinci çekilişte kırmızı gelme olasılığı kaçtır?", "adim": ["Geriye 4 kırmızı, 3 beyaz kaldı: toplam 7", "P = {{4/7}}"], "cevap": "{{4/7}}"}
-  ],
-  "test": [
-    {"s": "\"MATEMATİK\" kelimesinin harfleri kartlara yazılıp torbaya atılıyor. Çekilen kartın M olma olasılığı kaçtır?", "o": ["{{1/9}}", "{{2/9}}", "{{3/9}}", "{{2/7}}"], "d": 1, "c": "9 harften 2'si M."},
-    {"s": "Bir zar atıldığında asal sayı gelme olasılığı kaçtır?", "o": ["{{1/3}}", "{{1/2}}", "{{2/3}}", "{{1/6}}"], "d": 1, "c": "2, 3, 5 → {{3/6}}."},
-    {"s": "Torbada 4 kırmızı, x mavi top var. Mavi çekme olasılığı {{2/3}} ise x kaçtır?", "d": ["8"], "num": true, "c": "Kırmızı {{1/3}}: toplam 12, mavi 8."},
-    {"s": "Bir sınıfta 12 kız ve 18 erkek öğrenci var. Rastgele seçilen öğrencinin kız olma olasılığı hangisidir?", "o": ["{{2/3}}", "{{2/5}}", "{{3/5}}", "{{12/18}}"], "d": 1, "c": "{{12/30}} = {{2/5}}."},
-    {"s": "Çekilen bir topun kırmızı olma olasılığı 0,35 ise kırmızı olmama olasılığı kaçtır?", "d": ["0,65", "0.65"], "c": "1 − 0,35."},
-    {"s": "Bir haftanın günlerinden rastgele seçilen günün adının 'P' harfiyle başlama olasılığı kaçtır?", "o": ["{{1/7}}", "{{2/7}}", "{{3/7}}", "{{4/7}}"], "d": 2, "c": "Pazartesi, Perşembe, Pazar: {{3/7}}."},
-    {"s": "Bir torbadan çekilen topun yeşil olma olasılığı 0 ise torbada yeşil top yoktur.", "dy": true, "c": "İmkânsız olay."},
-    {"s": "Torbada 3 kırmızı, 5 mavi, 2 sarı top var. Torbaya 2 kırmızı top eklenirse kırmızı çekme olasılığı kaç olur?", "o": ["{{3/10}}", "{{5/12}}", "{{1/2}}", "{{5/10}}"], "d": 1, "c": "5 kırmızı, toplam 12."},
-    {"s": "İki basamaklı doğal sayılardan rastgele seçilen bir sayının 90'dan büyük olma olasılığı kaçtır?", "o": ["{{1/10}}", "{{1/9}}", "{{1/11}}", "{{11/90}}"], "d": 0, "c": "91-99: 9 sayı; iki basamaklı 90 sayı var: {{9/90}} = {{1/10}}."},
-    {"s": "Bir çarkın 12 eş diliminin 3'ü kırmızı, 5'i mavi, kalanı yeşildir. Okun yeşilde durma olasılığı kaçtır?", "o": ["{{1/3}}", "{{1/4}}", "{{5/12}}", "{{1/2}}"], "d": 0, "c": "Yeşil 4 dilim: {{4/12}} = {{1/3}}."}
-  ]
+   ],
+   "ornekler": [
+    {
+     "s": "İçinde 1'den 12'ye kadar numaralandırılmış eş kartlar bulunan bir torbadan çekilen kartın asal sayı olması olayının istenen durumlarını yazınız.",
+     "adim": [
+      "1-12 arası asal sayılar: 2, 3, 5, 7, 11"
+     ],
+     "cevap": "2, 3, 5, 7, 11 (5 durum)"
+    },
+    {
+     "s": "8 eş dilimli bir çarkta dilimler 1'den 8'e numaralıdır. Okun 3 numarada durma olasılığı kaçtır?",
+     "adim": [
+      "8 eşit şanslı olası durum",
+      "Her birinin olasılığı {{1/8}}"
+     ],
+     "cevap": "{{1/8}}"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir madeni para ile bir zar birlikte atılıyor. Kaç olası durum vardır?",
+     "d": [
+      "12"
+     ],
+     "num": true,
+     "c": "2 × 6 = 12."
+    },
+    {
+     "s": "\"ANKARA\" kelimesinin harfleri ayrı kartlara yazılıp torbaya atılıyor. Hangi olay eşit şanslı değildir?",
+     "o": [
+      "A ile N çekme olasılığı",
+      "N ile K çekme olasılığı",
+      "K ile R çekme olasılığı",
+      "N ile R çekme olasılığı"
+     ],
+     "d": 0,
+     "c": "6 kartın 3'ü A; A çekme olasılığı N'den fazladır."
+    },
+    {
+     "s": "Hilesiz bir zar atıldığında 4 gelme olasılığı kaçtır?",
+     "o": [
+      "{{1/4}}",
+      "{{1/6}}",
+      "{{4/6}}",
+      "{{1/2}}"
+     ],
+     "d": 1,
+     "c": "6 eşit şanslı durumdan biri."
+    },
+    {
+     "s": "Bir sınıftaki 30 öğrencinin isimleri kartlara yazılmıştır. Rastgele seçilen bir kartın belirli bir öğrenciye ait olma olasılığının paydası kaçtır?",
+     "d": [
+      "30"
+     ],
+     "num": true,
+     "c": "{{1/30}}."
+    },
+    {
+     "s": "Hilesiz bir parada yazı ve tura gelme olayları eşit şanslıdır.",
+     "dy": true,
+     "c": "Her biri {{1/2}}."
+    },
+    {
+     "s": "Torbada 5 sarı, 2 yeşil, 2 mavi top var. Hangisi doğrudur?",
+     "o": [
+      "Yeşil ile mavi eşit olasılıklı",
+      "Sarı en az olasılıklı",
+      "Mavi, sarıdan daha olasılıklı",
+      "Üç renk eşit olasılıklı"
+     ],
+     "d": 0,
+     "c": "Yeşil ve mavi 2'şer tane."
+    },
+    {
+     "s": "1'den 20'ye kadar numaralı kartlardan çekilen kartın 3'ün katı olmasının kaç istenen durumu vardır?",
+     "d": [
+      "6"
+     ],
+     "num": true,
+     "c": "3, 6, 9, 12, 15, 18."
+    },
+    {
+     "s": "Eş dilimli bir çarkta dilim sayısı arttıkça okun belirli bir dilimde durma olasılığı artar.",
+     "dy": false,
+     "c": "{{1/n}} küçülür."
+    },
+    {
+     "s": "Hangi torbadan rastgele bir top çekildiğinde sarı ve mavi gelme olasılıkları <b>eşittir</b>?",
+     "o": [
+      "3 sarı, 3 mavi",
+      "4 sarı, 3 mavi",
+      "3 sarı, 6 mavi",
+      "6 sarı, 5 mavi"
+     ],
+     "d": 0,
+     "c": "Eşit şans için iki rengin top sayısı eşit olmalıdır: 3 sarı, 3 mavi."
+    },
+    {
+     "s": "Bir lokantada 5 çeşit çorba ve 2 çeşit ana yemek vardır. Bir çorba ve bir ana yemekten oluşan kaç farklı menü seçilebilir?",
+     "o": [
+      "7",
+      "25",
+      "20",
+      "10"
+     ],
+     "d": 3,
+     "c": "Her çorba her ana yemekle eşleşebilir: 5 · 2 = 10."
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "ad": "Basit bir olayın olasılığını hesaplama",
+   "ciktilar": [
+    "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında olduğunu anlar",
+    "M.8.5.1.5 Basit bir olayın olma olasılığını hesaplar"
+   ],
+   "anlatim": [
+    {
+     "b": "Olasılık formülü",
+     "h": "<p><b>P(olay) = {{istenen durum sayısı/tüm olası durum sayısı}}</b></p><p>Torbada 4 kırmızı, 6 mavi top var. P(kırmızı) = {{4/10}} = {{2/5}}, P(mavi) = {{6/10}} = {{3/5}}.</p><div class='box key'><b>Kurallar</b>0 ≤ P ≤ 1. İmkânsız olay 0, kesin olay 1. Bir olayın olma ve olmama olasılıklarının toplamı 1'dir: P(kırmızı değil) = 1 − {{2/5}} = {{3/5}}.</div>"
+    },
+    {
+     "b": "Değişen durumlar",
+     "h": "<p>Torbaya top eklenir ya da çıkarılırsa hem istenen hem toplam durum sayısı değişebilir. Her seferinde yeni sayılarla yeniden hesapla. Örneğin yukarıdaki torbaya 2 kırmızı eklenirse P(kırmızı) = {{6/12}} = {{1/2}} olur.</p>"
+    }
+   ],
+   "ornekler": [
+    {
+     "s": "Bir torbada 3 beyaz, 5 siyah, 4 gri bilye var. Çekilen bilyenin siyah olmama olasılığı kaçtır?",
+     "adim": [
+      "Toplam 12 bilye",
+      "Siyah olmayan: 3 + 4 = 7",
+      "P = {{7/12}}"
+     ],
+     "cevap": "{{7/12}}"
+    },
+    {
+     "s": "Torbada 6 kırmızı ve bir miktar mavi top var. Kırmızı çekme olasılığı {{2/5}} ise kaç mavi top vardır?",
+     "adim": [
+      "{{6/toplam}} = {{2/5}} → toplam = 15",
+      "Mavi = 15 − 6"
+     ],
+     "cevap": "9"
+    },
+    {
+     "s": "Torbada 4 sarı, 4 mor top var. Sarı çekme olasılığının {{2/3}} olması için torbaya kaç sarı top eklenmelidir?",
+     "adim": [
+      "x sarı eklensin: {{(4 + x)/(8 + x)}} = {{2/3}}",
+      "3(4 + x) = 2(8 + x) → 12 + 3x = 16 + 2x",
+      "x = 4 (kontrol: {{8/12}} = {{2/3}})"
+     ],
+     "cevap": "4"
+    }
+   ],
+   "test": [
+    {
+     "s": "Bir zar atıldığında 2'den büyük bir sayı gelme olasılığı kaçtır?",
+     "o": [
+      "{{1/3}}",
+      "{{1/2}}",
+      "{{2/3}}",
+      "{{5/6}}"
+     ],
+     "d": 2,
+     "c": "3, 4, 5, 6 → {{4/6}} = {{2/3}}."
+    },
+    {
+     "s": "Torbada 7 kırmızı, 3 yeşil top var. Yeşil çekme olasılığı yüzde kaçtır? (Yalnızca sayıyı yaz)",
+     "d": [
+      "30"
+     ],
+     "num": true,
+     "c": "{{3/10}} = %30."
+    },
+    {
+     "s": "Bir olayın olma olasılığı {{5/8}} ise olmama olasılığı kaçtır?",
+     "o": [
+      "{{3/8}}",
+      "{{5/8}}",
+      "{{8/5}}",
+      "1"
+     ],
+     "d": 0,
+     "c": "1 − {{5/8}}."
+    },
+    {
+     "s": "Hangisi bir olasılık değeri olamaz?",
+     "o": [
+      "0",
+      "{{7/7}}",
+      "0,95",
+      "{{9/8}}"
+     ],
+     "d": 3,
+     "c": "1'den büyük olamaz."
+    },
+    {
+     "s": "1'den 30'a kadar numaralı kartlardan çekilen kartın 5'in katı olma olasılığının paydası (sadeleşmiş) kaçtır?",
+     "d": [
+      "5"
+     ],
+     "num": true,
+     "c": "6 kart: {{6/30}} = {{1/5}}."
+    },
+    {
+     "s": "Torbada yalnızca mavi toplar varsa mavi top çekme olasılığı 1'dir.",
+     "dy": true,
+     "c": "Kesin olay."
+    },
+    {
+     "s": "Bir torbada 5 kırmızı top var. Kırmızı çekme olasılığının {{1/3}} olması için kaç beyaz top eklenmelidir?",
+     "d": [
+      "10"
+     ],
+     "num": true,
+     "c": "Toplam 15 olmalı: 15 − 5 = 10."
+    },
+    {
+     "s": "Sınıftaki 24 öğrencinin 9'u gözlüklüdür. Rastgele seçilen öğrencinin gözlüksüz olma olasılığı kaçtır?",
+     "o": [
+      "{{3/8}}",
+      "{{5/8}}",
+      "{{9/15}}",
+      "{{15/9}}"
+     ],
+     "d": 1,
+     "c": "{{15/24}} = {{5/8}}."
+    },
+    {
+     "s": "\"ÖZDEŞLİK\" kelimesinin harfleri ayrı ayrı eş kartlara yazılıp bir kutuya atılıyor. Kutudan rastgele bir kart çekiliyor.<br>Kartta \"Ş\" harfi yazma olasılığı kaçtır?",
+     "o": [
+      "{{7/8}}",
+      "{{1/4}}",
+      "{{1/7}}",
+      "{{1/8}}"
+     ],
+     "d": 3,
+     "c": "Kelimede 8 harf, bunlardan 1 tanesi \"Ş\". Olasılık 1/8 = {{1/8}}."
+    },
+    {
+     "s": "Bir torbada 4 mavi, 4 kırmızı ve bir miktar beyaz bilye vardır. Rastgele çekilen bir bilyenin mavi olma olasılığı {{4/13}} olduğuna göre torbada kaç beyaz bilye vardır?",
+     "o": [
+      "13",
+      "5",
+      "6",
+      "4"
+     ],
+     "d": 1,
+     "c": "Mavi olasılığı 4/13 = {{4/13}} olmalı ⇒ toplam 13 bilye. Beyaz: 13 − 4 − 4 = 5."
+    }
+   ]
+  }
+ ],
+ "ornekler": [
+  {
+   "s": "Bir kutuda 1'den 50'ye kadar numaralı eş toplar var. Çekilen topun numarasının tam kare olma olasılığı kaçtır?",
+   "adim": [
+    "Tam kareler: 1, 4, 9, 16, 25, 36, 49 → 7 tane",
+    "P = {{7/50}}"
+   ],
+   "cevap": "{{7/50}}"
+  },
+  {
+   "s": "Bir torbadaki kırmızı topların sayısı mavilerin 3 katıdır. Torbadan mavi çekme olasılığı kaçtır?",
+   "adim": [
+    "Mavi x, kırmızı 3x, toplam 4x",
+    "P(mavi) = {{x/4x}} = {{1/4}}"
+   ],
+   "cevap": "{{1/4}}"
+  },
+  {
+   "s": "Torbada 5 kırmızı, 3 beyaz top var. Bir top çekilip kırmızı olduğu görülüyor ve torbaya geri konmuyor. İkinci çekilişte kırmızı gelme olasılığı kaçtır?",
+   "adim": [
+    "Geriye 4 kırmızı, 3 beyaz kaldı: toplam 7",
+    "P = {{4/7}}"
+   ],
+   "cevap": "{{4/7}}"
+  }
+ ],
+ "test": [
+  {
+   "s": "\"MATEMATİK\" kelimesinin harfleri kartlara yazılıp torbaya atılıyor. Çekilen kartın M olma olasılığı kaçtır?",
+   "o": [
+    "{{1/9}}",
+    "{{2/9}}",
+    "{{3/9}}",
+    "{{2/7}}"
+   ],
+   "d": 1,
+   "c": "9 harften 2'si M."
+  },
+  {
+   "s": "Bir zar atıldığında asal sayı gelme olasılığı kaçtır?",
+   "o": [
+    "{{1/3}}",
+    "{{1/2}}",
+    "{{2/3}}",
+    "{{1/6}}"
+   ],
+   "d": 1,
+   "c": "2, 3, 5 → {{3/6}}."
+  },
+  {
+   "s": "Torbada 4 kırmızı, x mavi top var. Mavi çekme olasılığı {{2/3}} ise x kaçtır?",
+   "d": [
+    "8"
+   ],
+   "num": true,
+   "c": "Kırmızı {{1/3}}: toplam 12, mavi 8."
+  },
+  {
+   "s": "Bir sınıfta 12 kız ve 18 erkek öğrenci var. Rastgele seçilen öğrencinin kız olma olasılığı hangisidir?",
+   "o": [
+    "{{2/3}}",
+    "{{2/5}}",
+    "{{3/5}}",
+    "{{12/18}}"
+   ],
+   "d": 1,
+   "c": "{{12/30}} = {{2/5}}."
+  },
+  {
+   "s": "Çekilen bir topun kırmızı olma olasılığı 0,35 ise kırmızı olmama olasılığı kaçtır?",
+   "d": [
+    "0,65",
+    "0.65"
+   ],
+   "c": "1 − 0,35."
+  },
+  {
+   "s": "Bir haftanın günlerinden rastgele seçilen günün adının 'P' harfiyle başlama olasılığı kaçtır?",
+   "o": [
+    "{{1/7}}",
+    "{{2/7}}",
+    "{{3/7}}",
+    "{{4/7}}"
+   ],
+   "d": 2,
+   "c": "Pazartesi, Perşembe, Pazar: {{3/7}}."
+  },
+  {
+   "s": "Bir torbadan çekilen topun yeşil olma olasılığı 0 ise torbada yeşil top yoktur.",
+   "dy": true,
+   "c": "İmkânsız olay."
+  },
+  {
+   "s": "Torbada 3 kırmızı, 5 mavi, 2 sarı top var. Torbaya 2 kırmızı top eklenirse kırmızı çekme olasılığı kaç olur?",
+   "o": [
+    "{{3/10}}",
+    "{{5/12}}",
+    "{{1/2}}",
+    "{{5/10}}"
+   ],
+   "d": 1,
+   "c": "5 kırmızı, toplam 12."
+  },
+  {
+   "s": "İki basamaklı doğal sayılardan rastgele seçilen bir sayının 90'dan büyük olma olasılığı kaçtır?",
+   "o": [
+    "{{1/10}}",
+    "{{1/9}}",
+    "{{1/11}}",
+    "{{11/90}}"
+   ],
+   "d": 0,
+   "c": "91-99: 9 sayı; iki basamaklı 90 sayı var: {{9/90}} = {{1/10}}."
+  },
+  {
+   "s": "Bir çarkın 12 eş diliminin 3'ü kırmızı, 5'i mavi, kalanı yeşildir. Okun yeşilde durma olasılığı kaçtır?",
+   "o": [
+    "{{1/3}}",
+    "{{1/4}}",
+    "{{5/12}}",
+    "{{1/2}}"
+   ],
+   "d": 0,
+   "c": "Yeşil 4 dilim: {{4/12}} = {{1/3}}."
+  }
+ ]
 }
