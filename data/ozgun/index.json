@@ -2,6 +2,184 @@
 "kaynak": "Ortaokullular",
 "dersler": [
 {
+"sinif": "5",
+"ders": "mat",
+"soru": 400,
+"konular": [
+[
+"Temel geometrik kavramlar ve çizimler",
+20
+],
+[
+"Açılar ve açı ölçme",
+20
+],
+[
+"Doğruların oluşturduğu açılar",
+20
+],
+[
+"Çokgenler",
+20
+],
+[
+"Çember ve üçgen inşası",
+20
+],
+[
+"Çok basamaklı sayılar",
+20
+],
+[
+"Doğal sayılarla işlemler ve problemler",
+20
+],
+[
+"Dikdörtgenin çevre uzunluğu",
+20
+],
+[
+"Alan ve dikdörtgenin alanı",
+20
+],
+[
+"Çevre ve alan problemleri",
+20
+],
+[
+"Kesirler ve gösterimleri",
+20
+],
+[
+"Ondalık gösterim ve yüzde",
+20
+],
+[
+"Kesirleri karşılaştırma ve sıralama",
+20
+],
+[
+"Araştırma sorusu ve veri toplama",
+20
+],
+[
+"Veriyi görselleştirme ve yorumlama",
+20
+],
+[
+"Eşitliğin korunumu ve işlem özellikleri",
+20
+],
+[
+"İşlem önceliği",
+20
+],
+[
+"Örüntüler",
+20
+],
+[
+"Algoritmalar",
+20
+],
+[
+"Olasılık spektrumu",
+20
+]
+]
+},
+{
+"sinif": "6",
+"ders": "mat",
+"soru": 420,
+"konular": [
+[
+"Çarpanlar ve katlar",
+20
+],
+[
+"Bölünebilme kuralları",
+20
+],
+[
+"Asal sayılar ve asal çarpanlar",
+20
+],
+[
+"Ortak bölen (EBOB) ve ortak kat (EKOK)",
+20
+],
+[
+"Deneysel olasılık",
+20
+],
+[
+"Ondalık gösterimler ve basamak değerleri",
+20
+],
+[
+"Kesir ve bölme ilişkisi",
+20
+],
+[
+"Kesir, ondalık ve yüzde problemleri",
+20
+],
+[
+"Uzunluk ölçme birimleri",
+20
+],
+[
+"Veri toplama, düzenleme ve gösterme",
+20
+],
+[
+"Veriyi yorumlama ve istatistiksel sonuçları tartışma",
+20
+],
+[
+"Paralel iki doğru ve bir kesenle oluşan açılar",
+20
+],
+[
+"Dörtgenler ve köşegenleri",
+20
+],
+[
+"Üçgen ve dörtgenlerde açı problemleri",
+20
+],
+[
+"Bilinmeyen nicelikler ve cebirsel ifadeler",
+20
+],
+[
+"Sayı ve şekil örüntüleri",
+20
+],
+[
+"Cebirsel ifadeler ve algoritmalar",
+20
+],
+[
+"Alan ölçme birimleri",
+20
+],
+[
+"Paralelkenar ve üçgenin alanı",
+20
+],
+[
+"Çemberin uzunluğu",
+20
+],
+[
+"Merkez açı ve yay uzunluğu",
+20
+]
+]
+},
+{
 "sinif": "7",
 "ders": "mat",
 "soru": 440,

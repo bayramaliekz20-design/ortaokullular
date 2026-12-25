@@ -1,7 +1,7 @@
-"""Özgün matematik soru havuzu (7. ve 8. sınıf): her konu için sayıları değişen soru kalıpları.
+"""Özgün matematik soru havuzu (5-8. sınıf; 5-6 kalıpları tools/ozgun_mat56.py): her konu için sayıları değişen soru kalıpları.
 Sorular bu uygulama için yazıldı. Doğru cevap ve çeldiriciler programla hesaplanır (çeldiriciler tipik
 öğrenci hatalarından gelir), böylece cevap anahtarı hatası olmaz.
-Çıktı: data/ozgun/g7-mat.json, data/ozgun/g8-mat.json, data/ozgun/index.json
+Çıktı: data/ozgun/g5..g8-mat.json, data/ozgun/index.json
 Kullanım: python3 tools/yaz_ozgun_mat.py"""
 import json, os, random, math
 from fractions import Fraction as Fr
@@ -47,7 +47,7 @@ def bars(baslik, etiket, deger, birim=''):
         g.append(f"<rect x='{x:.1f}' y='{H - alt - h:.1f}' width='{bw * .6:.1f}' height='{h:.1f}' fill='var(--c)' rx='2'/><text x='{x + bw * .3:.1f}' y='{H - alt - h - 4:.1f}' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>{v}</text><text x='{x + bw * .3:.1f}' y='{H - alt + 14}' font-size='10' text-anchor='middle' fill='currentColor'>{e}</text>")
     g.append(f"<line x1='{sol}' y1='{H - alt}' x2='{W - 6}' y2='{H - alt}' stroke='currentColor'/>")
     if birim: g.append(f"<text x='{sol + 8}' y='10' font-size='10' fill='currentColor'>{birim}</text>")
-    return f"<div class='fig'><b>{baslik}</b>{''.join(g)}</div>"
+    return f"<div class='fig'><b>{baslik}</b>{''.join(g)}</svg></div>"
 
 def line_chart(baslik, etiket, deger, birim=''):
     W, H, sol, alt = 320, 190, 34, 30
@@ -63,7 +63,7 @@ def line_chart(baslik, etiket, deger, birim=''):
         g.append(f"<circle cx='{x:.1f}' cy='{y:.1f}' r='3.5' fill='var(--c)'/><text x='{x:.1f}' y='{y - 7:.1f}' font-size='11' font-weight='700' text-anchor='middle' fill='currentColor'>{v}</text><text x='{x:.1f}' y='{H - alt + 14}' font-size='10' text-anchor='middle' fill='currentColor'>{e}</text>")
     g.append(f"<line x1='{sol}' y1='{H - alt}' x2='{W - 6}' y2='{H - alt}' stroke='currentColor'/>")
     if birim: g.append(f"<text x='{sol + 8}' y='10' font-size='10' fill='currentColor'>{birim}</text>")
-    return f"<div class='fig'><b>{baslik}</b>{''.join(g)}</div>"
+    return f"<div class='fig'><b>{baslik}</b>{''.join(g)}</svg></div>"
 
 class Atla(Exception): pass
 
@@ -897,6 +897,8 @@ def _(r):
     return soru(r, f"Taban yarıçapı {rr} cm ve ana doğrusu {l} cm olan dik koninin yüksekliği kaç cm'dir?", h, sayisal(h, l - rr, l + rr, h + 3),
                 f"h² + {rr}² = {l}² ⇒ h² = {l * l} − {rr * rr} = {h * h} ⇒ h = {h} cm.")
 
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ozgun_mat56.py'), encoding='utf-8').read())
+
 # ================================================================ üret
 def uret(G, g):
     konular = []
@@ -917,7 +919,7 @@ def uret(G, g):
 
 os.makedirs(OUT, exist_ok=True)
 idx = []
-for g, G in (('7', G7), ('8', G8)):
+for g, G in (('5', G5), ('6', G6), ('7', G7), ('8', G8)):
     k = uret(G, g)
     json.dump({'konular': k}, open(f'{OUT}/g{g}-mat.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     idx.append({'sinif': g, 'ders': 'mat', 'soru': sum(len(x['qs']) for x in k), 'konular': [[x['ad'], len(x['qs'])] for x in k]})
