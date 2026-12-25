@@ -2,6 +2,8 @@ name: GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 3 * * 1'   # her pazartesi 03:17 UTC: özgün soru havuzları yeniden üretilir
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,6 +20,11 @@ jobs:
       url: ${{ steps.d.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Bu haftanın özgün sorularını üret
+        run: |
+          export TOHUM=$(date -u +%G-W%V) ADET=30
+          python3 tools/yaz_ozgun_mat.py
+          python3 tools/yaz_ozgun_bilgi.py
       - uses: actions/configure-pages@v5
         with:
           enablement: true

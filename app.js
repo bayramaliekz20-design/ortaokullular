@@ -389,8 +389,9 @@ function drawResult(el) {
     <div class="next" style="justify-content:center">
       <button class="btn ghost" id="again">Testi tekrar çöz</button>
       ${quiz.nextHref ? `<a class="btn" href="${quiz.nextHref}">${esc(quiz.nextLabel)}</a>` : ''}
-    </div></div>`;
-  el.querySelector('#again').onclick = () => { quiz.i = 0; quiz.ans = []; quiz.checked = false; quiz.pick = null; drawQuiz(); };
+    </div><div id="yeniSoru"></div></div>`;
+  el.querySelector('#again').onclick = () => { quiz.qs = shuffle(quiz.qs, rng(Date.now())); quiz.i = 0; quiz.ans = []; quiz.checked = false; quiz.pick = null; drawQuiz(); };
+  if (!quiz.isReview) yeniSoruLink(quiz.id, quiz.title).then(h => { const y = el.querySelector('#yeniSoru'); if (y && h) y.innerHTML = h; });
 }
 
 /* ---------- yanlışlarım ---------- */
@@ -661,6 +662,21 @@ async function havuzLink(g, d) {
   }
   return li ? `<div class="unit"><ul class="klist">${li}</ul></div>` : '';
 }
+// Konu testinin sonunda: aynı konunun özgün/ek havuzundan her seferinde yeni 10 soru.
+async function yeniSoruLink(id, title) {
+  const m = /^g(\d)-([a-z]+)-u(\d+)-k(\d+)/.exec(id); if (!m) return '';
+  const [, g, d, un] = m, ad = title.replace(/ · Değerlendirme$/, '');
+  let out = '';
+  for (const src of ['o', 'h']) {
+    const x = (await havuzIdx(src).catch(() => ({ dersler: [] }))).dersler.find(e => e.sinif === g && e.ders === d);
+    if (!x) continue;
+    let i = x.konular.findIndex(([a]) => trLower(a) === trLower(ad));
+    if (i < 0) i = x.konular.findIndex(([a]) => a.startsWith(`${un}. `));
+    const href = i < 0 ? `#${src}-${g}-${d}` : `#${src}-${g}-${d}-${i}`;
+    out += `<a class="btn ghost" href="${href}">${src === 'o' ? '∞ Yeni sorular çöz' : '+ Ek sorular çöz'}${i < 0 ? ' (karışık)' : ''}</a>`;
+  }
+  return out ? `<p class="prog-note" style="margin-top:14px">Bu konuda pratiğe devam et; her seferinde farklı sorular gelir.</p><div class="next" style="justify-content:center;flex-wrap:wrap">${out}</div>` : '';
+}
 async function viewHavuz(src, g, d) {
   navOn('ana');
   const x = (await havuzIdx(src)).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];
@@ -674,7 +690,7 @@ async function viewHavuz(src, g, d) {
       ${x.konular.map(([ad, n], i) => { const r = S.exams[`${src}-${g}-${d}-${i}`];
         return `<li><a href="#${src}-${g}-${d}-${i}"><span class="ic ${r ? 'done' : ''}">${r ? '✓' : i + 1}</span><span>${esc(ad)}</span><span class="st ${r ? 'done' : ''}">${r ? 'Net: ' + r.net : n + ' soru'}</span></a></li>`; }).join('')}
     </ul></div>
-    <p class="prog-note">${HAV[src].not}</p></div></div>`;
+    <p class="prog-note">${HAV[src].not}${src === 'o' && x.uretim ? ` Sorular her hafta yeniden üretilir; bu haftanın soruları ${esc(x.uretim)} tarihinde hazırlandı.` : ''}</p></div></div>`;
 }
 async function startHavuz(src, g, d, ki) {
   const x = (await havuzIdx(src)).dersler.find(e => e.sinif === g && e.ders === d), m = katalog.dersler[d];

@@ -8,7 +8,8 @@ from fractions import Fraction as Fr
 
 kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f'{kok}/data/ozgun'
-ADET = 20  # konu başına soru
+ADET = int(os.environ.get('ADET', 20))  # konu başına soru (haftalık yenilemede 30)
+TOHUM = os.environ.get('TOHUM', '')  # haftalık yenileme: yıl-hafta (ör. 2027-W01); boşsa sabit
 
 # ---------------------------------------------------------------- yardımcılar
 def ks(x):
@@ -903,7 +904,7 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ozgun_mat56.
 def uret(G, g):
     konular = []
     for ad, kaliplar in G.items():
-        r = random.Random(f'{g}-{ad}')
+        r = random.Random(f'{TOHUM}{g}-{ad}')
         qs, gor, dene = [], set(), 0
         while len(qs) < ADET and dene < 4000:
             dene += 1

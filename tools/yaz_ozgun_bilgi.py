@@ -8,7 +8,8 @@ import json, os, random, re, html
 
 kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f'{kok}/data/ozgun'
-ADET = 20
+ADET = int(os.environ.get('ADET', 20))
+TOHUM = os.environ.get('TOHUM', '')  # haftalık yenileme tohumu (yıl-hafta)
 AY = ['', 'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 
 class Atla(Exception): pass
@@ -372,7 +373,7 @@ def uret(G, adlar, tohum):
     konular = []
     for no in sorted(G):
         kal = G[no]; ad = f"{no}. {adlar[no]}"
-        r = random.Random(f'{tohum}-{no}')
+        r = random.Random(f'{TOHUM}{tohum}-{no}')
         qs, gor, dene = [], set(), 0
         while len(qs) < ADET and dene < 3000:
             dene += 1
@@ -397,7 +398,9 @@ def index_yaz():
         m = re.match(r'g(\d)-([a-z]+)\.json$', f)
         if not m: continue
         k = json.load(open(f'{OUT}/{f}'))['konular']
-        idx.append({'sinif': m.group(1), 'ders': m.group(2), 'soru': sum(len(x['qs']) for x in k), 'konular': [[x['ad'], len(x['qs'])] for x in k]})
+        e = {'sinif': m.group(1), 'ders': m.group(2), 'soru': sum(len(x['qs']) for x in k), 'konular': [[x['ad'], len(x['qs'])] for x in k]}
+        if TOHUM: e['uretim'] = __import__('datetime').date.today().strftime('%d.%m.%Y')
+        idx.append(e)
     idx.sort(key=lambda e: (e['sinif'], sira.index(e['ders'])))
     json.dump({'kaynak': 'Ortaokullular', 'dersler': idx}, open(f'{OUT}/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
