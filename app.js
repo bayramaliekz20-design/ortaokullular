@@ -1016,6 +1016,100 @@ async function viewAra(q0) {
   $app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { sinif = S.araSinif = b.dataset.s; save(); $app.querySelectorAll('[data-s]').forEach(c => c.classList.toggle('on', c === b)); goster(inp.value.trim()); });
   goster(q0);
 }
+/* ---------------- İngilizce sözlük: İngilizce sayfalarında, sayfadan çıkmadan açılan panel ---------------- */
+let szVeri = null;
+const szSayfa = () => /^#g[5-8]-ing(?:-u\d+(?:-k\d+)?)?(?:-ornek)?$/.test(location.hash);
+async function szYukle() {
+  if (szVeri) return szVeri;
+  const ham = await load('sozluk.json');
+  return (szVeri = ham.map(([en, tr, k]) => ({ en, tr, k, ne: aramaNorm(en.replace(/\s*\(.*?\)/g, '')), nt: tr.split(/\s*,\s*/).map(t => aramaNorm(t.replace(/\s*\(.*?\)/g, ''))) })));
+}
+function szBul(v, q, yon) {
+  q = aramaNorm(q).replace(/^to\s+/, '').replace(/[.!?]+$/, '').trim();
+  if (!q) return [];
+  const p = [];
+  for (const e of v) {
+    let s = 0;
+    if (yon === 'en') {
+      if (e.ne === q) s = 100; else if (e.ne.startsWith(q + ' ') || e.ne.startsWith(q)) s = 60 - e.ne.length / 100; else if ((' ' + e.ne + ' ').includes(' ' + q + ' ')) s = 30;
+    } else {
+      for (const t of e.nt) {
+        const k = t === q ? 100 : t.startsWith(q) ? 60 - t.length / 100 : (' ' + t + ' ').includes(' ' + q + ' ') ? 30 : (q.length >= 4 && t.includes(q)) ? 10 : 0;
+        if (k > s) s = k;
+      }
+    }
+    if (s) p.push({ e, s });
+  }
+  return p.sort((a, b) => b.s - a.s || a.e.en.length - b.e.en.length).slice(0, 8).map(x => x.e);
+}
+function szSeslendir(metin) {
+  try { const u = new SpeechSynthesisUtterance(metin.replace(/\s*\(.*?\)/g, '')); u.lang = 'en-US'; u.rate = .9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {}
+}
+function szKur() {
+  if (document.getElementById('szBtn')) return;
+  document.body.insertAdjacentHTML('beforeend', `
+  <button id="szBtn" class="sz-fab" type="button" hidden aria-haspopup="dialog">Aa Sözlük</button>
+  <div id="szPanel" class="sz-panel" hidden role="dialog" aria-label="İngilizce-Türkçe sözlük">
+    <div class="sz-ust"><b>Sözlük</b><span>İngilizce ⇄ Türkçe</span><button type="button" class="sz-kapat" aria-label="Sözlüğü kapat">✕</button></div>
+    <form class="arama sz-form" role="search"><input type="search" placeholder="Kelime yaz" aria-label="Çevrilecek kelime" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="btn" type="submit">Çevir</button></form>
+    <div class="sz-yon" role="radiogroup" aria-label="Çeviri yönü"><button type="button" class="chip" data-yon="en" role="radio">Eng → Tr</button><button type="button" class="chip" data-yon="tr" role="radio">Tr → Eng</button></div>
+    <div class="sz-sonuc" aria-live="polite"></div>
+  </div>`);
+  const btn = document.getElementById('szBtn'), pan = document.getElementById('szPanel');
+  const inp = pan.querySelector('input'), sonuc = pan.querySelector('.sz-sonuc');
+  let yon = S.szYon || 'en';
+  const yonGoster = () => pan.querySelectorAll('[data-yon]').forEach(b => { b.classList.toggle('on', b.dataset.yon === yon); b.setAttribute('aria-checked', b.dataset.yon === yon); });
+  const kart = e => `<li><div class="sz-en"><b lang="en">${esc(e.en)}</b><button type="button" class="sz-ses" data-ses="${esc(e.en)}" aria-label="${esc(e.en)} kelimesini dinle">🔊</button></div><div class="sz-tr">${esc(e.tr)}</div>${e.k ? `<small>${e.k.split('-')[0]}. sınıf · ${e.k.split('-')[1]}. ünite</small>` : ''}</li>`;
+  async function ara() {
+    const q = inp.value.trim();
+    if (!q) { sonuc.innerHTML = `<p class="sz-not">Kelimeyi yaz, yönü seç: <b>Eng → Tr</b> İngilizce kelimenin Türkçesini, <b>Tr → Eng</b> Türkçe kelimenin İngilizcesini verir. Metinde bir kelimeyi seçip sözlüğü açarsan kendiliğinden yazılır.</p>`; return; }
+    const v = await szYukle();
+    const r = szBul(v, q, yon);
+    if (r.length) { sonuc.innerHTML = `<ul class="sz-liste">${r.map(kart).join('')}</ul>`; return; }
+    const ters = szBul(v, q, yon === 'en' ? 'tr' : 'en');
+    sonuc.innerHTML = `<p class="sz-not">"${esc(q)}" sözlükte yok.</p>` +
+      (ters.length ? `<p><button type="button" class="btn ghost sz-ters">Bu kelime ${yon === 'en' ? 'Türkçe' : 'İngilizce'} görünüyor: ${yon === 'en' ? 'Tr → Eng' : 'Eng → Tr'} ara</button></p>` : '') +
+      `<p><button type="button" class="btn ghost sz-net">İnternetten çevir</button></p><p class="sz-not"><small>İnternetten çeviride yalnızca yazdığın kelime MyMemory çeviri hizmetine gönderilir.</small></p>`;
+  }
+  async function netCevir() {
+    const q = inp.value.trim(), kutu = sonuc.querySelector('.sz-net')?.parentElement;
+    if (!q || !kutu) return;
+    kutu.innerHTML = '<span class="sz-not">Çevriliyor…</span>';
+    try {
+      const r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q.slice(0, 200))}&langpair=${yon === 'en' ? 'en|tr' : 'tr|en'}`);
+      const j = await r.json(), t = j?.responseData?.translatedText;
+      if (!r.ok || !t || j.responseStatus >= 400) throw new Error();
+      kutu.innerHTML = `<ul class="sz-liste"><li><div class="sz-en"><b ${yon === 'en' ? 'lang="en"' : ''}>${esc(q)}</b></div><div class="sz-tr" ${yon === 'tr' ? 'lang="en"' : ''}>${esc(t)}</div><small>MyMemory çevirisi; makine çevirisi hatalı olabilir.</small></li></ul>`;
+    } catch (e) { kutu.innerHTML = '<span class="sz-not">İnternetten çeviri şu an yapılamadı. Bağlantını kontrol et ya da farklı bir kelime dene.</span>'; }
+  }
+  let z;
+  inp.oninput = () => { clearTimeout(z); z = setTimeout(ara, 150); };
+  pan.querySelector('form').onsubmit = ev => { ev.preventDefault(); ara(); };
+  pan.querySelectorAll('[data-yon]').forEach(b => b.onclick = () => { yon = S.szYon = b.dataset.yon; save(); yonGoster(); ara(); inp.focus(); });
+  sonuc.onclick = ev => {
+    const s = ev.target.closest('[data-ses]'); if (s) return szSeslendir(s.dataset.ses);
+    if (ev.target.closest('.sz-ters')) { yon = S.szYon = yon === 'en' ? 'tr' : 'en'; save(); yonGoster(); return ara(); }
+    if (ev.target.closest('.sz-net')) return netCevir();
+  };
+  const kapat = () => { pan.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); };
+  pan.querySelector('.sz-kapat').onclick = kapat;
+  pan.addEventListener('keydown', ev => { if (ev.key === 'Escape') kapat(); });
+  btn.onmousedown = btn.ontouchstart = () => { btn._secim = String(getSelection?.() || '').trim(); };
+  btn.onclick = () => {
+    if (!pan.hidden) return kapat();
+    const sec = btn._secim || '';
+    if (sec && sec.length <= 40 && sec.split(/\s+/).length <= 4) { inp.value = sec; yon = /[çğıöşüÇĞİÖŞÜ]/.test(sec) ? 'tr' : 'en'; }
+    yonGoster(); pan.hidden = false; btn.setAttribute('aria-expanded', 'true'); ara(); inp.focus(); inp.select();
+    szYukle().catch(() => {});
+  };
+  yonGoster();
+}
+function szDurum() {
+  szKur();
+  const goster = szSayfa();
+  document.getElementById('szBtn').hidden = !goster;
+  if (!goster) document.getElementById('szPanel').hidden = true;
+}
 function notFound() { $app.innerHTML = `<div class="wrap"><p class="empty">Sayfa bulunamadı. <a href="#ana">Derslere dön</a></p></div>`; }
 
 /* ---------- yönlendirme ---------- */
@@ -1059,7 +1153,9 @@ async function route() {
 }
 document.body.classList.toggle('big', !!S.big);
 addEventListener('hashchange', route);
+addEventListener('hashchange', szDurum);
 route();
+szDurum();
 
 /* Çevrimdışı kullanım: kendi alan adında yayınlandığında çalışır, desteklenmeyen yerlerde sessizce geçilir. */
 if ('serviceWorker' in navigator && location.protocol === 'https:') {

@@ -229,3 +229,15 @@ MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya ba
   havuzunun SVG çizicisiyle çizilir.
 - **Sınır:** İsteğe göre anında yapay zekâ ile soru üretmek bir sunucu ya da API anahtarı gerektirir;
   uygulama tamamen ücretsiz ve sunucusuz kaldığı için yenilenme haftalık kurallı üretimle yapılır.
+
+## 13. Konu arama ve İngilizce sözlük
+
+- **Konu arama** (`#ara`): Ana sayfadaki kutu ve menüdeki "Ara" sekmesi. 24 dersin konu adı, ünite adı ve anlatım
+  metninde arar; Türkçe harfsiz yazım da eşleşir, sınıfa göre süzülebilir. Arama tamamen cihazda yapılır.
+- **İngilizce sözlük**: İngilizce ders sayfalarında (ders, konu anlatımı, çözümlü örnekler; testlerde gizli) sağ altta
+  "Aa Sözlük" düğmesi. Sayfadan çıkmadan açılan panelde Eng → Tr / Tr → Eng arama, 🔊 ile tarayıcının kendi sesiyle
+  okunuş. Metinde seçili kelime panele kendiliğinden yazılır.
+- **Sözlük verisi** (`data/sozluk.json`, `python3 tools/yaz_sozluk.py`): 5-8. sınıf İngilizce ders tablolarındaki
+  kelimeler (sınıf/ünite bilgisiyle), `ozgun_bilgi2.py` kelime tabloları ve `tools/sozluk_temel.txt` temel listesi.
+- **İnternetten çeviri**: Sözlükte olmayan kelimede, yalnızca öğrenci düğmeye basarsa kelime MyMemory çeviri
+  hizmetine (api.mymemory.translated.net, ücretsiz, anahtarsız) gönderilir; sonuç "makine çevirisi" notuyla gösterilir.

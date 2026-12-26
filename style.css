@@ -228,3 +228,25 @@ ul.ozet li { margin: 5px 0; line-height: 1.5; }
 .ara-ozet{font-size:14px;color:var(--soft);line-height:1.5}
 .ara-ozet b{font-size:14px;color:var(--ink)}
 mark{background:#ffd84a;color:#1b2321;border-radius:3px;padding:0 1px}
+
+/* İngilizce sözlük paneli */
+.sz-fab{position:fixed;right:16px;bottom:24px;z-index:30;border:0;border-radius:999px;padding:12px 18px;min-height:48px;font:inherit;font-weight:700;background:#6a48c9;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+.sz-panel{position:fixed;right:16px;bottom:84px;z-index:31;width:min(400px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:14px 16px 16px;box-shadow:0 12px 32px rgba(0,0,0,.28);--c:#6a48c9}
+.sz-ust{display:flex;align-items:baseline;gap:8px}
+.sz-ust b{font-size:18px}
+.sz-ust span{color:var(--soft);font-size:13px;flex:1}
+.sz-kapat{border:0;background:none;color:var(--ink);font-size:20px;min-width:44px;min-height:44px;cursor:pointer}
+.sz-form{margin:6px 0 8px}
+.sz-form .btn{background:#6a48c9}
+.sz-yon{display:flex;gap:8px;margin-bottom:8px}
+.sz-yon .chip{min-height:40px;padding:6px 14px}
+.sz-liste{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sz-liste li{border:1px solid var(--line);border-left:4px solid #6a48c9;border-radius:10px;padding:10px 12px;background:var(--card)}
+.sz-en{display:flex;align-items:center;gap:6px}
+.sz-en b{font-size:17px}
+.sz-ses{border:0;background:none;font-size:18px;min-width:40px;min-height:40px;cursor:pointer}
+.sz-tr{font-size:16px}
+.sz-liste small{color:var(--soft);font-size:12px}
+.sz-not{color:var(--soft);font-size:14px;margin:6px 0}
+@media(max-width:640px){.sz-fab{bottom:calc(68px + env(safe-area-inset-bottom))}.sz-panel{left:8px;right:8px;width:auto;bottom:calc(64px + env(safe-area-inset-bottom));max-height:65vh;border-radius:16px 16px 12px 12px}}
+@media print{.sz-fab,.sz-panel{display:none!important}}
