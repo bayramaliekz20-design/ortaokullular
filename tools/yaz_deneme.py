@@ -9,6 +9,8 @@ Denetim: kademe soru sayısı, 4 farklı şık, açıklama, bütün denemelerde 
 Çıktı: data/deneme/g<sınıf>-<ders>.json ve data/deneme/index.json
 Kullanım: python3 tools/yaz_deneme.py"""
 import glob, hashlib, json, os, random, re, sys
+if os.environ.get('PYTHONHASHSEED') != '0':  # küme sırası her çalıştırmada aynı olsun: çıktı kararlı
+    os.environ['PYTHONHASHSEED'] = '0'; os.execv(sys.executable, [sys.executable] + sys.argv)
 
 kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KAYNAK, OUT = f'{kok}/tools/deneme', f'{kok}/data/deneme'
@@ -227,7 +229,7 @@ def ders_derle(klasor):
     for f in sorted(glob.glob(f'{klasor}/u*.py'), key=lambda p: int(re.search(r'u(\d+)\.py$', p).group(1))):
         un = int(re.search(r'u(\d+)\.py$', f).group(1))
         R = random.Random(f'{os.path.basename(klasor)}-u{un}'); KUL.clear()
-        ns = {'q': q, 'qs': qs, 'R': R, 'sec': sec, 'Atla': Atla, 'sayi': sayi, 'ond': ond, 'ek': ek, 'tanim_s': tanim_s, 'kavram_s': kavram_s, 'grup_s': grup_s, 'grup_hangi_s': grup_hangi_s, 'oncul_s': oncul_s, 'dogru_s': dogru_s, 'DS': DS, 'YS': YS, 'kucuk1': kucuk1, 'uret': uret_yap(R, kokler)}
+        ns = {'q': q, 'qs': qs, 'R': R, 'sec': sec, 'Atla': Atla, 'sayi': sayi, 'ond': ond, 'ek': ek, 'tanim_s': tanim_s, 'kavram_s': kavram_s, 'grup_s': grup_s, 'grup_hangi_s': grup_hangi_s, 'oncul_s': oncul_s, 'dogru_s': dogru_s, 'DS': DS, 'YS': YS, 'kucuk1': kucuk1, 'KUL': KUL, '_bos': _bos, 'duz': duz, 'uret': uret_yap(R, kokler)}
         if os.path.exists(f'{klasor}/ortak.py'): exec(open(f'{klasor}/ortak.py', encoding='utf-8').read(), ns)  # derse özel yardımcılar
         exec(open(f, encoding='utf-8').read(), ns)
         u = uad[un]
