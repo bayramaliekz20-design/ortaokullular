@@ -162,6 +162,7 @@ function viewHome() {
     ${boardArt()}
   </div></section>
   <div class="wrap">
+    <div class="ana-arama">${aramaKutusu()}</div>
     <div class="grades" role="tablist" aria-label="Sınıf seçimi">
       ${['5', '6', '7', '8'].map(x => `<button class="chip ${x === g ? 'on' : ''}" data-grade="${x}" role="tab" aria-selected="${x === g}">${x}. sınıf</button>`).join('')}
     </div>
@@ -169,6 +170,7 @@ function viewHome() {
     <div class="subjects">${subjects}</div>
   </div>`;
   $app.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => { S.grade = b.dataset.grade; save(); viewHome(); });
+  aramaKutusuBagla($app);
 }
 
 async function viewSubject(g, d) {
@@ -913,6 +915,107 @@ function viewSources() {
   };
 }
 
+/* ---------------- Arama: bütün sınıf ve derslerde ünite, konu ve anlatım metni ---------------- */
+const aramaNorm = t => trLower(String(t)).replace(/[çğıöşüâîû]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i', û: 'u' }[c]));
+const htmlYazi = h => String(h ?? '').replace(/\{\{([^{}\/]+)\/([^{}]+)\}\}/g, '$1/$2').replace(/<\/?(?:b|i|u|em|strong|span|sup|sub|mark|small|a)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
+let aramaIdx = null;
+async function aramaIndeksi() {
+  if (aramaIdx) return aramaIdx;
+  const isler = [];
+  for (const [g, sn] of Object.entries(katalog.siniflar))
+    for (const [d, e] of Object.entries(sn.dersler)) if (e.hazir) isler.push(load(e.dosya).then(data => ({ g, d, data })).catch(() => null));
+  const idx = [];
+  for (const x of await Promise.all(isler)) {
+    if (!x) continue;
+    const dad = katalog.dersler[x.d].ad;
+    for (const u of x.data.uniteler) for (const k of u.konular) {
+      const bol = (k.anlatim || []).map(a => ({ b: htmlYazi(a.b), t: htmlYazi(a.h) }));
+      idx.push({ g: x.g, d: x.d, u: u.no, k: k.no, dad, uad: u.ad, kad: k.ad, bol,
+        nk: aramaNorm(k.ad), nu: aramaNorm(u.ad), nd: aramaNorm(dad), nb: bol.map(b => aramaNorm(b.b)), nt: bol.map(b => aramaNorm(b.t)) });
+    }
+  }
+  return (aramaIdx = idx);
+}
+const aramaTerim = q => aramaNorm(q).split(/\s+/).filter(t => t.length >= 2);
+function aramaYap(idx, q, sinif) {
+  const terimler = aramaTerim(q);
+  if (!terimler.length) return [];
+  const sonuc = [];
+  for (const e of idx) {
+    if (sinif && e.g !== sinif) continue;
+    let puan = 0, tamam = true;
+    for (const t of terimler) {
+      let p = 0;
+      if (e.nk.includes(t)) p += e.nk.startsWith(t) || e.nk.includes(' ' + t) ? 12 : 8;
+      if (e.nu.includes(t)) p += 5;
+      if (e.nd.includes(t)) p += 3;
+      if (e.nb.some(b => b.includes(t))) p += 3;
+      if (e.nt.some(b => b.includes(t))) p += 1;
+      if (!p) { tamam = false; break; }
+      puan += p;
+    }
+    if (tamam) sonuc.push({ e, puan });
+  }
+  return sonuc.sort((a, b) => b.puan - a.puan || a.e.g - b.e.g).slice(0, 60);
+}
+function aramaVurgu(metin, terimler) {
+  // Normalleştirilmiş metinde eşleşen yerleri bulup özgün metinde işaretler (harf sayısı aynı kalır).
+  metin = String(metin);
+  const n = aramaNorm(metin), isaret = new Array(metin.length).fill(false);
+  if (n.length === metin.length) for (const t of terimler) { let i = n.indexOf(t); while (i >= 0) { for (let j = i; j < i + t.length; j++) isaret[j] = true; i = n.indexOf(t, i + t.length); } }
+  let out = '', ac = false;
+  for (let i = 0; i < metin.length; i++) {
+    if (isaret[i] && !ac) { out += '<mark>'; ac = true; } else if (!isaret[i] && ac) { out += '</mark>'; ac = false; }
+    out += esc(metin[i]);
+  }
+  return out + (ac ? '</mark>' : '');
+}
+function aramaOzet(e, terimler) {
+  for (let i = 0; i < e.bol.length; i++) {
+    const n = e.nt[i], j = terimler.map(t => n.indexOf(t)).filter(x => x >= 0).sort((a, b) => a - b)[0];
+    if (j === undefined) continue;
+    const bas = Math.max(0, j - 60), t = e.bol[i].t;
+    return (e.bol[i].b ? `<b>${aramaVurgu(e.bol[i].b, terimler)}:</b> ` : '') + (bas ? '…' : '') + aramaVurgu(t.slice(bas, j + 140), terimler) + (j + 140 < t.length ? '…' : '');
+  }
+  const b = e.bol.find((x, i) => terimler.some(t => e.nb[i].includes(t)));
+  return b ? `<b>${aramaVurgu(b.b, terimler)}</b>` : esc((e.bol[0]?.t || '').slice(0, 140));
+}
+function aramaKutusu(q = '') {
+  return `<form class="arama" role="search" action="#ara"><input type="search" name="q" value="${esc(q)}" placeholder="Konu ya da kelime ara" aria-label="Konu ara" autocomplete="off" enterkeyhint="search"><button class="btn" type="submit">Ara</button></form>`;
+}
+function aramaKutusuBagla(kok, canli) {
+  const f = kok.querySelector('form.arama'); if (!f) return;
+  const inp = f.querySelector('input');
+  f.onsubmit = ev => { ev.preventDefault(); const q = inp.value.trim(); if (canli) { canli(q, true); inp.blur(); } else location.hash = 'ara=' + encodeURIComponent(q); };
+  if (canli) { let z; inp.oninput = () => { clearTimeout(z); z = setTimeout(() => canli(inp.value.trim(), true), 180); }; }
+}
+async function viewAra(q0) {
+  navOn('ara'); setColor('#2f63d6');
+  let sinif = S.araSinif || '';
+  $app.innerHTML = `<div class="wrap ara-sayfa">
+    <h2>Konu ara</h2>
+    ${aramaKutusu(q0)}
+    <div class="grades" role="tablist" aria-label="Sınıf süzgeci">${['', '5', '6', '7', '8'].map(x => `<button class="chip ${x === sinif ? 'on' : ''}" data-s="${x}">${x ? x + '. sınıf' : 'Bütün sınıflar'}</button>`).join('')}</div>
+    <div id="sonuc"><p class="loading">Dersler yükleniyor…</p></div></div>`;
+  const kutu = $app.querySelector('#sonuc'), inp = $app.querySelector('form.arama input');
+  if (!q0) inp.focus();
+  const idx = await aramaIndeksi();
+  const goster = (q, kalici) => {
+    if (kalici) history.replaceState(null, '', '#ara' + (q ? '=' + encodeURIComponent(q) : ''));
+    const terimler = aramaTerim(q);
+    if (!terimler.length) { kutu.innerHTML = `<p class="prog-note">En az 2 harf yaz. Arama ${idx.length} konunun başlığında, ünite adında ve anlatım metninde yapılır. Türkçe harfler olmadan da yazabilirsin (ör. "carpanlar").</p>`; return; }
+    const r = aramaYap(idx, q, sinif);
+    if (!r.length) { kutu.innerHTML = `<p class="empty">"${esc(q)}" için sonuç bulunamadı.${sinif ? ' Bütün sınıflarda aramayı dene.' : ' Daha kısa ya da farklı bir kelime dene.'}</p>`; return; }
+    kutu.innerHTML = `<p class="prog-note">${r.length === 60 ? 'İlk 60 sonuç' : r.length + ' sonuç'}</p><ul class="ara-liste">${r.map(({ e }) => `<li><a href="#g${e.g}-${e.d}-u${e.u}-k${e.k}" style="--c:${katalog.dersler[e.d].renk}">
+      <span class="ara-etiket">${e.g}. sınıf · ${esc(dersKisa(e.d, e.dad))} · ${e.u}. ünite</span>
+      <b>${aramaVurgu(e.kad, terimler)}</b>
+      <small>${aramaVurgu(e.uad, terimler)}</small>
+      <span class="ara-ozet">${aramaOzet(e, terimler)}</span></a></li>`).join('')}</ul>`;
+  };
+  aramaKutusuBagla($app, goster);
+  $app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { sinif = S.araSinif = b.dataset.s; save(); $app.querySelectorAll('[data-s]').forEach(c => c.classList.toggle('on', c === b)); goster(inp.value.trim()); });
+  goster(q0);
+}
 function notFound() { $app.innerHTML = `<div class="wrap"><p class="empty">Sayfa bulunamadı. <a href="#ana">Derslere dön</a></p></div>`; }
 
 /* ---------- yönlendirme ---------- */
@@ -928,6 +1031,7 @@ async function route() {
       if (ready.length) { await Promise.all(ready.map(x => load(x.dosya).catch(() => 0))); if (!location.hash.slice(1) || location.hash === '#ana') viewHome(); }
       return;
     }
+    if (h === 'ara' || h.startsWith('ara=')) return viewAra(decodeURIComponent(h.slice(4)));
     if (h === 'yanlislar') return viewWrong();
     if (h === 'kaynaklar') return viewSources();
     if (h === 'sinavlar') return viewSinavlar();
