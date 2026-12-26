@@ -220,6 +220,6 @@ MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya ba
   Fen'de sayısal kalıplar (yay, kütle-ağırlık, sürat, bileşke kuvvet, yoğunluk, basınç, iş, kaldıraç),
   Sosyal'de birikim ve kâr hesapları her seferinde yeni sayılarla kurulur. 4'ten az farklı değeri olan
   küçük tablolar "hangisi doğrudur / yanlıştır" sorularına dönüştürülür. Varsayılan tohumla ünite başına
-  en az 12, haftalık üretimde (ADET=30) çoğu ünitede 20–30 soru çıkar.
+  en az 20 (az kalan ünitelere `EKLE` tablolarıyla ek bilgi kondu), haftalık üretimde (ADET=30) 20–30 soru çıkar.
 - **Sınır:** İsteğe göre anında yapay zekâ ile soru üretmek bir sunucu ya da API anahtarı gerektirir;
   uygulama tamamen ücretsiz ve sunucusuz kaldığı için yenilenme haftalık kurallı üretimle yapılır.

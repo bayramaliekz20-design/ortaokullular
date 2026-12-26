@@ -681,3 +681,103 @@ ING = {
       E([('because', 'sebep bildirir'), ('so', 'sonuç bildirir'), ('if', 'koşul bildirir'), ('but', 'karşıtlık bildirir')], "\"{k}\" bağlacı ne bildirir?")],
 }}
 YENI.update({('ing', g): b for g, b in ING.items()})
+
+# ======================================================================== EK: soru sayısı az kalan üniteler
+# Var olan havuzlara (yaz_ozgun_bilgi.py içindeki DIN, ing) ve yukarıdaki tablolara eklenir.
+EKLE = {
+ ('din', 6): {
+  2: [U({'orucu bozar': ['Bilerek yemek yemek', 'Bilerek su içmek', 'Bilerek ilaç yutmak'], 'orucu bozmaz': ['Unutarak yemek', 'Diş fırçalamak (su yutmadan)', 'Kan vermek', 'Yıkanmak']},
+        "Hangisi {g}?"),
+      E([('Kadir Gecesi', "Kur'an'ın indirilmeye başlandığı, bin aydan hayırlı gece"), ('Fitre', 'Ramazan Bayramı\'ndan önce ihtiyaç sahiplerine verilen sadaka'), ('Mukabele', 'Ramazan\'da Kur\'an\'ı baştan sona takip ederek okuma'),
+         ('Teravih', 'Ramazan gecelerinde yatsıdan sonra kılınan namaz'), ('Bayram namazı', 'Bayram sabahı cemaatle kılınan namaz'), ('Kaza orucu', 'Tutulamayan oruç yerine sonradan tutulan oruç')],
+        "{k} nedir?", "\"{v}\" hangi kavramdır?")],
+  3: [E([('Selam vermek', 'Karşılaşınca önce davranıp "Selamün aleyküm" demek'), ('Yemeğe başlarken', 'Besmele çekmek'), ('Yemek bitince', 'Elhamdülillah diyerek şükretmek'),
+         ('Konuşma adabı', 'Karşıdakinin sözünü kesmeden, yumuşak bir dille konuşmak'), ('Misafir ağırlamak', 'Gelen konuğa ikramda bulunup güler yüz göstermek'), ('Vatan sevgisi', 'Yaşadığımız toprakları korumak ve onun için çalışmak')],
+        "{k} ile ilgili doğru davranış hangisidir?", "\"{v}\" hangi adapla ilgilidir?"),
+      U({'güzel ahlaka uygundur': ['Sözünde durmak', 'Yardıma ihtiyacı olana destek olmak', 'Büyüklere saygı göstermek', 'Hayvanlara merhametli davranmak', 'Yalan söylememek'],
+         'güzel ahlaka aykırıdır': ['Söz verip tutmamak', 'Başkasıyla alay etmek', 'Gıybet etmek', 'İsraf etmek', 'Kul hakkı yemek']}, "Hangisi {g}?")],
+ },
+ ('din', 8): {
+  1: [E([('Fiziksel yasa', 'Suyun 100 °C\'de kaynaması'), ('Biyolojik yasa', 'Canlıların doğup büyüyüp ölmesi'), ('Toplumsal yasa', 'Adaletin olmadığı toplumların zamanla çökmesi'),
+         ('Kimyasal yasa', 'Demirin nemli havada paslanması'), ('Astronomik yasa', 'Dünya\'nın Güneş etrafında düzenli dolanması')], "Hangisi {k} örneğidir?", "\"{v}\" hangi tür yasaya örnektir?"),
+      U({'insanın iradesine bağlıdır': ['Ders çalışmak', 'Doğru söylemek', 'Arkadaş seçmek', 'Meslek seçmek', 'Sağlıklı beslenmek'],
+         'insanın iradesi dışındadır': ['Doğduğu yer', 'Anne ve babası', 'Göz rengi', 'Doğduğu yıl', 'Boyunun uzunluğu']}, "Hangisi {g}?")],
+  3: [E([('Hz. Yusuf', 'Kuyuya atıldı, sonra Mısır\'da yönetici oldu'), ('Asr suresi', 'Zamana yemin ederek iman edip iyi işler yapanların kurtulacağını bildirir'),
+         ('Dinin korunmasını istediği beş temel değer', 'Can, akıl, nesil, mal ve din'), ('Yardımlaşma', 'İhtiyaç sahiplerine destek olarak toplumsal dayanışmayı güçlendirmek'),
+         ('Hoşgörü', 'Farklı düşüncelere saygı gösterip anlayışla karşılamak')], "{k} için hangisi doğrudur?", "\"{v}\" hangisiyle ilgilidir?"),
+      U({'malın korunmasıyla ilgilidir': ['Hırsızlığın yasaklanması', 'Kul hakkı yememek', 'İsraf etmemek'], 'aklın korunmasıyla ilgilidir': ['Alkolün yasaklanması', 'Uyuşturucunun yasaklanması', 'İlim öğrenmenin teşvik edilmesi'],
+         'canın korunmasıyla ilgilidir': ['Adam öldürmenin yasaklanması', 'Sağlığa zarar vermemek', 'İntiharın yasaklanması']}, "Hangisi {g}?")],
+ },
+ ('ing', 5): {
+  5: [ing_tr([('bakery', 'fırın'), ('pharmacy', 'eczane'), ('butcher', 'kasap'), ('hospital', 'hastane'), ('bank', 'banka'), ('cinema', 'sinema'), ('restaurant', 'restoran'), ('park', 'park')]),
+      ing_tr([('kitchen', 'mutfak'), ('bedroom', 'yatak odası'), ('bathroom', 'banyo'), ('living room', 'oturma odası'), ('sofa', 'kanepe'), ('wardrobe', 'gardırop'), ('fridge', 'buzdolabı'), ('armchair', 'koltuk')]),
+      E([('next to', 'yanında'), ('opposite', 'karşısında'), ('between', 'arasında'), ('behind', 'arkasında'), ('in front of', 'önünde'), ('near', 'yakınında')], "\"{k}\" ifadesinin Türkçe karşılığı hangisidir?", "\"{v}\" ifadesinin İngilizce karşılığı hangisidir?")],
+ },
+ ('ing', 7): {
+  9: [E([('Air pollution', 'factories and cars'), ('Water pollution', 'chemicals and waste in rivers'), ('Deforestation', 'cutting down too many trees'), ('Global warming', 'greenhouse gases'), ('Soil pollution', 'pesticides and rubbish in the soil')],
+        "What causes {k}?", "Which problem is caused by {v}?"),
+      U({'çevreyi korumaya yönelik bir cümledir': ['We should recycle paper.', 'We must save water.', 'We should plant trees.', 'We should use public transport.'],
+         'çevreye zarar veren bir cümledir': ['People throw rubbish into the sea.', 'Factories pollute the rivers.', 'People cut down forests.', 'We leave the lights on all day.']}, "Hangisi {g}?")],
+ },
+ ('ing', 8): {
+  4: [E([("Can I speak to Ali, please?", 'birisiyle konuşmak istemek'), ("Who's calling, please?", 'arayanın kim olduğunu sormak'), ("Can I take a message?", 'mesaj almayı teklif etmek'),
+         ("I'll call you back later.", 'sonra geri arayacağını söylemek'), ("Sorry, you have the wrong number.", 'yanlış numara olduğunu söylemek'), ("Hold on a moment, please.", 'beklemesini istemek')],
+        "\"{k}\" cümlesinin işlevi hangisidir?"),
+      U({'anlık bir karardır (will)': ["I'm thirsty. I'll get some water.", "It's cold. I'll close the window.", "The phone is ringing. I'll answer it."],
+         'önceden yapılmış bir plandır (be going to)': ["I'm going to visit my grandma next week.", "We're going to have a party on Saturday.", "She's going to study medicine."]}, "Hangisi {g}?")],
+ },
+ ('tr', 5): {
+  6: [E([('Bilgilendirici metin', 'Okura bir konuda bilgi vermek amacıyla yazılır'), ('Grafik', 'Sayısal bilgileri çizgi ya da sütunlarla gösterir'), ('Tablo', 'Bilgileri satır ve sütunlarda düzenler'),
+         ('Tartışma', 'Bir düşünceyi gerekçelerle savunma'), ('Görsel okuma', 'Resim ve şekillerdeki bilgiyi yorumlama')], "{k} nedir?", "\"{v}\" hangisidir?"),
+      U({'bilgi verir': ['Düzenli uyku büyümeye yardımcı olur.', 'Günde en az beş porsiyon meyve ve sebze yenmelidir.', 'Su, vücudun büyük bölümünü oluşturur.'],
+         'kişisel görüş bildirir': ['Bence en lezzetli meyve çilektir.', 'Yüzmek en eğlenceli spordur.', 'Sabah sporu insanı çok mutlu eder.']}, "Hangi cümle {g}?")],
+ },
+ ('tr', 6): {
+  6: [U({'biyografiden alınmıştır': ['Atatürk 1881 yılında Selanik\'te doğdu.', 'Mimar Sinan pek çok eser yaptı; en ünlüsü Selimiye\'dir.', 'Yazar, çocukluğunu Kayseri\'de geçirdi.'],
+         'otobiyografiden alınmıştır': ['Ben 1950 yılında küçük bir köyde doğdum.', 'İlk kitabımı yazdığımda yirmi yaşındaydım.', 'Çocukluğumu dedemin bahçesinde geçirdim.']}, "Hangi cümle {g}?"),
+      E([('Dr.', 'doktor'), ('vb.', 've benzeri'), ('TBMM', 'Türkiye Büyük Millet Meclisi'), ('km', 'kilometre'), ('Prof.', 'profesör'), ('sf.', 'sayfa')], "\"{k}\" kısaltması neyin kısaltmasıdır?", "\"{v}\" sözcüğünün kısaltması hangisidir?")],
+ },
+ ('tr', 7): {
+  6: [E([('Yaklaşık beş dakika kadar bekledik.', 'gereksiz sözcük kullanımı'), ('Kesinlikle belki gelirim.', 'anlamca çelişen sözcükler'), ('Ağabeyim ve ben sinemaya gitti.', 'özne-yüklem uyumsuzluğu'),
+         ('Sınava çok iyi çalıştığı için başarısız oldu.', 'mantık hatası'), ('Bana ve kardeşime çok seviyor.', 'yanlış ek kullanımı (tümleç eksikliği)')], "\"{k}\" cümlesindeki bozukluğun nedeni hangisidir?")],
+ },
+ ('tr', 8): {
+  4: [E([('Kapı açıldı.', 'edilgen çatı'), ('Ali kapıyı açtı.', 'etken çatı'), ('Çocuklar bahçede koştu.', 'etken çatı'), ('Yemekler pişirildi.', 'edilgen çatı'), ('Mektup yazıldı.', 'edilgen çatı'),
+         ('Annem çiçekleri suladı.', 'etken çatı')], "\"{k}\" cümlesi özne-yüklem ilişkisine göre hangi çatıdadır?"),
+      E([('dönüşlü', 'Kendi kendine yapılan iş (yıkandı, giyindi)'), ('işteş', 'Birlikte ya da karşılıklı yapılan iş (selamlaştı, güreşti)'), ('ettirgen', 'Başkasına yaptırılan iş (yazdırdı, okuttu)'),
+         ('oldurgan', 'Geçişsiz fiili geçişli yapan (güldürdü, uyuttu)')], "\"{k}\" fiil türü için hangisi doğrudur?", "\"{v}\" hangi fiil türüdür?"),
+      U({'millî kültürümüzün bir unsurudur': ['Bayramlarda büyükleri ziyaret etmek', 'Kına gecesi', 'Halk oyunları', 'Nasreddin Hoca fıkraları', 'Hıdırellez'],
+         'millî kültürümüzle ilgili değildir': ['Cadılar Bayramı', 'Şükran Günü hindisi', 'Sevgililer Günü kartı', 'Noel ağacı']}, "Hangisi {g}?")],
+  5: [U({'basit cümledir': ['Ali kitabı okudu.', 'Yarın Ankara\'ya gideceğiz.', 'Bahçedeki çiçekler açtı.'], 'birleşik cümledir': ['Okula gelince seni aradım.', 'Ödevini bitirip dışarı çıktı.', 'Yağmur yağınca maç ertelendi.'],
+         'sıralı cümledir': ['Eve geldi, yemeğini yedi.', 'Kitabı aldım, okumaya başladım.', 'Hava ısındı; kar eridi.']}, "Hangisi yapısına göre {g}?"),
+      E([('Sütun grafik', 'Miktarları dikey ya da yatay çubuklarla karşılaştırır'), ('Çizgi grafik', 'Bir değerin zamana göre değişimini gösterir'), ('Daire grafik', 'Bütünün parçalarını yüzde olarak gösterir'),
+         ('Tablo', 'Bilgileri satır ve sütunlarla düzenler'), ('Şema', 'Kavramlar arasındaki ilişkiyi şekillerle gösterir')], "{k} ne işe yarar?", "\"{v}\" hangisidir?")],
+ },
+ ('sos', 5): {
+  4: [U({'çocuk hakkıdır': ['Eğitim almak', 'Oyun oynamak', 'Sağlık hizmeti almak', 'Bir isim ve vatandaşlık sahibi olmak'], 'çocuğun sorumluluğudur': ['Okul kurallarına uymak', 'Ödevlerini zamanında yapmak', 'Arkadaşlarına saygı göstermek', 'Okul eşyalarını korumak']},
+        "Hangisi bir {g}?"),
+      E([('Muhtar', 'Mahalle ya da köyün yönetiminden sorumlu seçilmiş kişi'), ('Belediye', 'Şehrin temizlik, su ve yol gibi hizmetlerini yürütür'), ('Valilik', 'İlde devleti temsil eden kurum'), ('Kaymakamlık', 'İlçede devleti temsil eden kurum')],
+        "{k} nedir?", "\"{v}\" hangisidir?")],
+ },
+ ('sos', 7): {
+  1: [E([('Çanakkale Savaşı', 'Milletin birlik içinde vatanını savunmasının sembolü'), ('Kıbrıs meselesi', 'Kıbrıs Türklerinin haklarının korunması'), ('15 Temmuz', 'Darbe girişimine karşı milletin demokrasiye sahip çıkması'),
+         ('Terörle mücadele', 'Ülkenin bölünmez bütünlüğünü koruma'), ('Afetlerde dayanışma', 'Depremzedelere yardım için kampanyalar düzenlenmesi')], "{k} için hangisi doğrudur?", "\"{v}\" hangisiyle ilgilidir?"),
+      U({'fırsat eşitliğine örnektir': ['Engelli öğrenciler için rampa yapılması', 'Köy okullarına kütüphane kurulması', 'Başarılı öğrencilere burs verilmesi', 'Taşımalı eğitim'],
+         'fırsat eşitliğine aykırıdır': ['İşe alımda torpil yapılması', 'Kız çocuklarının okula gönderilmemesi', 'Bir öğrenciye adı yüzünden not verilmesi']}, "Hangisi {g}?")],
+  2: [U({'küreselleşmenin olumlu etkisidir': ['Bilgiye hızlı ulaşım', 'Uluslararası ticaretin artması', 'Kültürlerin birbirini tanıması', 'Bilimsel iş birliği'],
+         'küreselleşmenin olumsuz etkisidir': ['Yerel kültürlerin zayıflaması', 'Çevre kirliliğinin yayılması', 'Salgın hastalıkların hızla yayılması', 'Gelir farklarının artması']}, "Hangisi {g}?"),
+      E([('Türkiye\'nin jeopolitik konumu', 'Asya ile Avrupa arasında köprü olması'), ('İstanbul ve Çanakkale boğazları', 'Karadeniz ile Akdeniz arasındaki deniz yolu'), ('Bakü-Tiflis-Ceyhan', 'Petrol boru hattı'),
+         ('TANAP', 'Doğal gaz boru hattı'), ('Kızılay ve AFAD', 'Dünyadaki afetlere insani yardım ulaştıran kurumlar')], "{k} için hangisi doğrudur?", "\"{v}\" hangisidir?")],
+  4: [E([('Kanun-ı Esasi', '1876\'da ilan edilen ilk Osmanlı anayasası'), ('Tanzimat Fermanı', '1839\'da ilan edilen, can ve mal güvenliğini güvenceye alan ferman'), ('Islahat Fermanı', '1856\'da gayrimüslimlere yeni haklar tanıyan ferman'),
+         ('Sened-i İttifak', '1808\'de padişahın ayanlarla yaptığı anlaşma'), ('Teşkilat-ı Esasiye', '1921\'de kabul edilen ilk Türkiye anayasası')], "{k} nedir?", "\"{v}\" hangisidir?"),
+      U({'demokrasinin bir ilkesidir': ['Hukukun üstünlüğü', 'Çoğulculuk', 'Seçimlerin serbest yapılması', 'Eşitlik', 'Basın özgürlüğü'], 'demokrasiye aykırıdır': ['Sansür', 'Tek kişinin keyfî yönetimi', 'Oy satın alma', 'Ayrımcılık', 'Darbe']},
+        "Hangisi {g}?")],
+  5: [U({'üretim faaliyetidir': ['Fabrikada kumaş dokumak', 'Tarlada buğday yetiştirmek', 'Fırında ekmek pişirmek'], 'dağıtım faaliyetidir': ['Kamyonla meyve taşımak', 'Kargo ile paket göndermek', 'Malları markete ulaştırmak'],
+         'tüketim faaliyetidir': ['Marketten süt almak', 'Ekmek yemek', 'Elektrik kullanmak']}, "Hangisi bir {g}?"),
+      E([('Karabük Demir Çelik Fabrikası', 'ağır sanayi'), ('Nazilli Basma Fabrikası', 'dokuma sanayisi'), ('Uşak Şeker Fabrikası', 'şeker sanayisi'), ('Gemlik Suni İpek Fabrikası', 'ipek dokuma'), ('Kayseri Bez Fabrikası', 'pamuklu dokuma')],
+        "Cumhuriyetin ilk yıllarında kurulan {k} hangi sanayi koluna aittir?", "Hangisi {v} alanında kurulmuş bir fabrikadır?")],
+ },
+}
+for anah, b in EKLE.items():
+    if anah in YENI:
+        for u, ks in b.items(): YENI[anah].setdefault(u, []).extend(ks)

@@ -407,10 +407,13 @@ def index_yaz():
     json.dump({'kaynak': 'Ortaokullular', 'dersler': idx}, open(f'{OUT}/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 if __name__ == '__main__':
-    kaydet(8, 'ink', uret(INK, INK_AD, 'ink8'))
-    for g in (6, 7, 8): kaydet(g, 'din', uret(DIN[g], DIN_AD[g], f'din{g}'))
-    for g in (5, 6): kaydet(g, 'ing', uret(ing_kaliplar(g), ING_AD[g], f'ing{g}'))
     exec(open(f'{kok}/tools/ozgun_bilgi2.py', encoding='utf-8').read())
+    def ekle(birim, anah):  # ozgun_bilgi2.py'deki EKLE tablolarını eski havuzlara katar
+        for u, ks in hazirla({u: list(ks) for u, ks in EKLE.get(anah, {}).items()}).items(): birim.setdefault(u, []).extend(ks)
+        return birim
+    kaydet(8, 'ink', uret(INK, INK_AD, 'ink8'))
+    for g in (6, 7, 8): kaydet(g, 'din', uret(ekle(DIN[g], ('din', g)), DIN_AD[g], f'din{g}'))
+    for g in (5, 6): kaydet(g, 'ing', uret(ekle(ing_kaliplar(g), ('ing', g)), ING_AD[g], f'ing{g}'))
     for (d, g), birim in YENI.items():
         adlar = {u['no']: u['ad'] for u in json.load(open(f'{kok}/data/g{g}-{d}.json'))['uniteler']}
         kaydet(g, d, uret(hazirla(birim), adlar, f'{d}{g}'))

@@ -126,7 +126,7 @@
 {
 "sinif": "5",
 "ders": "tr",
-"soru": 115,
+"soru": 120,
 "konular": [
 [
 "1. Oyun Dünyası",
@@ -150,14 +150,14 @@
 ],
 [
 "6. Sağlıklı Yaşıyorum",
-15
+20
 ]
 ]
 },
 {
 "sinif": "5",
 "ders": "sos",
-"soru": 119,
+"soru": 120,
 "konular": [
 [
 "1. Birlikte Yaşamak",
@@ -173,7 +173,7 @@
 ],
 [
 "4. Yaşayan Demokrasimiz",
-19
+20
 ],
 [
 "5. Hayatımızdaki Ekonomi",
@@ -188,7 +188,7 @@
 {
 "sinif": "5",
 "ders": "ing",
-"soru": 154,
+"soru": 160,
 "konular": [
 [
 "1. School Life",
@@ -208,7 +208,7 @@
 ],
 [
 "5. Life in the Neighbourhood and City",
-14
+20
 ],
 [
 "6. Life in the World",
@@ -380,7 +380,7 @@
 {
 "sinif": "6",
 "ders": "tr",
-"soru": 118,
+"soru": 120,
 "konular": [
 [
 "1. Dilimizin Zenginliği",
@@ -404,7 +404,7 @@
 ],
 [
 "6. Lider Ruhlar",
-18
+20
 ]
 ]
 },
@@ -481,7 +481,7 @@
 {
 "sinif": "6",
 "ders": "din",
-"soru": 94,
+"soru": 100,
 "konular": [
 [
 "1. Peygamber ve İlahi Kitap İnancı",
@@ -489,11 +489,11 @@
 ],
 [
 "2. Ramazan ve Oruç",
-18
+20
 ],
 [
 "3. Ahlaki Davranışlar",
-16
+20
 ],
 [
 "4. Peygamberliğinden Önce Hz. Muhammed",
@@ -638,7 +638,7 @@
 {
 "sinif": "7",
 "ders": "tr",
-"soru": 119,
+"soru": 120,
 "konular": [
 [
 "1. Hayat Boyu Gelişim",
@@ -662,22 +662,22 @@
 ],
 [
 "6. Hak ve Sorumluluklar",
-19
+20
 ]
 ]
 },
 {
 "sinif": "7",
 "ders": "sos",
-"soru": 110,
+"soru": 120,
 "konular": [
 [
 "1. Birlikte Yaşamak",
-18
+20
 ],
 [
 "2. Evimiz Dünya",
-18
+20
 ],
 [
 "3. Ortak Mirasımız",
@@ -685,11 +685,11 @@
 ],
 [
 "4. Yaşayan Demokrasimiz",
-16
+20
 ],
 [
 "5. Hayatımızdaki Ekonomi",
-18
+20
 ],
 [
 "6. Teknoloji ve Sosyal Bilimler",
@@ -700,7 +700,7 @@
 {
 "sinif": "7",
 "ders": "ing",
-"soru": 198,
+"soru": 200,
 "konular": [
 [
 "1. Appearance and Personality",
@@ -736,7 +736,7 @@
 ],
 [
 "9. Environment",
-18
+20
 ],
 [
 "10. Planets",
@@ -924,7 +924,7 @@
 {
 "sinif": "8",
 "ders": "tr",
-"soru": 149,
+"soru": 160,
 "konular": [
 [
 "1. Okuma Kültürü",
@@ -940,11 +940,11 @@
 ],
 [
 "4. Millî Kültürümüz",
-14
+20
 ],
 [
 "5. Bilim ve Teknoloji",
-15
+20
 ],
 [
 "6. Duygular",
@@ -998,7 +998,7 @@
 {
 "sinif": "8",
 "ders": "ing",
-"soru": 196,
+"soru": 200,
 "konular": [
 [
 "1. Friendship",
@@ -1014,7 +1014,7 @@
 ],
 [
 "4. On the Phone",
-16
+20
 ],
 [
 "5. The Internet",
@@ -1045,11 +1045,11 @@
 {
 "sinif": "8",
 "ders": "din",
-"soru": 96,
+"soru": 100,
 "konular": [
 [
 "1. Kader İnancı",
-18
+20
 ],
 [
 "2. Zekât ve Sadaka",
@@ -1057,7 +1057,7 @@
 ],
 [
 "3. Din ve Sosyal Hayat",
-18
+20
 ],
 [
 "4. Kur'an ve İnsan",
