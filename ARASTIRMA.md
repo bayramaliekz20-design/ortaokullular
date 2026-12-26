@@ -221,5 +221,11 @@ MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya ba
   Sosyal'de birikim ve kâr hesapları her seferinde yeni sayılarla kurulur. 4'ten az farklı değeri olan
   küçük tablolar "hangisi doğrudur / yanlıştır" sorularına dönüştürülür. Varsayılan tohumla ünite başına
   en az 20 (az kalan ünitelere `EKLE` tablolarıyla ek bilgi kondu), haftalık üretimde (ADET=30) 20–30 soru çıkar.
+- **Yeni nesil yorum soruları** (`tools/ozgun_yorum.py`): Her hafta yeni sayılarla tablo, sütun/çizgi grafiği
+  ve deney okuma soruları üretilir; cevaplar hesaplanır. Fen: deney değişkenleri (bağımsız/bağımlı/kontrol), yay
+  tablosu, ısınma-kaynama grafiği, sürat, yoğunluk (yüzer/batar), iş, çözünürlük grafiği, basınç, pH tablosu,
+  fotosentez grafiği. Sosyal: yağış ve ürün grafikleri, nüfus yoğunluğu tablosu, harita ölçeği, yıllara göre
+  artış grafiği. Türkçe: grafik ve tablo okuma ("hangisi söylenebilir / söylenemez"). Grafikler matematik
+  havuzunun SVG çizicisiyle çizilir.
 - **Sınır:** İsteğe göre anında yapay zekâ ile soru üretmek bir sunucu ya da API anahtarı gerektirir;
   uygulama tamamen ücretsiz ve sunucusuz kaldığı için yenilenme haftalık kurallı üretimle yapılır.

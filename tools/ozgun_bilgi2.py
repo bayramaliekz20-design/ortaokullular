@@ -781,3 +781,6 @@ EKLE = {
 for anah, b in EKLE.items():
     if anah in YENI:
         for u, ks in b.items(): YENI[anah].setdefault(u, []).extend(ks)
+
+# Yeni nesil tablo/grafik/deney yorum soruları
+exec(open(f'{kok}/tools/ozgun_yorum.py', encoding='utf-8').read())
