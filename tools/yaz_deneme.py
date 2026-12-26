@@ -171,9 +171,10 @@ def uret_yap(R, kokler):
         sabit = [f for f in sablonlar if isinstance(f, dict)]
         fonk = [f for f in sablonlar if not isinstance(f, dict)]
         for x in sabit:
-            k = norm(x['s'])
-            if k in kokler: hatalar.append(f'sabit soru tekrar ediyor (başka kademede ya da konu testinde var): {x["s"][:80]}'); continue
-            if len(out) < n: kokler.add(k); out.append(x)
+            k = norm(x['s']); ka = k + '||' + norm(x['o'][x['d']])
+            # kısa, genel kökler ("Which sentence is correct?") şıklarıyla ayrışır: kök + cevap birlikte yeni olmalı
+            if ka in kokler or (k in kokler and len(k) >= 50): hatalar.append(f'sabit soru tekrar ediyor (başka kademede ya da konu testinde var): {x["s"][:80]}'); continue
+            if len(out) < n: kokler.add(k); kokler.add(ka); out.append(x)
         deneme, bos, biten = 0, {}, set()
         while len(out) < n:
             acik = [f for f in fonk if sayac.get(f, 0) < tavan and f not in biten]
@@ -222,11 +223,12 @@ def ders_derle(klasor):
                 if 'o' in x and isinstance(x.get('d'), int): gor[(norm(x['s']), norm(x['o'][x['d']]))] = f'konu testi {u["no"]}.{k["no"]}'
                 elif 's' in x: gor[(norm(x['s']), '*')] = f'konu testi {u["no"]}.{k["no"]}'
     out = {'konular': [], 'uniteler': []}
-    kokler = set(k for k, _ in gor)
+    kokler = set(k for k, _ in gor) | {f'{k}||{a}' for k, a in gor if a != '*'}
     for f in sorted(glob.glob(f'{klasor}/u*.py'), key=lambda p: int(re.search(r'u(\d+)\.py$', p).group(1))):
         un = int(re.search(r'u(\d+)\.py$', f).group(1))
         R = random.Random(f'{os.path.basename(klasor)}-u{un}'); KUL.clear()
         ns = {'q': q, 'qs': qs, 'R': R, 'sec': sec, 'Atla': Atla, 'sayi': sayi, 'ond': ond, 'ek': ek, 'tanim_s': tanim_s, 'kavram_s': kavram_s, 'grup_s': grup_s, 'grup_hangi_s': grup_hangi_s, 'oncul_s': oncul_s, 'dogru_s': dogru_s, 'DS': DS, 'YS': YS, 'kucuk1': kucuk1, 'uret': uret_yap(R, kokler)}
+        if os.path.exists(f'{klasor}/ortak.py'): exec(open(f'{klasor}/ortak.py', encoding='utf-8').read(), ns)  # derse özel yardımcılar
         exec(open(f, encoding='utf-8').read(), ns)
         u = uad[un]
         for kn, sv in sorted(ns.get('K', {}).items()):
