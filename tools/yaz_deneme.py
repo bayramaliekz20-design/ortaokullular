@@ -25,6 +25,90 @@ def q(s, dogru, yanlis, c):
 def qs(s, o, d, c):
     return {'s': s, 'o': list(o), 'd': d, 'c': c}
 
+# ---- Sayısal şablonlar (Matematik, Fen hesapları) ----
+def sayi(n):
+    """Binlik bölükleri boşlukla ayırır: 12345 -> 12 345 (bölünmez boşluk)."""
+    return f'{n:,}'.replace(',', '\u00a0')
+
+def ond(x, b=2):
+    """Ondalık sayıyı Türkçe virgülle yazar, gereksiz sıfırları atar: 2.50 -> 2,5"""
+    t = f'{x:.{b}f}'.rstrip('0').rstrip('.') if '.' in f'{x:.{b}f}' else f'{x:.{b}f}'
+    return t.replace('.', ',')
+
+_SON = {1: 'bir', 2: 'iki', 3: 'üç', 4: 'dört', 5: 'beş', 6: 'altı', 7: 'yedi', 8: 'sekiz', 9: 'dokuz'}
+_ON = {1: 'on', 2: 'yirmi', 3: 'otuz', 4: 'kırk', 5: 'elli', 6: 'altmış', 7: 'yetmiş', 8: 'seksen', 9: 'doksan'}
+def _okunus_sonu(n):
+    n = abs(int(n))
+    if n == 0: return 'sıfır'
+    if n % 10: return _SON[n % 10]
+    if n % 100: return _ON[n // 10 % 10]
+    if n % 1000: return 'yüz'
+    if n % 10**6: return 'bin'
+    if n % 10**9: return 'milyon'
+    return 'milyar'
+def ek(n, tur):
+    """Sayıya okunuşuna uygun ek: ek(523,'dir') → "523'tür", ek(30,'e') → "30'a", ek(6,'i') → "6'yı"."""
+    w = _okunus_sonu(n); son_unlu = [c for c in w if c in 'aeıioöuü'][-1]
+    kalin = son_unlu in 'aıou'; yuvarlak = son_unlu in 'ouöü'
+    dort = ('u' if yuvarlak else 'ı') if kalin else ('ü' if yuvarlak else 'i')
+    iki = 'a' if kalin else 'e'
+    unlu_bitis = w[-1] in 'aeıioöuü'; sert = w[-1] in 'çfhkpsştf'
+    if tur == 'dir': e = ('t' if sert else 'd') + dort + 'r'
+    elif tur == 'e': e = ('y' if unlu_bitis else '') + iki
+    elif tur == 'i': e = ('y' if unlu_bitis else '') + dort
+    elif tur == 'de': e = ('t' if sert else 'd') + iki
+    elif tur == 'den': e = ('t' if sert else 'd') + iki + 'n'
+    elif tur == 'in': e = ('n' if unlu_bitis else '') + dort + 'n'
+    elif tur == 'er': e = ('ş' if unlu_bitis else '') + iki + 'r'
+    else: raise ValueError(tur)
+    return f"{sayi(n) if isinstance(n, int) else n}'{e}"
+
+class Atla(Exception): pass
+
+def sec(R, dogru, adaylar):
+    """Doğru cevaptan farklı, birbirinden farklı 3 yanlış şık seçer; yetmezse şablon yeniden denenir."""
+    d, gor, out = str(dogru), {str(dogru)}, []
+    adaylar = [str(a) for a in adaylar]
+    R.shuffle(adaylar)
+    for a in adaylar:
+        if a not in gor and a.strip() and not a.startswith('-') and a not in ('0°', '0 cm'):
+            gor.add(a); out.append(a)
+        if len(out) == 3: return out
+    raise Atla()
+
+def uret_yap(R, kokler):
+    def uret(sablonlar, n, tavan=2):
+        """Şablonlardan kökü daha önce görülmemiş n soru toplar. Sabit sorular (dict) bir kez,
+        bir şablon ise aynı kademede en çok `tavan` kez kullanılır; böylece aynı kalıp sayıları
+        değişerek arka arkaya gelmez. Şablon yetmezse hata verir (yeni şablon yazılmalı)."""
+        out, sayac = [], {}
+        sabit = [f for f in sablonlar if isinstance(f, dict)]
+        fonk = [f for f in sablonlar if not isinstance(f, dict)]
+        for x in sabit:
+            k = norm(x['s'])
+            if k in kokler: hatalar.append(f'sabit soru tekrar ediyor (başka kademede ya da konu testinde var): {x["s"][:80]}'); continue
+            if len(out) < n: kokler.add(k); out.append(x)
+        deneme, bos, biten = 0, {}, set()
+        while len(out) < n:
+            acik = [f for f in fonk if sayac.get(f, 0) < tavan and f not in biten]
+            if not acik and tavan < 3:
+                tavan = 3; continue  # son çare: bir kalıp en çok 3 kez
+            if not acik: raise RuntimeError(f'şablon yetmedi: {len(out)}/{n} ({[f.__name__ for f in fonk]})')
+            f = acik[deneme % len(acik)]; deneme += 1
+            if deneme > 400 * n: raise RuntimeError(f'şablonlar farklı soru üretemedi: {len(out)}/{n} {[(f.__name__, sayac.get(f, 0)) for f in fonk]}')
+            try: x = f(R)
+            except Atla: continue
+            if x is None: continue
+            k = norm(x['s'])
+            if k in kokler:
+                bos[f] = bos.get(f, 0) + 1
+                if bos[f] > 60: biten.add(f)  # bu kalıp yeni soru üretemiyor
+                continue
+            kokler.add(k); out.append(x); sayac[f] = sayac.get(f, 0) + 1
+        R.shuffle(out)
+        return out
+    return uret
+
 duz = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', str(t))).strip()
 norm = lambda t: duz(t).lower()
 hatalar = []
@@ -37,6 +121,7 @@ def denetle(liste, adet, yer, gor):
         if not (0 <= x['d'] < len(o)): hatalar.append(f'{yer} #{i}: cevap indeksi hatalı')
         if not x['c'].strip(): hatalar.append(f'{yer} #{i}: açıklama yok')
         anah = (norm(x['s']), norm(o[x['d']]))
+        if (anah[0], '*') in gor: hatalar.append(f'{yer} #{i}: konu testindeki soruyla aynı: {x["s"][:70]}')
         if anah in gor: hatalar.append(f'{yer} #{i}: tekrar eden soru ({gor[anah]}): {x["s"][:70]}')
         gor[anah] = f'{yer} #{i}'
 
@@ -48,11 +133,14 @@ def ders_derle(klasor):
     for u in data['uniteler']:  # konu testleri ve çözümlü örneklerle aynı soru sorulmasın
         for k in u['konular']:
             for x in k['test'] + k.get('ornekler', []):
-                if 'o' in x: gor[(norm(x['s']), norm(x['o'][x['d']]))] = f'konu testi {u["no"]}.{k["no"]}'
+                if 'o' in x and isinstance(x.get('d'), int): gor[(norm(x['s']), norm(x['o'][x['d']]))] = f'konu testi {u["no"]}.{k["no"]}'
+                elif 's' in x: gor[(norm(x['s']), '*')] = f'konu testi {u["no"]}.{k["no"]}'
     out = {'konular': [], 'uniteler': []}
+    kokler = set(k for k, _ in gor)
     for f in sorted(glob.glob(f'{klasor}/u*.py'), key=lambda p: int(re.search(r'u(\d+)\.py$', p).group(1))):
         un = int(re.search(r'u(\d+)\.py$', f).group(1))
-        ns = {'q': q, 'qs': qs}
+        R = random.Random(f'{os.path.basename(klasor)}-u{un}')
+        ns = {'q': q, 'qs': qs, 'R': R, 'sec': sec, 'Atla': Atla, 'sayi': sayi, 'ond': ond, 'ek': ek, 'uret': uret_yap(R, kokler)}
         exec(open(f, encoding='utf-8').read(), ns)
         u = uad[un]
         for kn, sv in sorted(ns.get('K', {}).items()):
