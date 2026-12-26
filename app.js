@@ -168,6 +168,7 @@ function viewHome() {
     </div>
     <p class="prog-note">${g}. sınıf, 2026-2027: ${esc(sn.program)}</p>
     <div class="subjects">${subjects}</div>
+    <p class="prog-note home-links"><a href="#denemeler">Kademeli denemeler</a> · <a href="#kaynaklar">Kaynaklar ve içeriğin hazırlanışı</a></p>
   </div>`;
   $app.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => { S.grade = b.dataset.grade; save(); viewHome(); });
   aramaKutusuBagla($app);
@@ -537,7 +538,7 @@ async function startDeneme(id, g, no, otId) {
   drawRun();
 }
 function drawRun() {
-  navOn('sinav'); setColor(run.sv.renk);
+  navOn(run.nav || 'sinav'); setColor(run.sv.renk);
   if (location.search === '?test') window.__run = run; // yalnızca otomatik denetim için
   clearInterval(timerId);
   const { qs, i, ans, tests } = run, q = qs[i], t = tests[q._t];
@@ -600,11 +601,14 @@ function drawRunResult() {
   const { rows, net, qs, ans, sv, g, tests } = run, n = qs.length;
   const p = Math.round(Math.max(0, net) / n * 100);
   $app.innerHTML = (run.head ? run.head(`${run.title} sonucu`) : examHead(sv, g, `${run.title} sonucu`)) + `<div class="wrap"><div class="lesson">
-    <div class="result"><h2>Toplam net: ${net} / ${n}</h2><p>Başarı yüzdesi (nete göre): %${p} · Süre: ${fmtTime(run.sure)}</p></div>
+    ${sv.ceza === Infinity ? (() => { const r0 = rows[0], ks = KADEME.findIndex(x => x[0] === run.o.id), sonraki = KADEME[ks + 1];
+      const yorum = p >= 80 ? (sonraki ? `Harika! Bu kademeyi geçtin; şimdi <b>${sonraki[1]}</b> kademeyi dene.` : 'Harika! En zor kademeyi de başardın.') : p >= 50 ? 'İyi gidiyorsun. Yanlışlarının açıklamalarını oku, sonra bu kademeyi yeniden çöz.' : 'Konu anlatımına dönüp tekrar et, açıklamaları okuduktan sonra yeniden dene.';
+      return `<div class="result"><h2>${r0.D} doğru · ${r0.Y} yanlış · ${r0.B} boş</h2><p>${n} sorudan %${p} başarı · Süre: ${fmtTime(run.sure)}</p><p>${yorum}</p></div>`; })()
+    : `<div class="result"><h2>Toplam net: ${net} / ${n}</h2><p>Başarı yüzdesi (nete göre): %${p} · Süre: ${fmtTime(run.sure)}</p></div>`}
     <table class="t"><tr><th>Test</th><th>Soru</th><th>Doğru</th><th>Yanlış</th><th>Boş</th><th>Net</th></tr>
       ${rows.map(r => `<tr><td>${esc(r.ad)}</td><td>${r.n}</td><td>${r.D}</td><td>${r.Y}</td><td>${r.B}</td><td><b>${r.net}</b></td></tr>`).join('')}</table>
     <p class="prog-note">Yanlış ve boş bıraktığın sorular Yanlışlarım sayfasına eklendi.</p>
-    <div class="next" style="justify-content:flex-start"><a class="btn" href="${run.back || `#s-${sv.id}-${g}`}">${run.back ? 'Konulara dön' : 'Sınava dön'}</a><button class="btn ghost" id="again">${run.back ? 'Yeni sorular' : 'Yeniden çöz'}</button></div>
+    <div class="next" style="justify-content:flex-start"><a class="btn" href="${run.back || `#s-${sv.id}-${g}`}">${run.backAd || (run.back ? 'Konulara dön' : 'Sınava dön')}</a><button class="btn ghost" id="again">${run.againAd || (run.back ? 'Yeni sorular' : 'Yeniden çöz')}</button></div>
     ${run.not ? `<p class="prog-note">${run.not}</p>` : ''}
     <h2>Soru soru çözümler</h2>
     ${qs.map((q, k) => { const ok = ans[k] === q.d; return `<div class="ex ${ok ? '' : 'bad'}"><div class="q"><span class="n">${k + 1}. ${esc(tests[q._t].ad)} · ${ans[k] == null ? 'Boş' : ok ? 'Doğru' : 'Yanlış (' + LET[ans[k]] + ')'}</span>${fmt(q.s)}
@@ -915,6 +919,72 @@ function viewSources() {
   };
 }
 
+/* ---------------- Denemeler: konu ve ünite sonu için Kolay / Zor / Çok zor kademeli denemeler ---------------- */
+const KADEME = [['kolay', 'Kolay', 1.5, '#2e9b5f'], ['zor', 'Zor', 2, '#d97a12'], ['cokzor', 'Çok zor', 2.5, '#c0392b']];
+let dnIdx = null;
+const denIndeks = async () => dnIdx ||= await load('deneme/index.json').catch(() => ({ dersler: [] }));
+function denHead(g, d, alt) {
+  const m = katalog.dersler[d];
+  return `<section class="shead" style="--c:${m.renk};background:${m.renk}"><div class="wrap">
+    <div class="crumb"><a href="#denemeler">Denemeler</a> · ${g}. sınıf</div><h1>${esc(m.ad)} denemeleri</h1><div>${esc(alt || 'Her konu ve ünite sonu için üç kademe: Kolay, Zor, Çok zor')}</div></div></section>`;
+}
+async function viewDenemeler() {
+  navOn('deneme'); setColor('#1d3b35');
+  const idx = await denIndeks(), g = S.grade, sn = katalog.siniflar[g];
+  const cards = Object.keys(sn.dersler).map(d => {
+    const m = katalog.dersler[d], x = idx.dersler.find(e => e.sinif === g && e.ders === d);
+    return `<a class="subj ${x ? '' : 'off'}" href="${x ? `#dn-${g}-${d}` : '#denemeler'}" style="--c:${m.renk}" ${x ? '' : 'aria-disabled="true"'}>
+      <span class="tag ${x ? '' : 'soon'}">${x ? x.soru + ' soru' : 'Hazırlanıyor'}</span>
+      <span class="dot">${esc(m.ad.slice(0, 1))}</span><h3>${esc(m.ad)}</h3>
+      <small>${x ? `${x.konular.length} konu, ${x.uniteler.length} ünite sonu denemesi` : 'Yakında'}</small></a>`;
+  }).join('');
+  $app.innerHTML = `<section class="shead" style="background:var(--board)"><div class="wrap"><h1>Denemeler</h1>
+    <div>Her konu için 15'er, her ünite sonu için 20'şer soruluk üç kademe: <b>Kolay</b>, <b>Zor</b>, <b>Çok zor</b>. Her kademe bir öncekinden daha zor; sonunda doğru-yanlışını ve her sorunun açıklamasını görürsün.</div></div></section>
+    <div class="wrap">
+      <div class="grades" role="tablist" aria-label="Sınıf seçimi">${['5', '6', '7', '8'].map(x => `<button class="chip ${x === g ? 'on' : ''}" data-grade="${x}">${x}. sınıf</button>`).join('')}</div>
+      <div class="subjects">${cards}</div>
+    </div>`;
+  $app.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => { S.grade = b.dataset.grade; save(); viewDenemeler(); });
+}
+function denKademeler(anah, adet) {
+  return `<div class="lvls">${KADEME.map(([id, ad, , renk], i) => {
+    const r = S.exams[`${anah}-${id}`];
+    return `<a class="lvl" style="--lc:${renk}" href="#${anah}-${id}"><b>${i + 1}. ${ad}</b><small>${r ? `En iyi: ${r.net}/${adet}` : `${adet} soru`}</small></a>`;
+  }).join('')}</div>`;
+}
+async function viewDenemeDers(g, d) {
+  navOn('deneme');
+  const m = katalog.dersler[d], x = (await denIndeks()).dersler.find(e => e.sinif === g && e.ders === d);
+  if (!m || !x) return notFound();
+  setColor(m.renk);
+  const data = await load(`deneme/g${g}-${d}.json`), ders = await load(katalog.siniflar[g].dersler[d].dosya);
+  const birim = ders.uniteler.map(u => {
+    const ks = data.konular.filter(k => k.u === u.no), us = data.uniteler.find(y => y.u === u.no);
+    if (!ks.length && !us) return `<div class="unit off"><header><span class="no">${u.no}</span><div><b>${esc(u.ad)}</b><small>Hazırlanıyor</small></div></header></div>`;
+    return `<div class="unit"><header><span class="no">${u.no}</span><div><b>${esc(u.ad)}</b><small>${ks.length} konu denemesi${us ? ' + ünite sonu' : ''}</small></div></header>
+      ${ks.map(k => `<div class="dn-row"><div class="dn-ad">${esc(k.ad)}</div>${denKademeler(`dn-${g}-${d}-u${u.no}-k${k.k}`, 15)}</div>`).join('')}
+      ${us ? `<div class="dn-row dn-unite"><div class="dn-ad">★ Ünite sonu denemesi</div>${denKademeler(`dn-${g}-${d}-u${u.no}-u`, 20)}</div>` : ''}</div>`;
+  }).join('');
+  $app.innerHTML = denHead(g, d) + `<div class="wrap"><div class="units">
+    <p class="prog-note">Önce Kolay ile başla; çoğunu doğru yapınca Zor'a, sonra Çok zor'a geç. Deneme bitince her sorunun doğru cevabını ve açıklamasını görürsün; yanlışların Yanlışlarım sayfasına eklenir.</p>
+    ${birim}</div></div>`;
+}
+async function startDenemeSet(g, d, un, kn, lv) {
+  const m = katalog.dersler[d], kd = KADEME.find(x => x[0] === lv);
+  if (!m || !kd || !(await denIndeks()).dersler.some(e => e.sinif === g && e.ders === d)) return notFound();
+  const data = await load(`deneme/g${g}-${d}.json`);
+  const set = kn === 'u' ? data.uniteler.find(x => x.u === un) : data.konular.find(x => x.u === un && x.k === kn);
+  if (!set || !set.s[lv]?.length) return notFound();
+  const anah = `dn-${g}-${d}-u${un}-${kn === 'u' ? 'u' : 'k' + kn}`;
+  const ad = kn === 'u' ? `${un}. ünite sonu · ${set.ad}` : set.ad;
+  const qs = set.s[lv].map((q, j) => ({ ...q, _t: 0, _wid: `${anah}-${lv}-${j}` }));
+  const o = { id: lv, ad: kd[1], sure: Math.round(qs.length * kd[2]) };
+  run = { key: `${anah}-${lv}`, sv: { id: 'dn', ad: 'Denemeler', renk: m.renk, ceza: Infinity }, g, no: 0, o, tests: [{ ders: d, ad: `${kd[1]} kademe`, qs }], qs,
+    ans: Array(qs.length).fill(null), i: 0, end: Date.now() + o.sure * 60000, start: Date.now(), done: false, nav: 'deneme',
+    title: `${ad} · ${kd[1]}`, again: () => startDenemeSet(g, d, un, kn, lv), back: `#dn-${g}-${d}`, backAd: 'Denemelere dön', againAd: 'Yeniden çöz',
+    not: `Süre: ${o.sure} dakika. Yanlış cevap doğruyu götürmez; puanın doğru sayındır.`, head: alt => denHead(g, d, alt) };
+  drawRun();
+}
 /* ---------------- Arama: bütün sınıf ve derslerde ünite, konu ve anlatım metni ---------------- */
 const aramaNorm = t => trLower(String(t)).replace(/[çğıöşüâîû]/g, c => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i', û: 'u' }[c]));
 const htmlYazi = h => String(h ?? '').replace(/\{\{([^{}\/]+)\/([^{}]+)\}\}/g, '$1/$2').replace(/<\/?(?:b|i|u|em|strong|span|sup|sub|mark|small|a)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -1126,6 +1196,9 @@ async function route() {
       return;
     }
     if (h === 'ara' || h.startsWith('ara=')) return viewAra(decodeURIComponent(h.slice(4)));
+    if (h === 'denemeler') return viewDenemeler();
+    { const dx = h.match(/^dn-([5-8])-([a-z]+)(?:-u(\d+)-(u|k\d+)-(kolay|zor|cokzor))?$/);
+      if (dx) return dx[3] ? startDenemeSet(dx[1], dx[2], +dx[3], dx[4] === 'u' ? 'u' : +dx[4].slice(1), dx[5]) : viewDenemeDers(dx[1], dx[2]); }
     if (h === 'yanlislar') return viewWrong();
     if (h === 'kaynaklar') return viewSources();
     if (h === 'sinavlar') return viewSinavlar();

@@ -250,3 +250,17 @@ mark{background:#ffd84a;color:#1b2321;border-radius:3px;padding:0 1px}
 .sz-not{color:var(--soft);font-size:14px;margin:6px 0}
 @media(max-width:640px){.sz-fab{bottom:calc(68px + env(safe-area-inset-bottom))}.sz-panel{left:8px;right:8px;width:auto;bottom:calc(64px + env(safe-area-inset-bottom));max-height:65vh;border-radius:16px 16px 12px 12px}}
 @media print{.sz-fab,.sz-panel{display:none!important}}
+
+/* Denemeler */
+.dn-row{padding:12px 16px;border-top:1px solid var(--line)}
+.dn-ad{font-weight:600;margin-bottom:8px}
+.dn-unite{background:light-dark(#fff8d6,#2d2a16)}
+.lvls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lvl{display:grid;gap:2px;padding:10px 12px;border:2px solid var(--lc);border-radius:12px;text-decoration:none;color:inherit;background:var(--bg);min-height:52px}
+.lvl b{color:var(--lc);font-size:15px}
+.lvl small{color:var(--soft);font-size:12px}
+.lvl:hover{background:var(--card)}
+.unit.off{opacity:.6}
+.subj.off{opacity:.55;pointer-events:none}
+@media (max-width:400px){.lvl{padding:8px 9px}.lvl b{font-size:14px;white-space:nowrap}}
+.tb-ad{font-weight:600;font-size:14px;margin:8px 0 4px}

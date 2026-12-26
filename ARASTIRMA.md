@@ -241,3 +241,12 @@ MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya ba
   kelimeler (sınıf/ünite bilgisiyle), `ozgun_bilgi2.py` kelime tabloları ve `tools/sozluk_temel.txt` temel listesi.
 - **İnternetten çeviri**: Sözlükte olmayan kelimede, yalnızca öğrenci düğmeye basarsa kelime MyMemory çeviri
   hizmetine (api.mymemory.translated.net, ücretsiz, anahtarsız) gönderilir; sonuç "makine çevirisi" notuyla gösterilir.
+
+## 14. Denemeler (kademeli, konu ve ünite sonu)
+
+- Yer: alt ve üst menüde **Denemeler** (`#denemeler`). Sınıf seçilir, ders kartından `#dn-<sınıf>-<ders>` sayfasına geçilir.
+- Yapı: her konu için **Kolay / Zor / Çok zor** 15'er soru, her ünite sonu için aynı üç kademe 20'şer soru. Süre kademeye göre soru başına 1,5 / 2 / 2,5 dakika. Yanlış doğruyu götürmez. Bitirince doğru-yanlış tablosu, kademe önerisi ve soru soru açıklamalar gösterilir; yanlışlar Yanlışlarım'a eklenir, en iyi sonuç saklanır.
+- Kaynak: `tools/deneme/g<sınıf>-<ders>/u<ünite>.py` (elle yazılmış özgün sorular). `python3 tools/yaz_deneme.py` bunları `data/deneme/g<sınıf>-<ders>.json` ve `data/deneme/index.json` dosyalarına derler.
+- Denetim (derleyici başarısız olur): kademe soru sayısı, 4 farklı şık, açıklama, cevap indeksi; aynı soru (kök + doğru cevap) ne başka bir kademede ne de konunun kendi testinde/örneklerinde tekrar edebilir. `q()` şıkları soruya bağlı sabit tohumla karıştırır; `qs()` sıralı şıklar (I ve II gibi) içindir.
+- Zorluk ölçütü: Kolay = tanım ve tek adımlı tanıma; Zor = cümle içinde uygulama, ayırt etme; Çok zor = numaralı öncül, metin/tablo yorumu, birden çok kuralı birlikte kullanma, “hangisi yanlış/söylenemez”. 5. sınıf Türkçede ortalama soru kökü uzunluğu kolay 79 → zor 105 → çok zor 154 karakter.
+- Hazır: 5. sınıf Türkçe (6 ünite, 12 konu, 900 soru). Sıradaki dersler aynı biçimde eklenecek.
