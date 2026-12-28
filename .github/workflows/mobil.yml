@@ -1,0 +1,51 @@
+name: Android APK
+on:
+  push:
+    branches: [main]
+    paths: ['mobil/**', '.github/workflows/mobil.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mobil
+  cancel-in-progress: true
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobil
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: mobil/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - run: npm ci
+      - name: Android projesini üret
+        run: npx expo prebuild -p android --no-install
+      - name: APK derle
+        run: cd android && ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
+      - name: APK'yı adlandır
+        run: |
+          V=$(node -p "require('./app.json').expo.version")
+          cp android/app/build/outputs/apk/release/app-release.apk "Ortaokullular-$V.apk"
+          echo "V=$V" >> $GITHUB_ENV
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Ortaokullular-apk
+          path: mobil/Ortaokullular-*.apk
+      - name: Deneme sürümüne yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete mobil-deneme -y --cleanup-tag || true
+          gh release create mobil-deneme "Ortaokullular-$V.apk" --prerelease \
+            --title "Ortaokullular Android (deneme) $V" \
+            --notes "Telefona kurmak için APK dosyasına dokunun. Android 'bilinmeyen kaynaklardan yükleme' izni isteyebilir. Uygulama ilk açılışta internet ister; sonra internetsiz de çalışır."

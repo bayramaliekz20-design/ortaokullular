@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Ortaokullular",
+    "slug": "ortaokullular",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "io.github.ortaokullular"
+    },
+    "android": {
+      "package": "io.github.ortaokullular",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#1d3b35",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#1d3b35"
+        }
+      ]
+    ],
+    "backgroundColor": "#1d3b35"
+  }
+}
