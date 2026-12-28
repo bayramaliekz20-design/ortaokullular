@@ -45,6 +45,9 @@ def konu(F, G, S, ad, bas, KK=(), KZ=(), KC=(), ekstra=(), ekk=(), ekz=(), ekc=(
 def unite(KL, SU, bas, UK=(), UZ=(), UC=(), ekstra=(), ek=()):
     F = [x for k in KL for x in k[0]]; G = {}
     for k in KL: G.update(k[1])
+    from collections import Counter
+    _c = Counter(x for v in G.values() for x in set(v)); G = {g: [x for x in v if _c[x] == 1] for g, v in G.items()}
+    G = {g: v for g, v in G.items() if v}
     return {
      'kolay': uret(L(UK) + [tn(F, "Tanım: “{t}”<br>Bu tanım hangi kavrama aittir?", 'uT'), gs(G, "Bilgi: “{x}”<br>Bu bilgi hangi başlığa aittir?", 'uG', ekstra=ekstra), dogru_s(SU, DS(bas))] + list(ek), 20, tavan=8),
      'zor': uret(L(UZ) + [kv(F, "{k} ile ilgili doğru açıklama hangisidir?", 'uK'), gh(G, "Aşağıdakilerden hangisi “{g}” başlığıyla ilgilidir?", ad='uH'), oncul_s(SU), dogru_s(SU, YS(bas), yanlis=True), gs(G, "“{x}” bilgisi aşağıdaki başlıklardan hangisine aittir?", 'uG2', ekstra=ekstra)] + list(ek), 20, tavan=5),
