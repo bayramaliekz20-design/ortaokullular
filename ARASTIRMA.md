@@ -253,5 +253,6 @@ MEB çıkmış soru kitapçıklarına yalnızca bağlantı verilir (yukarıya ba
 - Tekrar denetimi: sabit sorularda anahtar `kök + doğru cevap`tır; 50 karakterden uzun bir kök tek başına da tekrar sayılır. Böylece “Which sentence is correct?” gibi kısa genel kökler farklı cevaplarla kullanılabilir.
 - Hazır (5. sınıf, tamamı): Türkçe 900, Matematik 1320, Fen Bilimleri 1230, Sosyal Bilgiler 900, İngilizce 1200, Din Kültürü 750 soru; toplam 6300 soru.
 - Hazır (6. sınıf, tamamı): Türkçe 900, Matematik 1365, Fen Bilimleri 1095, Sosyal Bilgiler 900, İngilizce 1200, Din Kültürü 795 soru; toplam 6255 soru.
-- Hazır (7. sınıf, tamamı): Türkçe 900, Matematik 1530, Fen Bilimleri 1095, Sosyal Bilgiler 900, İngilizce 1500, Din Kültürü 750 soru; toplam 6675 soru. Sıradaki: 8. sınıf.
+- Hazır (7. sınıf, tamamı): Türkçe 900, Matematik 1530, Fen Bilimleri 1095, Sosyal Bilgiler 900, İngilizce 1500, Din Kültürü 750 soru; toplam 6675 soru.
+- Hazır (8. sınıf, tamamı): Türkçe 1200, Matematik 1935, Fen Bilimleri 1410, T.C. İnkılap Tarihi ve Atatürkçülük 1185, İngilizce 1500, Din Kültürü 840 soru; toplam 8070 soru. Böylece 5–8. sınıfların tüm derslerinde Denemeler tamamlandı (toplam 27 300 soru).
 - Kararlılık: `yaz_deneme.py` kendini `PYTHONHASHSEED=0` ile yeniden çalıştırır; böylece küme sırası sabit kalır ve her derleme aynı soruları üretir.
