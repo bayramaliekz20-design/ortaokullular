@@ -30,22 +30,45 @@ jobs:
       - run: npm ci
       - name: Android projesini üret
         run: npx expo prebuild -p android --no-install
-      - name: APK derle
-        run: cd android && ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
-      - name: APK'yı adlandır
+      - name: Yükleme anahtarını hazırla (varsa)
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KP: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KS" ] && [ -n "$KP" ]; then
+            echo "$KS" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            echo "ORTA_KEYSTORE=$RUNNER_TEMP/upload.jks" >> $GITHUB_ENV
+            echo "ORTA_KEYSTORE_PASSWORD=$KP" >> $GITHUB_ENV
+            echo "IMZA=magaza" >> $GITHUB_ENV
+          else
+            echo "IMZA=deneme" >> $GITHUB_ENV
+          fi
+      - name: APK ve AAB derle
+        run: |
+          cd android
+          ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
+          if [ "$IMZA" = magaza ]; then ./gradlew bundleRelease --no-daemon; fi
+      - name: Dosyaları adlandır
         run: |
           V=$(node -p "require('./app.json').expo.version")
-          cp android/app/build/outputs/apk/release/app-release.apk "Ortaokullular-$V.apk"
+          C=$(node -p "require('./app.json').expo.android.versionCode")
+          mkdir -p cikti
+          cp android/app/build/outputs/apk/release/app-release.apk "cikti/Ortaokullular-$V.apk"
+          if [ "$IMZA" = magaza ]; then cp android/app/build/outputs/bundle/release/app-release.aab "cikti/Ortaokullular-$V-$C-play.aab"; fi
           echo "V=$V" >> $GITHUB_ENV
+          echo "C=$C" >> $GITHUB_ENV
       - uses: actions/upload-artifact@v4
         with:
-          name: Ortaokullular-apk
-          path: mobil/Ortaokullular-*.apk
-      - name: Deneme sürümüne yükle
+          name: Ortaokullular-android
+          path: mobil/cikti/*
+      - name: Sürüme yükle
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete mobil-deneme -y --cleanup-tag || true
-          gh release create mobil-deneme "Ortaokullular-$V.apk" --prerelease \
-            --title "Ortaokullular Android (deneme) $V" \
-            --notes "Telefona kurmak için APK dosyasına dokunun. Android 'bilinmeyen kaynaklardan yükleme' izni isteyebilir. Uygulama ilk açılışta internet ister; sonra internetsiz de çalışır."
+          if [ "$IMZA" = magaza ]; then
+            NOT="Telefona kurmak için APK dosyasına dokunun. Google Play Console'a yüklemek için .aab dosyasını kullanın (sürüm kodu $C). Bu derleme yükleme anahtarıyla imzalıdır."
+          else
+            NOT="Telefona kurmak için APK dosyasına dokunun. Android 'bilinmeyen kaynaklardan yükleme' izni isteyebilir. Bu deneme derlemesi geçici anahtarla imzalıdır; Play Store için kullanılamaz."
+          fi
+          gh release create mobil-deneme cikti/* --prerelease --title "Ortaokullular Android $V ($IMZA)" --notes "$NOT İlk açılışta internet gerekir; sonra internetsiz de çalışır."

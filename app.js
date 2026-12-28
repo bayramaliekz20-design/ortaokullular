@@ -903,6 +903,8 @@ function viewSources() {
       <h2>Hata bildirimi</h2>
       <p>Bir soruda, cevapta ya da çözümde hata görürsen sorunun altındaki <b>⚑ Hata bildir</b> düğmesine dokun. Bildirim bu cihaza kaydedilir; istersen hazır metinle <a href="${REPO}/issues" rel="noopener">GitHub konu sayfasına</a> gönderebilir ya da metni kopyalayıp öğretmenine iletebilirsin. Bildirimler incelenip içerik düzeltilir.</p>
       ${S.reports?.length ? `<p class="prog-note">Bu cihazdan ${S.reports.length} bildirim yapıldı.</p><ul class="src rep-list">${S.reports.slice(-5).reverse().map(r => `<li><b>${esc(r.at)}</b> · ${esc(r.yer)} · ${esc(r.neden)}</li>`).join('')}</ul>` : ''}
+      <h2>Gizlilik</h2>
+      <p>Ortaokullular hesap açtırmaz, kişisel veri toplamaz, reklam içermez; ilerlemen yalnızca bu cihazda saklanır. Ayrıntılar: <a href="gizlilik.html">Gizlilik Politikası</a>.</p>
       <h2>Bu cihazdaki kayıtlar</h2>
       <p>İlerlemen, puanın ve yanlışların yalnızca bu tarayıcıda saklanır. Hesap ya da kişisel bilgi istenmez.</p>
       <div class="settings">

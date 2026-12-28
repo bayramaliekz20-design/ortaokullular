@@ -37,7 +37,8 @@
           "imageWidth": 200,
           "backgroundColor": "#1d3b35"
         }
-      ]
+      ],
+      "./plugins/imza.js"
     ],
     "backgroundColor": "#1d3b35"
   }

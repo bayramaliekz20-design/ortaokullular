@@ -1,3 +1,4 @@
 arastirma/*.zip
 __pycache__/
 *.pyc
+.gizli/
